@@ -16,7 +16,7 @@ export function serviceWorker(): Plugin {
       const files = readdirSync(outDir, { recursive: true, withFileTypes: true })
         .filter((f) => f.isFile())
         .map((f) => relative(outDir, join(f.parentPath, f.name)).split(sep).join('/'))
-        .filter((f) => f !== 'sw.js' && !f.includes('/lessons/'))
+        .filter((f) => f !== 'sw.js' && !f.includes('/lessons/') && !f.startsWith('audio/'))
         .sort()
       const template = readFileSync(join(import.meta.dirname, 'sw.js'), 'utf8')
       const hash = createHash('sha256').update(template)

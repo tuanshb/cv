@@ -1,0 +1,79 @@
+"""Tạo giọng đọc sẵn cho các bài học bằng Kokoro (mô hình mở, giấy phép Apache 2.0).
+
+Cài một lần:
+    pip install kokoro-onnx soundfile
+    Tải kokoro-v1.0.int8.onnx và voices-v1.0.bin từ
+    https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+
+Chạy ở thư mục gốc của repo, sau khi thêm hoặc sửa bài học:
+    npx tsx scripts/audio/list.ts | python scripts/audio/make.py <thư mục chứa mô hình>
+    npm run data
+
+Chỉ tạo câu mới hoặc câu đã sửa. Định dạng gói mô tả ở src/lib/audio-pack.ts.
+"""
+
+import io
+import json
+import struct
+import sys
+from pathlib import Path
+
+import numpy as np
+import soundfile as sf
+from kokoro_onnx import Kokoro
+
+VOICES = {"female": "af_heart", "male": "am_michael"}
+OUT = Path("public/audio")
+
+
+def read_pack(path: Path) -> dict[str, bytes]:
+    if not path.exists():
+        return {}
+    raw = path.read_bytes()
+    size = struct.unpack("<I", raw[:4])[0]
+    index = json.loads(raw[4 : 4 + size])
+    body = raw[4 + size :]
+    return {text: body[at : at + length] for text, (at, length) in index.items()}
+
+
+def write_pack(path: Path, clips: dict[str, bytes]) -> None:
+    index, at = {}, 0
+    for text, clip in clips.items():
+        index[text] = [at, len(clip)]
+        at += len(clip)
+    head = json.dumps(index, ensure_ascii=False, separators=(",", ":")).encode()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(struct.pack("<I", len(head)) + head + b"".join(clips.values()))
+
+
+def main() -> None:
+    models = Path(sys.argv[1])
+    kokoro = Kokoro(str(models / "kokoro-v1.0.int8.onnx"), str(models / "voices-v1.0.bin"))
+
+    def say(text: str, voice: str) -> bytes:
+        audio, rate = kokoro.create(text, voice=VOICES[voice], speed=0.95, lang="en-us")
+        # Khoảng lặng ngắn hai đầu để trình duyệt không cắt mất âm đầu và âm cuối.
+        pad = np.zeros(int(rate * 0.12), dtype=np.float32)
+        audio = np.concatenate([pad, audio * (0.89 / max(np.abs(audio).max(), 1e-6)), pad])
+        out = io.BytesIO()
+        sf.write(out, audio, rate, format="MP3")
+        return out.getvalue()
+
+    jobs = json.load(sys.stdin)
+    for job in jobs:
+        path = OUT / job["path"]
+        old = read_pack(path)
+        if list(old) == job["texts"]:
+            continue
+        write_pack(path, {t: old.get(t) or say(t, job["voice"]) for t in job["texts"]})
+        print(path, len(job["texts"]), "câu,", path.stat().st_size // 1024, "KB", flush=True)
+
+    wanted = {OUT / job["path"] for job in jobs}
+    for path in OUT.glob("*/*.bin"):
+        if path not in wanted:
+            path.unlink()
+            print("xoá", path)
+
+
+if __name__ == "__main__":
+    main()

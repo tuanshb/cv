@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { CollectionInfo, LabeledId, LessonSource } from '../../src/lib/types'
@@ -5,6 +6,7 @@ import type { CollectionInfo, LabeledId, LessonSource } from '../../src/lib/type
 export const ROOT = join(import.meta.dirname, '../..')
 export const SRC_DIR = join(ROOT, 'data-src')
 export const OUT_DIR = join(ROOT, 'public/data')
+export const AUDIO_DIR = join(ROOT, 'public/audio')
 export const SHARD_SIZE = 100
 
 export interface SeedPhrase {
@@ -33,6 +35,8 @@ export interface CollectionSource {
   taxonomy: Taxonomy
   overrides: LinkOverrides
   lessons: LessonSource[]
+  /** Tên gói giọng đọc -> mã nội dung. */
+  audio: Record<string, string>
 }
 
 export function readJson<T>(path: string): T {
@@ -40,6 +44,19 @@ export function readJson<T>(path: string): T {
 }
 
 export const readCollections = () => readJson<CollectionInfo[]>(join(SRC_DIR, 'collections.json'))
+
+function readAudio(id: string): Record<string, string> {
+  const dir = join(AUDIO_DIR, id)
+  if (!existsSync(dir)) return {}
+  const packs = readdirSync(dir)
+    .filter((f) => f.endsWith('.bin'))
+    .sort()
+  const hash = (f: string) =>
+    createHash('sha256')
+      .update(readFileSync(join(dir, f)))
+      .digest('hex')
+  return Object.fromEntries(packs.map((f) => [f, hash(f).slice(0, 8)]))
+}
 
 /** File trong lessons/ có thể là một bài hoặc một mảng bài (một đợt biên soạn). */
 export function readCollection(id: string): CollectionSource {
@@ -52,6 +69,7 @@ export function readCollection(id: string): CollectionSource {
     taxonomy: readJson(join(dir, 'taxonomy.json')),
     overrides: existsSync(overridesPath) ? readJson(overridesPath) : { extraForms: {}, blockedForms: [] },
     lessons: files.flatMap((f) => readJson<LessonSource | LessonSource[]>(join(lessonDir, f))),
+    audio: readAudio(id),
   }
 }
 

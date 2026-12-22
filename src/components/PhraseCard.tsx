@@ -1,6 +1,7 @@
 import { memo } from 'react'
 import type { PhraseEntry } from '../lib/types'
 import { SpeakButton, StarButton } from './IconButtons'
+import { LessonIdContext } from './LessonIdContext'
 import { LevelBadge } from './LevelBadge'
 import { PhraseTitle } from './PhraseTitle'
 
@@ -26,9 +27,7 @@ export const PhraseCard = memo(function PhraseCard({
     <li className="relative flex gap-1 rounded-xl border border-l-[5px] border-line border-l-navy bg-surface py-3 pr-1.5 pl-3.5 shadow-sm shadow-navy/5 hover:border-link/40 hover:border-l-navy">
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-          <span className="rounded-md bg-tint px-1.5 text-xs leading-5 text-muted tabular-nums">
-            {id}
-          </span>
+          <span className="rounded-md bg-tint px-1.5 text-xs leading-5 text-muted tabular-nums">{id}</span>
           <LevelBadge level={level} label={levelLabel} />
           {ipaTokens && (
             <span className="rounded-md bg-tint px-1.5 text-xs leading-5 font-semibold text-link">
@@ -58,7 +57,9 @@ export const PhraseCard = memo(function PhraseCard({
       </div>
       <div className="z-10 flex shrink-0 flex-col self-start">
         <StarButton phrase={phrase} starred={starred} onToggle={() => onToggleStar(id)} />
-        <SpeakButton text={phrase} />
+        <LessonIdContext value={id}>
+          <SpeakButton text={phrase} />
+        </LessonIdContext>
       </div>
     </li>
   )

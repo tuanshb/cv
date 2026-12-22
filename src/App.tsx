@@ -1,10 +1,14 @@
 import { useCallback, useEffect, useState } from 'react'
+import { ApiPanel } from './components/ai/ApiPanel'
 import { Header } from './components/Header'
+import { ProfilePanel } from './components/profile/ProfilePanel'
 import { SettingsDialog } from './components/SettingsDialog'
 import { SpeechNotice } from './components/SpeechNotice'
 import { useFlashcardRoute } from './hooks/useFlashcardRoute'
 import { useSetting } from './hooks/useSetting'
+import { setLibrary } from './lib/clips'
 import { loadCollection, loadCollections } from './lib/data'
+import { closePanel, openPanel, usePanels } from './lib/panels'
 import type { CollectionInfo, CollectionMeta, PhraseEntry } from './lib/types'
 import { Workspace } from './pages/Workspace'
 
@@ -29,7 +33,9 @@ async function load(collectionId: string): Promise<Loaded> {
 export function App() {
   const [collectionId, setCollectionId] = useSetting('collection', 'everyday-american', isString)
   const [showIpa, setShowIpa] = useSetting('showIpa', false, isBoolean)
-  const [settings, setSettings] = useState(false)
+  const panels = usePanels()
+  /** Tăng lên để các màn đọc lại dữ liệu học sau khi nhập hoặc xoá tiến độ. */
+  const [generation, setGeneration] = useState(0)
   const flashcards = useFlashcardRoute()
   const [data, setData] = useState<Loaded | null>(null)
   const [failed, setFailed] = useState(false)
@@ -39,7 +45,9 @@ export function App() {
     let active = true
     load(collectionId)
       .then((d) => {
-        if (active) setData(d)
+        if (!active) return
+        setLibrary(d.current.id, d.meta.audio)
+        setData(d)
       })
       .catch(() => {
         if (active) setFailed(true)
@@ -63,11 +71,11 @@ export function App() {
         showIpa={showIpa}
         onToggleIpa={() => setShowIpa(!showIpa)}
         onFlashcards={() => flashcards.enter(1)}
-        onSettings={() => setSettings(true)}
+        onPanel={openPanel}
       />
       {data ? (
         <Workspace
-          key={data.current.id}
+          key={`${data.current.id}:${generation}`}
           collectionId={data.current.id}
           meta={data.meta}
           entries={data.entries}
@@ -93,7 +101,24 @@ export function App() {
         </main>
       )}
       <SpeechNotice />
-      {settings && <SettingsDialog onClose={() => setSettings(false)} />}
+      {panels.map((panel) => {
+        const close = () => closePanel()
+        if (panel === 'settings') return <SettingsDialog key={panel} onClose={close} />
+        if (panel === 'api') return <ApiPanel key={panel} onClose={close} />
+        return (
+          data && (
+            <ProfilePanel
+              key={panel}
+              collection={data.current}
+              meta={data.meta}
+              entries={data.entries}
+              onReviewStarred={() => closePanel(true, () => flashcards.enter(1, true))}
+              onReplaced={() => setGeneration((n) => n + 1)}
+              onClose={close}
+            />
+          )
+        )
+      })}
     </div>
   )
 }

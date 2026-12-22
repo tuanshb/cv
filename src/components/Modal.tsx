@@ -15,9 +15,10 @@ export function Modal({ label, className, onDismiss, children }: Props) {
   useLayoutEffect(() => {
     const el = dialog.current
     el?.showModal()
+    const before = document.documentElement.style.overflow
     document.documentElement.style.overflow = 'hidden'
     return () => {
-      document.documentElement.style.overflow = ''
+      document.documentElement.style.overflow = before
       el?.close()
     }
   }, [])

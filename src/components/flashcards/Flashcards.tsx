@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { useCards } from '../../hooks/useCards'
+import { useStudyTimer } from '../../hooks/useStudyTimer'
 import type { FlashcardLevel } from '../../hooks/useFlashcardRoute'
 import type { Deck } from '../../lib/flashcards'
 import type { CollectionMeta, PhraseEntry } from '../../lib/types'
@@ -14,13 +15,16 @@ interface Props {
   entries: PhraseEntry[]
   stars: ReadonlySet<number>
   level: FlashcardLevel
+  startStarred: boolean
   onStudy: () => void
   onBack: () => void
 }
 
-export function Flashcards({ collectionId, meta, entries, stars, level, onStudy, onBack }: Props) {
+export function Flashcards(props: Props) {
+  const { collectionId, meta, entries, stars, level, startStarred, onStudy, onBack } = props
   const { remembered, record, undo, failed } = useCards(collectionId)
-  const [deck, setDeck] = useState<Deck>({ level: null, starred: false, situation: null })
+  const [deck, setDeck] = useState<Deck>({ level: null, starred: startStarred, situation: null })
+  useStudyTimer(collectionId, level === 2)
   const [ids, setIds] = useState<number[]>([])
   const levelLabel = deck.starred
     ? 'Đã gắn sao'

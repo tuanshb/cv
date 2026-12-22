@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo } from 'react'
+import { useStudyTimer } from '../../hooks/useStudyTimer'
 import type { Visit } from '../../hooks/useLessonStack'
 import type { CollectionMeta, PhraseEntry } from '../../lib/types'
 import { Modal } from '../Modal'
@@ -26,6 +27,7 @@ export function LessonDialog(props: Props) {
     return map
   }, [entries])
   const top = visits.at(-1)
+  useStudyTimer(collectionId, true)
 
   const step = useCallback(
     (delta: 1 | -1) => {
@@ -48,7 +50,15 @@ export function LessonDialog(props: Props) {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLTextAreaElement || e.altKey || e.ctrlKey || e.metaKey) return
+      if (
+        e.target instanceof HTMLTextAreaElement ||
+        e.target instanceof HTMLInputElement ||
+        document.querySelectorAll('dialog[open]').length > 1 ||
+        e.altKey ||
+        e.ctrlKey ||
+        e.metaKey
+      )
+        return
       if (e.key === 'ArrowLeft') step(-1)
       if (e.key === 'ArrowRight') step(1)
     }

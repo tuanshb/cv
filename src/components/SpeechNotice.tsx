@@ -1,7 +1,7 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useSpeechState } from '../lib/speech'
 
-const isApple = 
+const isApple =
   /iPhone|iPad/.test(navigator.userAgent) ||
   // iPad mới tự nhận là máy Mac.
   (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)
@@ -24,18 +24,28 @@ export function SpeechNotice() {
   const box = useRef<HTMLDivElement>(null)
   const message =
     status === 'unsupported' ? UNSUPPORTED : status === 'failed' ? `Máy chưa đọc được. ${NO_SOUND_TIP}` : null
+  const [note, setNote] = useState<string | null>(null)
+  // Trạng thái đổi liên tục khi đọc, nên giữ lời nhắc lại cho tới khi hết giờ hiển thị.
+  if (state.note && state.note !== note) setNote(state.note)
+  const shown = message ?? note
+
+  // Bấm lại vẫn lỗi như cũ thì hiện lại thông báo; các thay đổi khác không cần vẽ lại.
+  const repeat = message ? state : null
 
   // Popover nằm ở lớp trên cùng nên hiện được cả khi đang mở bài học hay Flashcard.
   useEffect(() => {
     const el = box.current
-    if (!message || !el?.showPopover) return
+    if (!shown || !el?.showPopover) return
     el.showPopover()
-    const timer = setTimeout(() => el.hidePopover(), 9000)
+    const timer = setTimeout(() => {
+      el.hidePopover()
+      setNote(null)
+    }, 9000)
     return () => {
       clearTimeout(timer)
       if (el.matches(':popover-open')) el.hidePopover()
     }
-  }, [message, state])
+  }, [shown, repeat])
 
   return (
     <div
@@ -44,7 +54,7 @@ export function SpeechNotice() {
       role="alert"
       className="fixed inset-x-4 top-auto bottom-[calc(5rem+env(safe-area-inset-bottom))] mx-auto w-auto max-w-md rounded-xl bg-orange-soft px-4 py-3 text-[15px] text-orange-deep shadow-xl"
     >
-      {message}
+      {shown}
     </div>
   )
 }

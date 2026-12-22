@@ -38,6 +38,8 @@ export interface CollectionMeta {
   shardSize: number
   /** Tên file shard -> số bài có trong shard. */
   shards: Record<string, number>
+  /** Tên gói giọng đọc tạo sẵn -> mã nội dung, để tải lại khi gói đổi. */
+  audio: Record<string, string>
 }
 
 export interface Grammar {

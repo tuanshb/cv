@@ -5,6 +5,7 @@ import type { CollectionMeta, PhraseEntry } from '../../lib/types'
 import { SpeakButton } from '../IconButtons'
 import { LessonContext } from '../lesson/context'
 import { LessonBody, MeaningRow } from '../lesson/LessonBody'
+import { LessonIdContext } from '../LessonIdContext'
 import { LevelBadge } from '../LevelBadge'
 
 interface Props {
@@ -58,60 +59,67 @@ export function StudyCard({ collectionId, meta, entry, flipped, onFlip, onRate }
   }
 
   return (
-    <div
-      ref={box}
-      onPointerDown={down}
-      onPointerMove={move}
-      onPointerUp={up}
-      onPointerCancel={cancel}
-      className="flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl border border-line bg-surface shadow-lg shadow-black/5"
-    >
-      {flipped ? (
-        // touch-action phải đặt ngay trên vùng cuộn thì vuốt ngang mới tới được thẻ.
-        <div className="min-h-0 flex-1 touch-pan-y overflow-y-auto overscroll-contain px-4 pt-4 pb-8 sm:px-7">
-          <div className="flex items-start justify-between gap-2">
-            <div className="min-w-0">
-              <LevelBadge level={entry.level} label={levelLabel} full />
-              <h3 lang="en" className="mt-1 text-2xl font-extrabold break-words text-heading">
-                {entry.phrase}
-              </h3>
+    <LessonIdContext value={entry.id}>
+      <div
+        ref={box}
+        onPointerDown={down}
+        onPointerMove={move}
+        onPointerUp={up}
+        onPointerCancel={cancel}
+        className="flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl border border-line bg-surface shadow-lg shadow-black/5"
+      >
+        {flipped ? (
+          // touch-action phải đặt ngay trên vùng cuộn thì vuốt ngang mới tới được thẻ.
+          <div className="min-h-0 flex-1 touch-pan-y overflow-y-auto overscroll-contain px-4 pt-4 pb-8 sm:px-7">
+            <div className="flex items-start justify-between gap-2">
+              <div className="min-w-0">
+                <LevelBadge level={entry.level} label={levelLabel} full />
+                <h3 lang="en" className="mt-1 text-2xl font-extrabold break-words text-heading">
+                  {entry.phrase}
+                </h3>
+              </div>
+              <SpeakButton text={entry.phrase} className="border border-line" />
             </div>
-            <SpeakButton text={entry.phrase} className="border border-line" />
+            {lesson ? (
+              <LessonContext value={context}>
+                <LessonBody lesson={lesson} />
+              </LessonContext>
+            ) : (
+              <>
+                <ol className="mt-4">
+                  {entry.meanings.map((m, i) => (
+                    <MeaningRow key={m} no={i + 1}>
+                      <strong>{m}</strong>
+                    </MeaningRow>
+                  ))}
+                </ol>
+                {state.kind === 'error' && (
+                  <p className="mt-4 text-sm text-muted">
+                    Không tải được bài học đầy đủ, nên chỉ hiện nghĩa ngắn.
+                  </p>
+                )}
+              </>
+            )}
           </div>
-          {lesson ? (
-            <LessonContext value={context}>
-              <LessonBody lesson={lesson} practice={false} />
-            </LessonContext>
-          ) : (
-            <>
-              <ol className="mt-4">
-                {entry.meanings.map((m, i) => (
-                  <MeaningRow key={m} no={i + 1}>
-                    <strong>{m}</strong>
-                  </MeaningRow>
-                ))}
-              </ol>
-              {state.kind === 'error' && (
-                <p className="mt-4 text-sm text-muted">Không tải được bài học đầy đủ, nên chỉ hiện nghĩa ngắn.</p>
-              )}
-            </>
-          )}
-        </div>
-      ) : (
-        <div className="relative grid min-h-0 flex-1 place-items-center overflow-y-auto p-6 text-center">
-          <div>
-            <LevelBadge level={entry.level} label={levelLabel} full />
-            <h3 lang="en" className="mt-3 text-[2.1rem] leading-tight font-extrabold break-words text-heading">
-              {/* Vùng bấm phủ cả mặt thẻ; nút loa nằm trên lớp này. */}
-              <button type="button" data-flip onClick={onFlip} className="after:absolute after:inset-0">
-                {entry.phrase}
-              </button>
-            </h3>
-            <SpeakButton text={entry.phrase} className="relative z-10 mx-auto mt-4 border border-line" />
-            <p className="mt-4 text-sm text-muted">Bấm vào thẻ để xem giải thích</p>
+        ) : (
+          <div className="relative grid min-h-0 flex-1 place-items-center overflow-y-auto p-6 text-center">
+            <div>
+              <LevelBadge level={entry.level} label={levelLabel} full />
+              <h3
+                lang="en"
+                className="mt-3 text-[2.1rem] leading-tight font-extrabold break-words text-heading"
+              >
+                {/* Vùng bấm phủ cả mặt thẻ; nút loa nằm trên lớp này. */}
+                <button type="button" data-flip onClick={onFlip} className="after:absolute after:inset-0">
+                  {entry.phrase}
+                </button>
+              </h3>
+              <SpeakButton text={entry.phrase} className="relative z-10 mx-auto mt-4 border border-line" />
+              <p className="mt-4 text-sm text-muted">Bấm vào thẻ để xem giải thích</p>
+            </div>
           </div>
-        </div>
-      )}
-    </div>
+        )}
+      </div>
+    </LessonIdContext>
   )
 }

@@ -14,9 +14,10 @@ interface Props {
 function Wordmark({ name }: { name: string }) {
   const cut = name.lastIndexOf(' ') + 1
   return (
-    <span className="truncate text-lg font-extrabold tracking-tight text-heading sm:text-xl">
+    <span className="min-w-0 text-left text-sm leading-tight font-extrabold tracking-tight text-heading sm:truncate sm:text-xl">
       {name.slice(0, cut)}
-      <span className="text-brand-red">{name.slice(cut)}</span>
+      {/* Điện thoại xếp hai dòng để đủ chỗ cho các nút. */}
+      <span className="text-brand-red max-sm:block">{name.slice(cut)}</span>
     </span>
   )
 }
@@ -53,7 +54,7 @@ export function CollectionMenu({ collections, current, onSelect }: Props) {
           aria-expanded={open}
           aria-label={`${current?.name ?? 'Everyday American'}, chọn bộ từ vựng`}
           onClick={() => setOpen(!open)}
-          className="flex h-11 max-w-full items-center gap-2 rounded-lg"
+          className="flex h-11 max-w-full items-center gap-1 rounded-lg sm:gap-2"
         >
           <span className="max-sm:hidden">
             <Flag />

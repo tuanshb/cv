@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --color-page: #f4f8fb;
+  --color-surface: #ffffff;
+  --color-line: #d7e3ee;
+  --color-ink: #16324f;
+  --color-soft: #33506b;
+  --color-muted: #587086;
+  --color-navy: #123a63;
+  --color-tint: #eaf1f8;
+  --color-brand-red: #c0392b;
+  --color-link: #1c5d94;
+  --color-ipa: #14754c;
+  --color-star: #d98a12;
+}
+
+@layer base {
+  body {
+    background: var(--color-page);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid #2e7fc2;
+    outline-offset: 2px;
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

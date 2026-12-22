@@ -1,6 +1,8 @@
 import { ListChecks } from 'lucide-react'
 import { useId, useState } from 'react'
-import { usePracticeGrader, type Exercise } from '../../hooks/usePracticeGrader'
+import type { Exercise } from '../../hooks/useGrader'
+import { usePracticeGrader } from '../../hooks/usePracticeGrader'
+import type { Grade } from '../../lib/ai/grade'
 import type { Lesson } from '../../lib/types'
 import { AiMessage } from '../ai/AiMessage'
 import { SpeakButton } from '../IconButtons'
@@ -8,7 +10,7 @@ import { GradeButton, GradeResult } from './Grading'
 import { LinkedText } from './LinkedText'
 import { Section } from './Section'
 
-function Toggle({ open, onClick, label }: { open: boolean; onClick: () => void; label: string }) {
+export function Toggle({ open, onClick, label }: { open: boolean; onClick: () => void; label: string }) {
   return (
     <button
       type="button"
@@ -40,7 +42,7 @@ const field =
 interface RewriteProps {
   item: Lesson['practice']['rewrite'][number]
   index: number
-  exercise: Exercise
+  exercise: Exercise<Grade>
   onGrade: () => void
 }
 

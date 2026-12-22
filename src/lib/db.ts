@@ -18,9 +18,14 @@ export interface CardRow {
   reviews: number
   misses: number
   reviewedAt: number
+  /** Ba trường dưới chỉ có ở bộ ôn giãn cách. */
+  dueAt?: number
+  /** Số ngày tới lần ôn sau, tính từ lần nhớ gần nhất; 0 là đang học lại. */
+  interval?: number
+  firstAt?: number
 }
 
-export type StudyKind = 'flashcard' | 'rewrite' | 'sentence' | 'pronunciation'
+export type StudyKind = 'flashcard' | 'rewrite' | 'sentence' | 'translate' | 'pronunciation'
 
 /** Nhật ký học, chỉ thêm vào, làm nguồn cho lịch sử điểm và trang thống kê. */
 export interface StudyEvent {
@@ -31,7 +36,7 @@ export interface StudyEvent {
   /** Flashcard: đã nhớ. Luyện câu: đúng. Phát âm: đạt chuẩn. */
   ok: boolean
   at: number
-  /** Thứ tự bài nhỏ, chỉ có ở phần viết lại câu. */
+  /** Thứ tự bài nhỏ ở phần viết lại câu và dịch câu. */
   item?: number
   score?: number
   /** Câu trả lời đã được chấm, để xem lại. */

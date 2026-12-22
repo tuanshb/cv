@@ -4,18 +4,30 @@ import { TONES, type Tone } from './Section'
 export interface Tab {
   label: string
   tone: Tone
+  /** Màu khi đang chọn; bỏ trống thì mọi tab dùng chung nền xanh đậm. */
+  active?: string
   content: ReactNode
 }
 
+interface Props {
+  label: string
+  tabs: Tab[]
+  /** Truyền cả hai khi nhiều hàng tab dùng chung một lựa chọn. */
+  current?: number
+  onSelect?: (index: number) => void
+}
+
 /** Hàng tab bám đầu vùng cuộn. Tab không chọn chỉ ẩn đi, nên chữ đang nhập và kết quả chấm còn nguyên. */
-export function Tabs({ label, tabs }: { label: string; tabs: Tab[] }) {
-  const [current, setCurrent] = useState(0)
+export function Tabs({ label, tabs, current: controlled, onSelect }: Props) {
+  const [own, setOwn] = useState(0)
+  const current = controlled ?? own
   const id = useId()
   const start = useRef<HTMLDivElement>(null)
   const list = useRef<HTMLDivElement>(null)
 
   const select = (index: number) => {
-    setCurrent(index)
+    if (onSelect) onSelect(index)
+    else setOwn(index)
     // Đang đọc giữa một tab dài thì đưa tab mới về đầu; chưa cuộn tới hàng tab thì giữ nguyên.
     // Không dùng scrollIntoView vì nó cuộn cả khung bên ngoài.
     const scroller = list.current?.closest('.overflow-y-auto')
@@ -56,7 +68,7 @@ export function Tabs({ label, tabs }: { label: string; tabs: Tab[] }) {
             tabIndex={i === current ? 0 : -1}
             onClick={() => select(i)}
             className={`h-10 grow rounded-full px-1.5 text-[13px] font-semibold whitespace-nowrap sm:text-sm ${
-              i === current ? 'bg-navy text-white' : TONES[t.tone]
+              i === current ? (t.active ?? 'bg-navy text-white') : TONES[t.tone]
             }`}
           >
             {t.label}

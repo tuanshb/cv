@@ -1,4 +1,4 @@
-import type { CollectionInfo, CollectionMeta, Lesson, PhraseEntry } from './types'
+import type { CollectionInfo, CollectionMeta, PhraseEntry } from './types'
 
 async function getJson<T>(path: string): Promise<T> {
   const res = await fetch(`${import.meta.env.BASE_URL}data/${path}`)
@@ -16,14 +16,14 @@ export async function loadCollection(id: string) {
   return { meta, entries }
 }
 
-const shards = new Map<string, Promise<Lesson[]>>()
+const shards = new Map<string, Promise<{ id: number }[]>>()
 
 /** Tải bài học theo shard; trả về null khi cụm chưa có bài. */
-export async function loadLesson(
+export async function loadLesson<L extends { id: number }>(
   collection: string,
   meta: CollectionMeta,
   id: number,
-): Promise<Lesson | null> {
+): Promise<L | null> {
   const first = Math.floor((id - 1) / meta.shardSize) * meta.shardSize + 1
   const pad = (n: number) => String(n).padStart(4, '0')
   const name = `${pad(first)}-${pad(first + meta.shardSize - 1)}.json`
@@ -31,10 +31,10 @@ export async function loadLesson(
   const path = `${collection}/lessons/${name}`
   let shard = shards.get(path)
   if (!shard) {
-    shard = getJson<Lesson[]>(path)
+    shard = getJson<{ id: number }[]>(path)
     shards.set(path, shard)
     // Lỗi mạng không được giữ lại, để bấm "Thử lại" còn tải tiếp.
     shard.catch(() => shards.delete(path))
   }
-  return (await shard).find((l) => l.id === id) ?? null
+  return ((await shard).find((l) => l.id === id) as L | undefined) ?? null
 }

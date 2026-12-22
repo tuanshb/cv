@@ -1,5 +1,6 @@
 import { Check, ChevronDown } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
+import { unitOf } from '../hooks/useCollectionKind'
 import { formatNumber } from '../lib/text'
 import type { CollectionInfo } from '../lib/types'
 import { Flag } from './Flag'
@@ -89,7 +90,7 @@ export function CollectionMenu({ collections, current, onSelect }: Props) {
                       {c.name}
                     </span>
                     <span className="block text-sm text-muted">
-                      {c.description} · {ready ? `${formatNumber(c.total ?? 0)} cụm` : 'sắp có'}
+                      {c.description} · {ready ? `${formatNumber(c.total ?? 0)} ${unitOf(c)}` : 'sắp có'}
                     </span>
                   </span>
                 </button>

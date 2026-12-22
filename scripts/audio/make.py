@@ -53,6 +53,8 @@ SPOKEN = [
     (r"\b(your|my|his|her) resume\b", r"\1 résumé"),
     (r"\bin 1970\b", "in nineteen seventy"),
     (r"\bused to\b", "yoost to"),
+    (r"\bsupposed to\b", "suppoast to"),
+    (r"\bclose to\b", "cloce to"),
     (r"\brecord the\b", "recoard the"),
     (r"\bresume\b", "rezoomay"),
     (r"\bread (?=his theory|his texts|it, but|the book and passed|it three times|the letter twice|chapter one)", "red "),

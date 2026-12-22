@@ -1,8 +1,11 @@
 import { useState } from 'react'
 import { useCards } from '../../hooks/useCards'
+import { useCollectionKind } from '../../hooks/useCollectionKind'
+import { useSetting } from '../../hooks/useSetting'
 import { useStudyTimer } from '../../hooks/useStudyTimer'
 import type { FlashcardLevel } from '../../hooks/useFlashcardRoute'
-import type { Deck } from '../../lib/flashcards'
+import { isFace, type Deck, type Face } from '../../lib/flashcards'
+import { nextInterval } from '../../lib/srs'
 import type { CollectionMeta, PhraseEntry } from '../../lib/types'
 import { Modal } from '../Modal'
 import { StorageNotice } from '../Notice'
@@ -22,7 +25,10 @@ interface Props {
 
 export function Flashcards(props: Props) {
   const { collectionId, meta, entries, stars, level, startStarred, onStudy, onBack } = props
-  const { remembered, record, undo, failed } = useCards(collectionId)
+  const { words } = useCollectionKind()
+  const { cards, remembered, record, undo, reset, failed } = useCards(collectionId, words)
+  const [chosenFace, setFace] = useSetting<Face>('cardFace', 'word', isFace)
+  const face = words ? chosenFace : 'word'
   const [deck, setDeck] = useState<Deck>({ level: null, starred: startStarred, situation: null })
   useStudyTimer(collectionId, level === 2)
   const [ids, setIds] = useState<number[]>([])
@@ -43,7 +49,9 @@ export function Flashcards(props: Props) {
           meta={meta}
           entries={entries}
           ids={ids}
-          deckLabel={`${levelLabel} · ${deck.situation ?? 'Mọi tình huống'}`}
+          deckLabel={`${levelLabel} · ${deck.situation ?? (words ? 'Mọi chủ đề' : 'Mọi tình huống')}`}
+          face={face}
+          nextDays={(id) => (words ? nextInterval(cards.get(id)) : null)}
           onRecord={record}
           onUndo={undo}
           onBack={onBack}
@@ -54,6 +62,10 @@ export function Flashcards(props: Props) {
           entries={entries}
           stars={stars}
           remembered={remembered}
+          cards={cards}
+          face={face}
+          onFace={setFace}
+          onReset={reset}
           deck={deck}
           onDeck={setDeck}
           onStart={(round) => {

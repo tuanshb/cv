@@ -5,6 +5,7 @@ export const TONES = {
   blue: 'bg-blue-soft text-link',
   green: 'bg-green-soft text-green-deep',
   orange: 'bg-orange-soft text-orange-deep',
+  violet: 'bg-violet-soft text-violet-deep',
 }
 
 export type Tone = keyof typeof TONES

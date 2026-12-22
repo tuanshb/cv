@@ -45,7 +45,7 @@ export function readJson<T>(path: string): T {
 
 export const readCollections = () => readJson<CollectionInfo[]>(join(SRC_DIR, 'collections.json'))
 
-function readAudio(id: string): Record<string, string> {
+export function readAudio(id: string): Record<string, string> {
   const dir = join(AUDIO_DIR, id)
   if (!existsSync(dir)) return {}
   const packs = readdirSync(dir)

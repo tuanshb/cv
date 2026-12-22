@@ -1,4 +1,5 @@
-import { memo } from 'react'
+import { memo, useState } from 'react'
+import { hasLesson } from '../lib/filter'
 import type { PhraseEntry } from '../lib/types'
 import { SpeakButton, StarButton } from './IconButtons'
 import { LessonIdContext } from './LessonIdContext'
@@ -10,6 +11,8 @@ interface Props {
   levelLabel: string
   starred: boolean
   showIpa: boolean
+  /** Che nghĩa để tự kiểm tra; chạm vào chỗ che để xem. */
+  hideMeaning: boolean
   onToggleStar: (id: number) => void
   onOpen: (id: number) => void
 }
@@ -19,17 +22,19 @@ export const PhraseCard = memo(function PhraseCard({
   levelLabel,
   starred,
   showIpa,
+  hideMeaning,
   onToggleStar,
   onOpen,
 }: Props) {
-  const { id, phrase, level, meanings, ipaTokens } = entry
+  const { id, phrase, level, meanings, ipa, ipaTokens } = entry
+  const [shown, setShown] = useState(false)
   return (
     <li className="relative flex gap-1 rounded-xl border border-l-[5px] border-line border-l-navy bg-surface py-3 pr-1.5 pl-3.5 shadow-sm shadow-navy/5 hover:border-link/40 hover:border-l-navy">
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
           <span className="rounded-md bg-tint px-1.5 text-xs leading-5 text-muted tabular-nums">{id}</span>
           <LevelBadge level={level} label={levelLabel} />
-          {ipaTokens && (
+          {hasLesson(entry) && (
             <span className="rounded-md bg-tint px-1.5 text-xs leading-5 font-semibold text-link">
               Có bài học
             </span>
@@ -45,7 +50,20 @@ export const PhraseCard = memo(function PhraseCard({
             <PhraseTitle phrase={phrase} ipa={showIpa ? ipaTokens : undefined} />
           </button>
         </h2>
-        {meanings.length === 1 ? (
+        {showIpa && ipa !== undefined && (
+          <p lang="en-fonipa" className="text-sm font-medium text-ipa">
+            /{ipa}/
+          </p>
+        )}
+        {hideMeaning && !shown ? (
+          <button
+            type="button"
+            onClick={() => setShown(true)}
+            className="relative z-10 mt-1 h-9 rounded-lg bg-tint px-3 text-sm font-semibold text-link"
+          >
+            Xem nghĩa
+          </button>
+        ) : meanings.length === 1 ? (
           <p className="mt-1 text-[15px] text-soft">{meanings[0]}</p>
         ) : (
           <ol className="mt-1 list-decimal space-y-0.5 pl-5 text-[15px] text-soft">

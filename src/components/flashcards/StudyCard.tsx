@@ -1,10 +1,10 @@
-import { useMemo, useRef, type PointerEvent } from 'react'
+import { useRef, type PointerEvent } from 'react'
 import { useLesson } from '../../hooks/useLesson'
-import { ownForms } from '../../lib/segments'
+import type { Face } from '../../lib/flashcards'
 import type { CollectionMeta, PhraseEntry } from '../../lib/types'
 import { SpeakButton } from '../IconButtons'
-import { LessonContext } from '../lesson/context'
-import { LessonBody, MeaningRow } from '../lesson/LessonBody'
+import { MeaningRow } from '../lesson/LessonBody'
+import { LessonContent, type AnyLesson } from '../lesson/LessonContent'
 import { LessonIdContext } from '../LessonIdContext'
 import { LevelBadge } from '../LevelBadge'
 
@@ -12,6 +12,8 @@ interface Props {
   collectionId: string
   meta: CollectionMeta
   entry: PhraseEntry
+  /** Mặt trước hiện gì. */
+  face: Face
   flipped: boolean
   onFlip: () => void
   onRate: (ok: boolean) => void
@@ -19,22 +21,12 @@ interface Props {
 
 const SWIPE = 90
 
-export function StudyCard({ collectionId, meta, entry, flipped, onFlip, onRate }: Props) {
-  const { state } = useLesson(collectionId, meta, entry.id)
+export function StudyCard({ collectionId, meta, entry, face, flipped, onFlip, onRate }: Props) {
+  const { state } = useLesson<AnyLesson>(collectionId, meta, entry.id)
   const box = useRef<HTMLDivElement>(null)
   const drag = useRef<{ x: number; pointer: number } | null>(null)
   const lesson = state.kind === 'ready' ? state.lesson : null
   const levelLabel = meta.levels.find((l) => l.id === entry.level)?.label ?? entry.level
-
-  // Mặt sau không mở bài khác, để không rời lượt học giữa chừng.
-  const context = useMemo(
-    () => ({
-      links: [],
-      own: lesson ? ownForms(lesson.phrase, lesson.forms.variants) : [],
-      onFollow: () => undefined,
-    }),
-    [lesson],
-  )
 
   const shift = (dx: number) => {
     if (box.current) box.current.style.transform = dx ? `translateX(${dx}px) rotate(${dx / 40}deg)` : ''
@@ -77,13 +69,17 @@ export function StudyCard({ collectionId, meta, entry, flipped, onFlip, onRate }
                 <h3 lang="en" className="mt-1 text-2xl font-extrabold break-words text-heading">
                   {entry.phrase}
                 </h3>
+                {entry.ipa && (
+                  <p lang="en-fonipa" className="font-medium text-ipa">
+                    /{entry.ipa}/
+                  </p>
+                )}
               </div>
               <SpeakButton text={entry.phrase} className="border border-line" />
             </div>
             {lesson ? (
-              <LessonContext value={context}>
-                <LessonBody lesson={lesson} />
-              </LessonContext>
+              // Không có liên kết và luyện tập, để không rời lượt học giữa chừng.
+              <LessonContent collectionId={collectionId} lesson={lesson} />
             ) : (
               <>
                 <ol className="mt-4">
@@ -106,15 +102,32 @@ export function StudyCard({ collectionId, meta, entry, flipped, onFlip, onRate }
             <div>
               <LevelBadge level={entry.level} label={levelLabel} full />
               <h3
-                lang="en"
-                className="mt-3 text-[2.1rem] leading-tight font-extrabold break-words text-heading"
+                lang={face === 'word' ? 'en' : undefined}
+                className={`mt-3 leading-tight font-extrabold break-words text-heading ${
+                  face === 'word' ? 'text-[2.1rem]' : 'text-2xl'
+                }`}
               >
                 {/* Vùng bấm phủ cả mặt thẻ; nút loa nằm trên lớp này. */}
                 <button type="button" data-flip onClick={onFlip} className="after:absolute after:inset-0">
-                  {entry.phrase}
+                  {face === 'word' && entry.phrase}
+                  {face === 'listen' && 'Nghe rồi đoán từ'}
+                  {face === 'meaning' &&
+                    entry.meanings.map((m, i) => (
+                      <span key={m} className="mt-1 block">
+                        {entry.meanings.length > 1 && `${i + 1}. `}
+                        {m}
+                      </span>
+                    ))}
                 </button>
               </h3>
-              <SpeakButton text={entry.phrase} className="relative z-10 mx-auto mt-4 border border-line" />
+              {face !== 'meaning' && (
+                <SpeakButton
+                  text={entry.phrase}
+                  // Không để tên nút lộ đáp án cho người dùng trình đọc màn hình.
+                  label={face === 'listen' ? 'Nghe từ' : undefined}
+                  className={`relative z-10 mx-auto mt-4 border border-line ${face === 'listen' ? 'size-20! bg-tint' : ''}`}
+                />
+              )}
               <p className="mt-4 text-sm text-muted">Bấm vào thẻ để xem giải thích</p>
             </div>
           </div>

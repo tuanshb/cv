@@ -6,12 +6,19 @@ import { LessonIdContext } from './LessonIdContext'
 
 const base = 'grid size-11 shrink-0 place-items-center rounded-full'
 
-export function SpeakButton({ text, className = '' }: { text: string; className?: string }) {
+interface SpeakProps {
+  text: string
+  /** Tên nút, khi không nên đọc ra chữ sẽ nghe. */
+  label?: string
+  className?: string
+}
+
+export function SpeakButton({ text, label, className = '' }: SpeakProps) {
   const lessonId = useContext(LessonIdContext)
   return (
     <button
       type="button"
-      aria-label={`Nghe ${text}`}
+      aria-label={label ?? `Nghe ${text}`}
       onClick={() => void speak(speakable(text), lessonId)}
       className={`${base} text-link ${className}`}
     >

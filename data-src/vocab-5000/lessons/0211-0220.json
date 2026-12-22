@@ -1,0 +1,1980 @@
+[
+ {
+  "id": 211,
+  "word": "pay",
+  "ipa": "ˈpeɪ",
+  "level": "A1",
+  "topics": [
+   "Giao tiếp & ý kiến",
+   "Mua sắm & tiền bạc"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Quá khứ là paid /peɪd/, không viết payed."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "trả tiền, thanh toán",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khách chạm điện thoại vào máy thanh toán ở quầy",
+     "prompt": "A customer tapping a phone on a card reader at a counter"
+    },
+    "examples": [
+     {
+      "collocation": "pay for",
+      "collocationVi": "trả tiền cho, trả tiền",
+      "en": "Who paid for the tickets?",
+      "vi": "Ai trả tiền vé?",
+      "grammar": {
+       "structure": "Who + paid for + danh từ?",
+       "points": [
+        "pay for + món hàng",
+        "who làm chủ ngữ nên không cần did"
+       ]
+      }
+     },
+     {
+      "collocation": "pay the bill",
+      "collocationVi": "thanh toán hóa đơn, trả hóa đơn",
+      "en": "I forgot to pay the electric bill.",
+      "vi": "Tôi quên thanh toán hóa đơn tiền điện.",
+      "grammar": {
+       "structure": "S + forgot + to V + tân ngữ",
+       "points": [
+        "pay the bill không có for",
+        "forget to + V là quên làm"
+       ]
+      }
+     },
+     {
+      "collocation": "pay in cash",
+      "collocationVi": "trả tiền mặt, trả bằng tiền mặt",
+      "en": "Can I pay in cash?",
+      "vi": "Tôi trả bằng tiền mặt được không?",
+      "grammar": {
+       "structure": "Can I + pay + in cash / by card?",
+       "points": [
+        "in cash nhưng by card hoặc with a card",
+        "câu hỏi ở quầy"
+       ]
+      }
+     },
+     {
+      "collocation": "pay back",
+      "collocationVi": "trả lại",
+      "en": "I'll pay you back on Friday.",
+      "vi": "Thứ Sáu tôi sẽ trả lại bạn.",
+      "grammar": {
+       "structure": "S + will + pay + người + back",
+       "points": [
+        "người đứng giữa pay và back",
+        "on + ngày"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Pay the waiter (trả cho người), pay the bill (trả hóa đơn), nhưng pay for dinner (trả cho món mua)."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "cover",
+      "nuance": "bao, trả giúp",
+      "en": "I'll cover lunch today.",
+      "vi": "Hôm nay tôi bao bữa trưa."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "owe",
+      "nuance": "nợ",
+      "en": "You owe me ten dollars.",
+      "vi": "Bạn nợ tôi mười đô."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Để tôi trả tiền bữa tối.",
+      "hint": "let, for dinner",
+      "sampleAnswer": "Let me pay for dinner.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy trả bao nhiêu cho chiếc xe?",
+      "hint": "how much, the car, quá khứ",
+      "sampleAnswer": "How much did she pay for the car?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Công việc này trả lương cao.",
+      "hint": "this job, well",
+      "sampleAnswer": "This job pays well.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "chú ý, để ý",
+    "register": "trung tính",
+    "image": {
+     "alt": "Học sinh nhìn ra cửa sổ trong khi cả lớp nhìn lên bảng",
+     "prompt": "One student staring out a window while the rest of the class watches the board"
+    },
+    "examples": [
+     {
+      "collocation": "pay attention",
+      "collocationVi": "chú ý, tập trung",
+      "en": "Pay attention. This part is important.",
+      "vi": "Chú ý nhé. Phần này quan trọng.",
+      "grammar": {
+       "structure": "Pay attention",
+       "points": [
+        "attention không có mạo từ",
+        "câu mệnh lệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "pay attention to",
+      "collocationVi": "chú ý đến, để ý đến",
+      "en": "Nobody pays attention to that sign.",
+      "vi": "Chẳng ai để ý đến tấm biển đó.",
+      "grammar": {
+       "structure": "S + pays attention to + danh từ",
+       "points": [
+        "to + thứ được để ý",
+        "nobody đi với động từ số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "not pay any attention",
+      "collocationVi": "không hề để ý, không để ý",
+      "en": "He wasn't paying any attention to the road.",
+      "vi": "Anh ấy không hề để ý đường đi.",
+      "grammar": {
+       "structure": "S + wasn't + paying any attention + to + danh từ",
+       "points": [
+        "any dùng trong câu phủ định",
+        "quá khứ tiếp diễn"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Pay còn đi với pay a visit (ghé thăm) và pay a compliment (khen)."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "focus",
+      "nuance": "tập trung",
+      "en": "Focus on your breathing.",
+      "vi": "Tập trung vào hơi thở của bạn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "ignore",
+      "nuance": "phớt lờ",
+      "en": "She ignored my question.",
+      "vi": "Cô ấy phớt lờ câu hỏi của tôi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn có đang chú ý không?",
+      "hint": "tiếp diễn",
+      "sampleAnswer": "Are you paying attention?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đừng để ý đến anh ấy.",
+      "hint": "any, to him",
+      "sampleAnswer": "Don't pay any attention to him.",
+      "alsoCorrect": [
+       "Don't pay attention to him."
+      ]
+     },
+     {
+      "promptVi": "Bác sĩ chú ý đến từng chi tiết.",
+      "hint": "the doctor, every detail, hiện tại đơn",
+      "sampleAnswer": "The doctor pays attention to every detail.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "payment",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khoản thanh toán"
+   },
+   {
+    "word": "payday",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ngày lãnh lương"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "pays",
+   "paid",
+   "paying"
+  ]
+ },
+ {
+  "id": 212,
+  "word": "hope",
+  "ipa": "ˈhoʊp",
+  "level": "A1",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Quá khứ hoped đọc /hoʊpt/."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "hy vọng, mong",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người cầm vé số nhắm mắt chắp tay chờ kết quả",
+     "prompt": "A person clutching a lottery ticket with eyes shut and fingers crossed"
+    },
+    "examples": [
+     {
+      "collocation": "I hope so",
+      "collocationVi": "tôi hy vọng vậy, hy vọng vậy",
+      "en": "\"Will it stop raining?\" \"I hope so.\"",
+      "vi": "\"Trời có tạnh không?\" \"Tôi hy vọng vậy.\"",
+      "grammar": {
+       "structure": "I hope so",
+       "points": [
+        "so thay cho cả câu trước",
+        "phủ định là I hope not"
+       ]
+      }
+     },
+     {
+      "collocation": "hope to",
+      "collocationVi": "hy vọng được, hy vọng",
+      "en": "We hope to see you soon.",
+      "vi": "Chúng tôi hy vọng sớm được gặp bạn.",
+      "grammar": {
+       "structure": "S + hope + to V",
+       "points": [
+        "hai vế cùng một chủ ngữ thì dùng to V",
+        "hay dùng cuối thư"
+       ]
+      }
+     },
+     {
+      "collocation": "hope that",
+      "collocationVi": "mong là, mong",
+      "en": "I hope you feel better tomorrow.",
+      "vi": "Tôi mong ngày mai bạn thấy khỏe hơn.",
+      "grammar": {
+       "structure": "I hope + (that) + S + V",
+       "points": [
+        "that thường bỏ đi",
+        "việc tương lai vẫn dùng hiện tại đơn"
+       ]
+      }
+     },
+     {
+      "collocation": "hope for",
+      "collocationVi": "mong có, mong",
+      "en": "We're hoping for good weather.",
+      "vi": "Chúng tôi đang mong thời tiết đẹp.",
+      "grammar": {
+       "structure": "S + be + hoping for + danh từ",
+       "points": [
+        "hope for + danh từ",
+        "weather không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Hope cho điều có thể xảy ra: I hope you win. Wish cho điều trái thực tế: I wish I were taller."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "cross your fingers",
+      "nuance": "cầu may",
+      "en": "Cross your fingers for me!",
+      "vi": "Cầu may cho tôi nhé!"
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi hy vọng bạn thích nó.",
+      "hint": "like it",
+      "sampleAnswer": "I hope you like it.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy hy vọng trở thành phi công.",
+      "hint": "become a pilot, hiện tại đơn",
+      "sampleAnswer": "He hopes to become a pilot.",
+      "alsoCorrect": [
+       "He hopes to be a pilot."
+      ]
+     },
+     {
+      "promptVi": "Hy vọng là không!",
+      "hint": "not",
+      "sampleAnswer": "I hope not!",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "hy vọng, niềm hy vọng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mầm cây xanh nhỏ mọc lên từ mặt đất nứt nẻ",
+     "prompt": "A small green sprout rising from dry cracked earth"
+    },
+    "examples": [
+     {
+      "collocation": "give up hope",
+      "collocationVi": "từ bỏ hy vọng, hết hy vọng",
+      "en": "Don't give up hope yet.",
+      "vi": "Đừng từ bỏ hy vọng vội.",
+      "grammar": {
+       "structure": "Don't + give up hope",
+       "points": [
+        "hope ở đây không đếm được, không có the",
+        "yet là chưa, vội"
+       ]
+      }
+     },
+     {
+      "collocation": "give someone hope",
+      "collocationVi": "cho ai hy vọng, hy vọng",
+      "en": "Your story gives me hope.",
+      "vi": "Câu chuyện của bạn cho tôi hy vọng.",
+      "grammar": {
+       "structure": "S + gives + người + hope",
+       "points": [
+        "người đứng trước hope",
+        "gives thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "in the hope of",
+      "collocationVi": "với hy vọng, mong",
+      "en": "He came early in the hope of getting a seat.",
+      "vi": "Anh ấy tới sớm với hy vọng có chỗ ngồi.",
+      "grammar": {
+       "structure": "S + V2 + in the hope of + V-ing",
+       "points": [
+        "sau of là V-ing",
+        "the đứng trước hope"
+       ]
+      }
+     },
+     {
+      "collocation": "my only hope",
+      "collocationVi": "hy vọng duy nhất của tôi, hy vọng duy nhất",
+      "en": "You're my only hope.",
+      "vi": "Bạn là hy vọng duy nhất của tôi.",
+      "grammar": {
+       "structure": "S + be + sở hữu + only hope",
+       "points": [
+        "đã có my nên không thêm the",
+        "only đứng trước danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Get your hopes up là hy vọng nhiều quá: Don't get your hopes up."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "despair",
+      "nuance": "sự tuyệt vọng",
+      "en": "The news filled him with despair.",
+      "vi": "Tin đó làm anh ấy tuyệt vọng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Vẫn còn hy vọng.",
+      "hint": "there, still",
+      "sampleAnswer": "There is still hope.",
+      "alsoCorrect": [
+       "There's still hope."
+      ]
+     },
+     {
+      "promptVi": "Chúng tôi đã mất hết hy vọng.",
+      "hint": "lose, all, quá khứ",
+      "sampleAnswer": "We lost all hope.",
+      "alsoCorrect": [
+       "We had lost all hope."
+      ]
+     },
+     {
+      "promptVi": "Đừng hy vọng nhiều quá.",
+      "hint": "get, up",
+      "sampleAnswer": "Don't get your hopes up.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "hopeful",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tràn đầy hy vọng"
+   },
+   {
+    "word": "hopeless",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "vô vọng"
+   },
+   {
+    "word": "hopefully",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "hy vọng là"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "hopes",
+   "hoped",
+   "hoping"
+  ]
+ },
+ {
+  "id": 213,
+  "word": "available",
+  "ipa": "əˈveɪləbəl",
+  "level": "A2",
+  "topics": [
+   "Mua sắm & tiền bạc",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-VAY-luh-bul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có sẵn, còn, có bán",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bảng khách sạn với đèn xanh báo còn phòng",
+     "prompt": "A motel sign at night with a green light showing free rooms"
+    },
+    "examples": [
+     {
+      "collocation": "be available in",
+      "collocationVi": "có, có bán",
+      "en": "The shirt is available in three colors.",
+      "vi": "Áo này có ba màu.",
+      "grammar": {
+       "structure": "S + be + available in + màu, cỡ",
+       "points": [
+        "in + màu, size, dạng",
+        "available đứng sau be"
+       ]
+      }
+     },
+     {
+      "collocation": "available online",
+      "collocationVi": "có trên mạng, trên mạng",
+      "en": "The recording will be available online.",
+      "vi": "Bản ghi sẽ có trên mạng.",
+      "grammar": {
+       "structure": "S + will be + available online",
+       "points": [
+        "online không cần giới từ",
+        "will be + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "the only room available",
+      "collocationVi": "phòng duy nhất còn lại, còn lại",
+      "en": "It's the only room available tonight.",
+      "vi": "Đây là phòng duy nhất còn lại tối nay.",
+      "grammar": {
+       "structure": "It's + the only + danh từ + available",
+       "points": [
+        "available thường đứng sau danh từ khi có only",
+        "only cần the"
+       ]
+      }
+     },
+     {
+      "collocation": "no longer available",
+      "collocationVi": "không còn nữa, không còn bán",
+      "en": "This model is no longer available.",
+      "vi": "Mẫu này không còn bán nữa.",
+      "grammar": {
+       "structure": "S + be + no longer + available",
+       "points": [
+        "no longer đứng sau be",
+        "hay thấy trên trang mua sắm"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Free trên biển hiệu là miễn phí. Muốn nói còn chỗ, còn hàng thì dùng available."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "in stock",
+      "nuance": "còn hàng",
+      "en": "That size is in stock.",
+      "vi": "Cỡ đó còn hàng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "sold out",
+      "nuance": "hết sạch",
+      "en": "The concert is sold out.",
+      "vi": "Buổi diễn hết sạch vé."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Còn vé không?",
+      "hint": "tickets, any",
+      "sampleAnswer": "Are any tickets available?",
+      "alsoCorrect": [
+       "Are there any tickets available?"
+      ]
+     },
+     {
+      "promptVi": "Đồ uống miễn phí có ở sảnh.",
+      "hint": "free drinks, in the lobby",
+      "sampleAnswer": "Free drinks are available in the lobby.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Có chỗ đậu xe không?",
+      "hint": "parking",
+      "sampleAnswer": "Is parking available?",
+      "alsoCorrect": [
+       "Is there parking available?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "rảnh, có thể gặp",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người xem lịch trống ngày thứ Tư và giơ ngón cái",
+     "prompt": "A person pointing at an empty Wednesday on a calendar with a thumbs up"
+    },
+    "examples": [
+     {
+      "collocation": "are you available",
+      "collocationVi": "bạn có rảnh không, bạn rảnh",
+      "en": "Are you available on Thursday afternoon?",
+      "vi": "Chiều thứ Năm bạn có rảnh không?",
+      "grammar": {
+       "structure": "Are you available + on + ngày + buổi?",
+       "points": [
+        "hay dùng trong công việc",
+        "on trước tên ngày"
+       ]
+      }
+     },
+     {
+      "collocation": "not available right now",
+      "collocationVi": "hiện không gặp được, không gặp được",
+      "en": "Dr. Reed isn't available right now.",
+      "vi": "Bác sĩ Reed hiện không gặp được.",
+      "grammar": {
+       "structure": "S + isn't available + right now",
+       "points": [
+        "câu trả lời điện thoại lịch sự",
+        "right now là ngay lúc này"
+       ]
+      }
+     },
+     {
+      "collocation": "available to talk",
+      "collocationVi": "rảnh để nói chuyện, rảnh nói chuyện",
+      "en": "Let me know when you're available to talk.",
+      "vi": "Khi nào rảnh nói chuyện thì cho tôi biết.",
+      "grammar": {
+       "structure": "when + S + be + available + to V",
+       "points": [
+        "to V chỉ việc sẽ làm",
+        "sau when dùng hiện tại đơn"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Với bạn bè, nói Are you free? tự nhiên hơn. Are you available? nghe công việc."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "free",
+      "nuance": "rảnh, thường ngày",
+      "en": "I'm free after lunch.",
+      "vi": "Sau bữa trưa tôi rảnh."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "busy",
+      "nuance": "bận",
+      "en": "He's busy until June.",
+      "vi": "Anh ấy bận tới tháng Sáu."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi rảnh cả ngày mai.",
+      "hint": "all day",
+      "sampleAnswer": "I'm available all day tomorrow.",
+      "alsoCorrect": [
+       "I am available all day tomorrow."
+      ]
+     },
+     {
+      "promptVi": "Khi nào bạn rảnh cho buổi phỏng vấn?",
+      "hint": "When, for an interview",
+      "sampleAnswer": "When are you available for an interview?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Quản lý bây giờ có rảnh không?",
+      "hint": "the manager, now",
+      "sampleAnswer": "Is the manager available now?",
+      "alsoCorrect": [
+       "Is the manager available right now?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "availability",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tình trạng còn, giờ rảnh"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 214,
+  "word": "avoid",
+  "ipa": "əˈvɔɪd",
+  "level": "A2",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-VOYD”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tránh, né",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đi xe đạp lách qua ổ gà trên đường",
+     "prompt": "A cyclist swerving around a pothole in the road"
+    },
+    "examples": [
+     {
+      "collocation": "avoid doing",
+      "collocationVi": "tránh làm, tránh",
+      "en": "Avoid eating late at night.",
+      "vi": "Tránh ăn khuya.",
+      "grammar": {
+       "structure": "Avoid + V-ing",
+       "points": [
+        "sau avoid luôn là V-ing, không dùng to V",
+        "câu khuyên"
+       ]
+      }
+     },
+     {
+      "collocation": "avoid traffic",
+      "collocationVi": "tránh kẹt xe",
+      "en": "We left early to avoid traffic.",
+      "vi": "Chúng tôi đi sớm để tránh kẹt xe.",
+      "grammar": {
+       "structure": "S + V2 + to avoid + danh từ",
+       "points": [
+        "to avoid chỉ mục đích",
+        "traffic không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "avoid someone",
+      "collocationVi": "né ai, tránh mặt",
+      "en": "Are you avoiding me?",
+      "vi": "Bạn đang tránh mặt tôi à?",
+      "grammar": {
+       "structure": "Be + S + avoiding + người?",
+       "points": [
+        "tiếp diễn cho việc đang xảy ra dạo này",
+        "tân ngữ dùng me"
+       ]
+      }
+     },
+     {
+      "collocation": "avoid the question",
+      "collocationVi": "lảng tránh câu hỏi",
+      "en": "The senator avoided the question.",
+      "vi": "Thượng nghị sĩ lảng tránh câu hỏi.",
+      "grammar": {
+       "structure": "S + avoided + the question",
+       "points": [
+        "avoided đọc thêm âm /ɪd/",
+        "hay gặp trong tin chính trị"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Avoid là tránh từ trước. Prevent là ngăn cho việc đừng xảy ra. Nói avoid making, không nói avoid to make."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "stay away from",
+      "nuance": "tránh xa",
+      "en": "Stay away from the edge.",
+      "vi": "Tránh xa mép vực ra."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "face",
+      "nuance": "đối mặt",
+      "en": "You have to face your fears.",
+      "vi": "Bạn phải đối mặt với nỗi sợ."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi cố tránh ăn đường.",
+      "hint": "try, sugar, hiện tại đơn",
+      "sampleAnswer": "I try to avoid sugar.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy tránh nhìn vào mắt tôi.",
+      "hint": "look me in the eye, quá khứ",
+      "sampleAnswer": "She avoided looking me in the eye.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Làm sao chúng ta có thể tránh lỗi này?",
+      "hint": "this mistake, can",
+      "sampleAnswer": "How can we avoid this mistake?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "unavoidable",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "không tránh được"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "avoids",
+   "avoided",
+   "avoiding"
+  ]
+ },
+ {
+  "id": 215,
+  "word": "brave",
+  "ipa": "ˈbreɪv",
+  "level": "B1",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, vần với cave."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "dũng cảm, gan",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bé gái đưa tay cho y tá tiêm, mím môi không khóc",
+     "prompt": "A little girl holding out her arm for a shot, lips pressed, not crying"
+    },
+    "examples": [
+     {
+      "collocation": "be brave",
+      "collocationVi": "dũng cảm lên, dũng cảm",
+      "en": "Be brave. It'll be over in a second.",
+      "vi": "Dũng cảm lên. Một giây là xong thôi.",
+      "grammar": {
+       "structure": "Be + tính từ",
+       "points": [
+        "câu động viên",
+        "hay nói với trẻ nhỏ"
+       ]
+      }
+     },
+     {
+      "collocation": "a brave decision",
+      "collocationVi": "quyết định dũng cảm",
+      "en": "Leaving that job was a brave decision.",
+      "vi": "Bỏ công việc đó là một quyết định dũng cảm.",
+      "grammar": {
+       "structure": "V-ing + was + a + tính từ + danh từ",
+       "points": [
+        "cụm V-ing làm chủ ngữ",
+        "brave đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "brave enough to",
+      "collocationVi": "đủ can đảm để, đủ can đảm",
+      "en": "I'm not brave enough to sing in public.",
+      "vi": "Tôi không đủ can đảm hát trước đám đông.",
+      "grammar": {
+       "structure": "S + be + not + tính từ + enough + to V",
+       "points": [
+        "enough đứng sau tính từ",
+        "in public là trước đám đông"
+       ]
+      }
+     },
+     {
+      "collocation": "put on a brave face",
+      "collocationVi": "tỏ ra mạnh mẽ",
+      "en": "She put on a brave face at the funeral.",
+      "vi": "Cô ấy tỏ ra mạnh mẽ ở tang lễ.",
+      "grammar": {
+       "structure": "S + put on + a brave face",
+       "points": [
+        "thành ngữ: giấu nỗi buồn",
+        "put giữ nguyên ở quá khứ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Brave là dám làm dù sợ. Reckless là liều lĩnh, bất chấp nguy hiểm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "courageous",
+      "nuance": "can đảm, trang trọng",
+      "en": "It was a courageous speech.",
+      "vi": "Đó là một bài phát biểu can đảm."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "cowardly",
+      "nuance": "hèn nhát",
+      "en": "Running away felt cowardly.",
+      "vi": "Bỏ chạy thấy thật hèn nhát."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Các lính cứu hỏa rất dũng cảm.",
+      "hint": "firefighters, quá khứ",
+      "sampleAnswer": "The firefighters were very brave.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn gan hơn tôi.",
+      "hint": "than me",
+      "sampleAnswer": "You're braver than me.",
+      "alsoCorrect": [
+       "You are braver than me."
+      ]
+     },
+     {
+      "promptVi": "Con đã rất dũng cảm ở phòng khám nha sĩ.",
+      "hint": "so, at the dentist, quá khứ",
+      "sampleAnswer": "You were so brave at the dentist.",
+      "alsoCorrect": [
+       "You were so brave at the dentist's."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "bravery",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lòng dũng cảm"
+   },
+   {
+    "word": "bravely",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách dũng cảm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "braver",
+   "bravest"
+  ]
+ },
+ {
+  "id": 216,
+  "word": "branch",
+  "ipa": "ˈbræntʃ",
+  "level": "B1",
+  "topics": [
+   "Thiên nhiên & thời tiết",
+   "Mua sắm & tiền bạc"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Kết thúc bằng âm “ch”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cành, nhánh cây",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con cú đậu trên cành sồi dưới ánh trăng",
+     "prompt": "An owl perched on an oak limb under the moon"
+    },
+    "examples": [
+     {
+      "collocation": "a tree branch",
+      "collocationVi": "cành cây",
+      "en": "A tree branch fell on our roof.",
+      "vi": "Một cành cây rơi xuống mái nhà chúng tôi.",
+      "grammar": {
+       "structure": "S + fell on + danh từ",
+       "points": [
+        "tree đứng trước branch",
+        "fell là quá khứ của fall"
+       ]
+      }
+     },
+     {
+      "collocation": "hang from a branch",
+      "collocationVi": "treo trên cành, treo",
+      "en": "A swing hangs from the lowest branch.",
+      "vi": "Cái xích đu treo trên cành thấp nhất.",
+      "grammar": {
+       "structure": "S + hangs from + danh từ",
+       "points": [
+        "hang from là treo lủng lẳng từ",
+        "lowest là so sánh nhất"
+       ]
+      }
+     },
+     {
+      "collocation": "cut off a branch",
+      "collocationVi": "cưa một cành, cưa bớt",
+      "en": "We cut off a few dead branches.",
+      "vi": "Chúng tôi cưa bớt vài cành khô.",
+      "grammar": {
+       "structure": "S + cut off + tân ngữ",
+       "points": [
+        "cut giữ nguyên ở quá khứ",
+        "dead branches là cành khô, đã chết"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Branch là cành to nối với thân. Twig là nhánh con, mảnh, dễ gãy."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "limb",
+      "nuance": "cành lớn",
+      "en": "The storm broke a big limb.",
+      "vi": "Cơn bão làm gãy một cành lớn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "trunk",
+      "nuance": "thân cây",
+      "en": "Ants climbed up the trunk.",
+      "vi": "Kiến bò lên thân cây."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Có một con chim trên cành cây đó.",
+      "hint": "There's",
+      "sampleAnswer": "There's a bird on that branch.",
+      "alsoCorrect": [
+       "There is a bird on that branch."
+      ]
+     },
+     {
+      "promptVi": "Con mèo nhảy từ cành này sang cành khác.",
+      "hint": "from, to, quá khứ",
+      "sampleAnswer": "The cat jumped from branch to branch.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Các cành phủ đầy tuyết.",
+      "hint": "covered in snow, quá khứ",
+      "sampleAnswer": "The branches were covered in snow.",
+      "alsoCorrect": [
+       "The branches were covered with snow."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "chi nhánh, nhánh",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tòa nhà ngân hàng lớn nối bằng đường kẻ tới nhiều tòa nhà nhỏ",
+     "prompt": "A large bank building connected by lines to several smaller ones on a map"
+    },
+    "examples": [
+     {
+      "collocation": "local branch",
+      "collocationVi": "chi nhánh gần nhà, chi nhánh địa phương",
+      "en": "You can return books to your local branch.",
+      "vi": "Bạn có thể trả sách ở chi nhánh gần nhà.",
+      "grammar": {
+       "structure": "S + can + return + tân ngữ + to + nơi",
+       "points": [
+        "local là ở gần khu mình",
+        "return ở đây là trả lại"
+       ]
+      }
+     },
+     {
+      "collocation": "open a branch",
+      "collocationVi": "mở chi nhánh, mở một chi nhánh",
+      "en": "The bank opened a branch downtown.",
+      "vi": "Ngân hàng mở một chi nhánh ở trung tâm.",
+      "grammar": {
+       "structure": "S + opened + a branch + nơi",
+       "points": [
+        "downtown không cần giới từ",
+        "open thêm ed"
+       ]
+      }
+     },
+     {
+      "collocation": "a branch of",
+      "collocationVi": "một nhánh của, một nhánh",
+      "en": "Algebra is a branch of math.",
+      "vi": "Đại số là một nhánh của toán học.",
+      "grammar": {
+       "structure": "S + is + a branch of + lĩnh vực",
+       "points": [
+        "dùng cho khoa học, chính quyền",
+        "math là cách nói Mỹ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Chính quyền Mỹ có ba nhánh, three branches of government: lập pháp, hành pháp, tư pháp."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "division",
+      "nuance": "bộ phận",
+      "en": "He runs the sales division.",
+      "vi": "Anh ấy điều hành bộ phận bán hàng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "headquarters",
+      "nuance": "trụ sở chính",
+      "en": "The order came from headquarters.",
+      "vi": "Lệnh từ trụ sở chính xuống."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Chi nhánh gần nhất ở đâu?",
+      "hint": "the nearest",
+      "sampleAnswer": "Where is the nearest branch?",
+      "alsoCorrect": [
+       "Where's the nearest branch?"
+      ]
+     },
+     {
+      "promptVi": "Công ty có chi nhánh ở mười bang.",
+      "hint": "in ten states",
+      "sampleAnswer": "The company has branches in ten states.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy là quản lý chi nhánh.",
+      "hint": "manager",
+      "sampleAnswer": "She's the branch manager.",
+      "alsoCorrect": [
+       "She's a branch manager."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "branches"
+  ]
+ },
+ {
+  "id": 217,
+  "word": "approach",
+  "ipa": "əˈproʊtʃ",
+  "level": "B2",
+  "topics": [
+   "Từ khái niệm chung",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-PROHCH”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cách tiếp cận, cách làm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai người giải cùng khối vuông xếp màu theo hai cách khác nhau",
+     "prompt": "Two people solving the same cube puzzle in different ways"
+    },
+    "examples": [
+     {
+      "collocation": "a different approach",
+      "collocationVi": "cách khác, cách tiếp cận khác",
+      "en": "Let's try a different approach.",
+      "vi": "Mình thử cách khác đi.",
+      "grammar": {
+       "structure": "Let's + try + a different approach",
+       "points": [
+        "approach đi với try, take",
+        "different đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "take an approach",
+      "collocationVi": "chọn cách, chọn cách làm",
+      "en": "The school takes a relaxed approach to homework.",
+      "vi": "Trường chọn cách khá thoải mái với bài tập về nhà.",
+      "grammar": {
+       "structure": "S + takes + a + tính từ + approach + to + danh từ",
+       "points": [
+        "approach to + việc",
+        "homework không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "approach to teaching",
+      "collocationVi": "cách dạy",
+      "en": "I like her approach to teaching.",
+      "vi": "Tôi thích cách dạy của cô ấy.",
+      "grammar": {
+       "structure": "S + like + sở hữu + approach to + V-ing",
+       "points": [
+        "to ở đây là giới từ nên theo sau là V-ing",
+        "her đứng trước approach"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Approach là hướng xử lý chung. Method là các bước cụ thể."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "method",
+      "nuance": "phương pháp",
+      "en": "This method takes longer.",
+      "vi": "Phương pháp này lâu hơn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cách tiếp cận của bạn là gì?",
+      "hint": "What",
+      "sampleAnswer": "What's your approach?",
+      "alsoCorrect": [
+       "What is your approach?"
+      ]
+     },
+     {
+      "promptVi": "Chúng ta cần một cách làm mới.",
+      "hint": "need",
+      "sampleAnswer": "We need a new approach.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cách tiếp cận của anh ấy với tiền bạc rất đơn giản.",
+      "hint": "to money",
+      "sampleAnswer": "His approach to money is very simple.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đến gần, tiến lại gần",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con nai con bước chậm về phía người đang quỳ chìa tay",
+     "prompt": "A fawn stepping slowly toward a kneeling person with an open hand"
+    },
+    "examples": [
+     {
+      "collocation": "approach slowly",
+      "collocationVi": "đến gần từ từ, tiến lại gần",
+      "en": "Approach the horse slowly.",
+      "vi": "Hãy tiến lại gần con ngựa từ từ.",
+      "grammar": {
+       "structure": "Approach + tân ngữ + trạng từ",
+       "points": [
+        "approach không cần to",
+        "câu hướng dẫn"
+       ]
+      }
+     },
+     {
+      "collocation": "be approaching",
+      "collocationVi": "đang đến gần, đang tới gần",
+      "en": "The holidays are approaching.",
+      "vi": "Kỳ nghỉ lễ đang đến gần.",
+      "grammar": {
+       "structure": "S + be + approaching",
+       "points": [
+        "dùng cả cho thời gian",
+        "the holidays ở Mỹ là dịp cuối năm"
+       ]
+      }
+     },
+     {
+      "collocation": "approach someone about",
+      "collocationVi": "tìm gặp ai để nói về, tìm gặp",
+      "en": "She approached her boss about a raise.",
+      "vi": "Cô ấy tìm gặp sếp để nói chuyện tăng lương.",
+      "grammar": {
+       "structure": "S + approached + người + about + danh từ",
+       "points": [
+        "about + chuyện muốn nói",
+        "approached đọc cuối là /t/"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Nói approach the door, không nói approach to the door khi là động từ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "come near",
+      "nuance": "lại gần",
+      "en": "Don't come near the fire.",
+      "vi": "Đừng lại gần đống lửa."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "move away from",
+      "nuance": "rời xa",
+      "en": "Move away from the window.",
+      "vi": "Tránh xa cửa sổ ra."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cơn bão đang đến gần.",
+      "hint": "the storm",
+      "sampleAnswer": "The storm is approaching.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Một người lạ tiến lại gần chúng tôi.",
+      "hint": "a stranger, quá khứ",
+      "sampleAnswer": "A stranger approached us.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đừng đến gần con gấu.",
+      "hint": "the bear",
+      "sampleAnswer": "Don't approach the bear.",
+      "alsoCorrect": [
+       "Do not approach the bear."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "approachable",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "dễ gần"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "approaches",
+   "approached",
+   "approaching"
+  ]
+ },
+ {
+  "id": 218,
+  "word": "approve",
+  "ipa": "əˈpruːv",
+  "level": "B2",
+  "topics": [
+   "Giao tiếp & ý kiến",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-PROOV”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "duyệt, phê duyệt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn tay đóng dấu xanh lên tờ đơn",
+     "prompt": "A hand pressing a green stamp onto a form"
+    },
+    "examples": [
+     {
+      "collocation": "approve a loan",
+      "collocationVi": "duyệt khoản vay",
+      "en": "The bank approved our loan.",
+      "vi": "Ngân hàng đã duyệt khoản vay của chúng tôi.",
+      "grammar": {
+       "structure": "S + approved + tân ngữ",
+       "points": [
+        "nghĩa này đi thẳng với tân ngữ, không có of",
+        "approve bỏ e thêm ed"
+       ]
+      }
+     },
+     {
+      "collocation": "be approved for",
+      "collocationVi": "được duyệt, được duyệt cho",
+      "en": "I got approved for the apartment.",
+      "vi": "Tôi được duyệt thuê căn hộ đó.",
+      "grammar": {
+       "structure": "S + got/was + approved for + danh từ",
+       "points": [
+        "for + thứ được cấp",
+        "got thay cho was, thân mật hơn"
+       ]
+      }
+     },
+     {
+      "collocation": "approve a budget",
+      "collocationVi": "phê duyệt ngân sách, thông qua ngân sách",
+      "en": "The council approved the budget last night.",
+      "vi": "Hội đồng phê duyệt ngân sách tối qua.",
+      "grammar": {
+       "structure": "S + approved + the budget + thời gian",
+       "points": [
+        "quá khứ đơn vì có last night",
+        "council là hội đồng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Approve + tân ngữ là duyệt chính thức. Approve of + tân ngữ là thấy ưng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "sign off on",
+      "nuance": "ký duyệt",
+      "en": "My boss signed off on it.",
+      "vi": "Sếp tôi ký duyệt rồi."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "reject",
+      "nuance": "bác bỏ",
+      "en": "They rejected my application.",
+      "vi": "Họ bác đơn của tôi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Ai duyệt cái này?",
+      "hint": "quá khứ",
+      "sampleAnswer": "Who approved this?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Kế hoạch cần được giám đốc phê duyệt.",
+      "hint": "the plan, must, bị động, the director",
+      "sampleAnswer": "The plan must be approved by the director.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đơn xin visa của bạn đã được duyệt.",
+      "hint": "visa, hiện tại hoàn thành, bị động",
+      "sampleAnswer": "Your visa has been approved.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tán thành, ưng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bà ngoại nếm súp rồi gật đầu hài lòng với cháu",
+     "prompt": "A grandmother tasting soup and nodding happily at her grandson"
+    },
+    "examples": [
+     {
+      "collocation": "approve of",
+      "collocationVi": "tán thành, ưng",
+      "en": "My parents don't approve of my boyfriend.",
+      "vi": "Bố mẹ tôi không ưng bạn trai tôi.",
+      "grammar": {
+       "structure": "S + don't + approve of + danh từ",
+       "points": [
+        "nghĩa này luôn cần of",
+        "hay dùng câu phủ định"
+       ]
+      }
+     },
+     {
+      "collocation": "not approve of someone doing",
+      "collocationVi": "không tán thành việc ai làm, không tán thành",
+      "en": "He doesn't approve of kids using phones at dinner.",
+      "vi": "Ông ấy không tán thành việc trẻ con dùng điện thoại trong bữa tối.",
+      "grammar": {
+       "structure": "S + doesn't approve of + người + V-ing",
+       "points": [
+        "sau of là người + V-ing",
+        "at dinner không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "wholeheartedly approve",
+      "collocationVi": "hoàn toàn tán thành",
+      "en": "I wholeheartedly approve of this plan.",
+      "vi": "Tôi hoàn toàn tán thành kế hoạch này.",
+      "grammar": {
+       "structure": "S + trạng từ + approve of + danh từ",
+       "points": [
+        "trạng từ đứng trước approve",
+        "wholeheartedly là hết lòng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "An approving nod là cái gật đầu tán thành."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "support",
+      "nuance": "ủng hộ",
+      "en": "I support your decision.",
+      "vi": "Tôi ủng hộ quyết định của bạn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "disapprove",
+      "nuance": "không tán thành",
+      "en": "She disapproves of gambling.",
+      "vi": "Cô ấy không tán thành cờ bạc."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bà tôi không ưng hình xăm.",
+      "hint": "my grandmother, tattoos",
+      "sampleAnswer": "My grandmother doesn't approve of tattoos.",
+      "alsoCorrect": [
+       "My grandma doesn't approve of tattoos."
+      ]
+     },
+     {
+      "promptVi": "Bạn có tán thành lựa chọn của cô ấy không?",
+      "hint": "her choice",
+      "sampleAnswer": "Do you approve of her choice?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bố anh ấy cuối cùng cũng tán thành.",
+      "hint": "finally, quá khứ",
+      "sampleAnswer": "His father finally approved.",
+      "alsoCorrect": [
+       "His dad finally approved."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "approval",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự phê duyệt, sự tán thành"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "approves",
+   "approved",
+   "approving"
+  ]
+ },
+ {
+  "id": 219,
+  "word": "stake",
+  "ipa": "ˈsteɪk",
+  "level": "C1",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, đọc giống hệt steak."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "mức được mất, tiền cược",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn bài với chồng phỉnh cao, người chơi toát mồ hôi",
+     "prompt": "A poker table with tall chip piles and a sweating player"
+    },
+    "examples": [
+     {
+      "collocation": "at stake",
+      "collocationVi": "bị đe dọa, có nguy cơ mất",
+      "en": "Thousands of jobs are at stake.",
+      "vi": "Hàng nghìn việc làm có nguy cơ mất.",
+      "grammar": {
+       "structure": "S + be + at stake",
+       "points": [
+        "at stake không có the",
+        "chủ ngữ là thứ có thể mất"
+       ]
+      }
+     },
+     {
+      "collocation": "the stakes are high",
+      "collocationVi": "được mất rất lớn, được mất",
+      "en": "The stakes are high in this election.",
+      "vi": "Cuộc bầu cử này được mất rất lớn.",
+      "grammar": {
+       "structure": "The stakes + are + high",
+       "points": [
+        "stakes luôn số nhiều ở nghĩa này",
+        "high đi với stakes"
+       ]
+      }
+     },
+     {
+      "collocation": "raise the stakes",
+      "collocationVi": "làm cuộc chơi gay cấn hơn, tăng mức cược",
+      "en": "A late goal raised the stakes.",
+      "vi": "Bàn thắng muộn làm cuộc chơi gay cấn hơn.",
+      "grammar": {
+       "structure": "S + raised + the stakes",
+       "points": [
+        "nghĩa gốc là tăng tiền cược",
+        "raise cần tân ngữ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Stake (cọc, phần cược) và steak (bít tết) đọc giống nhau."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "risk",
+      "nuance": "rủi ro",
+      "en": "It's worth the risk.",
+      "vi": "Rủi ro đó cũng đáng."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Danh tiếng của anh ấy đang bị đe dọa.",
+      "hint": "reputation, at",
+      "sampleAnswer": "His reputation is at stake.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi chơi với mức cược thấp.",
+      "hint": "play for, low, quá khứ",
+      "sampleAnswer": "We played for low stakes.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Có quá nhiều thứ có thể mất.",
+      "hint": "There's, too much, at",
+      "sampleAnswer": "There's too much at stake.",
+      "alsoCorrect": [
+       "There is too much at stake."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cổ phần, phần vốn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chiếc bánh tròn hình công ty, một người lấy một miếng",
+     "prompt": "A round pie shaped like an office building with one slice being taken"
+    },
+    "examples": [
+     {
+      "collocation": "have a stake in",
+      "collocationVi": "có cổ phần trong, có cổ phần",
+      "en": "She has a stake in the restaurant.",
+      "vi": "Cô ấy có cổ phần trong nhà hàng.",
+      "grammar": {
+       "structure": "S + has + a stake in + danh từ",
+       "points": [
+        "stake đi với in",
+        "nghĩa rộng: có lợi ích liên quan"
+       ]
+      }
+     },
+     {
+      "collocation": "a ten percent stake",
+      "collocationVi": "mười phần trăm cổ phần",
+      "en": "They sold a ten percent stake to investors.",
+      "vi": "Họ bán mười phần trăm cổ phần cho nhà đầu tư.",
+      "grammar": {
+       "structure": "S + sold + a + con số + percent stake + to + người",
+       "points": [
+        "percent không thêm s",
+        "sold là quá khứ của sell"
+       ]
+      }
+     },
+     {
+      "collocation": "a controlling stake",
+      "collocationVi": "cổ phần chi phối, quyền chi phối",
+      "en": "The family kept a controlling stake.",
+      "vi": "Gia đình giữ lại cổ phần chi phối.",
+      "grammar": {
+       "structure": "S + kept + a controlling stake",
+       "points": [
+        "controlling là đủ để quyết định",
+        "kept là quá khứ của keep"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Stakeholder là bên liên quan, không nhất thiết có cổ phần."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "share",
+      "nuance": "cổ phiếu, phần",
+      "en": "He owns a few shares.",
+      "vi": "Anh ấy có vài cổ phiếu."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Ông ấy mua cổ phần trong đội bóng.",
+      "hint": "the team, quá khứ",
+      "sampleAnswer": "He bought a stake in the team.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tất cả chúng ta đều có phần trong tương lai này.",
+      "hint": "all, this future",
+      "sampleAnswer": "We all have a stake in this future.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cổ phần của họ trị giá một triệu đô.",
+      "hint": "be worth",
+      "sampleAnswer": "Their stake is worth a million dollars.",
+      "alsoCorrect": [
+       "Their stake is worth one million dollars."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "stakes"
+  ]
+ },
+ {
+  "id": 220,
+  "word": "passive",
+  "ipa": "ˈpæsɪv",
+  "level": "C1",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “PASS-iv”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thụ động, bị động",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người ngồi im trên ghế mặc cho sóng cuốn thuyền đi",
+     "prompt": "A person sitting still in a rowboat with no oars while the current carries it"
+    },
+    "examples": [
+     {
+      "collocation": "too passive",
+      "collocationVi": "quá thụ động",
+      "en": "You're too passive in meetings. Speak up!",
+      "vi": "Bạn quá thụ động trong các buổi họp. Lên tiếng đi!",
+      "grammar": {
+       "structure": "S + be + too + tính từ",
+       "points": [
+        "too hàm ý không tốt",
+        "speak up là lên tiếng"
+       ]
+      }
+     },
+     {
+      "collocation": "a passive role",
+      "collocationVi": "vai trò thụ động",
+      "en": "He plays a passive role in the relationship.",
+      "vi": "Anh ấy giữ vai trò thụ động trong mối quan hệ.",
+      "grammar": {
+       "structure": "S + plays + a + tính từ + role + in + danh từ",
+       "points": [
+        "role đi với play",
+        "plays thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "passive income",
+      "collocationVi": "thu nhập thụ động",
+      "en": "The rental gives us passive income.",
+      "vi": "Căn nhà cho thuê mang lại cho chúng tôi thu nhập thụ động.",
+      "grammar": {
+       "structure": "S + gives + người + tân ngữ",
+       "points": [
+        "income ở đây không cần a",
+        "là tiền có mà không phải làm hằng ngày"
+       ]
+      }
+     },
+     {
+      "collocation": "the passive voice",
+      "collocationVi": "thể bị động",
+      "en": "\"The cake was eaten\" is in the passive voice.",
+      "vi": "\"The cake was eaten\" ở thể bị động.",
+      "grammar": {
+       "structure": "S + is in + the passive voice",
+       "points": [
+        "thuật ngữ ngữ pháp, có the",
+        "trái lại là the active voice"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Passive-aggressive là giận mà không nói thẳng, tỏ ra bằng cách mỉa mai, im lặng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "submissive",
+      "nuance": "dễ phục tùng",
+      "en": "The smaller dog was submissive.",
+      "vi": "Con chó nhỏ hơn tỏ ra phục tùng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "proactive",
+      "nuance": "chủ động",
+      "en": "Be proactive and ask questions.",
+      "vi": "Hãy chủ động và đặt câu hỏi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Xem ti vi là một hoạt động thụ động.",
+      "hint": "watching TV, activity",
+      "sampleAnswer": "Watching TV is a passive activity.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đừng thụ động như vậy.",
+      "hint": "so",
+      "sampleAnswer": "Don't be so passive.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hút thuốc thụ động cũng có hại.",
+      "hint": "smoking, harmful, too",
+      "sampleAnswer": "Passive smoking is harmful too.",
+      "alsoCorrect": [
+       "Passive smoking is harmful, too."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "passively",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách thụ động"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

@@ -1,0 +1,1930 @@
+[
+ {
+  "id": 171,
+  "word": "come",
+  "ipa": "ˈkʌm",
+  "level": "A1",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Quá khứ là came /keɪm/, phân từ hai lại là come."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đến, tới",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người bạn đứng ở cửa với ổ bánh mì, chủ nhà dang tay đón",
+     "prompt": "A friend arriving at a front door with a loaf of bread while the host opens both arms"
+    },
+    "examples": [
+     {
+      "collocation": "come home",
+      "collocationVi": "về nhà",
+      "en": "What time did you come home?",
+      "vi": "Bạn về nhà lúc mấy giờ?",
+      "grammar": {
+       "structure": "What time + did + S + come home?",
+       "points": [
+        "home không cần giới từ to",
+        "sau did dùng come, không dùng came"
+       ]
+      }
+     },
+     {
+      "collocation": "come over",
+      "collocationVi": "ghé qua nhà, ghé qua",
+      "en": "Do you want to come over for dinner?",
+      "vi": "Bạn có muốn ghé qua nhà tôi ăn tối không?",
+      "grammar": {
+       "structure": "Do you want + to V + for + bữa ăn?",
+       "points": [
+        "come over là tới nhà người nói",
+        "for dinner không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "come with",
+      "collocationVi": "đi cùng, đi với",
+      "en": "We're going to the lake. Come with us!",
+      "vi": "Chúng tôi sắp ra hồ. Đi cùng chúng tôi đi!",
+      "grammar": {
+       "structure": "Come with + người",
+       "points": [
+        "câu rủ thân thiện",
+        "sau with dùng us, me, them"
+       ]
+      }
+     },
+     {
+      "collocation": "come from",
+      "collocationVi": "đến từ, là người",
+      "en": "My roommate comes from Peru.",
+      "vi": "Bạn cùng phòng của tôi đến từ Peru.",
+      "grammar": {
+       "structure": "S + comes from + nơi",
+       "points": [
+        "hiện tại đơn cho quê quán",
+        "comes thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Come là tới chỗ người nói hoặc người nghe. Go là đi chỗ khác. Mẹ gọi ăn cơm, trả lời I'm coming, không nói I'm going."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "arrive",
+      "nuance": "tới nơi",
+      "en": "The guests arrived together.",
+      "vi": "Khách tới cùng lúc."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "go",
+      "nuance": "đi",
+      "en": "They go to church on Sundays.",
+      "vi": "Họ đi nhà thờ vào Chủ nhật."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Lại đây một chút.",
+      "hint": "here, for a second",
+      "sampleAnswer": "Come here for a second.",
+      "alsoCorrect": [
+       "Come here for a minute."
+      ]
+     },
+     {
+      "promptVi": "Xe buýt đang tới.",
+      "hint": "tiếp diễn",
+      "sampleAnswer": "The bus is coming.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy đến buổi tiệc của tôi.",
+      "hint": "my party, quá khứ",
+      "sampleAnswer": "She came to my party.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "nghĩ ra, nảy ra",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nhóm bạn quanh bảng trắng, một người reo lên với bóng đèn trên đầu",
+     "prompt": "A group around a whiteboard with one excited person under a glowing light bulb"
+    },
+    "examples": [
+     {
+      "collocation": "come up with an idea",
+      "collocationVi": "nảy ra ý tưởng, nghĩ ra ý tưởng",
+      "en": "Who came up with this idea?",
+      "vi": "Ai đã nghĩ ra ý tưởng này?",
+      "grammar": {
+       "structure": "Who + came up with + tân ngữ?",
+       "points": [
+        "come up with luôn đủ ba chữ",
+        "who làm chủ ngữ nên không cần did"
+       ]
+      }
+     },
+     {
+      "collocation": "come up with a name",
+      "collocationVi": "nghĩ ra cái tên, nghĩ ra tên",
+      "en": "We can't come up with a name for the puppy.",
+      "vi": "Chúng tôi không nghĩ ra tên cho chú chó con.",
+      "grammar": {
+       "structure": "S + can't + come up with + danh từ + for + danh từ",
+       "points": [
+        "for + thứ cần đặt tên",
+        "can't + động từ nguyên thể"
+       ]
+      }
+     },
+     {
+      "collocation": "come to mind",
+      "collocationVi": "nảy ra trong đầu, nghĩ tới",
+      "en": "What comes to mind when you hear this song?",
+      "vi": "Khi nghe bài này bạn nghĩ tới gì?",
+      "grammar": {
+       "structure": "What + comes to mind + when + S + V?",
+       "points": [
+        "chủ ngữ là ý nghĩ, không phải người",
+        "mind không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Come up with + ý tưởng: người là chủ ngữ. Come to mind: ý tưởng là chủ ngữ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "think of",
+      "nuance": "nghĩ ra",
+      "en": "Can you think of a better word?",
+      "vi": "Bạn nghĩ ra từ nào hay hơn không?"
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy nghĩ ra một kế hoạch hay.",
+      "hint": "a great plan, quá khứ",
+      "sampleAnswer": "She came up with a great plan.",
+      "alsoCorrect": [
+       "She came up with a good plan."
+      ]
+     },
+     {
+      "promptVi": "Chúng ta cần nghĩ ra điều gì đó mới.",
+      "hint": "need to, something",
+      "sampleAnswer": "We need to come up with something new.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Không có gì nảy ra trong đầu tôi cả.",
+      "hint": "nothing",
+      "sampleAnswer": "Nothing comes to mind.",
+      "alsoCorrect": [
+       "Nothing came to mind."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "động từ",
+    "meaningVi": "ra mắt, phát hành; lộ ra",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hàng người chờ trước hiệu sách sáng sớm ngày phát hành",
+     "prompt": "A line of excited readers outside a bookstore at dawn beside a stack of new books"
+    },
+    "examples": [
+     {
+      "collocation": "come out",
+      "collocationVi": "ra mắt, phát hành",
+      "en": "Her new book comes out in May.",
+      "vi": "Sách mới của cô ấy ra mắt vào tháng Năm.",
+      "grammar": {
+       "structure": "S + comes out + in + tháng",
+       "points": [
+        "hiện tại đơn cho lịch đã định",
+        "comes thêm s vì book số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "come out on",
+      "collocationVi": "ra mắt vào ngày, ra rạp",
+      "en": "The movie came out on Friday.",
+      "vi": "Phim ra rạp hôm thứ Sáu.",
+      "grammar": {
+       "structure": "S + came out + on + ngày",
+       "points": [
+        "on + ngày, in + tháng",
+        "came là quá khứ của come"
+       ]
+      }
+     },
+     {
+      "collocation": "the truth came out",
+      "collocationVi": "sự thật lộ ra, sự thật đã lộ ra",
+      "en": "After two years, the truth came out.",
+      "vi": "Sau hai năm, sự thật đã lộ ra.",
+      "grammar": {
+       "structure": "The truth + came out",
+       "points": [
+        "come out ở đây là không giấu được nữa",
+        "không cần tân ngữ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "How did it come out? có thể hỏi về ảnh, bánh, tranh: kết quả ra sao?"
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "release",
+      "nuance": "phát hành",
+      "en": "The band released two songs.",
+      "vi": "Ban nhạc phát hành hai bài hát."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Khi nào mùa mới ra mắt?",
+      "hint": "the new season",
+      "sampleAnswer": "When does the new season come out?",
+      "alsoCorrect": [
+       "When is the new season coming out?"
+      ]
+     },
+     {
+      "promptVi": "Điện thoại đó ra mắt năm ngoái.",
+      "hint": "that phone, last year",
+      "sampleAnswer": "That phone came out last year.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cuối cùng câu chuyện cũng lộ ra.",
+      "hint": "the story, finally, quá khứ",
+      "sampleAnswer": "The story finally came out.",
+      "alsoCorrect": [
+       "Finally, the story came out."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "comes",
+   "came",
+   "coming"
+  ]
+ },
+ {
+  "id": 172,
+  "word": "over",
+  "ipa": "ˈoʊvɝ",
+  "level": "A1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “OH-ver”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "sang, qua (chỗ khác)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cô bé nhảy qua vũng nước sang phía bên kia vỉa hè",
+     "prompt": "A girl leaping across a puddle to reach her friends on the far side"
+    },
+    "examples": [
+     {
+      "collocation": "over here",
+      "collocationVi": "ở đây, lại đây",
+      "en": "Come and sit over here.",
+      "vi": "Lại đây ngồi này.",
+      "grammar": {
+       "structure": "V + and + V + over here",
+       "points": [
+        "over here là phía bên tôi",
+        "over there là phía đằng kia"
+       ]
+      }
+     },
+     {
+      "collocation": "over there",
+      "collocationVi": "đằng kia, ở đằng kia",
+      "en": "My car is over there.",
+      "vi": "Xe tôi ở đằng kia.",
+      "grammar": {
+       "structure": "S + be + over there",
+       "points": [
+        "thường kèm chỉ tay",
+        "không cần giới từ at"
+       ]
+      }
+     },
+     {
+      "collocation": "move over",
+      "collocationVi": "xích qua, nhích qua",
+      "en": "Move over, please. I can't see.",
+      "vi": "Xích qua giùm. Tôi không thấy gì.",
+      "grammar": {
+       "structure": "Move over, please",
+       "points": [
+        "nói với người ngồi cạnh",
+        "over chỉ hướng sang bên"
+       ]
+      }
+     },
+     {
+      "collocation": "invite someone over",
+      "collocationVi": "mời ai tới nhà, tới nhà",
+      "en": "We invited the neighbors over for tea.",
+      "vi": "Chúng tôi mời hàng xóm tới nhà uống trà.",
+      "grammar": {
+       "structure": "S + invited + người + over + for + danh từ",
+       "points": [
+        "người đứng giữa invite và over",
+        "over ngụ ý tới nhà mình"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Fall over là ngã nhào. Turn over là lật lại. Over thêm ý từ bên này qua bên kia."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "across",
+      "nuance": "sang bên kia",
+      "en": "He swam across.",
+      "vi": "Anh ấy bơi sang bên kia."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Nhìn đằng kia kìa!",
+      "hint": "look",
+      "sampleAnswer": "Look over there!",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Lật trang giấy lại.",
+      "hint": "turn, the page",
+      "sampleAnswer": "Turn the page over.",
+      "alsoCorrect": [
+       "Turn over the page."
+      ]
+     },
+     {
+      "promptVi": "Tối nay bạn qua nhà tôi được không?",
+      "hint": "Can, come, tonight",
+      "sampleAnswer": "Can you come over tonight?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "giới từ",
+    "meaningVi": "trong suốt, qua (khoảng thời gian)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Lịch nhiều tờ bay qua cạnh cây non lớn dần",
+     "prompt": "Calendar pages floating past a seedling that becomes taller in stages"
+    },
+    "examples": [
+     {
+      "collocation": "over the weekend",
+      "collocationVi": "trong dịp cuối tuần, cuối tuần",
+      "en": "What did you do over the weekend?",
+      "vi": "Cuối tuần bạn làm gì?",
+      "grammar": {
+       "structure": "What did + S + do + over the weekend?",
+       "points": [
+        "over + khoảng thời gian",
+        "câu hỏi quen thuộc sáng thứ Hai"
+       ]
+      }
+     },
+     {
+      "collocation": "over the years",
+      "collocationVi": "qua nhiều năm, qua bao năm",
+      "en": "The town has changed over the years.",
+      "vi": "Thị trấn đã thay đổi qua bao năm.",
+      "grammar": {
+       "structure": "S + has + V3 + over the years",
+       "points": [
+        "hay đi với hiện tại hoàn thành",
+        "the years có the"
+       ]
+      }
+     },
+     {
+      "collocation": "over the next few days",
+      "collocationVi": "trong vài ngày tới",
+      "en": "It will get colder over the next few days.",
+      "vi": "Trời sẽ lạnh hơn trong vài ngày tới.",
+      "grammar": {
+       "structure": "S + will + V + over the next + khoảng thời gian",
+       "points": [
+        "get colder là lạnh dần lên",
+        "few days là vài ngày"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Over the weekend là trong suốt cuối tuần. On the weekend cũng đúng ở Mỹ khi nói thói quen."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "during",
+      "nuance": "trong lúc",
+      "en": "It snowed during the night.",
+      "vi": "Trong đêm trời có tuyết."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chúng tôi trở thành bạn trong mùa hè.",
+      "hint": "become friends, the summer",
+      "sampleAnswer": "We became friends over the summer.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Giá đã tăng trong năm qua.",
+      "hint": "prices, rise, hiện tại hoàn thành, the past year",
+      "sampleAnswer": "Prices have risen over the past year.",
+      "alsoCorrect": [
+       "Prices have gone up over the past year."
+      ]
+     },
+     {
+      "promptVi": "Hãy suy nghĩ về nó trong cuối tuần.",
+      "hint": "think about, the weekend",
+      "sampleAnswer": "Think about it over the weekend.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hết, xong",
+    "register": "trung tính",
+    "image": {
+     "alt": "Rạp chiếu phim sáng đèn, khán giả đứng dậy ra về",
+     "prompt": "A movie theater with lights on as people stand up and leave"
+    },
+    "examples": [
+     {
+      "collocation": "be over",
+      "collocationVi": "kết thúc, đã hết",
+      "en": "The game is over. We won!",
+      "vi": "Trận đấu kết thúc rồi. Đội mình thắng!",
+      "grammar": {
+       "structure": "S + be + over",
+       "points": [
+        "over đứng sau be",
+        "không đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "it's over between us",
+      "collocationVi": "chuyện giữa hai ta đã hết, đã hết",
+      "en": "She told him it was over.",
+      "vi": "Cô ấy nói với anh ta là chuyện hai người đã hết.",
+      "grammar": {
+       "structure": "S + told + người + (that) + it was over",
+       "points": [
+        "dùng khi chia tay",
+        "told kéo theo was"
+       ]
+      }
+     },
+     {
+      "collocation": "get it over with",
+      "collocationVi": "làm cho xong",
+      "en": "Let's call the dentist and get it over with.",
+      "vi": "Gọi nha sĩ đi, làm cho xong.",
+      "grammar": {
+       "structure": "Let's + V + and + get it over with",
+       "points": [
+        "dùng cho việc mình ngại",
+        "it luôn đứng giữa get và over"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Game over trên màn hình trò chơi chính là nghĩa này."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "finished",
+      "nuance": "xong",
+      "en": "The concert is finished.",
+      "vi": "Buổi hòa nhạc xong rồi."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "just beginning",
+      "nuance": "mới bắt đầu",
+      "en": "The storm is just beginning.",
+      "vi": "Cơn bão chỉ mới bắt đầu."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Mùa hè gần hết rồi.",
+      "hint": "almost",
+      "sampleAnswer": "Summer is almost over.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Buổi họp kết thúc lúc mấy giờ?",
+      "hint": "What time, be, quá khứ",
+      "sampleAnswer": "What time was the meeting over?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Điều tồi tệ nhất đã qua.",
+      "hint": "the worst",
+      "sampleAnswer": "The worst is over.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 173,
+  "word": "appearance",
+  "ipa": "əˈpɪrəns",
+  "level": "A2",
+  "topics": [
+   "Ngoại hình"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-PEER-uns”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vẻ ngoài, ngoại hình",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người soi gương chỉnh cà vạt trước buổi phỏng vấn",
+     "prompt": "A person in front of a mirror adjusting a tie before an interview"
+    },
+    "examples": [
+     {
+      "collocation": "judge by appearance",
+      "collocationVi": "đánh giá qua vẻ ngoài, qua vẻ ngoài",
+      "en": "Don't judge people by their appearance.",
+      "vi": "Đừng đánh giá người khác qua vẻ ngoài.",
+      "grammar": {
+       "structure": "Don't judge + người + by + danh từ",
+       "points": [
+        "by nêu căn cứ để đánh giá",
+        "their thay cho people"
+       ]
+      }
+     },
+     {
+      "collocation": "personal appearance",
+      "collocationVi": "ngoại hình, cách ăn mặc",
+      "en": "He takes pride in his personal appearance.",
+      "vi": "Anh ấy rất chăm chút ngoại hình.",
+      "grammar": {
+       "structure": "S + takes pride in + danh từ",
+       "points": [
+        "take pride in là tự hào, chăm chút",
+        "personal đứng trước appearance"
+       ]
+      }
+     },
+     {
+      "collocation": "change your appearance",
+      "collocationVi": "thay đổi ngoại hình, thay đổi hẳn ngoại hình",
+      "en": "A haircut can change your appearance completely.",
+      "vi": "Một kiểu tóc có thể thay đổi hẳn ngoại hình của bạn.",
+      "grammar": {
+       "structure": "S + can + change + tân ngữ + completely",
+       "points": [
+        "completely đứng cuối câu",
+        "haircut là lần cắt tóc"
+       ]
+      }
+     },
+     {
+      "collocation": "appearances can be deceiving",
+      "collocationVi": "vẻ ngoài dễ đánh lừa",
+      "en": "He looks mean, but appearances can be deceiving.",
+      "vi": "Trông anh ấy dữ, nhưng vẻ ngoài dễ đánh lừa.",
+      "grammar": {
+       "structure": "Appearances + can be deceiving",
+       "points": [
+        "câu tục ngữ, luôn số nhiều",
+        "deceiving là đánh lừa"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Appearance là vẻ ngoài. Khi tả ai trông ra sao, nói She looks tired, không nói her appearance is tired."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "look",
+      "nuance": "vẻ ngoài",
+      "en": "I like the look of this place.",
+      "vi": "Tôi thích vẻ ngoài của chỗ này."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy lo lắng về ngoại hình của mình.",
+      "hint": "worry about",
+      "sampleAnswer": "She worries about her appearance.",
+      "alsoCorrect": [
+       "She is worried about her appearance."
+      ]
+     },
+     {
+      "promptVi": "Ngoại hình không phải là tất cả.",
+      "hint": "everything",
+      "sampleAnswer": "Appearance isn't everything.",
+      "alsoCorrect": [
+       "Appearance is not everything."
+      ]
+     },
+     {
+      "promptVi": "Vẻ ngoài của ngôi nhà rất quan trọng khi bán.",
+      "hint": "the house's, important, when you sell",
+      "sampleAnswer": "The house's appearance is important when you sell.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự xuất hiện, lần ghé mặt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Diễn viên bước ra từ sau tấm màn, đèn chiếu vào",
+     "prompt": "An actor stepping out from behind a curtain into a spotlight"
+    },
+    "examples": [
+     {
+      "collocation": "make an appearance",
+      "collocationVi": "xuất hiện, có mặt",
+      "en": "The mayor made an appearance at the picnic.",
+      "vi": "Thị trưởng có mặt ở buổi dã ngoại.",
+      "grammar": {
+       "structure": "S + made an appearance + at + sự kiện",
+       "points": [
+        "appearance đi với make",
+        "an vì bắt đầu bằng nguyên âm"
+       ]
+      }
+     },
+     {
+      "collocation": "a guest appearance",
+      "collocationVi": "lần xuất hiện với tư cách khách mời, khách mời",
+      "en": "She made a guest appearance on the show.",
+      "vi": "Cô ấy làm khách mời trong chương trình.",
+      "grammar": {
+       "structure": "S + made + a guest appearance + on + danh từ",
+       "points": [
+        "on the show, không dùng in",
+        "guest là khách mời"
+       ]
+      }
+     },
+     {
+      "collocation": "first appearance",
+      "collocationVi": "lần xuất hiện đầu tiên",
+      "en": "It was his first appearance in public.",
+      "vi": "Đó là lần xuất hiện đầu tiên của ông trước công chúng.",
+      "grammar": {
+       "structure": "It was + sở hữu + first appearance + trạng ngữ",
+       "points": [
+        "in public là trước công chúng",
+        "first đứng trước danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Put in an appearance là ghé qua cho có mặt rồi về."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "disappearance",
+      "nuance": "sự biến mất",
+      "en": "His disappearance worried the family.",
+      "vi": "Việc anh ấy biến mất làm cả nhà lo."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Ban nhạc bất ngờ xuất hiện.",
+      "hint": "the band, a surprise, quá khứ",
+      "sampleAnswer": "The band made a surprise appearance.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đây là lần xuất hiện cuối của cô ấy trên truyền hình.",
+      "hint": "last, on TV",
+      "sampleAnswer": "This is her last appearance on TV.",
+      "alsoCorrect": [
+       "This is her last TV appearance."
+      ]
+     },
+     {
+      "promptVi": "Sự xuất hiện của anh ấy làm chúng tôi ngạc nhiên.",
+      "hint": "sudden, surprise, quá khứ",
+      "sampleAnswer": "His sudden appearance surprised us.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "appear",
+    "partOfSpeech": "động từ",
+    "meaningVi": "xuất hiện"
+   },
+   {
+    "word": "disappearance",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự biến mất"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "appearances"
+  ]
+ },
+ {
+  "id": 174,
+  "word": "disappear",
+  "ipa": "dɪsəˈpɪr",
+  "level": "A2",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “dis-uh-PEER”. Một chữ s, hai chữ p."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "biến mất",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ảo thuật gia vẫy khăn, con thỏ trên bàn mờ dần",
+     "prompt": "A magician waving a cloth while a rabbit on the table fades into thin air"
+    },
+    "examples": [
+     {
+      "collocation": "disappear into",
+      "collocationVi": "biến mất vào, khuất vào",
+      "en": "The cat disappeared into the bushes.",
+      "vi": "Con mèo biến mất vào bụi cây.",
+      "grammar": {
+       "structure": "S + disappeared + into + danh từ",
+       "points": [
+        "disappear không cần tân ngữ",
+        "into chỉ hướng vào trong"
+       ]
+      }
+     },
+     {
+      "collocation": "disappear without a trace",
+      "collocationVi": "biến mất không dấu vết",
+      "en": "The boat disappeared without a trace.",
+      "vi": "Con thuyền biến mất không dấu vết.",
+      "grammar": {
+       "structure": "S + disappeared + without a trace",
+       "points": [
+        "trace là dấu vết",
+        "hay gặp trong truyện, tin tức"
+       ]
+      }
+     },
+     {
+      "collocation": "make something disappear",
+      "collocationVi": "làm cho biến mất, biến mất",
+      "en": "This cream makes wrinkles disappear.",
+      "vi": "Loại kem này làm nếp nhăn biến mất.",
+      "grammar": {
+       "structure": "S + makes + tân ngữ + disappear",
+       "points": [
+        "make + tân ngữ + động từ nguyên thể",
+        "makes thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "keep disappearing",
+      "collocationVi": "cứ biến mất",
+      "en": "My pens keep disappearing.",
+      "vi": "Bút của tôi cứ biến mất.",
+      "grammar": {
+       "structure": "S + keep + V-ing",
+       "points": [
+        "keep + V-ing tả việc lặp lại",
+        "pens số nhiều nên keep không có s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Không nói was disappeared. Chỉ nói disappeared hoặc has disappeared."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "vanish",
+      "nuance": "biến mất đột ngột",
+      "en": "The magician vanished.",
+      "vi": "Nhà ảo thuật biến mất."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "appear",
+      "nuance": "xuất hiện",
+      "en": "Spots appeared on her skin.",
+      "vi": "Các đốm xuất hiện trên da cô ấy."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Ví của tôi biến mất rồi.",
+      "hint": "wallet, hiện tại hoàn thành",
+      "sampleAnswer": "My wallet has disappeared.",
+      "alsoCorrect": [
+       "My wallet disappeared."
+      ]
+     },
+     {
+      "promptVi": "Mặt trời biến mất sau ngọn núi.",
+      "hint": "behind the mountain, quá khứ",
+      "sampleAnswer": "The sun disappeared behind the mountain.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nhiều loài vật đang biến mất.",
+      "hint": "many animals, tiếp diễn",
+      "sampleAnswer": "Many animals are disappearing.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "disappearance",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự biến mất"
+   },
+   {
+    "word": "appear",
+    "partOfSpeech": "động từ",
+    "meaningVi": "xuất hiện"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "disappears",
+   "disappeared",
+   "disappearing"
+  ]
+ },
+ {
+  "id": 175,
+  "word": "automatically",
+  "ipa": "ɔtəˈmætɪkli",
+  "level": "B1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “aw-tuh-MAT-ik-lee”. Đuôi “-ically” đọc như “-ik-lee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách tự động, tự khắc",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đèn hành lang tự sáng khi một người bước vào",
+     "prompt": "A hallway light glowing as a person walks in with both hands full"
+    },
+    "examples": [
+     {
+      "collocation": "turn off automatically",
+      "collocationVi": "tự tắt, tự động tắt",
+      "en": "The oven turns off automatically.",
+      "vi": "Lò nướng tự tắt.",
+      "grammar": {
+       "structure": "S + V(s) + automatically",
+       "points": [
+        "automatically đứng cuối câu",
+        "turns thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "automatically save",
+      "collocationVi": "tự động lưu",
+      "en": "The program automatically saves your work.",
+      "vi": "Chương trình tự động lưu bài của bạn.",
+      "grammar": {
+       "structure": "S + automatically + V(s) + tân ngữ",
+       "points": [
+        "cũng đứng được trước động từ",
+        "saves thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "renew automatically",
+      "collocationVi": "tự động gia hạn",
+      "en": "Your membership will renew automatically.",
+      "vi": "Thẻ thành viên của bạn sẽ tự động gia hạn.",
+      "grammar": {
+       "structure": "S + will + V + automatically",
+       "points": [
+        "renew là gia hạn",
+        "câu hay gặp khi đăng ký dịch vụ"
+       ]
+      }
+     },
+     {
+      "collocation": "not automatically",
+      "collocationVi": "không đương nhiên, đương nhiên",
+      "en": "Money doesn't automatically make people happy.",
+      "vi": "Tiền không đương nhiên làm người ta hạnh phúc.",
+      "grammar": {
+       "structure": "S + doesn't automatically + V + tân ngữ",
+       "points": [
+        "automatically đứng giữa doesn't và động từ",
+        "make + người + tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Hai nghĩa gần nhau: máy tự làm, hoặc người làm theo phản xạ, không cần nghĩ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "by itself",
+      "nuance": "tự nó",
+      "en": "The door closed by itself.",
+      "vi": "Cánh cửa tự nó đóng lại."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "manually",
+      "nuance": "bằng tay",
+      "en": "You have to start it manually.",
+      "vi": "Bạn phải khởi động nó bằng tay."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cửa mở tự động.",
+      "hint": "the doors, hiện tại đơn",
+      "sampleAnswer": "The doors open automatically.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi tự động nói xin lỗi.",
+      "hint": "say sorry, quá khứ",
+      "sampleAnswer": "I automatically said sorry.",
+      "alsoCorrect": [
+       "I said sorry automatically."
+      ]
+     },
+     {
+      "promptVi": "Điện thoại của bạn cập nhật tự động.",
+      "hint": "update",
+      "sampleAnswer": "Your phone updates automatically.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "automatic",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tự động"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 176,
+  "word": "backward",
+  "ipa": "ˈbækwɝd",
+  "level": "B1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “BAK-werd”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "về phía sau, lùi lại",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người trượt băng lướt lùi trên sân",
+     "prompt": "An ice skater gliding with her back toward the direction of travel"
+    },
+    "examples": [
+     {
+      "collocation": "step backward",
+      "collocationVi": "lùi lại, lùi một bước",
+      "en": "He stepped backward and fell in the pool.",
+      "vi": "Anh ấy lùi một bước và ngã xuống hồ bơi.",
+      "grammar": {
+       "structure": "S + stepped backward + and + V2",
+       "points": [
+        "backward đứng sau động từ chuyển động",
+        "fell là quá khứ của fall"
+       ]
+      }
+     },
+     {
+      "collocation": "fall backward",
+      "collocationVi": "ngã ngửa ra sau, ngã ngửa",
+      "en": "The chair broke, and she fell backward.",
+      "vi": "Cái ghế gãy và cô ấy ngã ngửa.",
+      "grammar": {
+       "structure": "S + V2, and + S + fell backward",
+       "points": [
+        "trái lại là fall forward",
+        "broke là quá khứ của break"
+       ]
+      }
+     },
+     {
+      "collocation": "backward and forward",
+      "collocationVi": "tới lui, qua lại",
+      "en": "The boat rocked backward and forward.",
+      "vi": "Con thuyền lắc lư tới lui.",
+      "grammar": {
+       "structure": "S + V2 + backward and forward",
+       "points": [
+        "nói back and forth thì phổ biến hơn",
+        "rock ở đây là lắc lư"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Backward và backwards nghĩa như nhau. Người Mỹ thường viết không có s."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "forward",
+      "nuance": "về phía trước",
+      "en": "Slide your seat forward.",
+      "vi": "Đẩy ghế của bạn về phía trước."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đừng nhìn về phía sau.",
+      "hint": "look",
+      "sampleAnswer": "Don't look backward.",
+      "alsoCorrect": [
+       "Don't look backwards."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy có thể trượt băng lùi.",
+      "hint": "skate",
+      "sampleAnswer": "She can skate backward.",
+      "alsoCorrect": [
+       "She can skate backwards."
+      ]
+     },
+     {
+      "promptVi": "Chiếc xe lăn lùi xuống đồi.",
+      "hint": "roll, down the hill, quá khứ",
+      "sampleAnswer": "The car rolled backward down the hill.",
+      "alsoCorrect": [
+       "The car rolled backwards down the hill."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "ngược lại (thứ tự, chiều)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cậu bé mặc áo thun quay ngược nhãn ra trước",
+     "prompt": "A boy with his cap and T-shirt on the wrong way around in front of a mirror"
+    },
+    "examples": [
+     {
+      "collocation": "count backward",
+      "collocationVi": "đếm ngược",
+      "en": "Count backward from ten.",
+      "vi": "Hãy đếm ngược từ mười.",
+      "grammar": {
+       "structure": "Count backward + from + số",
+       "points": [
+        "from + số bắt đầu",
+        "câu mệnh lệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "wear it backward",
+      "collocationVi": "mặc ngược, ngược",
+      "en": "You're wearing your shirt backward.",
+      "vi": "Bạn mặc áo ngược rồi.",
+      "grammar": {
+       "structure": "S + be + wearing + tân ngữ + backward",
+       "points": [
+        "trước ra sau, sau ra trước",
+        "mặc trái trong ra ngoài là inside out"
+       ]
+      }
+     },
+     {
+      "collocation": "know it backward and forward",
+      "collocationVi": "thuộc làu, thuộc nằm lòng",
+      "en": "She knows this city backward and forward.",
+      "vi": "Cô ấy thuộc làu thành phố này.",
+      "grammar": {
+       "structure": "S + knows + tân ngữ + backward and forward",
+       "points": [
+        "thành ngữ, nghĩa là biết rất kỹ",
+        "knows thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Backward là ngược trước sau. Upside down là lộn ngược trên dưới."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn đang làm ngược rồi.",
+      "hint": "do it, tiếp diễn",
+      "sampleAnswer": "You're doing it backward.",
+      "alsoCorrect": [
+       "You're doing it backwards."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy đội mũ ngược.",
+      "hint": "hat, hiện tại đơn",
+      "sampleAnswer": "He wears his hat backward.",
+      "alsoCorrect": [
+       "He wears his cap backward."
+      ]
+     },
+     {
+      "promptVi": "Bạn có đọc ngược được bảng chữ cái không?",
+      "hint": "say the alphabet",
+      "sampleAnswer": "Can you say the alphabet backward?",
+      "alsoCorrect": [
+       "Can you say the alphabet backwards?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "backwards"
+  ]
+ },
+ {
+  "id": 177,
+  "word": "anger",
+  "ipa": "ˈæŋgɝ",
+  "level": "B2",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “ANG-ger”. Đọc rõ âm /g/ ở giữa."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cơn giận, sự tức giận",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khuôn mặt đỏ bừng của một người đang hít sâu, hơi khói bốc trên đầu",
+     "prompt": "A red-faced person taking a deep breath with cartoon steam above their head"
+    },
+    "examples": [
+     {
+      "collocation": "control your anger",
+      "collocationVi": "kiềm chế cơn giận",
+      "en": "You need to control your anger.",
+      "vi": "Bạn cần kiềm chế cơn giận.",
+      "grammar": {
+       "structure": "S + need to + control + sở hữu + anger",
+       "points": [
+        "anger không đếm được, không có an",
+        "control đi thẳng với tân ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "in anger",
+      "collocationVi": "trong lúc giận, trong cơn giận",
+      "en": "He said it in anger.",
+      "vi": "Anh ấy nói thế trong lúc giận.",
+      "grammar": {
+       "structure": "S + V2 + tân ngữ + in anger",
+       "points": [
+        "in anger không có the",
+        "said là quá khứ của say"
+       ]
+      }
+     },
+     {
+      "collocation": "full of anger",
+      "collocationVi": "đầy giận dữ",
+      "en": "Her letter was full of anger.",
+      "vi": "Lá thư của cô ấy đầy giận dữ.",
+      "grammar": {
+       "structure": "S + was + full of + danh từ",
+       "points": [
+        "full đi với of",
+        "sau of dùng danh từ anger, không dùng angry"
+       ]
+      }
+     },
+     {
+      "collocation": "anger at",
+      "collocationVi": "sự tức giận đối với, tức giận",
+      "en": "There is a lot of anger at the airline.",
+      "vi": "Nhiều người tức giận với hãng hàng không.",
+      "grammar": {
+       "structure": "There is + a lot of anger + at + danh từ",
+       "points": [
+        "at + người hoặc nơi làm mình giận",
+        "anger không đếm được nên dùng is"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Anger là danh từ, angry là tính từ: I feel anger, nhưng I am angry."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "rage",
+      "nuance": "cơn thịnh nộ",
+      "en": "He shook with rage.",
+      "vi": "Anh ta run lên vì giận dữ."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "calmness",
+      "nuance": "sự bình tĩnh",
+      "en": "Her calmness helped us all.",
+      "vi": "Sự bình tĩnh của cô ấy giúp tất cả chúng tôi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Giận dữ không giải quyết được gì.",
+      "hint": "solve, anything",
+      "sampleAnswer": "Anger doesn't solve anything.",
+      "alsoCorrect": [
+       "Anger solves nothing."
+      ]
+     },
+     {
+      "promptVi": "Tôi hiểu cơn giận của bạn.",
+      "hint": "understand",
+      "sampleAnswer": "I understand your anger.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy đóng sầm cửa trong cơn giận.",
+      "hint": "slam, quá khứ",
+      "sampleAnswer": "He slammed the door in anger.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "angry",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tức giận"
+   },
+   {
+    "word": "angrily",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách giận dữ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 178,
+  "word": "annual",
+  "ipa": "ˈænjuːəl",
+  "level": "B2",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AN-yoo-ul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hằng năm, mỗi năm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bốn mùa quanh một chiếc cây, tờ lịch khoanh một ngày",
+     "prompt": "A tree shown in four seasons around a calendar with one circled date"
+    },
+    "examples": [
+     {
+      "collocation": "an annual event",
+      "collocationVi": "sự kiện hằng năm",
+      "en": "The fishing contest is an annual event.",
+      "vi": "Cuộc thi câu cá là sự kiện hằng năm.",
+      "grammar": {
+       "structure": "S + is + an annual + danh từ",
+       "points": [
+        "an vì annual bắt đầu bằng nguyên âm",
+        "annual luôn đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "an annual checkup",
+      "collocationVi": "khám sức khỏe hằng năm, buổi khám hằng năm",
+      "en": "It's time for your annual checkup.",
+      "vi": "Đến lúc bạn đi khám sức khỏe hằng năm rồi.",
+      "grammar": {
+       "structure": "It's time for + sở hữu + danh từ",
+       "points": [
+        "checkup là buổi khám tổng quát",
+        "it's time for + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "annual income",
+      "collocationVi": "thu nhập hằng năm",
+      "en": "What is your annual income?",
+      "vi": "Thu nhập hằng năm của bạn là bao nhiêu?",
+      "grammar": {
+       "structure": "What is + sở hữu + annual income?",
+       "points": [
+        "hay gặp trên đơn vay, đơn thuế",
+        "hỏi bằng what, không dùng how much money"
+       ]
+      }
+     },
+     {
+      "collocation": "annual fee",
+      "collocationVi": "phí hằng năm",
+      "en": "This card has no annual fee.",
+      "vi": "Thẻ này không có phí hằng năm.",
+      "grammar": {
+       "structure": "S + has + no + annual fee",
+       "points": [
+        "no đứng trước danh từ thay cho not any",
+        "fee là khoản phí"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Annual là mỗi năm một lần. Biannual là mỗi năm hai lần."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "yearly",
+      "nuance": "hằng năm",
+      "en": "We take a yearly trip to Maine.",
+      "vi": "Năm nào chúng tôi cũng đi Maine."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "monthly",
+      "nuance": "hằng tháng",
+      "en": "The monthly rent is due today.",
+      "vi": "Hôm nay tới hạn tiền thuê tháng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Buổi họp thường niên vào tháng Ba.",
+      "hint": "meeting, in",
+      "sampleAnswer": "The annual meeting is in March.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ đăng báo cáo hằng năm.",
+      "hint": "post, report, quá khứ",
+      "sampleAnswer": "They posted the annual report.",
+      "alsoCorrect": [
+       "They posted their annual report."
+      ]
+     },
+     {
+      "promptVi": "Lượng mưa hằng năm ở đây rất thấp.",
+      "hint": "rainfall, low",
+      "sampleAnswer": "The annual rainfall here is very low.",
+      "alsoCorrect": [
+       "Annual rainfall here is very low."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "annually",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "mỗi năm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 179,
+  "word": "ego",
+  "ipa": "ˈiːgoʊ",
+  "level": "C1",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “EE-goh”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cái tôi, lòng tự ái",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đàn ông bé nhỏ nhìn bóng mình to lớn đội vương miện trên tường",
+     "prompt": "A small man admiring his own huge shadow wearing a crown on a wall"
+    },
+    "examples": [
+     {
+      "collocation": "a big ego",
+      "collocationVi": "cái tôi quá lớn, cái tôi rất lớn",
+      "en": "The lead singer has a really big ego.",
+      "vi": "Ca sĩ chính có cái tôi rất lớn.",
+      "grammar": {
+       "structure": "S + has + a + tính từ + ego",
+       "points": [
+        "big hoặc huge đi với ego",
+        "mang ý chê"
+       ]
+      }
+     },
+     {
+      "collocation": "bruise someone's ego",
+      "collocationVi": "làm ai tự ái, tự ái",
+      "en": "Losing to a beginner bruised his ego.",
+      "vi": "Thua một người mới chơi làm anh ấy tự ái.",
+      "grammar": {
+       "structure": "V-ing + bruised + sở hữu + ego",
+       "points": [
+        "bruise nghĩa đen là làm bầm tím",
+        "cụm V-ing làm chủ ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "boost someone's ego",
+      "collocationVi": "làm ai thấy tự tin hơn, tự tin",
+      "en": "Her compliment boosted my ego.",
+      "vi": "Lời khen của cô ấy làm tôi thấy tự tin hẳn.",
+      "grammar": {
+       "structure": "S + boosted + sở hữu + ego",
+       "points": [
+        "trái với bruise",
+        "danh từ là an ego boost"
+       ]
+      }
+     },
+     {
+      "collocation": "set your ego aside",
+      "collocationVi": "gạt cái tôi sang một bên, gạt cái tôi",
+      "en": "Set your ego aside and ask for help.",
+      "vi": "Hãy gạt cái tôi sang một bên và nhờ giúp đỡ.",
+      "grammar": {
+       "structure": "Set + tân ngữ + aside + and + V",
+       "points": [
+        "aside là sang một bên",
+        "ask for + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Nói He has an ego là chê kiêu. Muốn khen tự tin thì nói He's confident."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "pride",
+      "nuance": "lòng tự trọng, sự kiêu hãnh",
+      "en": "His pride wouldn't let him apologize.",
+      "vi": "Lòng tự trọng không cho anh ấy xin lỗi."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "humility",
+      "nuance": "sự khiêm tốn",
+      "en": "A good leader shows humility.",
+      "vi": "Người lãnh đạo giỏi biết khiêm tốn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đừng để cái tôi cản đường bạn.",
+      "hint": "let, get in the way",
+      "sampleAnswer": "Don't let your ego get in the way.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cái tôi của anh ta to hơn căn phòng này.",
+      "hint": "bigger than",
+      "sampleAnswer": "His ego is bigger than this room.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó chỉ là lòng tự ái của bạn đang nói thôi.",
+      "hint": "just, talk, tiếp diễn",
+      "sampleAnswer": "That's just your ego talking.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "egotistical",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tự cao, coi mình là nhất"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "egos"
+  ]
+ },
+ {
+  "id": 180,
+  "word": "denial",
+  "ipa": "dɪˈnaɪəl",
+  "level": "C1",
+  "topics": [
+   "Giao tiếp & ý kiến",
+   "Mua sắm & tiền bạc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “dih-NY-ul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự không chịu thừa nhận",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người ngồi giữa phòng ngập nước vẫn uống trà như không có gì",
+     "prompt": "A person calmly sipping tea in a living room flooded up to the ankles"
+    },
+    "examples": [
+     {
+      "collocation": "be in denial",
+      "collocationVi": "không chịu thừa nhận, đang tự dối mình",
+      "en": "He's in denial about his drinking.",
+      "vi": "Anh ấy không chịu thừa nhận chuyện mình nghiện rượu.",
+      "grammar": {
+       "structure": "S + be + in denial + about + danh từ",
+       "points": [
+        "in denial không có the hay a",
+        "about + sự thật bị chối"
+       ]
+      }
+     },
+     {
+      "collocation": "live in denial",
+      "collocationVi": "sống trong sự chối bỏ, tự dối mình",
+      "en": "You can't live in denial forever.",
+      "vi": "Bạn không thể tự dối mình mãi.",
+      "grammar": {
+       "structure": "S + can't + live in denial + forever",
+       "points": [
+        "forever đứng cuối câu",
+        "can't + động từ nguyên thể"
+       ]
+      }
+     },
+     {
+      "collocation": "a flat denial",
+      "collocationVi": "lời chối thẳng, chối thẳng",
+      "en": "His answer was a flat denial.",
+      "vi": "Câu trả lời của anh ta là một lời chối thẳng.",
+      "grammar": {
+       "structure": "S + was + a + tính từ + denial",
+       "points": [
+        "flat ở đây là dứt khoát",
+        "nghĩa này đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "In denial là không chịu nhìn nhận sự thật, kể cả với chính mình. Deny là nói rằng điều đó không đúng."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "acceptance",
+      "nuance": "sự chấp nhận",
+      "en": "Acceptance takes time.",
+      "vi": "Chấp nhận được thì cần thời gian."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy vẫn không chịu thừa nhận.",
+      "hint": "still, in",
+      "sampleAnswer": "She's still in denial.",
+      "alsoCorrect": [
+       "She is still in denial."
+      ]
+     },
+     {
+      "promptVi": "Không ai tin lời chối của ông ấy.",
+      "hint": "nobody, quá khứ",
+      "sampleAnswer": "Nobody believed his denial.",
+      "alsoCorrect": [
+       "No one believed his denial."
+      ]
+     },
+     {
+      "promptVi": "Chối bỏ là giai đoạn đầu tiên của nỗi đau.",
+      "hint": "the first stage of grief",
+      "sampleAnswer": "Denial is the first stage of grief.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự bác đơn, sự từ chối",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Tờ đơn với con dấu đỏ hình chữ X",
+     "prompt": "An application form with a big red cross stamp on it"
+    },
+    "examples": [
+     {
+      "collocation": "a denial letter",
+      "collocationVi": "thư từ chối",
+      "en": "I got a denial letter from the insurance company.",
+      "vi": "Tôi nhận được thư từ chối của công ty bảo hiểm.",
+      "grammar": {
+       "structure": "S + got + a denial letter + from + danh từ",
+       "points": [
+        "denial đứng trước letter để nói loại thư",
+        "from + nơi gửi"
+       ]
+      }
+     },
+     {
+      "collocation": "appeal a denial",
+      "collocationVi": "khiếu nại quyết định từ chối",
+      "en": "You have sixty days to appeal the denial.",
+      "vi": "Bạn có sáu mươi ngày để khiếu nại quyết định từ chối.",
+      "grammar": {
+       "structure": "S + have + thời gian + to V + tân ngữ",
+       "points": [
+        "appeal ở đây là động từ, nghĩa là khiếu nại",
+        "the denial vì đã nói tới"
+       ]
+      }
+     },
+     {
+      "collocation": "the denial of",
+      "collocationVi": "việc từ chối, việc từ chối cấp",
+      "en": "The denial of his visa ruined the trip.",
+      "vi": "Việc từ chối cấp visa cho anh ấy làm hỏng chuyến đi.",
+      "grammar": {
+       "structure": "The denial of + danh từ + V2 + tân ngữ",
+       "points": [
+        "có of theo sau nên cần the",
+        "ruin là làm hỏng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Trong bảo hiểm Mỹ, claim denial là đơn đòi chi trả bị bác."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "approval",
+      "nuance": "sự chấp thuận",
+      "en": "The loan needs approval.",
+      "vi": "Khoản vay cần được chấp thuận."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Lý do bị từ chối là gì?",
+      "hint": "the reason for",
+      "sampleAnswer": "What was the reason for the denial?",
+      "alsoCorrect": [
+       "What is the reason for the denial?"
+      ]
+     },
+     {
+      "promptVi": "Họ gửi thư từ chối hôm qua.",
+      "hint": "send, letter, yesterday",
+      "sampleAnswer": "They sent the denial letter yesterday.",
+      "alsoCorrect": [
+       "They sent a denial letter yesterday."
+      ]
+     },
+     {
+      "promptVi": "Việc từ chối khoản vay làm chúng tôi bất ngờ.",
+      "hint": "of the loan, surprise, quá khứ",
+      "sampleAnswer": "The denial of the loan surprised us.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "deny",
+    "partOfSpeech": "động từ",
+    "meaningVi": "chối, từ chối"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "denials"
+  ]
+ }
+]

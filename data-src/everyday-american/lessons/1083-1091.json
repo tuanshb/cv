@@ -1,0 +1,2362 @@
+[
+ {
+  "id": 1083,
+  "phrase": "clog up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/klɑɡ ʌp/",
+   "ipaTokens": [
+    {
+     "word": "clog",
+     "ipa": "klɑɡ"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Làm tắc nghẽn, bít kín",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Làm kẹt cứng, quá tải",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Xe nối đuôi xe, thư chồng lên thư, không nhúc nhích nổi.",
+   "usagePatterns": [
+    {
+     "pattern": "clog up + ống/lỗ",
+     "note": "Làm tắc.",
+     "example": {
+      "en": "Grease clogs up the sink.",
+      "vi": "Dầu mỡ làm tắc bồn rửa.",
+      "grammar": {
+       "structure": "Hiện tại đơn, ngôi thứ ba",
+       "points": [
+        "grease: dầu mỡ",
+        "sink: bồn rửa"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be clogged up (with + thứ gì)",
+     "note": "Bị tắc.",
+     "example": {
+      "en": "The drain is clogged up with hair.",
+      "vi": "Ống thoát nước bị tóc làm nghẹt.",
+      "grammar": {
+       "structure": "Bị động hiện tại, with + danh từ",
+       "points": [
+        "drain: ống thoát nước",
+        "hair: tóc"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "clog up + đường/hệ thống",
+     "note": "Làm kẹt.",
+     "example": {
+      "en": "Tour buses clog up the streets.",
+      "vi": "Xe du lịch làm kẹt cứng đường phố.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "buses: xe buýt",
+        "streets: đường phố"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Mũi nghẹt cũng nói: My nose is clogged up.",
+    "Dùng được cho hộp thư, toà án, mạng."
+   ],
+   "commonMistakes": [
+    "Nói “clock up the sink”. Phải là clog, có âm “g” cuối."
+   ],
+   "contrasts": [
+    {
+     "phrase": "clogs",
+     "difference": "Clogs là đôi guốc gỗ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "block",
+     "nuance": "Chặn, bít."
+    },
+    {
+     "phrase": "jam up",
+     "nuance": "Làm kẹt."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "unclog",
+     "nuance": "Thông tắc."
+    },
+    {
+     "phrase": "flow smoothly",
+     "nuance": "Chảy, chạy trôi chảy."
+    }
+   ],
+   "collocations": [
+    "clog up the drain",
+    "clogged up with hair",
+    "clog up traffic",
+    "clog up my inbox"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "clogged up",
+    "clogs up",
+    "clogging up",
+    "clog it up",
+    "clogged it up"
+   ],
+   "grammarNote": "Clog gấp đôi g: clogged, clogging."
+  },
+  "examples": [
+   {
+    "en": "Grandpa's wig clogged up the pool filter again.",
+    "vi": "Bộ tóc giả của ông lại làm tắc bộ lọc hồ bơi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, sở hữu cách",
+     "points": [
+      "wig: tóc giả",
+      "filter: bộ lọc"
+     ]
+    }
+   },
+   {
+    "en": "Two hundred ducks clogged up the drive-through for one bun.",
+    "vi": "Hai trăm con vịt làm kẹt cứng quầy mua mang đi chỉ vì một cái bánh.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + danh từ",
+     "points": [
+      "ducks: con vịt",
+      "bun: bánh mì tròn"
+     ]
+    }
+   },
+   {
+    "en": "My brain is clogged up with songs about toothpaste.",
+    "vi": "Não tôi nghẹt cứng mấy bài hát về kem đánh răng.",
+    "grammar": {
+     "structure": "Bị động hiện tại, with + danh từ",
+     "points": [
+      "brain: bộ não",
+      "toothpaste: kem đánh răng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The genie's lamp got clogged up, so he grants half wishes.",
+    "vi": "Cây đèn thần bị tắc, nên ông thần chỉ ban được nửa điều ước.",
+    "grammar": {
+     "structure": "Bị động với get, so + mệnh đề",
+     "points": [
+      "lamp: cây đèn",
+      "wishes: điều ước"
+     ]
+    }
+   },
+   {
+    "en": "Dad's emails clog up my inbox with pictures of soup.",
+    "vi": "Thư của bố làm hộp thư của tôi đầy nghẹt ảnh món súp.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "inbox: hộp thư đến",
+      "pictures: tấm ảnh"
+     ]
+    }
+   },
+   {
+    "en": "Did a mermaid clog up the bathtub drain?",
+    "vi": "Có nàng tiên cá nào làm tắc ống thoát bồn tắm không?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "mermaid: nàng tiên cá",
+      "bathtub: bồn tắm"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "What clogged up the sink?",
+      "vi": "Cái gì làm tắc bồn rửa vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Maybe a little rice.",
+      "vi": "Chắc là ít cơm."
+     },
+     {
+      "speaker": "A",
+      "en": "How little?",
+      "vi": "Ít là bao nhiêu?"
+     },
+     {
+      "speaker": "B",
+      "en": "It was a family dinner.",
+      "vi": "Cả bữa tối của gia đình."
+     }
+    ],
+    "grammar": {
+     "structure": "Bồn rửa bị tắc",
+     "points": [
+      "sink: bồn rửa",
+      "rice: cơm"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Don't pour oil in the pipes. It'll block them.",
+     "hint": "Dùng Don't pour oil in there. It'll, the pipes.",
+     "sampleAnswer": "Don't pour oil in there. It'll clog up the pipes."
+    },
+    {
+     "prompt": "Trucks are blocking the highway today.",
+     "hint": "Dùng Trucks are, the highway, today.",
+     "sampleAnswer": "Trucks are clogging up the highway today."
+    },
+    {
+     "prompt": "The toilet was blocked with paper.",
+     "hint": "Dùng The toilet was, with paper.",
+     "sampleAnswer": "The toilet was clogged up with paper."
+    }
+   ],
+   "sampleSentences": [
+    "The shower is clogged up again.",
+    "These ads clog up my phone."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1084,
+  "phrase": "go through a rough patch",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Thành công, thất bại, may rủi",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡoʊ θru ə rʌf pætʃ/",
+   "ipaTokens": [
+    {
+     "word": "go",
+     "ipa": "ɡoʊ"
+    },
+    {
+     "word": "through",
+     "ipa": "θru"
+    },
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "rough",
+     "ipa": "rʌf"
+    },
+    {
+     "word": "patch",
+     "ipa": "pætʃ"
+    }
+   ],
+   "stressNote": "Nhấn vào rough và patch."
+  },
+  "meanings": [
+   {
+    "vi": "Trải qua giai đoạn khó khăn, sóng gió",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đoạn đường đầy ổ gà, xe vẫn chạy, chỉ là xóc.",
+   "usagePatterns": [
+    {
+     "pattern": "go through a rough patch",
+     "note": "Gặp giai đoạn khó khăn.",
+     "example": {
+      "en": "They're going through a rough patch.",
+      "vi": "Họ đang trải qua giai đoạn sóng gió.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn",
+       "points": [
+        "they: họ",
+        "rough: gồ ghề"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hit a rough patch",
+     "note": "Bắt đầu gặp khó.",
+     "example": {
+      "en": "We hit a rough patch last year.",
+      "vi": "Năm ngoái tụi tôi gặp chuyện khó khăn.",
+      "grammar": {
+       "structure": "Quá khứ đơn của hit",
+       "points": [
+        "last year: năm ngoái",
+        "hit: gặp phải"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay nói về hôn nhân, tiền bạc, công việc. Ngụ ý rồi sẽ qua."
+   ],
+   "commonMistakes": [
+    "Nói “rough path”. Phải là patch."
+   ],
+   "contrasts": [
+    {
+     "phrase": "rough night",
+     "difference": "A rough night là một đêm mất ngủ, tệ hại."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "have a hard time",
+     "nuance": "Gặp khó khăn."
+    },
+    {
+     "phrase": "fall on hard times",
+     "nuance": "Sa sút."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "be on a roll",
+     "nuance": "Đang gặp vận may liên tiếp."
+    },
+    {
+     "phrase": "be doing great",
+     "nuance": "Đang rất ổn."
+    }
+   ],
+   "collocations": [
+    "go through a rough patch",
+    "hit a rough patch",
+    "a rough patch at work",
+    "get through a rough patch"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "going through a rough patch",
+    "went through a rough patch",
+    "goes through a rough patch",
+    "hit a rough patch",
+    "gone through a rough patch",
+    "been through a rough patch",
+    "getting through a rough patch"
+   ],
+   "grammarNote": "Go bất quy tắc: go, went, gone."
+  },
+  "examples": [
+   {
+    "en": "The sun and the ice cream are going through a rough patch.",
+    "vi": "Mặt trời với cây kem đang cơm không lành canh không ngọt.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "sun: mặt trời",
+      "ice cream: kem"
+     ]
+    }
+   },
+   {
+    "en": "My toaster went through a rough patch and only made charcoal.",
+    "vi": "Máy nướng bánh của tôi trải qua thời kỳ sóng gió, chỉ làm ra than.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "toaster: máy nướng bánh",
+      "charcoal: than"
+     ]
+    }
+   },
+   {
+    "en": "The magician hit a rough patch after the rabbit quit.",
+    "vi": "Ảo thuật gia lâm vào cảnh khó khăn sau khi con thỏ nghỉ việc.",
+    "grammar": {
+     "structure": "Quá khứ đơn, after + mệnh đề",
+     "points": [
+      "magician: ảo thuật gia",
+      "rabbit: con thỏ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Every beard goes through a rough patch around week two.",
+    "vi": "Bộ râu nào cũng có giai đoạn khó coi vào khoảng tuần thứ hai.",
+    "grammar": {
+     "structure": "Hiện tại đơn, every + danh từ",
+     "points": [
+      "beard: bộ râu",
+      "week: tuần"
+     ]
+    }
+   },
+   {
+    "en": "Santa hit a rough patch and now rents out the reindeer.",
+    "vi": "Ông già Noel gặp lúc túng thiếu, giờ phải cho thuê tuần lộc.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "reindeer: tuần lộc",
+      "rents: cho thuê"
+     ]
+    }
+   },
+   {
+    "en": "Are you two going through a rough patch, or is that karaoke?",
+    "vi": "Hai người đang lục đục, hay đó là hát karaoke?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn và be",
+     "points": [
+      "two: hai",
+      "karaoke: hát karaoke"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "My wife and I are going through a rough patch.",
+      "vi": "Tôi với vợ đang gặp giai đoạn khó khăn."
+     },
+     {
+      "speaker": "B",
+      "en": "Do you want to talk about it?",
+      "vi": "Cậu muốn kể không?"
+     },
+     {
+      "speaker": "A",
+      "en": "I sold her car by mistake.",
+      "vi": "Tôi lỡ bán xe của cô ấy."
+     },
+     {
+      "speaker": "B",
+      "en": "You can sleep in my garage.",
+      "vi": "Cậu qua ngủ nhà để xe của tôi đi."
+     }
+    ],
+    "grammar": {
+     "structure": "Chuyện vợ chồng",
+     "points": [
+      "wife: vợ",
+      "garage: nhà để xe"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Their marriage is having problems right now.",
+     "hint": "Dùng Their marriage is, right now.",
+     "sampleAnswer": "Their marriage is going through a rough patch right now."
+    },
+    {
+     "prompt": "Our company had a difficult time last winter.",
+     "hint": "Dùng Our company, last winter, quá khứ.",
+     "sampleAnswer": "Our company went through a rough patch last winter."
+    },
+    {
+     "prompt": "Every friendship has hard times sometimes.",
+     "hint": "Dùng Every friendship, sometimes.",
+     "sampleAnswer": "Every friendship goes through a rough patch sometimes."
+    }
+   ],
+   "sampleSentences": [
+    "We've been going through a rough patch.",
+    "Everybody goes through a rough patch."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1085,
+  "phrase": "grow into something",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡroʊ ˈɪntə ˈsʌmθɪŋ/",
+   "ipaTokens": [
+    {
+     "word": "grow",
+     "ipa": "ɡroʊ"
+    },
+    {
+     "word": "into",
+     "ipa": "ˈɪntə"
+    },
+    {
+     "word": "something",
+     "ipa": "ˈsʌmθɪŋ"
+    }
+   ],
+   "stressNote": "Nhấn vào grow và âm đầu của something."
+  },
+  "meanings": [
+   {
+    "vi": "Lớn lên sẽ mặc vừa, dùng vừa",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Phát triển thành, trở thành",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Dần thích nghi và làm tốt vai trò mới",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tuần đầu lóng ngóng, vài tháng sau đi đứng như đã ở đó từ lâu.",
+   "usagePatterns": [
+    {
+     "pattern": "grow into + quần áo",
+     "note": "Lớn lên mặc vừa.",
+     "example": {
+      "en": "Buy it big. He'll grow into it.",
+      "vi": "Mua rộng đi. Nó lớn là mặc vừa.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, tương lai với will",
+       "points": [
+        "buy: mua",
+        "big: rộng, to"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "grow into + danh từ",
+     "note": "Phát triển thành.",
+     "example": {
+      "en": "The shop grew into a big company.",
+      "vi": "Cửa hàng phát triển thành công ty lớn.",
+      "grammar": {
+       "structure": "Quá khứ đơn của grow",
+       "points": [
+        "shop: cửa hàng",
+        "company: công ty"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "grow into + vai trò/công việc",
+     "note": "Quen dần, làm tốt dần.",
+     "example": {
+      "en": "She's growing into her new job.",
+      "vi": "Cô ấy đang quen dần với công việc mới.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn",
+       "points": [
+        "job: công việc",
+        "new: mới"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ngược lại, chật vì lớn lên: grow out of.",
+    "Dùng cho người, công ty, tình bạn, vấn đề.",
+    "Hay đi với role, position, job."
+   ],
+   "commonMistakes": [
+    "Nói “grow in it” khi nói quần áo. Phải là grow into it."
+   ],
+   "contrasts": [
+    {
+     "phrase": "grow up",
+     "difference": "Grow up là trưởng thành, lớn lên."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "fill out",
+     "nuance": "Lớn ra cho vừa."
+    },
+    {
+     "phrase": "develop into",
+     "nuance": "Phát triển thành."
+    },
+    {
+     "phrase": "get used to",
+     "nuance": "Quen dần với."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "grow out of",
+     "nuance": "Lớn quá mặc không vừa nữa."
+    },
+    {
+     "phrase": "shrink",
+     "nuance": "Thu nhỏ lại."
+    },
+    {
+     "phrase": "struggle with",
+     "nuance": "Chật vật với."
+    }
+   ],
+   "collocations": [
+    "grow into it",
+    "grew into a successful business",
+    "grow into the role",
+    "grow into these shoes"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "grow into",
+    "grew into",
+    "growing into",
+    "grows into",
+    "grown into"
+   ],
+   "grammarNote": "Grow bất quy tắc: grow, grew, grown."
+  },
+  "examples": [
+   {
+    "en": "Dad bought me a coffin on sale. He says I'll grow into it.",
+    "vi": "Bố mua cho tôi cái hòm giảm giá. Bố nói lớn lên là vừa.",
+    "grammar": {
+     "structure": "Quá khứ đơn, tương lai với will",
+     "points": [
+      "coffin: quan tài",
+      "sale: đợt giảm giá"
+     ]
+    }
+   },
+   {
+    "en": "The puppy finally grew into his ears. Now he picks up radio.",
+    "vi": "Con chó con cuối cùng cũng lớn vừa với đôi tai. Giờ nó bắt được sóng radio.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "puppy: chó con",
+      "ears: đôi tai"
+     ]
+    }
+   },
+   {
+    "en": "Our small argument grew into a musical with a live orchestra.",
+    "vi": "Trận cãi nhau nhỏ của tụi tôi phát triển thành vở nhạc kịch có cả dàn nhạc.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "argument: trận cãi nhau",
+      "orchestra: dàn nhạc"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The new king is still growing into the job. He knighted a lamp.",
+    "vi": "Nhà vua mới còn đang tập quen việc. Ông vừa phong hiệp sĩ cho cái đèn.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, quá khứ đơn",
+     "points": [
+      "king: nhà vua",
+      "lamp: cái đèn"
+     ]
+    }
+   },
+   {
+    "en": "One potato in my drawer grew into a neighbor.",
+    "vi": "Một củ khoai trong ngăn kéo của tôi lớn thành hàng xóm.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "potato: củ khoai",
+      "drawer: ngăn kéo"
+     ]
+    }
+   },
+   {
+    "en": "Will I grow into this mustache, or should I return it?",
+    "vi": "Tôi có hợp dần với bộ ria này không, hay nên đem trả?",
+    "grammar": {
+     "structure": "Câu hỏi với will và should",
+     "points": [
+      "mustache: ria mép",
+      "return: trả lại"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "These shoes are huge for him.",
+      "vi": "Đôi giày này rộng quá so với con."
+     },
+     {
+      "speaker": "B",
+      "en": "He'll grow into them.",
+      "vi": "Lớn lên con sẽ mang vừa."
+     },
+     {
+      "speaker": "A",
+      "en": "They're clown shoes.",
+      "vi": "Đó là giày của chú hề mà."
+     },
+     {
+      "speaker": "B",
+      "en": "Then he'll grow into a clown.",
+      "vi": "Vậy lớn lên con làm chú hề."
+     }
+    ],
+    "grammar": {
+     "structure": "Mua giày cho con",
+     "points": [
+      "shoes: đôi giày",
+      "feet: bàn chân"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The coat is too big now, but it'll fit her next year.",
+     "hint": "Dùng The coat is big, but she'll, it.",
+     "sampleAnswer": "The coat is big, but she'll grow into it."
+    },
+    {
+     "prompt": "Their small project became a famous website.",
+     "hint": "Dùng Their small project, a famous website, quá khứ.",
+     "sampleAnswer": "Their small project grew into a famous website."
+    },
+    {
+     "prompt": "Give him time to become comfortable as a manager.",
+     "hint": "Dùng Give him time to, the role.",
+     "sampleAnswer": "Give him time to grow into the role."
+    }
+   ],
+   "sampleSentences": [
+    "Don't worry, you'll grow into it.",
+    "He's grown into a fine young man."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1086,
+  "phrase": "take a dip",
+  "level": "B",
+  "type": "collocation",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/teɪk ə dɪp/",
+   "ipaTokens": [
+    {
+     "word": "take",
+     "ipa": "teɪk"
+    },
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "dip",
+     "ipa": "dɪp"
+    }
+   ],
+   "stressNote": "Nhấn vào dip."
+  },
+  "meanings": [
+   {
+    "vi": "Đi bơi một lát, ngâm mình dưới nước",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Sụt giảm nhẹ, giảm tạm thời",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đường biểu đồ võng xuống một khúc rồi đi lên lại.",
+   "usagePatterns": [
+    {
+     "pattern": "take a dip (in + nước)",
+     "note": "Bơi một lát.",
+     "example": {
+      "en": "Let's take a dip in the lake.",
+      "vi": "Mình xuống hồ bơi một lát đi.",
+      "grammar": {
+       "structure": "Let's + động từ, in + danh từ",
+       "points": [
+        "lake: cái hồ",
+        "let's: chúng ta hãy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "số liệu + take a dip",
+     "note": "Giảm nhẹ.",
+     "example": {
+      "en": "Sales took a dip in May.",
+      "vi": "Doanh số giảm nhẹ vào tháng năm.",
+      "grammar": {
+       "structure": "Quá khứ đơn, in + tháng",
+       "points": [
+        "sales: doanh số",
+        "May: tháng năm"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Bơi chơi cho mát, không phải tập luyện.",
+    "Giảm mạnh thì nói take a dive."
+   ],
+   "commonMistakes": [
+    "Nói “make a dip” khi muốn nói đi bơi. Phải là take a dip."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dip",
+     "difference": "Dip còn là nước chấm, như bean dip."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "go for a swim",
+     "nuance": "Đi bơi."
+    },
+    {
+     "phrase": "drop a little",
+     "nuance": "Giảm một chút."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "stay dry",
+     "nuance": "Giữ khô ráo."
+    },
+    {
+     "phrase": "take off",
+     "nuance": "Tăng vọt."
+    }
+   ],
+   "collocations": [
+    "take a dip in the pool",
+    "took a quick dip",
+    "prices took a dip",
+    "go take a dip"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "took a dip",
+    "taking a dip",
+    "takes a dip",
+    "taken a dip",
+    "take a quick dip",
+    "took a quick dip"
+   ],
+   "grammarNote": "Take bất quy tắc: take, took, taken."
+  },
+  "examples": [
+   {
+    "en": "The tea bag took a dip and came back a changed man.",
+    "vi": "Túi trà ngâm mình một lát rồi trở về thành người khác.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "tea: trà",
+      "changed: đã thay đổi"
+     ]
+    }
+   },
+   {
+    "en": "My mood takes a dip whenever the alarm sings.",
+    "vi": "Tâm trạng tôi tụt xuống mỗi khi chuông báo thức reo.",
+    "grammar": {
+     "structure": "Hiện tại đơn, whenever + mệnh đề",
+     "points": [
+      "mood: tâm trạng",
+      "alarm: báo thức"
+     ]
+    }
+   },
+   {
+    "en": "A moose took a dip in our pool and asked for a towel.",
+    "vi": "Con nai sừng tấm xuống hồ bơi nhà tôi tắm rồi xin cái khăn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, ask for + danh từ",
+     "points": [
+      "pool: hồ bơi",
+      "towel: khăn tắm"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad took a dip in the hotel fountain and lost his job as a guard.",
+    "vi": "Bố xuống đài phun nước của khách sạn bơi rồi mất việc bảo vệ.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "fountain: đài phun nước",
+      "guard: bảo vệ"
+     ]
+    }
+   },
+   {
+    "en": "Lemonade sales took a dip when Tim used real bees.",
+    "vi": "Doanh số nước chanh giảm khi Tim dùng ong thật.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề when",
+     "points": [
+      "lemonade: nước chanh",
+      "bees: con ong"
+     ]
+    }
+   },
+   {
+    "en": "Should the cat take a dip, or do we want to live?",
+    "vi": "Có nên cho con mèo xuống nước không, hay mình còn muốn sống?",
+    "grammar": {
+     "structure": "Câu hỏi với should và do",
+     "points": [
+      "cat: con mèo",
+      "live: sống"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn ở biển",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Let's take a dip!",
+      "vi": "Mình xuống nước đi!"
+     },
+     {
+      "speaker": "B",
+      "en": "Is the water cold?",
+      "vi": "Nước lạnh không?"
+     },
+     {
+      "speaker": "A",
+      "en": "Not at all.",
+      "vi": "Không lạnh chút nào."
+     },
+     {
+      "speaker": "B",
+      "en": "Then why is your toe blue?",
+      "vi": "Vậy sao ngón chân bạn xanh lè?"
+     }
+    ],
+    "grammar": {
+     "structure": "Nước lạnh",
+     "points": [
+      "water: nước",
+      "toe: ngón chân"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I'm hot. I'm going for a short swim.",
+     "hint": "Dùng I'm hot. I'm going to, in the pool.",
+     "sampleAnswer": "I'm hot. I'm going to take a dip in the pool."
+    },
+    {
+     "prompt": "House prices fell a little this month.",
+     "hint": "Dùng House prices, this month, quá khứ.",
+     "sampleAnswer": "House prices took a dip this month."
+    },
+    {
+     "prompt": "We swam quickly before breakfast.",
+     "hint": "Dùng We, quick, before breakfast, quá khứ.",
+     "sampleAnswer": "We took a quick dip before breakfast."
+    }
+   ],
+   "sampleSentences": [
+    "Do you want to take a dip?",
+    "My grades took a dip last year."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1087,
+  "phrase": "tell me about it~",
+  "level": "B",
+  "type": "other",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tɛl mi əˈbaʊt ɪt/",
+   "ipaTokens": [
+    {
+     "word": "tell",
+     "ipa": "tɛl"
+    },
+    {
+     "word": "me",
+     "ipa": "mi"
+    },
+    {
+     "word": "about",
+     "ipa": "əˈbaʊt"
+    },
+    {
+     "word": "it",
+     "ipa": "ɪt"
+    }
+   ],
+   "stressNote": "Đồng cảm thì nhấn vào me, giọng xuống. Mời kể thì nhấn vào tell."
+  },
+  "meanings": [
+   {
+    "vi": "Tôi hiểu quá mà, còn phải nói",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Kể cho tôi nghe về chuyện đó đi",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Kéo ghế lại gần, chống cằm, mắt mở to chờ nghe.",
+   "usagePatterns": [
+    {
+     "pattern": "Tell me about it.",
+     "note": "Đồng cảm.",
+     "example": {
+      "en": "It's so hot today. Tell me about it!",
+      "vi": "Hôm nay nóng ghê. Còn phải nói!",
+      "grammar": {
+       "structure": "Hiện tại đơn, cụm đáp lời",
+       "points": [
+        "hot: nóng",
+        "today: hôm nay"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "tell me (all) about it",
+     "note": "Kể tôi nghe.",
+     "example": {
+      "en": "You got a new job? Tell me all about it!",
+      "vi": "Bạn có việc mới hả? Kể tôi nghe hết đi!",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, about + đại từ",
+       "points": [
+        "job: công việc",
+        "new: mới"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Không phải lời yêu cầu kể. Nghĩa là tôi cũng gặp y vậy.",
+    "Có thêm all là chắc chắn mang nghĩa mời kể."
+   ],
+   "commonMistakes": [
+    "Đáp lại “Tell me about it” bằng cách kể tiếp. Người ta đang đồng cảm thôi."
+   ],
+   "contrasts": [
+    {
+     "phrase": "you tell me",
+     "difference": "You tell me là tôi cũng không biết, bạn nói thử xem."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "I know, right?",
+     "nuance": "Đúng không?"
+    },
+    {
+     "phrase": "fill me in",
+     "nuance": "Kể tôi nghe với."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "I can't relate",
+     "nuance": "Tôi không thấy vậy."
+    },
+    {
+     "phrase": "I don't want to know",
+     "nuance": "Tôi không muốn biết."
+    }
+   ],
+   "collocations": [
+    "tell me about it",
+    "tell me all about it",
+    "ugh, tell me about it",
+    "come and tell me about it"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "tell me about it",
+    "tell me all about it",
+    "told me about it",
+    "told me all about it",
+    "telling me about it",
+    "tells me about it"
+   ],
+   "grammarNote": "Nghĩa đồng cảm luôn giữ nguyên câu. Nghĩa kể thì chia được: told me about it."
+  },
+  "examples": [
+   {
+    "en": "\"Being tall is hard.\" \"Tell me about it,\" said the giraffe.",
+    "vi": "“Cao khổ thật.” “Còn phải nói”, con hươu cao cổ đáp.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ, lời nói trực tiếp",
+     "points": [
+      "tall: cao",
+      "giraffe: hươu cao cổ"
+     ]
+    }
+   },
+   {
+    "en": "\"My kids never call.\" \"Tell me about it,\" sighed the salmon.",
+    "vi": "“Con cái tôi chẳng bao giờ gọi.” “Tôi hiểu quá mà”, con cá hồi thở dài.",
+    "grammar": {
+     "structure": "Hiện tại đơn, lời nói trực tiếp",
+     "points": [
+      "sighed: thở dài",
+      "salmon: cá hồi"
+     ]
+    }
+   },
+   {
+    "en": "My therapist said, \"Tell me about it,\" and then she cried first.",
+    "vi": "Bác sĩ tâm lý nói: “Kể tôi nghe đi”, rồi cô ấy khóc trước.",
+    "grammar": {
+     "structure": "Quá khứ đơn, lời nói trực tiếp",
+     "points": [
+      "therapist: bác sĩ tâm lý",
+      "cried: đã khóc"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "You wrestled a swan? Sit down and tell me all about it.",
+    "vi": "Bạn vật nhau với thiên nga hả? Ngồi xuống kể tôi nghe hết đi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, câu mệnh lệnh",
+     "points": [
+      "wrestled: vật nhau",
+      "swan: thiên nga"
+     ]
+    }
+   },
+   {
+    "en": "\"Mornings are the worst.\" \"Tell me about it,\" yawned the rooster.",
+    "vi": "“Buổi sáng là tệ nhất.” “Còn phải nói”, con gà trống ngáp.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so sánh nhất",
+     "points": [
+      "mornings: buổi sáng",
+      "rooster: gà trống"
+     ]
+    }
+   },
+   {
+    "en": "Did the parrot tell me about it, or did I dream the scandal?",
+    "vi": "Con vẹt kể tôi nghe, hay tôi nằm mơ ra vụ tai tiếng đó?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "parrot: con vẹt",
+      "scandal: vụ tai tiếng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người mẹ trẻ",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I got two hours of sleep last night.",
+      "vi": "Tối qua tôi ngủ được hai tiếng."
+     },
+     {
+      "speaker": "B",
+      "en": "Tell me about it.",
+      "vi": "Tôi hiểu quá mà."
+     },
+     {
+      "speaker": "A",
+      "en": "How old is your baby?",
+      "vi": "Em bé nhà bạn mấy tuổi rồi?"
+     },
+     {
+      "speaker": "B",
+      "en": "He's thirty. He plays the drums.",
+      "vi": "Ba mươi. Nó chơi trống."
+     }
+    ],
+    "grammar": {
+     "structure": "Thiếu ngủ",
+     "points": [
+      "sleep: giấc ngủ",
+      "baby: em bé"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Rent is so high now. I know that feeling!",
+     "hint": "Dùng Rent is so high now.",
+     "sampleAnswer": "Rent is so high now. Tell me about it!"
+    },
+    {
+     "prompt": "I want to hear everything about your trip.",
+     "hint": "Dùng How was your trip?, all.",
+     "sampleAnswer": "How was your trip? Tell me all about it!"
+    },
+    {
+     "prompt": "She described the accident to me yesterday.",
+     "hint": "Dùng She, yesterday, quá khứ.",
+     "sampleAnswer": "She told me about it yesterday."
+    }
+   ],
+   "sampleSentences": [
+    "Ugh, tell me about it!",
+    "Come in and tell me all about it."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1088,
+  "phrase": "constructive criticism",
+  "level": "B",
+  "type": "collocation",
+  "situations": [
+   "Công việc & học tập",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/kənˈstrʌktɪv ˈkrɪtəˌsɪzəm/",
+   "ipaTokens": [
+    {
+     "word": "constructive",
+     "ipa": "kənˈstrʌktɪv"
+    },
+    {
+     "word": "criticism",
+     "ipa": "ˈkrɪtəˌsɪzəm"
+    }
+   ],
+   "stressNote": "Nhấn vào âm giữa của constructive và âm đầu của criticism."
+  },
+  "meanings": [
+   {
+    "vi": "Góp ý, phê bình mang tính xây dựng",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bút đỏ gạch một chỗ, bên cạnh có mũi tên chỉ cách sửa.",
+   "usagePatterns": [
+    {
+     "pattern": "give constructive criticism",
+     "note": "Góp ý xây dựng.",
+     "example": {
+      "en": "She gave me some constructive criticism.",
+      "vi": "Cô ấy góp ý cho tôi vài chỗ.",
+      "grammar": {
+       "structure": "Quá khứ đơn, give + hai tân ngữ",
+       "points": [
+        "gave: đã cho",
+        "some: một ít"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "take constructive criticism (well)",
+     "note": "Tiếp nhận góp ý.",
+     "example": {
+      "en": "He takes constructive criticism well.",
+      "vi": "Anh ấy biết lắng nghe góp ý.",
+      "grammar": {
+       "structure": "Hiện tại đơn, trạng từ đứng cuối",
+       "points": [
+        "takes: đón nhận",
+        "well: tốt"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Khen trước, chỉ chỗ cần sửa, rồi gợi ý cách làm."
+   ],
+   "commonMistakes": [
+    "Nói “a constructive criticism”. Criticism thường không đếm được, dùng some hoặc a piece of."
+   ],
+   "contrasts": [
+    {
+     "phrase": "feedback",
+     "difference": "Feedback là phản hồi chung, khen chê đều được."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "helpful feedback",
+     "nuance": "Phản hồi có ích."
+    },
+    {
+     "phrase": "honest advice",
+     "nuance": "Lời khuyên thật lòng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a personal attack",
+     "nuance": "Công kích cá nhân."
+    },
+    {
+     "phrase": "empty praise",
+     "nuance": "Lời khen sáo rỗng."
+    }
+   ],
+   "collocations": [
+    "give constructive criticism",
+    "open to constructive criticism",
+    "some constructive criticism",
+    "take constructive criticism"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "constructive criticism"
+   ],
+   "grammarNote": "Danh từ không đếm được, đi với some, any, a piece of."
+  },
+  "examples": [
+   {
+    "en": "My cat offers constructive criticism by pushing my papers off the desk.",
+    "vi": "Con mèo góp ý xây dựng bằng cách đẩy bài của tôi xuống bàn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, by + V-ing",
+     "points": [
+      "desk: cái bàn",
+      "pushing: đẩy"
+     ]
+    }
+   },
+   {
+    "en": "\"Stop singing\" is constructive criticism, according to Grandma.",
+    "vi": "Theo bà thì “đừng hát nữa” là góp ý xây dựng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, according to + người",
+     "points": [
+      "singing: ca hát",
+      "stop: dừng lại"
+     ]
+    }
+   },
+   {
+    "en": "The chef asked for constructive criticism, and I sent him a map to a diner.",
+    "vi": "Đầu bếp xin góp ý, và tôi gửi cho ông ấy bản đồ tới quán ăn khác.",
+    "grammar": {
+     "structure": "Quá khứ đơn, ask for + danh từ",
+     "points": [
+      "chef: đầu bếp",
+      "map: bản đồ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The volcano does not take constructive criticism well.",
+    "vi": "Ngọn núi lửa không giỏi tiếp nhận góp ý.",
+    "grammar": {
+     "structure": "Hiện tại đơn phủ định",
+     "points": [
+      "volcano: núi lửa",
+      "well: tốt"
+     ]
+    }
+   },
+   {
+    "en": "I gave the mirror some constructive criticism this morning.",
+    "vi": "Sáng nay tôi góp ý xây dựng cho cái gương.",
+    "grammar": {
+     "structure": "Quá khứ đơn, give + hai tân ngữ",
+     "points": [
+      "mirror: cái gương",
+      "morning: buổi sáng"
+     ]
+    }
+   },
+   {
+    "en": "Is \"yuck\" constructive criticism, or should I add a chart?",
+    "vi": "“Ghê quá” có phải góp ý xây dựng không, hay tôi nên kèm biểu đồ?",
+    "grammar": {
+     "structure": "Câu hỏi với be và should",
+     "points": [
+      "chart: biểu đồ",
+      "add: thêm vào"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Can I give you some constructive criticism?",
+      "vi": "Tôi góp ý xây dựng chút được không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Of course. How's my poem?",
+      "vi": "Tất nhiên. Bài thơ của tôi sao?"
+     },
+     {
+      "speaker": "A",
+      "en": "The paper is very nice.",
+      "vi": "Tờ giấy đẹp lắm."
+     },
+     {
+      "speaker": "B",
+      "en": "That's from the trash.",
+      "vi": "Giấy đó lấy từ thùng rác mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Bài thơ",
+     "points": [
+      "poem: bài thơ",
+      "trash: thùng rác"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Please tell me how I can improve.",
+     "hint": "Dùng Please give me some.",
+     "sampleAnswer": "Please give me some constructive criticism."
+    },
+    {
+     "prompt": "Her comments were honest but helpful.",
+     "hint": "Dùng Her comments were.",
+     "sampleAnswer": "Her comments were constructive criticism."
+    },
+    {
+     "prompt": "He gets angry when people suggest changes.",
+     "hint": "Dùng He can't take.",
+     "sampleAnswer": "He can't take constructive criticism."
+    }
+   ],
+   "sampleSentences": [
+    "I'm always open to constructive criticism.",
+    "Thanks for the constructive criticism."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1089,
+  "phrase": "to mean well",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Nói về người khác",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tə min wɛl/",
+   "ipaTokens": [
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "mean",
+     "ipa": "min"
+    },
+    {
+     "word": "well",
+     "ipa": "wɛl"
+    }
+   ],
+   "stressNote": "Nhấn vào well."
+  },
+  "meanings": [
+   {
+    "vi": "Có ý tốt, có thiện chí",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tay bưng tô canh nóng tới mời, đổ hết lên áo người ta.",
+   "usagePatterns": [
+    {
+     "pattern": "mean well",
+     "note": "Có ý tốt.",
+     "example": {
+      "en": "He means well, but he talks too much.",
+      "vi": "Anh ấy có ý tốt, mà nói nhiều quá.",
+      "grammar": {
+       "structure": "Hiện tại đơn, but + mệnh đề",
+       "points": [
+        "talks: nói chuyện",
+        "too much: quá nhiều"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Thường có but đi sau: ý thì tốt, kết quả thì chưa chắc."
+   ],
+   "commonMistakes": [
+    "Nói “mean good”. Đi với động từ phải dùng well."
+   ],
+   "contrasts": [
+    {
+     "phrase": "well-meaning",
+     "difference": "Well-meaning là tính từ: a well-meaning friend."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "have good intentions",
+     "nuance": "Có ý tốt."
+    },
+    {
+     "phrase": "have your heart in the right place",
+     "nuance": "Có tấm lòng tốt."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "mean harm",
+     "nuance": "Có ý xấu."
+    },
+    {
+     "phrase": "be up to no good",
+     "nuance": "Mưu tính chuyện xấu."
+    }
+   ],
+   "collocations": [
+    "she means well",
+    "I know you mean well",
+    "he meant well",
+    "they mean well, but"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "mean well",
+    "means well",
+    "meant well",
+    "meaning well"
+   ],
+   "grammarNote": "Mean bất quy tắc: mean, meant, meant. Không dùng thì tiếp diễn."
+  },
+  "examples": [
+   {
+    "en": "Grandma means well, but the scarf has three sleeves.",
+    "vi": "Bà có ý tốt, nhưng cái khăn choàng có tới ba tay áo.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "scarf: khăn choàng",
+      "sleeves: tay áo"
+     ]
+    }
+   },
+   {
+    "en": "The bear meant well when he hugged the tent.",
+    "vi": "Con gấu có ý tốt khi ôm cái lều.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề when",
+     "points": [
+      "bear: con gấu",
+      "tent: cái lều"
+     ]
+    }
+   },
+   {
+    "en": "My GPS means well, but this is the ocean.",
+    "vi": "Máy chỉ đường có ý tốt, nhưng đây là đại dương.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "ocean: đại dương",
+      "this: đây"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad meant well when he ironed my sandwich.",
+    "vi": "Bố có ý tốt khi lấy bàn ủi ủi ổ bánh của tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề when",
+     "points": [
+      "ironed: đã ủi",
+      "sandwich: bánh mì kẹp"
+     ]
+    }
+   },
+   {
+    "en": "Vampires mean well, but they never bring wine.",
+    "vi": "Ma cà rồng có ý tốt, nhưng chẳng bao giờ mang theo rượu.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "vampires: ma cà rồng",
+      "wine: rượu vang"
+     ]
+    }
+   },
+   {
+    "en": "Do wasps mean well, or is it personal?",
+    "vi": "Ong vò vẽ có ý tốt, hay là thù riêng vậy?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn",
+     "points": [
+      "wasps: ong vò vẽ",
+      "personal: cá nhân"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Your mom reorganized my kitchen.",
+      "vi": "Mẹ anh sắp xếp lại bếp của em rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "She means well.",
+      "vi": "Mẹ có ý tốt mà."
+     },
+     {
+      "speaker": "A",
+      "en": "I can't find the pans.",
+      "vi": "Em tìm không ra mấy cái chảo."
+     },
+     {
+      "speaker": "B",
+      "en": "Check the garden.",
+      "vi": "Ra vườn coi thử."
+     }
+    ],
+    "grammar": {
+     "structure": "Mẹ chồng dọn bếp",
+     "points": [
+      "kitchen: căn bếp",
+      "pans: cái chảo"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I know your intentions are good, but stop helping.",
+     "hint": "Dùng I know you, but stop helping.",
+     "sampleAnswer": "I know you mean well, but stop helping."
+    },
+    {
+     "prompt": "His intentions were good, but he made it worse.",
+     "hint": "Dùng He, but he made it worse, quá khứ.",
+     "sampleAnswer": "He meant well, but he made it worse."
+    },
+    {
+     "prompt": "My parents have good intentions, but they worry too much.",
+     "hint": "Dùng My parents, but they worry too much.",
+     "sampleAnswer": "My parents mean well, but they worry too much."
+    }
+   ],
+   "sampleSentences": [
+    "I'm sure she means well.",
+    "Sorry, I meant well."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1090,
+  "phrase": "be after something",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/bi ˈæftɚ ˈsʌmθɪŋ/",
+   "ipaTokens": [
+    {
+     "word": "be",
+     "ipa": "bi"
+    },
+    {
+     "word": "after",
+     "ipa": "ˈæftɚ"
+    },
+    {
+     "word": "something",
+     "ipa": "ˈsʌmθɪŋ"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của after và something."
+  },
+  "meanings": [
+   {
+    "vi": "Đang tìm kiếm, muốn mua thứ gì đó",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Nhắm tới, muốn chiếm lấy thứ gì đó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Con mèo cúi thấp người, mắt khoá chặt vào con chim.",
+   "usagePatterns": [
+    {
+     "pattern": "what are you after?",
+     "note": "Bạn tìm gì?",
+     "example": {
+      "en": "What kind of phone are you after?",
+      "vi": "Bạn đang tìm loại điện thoại nào?",
+      "grammar": {
+       "structure": "Câu hỏi với what kind of",
+       "points": [
+        "phone: điện thoại",
+        "kind: loại"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be after + tiền/ai/cái gì",
+     "note": "Nhắm vào.",
+     "example": {
+      "en": "He's only after your money.",
+      "vi": "Anh ta chỉ nhắm vào tiền của bạn thôi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, only nhấn mạnh",
+       "points": [
+        "money: tiền",
+        "only: chỉ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Người bán hàng hay hỏi. Kiểu Mỹ thường hơn: looking for.",
+    "Bị truy đuổi cũng nói: The police are after him."
+   ],
+   "commonMistakes": [
+    "Nói “I after a jacket”. Thiếu động từ be."
+   ],
+   "contrasts": [
+    {
+     "phrase": "look after",
+     "difference": "Look after là chăm sóc, trông nom."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "look for",
+     "nuance": "Tìm kiếm."
+    },
+    {
+     "phrase": "go for",
+     "nuance": "Nhắm lấy."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "come across",
+     "nuance": "Tình cờ gặp."
+    },
+    {
+     "phrase": "have no interest in",
+     "nuance": "Không hứng thú với."
+    }
+   ],
+   "collocations": [
+    "what are you after?",
+    "after your money",
+    "the police are after him",
+    "after the same job"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "am after",
+    "is after",
+    "are after",
+    "I'm after",
+    "he's after",
+    "she's after",
+    "they're after",
+    "you're after",
+    "was after",
+    "are you after",
+    "were after",
+    "is he after",
+    "only after",
+    "is she after",
+    "we're after",
+    "are they after"
+   ],
+   "grammarNote": "Chia be: am, is, are, was, were. After giữ nguyên."
+  },
+  "examples": [
+   {
+    "en": "The squirrels are after my wallet, not the nuts.",
+    "vi": "Bầy sóc nhắm vào cái ví của tôi, chứ không phải mấy hạt dẻ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, not + danh từ",
+     "points": [
+      "squirrels: con sóc",
+      "wallet: cái ví"
+     ]
+    }
+   },
+   {
+    "en": "I'm after a quiet life and a very shiny hat.",
+    "vi": "Tôi chỉ mong một cuộc sống yên tĩnh và một cái mũ thật bóng loáng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, tính từ + danh từ",
+     "points": [
+      "quiet: yên tĩnh",
+      "hat: cái mũ"
+     ]
+    }
+   },
+   {
+    "en": "My cousin is after the throne. We're a family of plumbers.",
+    "vi": "Anh họ tôi nhắm tới ngai vàng. Nhà tôi làm thợ ống nước.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "throne: ngai vàng",
+      "plumbers: thợ ống nước"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The seagull was after my fries, my dignity, and my hat.",
+    "vi": "Con hải âu nhắm vào khoai chiên, phẩm giá, và cái mũ của tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, liệt kê",
+     "points": [
+      "seagull: hải âu",
+      "dignity: phẩm giá"
+     ]
+    }
+   },
+   {
+    "en": "Three librarians are after me for a book about hiding.",
+    "vi": "Ba thủ thư đang truy lùng tôi vì một cuốn sách dạy cách trốn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, for + danh từ",
+     "points": [
+      "librarians: thủ thư",
+      "hiding: trốn"
+     ]
+    }
+   },
+   {
+    "en": "Is he after your heart, or just your air fryer?",
+    "vi": "Anh ấy muốn trái tim bạn, hay chỉ cái nồi chiên không dầu?",
+    "grammar": {
+     "structure": "Câu hỏi với be",
+     "points": [
+      "heart: trái tim",
+      "fryer: nồi chiên"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Khách và người bán hàng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "What are you after today?",
+      "vi": "Hôm nay anh tìm món gì?"
+     },
+     {
+      "speaker": "B",
+      "en": "A gift for my wife.",
+      "vi": "Quà cho vợ tôi."
+     },
+     {
+      "speaker": "A",
+      "en": "When is her birthday?",
+      "vi": "Sinh nhật chị ấy hôm nào?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yesterday. I need something big.",
+      "vi": "Hôm qua. Tôi cần món gì thật to."
+     }
+    ],
+    "grammar": {
+     "structure": "Tìm quà",
+     "points": [
+      "gift: món quà",
+      "wife: vợ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I'm looking for a used bike.",
+     "hint": "Dùng I'm, a used bike.",
+     "sampleAnswer": "I'm after a used bike."
+    },
+    {
+     "prompt": "Both of them want the same job.",
+     "hint": "Dùng Both of them are, the same job.",
+     "sampleAnswer": "Both of them are after the same job."
+    },
+    {
+     "prompt": "The police want to catch those thieves.",
+     "hint": "Dùng The police, those thieves.",
+     "sampleAnswer": "The police are after those thieves."
+    }
+   ],
+   "sampleSentences": [
+    "I think I know what he's after.",
+    "We're after something a little cheaper."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1091,
+  "phrase": "before my time",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/bɪˈfɔr maɪ taɪm/",
+   "ipaTokens": [
+    {
+     "word": "before",
+     "ipa": "bɪˈfɔr"
+    },
+    {
+     "word": "my",
+     "ipa": "maɪ"
+    },
+    {
+     "word": "time",
+     "ipa": "taɪm"
+    }
+   ],
+   "stressNote": "Nhấn vào my."
+  },
+  "meanings": [
+   {
+    "vi": "Trước thời của tôi",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tấm ảnh đen trắng trên tường, trong đó chưa có mình.",
+   "usagePatterns": [
+    {
+     "pattern": "that was before my time",
+     "note": "Lúc đó tôi chưa có mặt.",
+     "example": {
+      "en": "I don't know that band. It was before my time.",
+      "vi": "Tôi không biết ban nhạc đó. Trước thời tôi mà.",
+      "grammar": {
+       "structure": "Hiện tại đơn phủ định, quá khứ đơn",
+       "points": [
+        "band: ban nhạc",
+        "that: đó"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a little/way before my time",
+     "note": "Trước thời tôi một chút, rất lâu.",
+     "example": {
+      "en": "That was way before my time.",
+      "vi": "Chuyện đó xưa hơn thời tôi nhiều.",
+      "grammar": {
+       "structure": "Quá khứ đơn, way nhấn mạnh",
+       "points": [
+        "way: rất xa",
+        "that: chuyện đó"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Cũng dùng khi mình chưa vào công ty, chưa dọn tới."
+   ],
+   "commonMistakes": [
+    "Nói “before my age”. Phải là before my time."
+   ],
+   "contrasts": [
+    {
+     "phrase": "before my very eyes",
+     "difference": "Before my very eyes là ngay trước mắt tôi."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "before I was born",
+     "nuance": "Trước khi tôi ra đời."
+    },
+    {
+     "phrase": "too old for me to remember",
+     "nuance": "Xưa quá tôi không nhớ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "in my day",
+     "nuance": "Thời của tôi."
+    },
+    {
+     "phrase": "back when I was a kid",
+     "nuance": "Hồi tôi còn nhỏ."
+    }
+   ],
+   "collocations": [
+    "that was before my time",
+    "a little before my time",
+    "way before my time",
+    "before your time"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "before my time",
+    "before your time",
+    "before our time",
+    "before his time",
+    "before her time",
+    "before their time"
+   ],
+   "grammarNote": "Đổi my thành your, his, her, our, their."
+  },
+  "examples": [
+   {
+    "en": "Dinosaurs were before my time, but Grandpa has stories.",
+    "vi": "Khủng long có trước thời tôi, nhưng ông thì có chuyện để kể.",
+    "grammar": {
+     "structure": "Quá khứ đơn, but + mệnh đề",
+     "points": [
+      "dinosaurs: khủng long",
+      "stories: câu chuyện"
+     ]
+    }
+   },
+   {
+    "en": "\"Fire? That was before my time,\" said the oldest candle.",
+    "vi": "“Lửa hả? Trước thời tôi rồi”, cây nến già nhất nói.",
+    "grammar": {
+     "structure": "Quá khứ đơn, lời nói trực tiếp",
+     "points": [
+      "fire: lửa",
+      "candle: cây nến"
+     ]
+    }
+   },
+   {
+    "en": "The stain on the carpet was before my time. Ask the ghost.",
+    "vi": "Vết ố trên thảm có trước khi tôi dọn tới. Hỏi con ma đi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, câu mệnh lệnh",
+     "points": [
+      "stain: vết ố",
+      "ghost: con ma"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Good manners were before our time, said the raccoons politely.",
+    "vi": "Phép lịch sự là chuyện trước thời tụi tôi, bầy gấu mèo lễ phép nói.",
+    "grammar": {
+     "structure": "Quá khứ đơn, lời nói trực tiếp",
+     "points": [
+      "manners: phép lịch sự",
+      "politely: lễ phép"
+     ]
+    }
+   },
+   {
+    "en": "My knees belong to someone born way before my time.",
+    "vi": "Đầu gối của tôi là của ai đó sinh trước thời tôi rất lâu.",
+    "grammar": {
+     "structure": "Hiện tại đơn, cụm phân từ rút gọn",
+     "points": [
+      "knees: đầu gối",
+      "belong: thuộc về"
+     ]
+    }
+   },
+   {
+    "en": "Were cassettes before your time, or are you just being rude?",
+    "vi": "Băng cát xét có trước thời bạn thật, hay bạn đang chọc tôi?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, hiện tại tiếp diễn",
+     "points": [
+      "cassettes: băng cát xét",
+      "rude: bất lịch sự"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "What is that machine?",
+      "vi": "Cái máy đó là gì vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "A fax. It was before your time.",
+      "vi": "Máy fax. Trước thời bạn đó."
+     },
+     {
+      "speaker": "A",
+      "en": "Does anybody in the office need it?",
+      "vi": "Trong văn phòng có ai cần nó không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Only the plant. That's its chair.",
+      "vi": "Chỉ có chậu cây. Đó là ghế của nó."
+     }
+    ],
+    "grammar": {
+     "structure": "Cái máy cũ",
+     "points": [
+      "machine: cái máy",
+      "office: văn phòng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He was a star before I was born.",
+     "hint": "Dùng He was a star.",
+     "sampleAnswer": "He was a star before my time."
+    },
+    {
+     "prompt": "I didn't work here when that happened.",
+     "hint": "Dùng That happened.",
+     "sampleAnswer": "That happened before my time."
+    },
+    {
+     "prompt": "You're too young to remember that show.",
+     "hint": "Dùng That show was.",
+     "sampleAnswer": "That show was before your time."
+    }
+   ],
+   "sampleSentences": [
+    "Sorry, that was before my time.",
+    "The Beatles were a little before my time."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

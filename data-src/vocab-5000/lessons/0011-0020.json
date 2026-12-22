@@ -1,0 +1,2227 @@
+[
+ {
+  "id": 11,
+  "word": "buy",
+  "ipa": "ˈbaɪ",
+  "level": "A1",
+  "topics": [
+   "Giao tiếp & ý kiến",
+   "Mua sắm & tiền bạc"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, đọc như \"bai\". Đọc giống hệt by và bye."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "mua",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một phụ nữ đưa tiền cho người bán rau ở chợ ngoài trời",
+     "prompt": "A woman paying a vendor for a bag of fresh vegetables at an outdoor farmers market"
+    },
+    "examples": [
+     {
+      "collocation": "buy a car",
+      "collocationVi": "mua xe",
+      "en": "They want to buy a used car.",
+      "vi": "Họ muốn mua một chiếc xe cũ.",
+      "grammar": {
+       "structure": "S + want + to V + tân ngữ",
+       "points": [
+        "want đi với to + động từ nguyên thể",
+        "used đứng trước danh từ nghĩa là đã qua sử dụng"
+       ]
+      }
+     },
+     {
+      "collocation": "buy something for someone",
+      "collocationVi": "mua gì cho ai",
+      "en": "I bought this scarf for my sister.",
+      "vi": "Tôi mua cái khăn này cho em gái.",
+      "grammar": {
+       "structure": "S + V2 + tân ngữ + for + người",
+       "points": [
+        "bought là quá khứ của buy",
+        "for + người nhận món đồ"
+       ]
+      }
+     },
+     {
+      "collocation": "buy someone a drink",
+      "collocationVi": "mời ai uống nước",
+      "en": "Let me buy you a coffee.",
+      "vi": "Để tôi mời bạn một ly cà phê.",
+      "grammar": {
+       "structure": "Let me + V + người + đồ vật",
+       "points": [
+        "Let me dùng để đề nghị làm gì cho ai",
+        "người nhận đứng trước đồ vật thì không cần for"
+       ]
+      }
+     },
+     {
+      "collocation": "buy it online",
+      "collocationVi": "mua trên mạng",
+      "en": "You can buy it online for less.",
+      "vi": "Bạn mua trên mạng thì rẻ hơn.",
+      "grammar": {
+       "structure": "S + can + V + it + trạng từ",
+       "points": [
+        "online đứng sau tân ngữ, không cần on",
+        "for less nghĩa là với giá thấp hơn"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Quá khứ là bought, đọc /bɔːt/, chữ g và h câm. Đừng viết “buyed”."
+     },
+     {
+      "title": "Dễ nhầm với",
+      "body": "Pay là trả tiền, đi với for: pay for the tickets. Buy đi thẳng với món đồ: buy the tickets."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "get",
+      "nuance": "cách nói thường ngày nhất, nghĩa rộng hơn",
+      "en": "I need to get some milk.",
+      "vi": "Tôi cần mua ít sữa."
+     },
+     {
+      "phrase": "purchase",
+      "nuance": "trang trọng, hay gặp trên hóa đơn, thông báo",
+      "en": "You may purchase tickets at the door.",
+      "vi": "Quý khách có thể mua vé tại cửa."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "sell",
+      "nuance": "bán",
+      "en": "He sells fruit on the corner.",
+      "vi": "Anh ấy bán trái cây ở góc đường."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi muốn mua một cái áo khoác mới.",
+      "hint": "want to + buy",
+      "sampleAnswer": "I want to buy a new coat.",
+      "alsoCorrect": [
+       "I want to buy a new jacket."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy mua bánh mì mỗi sáng.",
+      "hint": "hiện tại đơn, ngôi thứ ba",
+      "sampleAnswer": "She buys bread every morning.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn mua cái này ở đâu?",
+      "hint": "Where did you + V",
+      "sampleAnswer": "Where did you buy this?",
+      "alsoCorrect": [
+       "Where did you buy that?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tin, thấy đáng tin",
+    "register": "thân mật",
+    "image": {
+     "alt": "Một người mẹ khoanh tay, nhướng mày nhìn đứa con dính đầy sô cô la",
+     "prompt": "A mother with crossed arms raising one eyebrow at a child whose face is covered in chocolate, playful mood"
+    },
+    "examples": [
+     {
+      "collocation": "don't buy it",
+      "collocationVi": "không tin đâu",
+      "en": "Sorry, I don't buy it.",
+      "vi": "Xin lỗi, tôi không tin đâu.",
+      "grammar": {
+       "structure": "S + don't + buy + it",
+       "points": [
+        "it chỉ câu chuyện hay lý do vừa nghe",
+        "nghĩa này hay dùng ở câu phủ định"
+       ]
+      }
+     },
+     {
+      "collocation": "buy that excuse",
+      "collocationVi": "tin lý do đó",
+      "en": "The boss won't buy that excuse.",
+      "vi": "Sếp sẽ không tin lý do đó đâu.",
+      "grammar": {
+       "structure": "S + won't + V + tân ngữ",
+       "points": [
+        "won't = will not",
+        "excuse ở đây là danh từ, nghĩa là cái cớ"
+       ]
+      }
+     },
+     {
+      "collocation": "buy someone's story",
+      "collocationVi": "tin chuyện của ai",
+      "en": "Did the police buy his story?",
+      "vi": "Cảnh sát có tin chuyện của anh ta không?",
+      "grammar": {
+       "structure": "Did + S + V + tân ngữ?",
+       "points": [
+        "the police luôn hiểu là số nhiều",
+        "sau did là động từ nguyên thể"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Thứ được tin luôn là lời nói: a story, an excuse, an explanation. Không nói buy a person."
+     },
+     {
+      "title": "Sắc thái",
+      "body": "Thân mật, có ý nghi ngờ. Trong văn viết trang trọng dùng believe hoặc accept."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "believe",
+      "nuance": "trung tính, dùng cho cả người và lời nói",
+      "en": "Nobody believed me.",
+      "vi": "Không ai tin tôi cả."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "doubt",
+      "nuance": "nghi ngờ",
+      "en": "I doubt he'll come.",
+      "vi": "Tôi không chắc là anh ấy sẽ đến."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi không tin câu chuyện của cô ấy.",
+      "hint": "don't + buy",
+      "sampleAnswer": "I don't buy her story.",
+      "alsoCorrect": [
+       "I'm not buying her story."
+      ]
+     },
+     {
+      "promptVi": "Giáo viên có tin điều đó không?",
+      "hint": "Did the teacher + V",
+      "sampleAnswer": "Did the teacher buy it?",
+      "alsoCorrect": [
+       "Did the teacher buy that?"
+      ]
+     },
+     {
+      "promptVi": "Không ai sẽ tin lý do đó đâu.",
+      "hint": "nobody will + V",
+      "sampleAnswer": "Nobody will buy that excuse.",
+      "alsoCorrect": [
+       "No one will buy that excuse."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "buyer",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người mua"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "bought"
+  ]
+ },
+ {
+  "id": 12,
+  "word": "minute",
+  "ipa": "ˈmɪnət",
+  "level": "A1",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Danh từ nhấn âm đầu, đọc /ˈmɪnɪt/, chữ u nghe như i ngắn. Tính từ minute (rất nhỏ) đọc khác: /maɪˈnuːt/."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "phút",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một đồng hồ treo tường lớn với kim phút màu cam nổi bật",
+     "prompt": "A large simple wall clock with a bright orange minute hand, a person waiting with a boiling egg pot nearby"
+    },
+    "examples": [
+     {
+      "collocation": "five minutes",
+      "collocationVi": "năm phút",
+      "en": "The bus leaves in five minutes.",
+      "vi": "Năm phút nữa xe buýt chạy.",
+      "grammar": {
+       "structure": "S + V(s) + in + khoảng thời gian",
+       "points": [
+        "in five minutes nghĩa là năm phút nữa",
+        "hiện tại đơn dùng cho giờ chạy cố định của xe"
+       ]
+      }
+     },
+     {
+      "collocation": "a ten-minute walk",
+      "collocationVi": "đi bộ mất mười phút",
+      "en": "It's a ten-minute walk from here.",
+      "vi": "Từ đây đi bộ mất mười phút.",
+      "grammar": {
+       "structure": "It's + a + tính từ ghép + danh từ",
+       "points": [
+        "minute không thêm s khi đứng trước danh từ khác",
+        "from here chỉ điểm bắt đầu"
+       ]
+      }
+     },
+     {
+      "collocation": "twenty minutes late",
+      "collocationVi": "trễ hai mươi phút",
+      "en": "She was twenty minutes late.",
+      "vi": "Cô ấy trễ hai mươi phút.",
+      "grammar": {
+       "structure": "S + was + số phút + late",
+       "points": [
+        "số phút đứng trước late",
+        "late là tính từ nên cần was"
+       ]
+      }
+     },
+     {
+      "collocation": "per minute",
+      "collocationVi": "mỗi phút",
+      "en": "He types eighty words per minute.",
+      "vi": "Anh ấy gõ tám mươi từ một phút.",
+      "grammar": {
+       "structure": "S + V(s) + số lượng + per + đơn vị",
+       "points": [
+        "per nghĩa là trên mỗi",
+        "sau per là danh từ số ít, không có a"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Viết tắt là min. Nói giờ kiểu Mỹ: ten minutes past three hoặc three ten đều là ba giờ mười."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cuộc họp kéo dài ba mươi phút.",
+      "hint": "last, quá khứ",
+      "sampleAnswer": "The meeting lasted thirty minutes.",
+      "alsoCorrect": [
+       "The meeting lasted for thirty minutes."
+      ]
+     },
+     {
+      "promptVi": "Luộc trứng trong bảy phút.",
+      "hint": "mệnh lệnh, boil",
+      "sampleAnswer": "Boil the eggs for seven minutes.",
+      "alsoCorrect": [
+       "Boil the egg for seven minutes."
+      ]
+     },
+     {
+      "promptVi": "Chúng ta còn mười phút.",
+      "hint": "have + left",
+      "sampleAnswer": "We have ten minutes left.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "một lát, chút",
+    "register": "thân mật",
+    "image": {
+     "alt": "Một nhân viên giơ một ngón tay ra hiệu chờ trong lúc nghe điện thoại",
+     "prompt": "An office worker on the phone smiling and holding up one finger to ask a visitor to wait a moment"
+    },
+    "examples": [
+     {
+      "collocation": "wait a minute",
+      "collocationVi": "chờ chút",
+      "en": "Wait a minute, I forgot my bag.",
+      "vi": "Chờ chút, tôi quên cái túi.",
+      "grammar": {
+       "structure": "V + a minute, câu kể",
+       "points": [
+        "wait ở dạng mệnh lệnh",
+        "forgot là quá khứ của forget"
+       ]
+      }
+     },
+     {
+      "collocation": "have a minute",
+      "collocationVi": "có chút thời gian",
+      "en": "Do you have a minute to talk?",
+      "vi": "Bạn có chút thời gian nói chuyện không?",
+      "grammar": {
+       "structure": "Do + S + have + a minute + to V?",
+       "points": [
+        "cách xin gặp ai rất lịch sự",
+        "to talk cho biết cần thời gian để làm gì"
+       ]
+      }
+     },
+     {
+      "collocation": "any minute",
+      "collocationVi": "sắp, bất cứ lúc nào",
+      "en": "They'll be here any minute.",
+      "vi": "Họ sắp tới rồi.",
+      "grammar": {
+       "structure": "S + will be + here + any minute",
+       "points": [
+        "any minute hoặc any minute now nghĩa là sắp ngay",
+        "không có giới từ trước any"
+       ]
+      }
+     },
+     {
+      "collocation": "the minute",
+      "collocationVi": "ngay khi",
+      "en": "Call me the minute you land.",
+      "vi": "Gọi cho tôi ngay khi bạn hạ cánh.",
+      "grammar": {
+       "structure": "V + the minute + S + V",
+       "points": [
+        "the minute dùng như as soon as",
+        "land ở hiện tại đơn dù nói về tương lai"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Không phải đúng sáu mươi giây. Just a minute có thể là vài giây hoặc vài phút."
+     },
+     {
+      "title": "Dễ nhầm với",
+      "body": "Wait a minute! nói với giọng ngạc nhiên thì nghĩa là khoan đã, có gì đó không đúng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "second",
+      "nuance": "ngắn hơn một chút, dùng y như minute",
+      "en": "Hold on a second.",
+      "vi": "Chờ một tí."
+     },
+     {
+      "phrase": "moment",
+      "nuance": "lịch sự hơn, hay nghe qua điện thoại",
+      "en": "One moment, please.",
+      "vi": "Xin chờ một lát."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cho tôi một chút.",
+      "hint": "give + người + a minute",
+      "sampleAnswer": "Give me a minute.",
+      "alsoCorrect": [
+       "Just give me a minute."
+      ]
+     },
+     {
+      "promptVi": "Tôi sẽ quay lại sau một lát.",
+      "hint": "be back, in a minute",
+      "sampleAnswer": "I'll be back in a minute.",
+      "alsoCorrect": [
+       "I'll come back in a minute."
+      ]
+     },
+     {
+      "promptVi": "Bạn có rảnh một chút không?",
+      "hint": "have a minute",
+      "sampleAnswer": "Do you have a minute?",
+      "alsoCorrect": [
+       "Do you have a minute to spare?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 13,
+  "word": "attention",
+  "ipa": "əˈtɛnʃən",
+  "level": "A2",
+  "topics": [
+   "Học tập & trường lớp",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-TEN-shun”. Đuôi “tion” đọc là “shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự chú ý, để ý",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cả lớp học sinh nhìn chăm chú lên cô giáo đang chỉ vào quả địa cầu",
+     "prompt": "A class of children all looking closely at a teacher who is pointing at a globe"
+    },
+    "examples": [
+     {
+      "collocation": "pay attention",
+      "collocationVi": "chú ý",
+      "en": "Please pay attention in class.",
+      "vi": "Trong lớp hãy chú ý nhé.",
+      "grammar": {
+       "structure": "Please + V + tân ngữ",
+       "points": [
+        "attention luôn đi với động từ pay",
+        "không thêm the hay an trước attention"
+       ]
+      }
+     },
+     {
+      "collocation": "pay attention to",
+      "collocationVi": "để ý tới, để ý",
+      "en": "Pay attention to the road signs.",
+      "vi": "Hãy để ý các biển báo trên đường.",
+      "grammar": {
+       "structure": "Pay attention + to + danh từ",
+       "points": [
+        "cần to trước điều được chú ý",
+        "road đứng trước signs để nói loại biển báo"
+       ]
+      }
+     },
+     {
+      "collocation": "catch someone's attention",
+      "collocationVi": "làm ai chú ý, chú ý",
+      "en": "The red shoes caught my attention.",
+      "vi": "Đôi giày đỏ làm tôi chú ý.",
+      "grammar": {
+       "structure": "S + caught + tính từ sở hữu + attention",
+       "points": [
+        "caught là quá khứ của catch",
+        "shoes ở số nhiều vì là một đôi"
+       ]
+      }
+     },
+     {
+      "collocation": "attention to detail",
+      "collocationVi": "sự tỉ mỉ",
+      "en": "This job takes attention to detail.",
+      "vi": "Công việc này cần sự tỉ mỉ.",
+      "grammar": {
+       "structure": "S + takes + danh từ + to + danh từ",
+       "points": [
+        "take ở đây nghĩa là đòi hỏi",
+        "detail ở số ít trong cụm này"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Nghĩa cốt lõi",
+      "body": "Tiếng Việt là động từ \"chú ý\", tiếng Anh dùng cụm pay attention. Đừng nói attention me hay do attention."
+     },
+     {
+      "title": "Cách dùng",
+      "body": "Attention, please! hoặc May I have your attention? dùng để mở đầu thông báo trước đám đông."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "focus",
+      "nuance": "tập trung vào một việc trong thời gian dài",
+      "en": "I lost my focus after lunch.",
+      "vi": "Sau bữa trưa tôi mất tập trung."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn không chú ý gì cả.",
+      "hint": "hiện tại tiếp diễn",
+      "sampleAnswer": "You're not paying attention.",
+      "alsoCorrect": [
+       "You aren't paying any attention."
+      ]
+     },
+     {
+      "promptVi": "Hãy chú ý tới lời cô ấy nói.",
+      "hint": "pay attention to + what",
+      "sampleAnswer": "Pay attention to what she says.",
+      "alsoCorrect": [
+       "Pay attention to what she's saying."
+      ]
+     },
+     {
+      "promptVi": "Biển báo đó làm tôi chú ý.",
+      "hint": "catch, quá khứ",
+      "sampleAnswer": "That sign caught my attention.",
+      "alsoCorrect": [
+       "The sign caught my attention."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự quan tâm, được để ý",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một chú chó con đặt chân lên đầu gối chủ đang đọc báo",
+     "prompt": "A puppy placing its paw on the knee of its owner who is reading a newspaper, asking to be noticed"
+    },
+    "examples": [
+     {
+      "collocation": "need attention",
+      "collocationVi": "cần được quan tâm",
+      "en": "Young children need a lot of attention.",
+      "vi": "Trẻ nhỏ cần được quan tâm nhiều.",
+      "grammar": {
+       "structure": "S + need + a lot of + danh từ",
+       "points": [
+        "attention không đếm được nên không thêm s",
+        "children là số nhiều của child"
+       ]
+      }
+     },
+     {
+      "collocation": "for attention",
+      "collocationVi": "để được chú ý",
+      "en": "He only cries for attention.",
+      "vi": "Thằng bé khóc chỉ để được chú ý.",
+      "grammar": {
+       "structure": "S + V(s) + for + danh từ",
+       "points": [
+        "for attention nghĩa là để được chú ý",
+        "cries là cry đổi y thành “ies”"
+       ]
+      }
+     },
+     {
+      "collocation": "center of attention",
+      "collocationVi": "tâm điểm chú ý",
+      "en": "She loves being the center of attention.",
+      "vi": "Cô ấy thích làm tâm điểm chú ý.",
+      "grammar": {
+       "structure": "S + love + V-ing",
+       "points": [
+        "love đi được với V-ing",
+        "the center of attention luôn có the"
+       ]
+      }
+     },
+     {
+      "collocation": "medical attention",
+      "collocationVi": "chăm sóc y tế",
+      "en": "That cut needs medical attention.",
+      "vi": "Vết cắt đó cần được chăm sóc y tế.",
+      "grammar": {
+       "structure": "S + needs + tính từ + danh từ",
+       "points": [
+        "cut ở đây là danh từ, nghĩa là vết cắt",
+        "medical đứng trước attention"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Attention seeker là người thích gây chú ý, nghe có ý chê."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "care",
+      "nuance": "sự chăm sóc, thiên về việc làm cụ thể",
+      "en": "The baby needs special care.",
+      "vi": "Em bé cần được chăm sóc đặc biệt."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "neglect",
+      "nuance": "sự bỏ mặc",
+      "en": "The garden died from neglect.",
+      "vi": "Khu vườn chết vì bị bỏ mặc."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Con mèo muốn được chú ý.",
+      "hint": "want attention",
+      "sampleAnswer": "The cat wants attention.",
+      "alsoCorrect": [
+       "The cat wants some attention."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy không thích được chú ý.",
+      "hint": "the attention",
+      "sampleAnswer": "He doesn't like the attention.",
+      "alsoCorrect": [
+       "He doesn't like attention."
+      ]
+     },
+     {
+      "promptVi": "Bạn cần được chăm sóc y tế ngay.",
+      "hint": "medical attention, right away",
+      "sampleAnswer": "You need medical attention right away.",
+      "alsoCorrect": [
+       "You need medical attention right now."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "attentive",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "chăm chú, ân cần"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 14,
+  "word": "used to",
+  "ipa": "ˈjuːzd ˈtuː",
+  "level": "A2",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Đọc liền thành “YOOS-tuh”. Âm d gần như biến mất, s đọc là /s/ chứ không phải /z/."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ khuyết thiếu",
+    "meaningVi": "đã làm gì đó trong quá khứ nhưng giờ không làm nữa",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người đàn ông xem album ảnh cũ chụp mình thời trẻ chơi đàn guitar",
+     "prompt": "A middle aged man looking at an old photo album showing his younger self playing guitar in a band"
+    },
+    "examples": [
+     {
+      "collocation": "used to live",
+      "collocationVi": "trước đây sống, từng sống",
+      "en": "We used to live near the ocean.",
+      "vi": "Trước đây chúng tôi sống gần biển.",
+      "grammar": {
+       "structure": "S + used to + V",
+       "points": [
+        "used to giữ nguyên với mọi chủ ngữ",
+        "sau used to là động từ nguyên thể"
+       ]
+      }
+     },
+     {
+      "collocation": "used to be",
+      "collocationVi": "trước đây là, từng là",
+      "en": "This restaurant used to be a bank.",
+      "vi": "Nhà hàng này trước đây là ngân hàng.",
+      "grammar": {
+       "structure": "S + used to be + danh từ",
+       "points": [
+        "dùng được cho cả trạng thái, không chỉ thói quen",
+        "ý là bây giờ không còn như vậy"
+       ]
+      }
+     },
+     {
+      "collocation": "didn't use to",
+      "collocationVi": "trước đây không, trước đây",
+      "en": "I didn't use to like coffee.",
+      "vi": "Trước đây tôi không thích cà phê.",
+      "grammar": {
+       "structure": "S + didn't + use to + V",
+       "points": [
+        "có didn't rồi nên use bỏ d",
+        "câu này ngụ ý bây giờ đã thích"
+       ]
+      }
+     },
+     {
+      "collocation": "did you use to",
+      "collocationVi": "trước đây bạn có",
+      "en": "Did you use to play sports?",
+      "vi": "Trước đây bạn có chơi thể thao không?",
+      "grammar": {
+       "structure": "Did + S + use to + V?",
+       "points": [
+        "câu hỏi cũng bỏ d",
+        "trả lời ngắn là Yes, I did"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Nghĩa cốt lõi",
+      "body": "Chỉ nói về quá khứ. Thói quen ở hiện tại dùng usually: I usually walk to work."
+     },
+     {
+      "title": "Dễ nhầm với",
+      "body": "I used to work here là trước đây tôi làm ở đây. I am used to working here là tôi đã quen làm ở đây."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Trước đây tôi hút thuốc.",
+      "hint": "used to + V",
+      "sampleAnswer": "I used to smoke.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tóc cô ấy trước đây rất dài.",
+      "hint": "used to be",
+      "sampleAnswer": "Her hair used to be very long.",
+      "alsoCorrect": [
+       "Her hair used to be really long."
+      ]
+     },
+     {
+      "promptVi": "Trước đây anh ấy không nấu ăn.",
+      "hint": "didn't use to",
+      "sampleAnswer": "He didn't use to cook.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "đã làm nhiều lần nên không còn lạ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người mặc áo ấm thản nhiên ăn kem giữa trời tuyết",
+     "prompt": "A cheerful person in a warm coat calmly eating ice cream while snow falls around them"
+    },
+    "examples": [
+     {
+      "collocation": "be used to",
+      "collocationVi": "quen với",
+      "en": "I'm used to the noise by now.",
+      "vi": "Giờ tôi quen với tiếng ồn rồi.",
+      "grammar": {
+       "structure": "S + be + used to + danh từ",
+       "points": [
+        "luôn có be ở trước",
+        "by now nghĩa là tới bây giờ"
+       ]
+      }
+     },
+     {
+      "collocation": "be used to doing",
+      "collocationVi": "quen làm gì, quen",
+      "en": "She's used to getting up early.",
+      "vi": "Cô ấy quen dậy sớm rồi.",
+      "grammar": {
+       "structure": "S + be + used to + V-ing",
+       "points": [
+        "to ở đây là giới từ nên sau nó là V-ing",
+        "getting nhân đôi chữ t"
+       ]
+      }
+     },
+     {
+      "collocation": "get used to",
+      "collocationVi": "quen với, dần quen",
+      "en": "You'll get used to the cold.",
+      "vi": "Rồi bạn sẽ quen với cái lạnh.",
+      "grammar": {
+       "structure": "S + will + get used to + danh từ",
+       "points": [
+        "get nói về quá trình trở nên quen",
+        "the cold là danh từ, nghĩa là cái lạnh"
+       ]
+      }
+     },
+     {
+      "collocation": "not used to",
+      "collocationVi": "chưa quen",
+      "en": "My feet aren't used to these boots.",
+      "vi": "Chân tôi chưa quen đôi ủng này.",
+      "grammar": {
+       "structure": "S + aren't + used to + danh từ",
+       "points": [
+        "feet là số nhiều của foot nên dùng aren't",
+        "these đi với danh từ số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Đổi thì ở be hoặc get: I was used to it, I got used to it, I'm getting used to it."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "accustomed to",
+      "nuance": "cùng nghĩa, trang trọng hơn",
+      "en": "He is accustomed to long flights.",
+      "vi": "Ông ấy quen với những chuyến bay dài."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi chưa quen lái xe ban đêm.",
+      "hint": "not used to + V-ing",
+      "sampleAnswer": "I'm not used to driving at night.",
+      "alsoCorrect": [
+       "I am not used to driving at night."
+      ]
+     },
+     {
+      "promptVi": "Bọn trẻ đã quen với trường mới.",
+      "hint": "be used to + danh từ",
+      "sampleAnswer": "The kids are used to their new school.",
+      "alsoCorrect": [
+       "The kids are used to the new school."
+      ]
+     },
+     {
+      "promptVi": "Tôi đang dần quen với đồ ăn ở đây.",
+      "hint": "getting used to",
+      "sampleAnswer": "I'm getting used to the food here.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "use to"
+  ]
+ },
+ {
+  "id": 15,
+  "word": "appreciate",
+  "ipa": "əˈpriːʃiːeɪt",
+  "level": "B1",
+  "topics": [
+   "Cảm xúc & tính cách",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-PREE-shee-ate”. Chữ c đọc như \"sh\"."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "biết ơn, cảm kích",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một cụ bà nắm tay cảm ơn cậu thanh niên vừa giúp xách túi đồ",
+     "prompt": "An elderly woman gratefully holding the hand of a young man who carried her grocery bags to the door"
+    },
+    "examples": [
+     {
+      "collocation": "appreciate your help",
+      "collocationVi": "cảm ơn sự giúp đỡ",
+      "en": "I really appreciate your help.",
+      "vi": "Tôi thật sự cảm kích sự giúp đỡ của bạn.",
+      "grammar": {
+       "structure": "S + really + V + tân ngữ",
+       "points": [
+        "appreciate đi thẳng với tân ngữ là một việc, không cần for",
+        "really đứng trước động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "appreciate it",
+      "collocationVi": "cảm ơn nhé",
+      "en": "Thanks for the ride. I appreciate it.",
+      "vi": "Cảm ơn đã cho đi nhờ. Tôi biết ơn lắm.",
+      "grammar": {
+       "structure": "S + appreciate + it",
+       "points": [
+        "nghĩa này cần có tân ngữ, đừng bỏ it",
+        "Thanks for + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "feel appreciated",
+      "collocationVi": "thấy được trân trọng",
+      "en": "The workers don't feel appreciated here.",
+      "vi": "Nhân viên ở đây không thấy được trân trọng.",
+      "grammar": {
+       "structure": "S + don't + feel + V3",
+       "points": [
+        "appreciated dùng như tính từ, tả cảm giác",
+        "feel + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "would appreciate it if",
+      "collocationVi": "sẽ rất biết ơn nếu",
+      "en": "I'd appreciate it if you called first.",
+      "vi": "Tôi sẽ rất biết ơn nếu bạn gọi trước.",
+      "grammar": {
+       "structure": "S + would appreciate + it + if + S + V2",
+       "points": [
+        "cách nhờ lịch sự, luôn có it trước if",
+        "called ở quá khứ để nghe nhẹ nhàng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Thank đi với người: Thank you for coming. Appreciate đi với việc: I appreciate you coming hoặc I appreciate your help."
+     },
+     {
+      "title": "Sắc thái",
+      "body": "Nói I appreciate it sau Thank you nghe chân thành hơn chỉ nói Thank you."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "be grateful for",
+      "nuance": "biết ơn, tình cảm sâu hơn",
+      "en": "We're grateful for your support.",
+      "vi": "Chúng tôi biết ơn sự ủng hộ của bạn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "take for granted",
+      "nuance": "coi là đương nhiên",
+      "en": "Don't take your health for granted.",
+      "vi": "Đừng coi sức khỏe là điều đương nhiên."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi rất cảm kích thời gian của bạn.",
+      "hint": "your time",
+      "sampleAnswer": "I really appreciate your time.",
+      "alsoCorrect": [
+       "I appreciate your time very much."
+      ]
+     },
+     {
+      "promptVi": "Cảm ơn bạn đã đợi, tôi rất biết ơn.",
+      "hint": "Thank you for + V-ing, appreciate it",
+      "sampleAnswer": "Thank you for waiting. I appreciate it.",
+      "alsoCorrect": [
+       "Thank you for waiting. I really appreciate it."
+      ]
+     },
+     {
+      "promptVi": "Mẹ tôi sẽ rất vui nếu bạn gọi cho bà.",
+      "hint": "would appreciate it if",
+      "sampleAnswer": "My mom would appreciate it if you called her.",
+      "alsoCorrect": [
+       "My mother would appreciate it if you called her."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "hiểu, thấy hay",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai người đứng ngắm bức tranh phong cảnh trong bảo tàng, vẻ say mê",
+     "prompt": "Two visitors admiring a large landscape painting in a quiet museum gallery"
+    },
+    "examples": [
+     {
+      "collocation": "appreciate art",
+      "collocationVi": "biết thưởng thức nghệ thuật",
+      "en": "You don't need money to appreciate art.",
+      "vi": "Không cần có tiền mới biết thưởng thức nghệ thuật.",
+      "grammar": {
+       "structure": "S + don't need + danh từ + to V",
+       "points": [
+        "to appreciate cho biết cần tiền để làm gì",
+        "you ở đây chỉ mọi người nói chung"
+       ]
+      }
+     },
+     {
+      "collocation": "fully appreciate",
+      "collocationVi": "hiểu hết",
+      "en": "He doesn't fully appreciate the danger.",
+      "vi": "Anh ấy không hiểu hết mức độ nguy hiểm.",
+      "grammar": {
+       "structure": "S + doesn't + fully + V + tân ngữ",
+       "points": [
+        "fully đứng trước động từ",
+        "nghĩa ở đây là hiểu tầm quan trọng của việc gì"
+       ]
+      }
+     },
+     {
+      "collocation": "learn to appreciate",
+      "collocationVi": "học được cách trân trọng",
+      "en": "I learned to appreciate quiet mornings.",
+      "vi": "Tôi học được cách trân trọng những buổi sáng yên tĩnh.",
+      "grammar": {
+       "structure": "S + learned + to V + tân ngữ",
+       "points": [
+        "learn đi với to + động từ nguyên thể",
+        "mornings số nhiều vì nói về nhiều buổi"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Trong tài chính, appreciate không có tân ngữ nghĩa là tăng giá: The house has appreciated."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "enjoy",
+      "nuance": "thích thú, không cần hiểu sâu",
+      "en": "We enjoyed the concert.",
+      "vi": "Chúng tôi rất thích buổi hòa nhạc."
+     },
+     {
+      "phrase": "value",
+      "nuance": "coi trọng",
+      "en": "I value her opinion.",
+      "vi": "Tôi coi trọng ý kiến của cô ấy."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy biết thưởng thức rượu ngon.",
+      "hint": "appreciate + good wine",
+      "sampleAnswer": "She appreciates good wine.",
+      "alsoCorrect": [
+       "She knows how to appreciate good wine."
+      ]
+     },
+     {
+      "promptVi": "Bạn không hiểu hết vấn đề.",
+      "hint": "fully appreciate",
+      "sampleAnswer": "You don't fully appreciate the problem.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Trẻ con hiếm khi thấy bảo tàng hay.",
+      "hint": "rarely",
+      "sampleAnswer": "Kids rarely appreciate museums.",
+      "alsoCorrect": [
+       "Children rarely appreciate museums."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "appreciation",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự cảm kích, sự thưởng thức"
+   },
+   {
+    "word": "appreciative",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tỏ ra biết ơn"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 16,
+  "word": "signal",
+  "ipa": "ˈsɪgnəl",
+  "level": "B1",
+  "topics": [
+   "Công nghệ & internet",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu. Chữ g đọc rõ: “SIG-nul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "dấu hiệu, tín hiệu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người giơ điện thoại lên cao trên đỉnh đồi để bắt sóng",
+     "prompt": "A hiker on a hilltop holding a phone high in the air trying to catch a signal, small signal bars icon above"
+    },
+    "examples": [
+     {
+      "collocation": "a phone signal",
+      "collocationVi": "sóng điện thoại, sóng",
+      "en": "There's no signal in the basement.",
+      "vi": "Dưới tầng hầm không có sóng.",
+      "grammar": {
+       "structure": "There's + no + danh từ + nơi chốn",
+       "points": [
+        "no đứng ngay trước danh từ, không cần a",
+        "in the basement chỉ nơi chốn"
+       ]
+      }
+     },
+     {
+      "collocation": "a warning signal",
+      "collocationVi": "dấu hiệu cảnh báo",
+      "en": "Chest pain can be a warning signal.",
+      "vi": "Đau ngực có thể là dấu hiệu cảnh báo.",
+      "grammar": {
+       "structure": "S + can be + danh từ",
+       "points": [
+        "can nói về khả năng",
+        "pain ở đây không đếm được nên không có a"
+       ]
+      }
+     },
+     {
+      "collocation": "a clear signal",
+      "collocationVi": "tín hiệu rõ ràng",
+      "en": "His silence was a clear signal.",
+      "vi": "Sự im lặng của anh ấy là tín hiệu rõ ràng.",
+      "grammar": {
+       "structure": "S + was + a + tính từ + danh từ",
+       "points": [
+        "silence là danh từ của silent",
+        "clear đứng trước signal"
+       ]
+      }
+     },
+     {
+      "collocation": "mixed signals",
+      "collocationVi": "lúc thế này lúc thế khác, tín hiệu lẫn lộn",
+      "en": "She keeps sending me mixed signals.",
+      "vi": "Cô ấy cứ lúc thế này lúc thế khác với tôi.",
+      "grammar": {
+       "structure": "S + keep + V-ing + người + tân ngữ",
+       "points": [
+        "keep + V-ing nghĩa là cứ làm mãi",
+        "mixed signals luôn ở số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Turn signal là đèn xi nhan của xe. Traffic signal là đèn giao thông, cách nói trang trọng của traffic light."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "sign",
+      "nuance": "dấu hiệu nói chung, không cần ai cố ý gửi",
+      "en": "Yawning is a sign of boredom.",
+      "vi": "Ngáp là dấu hiệu của sự chán."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Điện thoại của tôi không có sóng.",
+      "hint": "no signal",
+      "sampleAnswer": "My phone has no signal.",
+      "alsoCorrect": [
+       "My phone doesn't have a signal."
+      ]
+     },
+     {
+      "promptVi": "Đây là tín hiệu để bắt đầu.",
+      "hint": "the signal to + V",
+      "sampleAnswer": "This is the signal to start.",
+      "alsoCorrect": [
+       "This is the signal to begin."
+      ]
+     },
+     {
+      "promptVi": "Tín hiệu ở đây rất yếu.",
+      "hint": "weak",
+      "sampleAnswer": "The signal is very weak here.",
+      "alsoCorrect": [
+       "The signal here is very weak."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "ra hiệu, báo hiệu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một cảnh sát giao thông giơ tay ra hiệu cho xe dừng lại",
+     "prompt": "A traffic officer in a bright vest raising one hand to signal cars to stop at an intersection"
+    },
+    "examples": [
+     {
+      "collocation": "signal to someone",
+      "collocationVi": "ra hiệu cho ai, ra hiệu",
+      "en": "The waiter signaled to us from the door.",
+      "vi": "Người phục vụ ra hiệu cho chúng tôi từ phía cửa.",
+      "grammar": {
+       "structure": "S + signaled + to + người",
+       "points": [
+        "cần to trước người nhận",
+        "cách viết Mỹ là signaled, chỉ một chữ l"
+       ]
+      }
+     },
+     {
+      "collocation": "signal for someone to",
+      "collocationVi": "ra hiệu cho ai làm gì, ra hiệu",
+      "en": "She signaled for him to be quiet.",
+      "vi": "Cô ấy ra hiệu cho anh ấy im lặng.",
+      "grammar": {
+       "structure": "S + signaled + for + O + to V",
+       "points": [
+        "for + người + to + động từ nguyên thể",
+        "him là tân ngữ của he"
+       ]
+      }
+     },
+     {
+      "collocation": "signal a change",
+      "collocationVi": "báo hiệu sự thay đổi",
+      "en": "Dark clouds signal a change in the weather.",
+      "vi": "Mây đen báo hiệu thời tiết sắp thay đổi.",
+      "grammar": {
+       "structure": "S + V + a change + in + danh từ",
+       "points": [
+        "clouds số nhiều nên signal không thêm s",
+        "change đi với in"
+       ]
+      }
+     },
+     {
+      "collocation": "signal before turning",
+      "collocationVi": "bật xi nhan trước khi rẽ",
+      "en": "Always signal before you turn left.",
+      "vi": "Luôn bật xi nhan trước khi rẽ trái.",
+      "grammar": {
+       "structure": "Always + V + before + S + V",
+       "points": [
+        "always đứng trước động từ mệnh lệnh",
+        "signal không cần tân ngữ khi nói về lái xe"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Khi lái xe, signal đứng một mình nghĩa là bật xi nhan."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "gesture",
+      "nuance": "ra hiệu bằng tay",
+      "en": "He gestured toward the exit.",
+      "vi": "Ông ấy chỉ tay về phía lối ra."
+     },
+     {
+      "phrase": "indicate",
+      "nuance": "cho thấy, trang trọng hơn",
+      "en": "The data indicate a problem.",
+      "vi": "Dữ liệu cho thấy có vấn đề."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Anh ấy ra hiệu cho tôi dừng lại.",
+      "hint": "signal for + người + to V",
+      "sampleAnswer": "He signaled for me to stop.",
+      "alsoCorrect": [
+       "He signaled me to stop."
+      ]
+     },
+     {
+      "promptVi": "Bạn quên bật xi nhan rồi.",
+      "hint": "forget to + V, quá khứ",
+      "sampleAnswer": "You forgot to signal.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tiếng chuông báo hiệu kết thúc trận đấu.",
+      "hint": "the bell, the end of",
+      "sampleAnswer": "The bell signaled the end of the game.",
+      "alsoCorrect": [
+       "The bell signaled the end of the match."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 17,
+  "word": "oppose",
+  "ipa": "əˈpoʊz",
+  "level": "B2",
+  "topics": [
+   "Chính trị & xã hội",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-POHZ”. Chữ s đọc là /z/."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "phản đối, chống lại",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người dân cầm biển phản đối trước công trường chặt cây",
+     "prompt": "Residents standing calmly with blank protest signs in front of a row of old trees and a parked bulldozer"
+    },
+    "examples": [
+     {
+      "collocation": "oppose a plan",
+      "collocationVi": "phản đối kế hoạch",
+      "en": "Many residents oppose the new highway plan.",
+      "vi": "Nhiều cư dân phản đối kế hoạch làm đường cao tốc mới.",
+      "grammar": {
+       "structure": "S + oppose + tân ngữ",
+       "points": [
+        "oppose đi thẳng với tân ngữ, không thêm to",
+        "residents số nhiều nên oppose không thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "strongly oppose",
+      "collocationVi": "kịch liệt phản đối",
+      "en": "The mayor strongly opposes any tax increase.",
+      "vi": "Thị trưởng kịch liệt phản đối mọi khoản tăng thuế.",
+      "grammar": {
+       "structure": "S + strongly + opposes + any + danh từ",
+       "points": [
+        "strongly đứng trước động từ",
+        "any ở câu khẳng định nghĩa là bất cứ"
+       ]
+      }
+     },
+     {
+      "collocation": "oppose the war",
+      "collocationVi": "phản đối chiến tranh",
+      "en": "His grandfather opposed the war from the start.",
+      "vi": "Ông của anh ấy phản đối cuộc chiến ngay từ đầu.",
+      "grammar": {
+       "structure": "S + opposed + tân ngữ + from the start",
+       "points": [
+        "opposed là quá khứ đơn, thêm d",
+        "from the start nghĩa là ngay từ đầu"
+       ]
+      }
+     },
+     {
+      "collocation": "oppose changing",
+      "collocationVi": "phản đối việc thay đổi",
+      "en": "She opposes changing the name of the school.",
+      "vi": "Cô ấy phản đối việc đổi tên trường.",
+      "grammar": {
+       "structure": "S + opposes + V-ing",
+       "points": [
+        "sau oppose dùng V-ing, không dùng to V",
+        "the name of the school là tên trường"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Oppose something nhưng be opposed to something. Đừng nói oppose to a plan hay oppose with a plan."
+     },
+     {
+      "title": "Sắc thái",
+      "body": "Hay gặp trong tin tức, chính trị. Nói chuyện thường ngày thì dùng be against: I'm against it."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "object to",
+      "nuance": "phản đối, thường bằng lời nói ra",
+      "en": "Nobody objected to the change.",
+      "vi": "Không ai phản đối sự thay đổi đó."
+     },
+     {
+      "phrase": "resist",
+      "nuance": "chống lại, không chịu làm theo",
+      "en": "Some employees resisted the new rules.",
+      "vi": "Một số nhân viên không chịu theo quy định mới."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "support",
+      "nuance": "ủng hộ",
+      "en": "Most voters support the bill.",
+      "vi": "Đa số cử tri ủng hộ dự luật."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bố mẹ cô ấy phản đối cuộc hôn nhân.",
+      "hint": "oppose + the marriage, quá khứ",
+      "sampleAnswer": "Her parents opposed the marriage.",
+      "alsoCorrect": [
+       "Her parents were opposed to the marriage."
+      ]
+     },
+     {
+      "promptVi": "Chúng tôi phản đối việc xây sân bay ở đây.",
+      "hint": "oppose + V-ing",
+      "sampleAnswer": "We oppose building an airport here.",
+      "alsoCorrect": [
+       "We are opposed to building an airport here."
+      ]
+     },
+     {
+      "promptVi": "Ai phản đối ý tưởng này?",
+      "hint": "who + V(s)",
+      "sampleAnswer": "Who opposes this idea?",
+      "alsoCorrect": [
+       "Who opposed this idea?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "opposition",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự phản đối"
+   },
+   {
+    "word": "opponent",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "đối thủ, người phản đối"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 18,
+  "word": "opposed",
+  "ipa": "əˈpoʊzd",
+  "level": "B2",
+  "topics": [
+   "Từ nối & trạng từ",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-POHZD”. Đuôi -ed đọc là /d/, không thêm âm tiết."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "giới từ",
+    "meaningVi": "chứ không phải là",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Hai con đường tách ra, một người chọn đường rợp bóng cây thay vì đường nhựa",
+     "prompt": "A person at a fork choosing a shady tree lined path instead of a busy paved road"
+    },
+    "examples": [
+     {
+      "collocation": "as opposed to",
+      "collocationVi": "chứ không phải, khác với",
+      "en": "I prefer texting, as opposed to calling.",
+      "vi": "Tôi thích nhắn tin hơn, chứ không phải gọi điện.",
+      "grammar": {
+       "structure": "S + prefer + V-ing, + as opposed to + V-ing",
+       "points": [
+        "hai vế so sánh phải cùng dạng, ở đây đều là V-ing",
+        "as opposed to luôn đi đủ ba chữ"
+       ]
+      }
+     },
+     {
+      "collocation": "as opposed to last year",
+      "collocationVi": "so với năm ngoái",
+      "en": "We hired ten people, as opposed to two last year.",
+      "vi": "Chúng tôi tuyển mười người, khác với hai người năm ngoái.",
+      "grammar": {
+       "structure": "S + V2 + số, + as opposed to + số",
+       "points": [
+        "dùng để đặt hai con số cạnh nhau",
+        "hired là quá khứ của hire"
+       ]
+      }
+     },
+     {
+      "collocation": "a fact, as opposed to an opinion",
+      "collocationVi": "sự thật chứ không phải ý kiến",
+      "en": "Give me facts, as opposed to opinions.",
+      "vi": "Hãy cho tôi sự thật chứ không phải ý kiến.",
+      "grammar": {
+       "structure": "V + tân ngữ, + as opposed to + danh từ",
+       "points": [
+        "facts và opinions cùng là danh từ số nhiều",
+        "Give me là câu mệnh lệnh"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nghĩa này chỉ có trong cụm cố định as opposed to. Hai bên của cụm phải cùng loại từ."
+     },
+     {
+      "title": "Sắc thái",
+      "body": "Hơi trang trọng. Khi nói thường, người Mỹ dùng instead of hoặc not."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "rather than",
+      "nuance": "nhẹ hơn, nói về lựa chọn",
+      "en": "He walks rather than drives.",
+      "vi": "Anh ấy đi bộ chứ không lái xe."
+     },
+     {
+      "phrase": "instead of",
+      "nuance": "thay vì, dùng hằng ngày",
+      "en": "Try tea instead of coffee.",
+      "vi": "Thử uống trà thay vì cà phê đi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi muốn thuê nhà chứ không phải mua.",
+      "hint": "as opposed to + V-ing",
+      "sampleAnswer": "I want to rent as opposed to buying.",
+      "alsoCorrect": [
+       "I want to rent, as opposed to buy."
+      ]
+     },
+     {
+      "promptVi": "Đây là kỹ năng chứ không phải tài năng.",
+      "hint": "a skill, a talent",
+      "sampleAnswer": "This is a skill, as opposed to a talent.",
+      "alsoCorrect": [
+       "It's a skill, as opposed to a talent."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy làm bán thời gian chứ không phải toàn thời gian.",
+      "hint": "part time, full time",
+      "sampleAnswer": "She works part time, as opposed to full time.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "phản đối, không đồng ý",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người lắc đầu giơ tay từ chối trong cuộc họp khi mọi người tán thành",
+     "prompt": "One person in a meeting shaking their head with a raised palm while the others nod in agreement"
+    },
+    "examples": [
+     {
+      "collocation": "be opposed to",
+      "collocationVi": "phản đối",
+      "en": "My parents are opposed to the idea.",
+      "vi": "Bố mẹ tôi phản đối ý tưởng đó.",
+      "grammar": {
+       "structure": "S + be + opposed to + danh từ",
+       "points": [
+        "opposed luôn cần be và to",
+        "my parents số nhiều nên dùng are"
+       ]
+      }
+     },
+     {
+      "collocation": "be opposed to doing",
+      "collocationVi": "phản đối việc làm gì",
+      "en": "He's opposed to selling the family farm.",
+      "vi": "Anh ấy phản đối việc bán nông trại của gia đình.",
+      "grammar": {
+       "structure": "S + be + opposed to + V-ing",
+       "points": [
+        "to là giới từ nên sau nó là V-ing",
+        "family đứng trước farm để bổ nghĩa"
+       ]
+      }
+     },
+     {
+      "collocation": "not opposed to",
+      "collocationVi": "không phản đối, cũng được",
+      "en": "I'm not opposed to moving if the pay is right.",
+      "vi": "Tôi không ngại chuyển nhà nếu lương hợp lý.",
+      "grammar": {
+       "structure": "S + be + not opposed to + V-ing + if + S + V",
+       "points": [
+        "hai phủ định tạo nghĩa có thể đồng ý",
+        "if + hiện tại đơn nêu điều kiện"
+       ]
+      }
+     },
+     {
+      "collocation": "strongly opposed",
+      "collocationVi": "phản đối mạnh mẽ",
+      "en": "The union is strongly opposed to longer hours.",
+      "vi": "Công đoàn phản đối mạnh mẽ việc tăng giờ làm.",
+      "grammar": {
+       "structure": "S + be + strongly + opposed to + danh từ",
+       "points": [
+        "strongly đứng giữa be và opposed",
+        "longer là so sánh hơn của long"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "I oppose it và I'm opposed to it cùng nghĩa. Oppose là động từ, không có to. Opposed là tính từ, cần to."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "against",
+      "nuance": "cách nói hằng ngày",
+      "en": "Are you for or against it?",
+      "vi": "Bạn ủng hộ hay phản đối?"
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "in favor of",
+      "nuance": "ủng hộ",
+      "en": "Most of us are in favor of the change.",
+      "vi": "Đa số chúng tôi ủng hộ sự thay đổi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi phản đối án tử hình.",
+      "hint": "be opposed to + the death penalty",
+      "sampleAnswer": "I'm opposed to the death penalty.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy không phản đối kế hoạch đó.",
+      "hint": "not opposed to",
+      "sampleAnswer": "She isn't opposed to the plan.",
+      "alsoCorrect": [
+       "She's not opposed to that plan."
+      ]
+     },
+     {
+      "promptVi": "Họ phản đối việc chặt cây này.",
+      "hint": "opposed to + V-ing, cut down",
+      "sampleAnswer": "They're opposed to cutting down this tree.",
+      "alsoCorrect": [
+       "They are opposed to cutting this tree down."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "oppose",
+    "partOfSpeech": "động từ",
+    "meaningVi": "phản đối"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 19,
+  "word": "brutal",
+  "ipa": "ˈbruːtəl",
+  "level": "C1",
+  "topics": [
+   "Chính trị & xã hội",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “BROO-tul”. Chữ t giữa hai nguyên âm đọc nhẹ như /d/."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "kinh khủng, cực hình (rất mệt, rất gắt); phũ (lời nói)",
+    "register": "thân mật",
+    "image": {
+     "alt": "Một người chạy bộ kiệt sức, mồ hôi ướt áo dưới nắng gắt",
+     "prompt": "An exhausted runner bent over with hands on knees under a blazing sun, sweat drops flying"
+    },
+    "examples": [
+     {
+      "collocation": "a brutal schedule",
+      "collocationVi": "lịch làm việc cực hình",
+      "en": "Residents at this hospital have a brutal schedule.",
+      "vi": "Bác sĩ nội trú ở bệnh viện này có lịch làm việc cực hình.",
+      "grammar": {
+       "structure": "S + have + a + tính từ + danh từ",
+       "points": [
+        "residents ở đây là bác sĩ nội trú",
+        "brutal đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "brutal heat",
+      "collocationVi": "cái nóng kinh khủng, kinh khủng",
+      "en": "The heat in July is absolutely brutal.",
+      "vi": "Cái nóng tháng Bảy đúng là kinh khủng.",
+      "grammar": {
+       "structure": "S + be + absolutely + tính từ",
+       "points": [
+        "brutal đã rất mạnh nên đi với absolutely, ít đi với very",
+        "in + tháng"
+       ]
+      }
+     },
+     {
+      "collocation": "brutal honesty",
+      "collocationVi": "thẳng thắn đến phũ",
+      "en": "I appreciate her brutal honesty about my writing.",
+      "vi": "Tôi biết ơn cô ấy đã thẳng thắn đến phũ về bài viết của tôi.",
+      "grammar": {
+       "structure": "S + V + tính từ sở hữu + danh từ + about + danh từ",
+       "points": [
+        "honesty là danh từ của honest",
+        "about nêu điều được nói tới"
+       ]
+      }
+     },
+     {
+      "collocation": "a brutal workout",
+      "collocationVi": "buổi tập cực mệt, muốn chết",
+      "en": "That workout was brutal, but I feel great.",
+      "vi": "Buổi tập đó muốn chết, nhưng tôi thấy rất khỏe.",
+      "grammar": {
+       "structure": "S + was + tính từ, but + S + V",
+       "points": [
+        "but nối hai ý trái ngược",
+        "feel + tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Đây là cách nói phóng đại thân mật, không có nghĩa bạo lực. Nói về thời tiết, công việc, bài thi, lời nhận xét."
+     },
+     {
+      "title": "Cách dùng",
+      "body": "Brutally honest là thẳng thắn đến mức phũ: Let me be brutally honest."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "grueling",
+      "nuance": "rất mệt, kéo dài",
+      "en": "It was a grueling twelve-hour hike.",
+      "vi": "Đó là chuyến đi bộ mười hai tiếng mệt rã rời."
+     },
+     {
+      "phrase": "harsh",
+      "nuance": "gay gắt, dùng nhiều cho lời nói",
+      "en": "His comments were pretty harsh.",
+      "vi": "Lời nhận xét của anh ấy khá gay gắt."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "mild",
+      "nuance": "nhẹ, dễ chịu",
+      "en": "We had a mild winter this year.",
+      "vi": "Năm nay mùa đông không lạnh lắm."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bài kiểm tra đó thật kinh khủng.",
+      "hint": "be + brutal, quá khứ",
+      "sampleAnswer": "That test was brutal.",
+      "alsoCorrect": [
+       "That exam was brutal."
+      ]
+     },
+     {
+      "promptVi": "Giao thông sáng nay kinh khủng quá.",
+      "hint": "traffic",
+      "sampleAnswer": "Traffic was brutal this morning.",
+      "alsoCorrect": [
+       "The traffic was brutal this morning."
+      ]
+     },
+     {
+      "promptVi": "Hãy thẳng thắn hết mức với tôi.",
+      "hint": "brutally honest",
+      "sampleAnswer": "Be brutally honest with me.",
+      "alsoCorrect": [
+       "Please be brutally honest with me."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tàn bạo, dã man",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bức tượng đài tưởng niệm nạn nhân chiến tranh với hoa trắng dưới chân",
+     "prompt": "A solemn stone memorial with white flowers at its base under a gray sky, a visitor standing with a bowed head"
+    },
+    "examples": [
+     {
+      "collocation": "a brutal attack",
+      "collocationVi": "vụ tấn công dã man",
+      "en": "Police are investigating a brutal attack downtown.",
+      "vi": "Cảnh sát đang điều tra một vụ tấn công dã man ở trung tâm.",
+      "grammar": {
+       "structure": "S + be + V-ing + tân ngữ",
+       "points": [
+        "police luôn đi với động từ số nhiều",
+        "downtown là trạng từ, không cần in"
+       ]
+      }
+     },
+     {
+      "collocation": "a brutal dictator",
+      "collocationVi": "nhà độc tài tàn bạo",
+      "en": "The country suffered under a brutal dictator for decades.",
+      "vi": "Đất nước chịu khổ dưới một nhà độc tài tàn bạo suốt nhiều chục năm.",
+      "grammar": {
+       "structure": "S + V2 + under + danh từ + for + thời gian",
+       "points": [
+        "under nghĩa là dưới sự cai trị của",
+        "for decades nói khoảng thời gian dài"
+       ]
+      }
+     },
+     {
+      "collocation": "a brutal war",
+      "collocationVi": "cuộc chiến tàn khốc",
+      "en": "Thousands fled the brutal war in their homeland.",
+      "vi": "Hàng ngàn người chạy trốn cuộc chiến tàn khốc ở quê nhà.",
+      "grammar": {
+       "structure": "S + V2 + tân ngữ + in + nơi chốn",
+       "points": [
+        "fled là quá khứ của flee",
+        "thousands đứng một mình nghĩa là hàng ngàn người"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Brutal nặng hơn cruel về mặt bạo lực. Cruel có thể chỉ là lời nói hay cách đối xử nhẫn tâm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "cruel",
+      "nuance": "nhẫn tâm, làm người khác đau khổ",
+      "en": "It's cruel to leave a dog outside in winter.",
+      "vi": "Bỏ chó ngoài trời mùa đông là nhẫn tâm."
+     },
+     {
+      "phrase": "savage",
+      "nuance": "man rợ, mạnh hơn",
+      "en": "The village survived a savage raid.",
+      "vi": "Ngôi làng đã sống sót qua một cuộc đột kích man rợ."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "humane",
+      "nuance": "nhân đạo",
+      "en": "They demanded humane treatment for prisoners.",
+      "vi": "Họ đòi đối xử nhân đạo với tù nhân."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đó là một tội ác tàn bạo.",
+      "hint": "crime",
+      "sampleAnswer": "It was a brutal crime.",
+      "alsoCorrect": [
+       "That was a brutal crime."
+      ]
+     },
+     {
+      "promptVi": "Chế độ tàn bạo đó sụp đổ năm 1989.",
+      "hint": "regime, collapse",
+      "sampleAnswer": "The brutal regime collapsed in 1989.",
+      "alsoCorrect": [
+       "That brutal regime collapsed in 1989."
+      ]
+     },
+     {
+      "promptVi": "Bộ phim cho thấy sự thật tàn khốc của chiến tranh.",
+      "hint": "reality, show",
+      "sampleAnswer": "The film shows the brutal reality of war.",
+      "alsoCorrect": [
+       "The movie shows the brutal reality of war."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "brutality",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự tàn bạo"
+   },
+   {
+    "word": "brutally",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách tàn bạo, đến phũ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "brutally"
+  ]
+ },
+ {
+  "id": 20,
+  "word": "burden",
+  "ipa": "ˈbɝːdən",
+  "level": "C1",
+  "topics": [
+   "Cảm xúc & tính cách",
+   "Gia đình & quan hệ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “BUR-dun”. Chữ u đọc như âm \"ơ\" cong lưỡi."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "gánh nặng",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Một người cõng trên lưng tảng đá to có hình hóa đơn, bước lên dốc",
+     "prompt": "A person walking uphill carrying an oversized boulder on their back with paper bills stuck to it, symbolic illustration"
+    },
+    "examples": [
+     {
+      "collocation": "a financial burden",
+      "collocationVi": "gánh nặng tài chính",
+      "en": "Medical bills became a huge financial burden.",
+      "vi": "Tiền viện phí trở thành gánh nặng tài chính rất lớn.",
+      "grammar": {
+       "structure": "S + became + a + tính từ + danh từ",
+       "points": [
+        "became là quá khứ của become",
+        "financial đứng sát danh từ burden"
+       ]
+      }
+     },
+     {
+      "collocation": "a burden on someone",
+      "collocationVi": "gánh nặng cho ai, gánh nặng",
+      "en": "He doesn't want to be a burden on his kids.",
+      "vi": "Ông ấy không muốn làm gánh nặng cho con cái.",
+      "grammar": {
+       "structure": "S + doesn't want + to be + a burden + on + người",
+       "points": [
+        "burden đi với on hoặc to trước người chịu",
+        "want + to V"
+       ]
+      }
+     },
+     {
+      "collocation": "carry the burden",
+      "collocationVi": "mang gánh nặng",
+      "en": "She carried the burden of that secret for years.",
+      "vi": "Cô ấy mang gánh nặng của bí mật đó suốt nhiều năm.",
+      "grammar": {
+       "structure": "S + V2 + the burden + of + danh từ",
+       "points": [
+        "carried là carry đổi y thành “ied”",
+        "of nêu gánh nặng đó là gì"
+       ]
+      }
+     },
+     {
+      "collocation": "ease the burden",
+      "collocationVi": "giảm bớt gánh nặng",
+      "en": "A second income would ease the burden considerably.",
+      "vi": "Có thêm một nguồn thu nhập thì gánh nặng sẽ nhẹ đi nhiều.",
+      "grammar": {
+       "structure": "S + would + V + tân ngữ + trạng từ",
+       "points": [
+        "would nói về điều chưa xảy ra",
+        "considerably đứng cuối, nghĩa là đáng kể"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Nghĩa cốt lõi",
+      "body": "Trách nhiệm hoặc nỗi lo nặng nề phải chịu. Ít khi dùng cho vật nặng thật; khi đó người ta nói load."
+     },
+     {
+      "title": "Cách dùng",
+      "body": "Trong luật, the burden of proof là nghĩa vụ phải chứng minh."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "responsibility",
+      "nuance": "trách nhiệm, không hẳn là nặng nề",
+      "en": "Raising a child is a big responsibility.",
+      "vi": "Nuôi một đứa trẻ là trách nhiệm lớn."
+     },
+     {
+      "phrase": "strain",
+      "nuance": "sức ép làm căng thẳng",
+      "en": "The debt put a strain on their marriage.",
+      "vi": "Món nợ làm hôn nhân của họ căng thẳng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "relief",
+      "nuance": "sự nhẹ nhõm",
+      "en": "It was a relief to hear his voice.",
+      "vi": "Nghe được giọng anh ấy thật nhẹ nhõm."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi không muốn làm gánh nặng cho bạn.",
+      "hint": "be a burden on",
+      "sampleAnswer": "I don't want to be a burden on you.",
+      "alsoCorrect": [
+       "I don't want to be a burden to you."
+      ]
+     },
+     {
+      "promptVi": "Khoản vay này là một gánh nặng lớn.",
+      "hint": "loan, heavy",
+      "sampleAnswer": "This loan is a heavy burden.",
+      "alsoCorrect": [
+       "This loan is a big burden."
+      ]
+     },
+     {
+      "promptVi": "Chúng ta nên chia sẻ gánh nặng.",
+      "hint": "share",
+      "sampleAnswer": "We should share the burden.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "burdensome",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nặng nề, phiền toái"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

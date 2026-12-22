@@ -1,5 +1,9 @@
 import type { PhraseEntry } from './types'
 
+/** Mặt trước của thẻ: từ, nghĩa, hoặc chỉ có tiếng. */
+export type Face = 'word' | 'meaning' | 'listen'
+export const isFace = (v: unknown): v is Face => v === 'word' || v === 'meaning' || v === 'listen'
+
 export const ROUND_SIZES = [10, 15, 20, 30] as const
 export const DEFAULT_ROUND_SIZE = 15
 /** Thẻ chưa nhớ gặp lại sau chừng này thẻ khác. */

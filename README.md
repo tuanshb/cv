@@ -1,8 +1,8 @@
-# Everyday American
+# Everyday American và Vocab 5000
 
-Ứng dụng web cá nhân để học 2.106 cụm từ giao tiếp Mỹ. Chạy hoàn toàn trên trình duyệt: không đăng nhập, không máy chủ, dữ liệu học lưu trên thiết bị.
+Ứng dụng web cá nhân để học tiếng Anh Mỹ, gồm hai phần: 2.106 cụm từ giao tiếp (Everyday American) và 4.910 từ vựng có hình minh hoạ (Vocab 5000). Bấm nhãn ở tiêu đề để chuyển phần. Hai phần dùng chung cài đặt và key AI, còn tiến độ học tính riêng. Chạy hoàn toàn trên trình duyệt: không đăng nhập, không máy chủ, dữ liệu học lưu trên thiết bị.
 
-Có danh sách và tìm kiếm, bài học, Flashcard, luyện tập và luyện phát âm có AI chấm, thống kê, sao lưu, chế độ tối và học offline. Đã biên soạn 664 bài học trên 2.106 cụm.
+Có danh sách và tìm kiếm, bài học, Flashcard, luyện tập và luyện phát âm có AI chấm, thống kê, sao lưu, chế độ tối và học offline. Đã biên soạn 664 bài học trên 2.106 cụm và 10 bài trên 4.910 từ.
 
 ## Chạy trên máy
 
@@ -22,6 +22,8 @@ npm test
 - `data-src/everyday-american/phrases.json`: danh mục 2.106 cụm.
 - `data-src/everyday-american/lessons/`: bài học, mỗi file là một bài hoặc một mảng bài. Quy trình biên soạn nằm ở `prompts/lam-giau-bai-hoc.md`.
 - `data-src/everyday-american/link-overrides.json`: chặn hoặc thêm dạng chữ khi liên kết chéo bắt nhầm hoặc bỏ sót.
+- `data-src/vocab-5000/`: danh mục `words.json` và các bài học từ vựng.
+- `public/images/vocab-5000/`: hình minh hoạ, đặt tên `<số thứ tự 4 chữ số>-<số nghĩa>.webp`. Thêm hình rồi chạy `npm run data`; nghĩa chưa có hình thì bài học ghi rõ là chưa có.
 
 Thêm một bộ từ vựng: tạo thư mục mới trong `data-src/` với `phrases.json` và `taxonomy.json`, thêm một dòng vào `data-src/collections.json`, rồi chạy `npm run data`.
 

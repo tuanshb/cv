@@ -1,5 +1,6 @@
 import { Search, X } from 'lucide-react'
 import { useRef } from 'react'
+import { useCollectionKind } from '../hooks/useCollectionKind'
 
 interface Props {
   value: string
@@ -8,6 +9,8 @@ interface Props {
 
 export function SearchBox({ value, onChange }: Props) {
   const input = useRef<HTMLInputElement>(null)
+  const { words } = useCollectionKind()
+  const label = words ? 'Tìm từ hoặc nghĩa' : 'Tìm cụm từ hoặc nghĩa'
   return (
     <div className="relative">
       <Search
@@ -28,8 +31,8 @@ export function SearchBox({ value, onChange }: Props) {
         onKeyDown={(e) => {
           if (e.key === 'Enter') e.currentTarget.blur()
         }}
-        placeholder="Tìm cụm từ hoặc nghĩa…"
-        aria-label="Tìm cụm từ hoặc nghĩa"
+        placeholder={`${label}…`}
+        aria-label={label}
         className="h-12 w-full rounded-full border border-line bg-surface pr-12 pl-12 text-base placeholder:text-muted"
       />
       {value && (

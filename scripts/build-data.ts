@@ -1,19 +1,34 @@
 import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
+import type { CollectionInfo } from '../src/lib/types'
 import { buildCollection } from './lib/build'
 import { checkSource } from './lib/checks'
 import { OUT_DIR, readCollection, readCollections } from './lib/source'
+import { buildWords, checkWords, readWords } from './lib/words'
+
+function build(info: CollectionInfo) {
+  if (info.kind === 'words') {
+    const src = readWords(info.id)
+    return { errors: checkWords(src), total: src.words.length, lessons: src.lessons.length, files: () => buildWords(src) }
+  }
+  const src = readCollection(info.id)
+  return {
+    errors: checkSource(src),
+    total: src.phrases.length,
+    lessons: src.lessons.length,
+    files: () => buildCollection(src),
+  }
+}
 
 const built = readCollections().map((info) => {
   if (info.status !== 'ready') return { info, files: {} }
-  const src = readCollection(info.id)
-  const errors = checkSource(src)
+  const { errors, total, lessons, files } = build(info)
   if (errors.length > 0) {
     console.error(`Dữ liệu ${info.id} có ${errors.length} lỗi:\n${errors.join('\n')}`)
     process.exit(1)
   }
-  console.log(`${info.id}: ${src.phrases.length} cụm, ${src.lessons.length} bài học`)
-  return { info: { ...info, total: src.phrases.length }, files: buildCollection(src) }
+  console.log(`${info.id}: ${total} mục, ${lessons} bài học`)
+  return { info: { ...info, total }, files: files() }
 })
 
 // Chỉ ghi sau khi mọi bộ đều hợp lệ, để không để lại dữ liệu dở dang.

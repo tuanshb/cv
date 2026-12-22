@@ -1,5 +1,6 @@
 import { ChevronDown, ChevronUp, Star, X } from 'lucide-react'
 import { useState, type ReactNode } from 'react'
+import { useCollectionKind } from '../hooks/useCollectionKind'
 import { NO_FILTERS, type FacetCounts, type Filters } from '../lib/filter'
 import { formatNumber } from '../lib/text'
 import type { CollectionMeta } from '../lib/types'
@@ -59,6 +60,8 @@ interface Props {
 
 export function FilterBar({ meta, filters, counts, onChange }: Props) {
   const [expanded, setExpanded] = useState(false)
+  const { words } = useCollectionKind()
+  const topic = words ? 'chủ đề' : 'tình huống'
   const set = (patch: Partial<Filters>) => onChange({ ...filters, ...patch })
   const situations = meta.situations.filter(
     (s, i) => expanded || i < COLLAPSED_SITUATIONS || s === filters.situation,
@@ -90,28 +93,30 @@ export function FilterBar({ meta, filters, counts, onChange }: Props) {
           Đã gắn sao
         </Pill>
       </PillRow>
-      <PillRow label="Loại">
-        <Pill active={!filters.type} count={counts.type.all} onClick={() => set({ type: null })}>
-          Mọi loại
-        </Pill>
-        {meta.types.map((t) => (
-          <Pill
-            key={t.id}
-            active={filters.type === t.id}
-            count={counts.type.by[t.id] ?? 0}
-            onClick={() => set({ type: t.id })}
-          >
-            {t.label}
+      {meta.types.length > 0 && (
+        <PillRow label="Loại">
+          <Pill active={!filters.type} count={counts.type.all} onClick={() => set({ type: null })}>
+            Mọi loại
           </Pill>
-        ))}
-      </PillRow>
-      <PillRow label="Tình huống" wrap={expanded}>
+          {meta.types.map((t) => (
+            <Pill
+              key={t.id}
+              active={filters.type === t.id}
+              count={counts.type.by[t.id] ?? 0}
+              onClick={() => set({ type: t.id })}
+            >
+              {t.label}
+            </Pill>
+          ))}
+        </PillRow>
+      )}
+      <PillRow label={words ? 'Chủ đề' : 'Tình huống'} wrap={expanded}>
         <Pill
           active={!filters.situation}
           count={counts.situation.all}
           onClick={() => set({ situation: null })}
         >
-          Mọi tình huống
+          Mọi {topic}
         </Pill>
         {situations.map((s) => (
           <Pill
@@ -131,7 +136,7 @@ export function FilterBar({ meta, filters, counts, onChange }: Props) {
           onClick={() => setExpanded(!expanded)}
           className="inline-flex h-10 items-center gap-1 text-sm font-semibold text-link"
         >
-          {expanded ? 'Thu gọn tình huống' : `Xem đủ ${meta.situations.length} tình huống`}
+          {expanded ? `Thu gọn ${topic}` : `Xem đủ ${meta.situations.length} ${topic}`}
           {expanded ? (
             <ChevronUp className="size-4" aria-hidden="true" />
           ) : (

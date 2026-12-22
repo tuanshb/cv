@@ -4,6 +4,7 @@ import { Header } from './components/Header'
 import { ProfilePanel } from './components/profile/ProfilePanel'
 import { SettingsDialog } from './components/SettingsDialog'
 import { SpeechNotice } from './components/SpeechNotice'
+import { CollectionContext } from './hooks/useCollectionKind'
 import { useFlashcardRoute } from './hooks/useFlashcardRoute'
 import { useSetting } from './hooks/useSetting'
 import { setLibrary } from './lib/clips'
@@ -63,62 +64,64 @@ export function App() {
   }, [])
 
   return (
-    <div className="min-h-dvh pb-[env(safe-area-inset-bottom)]">
-      <Header
-        collections={data?.collections ?? []}
-        current={data?.current ?? null}
-        onSelect={setCollectionId}
-        showIpa={showIpa}
-        onToggleIpa={() => setShowIpa(!showIpa)}
-        onFlashcards={() => flashcards.enter(1)}
-        onPanel={openPanel}
-      />
-      {data ? (
-        <Workspace
-          key={`${data.current.id}:${generation}`}
-          collectionId={data.current.id}
-          meta={data.meta}
-          entries={data.entries}
+    <CollectionContext value={data?.current ?? null}>
+      <div className="min-h-dvh pb-[env(safe-area-inset-bottom)]">
+        <Header
+          collections={data?.collections ?? []}
+          current={data?.current ?? null}
+          onSelect={setCollectionId}
           showIpa={showIpa}
-          flashcards={flashcards}
+          onToggleIpa={() => setShowIpa(!showIpa)}
+          onFlashcards={() => flashcards.enter(1)}
+          onPanel={openPanel}
         />
-      ) : (
-        <main className="px-4 py-20 text-center text-muted">
-          {failed ? (
-            <>
-              <p>Không tải được dữ liệu. Hãy kiểm tra kết nối mạng.</p>
-              <button
-                type="button"
-                onClick={retry}
-                className="mt-4 h-11 rounded-full bg-navy px-6 font-semibold text-white"
-              >
-                Thử lại
-              </button>
-            </>
-          ) : (
-            <p role="status">Đang tải danh sách cụm từ…</p>
-          )}
-        </main>
-      )}
-      <SpeechNotice />
-      {panels.map((panel) => {
-        const close = () => closePanel()
-        if (panel === 'settings') return <SettingsDialog key={panel} onClose={close} />
-        if (panel === 'api') return <ApiPanel key={panel} onClose={close} />
-        return (
-          data && (
-            <ProfilePanel
-              key={panel}
-              collection={data.current}
-              meta={data.meta}
-              entries={data.entries}
-              onReviewStarred={() => closePanel(true, () => flashcards.enter(1, true))}
-              onReplaced={() => setGeneration((n) => n + 1)}
-              onClose={close}
-            />
+        {data ? (
+          <Workspace
+            key={`${data.current.id}:${generation}`}
+            collectionId={data.current.id}
+            meta={data.meta}
+            entries={data.entries}
+            showIpa={showIpa}
+            flashcards={flashcards}
+          />
+        ) : (
+          <main className="px-4 py-20 text-center text-muted">
+            {failed ? (
+              <>
+                <p>Không tải được dữ liệu. Hãy kiểm tra kết nối mạng.</p>
+                <button
+                  type="button"
+                  onClick={retry}
+                  className="mt-4 h-11 rounded-full bg-navy px-6 font-semibold text-white"
+                >
+                  Thử lại
+                </button>
+              </>
+            ) : (
+              <p role="status">Đang tải danh sách…</p>
+            )}
+          </main>
+        )}
+        <SpeechNotice />
+        {panels.map((panel) => {
+          const close = () => closePanel()
+          if (panel === 'settings') return <SettingsDialog key={panel} onClose={close} />
+          if (panel === 'api') return <ApiPanel key={panel} onClose={close} />
+          return (
+            data && (
+              <ProfilePanel
+                key={panel}
+                collection={data.current}
+                meta={data.meta}
+                entries={data.entries}
+                onReviewStarred={() => closePanel(true, () => flashcards.enter(1, true))}
+                onReplaced={() => setGeneration((n) => n + 1)}
+                onClose={close}
+              />
+            )
           )
-        )
-      })}
-    </div>
+        })}
+      </div>
+    </CollectionContext>
   )
 }

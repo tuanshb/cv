@@ -1,6 +1,6 @@
 import { ArrowLeft, Check, RotateCcw, X } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import { rate, startRound } from '../../lib/flashcards'
+import { rate, startRound, type Face } from '../../lib/flashcards'
 import type { CollectionMeta, PhraseEntry } from '../../lib/types'
 import { StudyCard } from './StudyCard'
 
@@ -10,6 +10,9 @@ interface Props {
   entries: PhraseEntry[]
   ids: number[]
   deckLabel: string
+  face: Face
+  /** Số ngày tới lần ôn sau nếu nhớ được; null khi bộ không ôn giãn cách. */
+  nextDays: (id: number) => number | null
   onRecord: (id: number, ok: boolean) => void
   onUndo: () => void
   onBack: () => void
@@ -28,7 +31,7 @@ const ghost =
   'inline-flex h-11 items-center gap-1.5 rounded-full px-3 text-sm font-semibold text-link disabled:opacity-40'
 
 export function StudyScreen(props: Props) {
-  const { collectionId, meta, entries, ids, deckLabel, onRecord, onUndo, onBack } = props
+  const { collectionId, meta, entries, ids, deckLabel, face, nextDays, onRecord, onUndo, onBack } = props
   const [round, setRound] = useState(() => startRound(ids))
   const [flipped, setFlipped] = useState(false)
   // Tăng mỗi lần đổi thẻ, để cùng một cụm gặp lại vẫn là thẻ mới từ đầu.
@@ -36,6 +39,7 @@ export function StudyScreen(props: Props) {
   const byId = useMemo(() => new Map(entries.map((e) => [e.id, e])), [entries])
   const id = round.queue[0]
   const entry = id === undefined ? undefined : byId.get(id)
+  const days = id === undefined ? null : nextDays(id)
 
   const next = () => {
     setFlipped(false)
@@ -115,6 +119,7 @@ export function StudyScreen(props: Props) {
               collectionId={collectionId}
               meta={meta}
               entry={entry}
+              face={face}
               flipped={flipped}
               onFlip={flip}
               onRate={grade}
@@ -141,7 +146,7 @@ export function StudyScreen(props: Props) {
                     <Check className="size-5" aria-hidden="true" />
                     Đã nhớ
                   </span>
-                  <span className="text-xs">Không hỏi lại</span>
+                  <span className="text-xs">{days === null ? 'Không hỏi lại' : `Gặp lại sau ${days} ngày`}</span>
                 </button>
               </div>
             ) : (

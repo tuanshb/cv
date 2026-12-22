@@ -1,6 +1,6 @@
 import { Sparkles } from 'lucide-react'
-import type { Exercise } from '../../hooks/usePracticeGrader'
-import type { Verdict } from '../../lib/ai/grade'
+import type { Exercise } from '../../hooks/useGrader'
+import type { Grade, Verdict } from '../../lib/ai/grade'
 import { AiMessage } from '../ai/AiMessage'
 import { SpeakButton } from '../IconButtons'
 
@@ -10,7 +10,7 @@ const VERDICT: Record<Verdict, { label: string; tone: string }> = {
   incorrect: { label: 'Chưa đúng', tone: 'bg-orange-soft text-orange-deep' },
 }
 
-export function GradeButton({ exercise, onClick }: { exercise: Exercise; onClick: () => void }) {
+export function GradeButton({ exercise, onClick }: { exercise: Exercise<Grade>; onClick: () => void }) {
   return (
     <button
       type="button"
@@ -25,7 +25,7 @@ export function GradeButton({ exercise, onClick }: { exercise: Exercise; onClick
 }
 
 /** Kết quả chấm gần nhất, lỗi nếu có, và lịch sử điểm của một bài. */
-export function GradeResult({ exercise: { grade, error, history } }: { exercise: Exercise }) {
+export function GradeResult({ exercise: { grade, error, history } }: { exercise: Exercise<Grade> }) {
   const last = history.at(-1)
   return (
     <>

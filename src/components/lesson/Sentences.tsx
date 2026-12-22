@@ -1,5 +1,5 @@
 import { Lightbulb } from 'lucide-react'
-import { useId, useState } from 'react'
+import { useId, useState, type ReactNode } from 'react'
 import type { Example, Grammar, Lesson } from '../../lib/types'
 import { SpeakButton } from '../IconButtons'
 import { LinkedText } from './LinkedText'
@@ -36,27 +36,46 @@ function BulbButton({ open, panel, onClick }: { open: boolean; panel: string; on
   )
 }
 
-export function ExampleBox({ example, where }: { example: Example; where: string }) {
+interface GrammarNoteProps {
+  grammar: Grammar
+  /** Câu cho nút loa. */
+  speak: string
+  className: string
+  children: ReactNode
+}
+
+/** Câu ví dụ có nút loa và bóng đèn mở phần giải thích ngữ pháp. */
+export function GrammarNote({ grammar, speak, className, children }: GrammarNoteProps) {
   const [open, setOpen] = useState(false)
   const panel = useId()
   return (
-    <div className="mt-2 rounded-xl bg-tint/70 py-1.5 pr-1 pl-3.5">
+    <div className={className}>
       <div className="flex items-start">
-        <div className="min-w-0 flex-1 py-1.5">
-          <p lang="en" className="font-semibold">
-            <LinkedText text={example.en} where={where} />
-          </p>
-          <p className="mt-0.5 text-[15px] text-muted">{example.vi}</p>
-        </div>
-        <SpeakButton text={example.en} />
+        <div className="min-w-0 flex-1 py-1.5">{children}</div>
+        <SpeakButton text={speak} />
         <BulbButton open={open} panel={panel} onClick={() => setOpen(!open)} />
       </div>
       {open && (
         <div className="pr-2.5 pb-2">
-          <GrammarPanel id={panel} grammar={example.grammar} />
+          <GrammarPanel id={panel} grammar={grammar} />
         </div>
       )}
     </div>
+  )
+}
+
+export function ExampleBox({ example, where }: { example: Example; where: string }) {
+  return (
+    <GrammarNote
+      grammar={example.grammar}
+      speak={example.en}
+      className="mt-2 rounded-xl bg-tint/70 py-1.5 pr-1 pl-3.5"
+    >
+      <p lang="en" className="font-semibold">
+        <LinkedText text={example.en} where={where} />
+      </p>
+      <p className="mt-0.5 text-[15px] text-muted">{example.vi}</p>
+    </GrammarNote>
   )
 }
 

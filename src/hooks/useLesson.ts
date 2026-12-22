@@ -1,17 +1,17 @@
 import { useCallback, useEffect, useState } from 'react'
 import { loadLesson } from '../lib/data'
-import type { CollectionMeta, Lesson } from '../lib/types'
+import type { CollectionMeta } from '../lib/types'
 
-type State = { kind: 'loading' | 'error' | 'missing' } | { kind: 'ready'; lesson: Lesson }
+type State<L> = { kind: 'loading' | 'error' | 'missing' } | { kind: 'ready'; lesson: L }
 
 /** Tải bài học của một cụm. Nơi dùng cần đặt `key` theo cụm để bắt đầu lại từ đầu. */
-export function useLesson(collectionId: string, meta: CollectionMeta, id: number) {
-  const [state, setState] = useState<State>({ kind: 'loading' })
+export function useLesson<L extends { id: number }>(collectionId: string, meta: CollectionMeta, id: number) {
+  const [state, setState] = useState<State<L>>({ kind: 'loading' })
   const [attempt, setAttempt] = useState(0)
 
   useEffect(() => {
     let live = true
-    loadLesson(collectionId, meta, id)
+    loadLesson<L>(collectionId, meta, id)
       .then((lesson) => {
         if (live) setState(lesson ? { kind: 'ready', lesson } : { kind: 'missing' })
       })

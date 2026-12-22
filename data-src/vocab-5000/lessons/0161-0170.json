@@ -1,0 +1,2270 @@
+[
+ {
+  "id": 161,
+  "word": "wait",
+  "ipa": "ˈweɪt",
+  "level": "A1",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Đọc giống hệt weight (cân nặng)."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "chờ, đợi",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hành khách ngồi ở trạm xe buýt nhìn đồng hồ",
+     "prompt": "A passenger sitting at a bus stop glancing at a wristwatch"
+    },
+    "examples": [
+     {
+      "collocation": "wait for",
+      "collocationVi": "chờ, đợi",
+      "en": "I'm waiting for my sister.",
+      "vi": "Tôi đang chờ chị tôi.",
+      "grammar": {
+       "structure": "S + be + waiting for + người",
+       "points": [
+        "wait cần for trước người hoặc vật",
+        "tiếp diễn cho việc đang làm"
+       ]
+      }
+     },
+     {
+      "collocation": "wait a minute",
+      "collocationVi": "đợi một chút, khoan đã",
+      "en": "Wait a minute. I need my jacket.",
+      "vi": "Đợi một chút. Tôi cần áo khoác.",
+      "grammar": {
+       "structure": "Wait + a minute",
+       "points": [
+        "khoảng thời gian đi thẳng sau wait, không cần for",
+        "a minute ở đây là một lát"
+       ]
+      }
+     },
+     {
+      "collocation": "wait until",
+      "collocationVi": "chờ tới khi, chờ tới",
+      "en": "Wait until the paint is dry.",
+      "vi": "Chờ tới khi sơn khô.",
+      "grammar": {
+       "structure": "Wait until + S + V",
+       "points": [
+        "sau until dùng hiện tại đơn",
+        "nói về tương lai cũng không dùng will"
+       ]
+      }
+     },
+     {
+      "collocation": "keep someone waiting",
+      "collocationVi": "bắt ai chờ, bắt chờ, để bạn chờ",
+      "en": "Sorry to keep you waiting.",
+      "vi": "Xin lỗi vì để bạn chờ.",
+      "grammar": {
+       "structure": "Sorry to + keep + người + V-ing",
+       "points": [
+        "keep + người + V-ing",
+        "câu xin lỗi lịch sự"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Wait for me (có for). Await me (không for) rất trang trọng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "hold on",
+      "nuance": "đợi chút, thân mật",
+      "en": "Hold on, someone's at the door.",
+      "vi": "Đợi chút, có ai ở cửa."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn đang chờ gì vậy?",
+      "hint": "What",
+      "sampleAnswer": "What are you waiting for?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi đã đợi một tiếng.",
+      "hint": "an hour, quá khứ",
+      "sampleAnswer": "We waited an hour.",
+      "alsoCorrect": [
+       "We waited for an hour."
+      ]
+     },
+     {
+      "promptVi": "Đừng chờ tôi.",
+      "hint": "mệnh lệnh",
+      "sampleAnswer": "Don't wait for me.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "nóng lòng, rất mong",
+    "register": "thân mật",
+    "image": {
+     "alt": "Em bé nhảy cẫng trước đếm ngược sinh nhật với bánh kem",
+     "prompt": "A child jumping with excitement in front of a birthday cake"
+    },
+    "examples": [
+     {
+      "collocation": "can't wait to",
+      "collocationVi": "nóng lòng muốn, nóng lòng",
+      "en": "I can't wait to see you!",
+      "vi": "Tôi nóng lòng muốn gặp bạn!",
+      "grammar": {
+       "structure": "S + can't wait + to V",
+       "points": [
+        "can't wait to nghĩa là rất mong",
+        "không phải là không thể chờ được"
+       ]
+      }
+     },
+     {
+      "collocation": "can't wait for",
+      "collocationVi": "rất mong, mong lắm rồi",
+      "en": "The kids can't wait for Halloween.",
+      "vi": "Bọn trẻ rất mong tới Halloween.",
+      "grammar": {
+       "structure": "S + can't wait for + danh từ",
+       "points": [
+        "for + sự kiện",
+        "to + động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "could hardly wait",
+      "collocationVi": "nóng lòng không chịu nổi, nóng lòng",
+      "en": "He could hardly wait to open the box.",
+      "vi": "Anh ấy nóng lòng không chịu nổi muốn mở cái hộp.",
+      "grammar": {
+       "structure": "S + could hardly wait + to V",
+       "points": [
+        "hardly đã mang nghĩa phủ định",
+        "dùng khi kể chuyện quá khứ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "I can't wait luôn là vui. Nói mỉa mai thì kéo dài giọng: Oh, I can't wait."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "look forward to",
+      "nuance": "mong chờ",
+      "en": "I look forward to your visit.",
+      "vi": "Tôi mong bạn tới chơi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi nóng lòng muốn ăn thử.",
+      "hint": "try it",
+      "sampleAnswer": "I can't wait to try it.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy rất mong tới mùa hè.",
+      "hint": "summer",
+      "sampleAnswer": "She can't wait for summer.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi nóng lòng muốn kể cho bạn nghe.",
+      "hint": "tell you",
+      "sampleAnswer": "We can't wait to tell you.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự chờ đợi, thời gian chờ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Dãy ghế phòng khám đông người, đồng hồ treo tường",
+     "prompt": "A crowded clinic waiting room with a clock on the wall"
+    },
+    "examples": [
+     {
+      "collocation": "a long wait",
+      "collocationVi": "chờ lâu, đợi lâu",
+      "en": "There's a long wait at the clinic.",
+      "vi": "Ở phòng khám phải chờ lâu.",
+      "grammar": {
+       "structure": "There's + a long wait + at + nơi",
+       "points": [
+        "wait ở đây là danh từ đếm được",
+        "there's + danh từ số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "worth the wait",
+      "collocationVi": "đáng chờ, đáng công chờ",
+      "en": "The noodles were worth the wait.",
+      "vi": "Món mì rất đáng công chờ.",
+      "grammar": {
+       "structure": "S + be + worth + the wait",
+       "points": [
+        "worth + danh từ",
+        "the wait là thời gian đã chờ"
+       ]
+      }
+     },
+     {
+      "collocation": "a two-hour wait",
+      "collocationVi": "phải chờ hai tiếng, chờ hai tiếng",
+      "en": "There was a two-hour wait for a table.",
+      "vi": "Phải chờ hai tiếng mới có bàn.",
+      "grammar": {
+       "structure": "There was + a + cụm số đếm + wait + for + danh từ",
+       "points": [
+        "two-hour không thêm s khi đứng trước danh từ",
+        "for + thứ đang chờ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Hỏi ở nhà hàng: How long is the wait?"
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "delay",
+      "nuance": "sự chậm trễ",
+      "en": "The delay was two hours.",
+      "vi": "Bị chậm hai tiếng."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Phải chờ bao lâu?",
+      "hint": "How long",
+      "sampleAnswer": "How long is the wait?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Sự chờ đợi đã kết thúc.",
+      "hint": "over",
+      "sampleAnswer": "The wait is over.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Xin lỗi vì phải chờ lâu.",
+      "hint": "long",
+      "sampleAnswer": "Sorry for the long wait.",
+      "alsoCorrect": [
+       "Sorry about the long wait."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "waiter",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bồi bàn nam"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "waits",
+   "waited",
+   "waiting"
+  ]
+ },
+ {
+  "id": 162,
+  "word": "tell",
+  "ipa": "ˈtɛl",
+  "level": "A1",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, vần với bell. Quá khứ là told."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "kể, nói cho ai nghe",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bà kể chuyện cho hai cháu bên lò sưởi",
+     "prompt": "A grandmother speaking to two grandchildren beside a fireplace with a storybook"
+    },
+    "examples": [
+     {
+      "collocation": "tell someone about",
+      "collocationVi": "kể cho ai về, kể cho",
+      "en": "Tell me about your new school.",
+      "vi": "Kể cho mẹ về trường mới của con đi.",
+      "grammar": {
+       "structure": "Tell + người + about + danh từ",
+       "points": [
+        "tell luôn cần người nghe đứng ngay sau",
+        "không nói tell to me"
+       ]
+      }
+     },
+     {
+      "collocation": "tell the truth",
+      "collocationVi": "nói thật, nói sự thật",
+      "en": "You should always tell the truth.",
+      "vi": "Bạn nên luôn nói thật.",
+      "grammar": {
+       "structure": "S + should + always + tell the truth",
+       "points": [
+        "truth đi với tell, không dùng say",
+        "the truth luôn có the"
+       ]
+      }
+     },
+     {
+      "collocation": "tell someone to do",
+      "collocationVi": "bảo ai làm gì, bảo",
+      "en": "The doctor told me to rest.",
+      "vi": "Bác sĩ bảo tôi nghỉ ngơi.",
+      "grammar": {
+       "structure": "S + told + người + to V",
+       "points": [
+        "told là quá khứ của tell",
+        "phủ định: told me not to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "I told you",
+      "collocationVi": "tôi đã bảo mà, đã bảo",
+      "en": "I told you it was hot.",
+      "vi": "Tôi đã bảo là nóng mà.",
+      "grammar": {
+       "structure": "S + told + người + (that) + S + V2",
+       "points": [
+        "nói khi người kia không nghe lời",
+        "that thường được bỏ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Tell me something nhưng say something to me. Tell cần người nghe, say thì không."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "inform",
+      "nuance": "thông báo, trang trọng",
+      "en": "Please inform your landlord.",
+      "vi": "Vui lòng thông báo cho chủ nhà."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đừng nói với ai nhé.",
+      "hint": "anyone",
+      "sampleAnswer": "Don't tell anyone.",
+      "alsoCorrect": [
+       "Don't tell anybody."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy kể cho chúng tôi một câu chuyện.",
+      "hint": "a story, quá khứ",
+      "sampleAnswer": "He told us a story.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn có thể cho tôi biết mấy giờ rồi không?",
+      "hint": "the time",
+      "sampleAnswer": "Can you tell me the time?",
+      "alsoCorrect": [
+       "Could you tell me the time?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "nhận ra, đoán được",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai chị em sinh đôi giống hệt nhau, người bạn gãi đầu phân vân",
+     "prompt": "A puzzled friend scratching his head in front of identical twins"
+    },
+    "examples": [
+     {
+      "collocation": "can tell",
+      "collocationVi": "nhận ra được, nhìn là biết",
+      "en": "I can tell you're tired.",
+      "vi": "Nhìn là biết bạn mệt.",
+      "grammar": {
+       "structure": "S + can tell + (that) + S + V",
+       "points": [
+        "đi với can hoặc could",
+        "nhận ra nhờ nhìn hoặc nghe"
+       ]
+      }
+     },
+     {
+      "collocation": "tell the difference",
+      "collocationVi": "phân biệt, nhận ra sự khác nhau",
+      "en": "Can you tell the difference?",
+      "vi": "Bạn có phân biệt được không?",
+      "grammar": {
+       "structure": "Can + S + tell the difference?",
+       "points": [
+        "thường có between A and B theo sau",
+        "the difference có the"
+       ]
+      }
+     },
+     {
+      "collocation": "tell apart",
+      "collocationVi": "phân biệt hai người, phân biệt",
+      "en": "I can't tell the twins apart.",
+      "vi": "Tôi không phân biệt được cặp sinh đôi.",
+      "grammar": {
+       "structure": "S + can't + tell + tân ngữ + apart",
+       "points": [
+        "tân ngữ đứng giữa tell và apart",
+        "dùng cho hai thứ giống nhau"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "You never can tell nghĩa là không ai nói trước được."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "notice",
+      "nuance": "để ý thấy",
+      "en": "Did you notice her new haircut?",
+      "vi": "Bạn có để ý kiểu tóc mới của cô ấy không?"
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Làm sao bạn nhận ra được?",
+      "hint": "How, can",
+      "sampleAnswer": "How can you tell?",
+      "alsoCorrect": [
+       "How could you tell?"
+      ]
+     },
+     {
+      "promptVi": "Tôi nhận ra là anh ấy đang nói dối.",
+      "hint": "could, lie",
+      "sampleAnswer": "I could tell he was lying.",
+      "alsoCorrect": [
+       "I could tell that he was lying."
+      ]
+     },
+     {
+      "promptVi": "Khó mà biết được.",
+      "hint": "hard",
+      "sampleAnswer": "It's hard to tell.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "teller",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "giao dịch viên ngân hàng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "tells",
+   "told",
+   "telling"
+  ]
+ },
+ {
+  "id": 163,
+  "word": "analyze",
+  "ipa": "ˈænəlaɪz",
+  "level": "A2",
+  "topics": [
+   "Khoa học & con số",
+   "Học tập & trường lớp"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AN-uh-lyz”. Danh từ analysis lại nhấn âm hai."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "phân tích, mổ xẻ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nhà khoa học soi mẫu nước qua kính hiển vi",
+     "prompt": "A scientist looking at a water sample through a microscope"
+    },
+    "examples": [
+     {
+      "collocation": "analyze data",
+      "collocationVi": "phân tích số liệu, phân tích dữ liệu",
+      "en": "We use software to analyze the data.",
+      "vi": "Chúng tôi dùng phần mềm để phân tích số liệu.",
+      "grammar": {
+       "structure": "S + use + tân ngữ + to V",
+       "points": [
+        "to analyze chỉ mục đích",
+        "software không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "analyze a problem",
+      "collocationVi": "phân tích vấn đề",
+      "en": "Analyze the problem before you try to fix it.",
+      "vi": "Hãy phân tích vấn đề trước khi thử sửa.",
+      "grammar": {
+       "structure": "V + tân ngữ + before + S + V",
+       "points": [
+        "câu mệnh lệnh đứng đầu",
+        "try to + V là cố làm"
+       ]
+      }
+     },
+     {
+      "collocation": "carefully analyze",
+      "collocationVi": "phân tích kỹ, phân tích cẩn thận",
+      "en": "The coach carefully analyzed every play.",
+      "vi": "Huấn luyện viên phân tích kỹ từng pha bóng.",
+      "grammar": {
+       "structure": "S + carefully + V2 + tân ngữ",
+       "points": [
+        "carefully đứng trước động từ",
+        "every + danh từ số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "stop analyzing",
+      "collocationVi": "đừng mổ xẻ nữa, đừng mổ xẻ",
+      "en": "Stop analyzing everything I say!",
+      "vi": "Đừng mổ xẻ mọi lời tôi nói nữa!",
+      "grammar": {
+       "structure": "Stop + V-ing + tân ngữ",
+       "points": [
+        "stop + V-ing là thôi làm",
+        "everything I say là mọi điều tôi nói"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Người Mỹ viết analyze (z), người Anh viết “analyse” (s). Nghĩ quá nhiều là “overanalyze”."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "examine",
+      "nuance": "xem xét kỹ",
+      "en": "The doctor examined my ear.",
+      "vi": "Bác sĩ khám tai cho tôi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ đang phân tích kết quả.",
+      "hint": "the results, tiếp diễn",
+      "sampleAnswer": "They are analyzing the results.",
+      "alsoCorrect": [
+       "They're analyzing the results."
+      ]
+     },
+     {
+      "promptVi": "Học sinh phải phân tích một bài thơ.",
+      "hint": "have to, a poem",
+      "sampleAnswer": "Students have to analyze a poem.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Phòng thí nghiệm phân tích máu của anh ấy.",
+      "hint": "the lab, blood, quá khứ",
+      "sampleAnswer": "The lab analyzed his blood.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "analysis",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự phân tích"
+   },
+   {
+    "word": "analyst",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nhà phân tích"
+   },
+   {
+    "word": "analytical",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có óc phân tích"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "analyzes",
+   "analyzed",
+   "analyzing"
+  ]
+ },
+ {
+  "id": 164,
+  "word": "appear",
+  "ipa": "əˈpɪr",
+  "level": "A2",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-PEER”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "xuất hiện, hiện ra",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cầu vồng hiện ra trên đồi sau cơn mưa",
+     "prompt": "A rainbow over green hills as rain clouds move away"
+    },
+    "examples": [
+     {
+      "collocation": "appear on",
+      "collocationVi": "xuất hiện trên, hiện ra trên",
+      "en": "A message appeared on the screen.",
+      "vi": "Một tin nhắn hiện ra trên màn hình.",
+      "grammar": {
+       "structure": "S + appeared + on + danh từ",
+       "points": [
+        "on đi với screen, TV",
+        "appeared là quá khứ"
+       ]
+      }
+     },
+     {
+      "collocation": "appear out of nowhere",
+      "collocationVi": "bỗng dưng xuất hiện, bất ngờ xuất hiện",
+      "en": "A deer appeared out of nowhere.",
+      "vi": "Một con nai bỗng dưng xuất hiện.",
+      "grammar": {
+       "structure": "S + appeared + out of nowhere",
+       "points": [
+        "out of nowhere nghĩa là không biết từ đâu ra",
+        "appear không cần tân ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "appear in court",
+      "collocationVi": "ra tòa, hầu tòa",
+      "en": "He has to appear in court on Tuesday.",
+      "vi": "Anh ấy phải ra tòa hôm thứ Ba.",
+      "grammar": {
+       "structure": "S + has to + appear in court + on + ngày",
+       "points": [
+        "in court không có the",
+        "has to nói về điều bắt buộc"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Với phim ảnh: She appeared in three movies. Cô ấy đóng trong ba phim."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "show up",
+      "nuance": "tới, có mặt, thân mật",
+      "en": "He showed up an hour late.",
+      "vi": "Anh ấy tới trễ một tiếng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "disappear",
+      "nuance": "biến mất",
+      "en": "My socks keep disappearing.",
+      "vi": "Tất của tôi cứ biến mất hoài."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Các vì sao xuất hiện vào ban đêm.",
+      "hint": "the stars, at night",
+      "sampleAnswer": "The stars appear at night.",
+      "alsoCorrect": [
+       "Stars appear at night."
+      ]
+     },
+     {
+      "promptVi": "Tên của bạn không xuất hiện trong danh sách.",
+      "hint": "your name, on the list",
+      "sampleAnswer": "Your name doesn't appear on the list.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Một vết nứt xuất hiện trên tường.",
+      "hint": "crack, in the wall, quá khứ",
+      "sampleAnswer": "A crack appeared in the wall.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "có vẻ, hình như",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người gõ cửa ngôi nhà tối đèn, thư đầy hộp thư",
+     "prompt": "A person knocking at a dark house with an overflowing mailbox"
+    },
+    "examples": [
+     {
+      "collocation": "appear to be",
+      "collocationVi": "có vẻ là, có vẻ",
+      "en": "The house appears to be empty.",
+      "vi": "Căn nhà có vẻ trống.",
+      "grammar": {
+       "structure": "S + appears + to be + tính từ",
+       "points": [
+        "giống seem to be nhưng trang trọng hơn",
+        "appears thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "it appears that",
+      "collocationVi": "có vẻ như, hình như",
+      "en": "It appears that nobody is home.",
+      "vi": "Hình như không có ai ở nhà.",
+      "grammar": {
+       "structure": "It appears + that + S + V",
+       "points": [
+        "it là chủ ngữ giả",
+        "sau that là một câu đầy đủ"
+       ]
+      }
+     },
+     {
+      "collocation": "appear calm",
+      "collocationVi": "tỏ ra bình tĩnh, có vẻ bình tĩnh",
+      "en": "She appeared calm, but her hands were shaking.",
+      "vi": "Cô ấy có vẻ bình tĩnh nhưng tay run.",
+      "grammar": {
+       "structure": "S + appeared + tính từ, but + S + V2",
+       "points": [
+        "sau appear dùng tính từ, không dùng trạng từ",
+        "shaking là V-ing của shake"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Khi nói chuyện, seem hoặc look tự nhiên hơn. Appear hợp với tin tức, báo cáo."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "seem",
+      "nuance": "có vẻ, thường ngày",
+      "en": "They seem happy.",
+      "vi": "Họ có vẻ hạnh phúc."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Anh ấy có vẻ khỏe mạnh.",
+      "hint": "healthy",
+      "sampleAnswer": "He appears healthy.",
+      "alsoCorrect": [
+       "He appears to be healthy."
+      ]
+     },
+     {
+      "promptVi": "Hình như có một sai sót.",
+      "hint": "there is, mistake",
+      "sampleAnswer": "There appears to be a mistake.",
+      "alsoCorrect": [
+       "It appears that there is a mistake."
+      ]
+     },
+     {
+      "promptVi": "Có vẻ như chúng tôi đã sai.",
+      "hint": "that, wrong, quá khứ",
+      "sampleAnswer": "It appears that we were wrong.",
+      "alsoCorrect": [
+       "It appears we were wrong."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "appearance",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vẻ ngoài, sự xuất hiện"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "appears",
+   "appeared",
+   "appearing"
+  ]
+ },
+ {
+  "id": 165,
+  "word": "authority",
+  "ipa": "əˈθɔrəti",
+  "level": "B1",
+  "topics": [
+   "Chính trị & xã hội",
+   "Luật pháp & tội phạm",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-THOR-uh-tee”. Âm giữa là /θ/."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "quyền, thẩm quyền",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Trọng tài giơ thẻ trơn giữa sân, cầu thủ lùi lại",
+     "prompt": "A referee holding up a plain card on a field while players step back"
+    },
+    "examples": [
+     {
+      "collocation": "have the authority to",
+      "collocationVi": "có quyền, có thẩm quyền",
+      "en": "Only the principal has the authority to close the school.",
+      "vi": "Chỉ hiệu trưởng mới có quyền đóng cửa trường.",
+      "grammar": {
+       "structure": "Only + S + has the authority + to V",
+       "points": [
+        "authority + to V",
+        "only đứng trước chủ ngữ để nhấn mạnh"
+       ]
+      }
+     },
+     {
+      "collocation": "authority over",
+      "collocationVi": "quyền đối với, quyền",
+      "en": "He has no authority over me.",
+      "vi": "Anh ta không có quyền gì đối với tôi.",
+      "grammar": {
+       "structure": "S + has + no authority + over + người",
+       "points": [
+        "over + người bị quản",
+        "no authority nghĩa là không có quyền"
+       ]
+      }
+     },
+     {
+      "collocation": "respect authority",
+      "collocationVi": "tôn trọng người có quyền, tôn trọng",
+      "en": "Teenagers don't always respect authority.",
+      "vi": "Thiếu niên không phải lúc nào cũng tôn trọng người có quyền.",
+      "grammar": {
+       "structure": "S + don't always + V + tân ngữ",
+       "points": [
+        "authority không đếm được ở nghĩa này",
+        "don't always là không phải lúc nào cũng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "An authority on something là chuyên gia hàng đầu: She's an authority on birds."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "power",
+      "nuance": "quyền lực",
+      "en": "The king had great power.",
+      "vi": "Nhà vua có quyền lực lớn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Ai có thẩm quyền ở đây?",
+      "hint": "Who, here",
+      "sampleAnswer": "Who has authority here?",
+      "alsoCorrect": [
+       "Who has the authority here?"
+      ]
+     },
+     {
+      "promptVi": "Tôi không có quyền thay đổi giá.",
+      "hint": "change the price",
+      "sampleAnswer": "I don't have the authority to change the price.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy nói với vẻ uy quyền.",
+      "hint": "speak with",
+      "sampleAnswer": "She speaks with authority.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nhà chức trách, công quyền",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nhân viên công quyền mặc đồng phục trơn chỉ đường sơ tán",
+     "prompt": "Uniformed officials directing people away from a flooded street"
+    },
+    "examples": [
+     {
+      "collocation": "the authorities",
+      "collocationVi": "nhà chức trách, chính quyền",
+      "en": "Report any problems to the authorities.",
+      "vi": "Hãy báo mọi vấn đề cho nhà chức trách.",
+      "grammar": {
+       "structure": "Report + tân ngữ + to + the authorities",
+       "points": [
+        "nghĩa này dùng số nhiều có the",
+        "report A to B"
+       ]
+      }
+     },
+     {
+      "collocation": "local authorities",
+      "collocationVi": "chính quyền địa phương",
+      "en": "Local authorities closed the beach.",
+      "vi": "Chính quyền địa phương đã đóng cửa bãi biển.",
+      "grammar": {
+       "structure": "Local authorities + V2 + tân ngữ",
+       "points": [
+        "local là thuộc địa phương",
+        "authorities đi với động từ số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "health authorities",
+      "collocationVi": "cơ quan y tế",
+      "en": "Health authorities are testing the water.",
+      "vi": "Cơ quan y tế đang kiểm tra nguồn nước.",
+      "grammar": {
+       "structure": "Health authorities + are + V-ing + tân ngữ",
+       "points": [
+        "health đứng trước để nói lĩnh vực",
+        "tiếp diễn cho việc đang làm"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Tên cơ quan thường có chữ Authority: the Port Authority ở New York."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "officials",
+      "nuance": "quan chức, viên chức",
+      "en": "City officials met on Monday.",
+      "vi": "Các viên chức thành phố họp hôm thứ Hai."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Nhà chức trách đang tìm người lái xe.",
+      "hint": "look for, the driver, tiếp diễn",
+      "sampleAnswer": "The authorities are looking for the driver.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn đã gọi cho nhà chức trách chưa?",
+      "hint": "Did you",
+      "sampleAnswer": "Did you call the authorities?",
+      "alsoCorrect": [
+       "Have you called the authorities?"
+      ]
+     },
+     {
+      "promptVi": "Chính quyền địa phương mở một nơi trú ẩn.",
+      "hint": "open, a shelter, quá khứ",
+      "sampleAnswer": "Local authorities opened a shelter.",
+      "alsoCorrect": [
+       "The local authorities opened a shelter."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "authorize",
+    "partOfSpeech": "động từ",
+    "meaningVi": "cho phép, ủy quyền"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "authorities"
+  ]
+ },
+ {
+  "id": 166,
+  "word": "automatic",
+  "ipa": "ɔtəˈmætɪk",
+  "level": "B1",
+  "topics": [
+   "Từ khái niệm chung",
+   "Công nghệ & internet"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “aw-tuh-MAT-ik”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tự động (máy tự chạy)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cửa kính siêu thị trượt mở khi khách bước tới",
+     "prompt": "Glass sliding doors opening as a shopper with a cart approaches"
+    },
+    "examples": [
+     {
+      "collocation": "automatic doors",
+      "collocationVi": "cửa tự động",
+      "en": "The store has automatic doors.",
+      "vi": "Cửa hàng có cửa tự động.",
+      "grammar": {
+       "structure": "S + has + tính từ + danh từ",
+       "points": [
+        "automatic đứng trước danh từ",
+        "doors số nhiều vì có hai cánh"
+       ]
+      }
+     },
+     {
+      "collocation": "an automatic car",
+      "collocationVi": "xe số tự động",
+      "en": "I can only drive an automatic car.",
+      "vi": "Tôi chỉ lái được xe số tự động.",
+      "grammar": {
+       "structure": "S + can only + V + an + tính từ + danh từ",
+       "points": [
+        "an vì automatic bắt đầu bằng nguyên âm",
+        "người Mỹ hay nói gọn an automatic"
+       ]
+      }
+     },
+     {
+      "collocation": "automatic payments",
+      "collocationVi": "thanh toán tự động",
+      "en": "Set up automatic payments for your rent.",
+      "vi": "Hãy cài thanh toán tự động cho tiền thuê nhà.",
+      "grammar": {
+       "structure": "Set up + tính từ + danh từ + for + danh từ",
+       "points": [
+        "set up là cài đặt",
+        "rent là tiền thuê"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Xe số sàn là manual hoặc stick shift."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "self-driving",
+      "nuance": "tự lái",
+      "en": "Self-driving cars are being tested here.",
+      "vi": "Xe tự lái đang được thử nghiệm ở đây."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "manual",
+      "nuance": "bằng tay, số sàn",
+      "en": "My first car was manual.",
+      "vi": "Xe đầu tiên của tôi là xe số sàn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đèn này tự động.",
+      "hint": "the lights",
+      "sampleAnswer": "The lights are automatic.",
+      "alsoCorrect": [
+       "These lights are automatic."
+      ]
+     },
+     {
+      "promptVi": "Máy giặt có chế độ tự động.",
+      "hint": "the washer, setting",
+      "sampleAnswer": "The washer has an automatic setting.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi lắp cửa nhà để xe tự động.",
+      "hint": "install, garage door, quá khứ",
+      "sampleAnswer": "We installed an automatic garage door.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thành phản xạ, tự động",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người ngáp ngủ đánh răng với mắt nhắm",
+     "prompt": "A sleepy person brushing their teeth with both eyes closed"
+    },
+    "examples": [
+     {
+      "collocation": "become automatic",
+      "collocationVi": "trở thành phản xạ, thành phản xạ",
+      "en": "After a while, shifting gears becomes automatic.",
+      "vi": "Sau một thời gian, sang số sẽ thành phản xạ.",
+      "grammar": {
+       "structure": "After a while, V-ing + becomes + tính từ",
+       "points": [
+        "V-ing làm chủ ngữ số ít",
+        "after a while là sau một thời gian"
+       ]
+      }
+     },
+     {
+      "collocation": "an automatic response",
+      "collocationVi": "phản xạ tự động, phản xạ",
+      "en": "Saying sorry is an automatic response for her.",
+      "vi": "Nói xin lỗi là phản xạ của cô ấy.",
+      "grammar": {
+       "structure": "V-ing + is + an automatic response + for + người",
+       "points": [
+        "response ở đây là phản ứng",
+        "for + người"
+       ]
+      }
+     },
+     {
+      "collocation": "almost automatic",
+      "collocationVi": "gần như phản xạ, gần như là phản xạ",
+      "en": "Locking the door is almost automatic.",
+      "vi": "Khóa cửa gần như là phản xạ.",
+      "grammar": {
+       "structure": "V-ing + is + almost + tính từ",
+       "points": [
+        "almost đứng trước tính từ",
+        "lock là khóa"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Làm mà không cần nghĩ thì gọi là automatic, hoặc nói on autopilot."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "deliberate",
+      "nuance": "có chủ ý",
+      "en": "It was a deliberate choice.",
+      "vi": "Đó là một lựa chọn có chủ ý."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Luyện tập cho tới khi nó thành phản xạ.",
+      "hint": "practice, until",
+      "sampleAnswer": "Practice until it becomes automatic.",
+      "alsoCorrect": [
+       "Practice until it's automatic."
+      ]
+     },
+     {
+      "promptVi": "Nụ cười của anh ấy chỉ là phản xạ.",
+      "hint": "smile, just",
+      "sampleAnswer": "His smile is just automatic.",
+      "alsoCorrect": [
+       "His smile was just automatic."
+      ]
+     },
+     {
+      "promptVi": "Hít thở là việc tự động.",
+      "hint": "breathing",
+      "sampleAnswer": "Breathing is automatic.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "automatically",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách tự động"
+   },
+   {
+    "word": "automate",
+    "partOfSpeech": "động từ",
+    "meaningVi": "tự động hóa"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 167,
+  "word": "agenda",
+  "ipa": "əˈdʒɛndə",
+  "level": "B2",
+  "topics": [
+   "Chính trị & xã hội",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-JEN-duh”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "chương trình họp, nghị sự",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tờ giấy có các gạch đầu dòng trước mỗi ghế trên bàn họp",
+     "prompt": "A sheet with bullet points placed in front of each chair on a meeting table"
+    },
+    "examples": [
+     {
+      "collocation": "on the agenda",
+      "collocationVi": "trong chương trình, chương trình họp",
+      "en": "What's on the agenda today?",
+      "vi": "Hôm nay chương trình họp có gì?",
+      "grammar": {
+       "structure": "What's + on the agenda + trạng ngữ?",
+       "points": [
+        "on đi với agenda, không dùng in",
+        "nói vui: hôm nay có kế hoạch gì"
+       ]
+      }
+     },
+     {
+      "collocation": "send the agenda",
+      "collocationVi": "gửi chương trình họp",
+      "en": "I'll send the agenda before the meeting.",
+      "vi": "Tôi sẽ gửi chương trình họp trước buổi họp.",
+      "grammar": {
+       "structure": "S + will + send + tân ngữ + before + danh từ",
+       "points": [
+        "will nói việc sắp làm",
+        "the agenda vì chỉ buổi họp đó"
+       ]
+      }
+     },
+     {
+      "collocation": "the first item on the agenda",
+      "collocationVi": "mục đầu tiên trong chương trình, mục đầu tiên",
+      "en": "The first item on the agenda is the budget.",
+      "vi": "Mục đầu tiên trong chương trình là ngân sách.",
+      "grammar": {
+       "structure": "The first item + on the agenda + is + danh từ",
+       "points": [
+        "item là từng mục",
+        "số thứ tự cần the"
+       ]
+      }
+     },
+     {
+      "collocation": "high on the agenda",
+      "collocationVi": "được ưu tiên",
+      "en": "Safety is high on the agenda this year.",
+      "vi": "An toàn được ưu tiên trong năm nay.",
+      "grammar": {
+       "structure": "S + be + high on the agenda",
+       "points": [
+        "nghĩa là quan trọng, cần bàn sớm",
+        "this year không cần in"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Agenda tiếng Anh là danh sách việc cần bàn, không phải cuốn sổ lịch. Cuốn sổ đó là planner."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "schedule",
+      "nuance": "lịch, thời gian biểu",
+      "en": "My schedule is full this week.",
+      "vi": "Lịch của tôi tuần này kín rồi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chúng tôi có một chương trình họp ngắn.",
+      "hint": "short",
+      "sampleAnswer": "We have a short agenda.",
+      "alsoCorrect": [
+       "We have a short agenda today."
+      ]
+     },
+     {
+      "promptVi": "Chủ đề đó không có trong chương trình.",
+      "hint": "that topic",
+      "sampleAnswer": "That topic isn't on the agenda.",
+      "alsoCorrect": [
+       "That topic is not on the agenda."
+      ]
+     },
+     {
+      "promptVi": "Ai đã viết chương trình họp?",
+      "hint": "Who, quá khứ",
+      "sampleAnswer": "Who wrote the agenda?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ý đồ ngầm, mục đích riêng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người bắt tay cười tươi nhưng giấu tờ giấy sau lưng",
+     "prompt": "A smiling person shaking hands while hiding a paper behind their back"
+    },
+    "examples": [
+     {
+      "collocation": "a hidden agenda",
+      "collocationVi": "ý đồ ngầm, mục đích ngầm",
+      "en": "I think he has a hidden agenda.",
+      "vi": "Tôi nghĩ anh ta có ý đồ ngầm.",
+      "grammar": {
+       "structure": "S + think + S + has + a hidden agenda",
+       "points": [
+        "hidden nghĩa là bị giấu",
+        "mang nghĩa tiêu cực"
+       ]
+      }
+     },
+     {
+      "collocation": "a political agenda",
+      "collocationVi": "mục đích chính trị",
+      "en": "The channel pushes a political agenda.",
+      "vi": "Kênh đó thúc đẩy mục đích chính trị.",
+      "grammar": {
+       "structure": "S + pushes + a + tính từ + agenda",
+       "points": [
+        "push an agenda là cố thúc đẩy ý đồ riêng",
+        "pushes thêm es"
+       ]
+      }
+     },
+     {
+      "collocation": "have your own agenda",
+      "collocationVi": "có mục đích riêng, mục đích riêng",
+      "en": "Everyone at that table has their own agenda.",
+      "vi": "Ai ngồi ở bàn đó cũng có mục đích riêng.",
+      "grammar": {
+       "structure": "Everyone + has + their own agenda",
+       "points": [
+        "everyone đi với has",
+        "their dùng chung cho mọi người"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Nói ai có an agenda là ngụ ý không tin họ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "motive",
+      "nuance": "động cơ",
+      "en": "What was his motive?",
+      "vi": "Động cơ của anh ta là gì?"
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy không có ý đồ ngầm nào.",
+      "hint": "no, hidden",
+      "sampleAnswer": "She has no hidden agenda.",
+      "alsoCorrect": [
+       "She doesn't have a hidden agenda."
+      ]
+     },
+     {
+      "promptVi": "Mục đích thật sự của họ là gì?",
+      "hint": "What, real",
+      "sampleAnswer": "What is their real agenda?",
+      "alsoCorrect": [
+       "What's their real agenda?"
+      ]
+     },
+     {
+      "promptVi": "Bài báo có mục đích riêng.",
+      "hint": "the article",
+      "sampleAnswer": "The article has an agenda.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "agendas"
+  ]
+ },
+ {
+  "id": 168,
+  "word": "aggressive",
+  "ipa": "əˈgrɛsɪv",
+  "level": "B2",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-GRES-iv”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hung hăng, dữ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chú chó nhe răng sau hàng rào",
+     "prompt": "A growling dog showing its teeth behind a wooden fence"
+    },
+    "examples": [
+     {
+      "collocation": "an aggressive dog",
+      "collocationVi": "con chó dữ, chó dữ",
+      "en": "Stay away from that aggressive dog.",
+      "vi": "Tránh xa con chó dữ đó ra.",
+      "grammar": {
+       "structure": "Stay away from + danh từ",
+       "points": [
+        "an đứng trước aggressive vì bắt đầu bằng nguyên âm",
+        "stay away from là tránh xa"
+       ]
+      }
+     },
+     {
+      "collocation": "get aggressive",
+      "collocationVi": "trở nên hung hăng, hung hăng",
+      "en": "Some people get aggressive when they drink.",
+      "vi": "Một số người trở nên hung hăng khi uống rượu.",
+      "grammar": {
+       "structure": "S + get + tính từ + when + S + V",
+       "points": [
+        "get + tính từ là trở nên",
+        "drink ở đây là uống rượu bia"
+       ]
+      }
+     },
+     {
+      "collocation": "aggressive driving",
+      "collocationVi": "lái xe hung hăng",
+      "en": "Aggressive driving causes many accidents.",
+      "vi": "Lái xe hung hăng gây nhiều tai nạn.",
+      "grammar": {
+       "structure": "Danh từ + causes + tân ngữ",
+       "points": [
+        "driving ở đây là danh từ",
+        "causes thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "aggressive toward",
+      "collocationVi": "hung dữ với",
+      "en": "The bird is aggressive toward visitors.",
+      "vi": "Con chim đó hung dữ với khách.",
+      "grammar": {
+       "structure": "S + be + aggressive + toward + người",
+       "points": [
+        "toward + đối tượng",
+        "người Mỹ viết toward không có s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Assertive là quả quyết, nói rõ ý mình mà vẫn tôn trọng. Aggressive là lấn át người khác."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "violent",
+      "nuance": "bạo lực",
+      "en": "The movie is too violent for kids.",
+      "vi": "Phim quá bạo lực đối với trẻ em."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "gentle",
+      "nuance": "hiền, nhẹ nhàng",
+      "en": "Our horse is very gentle.",
+      "vi": "Con ngựa của chúng tôi rất hiền."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tại sao anh ấy hung hăng thế?",
+      "hint": "Why, so",
+      "sampleAnswer": "Why is he so aggressive?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Con mèo của tôi không dữ.",
+      "hint": "not",
+      "sampleAnswer": "My cat isn't aggressive.",
+      "alsoCorrect": [
+       "My cat is not aggressive."
+      ]
+     },
+     {
+      "promptVi": "Giọng cô ấy nghe hung hăng.",
+      "hint": "tone, sound, quá khứ",
+      "sampleAnswer": "Her tone sounded aggressive.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "quyết liệt, mạnh tay",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mũi tên biểu đồ tăng dốc đứng cạnh đội bán hàng phấn khích",
+     "prompt": "A steep rising chart arrow beside an energetic sales team"
+    },
+    "examples": [
+     {
+      "collocation": "aggressive treatment",
+      "collocationVi": "điều trị mạnh tay, mạnh tay",
+      "en": "The cancer needs aggressive treatment.",
+      "vi": "Căn bệnh ung thư này cần điều trị mạnh tay.",
+      "grammar": {
+       "structure": "S + needs + tính từ + treatment",
+       "points": [
+        "dùng nhiều trong y khoa",
+        "treatment ở đây không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "an aggressive goal",
+      "collocationVi": "mục tiêu rất cao, rất cao",
+      "en": "Doubling sales in one year is an aggressive goal.",
+      "vi": "Tăng gấp đôi doanh số trong một năm là mục tiêu rất cao.",
+      "grammar": {
+       "structure": "V-ing + is + an + tính từ + goal",
+       "points": [
+        "nghĩa là khó và gấp",
+        "double là tăng gấp đôi"
+       ]
+      }
+     },
+     {
+      "collocation": "aggressive marketing",
+      "collocationVi": "quảng cáo rầm rộ, tiếp thị mạnh",
+      "en": "Aggressive marketing made the brand famous.",
+      "vi": "Tiếp thị mạnh đã làm thương hiệu nổi tiếng.",
+      "grammar": {
+       "structure": "S + made + tân ngữ + tính từ",
+       "points": [
+        "make + tân ngữ + tính từ",
+        "brand là thương hiệu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Trong kinh doanh, aggressive có thể là lời khen: an aggressive salesperson bán hàng rất hăng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "bold",
+      "nuance": "táo bạo",
+      "en": "They made a bold offer.",
+      "vi": "Họ đưa ra lời đề nghị táo bạo."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "cautious",
+      "nuance": "thận trọng",
+      "en": "She's a cautious investor.",
+      "vi": "Cô ấy là nhà đầu tư thận trọng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Chúng ta cần một kế hoạch quyết liệt hơn.",
+      "hint": "more, plan",
+      "sampleAnswer": "We need a more aggressive plan.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đội chơi quyết liệt từ đầu.",
+      "hint": "play, style, from the start, quá khứ",
+      "sampleAnswer": "The team played an aggressive game from the start.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Lịch trình này rất gấp gáp.",
+      "hint": "schedule",
+      "sampleAnswer": "This schedule is very aggressive.",
+      "alsoCorrect": [
+       "The schedule is very aggressive."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "aggression",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự hung hăng"
+   },
+   {
+    "word": "aggressively",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách hung hăng, quyết liệt"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 169,
+  "word": "crush",
+  "ipa": "ˈkrʌʃ",
+  "level": "C1",
+  "topics": [
+   "Động từ thông dụng",
+   "Cảm xúc & tính cách",
+   "Gia đình & quan hệ"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, kết thúc bằng âm \"sh\"."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đè bẹp, nghiền nát",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn chân giẫm bẹp lon nước rỗng",
+     "prompt": "A foot flattening an empty soda can on the ground"
+    },
+    "examples": [
+     {
+      "collocation": "crush the garlic",
+      "collocationVi": "đập dập tỏi, giã tỏi",
+      "en": "Crush the garlic and add it to the pan.",
+      "vi": "Đập dập tỏi rồi cho vào chảo.",
+      "grammar": {
+       "structure": "V + tân ngữ + and + V",
+       "points": [
+        "hay gặp trong công thức nấu ăn",
+        "add A to B"
+       ]
+      }
+     },
+     {
+      "collocation": "get crushed",
+      "collocationVi": "bị bẹp, bị đè bẹp",
+      "en": "The eggs got crushed in my bag.",
+      "vi": "Trứng bị bẹp trong túi của tôi.",
+      "grammar": {
+       "structure": "S + got + V3 + trạng ngữ",
+       "points": [
+        "get + V3 nghĩa là bị",
+        "eggs số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "crush a can",
+      "collocationVi": "bóp bẹp lon",
+      "en": "He can crush a can with one hand.",
+      "vi": "Anh ấy bóp bẹp lon bằng một tay.",
+      "grammar": {
+       "structure": "S + can + V + tân ngữ + with + danh từ",
+       "points": [
+        "can đầu là có thể, can sau là cái lon",
+        "with one hand là bằng một tay"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Crush là đè bẹp. Crash là va chạm, tai nạn xe. Khác nhau ở nguyên âm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "squash",
+      "nuance": "đè bẹp",
+      "en": "Don't squash the bread.",
+      "vi": "Đừng đè bẹp bánh mì."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cẩn thận, bạn sẽ làm bẹp những bông hoa.",
+      "hint": "careful, the flowers",
+      "sampleAnswer": "Careful, you'll crush the flowers.",
+      "alsoCorrect": [
+       "Be careful, you'll crush the flowers."
+      ]
+     },
+     {
+      "promptVi": "Cái máy nghiền đá.",
+      "hint": "the machine, rocks",
+      "sampleAnswer": "The machine crushes rocks.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Một cái cây đè bẹp chiếc xe của họ.",
+      "hint": "a tree, quá khứ",
+      "sampleAnswer": "A tree crushed their car.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cảm giác mê ai đó (thường thoáng qua); người mình đang mê",
+    "register": "thân mật",
+    "image": {
+     "alt": "Cậu học sinh đỏ mặt nhìn bạn cùng lớp, trái tim nhỏ bay trên đầu",
+     "prompt": "A blushing teenager glancing at a classmate with tiny hearts floating above"
+    },
+    "examples": [
+     {
+      "collocation": "have a crush on",
+      "collocationVi": "mê, thích thầm",
+      "en": "I had a crush on my neighbor in high school.",
+      "vi": "Hồi cấp ba tôi thích thầm người hàng xóm.",
+      "grammar": {
+       "structure": "S + had a crush on + người",
+       "points": [
+        "crush đi với on",
+        "had nói về quá khứ"
+       ]
+      }
+     },
+     {
+      "collocation": "my first crush",
+      "collocationVi": "người đầu tiên mình thích thầm, người đầu tiên",
+      "en": "Do you remember your first crush?",
+      "vi": "Bạn có nhớ người đầu tiên bạn thích thầm không?",
+      "grammar": {
+       "structure": "Do + S + remember + sở hữu + first crush?",
+       "points": [
+        "crush ở đây là người",
+        "your không cần the"
+       ]
+      }
+     },
+     {
+      "collocation": "a celebrity crush",
+      "collocationVi": "thần tượng mình mê, người nổi tiếng nào",
+      "en": "Who's your celebrity crush?",
+      "vi": "Người nổi tiếng nào bạn mê nhất?",
+      "grammar": {
+       "structure": "Who's + sở hữu + celebrity crush?",
+       "points": [
+        "celebrity là người nổi tiếng",
+        "who's là who is"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Crush là mê thoáng qua, thường chưa nói ra. In love là yêu thật sự."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy thích thầm bạn.",
+      "hint": "on you",
+      "sampleAnswer": "She has a crush on you.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó chỉ là cảm giác mê thoáng qua thôi.",
+      "hint": "just",
+      "sampleAnswer": "It's just a crush.",
+      "alsoCorrect": [
+       "It was just a crush."
+      ]
+     },
+     {
+      "promptVi": "Người anh ấy thích ngồi cạnh anh ấy ở lớp.",
+      "hint": "sit next to, in class",
+      "sampleAnswer": "His crush sits next to him in class.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm sụp đổ, dập tắt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người ngồi sụp trên bậc thềm cạnh chiếc cúp vỡ",
+     "prompt": "A disappointed athlete sitting on steps beside a broken trophy"
+    },
+    "examples": [
+     {
+      "collocation": "crush someone's hopes",
+      "collocationVi": "dập tắt hy vọng",
+      "en": "The injury crushed her hopes of winning.",
+      "vi": "Chấn thương dập tắt hy vọng chiến thắng của cô ấy.",
+      "grammar": {
+       "structure": "S + crushed + sở hữu + hopes + of + V-ing",
+       "points": [
+        "hopes thường số nhiều",
+        "of + V-ing"
+       ]
+      }
+     },
+     {
+      "collocation": "be crushed",
+      "collocationVi": "suy sụp, đau khổ",
+      "en": "He was crushed when she said no.",
+      "vi": "Anh ấy suy sụp khi cô ấy từ chối.",
+      "grammar": {
+       "structure": "S + was + crushed + when + S + V2",
+       "points": [
+        "crushed ở đây tả cảm xúc",
+        "said no là từ chối"
+       ]
+      }
+     },
+     {
+      "collocation": "crush the other team",
+      "collocationVi": "đè bẹp đội kia, đè bẹp",
+      "en": "We crushed the other team, nine to nothing.",
+      "vi": "Chúng tôi đè bẹp đội kia, chín không.",
+      "grammar": {
+       "structure": "S + crushed + tân ngữ",
+       "points": [
+        "nghĩa là thắng đậm, thân mật",
+        "nothing ở đây là không điểm"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Tiếng lóng: You crushed it! nghĩa là bạn làm quá xuất sắc."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "destroy",
+      "nuance": "phá hủy",
+      "en": "The scandal destroyed his career.",
+      "vi": "Vụ bê bối phá hủy sự nghiệp của ông ta."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "lift",
+      "nuance": "nâng lên",
+      "en": "The good news lifted our spirits.",
+      "vi": "Tin vui làm chúng tôi phấn chấn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tin đó làm cô ấy suy sụp.",
+      "hint": "the news, quá khứ",
+      "sampleAnswer": "The news crushed her.",
+      "alsoCorrect": [
+       "She was crushed by the news."
+      ]
+     },
+     {
+      "promptVi": "Đừng dập tắt ước mơ của con bé.",
+      "hint": "her dreams",
+      "sampleAnswer": "Don't crush her dreams.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Quân đội dập tắt cuộc nổi dậy.",
+      "hint": "the army, the rebellion, quá khứ",
+      "sampleAnswer": "The army crushed the rebellion.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "crushes",
+   "crushed",
+   "crushing"
+  ]
+ },
+ {
+  "id": 170,
+  "word": "blessing",
+  "ipa": "ˈblɛsɪŋ",
+  "level": "C1",
+  "topics": [
+   "Chính trị & xã hội",
+   "Gia đình & quan hệ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “BLES-ing”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "điều may mắn, phước lành",
+    "register": "trung tính",
+    "image": {
+     "alt": "Gia đình quây quần bên bàn ăn đơn giản, nắng chiếu qua cửa sổ",
+     "prompt": "A family around a simple dinner table with sunlight through the window"
+    },
+    "examples": [
+     {
+      "collocation": "a real blessing",
+      "collocationVi": "điều may mắn thật sự, may mắn thật sự",
+      "en": "Good neighbors are a real blessing.",
+      "vi": "Hàng xóm tốt là một điều may mắn thật sự.",
+      "grammar": {
+       "structure": "S + are + a real blessing",
+       "points": [
+        "a blessing dùng được với chủ ngữ số nhiều",
+        "real để nhấn mạnh"
+       ]
+      }
+     },
+     {
+      "collocation": "a blessing in disguise",
+      "collocationVi": "trong cái rủi có cái may",
+      "en": "Losing that job was a blessing in disguise.",
+      "vi": "Mất việc đó hóa ra trong cái rủi có cái may.",
+      "grammar": {
+       "structure": "V-ing + was + a blessing in disguise",
+       "points": [
+        "thành ngữ rất hay gặp",
+        "disguise là lớp vỏ che giấu"
+       ]
+      }
+     },
+     {
+      "collocation": "count your blessings",
+      "collocationVi": "biết ơn những gì mình có, biết ơn",
+      "en": "When I'm sad, I count my blessings.",
+      "vi": "Khi buồn, tôi nghĩ tới và biết ơn những gì mình có.",
+      "grammar": {
+       "structure": "When + S + V, S + count + sở hữu + blessings",
+       "points": [
+        "luôn số nhiều blessings",
+        "nghĩa đen là đếm phước lành"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "A mixed blessing là chuyện vừa có lợi vừa có hại."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "gift",
+      "nuance": "món quà, điều quý giá",
+      "en": "Every day is a gift.",
+      "vi": "Mỗi ngày là một món quà."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "curse",
+      "nuance": "lời nguyền, tai họa",
+      "en": "Fame can be a curse.",
+      "vi": "Nổi tiếng có thể là tai họa."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cơn mưa là một phước lành cho nông dân.",
+      "hint": "the rain, farmers, quá khứ",
+      "sampleAnswer": "The rain was a blessing for farmers.",
+      "alsoCorrect": [
+       "The rain was a blessing for the farmers."
+      ]
+     },
+     {
+      "promptVi": "Con cái là một phước lành.",
+      "hint": "children",
+      "sampleAnswer": "Children are a blessing.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nó hóa ra là trong cái rủi có cái may.",
+      "hint": "turn out to be, quá khứ",
+      "sampleAnswer": "It turned out to be a blessing in disguise.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự đồng ý, lời chúc phúc",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người cha mỉm cười nắm tay con gái và con rể tương lai",
+     "prompt": "A smiling father holding the hands of his daughter and her fiance"
+    },
+    "examples": [
+     {
+      "collocation": "give someone your blessing",
+      "collocationVi": "chúc phúc cho ai, chúc phúc, chúc phúc cho",
+      "en": "Her parents gave them their blessing.",
+      "vi": "Bố mẹ cô ấy đã chúc phúc cho hai người.",
+      "grammar": {
+       "structure": "S + gave + người + sở hữu + blessing",
+       "points": [
+        "nghĩa này thường số ít",
+        "nghĩa là đồng ý và mong điều tốt đẹp"
+       ]
+      }
+     },
+     {
+      "collocation": "without my blessing",
+      "collocationVi": "khi chưa có sự đồng ý của tôi, không có sự đồng ý",
+      "en": "He sold the car without my blessing.",
+      "vi": "Anh ấy bán xe khi chưa có sự đồng ý của tôi.",
+      "grammar": {
+       "structure": "S + V2 + tân ngữ + without + sở hữu + blessing",
+       "points": [
+        "with my blessing là ngược lại",
+        "sold là quá khứ của sell"
+       ]
+      }
+     },
+     {
+      "collocation": "say a blessing",
+      "collocationVi": "đọc lời cầu nguyện trước bữa ăn, cầu nguyện",
+      "en": "Grandpa says a blessing before every meal.",
+      "vi": "Ông đọc lời cầu nguyện trước mỗi bữa ăn.",
+      "grammar": {
+       "structure": "S + says + a blessing + before + danh từ",
+       "points": [
+        "người Mỹ còn gọi là say grace",
+        "every + danh từ số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Hỏi cưới, nhiều người Mỹ vẫn ask for the parents' blessing cho phải phép."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "approval",
+      "nuance": "sự chấp thuận",
+      "en": "We need the owner's approval.",
+      "vi": "Chúng tôi cần sự chấp thuận của chủ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn có sự ủng hộ của tôi.",
+      "hint": "have",
+      "sampleAnswer": "You have my blessing.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy xin bố cô ấy chúc phúc.",
+      "hint": "ask for, her father's, quá khứ",
+      "sampleAnswer": "He asked for her father's blessing.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ kết hôn khi không có lời chúc phúc của gia đình.",
+      "hint": "get married, without, quá khứ",
+      "sampleAnswer": "They got married without the family's blessing.",
+      "alsoCorrect": [
+       "They got married without their family's blessing."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "bless",
+    "partOfSpeech": "động từ",
+    "meaningVi": "ban phước, chúc phúc"
+   },
+   {
+    "word": "blessed",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "may mắn, được ban phước"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "blessings"
+  ]
+ }
+]

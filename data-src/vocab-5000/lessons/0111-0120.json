@@ -1,0 +1,2061 @@
+[
+ {
+  "id": 111,
+  "word": "turn",
+  "ipa": "ˈtɝːn",
+  "level": "A1",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Nguyên âm /ɝː/ cong lưỡi."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "hóa ra, thành ra",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người mở hộp quà nhỏ và thấy chìa khóa xe hơi",
+     "prompt": "A person opening a small gift box and discovering a car key inside"
+    },
+    "examples": [
+     {
+      "collocation": "turn out",
+      "collocationVi": "hóa ra, thành ra",
+      "en": "The party turned out great.",
+      "vi": "Bữa tiệc thành ra rất vui.",
+      "grammar": {
+       "structure": "S + turned out + tính từ",
+       "points": [
+        "turn out + tính từ nêu kết quả cuối cùng",
+        "great ở đây là tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "it turns out that",
+      "collocationVi": "hóa ra là, hóa ra",
+      "en": "It turns out that we went to the same school.",
+      "vi": "Hóa ra là chúng tôi học cùng trường.",
+      "grammar": {
+       "structure": "It turns out + that + S + V2",
+       "points": [
+        "it là chủ ngữ giả",
+        "that có thể bỏ"
+       ]
+      }
+     },
+     {
+      "collocation": "turn out to be",
+      "collocationVi": "hóa ra là, hóa ra",
+      "en": "The noise turned out to be the cat.",
+      "vi": "Tiếng động hóa ra là con mèo.",
+      "grammar": {
+       "structure": "S + turned out + to be + danh từ",
+       "points": [
+        "to be + danh từ nêu sự thật vừa biết",
+        "dùng khi kết quả khác với dự đoán"
+       ]
+      }
+     },
+     {
+      "collocation": "turn into",
+      "collocationVi": "biến thành, trở thành",
+      "en": "The rain turned into snow.",
+      "vi": "Mưa biến thành tuyết.",
+      "grammar": {
+       "structure": "S + turned into + danh từ",
+       "points": [
+        "into chỉ sự thay đổi hẳn",
+        "rain và snow không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "As it turns out ở đầu câu nghĩa là hóa ra thì, dùng khi kể một sự thật bất ngờ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "end up",
+      "nuance": "rốt cuộc",
+      "en": "We ended up staying home.",
+      "vi": "Rốt cuộc chúng tôi ở nhà."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Mọi chuyện hóa ra ổn cả.",
+      "hint": "everything, fine",
+      "sampleAnswer": "Everything turned out fine.",
+      "alsoCorrect": [
+       "Everything turned out OK."
+      ]
+     },
+     {
+      "promptVi": "Hóa ra anh ấy nói đúng.",
+      "hint": "it, right, quá khứ",
+      "sampleAnswer": "It turned out that he was right.",
+      "alsoCorrect": [
+       "It turned out he was right."
+      ]
+     },
+     {
+      "promptVi": "Chiếc bánh thành ra như thế nào?",
+      "hint": "How, the cake",
+      "sampleAnswer": "How did the cake turn out?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "quay, xoay, rẽ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn tay xoay tay nắm cửa",
+     "prompt": "A hand twisting a round doorknob"
+    },
+    "examples": [
+     {
+      "collocation": "turn left",
+      "collocationVi": "rẽ trái",
+      "en": "Turn left after the gas station.",
+      "vi": "Qua trạm xăng thì rẽ trái.",
+      "grammar": {
+       "structure": "Turn left + after + danh từ",
+       "points": [
+        "left và right không cần to",
+        "câu chỉ đường"
+       ]
+      }
+     },
+     {
+      "collocation": "turn around",
+      "collocationVi": "quay lại, quay người lại",
+      "en": "Turn around and look at me.",
+      "vi": "Quay lại nhìn tôi này.",
+      "grammar": {
+       "structure": "Turn around + and + V",
+       "points": [
+        "around nghĩa là quay ngược lại",
+        "hai động từ cùng dạng mệnh lệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "turn on",
+      "collocationVi": "bật",
+      "en": "Can you turn on the light?",
+      "vi": "Bạn bật đèn được không?",
+      "grammar": {
+       "structure": "Can you + turn on + tân ngữ?",
+       "points": [
+        "có thể tách: turn the light on",
+        "trái lại là turn off"
+       ]
+      }
+     },
+     {
+      "collocation": "turn down",
+      "collocationVi": "vặn nhỏ, giảm",
+      "en": "Please turn down the music.",
+      "vi": "Làm ơn vặn nhỏ nhạc.",
+      "grammar": {
+       "structure": "Please + turn down + tân ngữ",
+       "points": [
+        "down là nhỏ đi, up là to lên",
+        "turn down còn nghĩa là từ chối"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Với máy móc: turn on, turn off. Với cửa sổ, hộp: open, close. Không nói open the light."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "rotate",
+      "nuance": "xoay tròn",
+      "en": "Rotate the picture to the right.",
+      "vi": "Xoay bức hình sang phải."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Rẽ phải ở góc đường.",
+      "hint": "at the corner",
+      "sampleAnswer": "Turn right at the corner.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn đã tắt lò chưa?",
+      "hint": "turn off, the oven, quá khứ",
+      "sampleAnswer": "Did you turn off the oven?",
+      "alsoCorrect": [
+       "Did you turn the oven off?"
+      ]
+     },
+     {
+      "promptVi": "Cô ấy xoay chìa khóa và mở cửa.",
+      "hint": "the key, open",
+      "sampleAnswer": "She turned the key and opened the door.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lượt, phiên",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bốn đứa trẻ chơi cờ quanh bàn, một bé đang cầm xúc xắc",
+     "prompt": "Four children around a board game, one holding the dice"
+    },
+    "examples": [
+     {
+      "collocation": "my turn",
+      "collocationVi": "lượt của tôi, tới lượt tôi",
+      "en": "It's my turn to drive.",
+      "vi": "Tới lượt tôi lái xe.",
+      "grammar": {
+       "structure": "It's + sở hữu + turn + to V",
+       "points": [
+        "to V nêu việc cần làm",
+        "dùng my, your, his trước turn"
+       ]
+      }
+     },
+     {
+      "collocation": "whose turn",
+      "collocationVi": "lượt của ai, tới lượt ai",
+      "en": "Whose turn is it?",
+      "vi": "Tới lượt ai rồi?",
+      "grammar": {
+       "structure": "Whose turn + is it?",
+       "points": [
+        "whose hỏi của ai",
+        "câu quen thuộc khi chơi trò chơi"
+       ]
+      }
+     },
+     {
+      "collocation": "take turns",
+      "collocationVi": "thay phiên nhau, thay phiên",
+      "en": "The kids take turns feeding the fish.",
+      "vi": "Bọn trẻ thay phiên nhau cho cá ăn.",
+      "grammar": {
+       "structure": "S + take turns + V-ing",
+       "points": [
+        "turns luôn số nhiều trong cụm này",
+        "sau đó dùng V-ing"
+       ]
+      }
+     },
+     {
+      "collocation": "wait your turn",
+      "collocationVi": "chờ tới lượt",
+      "en": "Please wait your turn.",
+      "vi": "Xin chờ tới lượt mình.",
+      "grammar": {
+       "structure": "Please + wait + sở hữu + turn",
+       "points": [
+        "wait your turn không có for",
+        "câu nhắc xếp hàng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "In turn là lần lượt từng người, hoặc đến lượt mình thì gây ra điều gì."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tới lượt bạn rửa bát.",
+      "hint": "do the dishes",
+      "sampleAnswer": "It's your turn to do the dishes.",
+      "alsoCorrect": [
+       "It's your turn to wash the dishes."
+      ]
+     },
+     {
+      "promptVi": "Chúng ta hãy thay phiên nhau.",
+      "hint": "let's",
+      "sampleAnswer": "Let's take turns.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chưa tới lượt anh ấy.",
+      "hint": "yet",
+      "sampleAnswer": "It's not his turn yet.",
+      "alsoCorrect": [
+       "It isn't his turn yet."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "turns",
+   "turned",
+   "turning"
+  ]
+ },
+ {
+  "id": 112,
+  "word": "way",
+  "ipa": "ˈweɪ",
+  "level": "A1",
+  "topics": [
+   "Từ khái niệm chung",
+   "Thành phố & nơi chốn"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, vần với day và say."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cách, cách làm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai đứa trẻ buộc dây giày theo hai kiểu khác nhau",
+     "prompt": "Two children tying their shoes in two different styles"
+    },
+    "examples": [
+     {
+      "collocation": "a way to",
+      "collocationVi": "cách để, cách",
+      "en": "There must be a way to fix it.",
+      "vi": "Chắc phải có cách để sửa nó.",
+      "grammar": {
+       "structure": "There must be + a way + to V",
+       "points": [
+        "way + to V hoặc way of + V-ing",
+        "must be tỏ ý chắc chắn"
+       ]
+      }
+     },
+     {
+      "collocation": "the best way",
+      "collocationVi": "cách tốt nhất",
+      "en": "The best way to learn is to practice.",
+      "vi": "Cách tốt nhất để học là luyện tập.",
+      "grammar": {
+       "structure": "The best way + to V + is + to V",
+       "points": [
+        "best là so sánh hơn nhất nên có the",
+        "hai to V hai bên is"
+       ]
+      }
+     },
+     {
+      "collocation": "the way someone does",
+      "collocationVi": "cái cách, cách",
+      "en": "I love the way you laugh.",
+      "vi": "Tôi thích cái cách bạn cười.",
+      "grammar": {
+       "structure": "S + V + the way + S + V",
+       "points": [
+        "không cần how sau the way",
+        "sau the way là một câu"
+       ]
+      }
+     },
+     {
+      "collocation": "no way",
+      "collocationVi": "không đời nào",
+      "en": "Are you going to jump? No way!",
+      "vi": "Bạn định nhảy hả? Không đời nào!",
+      "grammar": {
+       "structure": "No way!",
+       "points": [
+        "câu từ chối mạnh, thân mật",
+        "còn dùng để tỏ ý không tin nổi"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Nói in this way hoặc this way: Do it this way. Không nói by this way."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "method",
+      "nuance": "phương pháp",
+      "en": "This method saves water.",
+      "vi": "Phương pháp này tiết kiệm nước."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Làm theo cách này.",
+      "hint": "it, this",
+      "sampleAnswer": "Do it this way.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Có cách nào khác không?",
+      "hint": "Is there",
+      "sampleAnswer": "Is there another way?",
+      "alsoCorrect": [
+       "Is there any other way?"
+      ]
+     },
+     {
+      "promptVi": "Tôi không thích cách anh ta nói chuyện với bạn.",
+      "hint": "talk to",
+      "sampleAnswer": "I don't like the way he talks to you.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tiện thể, à này",
+    "register": "thân mật",
+    "image": {
+     "alt": "Một người đang đi thì quay lại nói thêm một điều, tay giơ ngón trỏ",
+     "prompt": "A person walking away who turns back with a raised finger as if remembering something"
+    },
+    "examples": [
+     {
+      "collocation": "by the way,",
+      "collocationVi": "à này, tiện thể",
+      "en": "By the way, your mom called.",
+      "vi": "À này, mẹ bạn gọi đấy.",
+      "grammar": {
+       "structure": "By the way, S + V2",
+       "points": [
+        "đứng đầu câu để thêm chuyện mới",
+        "nhắn tin viết tắt là BTW"
+       ]
+      }
+     },
+     {
+      "collocation": "oh, by the way",
+      "collocationVi": "à, tiện thể",
+      "en": "Oh, by the way, happy birthday!",
+      "vi": "À, tiện thể, chúc mừng sinh nhật nhé!",
+      "grammar": {
+       "structure": "Oh, by the way, + câu",
+       "points": [
+        "oh cho thấy vừa chợt nhớ ra",
+        "dùng trong văn nói"
+       ]
+      }
+     },
+     {
+      "collocation": ", by the way",
+      "collocationVi": "nhân tiện, tiện thể nói luôn",
+      "en": "I'm Rosa, by the way.",
+      "vi": "Nhân tiện, tôi tên là Rosa.",
+      "grammar": {
+       "structure": "S + V, by the way",
+       "points": [
+        "đứng cuối câu cũng được, trước nó có dấu phẩy",
+        "hay dùng khi quên giới thiệu tên"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "By the way luôn báo hiệu đổi đề tài, đừng dùng để nối lý do."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "speaking of",
+      "nuance": "nhắc mới nhớ",
+      "en": "Speaking of food, are you hungry?",
+      "vi": "Nhắc đồ ăn mới nhớ, bạn đói chưa?"
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "À này, bạn thấy kính của tôi không?",
+      "hint": "see, glasses, quá khứ",
+      "sampleAnswer": "By the way, did you see my glasses?",
+      "alsoCorrect": [
+       "By the way, have you seen my glasses?"
+      ]
+     },
+     {
+      "promptVi": "Tiện thể, mai tôi nghỉ.",
+      "hint": "off tomorrow",
+      "sampleAnswer": "By the way, I'm off tomorrow.",
+      "alsoCorrect": [
+       "I'm off tomorrow, by the way."
+      ]
+     },
+     {
+      "promptVi": "Tiện thể, cảm ơn vì tối qua.",
+      "hint": "thanks for",
+      "sampleAnswer": "By the way, thanks for last night.",
+      "alsoCorrect": [
+       "Thanks for last night, by the way."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "đường, hướng đi",
+    "register": "trung tính",
+    "image": {
+     "alt": "Du khách xem bản đồ ở ngã ba, một người chỉ hướng",
+     "prompt": "Tourists with a map at a fork in the road while a local points one direction"
+    },
+    "examples": [
+     {
+      "collocation": "which way",
+      "collocationVi": "hướng nào, đường nào",
+      "en": "Which way is the beach?",
+      "vi": "Biển ở hướng nào?",
+      "grammar": {
+       "structure": "Which way + is + danh từ?",
+       "points": [
+        "which dùng khi có vài lựa chọn",
+        "câu hỏi đường ngắn gọn"
+       ]
+      }
+     },
+     {
+      "collocation": "on my way",
+      "collocationVi": "đang trên đường, đang tới",
+      "en": "I'm on my way. Five minutes!",
+      "vi": "Tôi đang tới. Năm phút nữa!",
+      "grammar": {
+       "structure": "S + be + on + sở hữu + way",
+       "points": [
+        "my đổi theo chủ ngữ",
+        "on my way home không cần to"
+       ]
+      }
+     },
+     {
+      "collocation": "in the way",
+      "collocationVi": "cản đường, chắn đường",
+      "en": "Your bike is in the way.",
+      "vi": "Xe đạp của bạn chắn đường rồi.",
+      "grammar": {
+       "structure": "S + be + in the way",
+       "points": [
+        "in the way là làm vướng",
+        "on the way là trên đường đi"
+       ]
+      }
+     },
+     {
+      "collocation": "lose your way",
+      "collocationVi": "lạc đường",
+      "en": "We lost our way in the forest.",
+      "vi": "Chúng tôi lạc đường trong rừng.",
+      "grammar": {
+       "structure": "S + lost + sở hữu + way",
+       "points": [
+        "giống get lost",
+        "lost là quá khứ của lose"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "On the way là đang trên đường. In the way là cản đường. By the way là tiện thể."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "route",
+      "nuance": "tuyến đường",
+      "en": "What's the fastest route?",
+      "vi": "Tuyến nào nhanh nhất?"
+     },
+     {
+      "phrase": "direction",
+      "nuance": "hướng",
+      "en": "We're going in the wrong direction.",
+      "vi": "Chúng ta đang đi sai hướng."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Lối này, xin mời.",
+      "hint": "this, please",
+      "sampleAnswer": "This way, please.",
+      "alsoCorrect": [
+       "Come this way, please."
+      ]
+     },
+     {
+      "promptVi": "Tôi mua sữa trên đường về nhà.",
+      "hint": "on, home, quá khứ",
+      "sampleAnswer": "I bought milk on my way home.",
+      "alsoCorrect": [
+       "I bought milk on the way home."
+      ]
+     },
+     {
+      "promptVi": "Bạn có biết đường tới nhà ga không?",
+      "hint": "the station",
+      "sampleAnswer": "Do you know the way to the station?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "ways"
+  ]
+ },
+ {
+  "id": 113,
+  "word": "ability",
+  "ipa": "əˈbɪlətiː",
+  "level": "A2",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-BIL-uh-tee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khả năng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một chú dơi bay trong hang tối với các vòng sóng âm quanh mình",
+     "prompt": "A bat flying through a dark cave with sound waves around it"
+    },
+    "examples": [
+     {
+      "collocation": "the ability to",
+      "collocationVi": "khả năng làm gì, khả năng",
+      "en": "Owls have the ability to see at night.",
+      "vi": "Cú có khả năng nhìn trong đêm.",
+      "grammar": {
+       "structure": "S + have + the ability + to V",
+       "points": [
+        "ability + to V, không dùng ability of",
+        "the thường đi kèm"
+       ]
+      }
+     },
+     {
+      "collocation": "to the best of my ability",
+      "collocationVi": "hết khả năng của mình, hết khả năng",
+      "en": "I'll do it to the best of my ability.",
+      "vi": "Tôi sẽ làm hết khả năng của mình.",
+      "grammar": {
+       "structure": "S + will + V + to the best of + sở hữu + ability",
+       "points": [
+        "cụm cố định khi hứa cố gắng",
+        "my đổi theo chủ ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "musical ability",
+      "collocationVi": "khả năng âm nhạc, năng khiếu âm nhạc",
+      "en": "Both sisters have musical ability.",
+      "vi": "Cả hai chị em đều có năng khiếu âm nhạc.",
+      "grammar": {
+       "structure": "Both + danh từ số nhiều + have + tính từ + ability",
+       "points": [
+        "both đi với danh từ số nhiều",
+        "nói chung thì không có a"
+       ]
+      }
+     },
+     {
+      "collocation": "doubt your ability",
+      "collocationVi": "nghi ngờ khả năng",
+      "en": "Never doubt your ability to learn.",
+      "vi": "Đừng bao giờ nghi ngờ khả năng học của bạn.",
+      "grammar": {
+       "structure": "Never + V + sở hữu + ability + to V",
+       "points": [
+        "never đứng đầu câu mệnh lệnh",
+        "to learn bổ nghĩa cho ability"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Ability là làm được. Talent là năng khiếu trời cho. Skill là thứ luyện mà có."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "talent",
+      "nuance": "tài năng",
+      "en": "She has a talent for drawing.",
+      "vi": "Cô ấy có tài vẽ."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "inability",
+      "nuance": "sự không có khả năng",
+      "en": "His inability to listen is a problem.",
+      "vi": "Việc anh ta không biết lắng nghe là một vấn đề."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Anh ấy mất khả năng đi lại.",
+      "hint": "walk, quá khứ",
+      "sampleAnswer": "He lost the ability to walk.",
+      "alsoCorrect": [
+       "He lost his ability to walk."
+      ]
+     },
+     {
+      "promptVi": "Chúng tôi tin vào khả năng của bạn.",
+      "hint": "believe in",
+      "sampleAnswer": "We believe in your ability.",
+      "alsoCorrect": [
+       "We believe in your abilities."
+      ]
+     },
+     {
+      "promptVi": "Lớp học dành cho mọi trình độ.",
+      "hint": "all, abilities",
+      "sampleAnswer": "The class is for all abilities.",
+      "alsoCorrect": [
+       "The class is for people of all abilities."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "able",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có thể"
+   },
+   {
+    "word": "inability",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự không có khả năng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "abilities"
+  ]
+ },
+ {
+  "id": 114,
+  "word": "accident",
+  "ipa": "ˈæksədənt",
+  "level": "A2",
+  "topics": [
+   "Sức khoẻ & cơ thể",
+   "Đi lại & du lịch"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AK-sih-dunt”. Hai chữ c đọc /ks/."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tai nạn, tình cờ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ly sữa đổ trên bàn, một em bé che miệng",
+     "prompt": "A glass of milk spilled across a table with a child covering their mouth"
+    },
+    "examples": [
+     {
+      "collocation": "a car accident",
+      "collocationVi": "tai nạn xe hơi, tai nạn xe",
+      "en": "He was in a car accident last night.",
+      "vi": "Tối qua anh ấy gặp tai nạn xe.",
+      "grammar": {
+       "structure": "S + was + in + a car accident",
+       "points": [
+        "in an accident là gặp tai nạn",
+        "car đứng trước accident"
+       ]
+      }
+     },
+     {
+      "collocation": "by accident",
+      "collocationVi": "vô tình, tình cờ",
+      "en": "I deleted the file by accident.",
+      "vi": "Tôi vô tình xóa mất tệp.",
+      "grammar": {
+       "structure": "S + V2 + tân ngữ + by accident",
+       "points": [
+        "trái lại là on purpose",
+        "by accident thường đứng cuối câu"
+       ]
+      }
+     },
+     {
+      "collocation": "it was an accident",
+      "collocationVi": "chỉ là vô ý, vô ý",
+      "en": "I'm sorry! It was an accident.",
+      "vi": "Tôi xin lỗi! Tôi vô ý thôi.",
+      "grammar": {
+       "structure": "It was + an accident",
+       "points": [
+        "câu nói khi lỡ làm hỏng gì đó",
+        "an vì accident bắt đầu bằng nguyên âm"
+       ]
+      }
+     },
+     {
+      "collocation": "have an accident",
+      "collocationVi": "bị tai nạn, gặp tai nạn",
+      "en": "She had an accident at work.",
+      "vi": "Cô ấy bị tai nạn ở chỗ làm.",
+      "grammar": {
+       "structure": "S + had + an accident + at + nơi",
+       "points": [
+        "had là quá khứ của have",
+        "at work không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Accident là tai nạn, việc không cố ý. Incident là sự việc, vụ việc nói chung."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "crash",
+      "nuance": "vụ va chạm",
+      "en": "Nobody was hurt in the crash.",
+      "vi": "Không ai bị thương trong vụ va chạm."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Có một vụ tai nạn trên đường cao tốc.",
+      "hint": "there was, the highway",
+      "sampleAnswer": "There was an accident on the highway.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi vô tình lấy nhầm túi của bạn.",
+      "hint": "take, bag, quá khứ",
+      "sampleAnswer": "I took your bag by accident.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hầu hết tai nạn xảy ra ở nhà.",
+      "hint": "most, happen",
+      "sampleAnswer": "Most accidents happen at home.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "accidental",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tình cờ, vô ý"
+   },
+   {
+    "word": "accidentally",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "vô tình"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "accidents"
+  ]
+ },
+ {
+  "id": 115,
+  "word": "alcohol",
+  "ipa": "ˈælkəhɑːl",
+  "level": "B1",
+  "topics": [
+   "Sức khoẻ & cơ thể",
+   "Ăn uống & nấu nướng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AL-kuh-hawl”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "rượu, đồ uống có cồn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Kệ có các chai rượu vang và bia không nhãn",
+     "prompt": "A shelf with unlabeled wine and beer bottles"
+    },
+    "examples": [
+     {
+      "collocation": "drink alcohol",
+      "collocationVi": "uống rượu bia, uống rượu",
+      "en": "I don't drink alcohol.",
+      "vi": "Tôi không uống rượu bia.",
+      "grammar": {
+       "structure": "S + don't + drink + danh từ",
+       "points": [
+        "alcohol không đếm được, không có the khi nói chung",
+        "gồm cả bia, rượu vang, rượu mạnh"
+       ]
+      }
+     },
+     {
+      "collocation": "serve alcohol",
+      "collocationVi": "phục vụ rượu, bán rượu",
+      "en": "This place doesn't serve alcohol.",
+      "vi": "Chỗ này không bán rượu.",
+      "grammar": {
+       "structure": "S + doesn't + serve + danh từ",
+       "points": [
+        "serve ở đây là phục vụ đồ ăn thức uống",
+        "place là quán, chỗ"
+       ]
+      }
+     },
+     {
+      "collocation": "under the influence of alcohol",
+      "collocationVi": "say rượu, có hơi men",
+      "en": "He was driving under the influence of alcohol.",
+      "vi": "Anh ta lái xe trong lúc có hơi men.",
+      "grammar": {
+       "structure": "S + was + V-ing + under the influence of + danh từ",
+       "points": [
+        "cụm trong luật giao thông, viết tắt DUI",
+        "quá khứ tiếp diễn"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Ở Mỹ phải đủ 21 tuổi mới được mua đồ uống có cồn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "booze",
+      "nuance": "rượu, thân mật",
+      "en": "They brought pizza but no booze.",
+      "vi": "Họ mang pizza nhưng không có rượu."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Không có rượu trong món đồ uống này.",
+      "hint": "there's, drink",
+      "sampleAnswer": "There's no alcohol in this drink.",
+      "alsoCorrect": [
+       "There is no alcohol in this drink."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy bỏ rượu năm ngoái.",
+      "hint": "give up, quá khứ",
+      "sampleAnswer": "She gave up alcohol last year.",
+      "alsoCorrect": [
+       "She quit alcohol last year."
+      ]
+     },
+     {
+      "promptVi": "Bác sĩ bảo tránh rượu bia.",
+      "hint": "avoid, quá khứ",
+      "sampleAnswer": "The doctor said to avoid alcohol.",
+      "alsoCorrect": [
+       "The doctor told me to avoid alcohol."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cồn, cồn sát trùng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chai cồn y tế không nhãn cạnh bông gòn và băng cá nhân",
+     "prompt": "A plain bottle of rubbing alcohol next to cotton balls and a bandage"
+    },
+    "examples": [
+     {
+      "collocation": "rubbing alcohol",
+      "collocationVi": "cồn sát trùng, cồn y tế",
+      "en": "Clean the needle with rubbing alcohol.",
+      "vi": "Lau sạch kim bằng cồn sát trùng.",
+      "grammar": {
+       "structure": "Clean + tân ngữ + with + danh từ",
+       "points": [
+        "with nêu thứ dùng để lau",
+        "rubbing alcohol là tên gọi ở Mỹ"
+       ]
+      }
+     },
+     {
+      "collocation": "alcohol wipes",
+      "collocationVi": "khăn tẩm cồn",
+      "en": "The nurse used an alcohol wipe on my arm.",
+      "vi": "Y tá dùng khăn tẩm cồn lau tay tôi.",
+      "grammar": {
+       "structure": "S + used + an + danh từ + on + danh từ",
+       "points": [
+        "alcohol đứng trước wipe để nói chất liệu",
+        "on + chỗ được lau"
+       ]
+      }
+     },
+     {
+      "collocation": "contain alcohol",
+      "collocationVi": "có chứa cồn, chứa cồn",
+      "en": "Some perfumes contain alcohol.",
+      "vi": "Một số nước hoa có chứa cồn.",
+      "grammar": {
+       "structure": "Some + danh từ số nhiều + contain + danh từ",
+       "points": [
+        "contain không dùng ở tiếp diễn",
+        "perfumes số nhiều nên contain không có s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Alcohol-free trên nhãn mỹ phẩm hoặc đồ uống nghĩa là không chứa cồn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "disinfectant",
+      "nuance": "chất khử trùng",
+      "en": "Spray disinfectant on the counter.",
+      "vi": "Xịt chất khử trùng lên mặt bếp."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Nước súc miệng này không có cồn.",
+      "hint": "mouthwash, there's",
+      "sampleAnswer": "There's no alcohol in this mouthwash.",
+      "alsoCorrect": [
+       "There is no alcohol in this mouthwash."
+      ]
+     },
+     {
+      "promptVi": "Cồn diệt vi khuẩn.",
+      "hint": "kill, germs",
+      "sampleAnswer": "Alcohol kills germs.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đừng bôi cồn lên vết bỏng.",
+      "hint": "put, a burn",
+      "sampleAnswer": "Don't put alcohol on a burn.",
+      "alsoCorrect": [
+       "Never put alcohol on a burn."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "alcoholic",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có cồn"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 116,
+  "word": "alcoholic",
+  "ipa": "ælkəˈhɑːlɪk",
+  "level": "B1",
+  "topics": [
+   "Ăn uống & nấu nướng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “al-kuh-HAW-lik”. Khác với alcohol nhấn âm đầu."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có cồn, có rượu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai ly nước trái cây giống nhau, một ly có hình ly cocktail",
+     "prompt": "Two similar fruit drinks side by side, one in a cocktail glass and one in a kids' cup"
+    },
+    "examples": [
+     {
+      "collocation": "alcoholic drinks",
+      "collocationVi": "đồ uống có cồn",
+      "en": "We don't sell alcoholic drinks to teenagers.",
+      "vi": "Chúng tôi không bán đồ uống có cồn cho thanh thiếu niên.",
+      "grammar": {
+       "structure": "S + don't + sell + tân ngữ + to + người",
+       "points": [
+        "to + người mua",
+        "alcoholic đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "is this alcoholic",
+      "collocationVi": "cái này có cồn không, có cồn không",
+      "en": "Is this punch alcoholic?",
+      "vi": "Nước pha này có cồn không?",
+      "grammar": {
+       "structure": "Is + danh từ + alcoholic?",
+       "points": [
+        "punch ở đây là nước trái cây pha",
+        "alcoholic đứng sau danh từ trong câu hỏi với be"
+       ]
+      }
+     },
+     {
+      "collocation": "a non-alcoholic beer",
+      "collocationVi": "bia không cồn",
+      "en": "He ordered a non-alcoholic beer.",
+      "vi": "Anh ấy gọi một chai bia không cồn.",
+      "grammar": {
+       "structure": "S + ordered + a + tính từ + beer",
+       "points": [
+        "non- nghĩa là không",
+        "ordered là gọi món"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Alcoholic còn là danh từ chỉ người nghiện rượu. He's alcoholic và He's an alcoholic nói về người, không nói về đồ uống."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "alcohol-free",
+      "nuance": "không cồn",
+      "en": "They served alcohol-free cocktails.",
+      "vi": "Họ phục vụ cocktail không cồn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Món đồ uống này không có cồn.",
+      "hint": "drink, isn't",
+      "sampleAnswer": "This drink isn't alcoholic.",
+      "alsoCorrect": [
+       "This drink is not alcoholic."
+      ]
+     },
+     {
+      "promptVi": "Bạn có phục vụ đồ uống có cồn không?",
+      "hint": "serve, drinks",
+      "sampleAnswer": "Do you serve alcoholic drinks?",
+      "alsoCorrect": [
+       "Do you serve alcoholic beverages?"
+      ]
+     },
+     {
+      "promptVi": "Rượu táo ở Mỹ thường không có cồn.",
+      "hint": "cider, usually not",
+      "sampleAnswer": "Cider in the US is usually not alcoholic.",
+      "alsoCorrect": [
+       "Cider is usually not alcoholic in the US."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "alcohol",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "rượu, cồn"
+   },
+   {
+    "word": "alcoholism",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "chứng nghiện rượu"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 117,
+  "word": "accuracy",
+  "ipa": "ˈækjɝəsi",
+  "level": "B2",
+  "topics": [
+   "Khoa học & con số"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AK-yur-uh-see”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "độ chính xác",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mũi phi tiêu cắm đúng hồng tâm",
+     "prompt": "A dart stuck exactly in the bullseye of a dartboard"
+    },
+    "examples": [
+     {
+      "collocation": "check for accuracy",
+      "collocationVi": "kiểm tra xem có đúng không, kiểm tra",
+      "en": "Please check the report for accuracy.",
+      "vi": "Vui lòng kiểm tra xem báo cáo có đúng không.",
+      "grammar": {
+       "structure": "Please + check + tân ngữ + for + danh từ",
+       "points": [
+        "for + điều cần tìm",
+        "accuracy không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "with accuracy",
+      "collocationVi": "một cách chính xác, chính xác",
+      "en": "The machine cuts metal with great accuracy.",
+      "vi": "Cái máy cắt kim loại rất chính xác.",
+      "grammar": {
+       "structure": "S + V + tân ngữ + with + tính từ + accuracy",
+       "points": [
+        "with great accuracy giống very accurately",
+        "metal không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "the accuracy of",
+      "collocationVi": "độ chính xác của",
+      "en": "Scientists questioned the accuracy of the test.",
+      "vi": "Các nhà khoa học nghi ngờ độ chính xác của xét nghiệm.",
+      "grammar": {
+       "structure": "S + V2 + the accuracy of + danh từ",
+       "points": [
+        "có of theo sau nên cần the",
+        "question ở đây là động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "speed and accuracy",
+      "collocationVi": "tốc độ và độ chính xác",
+      "en": "Typists need both speed and accuracy.",
+      "vi": "Người đánh máy cần cả tốc độ và độ chính xác.",
+      "grammar": {
+       "structure": "S + need + both + danh từ + and + danh từ",
+       "points": [
+        "both ... and là cả hai",
+        "hai danh từ đều không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Accuracy là sát với sự thật. Precision là tỉ mỉ, đều tăm tắp."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "precision",
+      "nuance": "sự chính xác, tỉ mỉ",
+      "en": "Surgeons work with precision.",
+      "vi": "Bác sĩ phẫu thuật làm việc tỉ mỉ."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "inaccuracy",
+      "nuance": "chỗ không đúng",
+      "en": "The article is full of inaccuracies.",
+      "vi": "Bài báo đầy chỗ không đúng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Độ chính xác quan trọng hơn tốc độ.",
+      "hint": "more important than",
+      "sampleAnswer": "Accuracy is more important than speed.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không chắc về độ chính xác của bản đồ.",
+      "hint": "sure about",
+      "sampleAnswer": "I'm not sure about the accuracy of the map.",
+      "alsoCorrect": [
+       "I'm not sure about the map's accuracy."
+      ]
+     },
+     {
+      "promptVi": "Độ chính xác của cô ấy đang tốt lên.",
+      "hint": "improve, tiếp diễn",
+      "sampleAnswer": "Her accuracy is improving.",
+      "alsoCorrect": [
+       "Her accuracy is getting better."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "accurate",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "chính xác"
+   },
+   {
+    "word": "accurately",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách chính xác"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 118,
+  "word": "accurately",
+  "ipa": "ˈækjɝətli",
+  "level": "B2",
+  "topics": [
+   "Khoa học & con số"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AK-yur-ut-lee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "chính xác, đúng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người thợ mộc đo tấm gỗ bằng thước dây và bút chì",
+     "prompt": "A carpenter measuring a wooden board with a tape measure and pencil"
+    },
+    "examples": [
+     {
+      "collocation": "measure accurately",
+      "collocationVi": "đo chính xác, chính xác",
+      "en": "Measure the flour accurately.",
+      "vi": "Đo lượng bột cho chính xác.",
+      "grammar": {
+       "structure": "V + tân ngữ + accurately",
+       "points": [
+        "accurately đứng sau tân ngữ",
+        "flour không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "accurately describe",
+      "collocationVi": "tả đúng, mô tả đúng",
+      "en": "The book accurately describes village life.",
+      "vi": "Cuốn sách mô tả đúng cuộc sống làng quê.",
+      "grammar": {
+       "structure": "S + accurately + V(s) + tân ngữ",
+       "points": [
+        "accurately đứng trước động từ cũng được",
+        "describes thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "more accurately",
+      "collocationVi": "chính xác hơn, nói đúng hơn",
+      "en": "He's a singer, or more accurately, a songwriter.",
+      "vi": "Anh ấy là ca sĩ, hay nói đúng hơn là người viết nhạc.",
+      "grammar": {
+       "structure": "S + be + danh từ, or more accurately, + danh từ",
+       "points": [
+        "dùng để sửa lại cho đúng",
+        "hai bên có dấu phẩy"
+       ]
+      }
+     },
+     {
+      "collocation": "accurately predict",
+      "collocationVi": "đoán đúng, dự đoán đúng",
+      "en": "Nobody can accurately predict an earthquake.",
+      "vi": "Không ai có thể dự đoán đúng động đất.",
+      "grammar": {
+       "structure": "Nobody + can + accurately + V + tân ngữ",
+       "points": [
+        "accurately đứng giữa can và động từ",
+        "nobody đã mang nghĩa phủ định"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Sau động từ thường dùng trạng từ: type accurately, không nói type accurate."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "correctly",
+      "nuance": "đúng",
+      "en": "Did I say your name correctly?",
+      "vi": "Tôi nói tên bạn có đúng không?"
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "inaccurately",
+      "nuance": "không chính xác",
+      "en": "The story was inaccurately reported.",
+      "vi": "Câu chuyện được đưa tin không chính xác."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy gõ nhanh và chính xác.",
+      "hint": "type, quickly",
+      "sampleAnswer": "She types quickly and accurately.",
+      "alsoCorrect": [
+       "She types fast and accurately."
+      ]
+     },
+     {
+      "promptVi": "Hãy trả lời chính xác mọi câu hỏi.",
+      "hint": "answer, every",
+      "sampleAnswer": "Answer every question accurately.",
+      "alsoCorrect": [
+       "Please answer every question accurately."
+      ]
+     },
+     {
+      "promptVi": "Bạn có thể dịch cái này cho chính xác không?",
+      "hint": "translate",
+      "sampleAnswer": "Can you translate this accurately?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "accurate",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "chính xác"
+   },
+   {
+    "word": "accuracy",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "độ chính xác"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 119,
+  "word": "bow",
+  "ipa": "ˈbaʊ",
+  "level": "C1",
+  "topics": [
+   "Ngoại hình",
+   "Thể thao & sở thích"
+  ],
+  "pronunciation": {
+   "stressNote": "Hai cách đọc. Cúi chào: /baʊ/, vần với now. Cái nơ và cây cung: /boʊ/, vần với go."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "cúi chào, cúi đầu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Diễn viên trên sân khấu cúi chào khán giả",
+     "prompt": "Actors in a line bending forward on stage in front of a clapping audience"
+    },
+    "examples": [
+     {
+      "collocation": "bow to",
+      "collocationVi": "cúi chào",
+      "en": "The dancers bowed to the audience.",
+      "vi": "Các vũ công cúi chào khán giả.",
+      "grammar": {
+       "structure": "S + bowed + to + người",
+       "points": [
+        "to + người được chào",
+        "bowed đọc /baʊd/"
+       ]
+      }
+     },
+     {
+      "collocation": "bow your head",
+      "collocationVi": "cúi đầu",
+      "en": "Everyone bowed their heads for a moment.",
+      "vi": "Mọi người cúi đầu một lúc.",
+      "grammar": {
+       "structure": "S + bowed + sở hữu + head(s)",
+       "points": [
+        "everyone đi với their",
+        "for a moment là một lúc"
+       ]
+      }
+     },
+     {
+      "collocation": "bow out",
+      "collocationVi": "rút lui",
+      "en": "She bowed out of the race with a knee injury.",
+      "vi": "Cô ấy rút lui khỏi cuộc đua vì chấn thương đầu gối.",
+      "grammar": {
+       "structure": "S + bowed out + of + danh từ",
+       "points": [
+        "bow out of là rút lui một cách nhẹ nhàng",
+        "with an injury nêu lý do"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Take a bow nghĩa là cúi chào nhận tràng vỗ tay: You did it. Take a bow!"
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "nod",
+      "nuance": "gật đầu",
+      "en": "He nodded hello.",
+      "vi": "Anh ấy gật đầu chào."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Ở Nhật, người ta cúi chào khi gặp nhau.",
+      "hint": "people, when they meet",
+      "sampleAnswer": "In Japan, people bow when they meet.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy cúi chào và rời sân khấu.",
+      "hint": "leave the stage, quá khứ",
+      "sampleAnswer": "He bowed and left the stage.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi có nên cúi chào không?",
+      "hint": "Should",
+      "sampleAnswer": "Should I bow?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cái nơ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hộp quà buộc chiếc nơ đỏ to",
+     "prompt": "A gift box tied with a big red ribbon bow"
+    },
+    "examples": [
+     {
+      "collocation": "tie a bow",
+      "collocationVi": "thắt nơ",
+      "en": "Can you tie a bow for me?",
+      "vi": "Bạn thắt nơ giúp tôi được không?",
+      "grammar": {
+       "structure": "Can you + tie + a bow + for + người?",
+       "points": [
+        "tie là động từ, nghĩa là buộc",
+        "for + người được giúp"
+       ]
+      }
+     },
+     {
+      "collocation": "a bow in her hair",
+      "collocationVi": "cái nơ trên tóc, cái nơ xíu trên tóc",
+      "en": "The baby had a tiny bow in her hair.",
+      "vi": "Em bé có cái nơ xíu trên tóc.",
+      "grammar": {
+       "structure": "S + had + a + tính từ + bow + in + danh từ",
+       "points": [
+        "in her hair, không dùng on",
+        "tiny là bé xíu"
+       ]
+      }
+     },
+     {
+      "collocation": "a bow tie",
+      "collocationVi": "nơ đeo cổ, đeo nơ",
+      "en": "He wore a bow tie to the wedding.",
+      "vi": "Anh ấy đeo nơ đi đám cưới.",
+      "grammar": {
+       "structure": "S + wore + a bow tie + to + sự kiện",
+       "points": [
+        "wore là quá khứ của wear",
+        "bow tie viết hai chữ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Nơ và cung đều cong, và cùng đọc /boʊ/. Cúi người thì đọc /baʊ/."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "ribbon",
+      "nuance": "dải lụa để buộc",
+      "en": "Tie the ribbon around the box.",
+      "vi": "Buộc dải lụa quanh hộp."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cái váy có một cái nơ ở sau lưng.",
+      "hint": "the dress, on the back",
+      "sampleAnswer": "The dress has a bow on the back.",
+      "alsoCorrect": [
+       "The dress has a bow in the back."
+      ]
+     },
+     {
+      "promptVi": "Đặt một cái nơ lên món quà.",
+      "hint": "put, the gift",
+      "sampleAnswer": "Put a bow on the gift.",
+      "alsoCorrect": [
+       "Put a bow on the present."
+      ]
+     },
+     {
+      "promptVi": "Cái nơ quá to.",
+      "hint": "too",
+      "sampleAnswer": "The bow is too big.",
+      "alsoCorrect": [
+       "The bow is too large."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cây cung (để bắn tên)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cung thủ kéo dây cung nhắm vào bia ở đồng cỏ",
+     "prompt": "An archer drawing a wooden bow aimed at a target in a meadow"
+    },
+    "examples": [
+     {
+      "collocation": "a bow and arrow",
+      "collocationVi": "cung tên",
+      "en": "He learned to hunt with a bow and arrow.",
+      "vi": "Anh ấy học săn bằng cung tên.",
+      "grammar": {
+       "structure": "S + learned + to V + with + danh từ",
+       "points": [
+        "bow luôn đứng trước arrow",
+        "with nêu dụng cụ"
+       ]
+      }
+     },
+     {
+      "collocation": "draw a bow",
+      "collocationVi": "kéo cung, giương cung",
+      "en": "She drew the bow and took a deep breath.",
+      "vi": "Cô ấy giương cung và hít một hơi sâu.",
+      "grammar": {
+       "structure": "S + drew + tân ngữ + and + V2",
+       "points": [
+        "drew là quá khứ của draw, ở đây nghĩa là kéo",
+        "take a breath là hít thở"
+       ]
+      }
+     },
+     {
+      "collocation": "a violin bow",
+      "collocationVi": "cây vĩ đàn, cây vĩ",
+      "en": "My violin bow needs new hair.",
+      "vi": "Cây vĩ đàn của tôi cần thay lông mới.",
+      "grammar": {
+       "structure": "Sở hữu + danh từ + needs + tân ngữ",
+       "points": [
+        "bow còn là cây vĩ kéo đàn",
+        "hair ở đây là lông đuôi ngựa"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Môn bắn cung là archery. Người bắn cung là archer."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cây cung này làm bằng gỗ.",
+      "hint": "made of",
+      "sampleAnswer": "This bow is made of wood.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ông ấy treo cây cung cũ lên tường.",
+      "hint": "hang, on the wall, quá khứ",
+      "sampleAnswer": "He hung the old bow on the wall.",
+      "alsoCorrect": [
+       "He hung his old bow on the wall."
+      ]
+     },
+     {
+      "promptVi": "Bạn đã bắn cung bao giờ chưa?",
+      "hint": "Have you ever, shoot",
+      "sampleAnswer": "Have you ever shot a bow?",
+      "alsoCorrect": [
+       "Have you ever shot a bow and arrow?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "bows",
+   "bowed",
+   "bowing"
+  ]
+ },
+ {
+  "id": 120,
+  "word": "bare",
+  "ipa": "ˈbɛr",
+  "level": "C1",
+  "topics": [
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, vần với care. Đọc giống hệt bear (con gấu)."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "trần, trống trơn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cây mùa đông trụi lá giữa cánh đồng tuyết",
+     "prompt": "A leafless winter tree standing in a snowy field"
+    },
+    "examples": [
+     {
+      "collocation": "bare feet",
+      "collocationVi": "chân trần",
+      "en": "Don't walk on the hot sand with bare feet.",
+      "vi": "Đừng đi chân trần trên cát nóng.",
+      "grammar": {
+       "structure": "Don't + V + with + bare feet",
+       "points": [
+        "with bare feet tả trạng thái lúc đi",
+        "feet là số nhiều của foot"
+       ]
+      }
+     },
+     {
+      "collocation": "bare hands",
+      "collocationVi": "tay không",
+      "en": "He caught the fish with his bare hands.",
+      "vi": "Anh ấy bắt cá bằng tay không.",
+      "grammar": {
+       "structure": "S + V2 + tân ngữ + with + sở hữu + bare hands",
+       "points": [
+        "caught là quá khứ của catch",
+        "bare đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "bare walls",
+      "collocationVi": "tường trống trơn, trống trơn",
+      "en": "The new apartment has bare walls.",
+      "vi": "Căn hộ mới có tường trống trơn.",
+      "grammar": {
+       "structure": "S + has + tính từ + danh từ",
+       "points": [
+        "nghĩa là chưa treo gì lên",
+        "walls số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "the shelves are bare",
+      "collocationVi": "kệ trống trơn, trống trơn",
+      "en": "Before the storm, the store shelves were bare.",
+      "vi": "Trước cơn bão, kệ cửa hàng trống trơn.",
+      "grammar": {
+       "structure": "S + were + bare",
+       "points": [
+        "bare đứng sau be cũng được",
+        "shelves là số nhiều của shelf"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Bare là trần, trống. Bear là con gấu, hoặc chịu đựng: I can't bear it. Hai từ đọc giống nhau."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "naked",
+      "nuance": "trần truồng, không che",
+      "en": "The naked baby ran from the bath.",
+      "vi": "Em bé cởi truồng chạy ra khỏi bồn tắm."
+     },
+     {
+      "phrase": "empty",
+      "nuance": "trống rỗng",
+      "en": "The box is empty.",
+      "vi": "Cái hộp trống rỗng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "covered",
+      "nuance": "được phủ, che",
+      "en": "The table was covered with books.",
+      "vi": "Cái bàn phủ đầy sách."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cây cối trơ trụi vào mùa đông.",
+      "hint": "the trees, in winter",
+      "sampleAnswer": "The trees are bare in winter.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Sàn nhà trống trơn, không có thảm.",
+      "hint": "the floor, no rug",
+      "sampleAnswer": "The floor is bare, with no rug.",
+      "alsoCorrect": [
+       "The floor is bare. There's no rug."
+      ]
+     },
+     {
+      "promptVi": "Cánh tay trần của cô ấy bị lạnh.",
+      "hint": "arms, quá khứ",
+      "sampleAnswer": "Her bare arms were cold.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "vừa đủ, tối thiểu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ba lô nhỏ mở ra chỉ có áo, bàn chải và chai nước",
+     "prompt": "A small open backpack holding only a shirt, a toothbrush and a water bottle"
+    },
+    "examples": [
+     {
+      "collocation": "the bare minimum",
+      "collocationVi": "mức tối thiểu, tối thiểu",
+      "en": "He does the bare minimum at work.",
+      "vi": "Ở chỗ làm anh ta chỉ làm ở mức tối thiểu.",
+      "grammar": {
+       "structure": "S + does + the bare minimum",
+       "points": [
+        "luôn có the",
+        "thường có ý chê lười"
+       ]
+      }
+     },
+     {
+      "collocation": "the bare essentials",
+      "collocationVi": "những thứ thiết yếu nhất, đồ thiết yếu nhất",
+      "en": "We packed only the bare essentials.",
+      "vi": "Chúng tôi chỉ mang những thứ thiết yếu nhất.",
+      "grammar": {
+       "structure": "S + V2 + only + the bare essentials",
+       "points": [
+        "essentials ở đây là danh từ số nhiều",
+        "only đứng trước tân ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "the bare facts",
+      "collocationVi": "sự việc trần trụi, sự việc chính",
+      "en": "Just give me the bare facts.",
+      "vi": "Chỉ cần kể tôi nghe sự việc chính thôi.",
+      "grammar": {
+       "structure": "Just + give + người + the bare facts",
+       "points": [
+        "nghĩa là không cần chi tiết",
+        "facts số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Bare bones là phiên bản sơ sài nhất: a bare-bones budget là ngân sách eo hẹp."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "basic",
+      "nuance": "cơ bản",
+      "en": "The cabin has only basic furniture.",
+      "vi": "Căn nhà gỗ chỉ có đồ đạc cơ bản."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đó chỉ là mức tối thiểu.",
+      "hint": "just",
+      "sampleAnswer": "That's just the bare minimum.",
+      "alsoCorrect": [
+       "It's just the bare minimum."
+      ]
+     },
+     {
+      "promptVi": "Họ sống với những thứ thiết yếu nhất.",
+      "hint": "live with, quá khứ",
+      "sampleAnswer": "They lived with the bare essentials.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn cần ít nhất hai giờ, đó là mức tối thiểu.",
+      "hint": "at least",
+      "sampleAnswer": "You need at least two hours. That's the bare minimum.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "barely",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "vừa đủ, suýt không"
+   },
+   {
+    "word": "barefoot",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "đi chân trần"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "barer",
+   "barest"
+  ]
+ }
+]

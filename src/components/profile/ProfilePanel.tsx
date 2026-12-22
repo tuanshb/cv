@@ -1,5 +1,6 @@
 import { Settings, X } from 'lucide-react'
 import { useCallback, useRef, useState, type ReactNode } from 'react'
+import { useCollectionKind } from '../../hooks/useCollectionKind'
 import { useLiveQuery } from '../../hooks/useLiveQuery'
 import { openPanel } from '../../lib/panels'
 import { computeStats, type Rate } from '../../lib/progress'
@@ -66,6 +67,7 @@ const button = 'h-11 rounded-full border border-line px-5 text-sm font-semibold 
 export function ProfilePanel({ collection, meta, entries, onReviewStarred, onReplaced, onClose }: Props) {
   const query = useCallback(() => readProgress(collection.id), [collection.id])
   const { data, failed } = useLiveQuery(query)
+  const { words, unit } = useCollectionKind()
   const [now] = useState(Date.now)
   const [message, setMessage] = useState('')
   const [confirm, setConfirm] = useState(false)
@@ -106,13 +108,17 @@ export function ProfilePanel({ collection, meta, entries, onReviewStarred, onRep
     })
 
   const kinds = stats && [
-    { label: 'Viết lại câu', rate: stats.byKind.rewrite, text: percent(stats.byKind.rewrite) },
-    { label: 'Đặt câu mới', rate: stats.byKind.sentence, text: percent(stats.byKind.sentence) },
+    ...(words
+      ? [{ label: 'Dịch câu', rate: stats.byKind.translate, text: percent(stats.byKind.translate) }]
+      : [
+          { label: 'Viết lại câu', rate: stats.byKind.rewrite, text: percent(stats.byKind.rewrite) },
+          { label: 'Đặt câu mới', rate: stats.byKind.sentence, text: percent(stats.byKind.sentence) },
+        ]),
     { label: 'Phát âm', rate: stats.byKind.pronunciation, text: percent(stats.byKind.pronunciation) },
     {
       label: 'Flashcard đã nhớ',
       rate: stats.byKind.flashcard,
-      text: `${formatNumber(stats.byKind.flashcard.ok)} cụm`,
+      text: `${formatNumber(stats.byKind.flashcard.ok)} ${unit}`,
     },
   ]
 
@@ -124,7 +130,9 @@ export function ProfilePanel({ collection, meta, entries, onReviewStarred, onRep
     >
       <div className="flex h-full flex-col">
         <div className="flex shrink-0 items-center justify-between border-b border-line px-4 pt-[env(safe-area-inset-top)]">
-          <h2 className="flex h-13 items-center text-lg font-extrabold text-heading">Cá nhân</h2>
+          <h2 className="flex h-13 items-center gap-2 text-lg font-extrabold text-heading">
+            Cá nhân <span className="text-sm font-semibold text-muted">{collection.name}</span>
+          </h2>
           <button
             type="button"
             aria-label="Đóng trang cá nhân"
@@ -147,7 +155,7 @@ export function ProfilePanel({ collection, meta, entries, onReviewStarred, onRep
               <div className="grid grid-cols-2 gap-2.5">
                 <Big
                   value={formatNumber(stats.learned)}
-                  label="Cụm đã học"
+                  label={words ? 'Từ đã học' : 'Cụm đã học'}
                   note={`trên ${formatNumber(stats.total)} · đã mở ${formatNumber(stats.opened)}`}
                 />
                 <Big
@@ -167,7 +175,8 @@ export function ProfilePanel({ collection, meta, entries, onReviewStarred, onRep
                 />
               </div>
               <p className="mt-2 text-sm text-muted">
-                Đã học là cụm bạn đã nhớ ở Flashcard, hoặc làm xong một phần luyện tập của bài.
+                Đã học là {unit} bạn đã nhớ ở Flashcard, hoặc làm xong{' '}
+                {words ? 'ba câu dịch của một nghĩa' : 'một phần luyện tập của bài'}.
               </p>
 
               <Heading>Theo cấp độ</Heading>
@@ -202,10 +211,10 @@ export function ProfilePanel({ collection, meta, entries, onReviewStarred, onRep
                 ))}
               </ul>
 
-              <Heading>Cụm gắn sao</Heading>
+              <Heading>{words ? 'Từ' : 'Cụm'} gắn sao</Heading>
               <div className="mt-2 flex items-center justify-between gap-3">
                 <p>
-                  {stats.starred > 0 ? `${formatNumber(stats.starred)} cụm cần ôn` : 'Chưa gắn sao cụm nào.'}
+                  {stats.starred > 0 ? `${formatNumber(stats.starred)} ${unit} cần ôn` : `Chưa gắn sao ${unit} nào.`}
                 </p>
                 {stats.starred > 0 && (
                   <button

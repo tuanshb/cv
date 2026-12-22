@@ -81,3 +81,26 @@ r đề | gợi ý | đáp án                            (đúng 3 dòng)
 s câu mẫu                                       (đúng 2 dòng)
 q medium | điểm chưa chắc
 ```
+
+## Bài học Vocab 5000
+
+Quy trình giống trên, thêm tên bộ vào lệnh: `npm run qc -- vocab-5000 1-10`, `npm run qc -- vocab-5000 --sheet 1-10`, `npm run qc -- vocab-5000 --approve 1-10`. Không ghi tên bộ thì khoảng số được hiểu là của Everyday American.
+
+```
+npx tsx scripts/content/compile-words.ts nhap.txt data-src/vocab-5000/lessons/0001-0010.json
+```
+
+```
+#1
+st ghi chú trọng âm, cách đọc
+forms dạng biến đổi ;; dạng biến đổi
+n từ loại | nghĩa | sắc thái                     (mỗi nghĩa một dòng, các dòng dưới thuộc nghĩa đó)
+img mô tả tiếng Việt | lời mô tả tiếng Anh để tạo hình
+x cụm | nghĩa cụm | câu | bản dịch | khung câu | ý ;; ý
+g tiêu đề | giải thích thêm
+sy từ đồng nghĩa | khác nhau | câu | bản dịch
+an từ trái nghĩa | khác nhau | câu | bản dịch
+p câu tiếng Việt | gợi ý | đáp án | đáp án khác
+fam từ cùng gốc | từ loại | nghĩa
+q medium | điểm chưa chắc
+```

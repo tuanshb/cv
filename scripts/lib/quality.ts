@@ -5,7 +5,7 @@ import vietnamese from 'dictionary-vi'
 import nspell from 'nspell'
 import { tokenize } from '../../src/lib/forms'
 import { fold } from '../../src/lib/text'
-import type { Example, LessonSource } from '../../src/lib/types'
+import type { Example, LessonSource, WordLessonSource } from '../../src/lib/types'
 
 /** Kiểm tra chất lượng nội dung bằng máy. Tiêu chí đầy đủ ở docs/QUALITY.md. */
 export interface Finding {
@@ -287,7 +287,7 @@ export function misspelledEnglish(text: string): string[] {
 
 // ---------- Các luật ----------
 
-interface Sentence {
+export interface Sentence {
   at: string
   en: string
 }
@@ -336,6 +336,36 @@ function vietnameseTexts(l: LessonSource): string[] {
 
 const LONGEST: Record<string, number> = { A: 14, B: 18, C: 22 }
 
+type Report = (level: Finding['level'], message: string) => void
+
+/** Luật chung cho mọi câu tiếng Anh của một bài: không trùng, đúng chính tả, đúng dấu, không quá dài. */
+export function checkEnglish(sentences: Sentence[], level: string, add: Report): void {
+  const seen = new Map<string, string>()
+  for (const s of sentences) {
+    const key = fold(s.en)
+    const twin = seen.get(key)
+    if (twin) add('error', `${s.at} trùng ${twin}: ${s.en}`)
+    seen.set(key, s.at)
+    if (!/^["“'$\d\p{Lu}]/u.test(s.en) || !/[.!?…~]["”]?$/.test(s.en))
+      add('error', `${s.at} thiếu chữ hoa đầu câu hoặc dấu cuối câu: ${s.en}`)
+    for (const w of misspelledEnglish(s.en)) add('error', `${s.at} có từ lạ "${w}": ${s.en}`)
+    const british = BRITISH.exec(s.en)
+    if (british) add('error', `${s.at} dùng từ kiểu Anh "${british[0]}": ${s.en}`)
+    const size = tokenize(s.en).length
+    // Cấp CEFR (A1, B2) và cấp của bộ cụm từ (A, B) có cùng chữ đầu.
+    if (size > (LONGEST[level.charAt(0)] ?? 22)) add('warn', `${s.at} dài ${size} từ: ${s.en}`)
+  }
+}
+
+/** Dấu câu của mọi đoạn chữ và chính tả của phần tiếng Việt. */
+export function checkTexts(vietnamese: string[], english: string[], add: Report): void {
+  for (const text of [...vietnamese, ...english])
+    if (/\.{4}| {2}| [,.!?;:](?!\.)/.test(text)) add('error', `lỗi dấu câu: ${text}`)
+    else if (/[—–]/.test(text)) add('warn', `có gạch dài: ${text}`)
+  for (const text of vietnamese)
+    for (const w of misspelledVietnamese(text)) add('error', `chính tả "${w}": ${text}`)
+}
+
 export function checkQuality(l: LessonSource): Finding[] {
   const found: Finding[] = []
   const add = (level: Finding['level'], message: string) => found.push({ id: l.id, level, message })
@@ -349,26 +379,13 @@ export function checkQuality(l: LessonSource): Finding[] {
   for (const d of l.dialogues)
     if (!d.lines.some((x) => usesPhrase(x.en, forms))) add('error', 'hội thoại không dùng cụm')
 
-  const seen = new Map<string, string>()
-  for (const s of englishSentences(l)) {
-    const key = fold(s.en)
-    const twin = seen.get(key)
-    if (twin) add('error', `${s.at} trùng ${twin}: ${s.en}`)
-    seen.set(key, s.at)
-    if (!/^["“'$\d\p{Lu}]/u.test(s.en) || !/[.!?…~]["”]?$/.test(s.en))
-      add('error', `${s.at} thiếu chữ hoa đầu câu hoặc dấu cuối câu: ${s.en}`)
-    for (const w of misspelledEnglish(s.en)) add('error', `${s.at} có từ lạ "${w}": ${s.en}`)
-    const british = BRITISH.exec(s.en)
-    if (british) add('error', `${s.at} dùng từ kiểu Anh "${british[0]}": ${s.en}`)
-    const size = tokenize(s.en).length
-    if (size > (LONGEST[l.level] ?? 22)) add('warn', `${s.at} dài ${size} từ: ${s.en}`)
-  }
-
-  for (const text of [...vietnameseTexts(l), ...englishSentences(l).map((s) => s.en)])
-    if (/\.{4}| {2}| [,.!?;:](?!\.)/.test(text)) add('error', `lỗi dấu câu: ${text}`)
-    else if (/[—–]/.test(text)) add('warn', `có gạch dài: ${text}`)
-  for (const text of vietnameseTexts(l))
-    for (const w of misspelledVietnamese(text)) add('error', `chính tả "${w}": ${text}`)
+  const sentences = englishSentences(l)
+  checkEnglish(sentences, l.level, add)
+  checkTexts(
+    vietnameseTexts(l),
+    sentences.map((s) => s.en),
+    add,
+  )
 
   const { ipa, ipaTokens } = l.pronunciation
   if (ipa !== `/${ipaTokens.map((t) => t.ipa).join(' ')}/`) add('warn', `IPA cả cụm khác IPA từng từ: ${ipa}`)
@@ -422,9 +439,13 @@ export function checkQuality(l: LessonSource): Finding[] {
 
 /** Câu lặp lại hoặc gần giống nhau giữa các bài. */
 export function checkRepeats(lessons: LessonSource[]): Finding[] {
+  return findRepeats(lessons.map((l) => ({ id: l.id, sentences: englishSentences(l) })))
+}
+
+export function findRepeats(lessons: { id: number; sentences: Sentence[] }[]): Finding[] {
   const found: Finding[] = []
   const all = lessons.flatMap((l) =>
-    englishSentences(l)
+    l.sentences
       .filter((s) => !s.at.startsWith('hội thoại'))
       .map((s) => ({ id: l.id, ...s, key: fold(s.en), words: new Set(words(s.en)) })),
   )
@@ -449,5 +470,5 @@ export function checkRepeats(lessons: LessonSource[]): Finding[] {
 }
 
 /** Mã nội dung: sửa bất kỳ chữ nào thì bài phải được rà lại. */
-export const reviewCode = (l: LessonSource) =>
+export const reviewCode = (l: LessonSource | WordLessonSource) =>
   createHash('sha256').update(JSON.stringify(l)).digest('hex').slice(0, 10)

@@ -1,18 +1,19 @@
 import { ArrowLeft, ChevronLeft, ChevronRight, X } from 'lucide-react'
-import { useEffect, useMemo, useRef } from 'react'
+import { useEffect, useRef } from 'react'
+import { useCollectionKind } from '../../hooks/useCollectionKind'
 import { useLesson } from '../../hooks/useLesson'
 import { warmUp } from '../../lib/speech'
 import { recordVisit } from '../../lib/study'
-import { ownForms } from '../../lib/segments'
 import { formatNumber } from '../../lib/text'
 import type { CollectionMeta, PhraseEntry } from '../../lib/types'
 import { SpeakButton, StarButton } from '../IconButtons'
 import { LessonIdContext } from '../LessonIdContext'
 import { LevelBadge } from '../LevelBadge'
 import { PhraseTitle } from '../PhraseTitle'
-import { LessonContext } from './context'
+import { WordIpa } from '../word/WordIpa'
+import { MeaningRow } from './LessonBody'
+import { LessonContent, type AnyLesson } from './LessonContent'
 import { Pronunciation } from './Pronunciation'
-import { LessonBody, MeaningRow } from './LessonBody'
 
 interface Props {
   collectionId: string
@@ -38,7 +39,9 @@ const step =
 export function LessonPage(props: Props) {
   const { collectionId, meta, entry, from, active, position, total, starred } = props
   const { onToggleStar, onStep, onFollow, onBack, onClose } = props
-  const { state, retry } = useLesson(collectionId, meta, entry.id)
+  const { state, retry } = useLesson<AnyLesson>(collectionId, meta, entry.id)
+  const { unit } = useCollectionKind()
+  const unitName = unit === 'từ' ? 'Từ' : 'Cụm'
   const title = useRef<HTMLHeadingElement>(null)
 
   // Đưa con trỏ đọc vào tên bài mới; không cuộn vì trang mới luôn bắt đầu ở đầu.
@@ -50,21 +53,13 @@ export function LessonPage(props: Props) {
     warmUp(entry.id)
   }, [collectionId, entry.id])
 
-  const lesson = state.kind === 'ready' ? state.lesson : null
-  const context = useMemo(
-    () => ({
-      links: lesson?.links ?? [],
-      own: lesson ? ownForms(lesson.phrase, lesson.forms.variants) : [],
-      onFollow,
-    }),
-    [lesson, onFollow],
-  )
-  const practice = (
+  const { ipa } = entry
+  const pronunciation = (
     <Pronunciation
       collectionId={collectionId}
       phraseId={entry.id}
       phrase={entry.phrase}
-      ipa={entry.ipaTokens}
+      ipa={ipa === undefined ? entry.ipaTokens : [{ word: entry.phrase, ipa }]}
     />
   )
   const levelLabel = meta.levels.find((l) => l.id === entry.level)?.label ?? entry.level
@@ -110,15 +105,15 @@ export function LessonPage(props: Props) {
             </h2>
             <SpeakButton text={entry.phrase} className="border border-line" />
           </div>
+          {ipa !== undefined && <WordIpa ipa={ipa} practice={pronunciation} />}
 
           {state.kind === 'ready' && (
-            <LessonContext value={context}>
-              <LessonBody
-                lesson={state.lesson}
-                collectionId={collectionId}
-                pronunciationPractice={practice}
-              />
-            </LessonContext>
+            <LessonContent
+              collectionId={collectionId}
+              lesson={state.lesson}
+              onFollow={onFollow}
+              practice={{ pronunciation }}
+            />
           )}
           {state.kind === 'loading' && (
             <p role="status" className="py-12 text-center text-muted">
@@ -135,9 +130,9 @@ export function LessonPage(props: Props) {
                 ))}
               </ol>
               <p className="mt-4 text-[15px] text-muted">
-                Cụm này chưa có bài học đầy đủ. Hiện có nghĩa ngắn và phát âm.
+                {unitName} này chưa có bài học đầy đủ. Hiện có nghĩa ngắn và phát âm.
               </p>
-              {practice}
+              {ipa === undefined && pronunciation}
             </>
           )}
           {state.kind === 'error' && (
@@ -155,18 +150,18 @@ export function LessonPage(props: Props) {
         </div>
 
         <nav
-          aria-label="Chuyển cụm"
+          aria-label={`Chuyển ${unit}`}
           className="flex shrink-0 items-center justify-between border-t border-line px-1.5 pt-1 pb-[max(0.25rem,env(safe-area-inset-bottom))]"
         >
           <button type="button" disabled={position <= 0} onClick={() => onStep(-1)} className={step}>
             <ChevronLeft className="size-4" aria-hidden="true" />
-            Cụm trước
+            {unitName} trước
           </button>
           <span className="text-sm text-muted tabular-nums">
             {formatNumber(position + 1)} / {formatNumber(total)}
           </span>
           <button type="button" disabled={position >= total - 1} onClick={() => onStep(1)} className={step}>
-            Cụm sau
+            {unitName} sau
             <ChevronRight className="size-4" aria-hidden="true" />
           </button>
         </nav>

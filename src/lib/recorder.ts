@@ -12,12 +12,14 @@ export interface Recording {
 interface Recognition {
   lang: string
   onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null
-  onerror: (() => void) | null
+  onerror: ((e?: { error?: string }) => void) | null
+  onend: (() => void) | null
+  interimResults: boolean
   start: () => void
   stop: () => void
 }
 
-function createRecognition(): Recognition | null {
+export function createRecognition(): Recognition | null {
   const w = window as {
     SpeechRecognition?: new () => Recognition
     webkitSpeechRecognition?: new () => Recognition

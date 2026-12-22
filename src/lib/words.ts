@@ -1,0 +1,68 @@
+import type { WordLessonSource, WordSense } from './types'
+
+const VOWEL = /[aeiou]/
+
+/** Các dạng biến đổi có quy tắc của một từ: số nhiều, chia động từ, so sánh. */
+function inflect(word: string): string[] {
+  const forms = ['', 's', 'es', 'ed', 'd', 'ing', 'er', 'est', "'s"].map((end) => word + end)
+  if (word.endsWith('e')) forms.push(...['ing', 'est', 'er'].map((end) => word.slice(0, -1) + end))
+  if (/[^aeiou]y$/.test(word))
+    forms.push(...['ies', 'ied', 'ier', 'iest'].map((end) => word.slice(0, -1) + end))
+  if (word.endsWith('ie')) forms.push(`${word.slice(0, -2)}ying`)
+  const last = word.at(-1) ?? ''
+  if (!VOWEL.test(last) && VOWEL.test(word.at(-2) ?? ''))
+    forms.push(...['ed', 'ing', 'er', 'est'].map((end) => word + last + end))
+  return forms
+}
+
+const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]")
+
+/** Mẫu tìm từ đích trong câu tiếng Anh, kể cả khi từ đã biến đổi. */
+export function targetPattern(lesson: Pick<WordLessonSource, 'word' | 'forms'>): RegExp {
+  const word = lesson.word.replace(/™/g, '').toLowerCase()
+  const forms = [...inflect(word), ...(lesson.forms ?? [])]
+  const any = [...new Set(forms)].sort((a, b) => b.length - a.length).map(escape)
+  return new RegExp(`(?<![\\p{L}\\p{N}])(?:${any.join('|')})(?![\\p{L}\\p{N}])`, 'giu')
+}
+
+export interface Piece {
+  text: string
+  strong: boolean
+}
+
+/** Cắt chuỗi thành các đoạn thường và đoạn khớp mẫu. */
+export function split(text: string, pattern: RegExp): Piece[] {
+  const out: Piece[] = []
+  let at = 0
+  for (const m of text.matchAll(pattern)) {
+    if (!m[0]) continue
+    if (m.index > at) out.push({ text: text.slice(at, m.index), strong: false })
+    out.push({ text: m[0], strong: true })
+    at = m.index + m[0].length
+  }
+  if (at < text.length) out.push({ text: text.slice(at), strong: false })
+  return out
+}
+
+/** Mẫu khớp nguyên văn một trong các đoạn chữ, không phân biệt hoa thường; rỗng thì null. */
+export function phrasePattern(phrases: string[]): RegExp | null {
+  const list = phrases.map((p) => p.trim()).filter(Boolean)
+  if (list.length === 0) return null
+  return new RegExp(
+    `(?<![\\p{L}\\p{N}])(?:${list
+      .sort((a, b) => b.length - a.length)
+      .map(escape)
+      .join('|')})(?![\\p{L}\\p{N}])`,
+    'giu',
+  )
+}
+
+/** Nghĩa của cụm trong bản dịch: "làm hỏng, làm sai" thì tìm từng cách nói. */
+export const meaningPattern = (collocationVi: string) => phrasePattern(collocationVi.split(/[,;/]|\(.*?\)/))
+
+/** Mọi câu tiếng Anh có nút loa trong một nghĩa. */
+export const senseSentences = (s: WordSense): string[] => [
+  ...s.examples.map((x) => x.en),
+  ...[...s.synonyms, ...s.antonyms].map((x) => x.en),
+  ...s.practice.map((p) => p.sampleAnswer),
+]

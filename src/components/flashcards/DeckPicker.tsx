@@ -1,21 +1,30 @@
 import { X } from 'lucide-react'
 import { useState } from 'react'
+import { useCollectionKind } from '../../hooks/useCollectionKind'
 import { useSetting } from '../../hooks/useSetting'
+import type { CardRow } from '../../lib/db'
 import {
   deckEntries,
   DEFAULT_ROUND_SIZE,
   pickRound,
   ROUND_SIZES,
   type Deck,
+  type Face,
 } from '../../lib/flashcards'
+import { planRound, startedToday } from '../../lib/srs'
 import { formatNumber } from '../../lib/text'
 import type { CollectionMeta, PhraseEntry } from '../../lib/types'
+import { CardStats } from './CardStats'
 
 interface Props {
   meta: CollectionMeta
   entries: PhraseEntry[]
   stars: ReadonlySet<number>
   remembered: ReadonlySet<number>
+  cards: ReadonlyMap<number, CardRow>
+  face: Face
+  onFace: (face: Face) => void
+  onReset: (id: number) => void
   deck: Deck
   onDeck: (deck: Deck) => void
   onStart: (ids: number[]) => void
@@ -24,6 +33,11 @@ interface Props {
 
 const isSize = (v: unknown): v is number => (ROUND_SIZES as readonly unknown[]).includes(v)
 const FEW = 5
+const FACES: { value: Face; label: string }[] = [
+  { value: 'word', label: 'Từ → Nghĩa' },
+  { value: 'meaning', label: 'Nghĩa → Từ' },
+  { value: 'listen', label: 'Nghe → Từ' },
+]
 
 const pill = (on: boolean) =>
   `h-10 rounded-full border px-3.5 text-sm ${
@@ -31,7 +45,10 @@ const pill = (on: boolean) =>
   }`
 
 export function DeckPicker(props: Props) {
-  const { meta, entries, stars, remembered, deck, onDeck, onStart, onClose } = props
+  const { meta, entries, stars, remembered, cards, face, onFace, onReset } = props
+  const { deck, onDeck, onStart, onClose } = props
+  const { words, unit } = useCollectionKind()
+  const [now] = useState(Date.now)
   const [size, setSize] = useSetting('roundSize', DEFAULT_ROUND_SIZE, isSize)
   const [expanded, setExpanded] = useState(false)
 
@@ -43,8 +60,13 @@ export function DeckPicker(props: Props) {
   const known = (list: PhraseEntry[]) => list.filter((e) => remembered.has(e.id)).length
   const base = deckEntries(entries, { ...deck, situation: null }, stars)
   const chosen = deckEntries(entries, deck, stars)
-  const round = pickRound(chosen, remembered, size)
-  const allKnown = chosen.length > 0 && known(chosen) === chosen.length
+  // Bộ từ ôn giãn cách: thẻ đến hạn trước, rồi từ mới trong hạn mức của ngày.
+  const started = startedToday(cards, now)
+  const today = planRound(chosen, cards, size - started, now)
+  const done = words && today.due.length + today.fresh.length === 0
+  const plan = done ? planRound(chosen, cards, size, now) : today
+  const round = words ? [...plan.due, ...plan.fresh] : pickRound(chosen, remembered, size)
+  const allKnown = !words && chosen.length > 0 && known(chosen) === chosen.length
   const situations = meta.situations.filter((s, i) => expanded || i < FEW || s === deck.situation)
 
   return (
@@ -91,7 +113,7 @@ export function DeckPicker(props: Props) {
             })}
           </div>
 
-          <h3 className="mt-6 font-bold text-heading">Tình huống</h3>
+          <h3 className="mt-6 font-bold text-heading">{words ? 'Chủ đề' : 'Tình huống'}</h3>
           <div className="mt-2 flex flex-wrap gap-2">
             <button
               type="button"
@@ -122,7 +144,26 @@ export function DeckPicker(props: Props) {
             </button>
           </div>
 
-          <h3 className="mt-6 font-bold text-heading">Số thẻ mỗi lượt</h3>
+          {words && (
+            <>
+              <h3 className="mt-6 font-bold text-heading">Kiểu thẻ</h3>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {FACES.map((f) => (
+                  <button
+                    key={f.value}
+                    type="button"
+                    aria-pressed={face === f.value}
+                    onClick={() => onFace(f.value)}
+                    className={pill(face === f.value)}
+                  >
+                    {f.label}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+
+          <h3 className="mt-6 font-bold text-heading">{words ? 'Từ mới mỗi ngày' : 'Số thẻ mỗi lượt'}</h3>
           <div className="mt-2 flex gap-2">
             {ROUND_SIZES.map((n) => (
               <button
@@ -136,6 +177,7 @@ export function DeckPicker(props: Props) {
               </button>
             ))}
           </div>
+          {words && <CardStats deck={chosen} cards={cards} now={now} onReset={onReset} />}
         </div>
       </div>
       <div className="shrink-0 border-t border-line px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
@@ -145,19 +187,28 @@ export function DeckPicker(props: Props) {
               {allKnown && (
                 <p className="mb-2 text-sm text-muted">Bạn đã nhớ hết bộ này. Lượt này sẽ ôn lại từ đầu.</p>
               )}
+              {words && (
+                <p className="mb-2 text-sm text-muted tabular-nums">
+                  {done
+                    ? `Hôm nay bạn đã học đủ ${formatNumber(started)} từ mới và không còn thẻ đến hạn.`
+                    : `${formatNumber(plan.dueTotal)} thẻ đến hạn · ${formatNumber(plan.fresh.length)} từ mới`}
+                </p>
+              )}
               <button
                 type="button"
                 onClick={() => onStart(round)}
                 className="h-12 w-full rounded-full bg-navy font-bold text-white"
               >
-                {allKnown ? 'Ôn lại' : 'Bắt đầu học'} {round.length} thẻ
+                {done ? 'Học thêm' : allKnown ? 'Ôn lại' : 'Bắt đầu học'} {round.length} thẻ
               </button>
             </>
           ) : (
             <p className="py-3 text-muted">
               {deck.starred && stars.size === 0
-                ? 'Bạn chưa gắn sao cụm nào. Gắn sao ở danh sách để ôn riêng các cụm đó.'
-                : 'Không có thẻ nào trong lựa chọn này. Hãy chọn tình huống khác.'}
+                ? `Bạn chưa gắn sao ${unit} nào. Gắn sao ở danh sách để ôn riêng các ${unit} đó.`
+                : chosen.length > 0
+                  ? 'Bộ này không còn từ mới, và hôm nay không có thẻ nào đến hạn.'
+                  : `Không có thẻ nào trong lựa chọn này. Hãy chọn ${words ? 'chủ đề' : 'tình huống'} khác.`}
             </p>
           )}
         </div>

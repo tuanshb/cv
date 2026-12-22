@@ -1,15 +1,17 @@
-import { Columns2, Square } from 'lucide-react'
+import { Eye, EyeOff } from 'lucide-react'
 import { useCallback, useDeferredValue, useMemo, useRef, useState } from 'react'
 import { LessonDialog } from '../components/lesson/LessonDialog'
 import { FilterBar } from '../components/FilterBar'
 import { Pagination } from '../components/Pagination'
 import { PhraseCard } from '../components/PhraseCard'
 import { SearchBox } from '../components/SearchBox'
+import { useCollectionKind } from '../hooks/useCollectionKind'
 import { useLessonStack } from '../hooks/useLessonStack'
 import { useSetting } from '../hooks/useSetting'
 import {
   applyFilters,
   facetCounts,
+  hasLesson,
   NO_FILTERS,
   search,
   toSearchable,
@@ -29,7 +31,15 @@ interface Props {
 }
 
 const isPageSize = (v: unknown): v is number => (PAGE_SIZES as readonly unknown[]).includes(v)
-const isColumns = (v: unknown): v is 1 | 2 => v === 1 || v === 2
+const COLUMNS = [1, 2, 3] as const
+type Columns = (typeof COLUMNS)[number]
+const isColumns = (v: unknown): v is Columns => (COLUMNS as readonly unknown[]).includes(v)
+const GRID: Record<Columns, string> = {
+  1: 'mx-auto max-w-xl',
+  2: 'md:grid-cols-2',
+  3: 'md:grid-cols-2 lg:grid-cols-3',
+}
+const isBoolean = (v: unknown): v is boolean => typeof v === 'boolean'
 
 /** Bộ lọc đã lưu có thể trỏ tới nhãn không còn trong dữ liệu mới. */
 function filterGuard(meta: CollectionMeta) {
@@ -47,10 +57,16 @@ function filterGuard(meta: CollectionMeta) {
 }
 
 export function ListPage({ collectionId, meta, entries, showIpa, stars, onToggleStar }: Props) {
+  const { words, unit } = useCollectionKind()
   const [query, setQuery] = useState('')
   const [filters, setFilters] = useSetting(`filters:${collectionId}`, NO_FILTERS, filterGuard(meta))
-  const [size, setSize] = useSetting('pageSize', DEFAULT_PAGE_SIZE, isPageSize)
-  const [columns, setColumns] = useSetting<1 | 2>('columns', 2, isColumns)
+  const [size, setSize] = useSetting(
+    words ? `pageSize:${collectionId}` : 'pageSize',
+    words ? 10 : DEFAULT_PAGE_SIZE,
+    isPageSize,
+  )
+  const [columns, setColumns] = useSetting<Columns>('columns', 2, isColumns)
+  const [hideMeaning, setHideMeaning] = useSetting('hideMeaning', false, isBoolean)
   const [offset, setOffset] = useState(0)
   const listTop = useRef<HTMLDivElement>(null)
 
@@ -60,7 +76,7 @@ export function ListPage({ collectionId, meta, entries, showIpa, stars, onToggle
   const counts = useMemo(() => facetCounts(found, filters, stars), [found, filters, stars])
   const results = useMemo(() => applyFilters(found, filters, stars), [found, filters, stars])
   const levelLabels = useMemo(() => new Map(meta.levels.map((l) => [l.id, l.label])), [meta])
-  const lessonCount = useMemo(() => entries.filter((e) => e.ipaTokens).length, [entries])
+  const lessonCount = useMemo(() => entries.filter(hasLesson).length, [entries])
 
   const { visits, push, move, back, close } = useLessonStack()
   const open = useCallback((id: number) => push(id, results.map((e) => e.id)), [push, results])
@@ -93,7 +109,7 @@ export function ListPage({ collectionId, meta, entries, showIpa, stars, onToggle
         }}
       />
 
-      {showIpa && lessonCount < entries.length && (
+      {!words && showIpa && lessonCount < entries.length && (
         <p className="mt-2 text-sm text-muted">
           Mới có IPA cho {formatNumber(lessonCount)} / {formatNumber(entries.length)} cụm. Các cụm khác
           sẽ có khi biên soạn xong bài học.
@@ -106,7 +122,7 @@ export function ListPage({ collectionId, meta, entries, showIpa, stars, onToggle
       >
         <p role="status" className="text-sm text-soft tabular-nums">
           <strong className="text-heading">{formatNumber(results.length)}</strong> /{' '}
-          {formatNumber(entries.length)} cụm phù hợp
+          {formatNumber(entries.length)} {unit} phù hợp
         </p>
         <div className="flex items-center gap-3">
           <label className="flex items-center gap-2 text-sm text-soft">
@@ -121,17 +137,32 @@ export function ListPage({ collectionId, meta, entries, showIpa, stars, onToggle
               ))}
             </select>
           </label>
+          <label className="hidden items-center gap-2 text-sm text-soft md:flex">
+            Cột
+            <select
+              value={columns}
+              onChange={(e) => setColumns(Number(e.target.value) as Columns)}
+              className="h-10 rounded-full border border-line bg-surface px-2.5 text-base text-ink"
+            >
+              {COLUMNS.map((n) => (
+                <option key={n}>{n}</option>
+              ))}
+            </select>
+          </label>
           <button
             type="button"
-            onClick={() => setColumns(columns === 2 ? 1 : 2)}
-            className="hidden h-10 items-center gap-2 rounded-full border border-line bg-surface px-3.5 text-sm md:inline-flex"
+            aria-pressed={hideMeaning}
+            onClick={() => setHideMeaning(!hideMeaning)}
+            className={`inline-flex h-10 items-center gap-1.5 rounded-full border px-3.5 text-sm ${
+              hideMeaning ? 'border-navy bg-navy font-semibold text-white' : 'border-line bg-surface'
+            }`}
           >
-            {columns === 2 ? (
-              <Square className="size-4" aria-hidden="true" />
+            {hideMeaning ? (
+              <EyeOff className="size-4" aria-hidden="true" />
             ) : (
-              <Columns2 className="size-4" aria-hidden="true" />
+              <Eye className="size-4" aria-hidden="true" />
             )}
-            {columns === 2 ? 'Xem 1 cột' : 'Xem 2 cột'}
+            Che nghĩa
           </button>
         </div>
       </div>
@@ -139,8 +170,8 @@ export function ListPage({ collectionId, meta, entries, showIpa, stars, onToggle
       {results.length === 0 ? (
         <p className="py-16 text-center text-muted">
           {filters.starred && stars.size === 0
-            ? 'Bạn chưa gắn sao cụm nào. Bấm ngôi sao trên thẻ để lưu lại cụm cần ôn.'
-            : 'Không tìm thấy cụm nào. Thử từ khoá khác hoặc bỏ bớt bộ lọc.'}
+            ? `Bạn chưa gắn sao ${unit} nào. Bấm ngôi sao trên thẻ để lưu lại ${unit} cần ôn.`
+            : `Không tìm thấy ${unit} nào. Thử từ khoá khác hoặc bỏ bớt bộ lọc.`}
         </p>
       ) : (
         <>
@@ -149,16 +180,18 @@ export function ListPage({ collectionId, meta, entries, showIpa, stars, onToggle
           </div>
           <ul
             className={`my-4 grid grid-cols-1 gap-3 ${
-              columns === 2 ? 'md:grid-cols-2' : 'mx-auto max-w-xl'
+              GRID[columns]
             }`}
           >
             {results.slice(info.start, info.end).map((entry) => (
               <PhraseCard
-                key={entry.id}
+                // Bật lại Che nghĩa thì mọi thẻ đã mở cũng được che lại.
+                key={`${entry.id}:${hideMeaning}`}
                 entry={entry}
                 levelLabel={levelLabels.get(entry.level) ?? entry.level}
                 starred={stars.has(entry.id)}
                 showIpa={showIpa}
+                hideMeaning={hideMeaning}
                 onToggleStar={onToggleStar}
                 onOpen={open}
               />

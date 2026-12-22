@@ -3,6 +3,11 @@ import type { PhraseEntry } from './types'
 
 /** Số bài nhỏ của phần viết lại câu trong mỗi bài học. */
 export const REWRITES = 3
+/** Số câu dịch của mỗi nghĩa trong bài học từ đơn. */
+export const TRANSLATIONS = 3
+
+/** Số thứ tự câu dịch trong cả bài, để lịch sử các nghĩa không lẫn nhau. */
+export const practiceItem = (senseNo: number, index: number) => (senseNo - 1) * TRANSLATIONS + index
 
 /** Ngày theo giờ của máy, dạng YYYY-MM-DD. */
 export function dayOf(time: number | Date): string {
@@ -32,20 +37,22 @@ export function streakOf(days: ReadonlySet<string>, today: string): number {
 export const DONE_SCORE = 50
 
 /**
- * Cụm đã học: đã nhớ ở Flashcard, hoặc làm xong ít nhất một điểm luyện tập
- * (đủ ba câu viết lại, hoặc một câu tự đặt). Chỉ mở bài xem thì không tính.
+ * Đã học: đã nhớ ở Flashcard, hoặc làm xong ít nhất một điểm luyện tập
+ * (đủ ba câu viết lại, một câu tự đặt, hoặc đủ ba câu dịch của một nghĩa). Chỉ mở bài xem thì không tính.
  */
 export function learnedPhrases(cards: CardRow[], events: StudyEvent[]): Set<number> {
   const learned = new Set(cards.filter((c) => c.remembered).map((c) => c.phraseId))
-  const rewrites = new Map<number, Set<number>>()
+  const done = new Map<string, Set<number>>()
   for (const e of events) {
     if (!e.ok && (e.score ?? 0) < DONE_SCORE) continue
     if (e.kind === 'sentence') learned.add(e.phraseId)
-    if (e.kind !== 'rewrite' || e.item === undefined) continue
-    const items = rewrites.get(e.phraseId) ?? new Set()
+    if ((e.kind !== 'rewrite' && e.kind !== 'translate') || e.item === undefined) continue
+    const part = e.kind === 'translate' ? Math.floor(e.item / TRANSLATIONS) : 0
+    const key = `${e.phraseId}:${e.kind}:${part}`
+    const items = done.get(key) ?? new Set()
     items.add(e.item)
-    rewrites.set(e.phraseId, items)
-    if (items.size >= REWRITES) learned.add(e.phraseId)
+    done.set(key, items)
+    if (items.size >= (e.kind === 'translate' ? TRANSLATIONS : REWRITES)) learned.add(e.phraseId)
   }
   return learned
 }
@@ -105,10 +112,11 @@ export function computeStats(entries: PhraseEntry[], rows: ProgressRows, now: nu
   return {
     learned: known.length,
     total: entries.length,
-    practice: rate('rewrite', 'sentence'),
+    practice: rate('rewrite', 'sentence', 'translate'),
     byKind: {
       rewrite: rate('rewrite'),
       sentence: rate('sentence'),
+      translate: rate('translate'),
       pronunciation: rate('pronunciation'),
       flashcard: { tries: rate('flashcard').tries, ok: cards.filter((c) => c.remembered).length },
     },

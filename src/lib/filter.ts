@@ -10,6 +10,8 @@ export interface Filters {
 
 export const NO_FILTERS: Filters = { level: null, type: null, situation: null, starred: false }
 
+export const hasLesson = (e: PhraseEntry): boolean => e.hasLesson ?? e.ipaTokens !== undefined
+
 export interface SearchableEntry {
   entry: PhraseEntry
   haystack: string

@@ -12,6 +12,7 @@ import {
   voiceStore,
   type VoiceSource,
 } from '../lib/speech'
+import { useCollectionKind } from '../hooks/useCollectionKind'
 import { useApiKeys } from '../lib/ai/keys'
 import { openPanel } from '../lib/panels'
 import type { SpeechStatus } from '../lib/speaker'
@@ -67,7 +68,7 @@ const SOURCES: { value: VoiceSource; label: string }[] = [
 ]
 const SOURCE_NOTE: Record<VoiceSource, string> = {
   ready:
-    'Giọng AI Kokoro đã tạo sẵn cho các bài học, không cần key. Cụm chưa có bài thì đọc bằng giọng của máy.',
+    'Giọng AI Kokoro đã tạo sẵn cho các bài học, không cần key. Mục chưa có bài thì đọc bằng giọng của máy.',
   gemini:
     'Tạo bằng key Gemini của bạn khi bấm loa rồi lưu trên máy, nghe lại không tốn lượt. Hết lượt thì dùng giọng tạo sẵn hoặc giọng của máy.',
   device: 'Giọng có sẵn của trình duyệt.',
@@ -86,8 +87,10 @@ function voiceNote(gender: Gender, picked: ReturnType<typeof pickVoice>): string
 }
 
 /** Câu nghe thử lấy từ một bài đã có giọng đọc sẵn. */
-const SAMPLE = 'Can we run over the schedule one more time?'
-const SAMPLE_LESSON = 1073
+const SAMPLES = {
+  phrases: { text: 'Can we run over the schedule one more time?', lesson: 1073 },
+  words: { text: 'It took an hour to clean up the mess.', lesson: 5 },
+}
 
 function VoiceList({ voices }: { voices: readonly SpeechSynthesisVoice[] }) {
   const name = useId()
@@ -117,7 +120,7 @@ function VoiceList({ voices }: { voices: readonly SpeechSynthesisVoice[] }) {
               checked={known ? row.uri === chosen : row.uri === ''}
               onChange={() => {
                 voiceStore.set(row.uri)
-                void speak(SAMPLE)
+                void speak(SAMPLES.phrases.text)
               }}
               className="size-4 shrink-0 accent-navy"
             />
@@ -140,6 +143,8 @@ const STATUS: Partial<Record<SpeechStatus, string>> = {
 }
 
 export function SettingsDialog({ onClose }: { onClose: () => void }) {
+  const { words } = useCollectionKind()
+  const sample = words ? SAMPLES.words : SAMPLES.phrases
   const gender = useStore(genderStore)
   const speed = useStore(rateStore)
   const theme = useTheme()
@@ -205,7 +210,7 @@ export function SettingsDialog({ onClose }: { onClose: () => void }) {
         <Choice label="Tốc độ đọc" options={RATES} value={speed} onChange={rateStore.set} />
         <button
           type="button"
-          onClick={() => void speak(SAMPLE, SAMPLE_LESSON)}
+          onClick={() => void speak(sample.text, sample.lesson)}
           className="mt-4 inline-flex h-11 items-center gap-2 rounded-full border border-line px-5 text-sm font-semibold text-heading"
         >
           <Volume2 className="size-5" aria-hidden="true" />

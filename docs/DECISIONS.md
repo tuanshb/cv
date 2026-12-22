@@ -79,3 +79,14 @@
 - **Lượt rà soát do Claude làm**, cùng một người với lượt soạn, nên không độc lập hoàn toàn. Vì vậy những gì máy đo được đều để máy kiểm tra.
 - **Soạn cấp A trước**, theo số thứ tự.
 - **Bài mẫu #1073** được sửa phần nói về đại từ: “run over it” vẫn dùng được ở nghĩa rà soát.
+
+## Vocab 5000
+
+- **Chung một ứng dụng, chuyển qua nhãn ở tiêu đề**, theo yêu cầu của Hien, thay cho dự án tách riêng nối bằng đường dẫn như đặc tả. Cài đặt, key AI và sao lưu dùng chung; tiến độ, thẻ ghi nhớ và thống kê tính riêng từng bộ.
+- **Bộ có `"kind": "words"` trong `collections.json`** thì dùng bài học và thẻ ghi nhớ kiểu từ vựng. Mục giữ chỗ "Other" đã bỏ.
+- **Thẻ ghi nhớ từ vựng ôn theo lịch giãn cách** (3, 7, 15, 33 ngày, tối đa 180). Everyday American vẫn ôn theo nhớ và chưa nhớ.
+- **Luyện dịch chấm Đúng, Gần đúng hoặc Sai kèm câu sửa**, không cho điểm số.
+- **Hình là file riêng, không nằm trong gói tải sẵn.** Hình được lưu trên máy sau lần xem đầu, nên xem lại được khi mất mạng.
+- **Chưa có hình thì hiện khung ghi rõ**, không dùng hình tạm. Mỗi nghĩa đều có sẵn lời mô tả để tạo hình.
+- **Nút Che nghĩa và chọn 1, 2, 3 cột** nằm ở danh sách của cả hai bộ.
+- **Chỗ lưu trữ:** đủ bài cho cả hai bộ sẽ có khoảng 21.000 file âm thanh và hình, vượt giới hạn 20.000 file mỗi phiên bản của Cloudflare Workers gói miễn phí. Cần chuyển âm thanh và hình sang nơi khác, ví dụ Cloudflare R2, trước khi soạn nhiều.

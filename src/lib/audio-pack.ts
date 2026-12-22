@@ -1,6 +1,11 @@
 import { speakable } from './text'
-import type { LessonSource } from './types'
+import type { LessonSource, WordLessonSource } from './types'
 import type { Gender } from './voices'
+import { senseSentences } from './words'
+
+export const wordTexts = (l: WordLessonSource): string[] => [
+  ...new Set([l.word, ...l.senses.flatMap(senseSentences)].map(speakable)),
+]
 
 /** Mọi câu tiếng Anh có nút loa trong một bài, đúng chữ sẽ đưa cho giọng đọc. */
 export function lessonTexts(l: LessonSource): string[] {

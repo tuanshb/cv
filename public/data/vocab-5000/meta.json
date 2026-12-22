@@ -1,0 +1,82 @@
+{
+  "version": "ea0365b90080",
+  "total": 4910,
+  "levels": [
+    {
+      "id": "A1",
+      "label": "A1"
+    },
+    {
+      "id": "A2",
+      "label": "A2"
+    },
+    {
+      "id": "B1",
+      "label": "B1"
+    },
+    {
+      "id": "B2",
+      "label": "B2"
+    },
+    {
+      "id": "C1",
+      "label": "C1"
+    }
+  ],
+  "types": [],
+  "situations": [
+    "Giao tiếp & ý kiến",
+    "Tính chất & mô tả",
+    "Cảm xúc & tính cách",
+    "Công việc",
+    "Chính trị & xã hội",
+    "Sức khoẻ & cơ thể",
+    "Từ khái niệm chung",
+    "Kinh doanh & kinh tế",
+    "Giải trí & nghệ thuật",
+    "Từ nối & trạng từ",
+    "Thiên nhiên & thời tiết",
+    "Khoa học & con số",
+    "Học tập & trường lớp",
+    "Mua sắm & tiền bạc",
+    "Công nghệ & internet",
+    "Luật pháp & tội phạm",
+    "Đi lại & du lịch",
+    "Động từ thông dụng",
+    "Nhà cửa & sinh hoạt",
+    "Thời gian & tần suất",
+    "Gia đình & quan hệ",
+    "Ăn uống & nấu nướng",
+    "Thành phố & nơi chốn",
+    "Thể thao & sở thích",
+    "Tin tức & truyền thông",
+    "Ngoại hình",
+    "Chiến tranh & quân sự"
+  ],
+  "shardSize": 100,
+  "shards": {
+    "0001-0100.json": 10
+  },
+  "audio": {
+    "0001-f.bin": "59ef5bd2",
+    "0001-m.bin": "75d7e4f5",
+    "0002-f.bin": "40120168",
+    "0002-m.bin": "6e27b7b0",
+    "0003-f.bin": "7768acb3",
+    "0003-m.bin": "ff1fdf79",
+    "0004-f.bin": "995f935c",
+    "0004-m.bin": "d93b3f9a",
+    "0005-f.bin": "d6222b52",
+    "0005-m.bin": "6055f968",
+    "0006-f.bin": "6d9dab76",
+    "0006-m.bin": "7ad5dcb4",
+    "0007-f.bin": "97f4b125",
+    "0007-m.bin": "0cef9aef",
+    "0008-f.bin": "da54a02e",
+    "0008-m.bin": "4a87944b",
+    "0009-f.bin": "3265470d",
+    "0009-m.bin": "2dd7f357",
+    "0010-f.bin": "612639f4",
+    "0010-m.bin": "2c25dcd7"
+  }
+}

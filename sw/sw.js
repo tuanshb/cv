@@ -6,6 +6,7 @@ const SHELL = `ea-shell-${VERSION}`
 // Bài học đã mở được giữ qua các phiên bản để vẫn học offline sau khi cập nhật.
 const LESSONS = 'ea-lessons'
 const AUDIO = 'ea-audio'
+const IMAGES = 'ea-images'
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -42,9 +43,9 @@ async function lesson(event) {
   return saved
 }
 
-/** Địa chỉ gói giọng đọc có mã nội dung, nên bản đã lưu luôn đúng; bản cũ của cùng gói thì bỏ. */
-async function audio(request) {
-  const cache = await caches.open(AUDIO)
+/** Địa chỉ giọng đọc và hình có mã nội dung, nên bản đã lưu luôn đúng; bản cũ của cùng file thì bỏ. */
+async function versioned(name, request) {
+  const cache = await caches.open(name)
   const saved = await cache.match(request, { ignoreVary: true })
   if (saved) return saved
   const res = await fetch(request)
@@ -64,7 +65,11 @@ self.addEventListener('fetch', (event) => {
     return
   }
   if (/\/audio\/[^/]+\/[^/]+\.bin$/.test(url.pathname)) {
-    event.respondWith(audio(request))
+    event.respondWith(versioned(AUDIO, request))
+    return
+  }
+  if (/\/images\/[^/]+\/[^/]+\.webp$/.test(url.pathname)) {
+    event.respondWith(versioned(IMAGES, request))
     return
   }
   const key = request.mode === 'navigate' ? './' : request

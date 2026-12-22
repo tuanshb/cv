@@ -3,6 +3,8 @@ export interface CollectionInfo {
   name: string
   description: string
   status: 'ready' | 'coming-soon'
+  /** Bộ từ đơn học theo từng nghĩa; bỏ trống là bộ cụm từ. */
+  kind?: 'words'
   total?: number
 }
 
@@ -22,6 +24,9 @@ export interface PhraseEntry {
   alias_ids: number[]
   /** Chỉ có khi cụm đã được biên soạn bài học. */
   ipaTokens?: IpaToken[]
+  /** Bộ từ đơn có sẵn IPA cho mọi từ, nên đánh dấu riêng từ đã có bài học. */
+  ipa?: string
+  hasLesson?: true
 }
 
 export interface LabeledId {
@@ -101,5 +106,61 @@ export interface LessonSource {
 }
 
 export interface Lesson extends LessonSource {
+  links: LessonLink[]
+}
+
+export interface WordExample extends Example {
+  collocation: string
+  collocationVi: string
+}
+
+export interface RelatedWord extends RelatedPhrase {
+  en: string
+  vi: string
+}
+
+export interface TranslateItem {
+  promptVi: string
+  hint: string
+  sampleAnswer: string
+  alsoCorrect: string[]
+}
+
+export interface SenseImage {
+  /** Chỉ có trong dữ liệu sinh ra, khi file hình của nghĩa đã tồn tại. */
+  src?: string
+  alt: string
+  prompt: string
+}
+
+export interface WordSense {
+  senseNo: number
+  partOfSpeech: string
+  meaningVi: string
+  register: string
+  image: SenseImage
+  examples: WordExample[]
+  extraExplanation: { title: string; body: string }[]
+  synonyms: RelatedWord[]
+  antonyms: RelatedWord[]
+  practice: TranslateItem[]
+}
+
+/** Bài học của bộ từ đơn: mỗi nghĩa là một đơn vị học đầy đủ. */
+export interface WordLessonSource {
+  id: number
+  word: string
+  ipa: string
+  level: string
+  topics: string[]
+  /** Dạng bất quy tắc, để nhận ra từ đích trong câu (took, taken). */
+  forms?: string[]
+  pronunciation: { stressNote: string | null }
+  senses: WordSense[]
+  wordFamily: { word: string; partOfSpeech: string; meaningVi: string }[]
+  quality: { confidence: 'high' | 'medium' | 'low'; flags: string[] }
+}
+
+export interface WordLesson extends WordLessonSource {
   links: LessonLink[]
 }

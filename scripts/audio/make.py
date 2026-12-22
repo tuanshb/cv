@@ -69,6 +69,7 @@ SPOKEN = [
     (r"\blives in the moment", "livs in the moment"),
     (r"(?i)\blive(s?) it up\b", r"liv\1 it up"),
     (r"\bthe dog lives\b", "the dog livs"),
+    (r"(?i)\babuse (?=the |your |my |a |animals|painkillers)", "abuze "),
     (r"^number \+ ", ""),
 ]
 

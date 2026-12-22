@@ -1,0 +1,1541 @@
+[
+ {
+  "id": 291,
+  "word": "add",
+  "ipa": "ˈæd",
+  "level": "A1",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Thêm đuôi -ed đọc “AD-id”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "thêm, bỏ thêm vào",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn tay rắc muối vào nồi súp đang sôi",
+     "prompt": "A hand sprinkling salt into a bubbling pot of soup"
+    },
+    "examples": [
+     {
+      "collocation": "add to",
+      "collocationVi": "thêm vào, cho thêm",
+      "en": "Add a little garlic to the sauce.",
+      "vi": "Cho thêm chút tỏi vào nước sốt.",
+      "grammar": {
+       "structure": "Add + A + to + B",
+       "points": [
+        "A là thứ thêm, B là nơi thêm vào",
+        "hay gặp trong công thức nấu ăn"
+       ]
+      }
+     },
+     {
+      "collocation": "add someone to a group",
+      "collocationVi": "thêm ai vào nhóm, thêm",
+      "en": "Can you add me to the group chat?",
+      "vi": "Bạn thêm tôi vào nhóm trò chuyện được không?",
+      "grammar": {
+       "structure": "Can you + add + người + to + nhóm?",
+       "points": [
+        "người đứng trước to",
+        "group chat là nhóm nhắn tin"
+       ]
+      }
+     },
+     {
+      "collocation": "add up",
+      "collocationVi": "cộng lại, hợp lý",
+      "en": "His story doesn't add up.",
+      "vi": "Câu chuyện của anh ấy nghe không hợp lý.",
+      "grammar": {
+       "structure": "S + doesn't + add up",
+       "points": [
+        "nghĩa đen: cộng không khớp",
+        "nghĩa bóng: có gì đó sai sai"
+       ]
+      }
+     },
+     {
+      "collocation": "anything to add",
+      "collocationVi": "có gì thêm, muốn thêm",
+      "en": "Do you have anything to add?",
+      "vi": "Bạn có gì muốn thêm không?",
+      "grammar": {
+       "structure": "Do you have + anything + to V?",
+       "points": [
+        "hay hỏi cuối buổi họp",
+        "anything dùng trong câu hỏi"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Add là thêm vào. Danh từ là addition. Ad (một chữ d) là quảng cáo."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "include",
+      "nuance": "kèm vào",
+      "en": "Include your phone number.",
+      "vi": "Kèm số điện thoại của bạn vào nhé."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "subtract",
+      "nuance": "trừ đi",
+      "en": "Subtract five from ten.",
+      "vi": "Lấy mười trừ năm."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đừng thêm đường.",
+      "hint": "sugar",
+      "sampleAnswer": "Don't add sugar.",
+      "alsoCorrect": [
+       "Don't add any sugar."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy thêm tên tôi vào danh sách.",
+      "hint": "my name, the list, quá khứ",
+      "sampleAnswer": "She added my name to the list.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng ta nên thêm một cái ghế nữa.",
+      "hint": "another chair, should",
+      "sampleAnswer": "We should add another chair.",
+      "alsoCorrect": [
+       "We should add one more chair."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "addition",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự thêm vào, phép cộng"
+   },
+   {
+    "word": "additional",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thêm, bổ sung"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "adds",
+   "added",
+   "adding"
+  ]
+ },
+ {
+  "id": 292,
+  "word": "address",
+  "ipa": "ˈædrɛs",
+  "level": "A1",
+  "topics": [
+   "Công nghệ & internet",
+   "Thành phố & nơi chốn"
+  ],
+  "pronunciation": {
+   "stressNote": "Danh từ: “AD-res” hoặc “uh-DRES”. Động từ: “uh-DRES”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nơi ở, email",
+    "register": "trung tính",
+    "image": {
+     "alt": "Phong bì có dán tem, dòng chữ viết tay và mũi tên tới ngôi nhà",
+     "prompt": "A stamped envelope with handwriting and an arrow to a small house"
+    },
+    "examples": [
+     {
+      "collocation": "email address",
+      "collocationVi": "địa chỉ email",
+      "en": "What's your email address?",
+      "vi": "Địa chỉ email của bạn là gì?",
+      "grammar": {
+       "structure": "What's + sở hữu + email address?",
+       "points": [
+        "hỏi address dùng what, không dùng where",
+        "email đứng trước address"
+       ]
+      }
+     },
+     {
+      "collocation": "home address",
+      "collocationVi": "địa chỉ nhà",
+      "en": "Write your home address here.",
+      "vi": "Ghi địa chỉ nhà của bạn vào đây.",
+      "grammar": {
+       "structure": "Write + tân ngữ + here",
+       "points": [
+        "home address khác work address",
+        "hai chữ d, hai chữ s"
+       ]
+      }
+     },
+     {
+      "collocation": "change of address",
+      "collocationVi": "đổi địa chỉ",
+      "en": "I need to report a change of address.",
+      "vi": "Tôi cần báo đổi địa chỉ.",
+      "grammar": {
+       "structure": "S + need to + report + a change of + danh từ",
+       "points": [
+        "change ở đây là danh từ",
+        "of address không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Địa chỉ Mỹ viết từ nhỏ tới lớn: số nhà, tên đường, thành phố, bang, mã bưu chính."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Địa chỉ này sai rồi.",
+      "hint": "wrong",
+      "sampleAnswer": "This address is wrong.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn nhắn cho tôi địa chỉ được không?",
+      "hint": "text me",
+      "sampleAnswer": "Can you text me the address?",
+      "alsoCorrect": [
+       "Could you text me the address?"
+      ]
+     },
+     {
+      "promptVi": "Tôi quên địa chỉ của cô ấy.",
+      "hint": "forget, quá khứ",
+      "sampleAnswer": "I forgot her address.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đối phó, xử lý",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người chủ trì viết vấn đề lên bảng rồi gạch từng mục đã xong",
+     "prompt": "A team leader crossing off problems one by one on a whiteboard"
+    },
+    "examples": [
+     {
+      "collocation": "address the problem",
+      "collocationVi": "xử lý vấn đề, giải quyết vấn đề",
+      "en": "The school finally addressed the problem.",
+      "vi": "Cuối cùng nhà trường đã xử lý vấn đề.",
+      "grammar": {
+       "structure": "S + addressed + the problem",
+       "points": [
+        "address đi thẳng với tân ngữ, không có to",
+        "addressed đọc cuối là /t/"
+       ]
+      }
+     },
+     {
+      "collocation": "address concerns",
+      "collocationVi": "giải đáp lo ngại, trả lời các lo ngại",
+      "en": "The mayor will address your concerns tonight.",
+      "vi": "Tối nay thị trưởng sẽ giải đáp lo ngại của các bạn.",
+      "grammar": {
+       "structure": "S + will + address + sở hữu + concerns",
+       "points": [
+        "concerns số nhiều là điều lo ngại",
+        "tonight đứng cuối"
+       ]
+      }
+     },
+     {
+      "collocation": "address the crowd",
+      "collocationVi": "phát biểu trước, nói trước",
+      "en": "She addressed the crowd from the balcony.",
+      "vi": "Bà ấy phát biểu trước đám đông từ ban công.",
+      "grammar": {
+       "structure": "S + addressed + người nghe + trạng ngữ",
+       "points": [
+        "nghĩa khác: nói chính thức với nhiều người",
+        "không cần to"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Address a problem là bắt tay xử lý, chưa chắc đã xong. Solve là giải quyết xong."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "deal with",
+      "nuance": "xử lý, thường ngày",
+      "en": "She deals with complaints all day.",
+      "vi": "Cô ấy xử lý khiếu nại cả ngày."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "ignore",
+      "nuance": "lờ đi",
+      "en": "You can't ignore this pain.",
+      "vi": "Bạn không thể lờ cơn đau này đi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Chúng ta phải xử lý vấn đề này ngay.",
+      "hint": "issue, must, now",
+      "sampleAnswer": "We must address this issue now.",
+      "alsoCorrect": [
+       "We need to address this issue now."
+      ]
+     },
+     {
+      "promptVi": "Báo cáo không đề cập đến chi phí.",
+      "hint": "the report, costs, hiện tại",
+      "sampleAnswer": "The report doesn't address costs.",
+      "alsoCorrect": [
+       "The report does not address costs."
+      ]
+     },
+     {
+      "promptVi": "Tổng thống đã phát biểu trước cả nước.",
+      "hint": "the president, the nation, quá khứ",
+      "sampleAnswer": "The president addressed the nation.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "addresses",
+   "addressed",
+   "addressing"
+  ]
+ },
+ {
+  "id": 293,
+  "word": "classical",
+  "ipa": "ˈklæsɪkəl",
+  "level": "A2",
+  "topics": [
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KLASS-ih-kul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "cổ điển, theo truyền thống",
+    "register": "trung tính",
+    "image": {
+     "alt": "Dàn nhạc giao hưởng trong nhà hát mạ vàng",
+     "prompt": "A symphony orchestra in a golden concert hall"
+    },
+    "examples": [
+     {
+      "collocation": "classical music",
+      "collocationVi": "nhạc cổ điển",
+      "en": "I listen to classical music while I work.",
+      "vi": "Tôi nghe nhạc cổ điển trong lúc làm việc.",
+      "grammar": {
+       "structure": "S + listen to + danh từ + while + S + V",
+       "points": [
+        "nói classical music, không nói classic music",
+        "listen cần to"
+       ]
+      }
+     },
+     {
+      "collocation": "a classical pianist",
+      "collocationVi": "nghệ sĩ piano cổ điển",
+      "en": "She trained as a classical pianist.",
+      "vi": "Cô ấy được đào tạo làm nghệ sĩ piano cổ điển.",
+      "grammar": {
+       "structure": "S + trained as + a + danh từ",
+       "points": [
+        "train as là được đào tạo để làm",
+        "classical đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "classical ballet",
+      "collocationVi": "ba lê cổ điển, múa cổ điển",
+      "en": "He teaches classical ballet to teenagers.",
+      "vi": "Anh ấy dạy múa cổ điển cho thiếu niên.",
+      "grammar": {
+       "structure": "S + teaches + môn + to + người",
+       "points": [
+        "môn đứng trước thì cần to",
+        "teaches thêm es"
+       ]
+      }
+     },
+     {
+      "collocation": "classical architecture",
+      "collocationVi": "kiến trúc cổ điển",
+      "en": "The bank is an example of classical architecture.",
+      "vi": "Ngân hàng đó là một ví dụ về kiến trúc cổ điển.",
+      "grammar": {
+       "structure": "S + is + an example of + danh từ",
+       "points": [
+        "thường nói về phong cách Hy Lạp, La Mã",
+        "architecture không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Classical là cổ điển (nhạc, nghệ thuật). Classic là kinh điển, tiêu biểu: a classic movie."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "traditional",
+      "nuance": "truyền thống",
+      "en": "They wore traditional clothes.",
+      "vi": "Họ mặc trang phục truyền thống."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "modern",
+      "nuance": "hiện đại",
+      "en": "I prefer modern art.",
+      "vi": "Tôi thích nghệ thuật hiện đại hơn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn có thích nhạc cổ điển không?",
+      "hint": "like",
+      "sampleAnswer": "Do you like classical music?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy chơi guitar cổ điển.",
+      "hint": "guitar, hiện tại đơn",
+      "sampleAnswer": "He plays classical guitar.",
+      "alsoCorrect": [
+       "He plays the classical guitar."
+      ]
+     },
+     {
+      "promptVi": "Đài này chỉ phát nhạc cổ điển.",
+      "hint": "this station, only",
+      "sampleAnswer": "This station only plays classical music.",
+      "alsoCorrect": [
+       "This station plays only classical music."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "classic",
+    "partOfSpeech": "tính từ, danh từ",
+    "meaningVi": "kinh điển; tác phẩm kinh điển"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 294,
+  "word": "clerk",
+  "ipa": "ˈklɝːk",
+  "level": "A2",
+  "topics": [
+   "Mua sắm & tiền bạc",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, vần với work: “klurk”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nhân viên bán hàng, văn thư",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nhân viên đứng sau quầy cửa hàng quét mã món hàng",
+     "prompt": "A worker behind a store counter scanning an item"
+    },
+    "examples": [
+     {
+      "collocation": "a store clerk",
+      "collocationVi": "nhân viên cửa hàng, người bán hàng",
+      "en": "The store clerk helped me find the right size.",
+      "vi": "Nhân viên cửa hàng giúp tôi tìm đúng cỡ.",
+      "grammar": {
+       "structure": "S + helped + người + V + tân ngữ",
+       "points": [
+        "help + người + động từ nguyên thể",
+        "store đứng trước clerk"
+       ]
+      }
+     },
+     {
+      "collocation": "a front desk clerk",
+      "collocationVi": "nhân viên lễ tân",
+      "en": "Ask the front desk clerk for a new key.",
+      "vi": "Hỏi nhân viên lễ tân xin chìa khóa mới.",
+      "grammar": {
+       "structure": "Ask + người + for + danh từ",
+       "points": [
+        "ask ai for cái gì là xin",
+        "hay dùng ở khách sạn"
+       ]
+      }
+     },
+     {
+      "collocation": "a law clerk",
+      "collocationVi": "thư ký luật, trợ lý luật",
+      "en": "He worked as a law clerk for a judge.",
+      "vi": "Anh ấy từng làm thư ký luật cho một thẩm phán.",
+      "grammar": {
+       "structure": "S + worked as + a + nghề + for + người",
+       "points": [
+        "work as là làm nghề",
+        "clerk ở đây là người lo giấy tờ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Clerk ở cửa hàng, văn phòng. Cashier chỉ người thu tiền. Receptionist là lễ tân công ty."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "salesperson",
+      "nuance": "nhân viên bán hàng",
+      "en": "The salesperson was very patient.",
+      "vi": "Nhân viên bán hàng rất kiên nhẫn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "customer",
+      "nuance": "khách hàng",
+      "en": "The customer wants a refund.",
+      "vi": "Khách hàng muốn được hoàn tiền."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Người bán hàng rất thô lỗ.",
+      "hint": "rude, quá khứ",
+      "sampleAnswer": "The clerk was very rude.",
+      "alsoCorrect": [
+       "The store clerk was very rude."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy làm văn thư ở bệnh viện.",
+      "hint": "as a, at the hospital, hiện tại",
+      "sampleAnswer": "She works as a clerk at the hospital.",
+      "alsoCorrect": [
+       "She works as a clerk at a hospital."
+      ]
+     },
+     {
+      "promptVi": "Người bán hàng trả nhầm tiền thối cho tôi.",
+      "hint": "the wrong change, give, quá khứ",
+      "sampleAnswer": "The clerk gave me the wrong change.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "clerical",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thuộc việc văn phòng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "clerks"
+  ]
+ },
+ {
+  "id": 295,
+  "word": "combine",
+  "ipa": "kəmˈbaɪn",
+  "level": "B1",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Động từ nhấn âm hai: “kum-BYN”. Danh từ a combine (máy gặt) nhấn âm đầu."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "kết hợp, gộp lại",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai ống nghiệm xanh và vàng đổ chung thành màu lục",
+     "prompt": "Blue and yellow test tubes poured together into green"
+    },
+    "examples": [
+     {
+      "collocation": "combine A with B",
+      "collocationVi": "kết hợp với, kết hợp",
+      "en": "She combines work with travel.",
+      "vi": "Cô ấy kết hợp công việc với đi du lịch.",
+      "grammar": {
+       "structure": "S + combines + A + with + B",
+       "points": [
+        "cũng nói combine A and B",
+        "combines thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "combine the ingredients",
+      "collocationVi": "trộn các nguyên liệu, trộn",
+      "en": "Combine the dry ingredients in a large bowl.",
+      "vi": "Trộn các nguyên liệu khô trong một tô lớn.",
+      "grammar": {
+       "structure": "Combine + tân ngữ + in + danh từ",
+       "points": [
+        "câu quen thuộc trong công thức",
+        "ingredients số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "combine forces",
+      "collocationVi": "hợp sức",
+      "en": "The two charities combined forces.",
+      "vi": "Hai tổ chức từ thiện hợp sức với nhau.",
+      "grammar": {
+       "structure": "S + combined + forces",
+       "points": [
+        "forces ở đây số nhiều",
+        "giống join forces"
+       ]
+      }
+     },
+     {
+      "collocation": "our combined income",
+      "collocationVi": "tổng thu nhập, thu nhập gộp lại",
+      "en": "Our combined income is enough for rent.",
+      "vi": "Tổng thu nhập của hai chúng tôi đủ trả tiền nhà.",
+      "grammar": {
+       "structure": "Sở hữu + combined + danh từ + is",
+       "points": [
+        "combined đứng trước danh từ nghĩa là cộng lại",
+        "enough for + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Combine là gộp thành một mà vẫn thấy từng phần. Blend là trộn hòa vào nhau."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "merge",
+      "nuance": "sáp nhập",
+      "en": "The two banks merged.",
+      "vi": "Hai ngân hàng sáp nhập."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "divide",
+      "nuance": "chia ra",
+      "en": "Divide the dough into four.",
+      "vi": "Chia bột làm bốn phần."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bộ phim kết hợp hài và kinh dị.",
+      "hint": "the movie, comedy, horror, hiện tại",
+      "sampleAnswer": "The movie combines comedy and horror.",
+      "alsoCorrect": [
+       "The movie combines comedy with horror."
+      ]
+     },
+     {
+      "promptVi": "Mình gộp hai danh sách lại đi.",
+      "hint": "the two lists",
+      "sampleAnswer": "Let's combine the two lists.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đừng kết hợp hai loại thuốc này.",
+      "hint": "these two medicines",
+      "sampleAnswer": "Don't combine these two medicines.",
+      "alsoCorrect": [
+       "Do not combine these two medicines."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "combination",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự kết hợp"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "combines",
+   "combined",
+   "combining"
+  ]
+ },
+ {
+  "id": 296,
+  "word": "comparison",
+  "ipa": "kəmˈpɛrəsən",
+  "level": "B1",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “kum-PAIR-uh-sun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự so sánh",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai quả táo đặt trên hai bàn cân, bảng ghi hai cột",
+     "prompt": "Two apples on a balance scale beside a two-column chart"
+    },
+    "examples": [
+     {
+      "collocation": "make a comparison",
+      "collocationVi": "so sánh, đưa ra so sánh",
+      "en": "It's hard to make a comparison.",
+      "vi": "Khó mà so sánh được.",
+      "grammar": {
+       "structure": "It's + tính từ + to make a comparison",
+       "points": [
+        "comparison đi với make",
+        "it là chủ ngữ giả"
+       ]
+      }
+     },
+     {
+      "collocation": "in comparison",
+      "collocationVi": "so với, khi so sánh",
+      "en": "My old phone was tiny in comparison.",
+      "vi": "Điện thoại cũ của tôi thì bé tí khi so sánh.",
+      "grammar": {
+       "structure": "S + V + in comparison",
+       "points": [
+        "thêm to hoặc with nếu nêu vế sau",
+        "đứng cuối câu"
+       ]
+      }
+     },
+     {
+      "collocation": "by comparison",
+      "collocationVi": "nếu đem so, so ra",
+      "en": "Our winter is mild by comparison.",
+      "vi": "So ra thì mùa đông của chúng tôi khá ôn hòa.",
+      "grammar": {
+       "structure": "S + be + tính từ + by comparison",
+       "points": [
+        "nghĩa như in comparison",
+        "đứng cuối câu"
+       ]
+      }
+     },
+     {
+      "collocation": "there's no comparison",
+      "collocationVi": "không thể so sánh được, không thể so sánh",
+      "en": "Homemade bread is better. There's no comparison.",
+      "vi": "Bánh mì nhà làm ngon hơn. Không thể so sánh được.",
+      "grammar": {
+       "structure": "There's no comparison",
+       "points": [
+        "ý là hơn hẳn",
+        "đứng một mình thành câu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Comparison là danh từ, compare là động từ. Compared to: so với, hay dùng nhất khi nói."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "contrast",
+      "nuance": "sự tương phản",
+      "en": "The contrast is striking.",
+      "vi": "Sự tương phản rất rõ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đó là một so sánh không công bằng.",
+      "hint": "unfair",
+      "sampleAnswer": "That's an unfair comparison.",
+      "alsoCorrect": [
+       "It's an unfair comparison."
+      ]
+     },
+     {
+      "promptVi": "Biểu đồ cho thấy so sánh giá.",
+      "hint": "the chart, a, of prices",
+      "sampleAnswer": "The chart shows a comparison of prices.",
+      "alsoCorrect": [
+       "The chart shows a price comparison."
+      ]
+     },
+     {
+      "promptVi": "Tôi ghét những sự so sánh với anh trai tôi.",
+      "hint": "with my brother",
+      "sampleAnswer": "I hate comparisons with my brother.",
+      "alsoCorrect": [
+       "I hate comparisons to my brother."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "compare",
+    "partOfSpeech": "động từ",
+    "meaningVi": "so sánh"
+   },
+   {
+    "word": "comparable",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tương đương, so được"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "comparisons"
+  ]
+ },
+ {
+  "id": 297,
+  "word": "barrier",
+  "ipa": "ˈbæriːɝ",
+  "level": "B2",
+  "topics": [
+   "Thành phố & nơi chốn",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “BAIR-ee-er”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "rào cản, rào chắn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Thanh chắn sọc đỏ trắng hạ xuống trước chiếc xe",
+     "prompt": "A red and white striped gate lowered in front of a car"
+    },
+    "examples": [
+     {
+      "collocation": "a language barrier",
+      "collocationVi": "rào cản ngôn ngữ",
+      "en": "We laughed a lot despite the language barrier.",
+      "vi": "Chúng tôi cười rất nhiều dù có rào cản ngôn ngữ.",
+      "grammar": {
+       "structure": "S + V2 + despite + danh từ",
+       "points": [
+        "despite + danh từ, không có of",
+        "language đứng trước barrier"
+       ]
+      }
+     },
+     {
+      "collocation": "a barrier to",
+      "collocationVi": "rào cản đối với, rào cản",
+      "en": "Cost is a barrier to good health care.",
+      "vi": "Chi phí là rào cản đối với việc chăm sóc sức khỏe tốt.",
+      "grammar": {
+       "structure": "S + is + a barrier to + danh từ",
+       "points": [
+        "barrier đi với to",
+        "health care ở Mỹ thường viết rời"
+       ]
+      }
+     },
+     {
+      "collocation": "break down barriers",
+      "collocationVi": "phá bỏ rào cản, xóa rào cản",
+      "en": "Sports can break down barriers.",
+      "vi": "Thể thao có thể phá bỏ rào cản.",
+      "grammar": {
+       "structure": "S + can + break down + barriers",
+       "points": [
+        "break down ở đây là làm đổ, xóa bỏ",
+        "barriers số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "stand behind the barrier",
+      "collocationVi": "đứng sau rào chắn, sau rào chắn",
+      "en": "Please stand behind the barrier.",
+      "vi": "Xin đứng sau rào chắn.",
+      "grammar": {
+       "structure": "Please + stand behind + danh từ",
+       "points": [
+        "nghĩa đen: vật chắn thật",
+        "behind là phía sau"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Barrier chặn lối qua. Obstacle là chướng ngại vật có thể vượt hoặc đi vòng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "obstacle",
+      "nuance": "chướng ngại",
+      "en": "Fear is the biggest obstacle.",
+      "vi": "Nỗi sợ là chướng ngại lớn nhất."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cảnh sát dựng rào chắn trên đường.",
+      "hint": "put up, on the road, số nhiều, quá khứ",
+      "sampleAnswer": "The police put up barriers on the road.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tuổi tác không phải là rào cản.",
+      "hint": "age",
+      "sampleAnswer": "Age is not a barrier.",
+      "alsoCorrect": [
+       "Age isn't a barrier."
+      ]
+     },
+     {
+      "promptVi": "Chiếc xe đâm vào rào chắn.",
+      "hint": "hit, the car, quá khứ",
+      "sampleAnswer": "The car hit the barrier.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "barriers"
+  ]
+ },
+ {
+  "id": 298,
+  "word": "bacteria",
+  "ipa": "bækˈtɪriːə",
+  "level": "B2",
+  "topics": [
+   "Khoa học & con số",
+   "Sức khoẻ & cơ thể"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “bak-TEER-ee-uh”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vi khuẩn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Kính hiển vi phóng to những con vi khuẩn hình que có mặt cười",
+     "prompt": "A microscope view of rod-shaped germs with little cartoon faces"
+    },
+    "examples": [
+     {
+      "collocation": "kill bacteria",
+      "collocationVi": "diệt vi khuẩn, diệt hầu hết vi khuẩn",
+      "en": "Hot water kills most bacteria.",
+      "vi": "Nước nóng diệt hầu hết vi khuẩn.",
+      "grammar": {
+       "structure": "S + kills + most + danh từ",
+       "points": [
+        "bacteria đã là số nhiều, không thêm s",
+        "most + danh từ không cần of"
+       ]
+      }
+     },
+     {
+      "collocation": "good bacteria",
+      "collocationVi": "lợi khuẩn, vi khuẩn có lợi",
+      "en": "Yogurt has good bacteria.",
+      "vi": "Sữa chua có lợi khuẩn.",
+      "grammar": {
+       "structure": "S + has + good bacteria",
+       "points": [
+        "good ở đây là có lợi cho cơ thể",
+        "không cần mạo từ"
+       ]
+      }
+     },
+     {
+      "collocation": "bacteria grow",
+      "collocationVi": "vi khuẩn sinh sôi, sinh sôi",
+      "en": "Bacteria grow fast in warm milk.",
+      "vi": "Vi khuẩn sinh sôi nhanh trong sữa ấm.",
+      "grammar": {
+       "structure": "Bacteria + grow + trạng từ",
+       "points": [
+        "động từ số nhiều vì bacteria là số nhiều",
+        "fast đứng sau động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "be covered in bacteria",
+      "collocationVi": "đầy vi khuẩn",
+      "en": "Your phone is covered in bacteria.",
+      "vi": "Điện thoại của bạn đầy vi khuẩn.",
+      "grammar": {
+       "structure": "S + is + covered in + danh từ",
+       "points": [
+        "covered in là phủ đầy",
+        "cũng nói covered with"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Bacteria (vi khuẩn) trị được bằng kháng sinh. Virus thì kháng sinh không trị được. Số ít là bacterium, ít dùng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "germs",
+      "nuance": "vi trùng, thường ngày",
+      "en": "Wash off the germs.",
+      "vi": "Rửa sạch vi trùng đi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Rửa tay để loại bỏ vi khuẩn.",
+      "hint": "wash, remove",
+      "sampleAnswer": "Wash your hands to remove bacteria.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Vi khuẩn ở khắp nơi.",
+      "hint": "everywhere",
+      "sampleAnswer": "Bacteria are everywhere.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bệnh này do vi khuẩn gây ra.",
+      "hint": "disease, cause, bị động",
+      "sampleAnswer": "This disease is caused by bacteria.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "bacterial",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "do vi khuẩn"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 299,
+  "word": "retreat",
+  "ipa": "riːˈtriːt",
+  "level": "C1",
+  "topics": [
+   "Đi lại & du lịch",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ree-TREET”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khóa tĩnh tâm, nơi ẩn dật",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nhà gỗ nhỏ giữa rừng, người ngồi thiền bên hồ",
+     "prompt": "A small cabin in a forest with a person meditating by a lake"
+    },
+    "examples": [
+     {
+      "collocation": "a yoga retreat",
+      "collocationVi": "khóa yoga nghỉ dưỡng, khóa yoga",
+      "en": "She's at a yoga retreat in Arizona.",
+      "vi": "Cô ấy đang ở một khóa yoga nghỉ dưỡng tại Arizona.",
+      "grammar": {
+       "structure": "S + be + at + a yoga retreat + in + nơi",
+       "points": [
+        "at + sự kiện, in + bang",
+        "yoga đứng trước retreat"
+       ]
+      }
+     },
+     {
+      "collocation": "a company retreat",
+      "collocationVi": "chuyến đi của công ty, chuyến đi công ty",
+      "en": "Our company retreat is in the mountains.",
+      "vi": "Chuyến đi của công ty chúng tôi là ở vùng núi.",
+      "grammar": {
+       "structure": "Sở hữu + company retreat + is + trạng ngữ",
+       "points": [
+        "nhân viên đi xa vừa họp vừa chơi",
+        "the mountains số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "a quiet retreat",
+      "collocationVi": "nơi ẩn mình yên tĩnh, chốn yên tĩnh",
+      "en": "The attic is my quiet retreat.",
+      "vi": "Gác mái là chốn yên tĩnh của tôi.",
+      "grammar": {
+       "structure": "S + is + sở hữu + tính từ + retreat",
+       "points": [
+        "retreat ở đây là nơi trốn khỏi ồn ào",
+        "quiet đứng trước retreat"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Gốc chung là lùi về: lùi khỏi trận đánh, hoặc lùi khỏi cuộc sống bận rộn để nghỉ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "getaway",
+      "nuance": "chỗ đi trốn, chuyến nghỉ ngắn",
+      "en": "We need a weekend getaway.",
+      "vi": "Chúng tôi cần một chuyến nghỉ cuối tuần."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Khóa tĩnh tâm kéo dài năm ngày.",
+      "hint": "last, quá khứ",
+      "sampleAnswer": "The retreat lasted five days.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi muốn đi một khóa thiền.",
+      "hint": "go on, meditation",
+      "sampleAnswer": "I want to go on a meditation retreat.",
+      "alsoCorrect": [
+       "I want to go to a meditation retreat."
+      ]
+     },
+     {
+      "promptVi": "Đây là nơi ẩn dật hoàn hảo cho các nhà văn.",
+      "hint": "the perfect, writers",
+      "sampleAnswer": "It's the perfect retreat for writers.",
+      "alsoCorrect": [
+       "This is the perfect retreat for writers."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "rút lui, lùi vào",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con rùa thụt đầu vào mai khi chó tới gần",
+     "prompt": "A turtle pulling its head into its shell as a dog approaches"
+    },
+    "examples": [
+     {
+      "collocation": "retreat to",
+      "collocationVi": "rút về, lui về",
+      "en": "After dinner, he retreated to his room.",
+      "vi": "Sau bữa tối, anh ấy lui về phòng.",
+      "grammar": {
+       "structure": "S + retreated to + nơi",
+       "points": [
+        "to + nơi yên tĩnh, an toàn",
+        "retreated đọc thêm âm /ɪd/"
+       ]
+      }
+     },
+     {
+      "collocation": "retreat from",
+      "collocationVi": "rút khỏi, lùi khỏi",
+      "en": "The army retreated from the city.",
+      "vi": "Quân đội rút khỏi thành phố.",
+      "grammar": {
+       "structure": "S + retreated from + nơi",
+       "points": [
+        "from + nơi rời đi",
+        "hay gặp trong lịch sử, tin chiến sự"
+       ]
+      }
+     },
+     {
+      "collocation": "be forced to retreat",
+      "collocationVi": "buộc phải rút lui",
+      "en": "The climbers were forced to retreat.",
+      "vi": "Những người leo núi buộc phải rút lui.",
+      "grammar": {
+       "structure": "S + were forced + to V",
+       "points": [
+        "bị động của force",
+        "to + động từ nguyên thể"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Retreat là lùi lại vì khó khăn, nguy hiểm. Withdraw là rút ra, dùng cả cho rút tiền."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "back away",
+      "nuance": "lùi lại",
+      "en": "Back away slowly.",
+      "vi": "Lùi lại từ từ."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "advance",
+      "nuance": "tiến lên",
+      "en": "The troops advanced at dawn.",
+      "vi": "Quân lính tiến lên lúc bình minh."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Con mèo rút vào gầm giường.",
+      "hint": "under the bed, quá khứ",
+      "sampleAnswer": "The cat retreated under the bed.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ từ chối rút lui.",
+      "hint": "refuse, quá khứ",
+      "sampleAnswer": "They refused to retreat.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nước lụt đang rút.",
+      "hint": "the flood water, tiếp diễn",
+      "sampleAnswer": "The flood water is retreating.",
+      "alsoCorrect": [
+       "The flood waters are retreating."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "retreats",
+   "retreated",
+   "retreating"
+  ]
+ },
+ {
+  "id": 300,
+  "word": "regardless",
+  "ipa": "rəˈgɑːrdləs",
+  "level": "C1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “rih-GARD-lis”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "bất kể, bất chấp",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đưa thư đi dưới mưa, nắng, tuyết trong ba khung hình",
+     "prompt": "A mail carrier walking in rain, sun and snow in three panels"
+    },
+    "examples": [
+     {
+      "collocation": "regardless of",
+      "collocationVi": "bất kể",
+      "en": "Everyone is welcome, regardless of age.",
+      "vi": "Ai cũng được chào đón, bất kể tuổi tác.",
+      "grammar": {
+       "structure": "S + V, + regardless of + danh từ",
+       "points": [
+        "luôn có of trước danh từ",
+        "age ở đây không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "regardless of what",
+      "collocationVi": "bất kể, bất kể điều gì",
+      "en": "Follow your plan regardless of what they say.",
+      "vi": "Cứ theo kế hoạch của bạn bất kể họ nói gì.",
+      "grammar": {
+       "structure": "V + regardless of what + S + V",
+       "points": [
+        "sau of có thể là what, how, who",
+        "what they say: trật tự câu thường"
+       ]
+      }
+     },
+     {
+      "collocation": "regardless of whether",
+      "collocationVi": "dù có hay không, dù có",
+      "en": "You pay regardless of whether you use it.",
+      "vi": "Bạn vẫn phải trả tiền dù có dùng hay không.",
+      "grammar": {
+       "structure": "S + V + regardless of whether + S + V",
+       "points": [
+        "whether nêu hai khả năng",
+        "or not có thể bỏ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Irregardless hay bị coi là sai. Viết regardless là đủ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "no matter",
+      "nuance": "dù cho",
+      "en": "Call me, no matter how late it is.",
+      "vi": "Gọi tôi nhé, dù muộn thế nào."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Giá như nhau bất kể kích cỡ.",
+      "hint": "the price, the same, size",
+      "sampleAnswer": "The price is the same regardless of size.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bất kể thời tiết, cô ấy chạy bộ mỗi sáng.",
+      "hint": "the weather, run, hiện tại đơn",
+      "sampleAnswer": "Regardless of the weather, she runs every morning.",
+      "alsoCorrect": [
+       "She runs every morning regardless of the weather."
+      ]
+     },
+     {
+      "promptVi": "Tôi yêu bạn bất kể điều gì xảy ra.",
+      "hint": "what happens",
+      "sampleAnswer": "I love you regardless of what happens.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "dù sao, dù vậy",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người chạy bộ khập khiễng vẫn mỉm cười qua vạch đích",
+     "prompt": "A limping runner smiling while crossing the finish line"
+    },
+    "examples": [
+     {
+      "collocation": "go ahead regardless",
+      "collocationVi": "vẫn cứ tiến hành, vẫn cứ",
+      "en": "It rained, but the wedding went ahead regardless.",
+      "vi": "Trời mưa nhưng đám cưới vẫn cứ tiến hành.",
+      "grammar": {
+       "structure": "S + V2, but + S + V2 + regardless",
+       "points": [
+        "đứng cuối câu, không có of",
+        "go ahead là diễn ra"
+       ]
+      }
+     },
+     {
+      "collocation": "carry on regardless",
+      "collocationVi": "vẫn tiếp tục như không, vẫn tiếp tục",
+      "en": "The lights went out, but the band carried on regardless.",
+      "vi": "Đèn tắt nhưng ban nhạc vẫn tiếp tục như không.",
+      "grammar": {
+       "structure": "S + carried on + regardless",
+       "points": [
+        "carry on là tiếp tục",
+        "carry đổi thành carried"
+       ]
+      }
+     },
+     {
+      "collocation": "regardless,",
+      "collocationVi": "dù sao đi nữa, dù sao",
+      "en": "It wasn't my fault. Regardless, I'm sorry.",
+      "vi": "Không phải lỗi của tôi. Dù sao đi nữa, tôi xin lỗi.",
+      "grammar": {
+       "structure": "Regardless, + S + V",
+       "points": [
+        "đứng đầu câu có dấu phẩy",
+        "nối với câu trước"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Có of thì là bất kể điều gì. Không có of thì là dù vậy, đứng một mình."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "anyway",
+      "nuance": "dù sao",
+      "en": "I'm going anyway.",
+      "vi": "Dù sao tôi vẫn đi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi khuyên anh ấy đừng đi, nhưng anh ấy vẫn cứ đi.",
+      "hint": "tell him not to go, but, quá khứ",
+      "sampleAnswer": "I told him not to go, but he went regardless.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Dù sao, chúng ta cần một câu trả lời.",
+      "hint": "need, answer",
+      "sampleAnswer": "Regardless, we need an answer.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy mệt nhưng vẫn giúp chúng tôi.",
+      "hint": "tired, but, help, quá khứ",
+      "sampleAnswer": "She was tired, but she helped us regardless.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

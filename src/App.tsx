@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Header } from './components/Header'
 import { SettingsDialog } from './components/SettingsDialog'
+import { SpeechNotice } from './components/SpeechNotice'
 import { useFlashcardRoute } from './hooks/useFlashcardRoute'
 import { useSetting } from './hooks/useSetting'
 import { loadCollection, loadCollections } from './lib/data'
@@ -91,6 +92,7 @@ export function App() {
           )}
         </main>
       )}
+      <SpeechNotice />
       {settings && <SettingsDialog onClose={() => setSettings(false)} />}
     </div>
   )

@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import { createSpeaker, type SpeechStatus } from './speaker'
 import { settingStore } from './store'
 import { pickVoice, type Gender } from './voices'
 
@@ -36,16 +37,48 @@ function subscribeVoices(listener: () => void) {
 
 export const useVoices = () => useSyncExternalStore(subscribeVoices, () => voices)
 
-// Giữ tham chiếu: Chrome có thể dọn câu đang đọc và ngắt tiếng giữa chừng.
-let current: SpeechSynthesisUtterance | null = null
+// Bọc trong object để hai lần báo giống nhau liên tiếp vẫn là hai lần báo.
+let state: { status: SpeechStatus } = { status: 'idle' }
+const statusListeners = new Set<() => void>()
+function setStatus(status: SpeechStatus) {
+  state = { status }
+  statusListeners.forEach((l) => l())
+}
+export const useSpeechState = () =>
+  useSyncExternalStore(
+    (listener) => {
+      statusListeners.add(listener)
+      return () => statusListeners.delete(listener)
+    },
+    () => state,
+  )
+
+const speaker = canSpeak
+  ? createSpeaker({
+      synth: speechSynthesis,
+      utterance: (text) => new SpeechSynthesisUtterance(text),
+      onStatus: setStatus,
+    })
+  : null
+
+// Chuyển ứng dụng giữa lúc đang đọc có thể làm bộ đọc của iPhone kẹt tới khi tải lại trang.
+if (speaker)
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) speaker.stop()
+  })
 
 export function speak(text: string): void {
-  if (!canSpeak) return
-  if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel()
-  current = new SpeechSynthesisUtterance(text)
-  current.lang = 'en-US'
-  current.rate = rateStore.get()
+  if (!speaker) {
+    setStatus('unsupported')
+    return
+  }
+  try {
+    // Xin phát như nhạc để iPhone bớt phụ thuộc công tắc im lặng; máy không hỗ trợ thì bỏ qua.
+    const { audioSession } = navigator as { audioSession?: { type: string } }
+    if (audioSession) audioSession.type = 'playback'
+  } catch {
+    // Chỉ là phần cải thiện thêm.
+  }
   const picked = pickVoice(speechSynthesis.getVoices(), genderStore.get())
-  if (picked) current.voice = picked.voice
-  speechSynthesis.speak(current)
+  speaker.speak({ text, rate: rateStore.get(), voice: picked?.voice ?? null })
 }

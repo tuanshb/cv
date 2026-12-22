@@ -1,11 +1,10 @@
 import { Star, Volume2 } from 'lucide-react'
-import { canSpeak, speak } from '../lib/speech'
+import { speak } from '../lib/speech'
 import { speakable } from '../lib/text'
 
 const base = 'grid size-11 shrink-0 place-items-center rounded-full'
 
 export function SpeakButton({ text, className = '' }: { text: string; className?: string }) {
-  if (!canSpeak) return null
   return (
     <button
       type="button"

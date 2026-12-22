@@ -280,7 +280,7 @@ export function misspelledVietnamese(text: string): string[] {
   // Bỏ phiên âm giữa hai gạch chéo và câu sai được trích làm ví dụ cho lỗi hay mắc.
   const prose = text.replace(/\/[^/\s]+\/|“[^”]*”/g, ' ')
   return (prose.match(/[\p{L}]+(?:['’-][\p{L}]+)*/gu) ?? []).filter((w) => {
-    if (/^V-(ing|ed|pp)$/.test(w)) return false
+    if (/^(V|adj)-(ing|ed|pp)$/.test(w)) return false
     if (/^\p{Lu}/u.test(w) && /^[A-Za-z]+$/.test(w)) return false
     if (viWords.has(toneless(w)) || vi.correct(w)) return false
     return /[^A-Za-z'’-]/.test(w) || w.split('-').some((x) => !en.correct(x.replace(/’/g, "'")))

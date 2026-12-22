@@ -1,9 +1,12 @@
+import type { LessonLink } from './types'
 import { matchForms, tokenize, variantForm } from './forms'
 import { fold } from './text'
 
+type Target = Pick<LessonLink, 'phrase' | 'targetId' | 'collection'>
+
 export interface Segment {
   text: string
-  targetId?: number
+  link?: Target
   /** Đoạn là chính cụm đang học. */
   own?: boolean
 }
@@ -16,14 +19,14 @@ export function ownForms(phrase: string, variants: string[]): string[] {
 /** Cắt câu thành các đoạn chữ thường, liên kết và cụm đang học. */
 export function segment(
   text: string,
-  links: { phrase: string; targetId: number }[],
+  links: Target[],
   own: string[] = [],
 ): Segment[] {
   const tokens = tokenize(text)
   const marks: (Omit<Segment, 'text'> & { from: number; to: number })[] = []
   const targets = [
     // Liên kết được tính theo đúng hoa/thường trong câu, nên so nguyên văn.
-    ...links.map((l) => ({ words: tokenize(l.phrase), exact: l.phrase, targetId: l.targetId })),
+    ...links.map((l) => ({ words: tokenize(l.phrase), exact: l.phrase, link: l })),
     ...own.map((form) => ({ words: tokenize(form), exact: null, own: true })),
   ].sort((a, b) => b.words.length - a.words.length)
 

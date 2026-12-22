@@ -6,6 +6,7 @@ import { fullAnswer, TASK_LABELS } from '../../lib/grammar'
 import type { GrammarLesson, GrammarTask } from '../../lib/types'
 import { AiMessage } from '../ai/AiMessage'
 import { SpeakButton } from '../IconButtons'
+import { LinkedText } from '../lesson/LinkedText'
 import { Toggle } from '../lesson/Practice'
 import { Rich } from './Rich'
 
@@ -42,7 +43,7 @@ function Result({ grade }: { grade: GrammarGrade }) {
   )
 }
 
-function Answer({ task }: { task: GrammarTask }) {
+function Answer({ task, where }: { task: GrammarTask; where: string }) {
   const sample = fullAnswer(task)
   const [first, ...also] = task.answers
   return (
@@ -52,7 +53,9 @@ function Answer({ task }: { task: GrammarTask }) {
           <span className="block text-sm text-muted">
             Đáp án gợi ý{task.type === 'fill' && first && `: ${first}`}
           </span>
-          <strong lang="en">{sample}</strong>
+          <strong lang="en">
+            <LinkedText text={sample} where={`${where}.answer`} />
+          </strong>
         </p>
         <SpeakButton text={sample} />
       </div>
@@ -63,7 +66,7 @@ function Answer({ task }: { task: GrammarTask }) {
         </p>
       )}
       <p className="pr-2 pb-2 text-[15px] text-soft">
-        <Rich text={task.note} />
+        <Rich text={task.note} where={`${where}.note`} />
       </p>
     </div>
   )
@@ -101,7 +104,9 @@ function Item({ task, index, exercise, onGrade }: ItemProps) {
     <li className="rounded-xl border border-line p-3.5">
       <label htmlFor={id}>
         <strong className="text-heading">{index + 1}.</strong>{' '}
-        <span lang={task.type === 'translate' ? undefined : 'en'}>{task.prompt}</span>
+        <span lang={task.type === 'translate' ? undefined : 'en'}>
+          <LinkedText text={task.prompt} where={`practice[${index}].prompt`} />
+        </span>
       </label>
       {task.type === 'fill' ? (
         <input
@@ -139,7 +144,7 @@ function Item({ task, index, exercise, onGrade }: ItemProps) {
       {error !== null && <AiMessage error={error} />}
       {hint && <p className="mt-2 rounded-lg bg-hint px-3 py-2 text-[15px]">{task.hint}</p>}
       {grade && <Result grade={grade} />}
-      {(answer || grade) && <Answer task={task} />}
+      {(answer || grade) && <Answer task={task} where={`practice[${index}]`} />}
       {history.length > 0 && (
         <p className="mt-2 text-sm text-muted tabular-nums">
           Đã làm {history.length} lần, đúng {history.filter((e) => e.ok).length} lần

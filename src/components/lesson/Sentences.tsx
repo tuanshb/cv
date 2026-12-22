@@ -4,16 +4,20 @@ import type { Example, Grammar, Lesson } from '../../lib/types'
 import { SpeakButton } from '../IconButtons'
 import { LinkedText } from './LinkedText'
 
-function GrammarPanel({ id, grammar }: { id: string; grammar: Grammar }) {
+function GrammarPanel({ id, grammar, where }: { id: string; grammar: Grammar; where: string }) {
   return (
     <div
       id={id}
       className="mt-2 rounded-lg border border-l-4 border-hint-line bg-hint px-3 py-2 text-sm leading-relaxed"
     >
-      <p className="font-bold">{grammar.structure}</p>
+      <p className="font-bold">
+        <LinkedText text={grammar.structure} where={`${where}.structure`} />
+      </p>
       <ul className="mt-1 list-disc space-y-0.5 pl-5">
-        {grammar.points.map((p) => (
-          <li key={p}>{p}</li>
+        {grammar.points.map((p, i) => (
+          <li key={p}>
+            <LinkedText text={p} where={`${where}.points[${i}]`} />
+          </li>
         ))}
       </ul>
     </div>
@@ -38,6 +42,8 @@ function BulbButton({ open, panel, onClick }: { open: boolean; panel: string; on
 
 interface GrammarNoteProps {
   grammar: Grammar
+  /** Đường dẫn của câu ví dụ trong bài, ví dụ `examples[0]`. */
+  where: string
   /** Câu cho nút loa. */
   speak: string
   className: string
@@ -45,7 +51,7 @@ interface GrammarNoteProps {
 }
 
 /** Câu ví dụ có nút loa và bóng đèn mở phần giải thích ngữ pháp. */
-export function GrammarNote({ grammar, speak, className, children }: GrammarNoteProps) {
+export function GrammarNote({ grammar, where, speak, className, children }: GrammarNoteProps) {
   const [open, setOpen] = useState(false)
   const panel = useId()
   return (
@@ -57,7 +63,7 @@ export function GrammarNote({ grammar, speak, className, children }: GrammarNote
       </div>
       {open && (
         <div className="pr-2.5 pb-2">
-          <GrammarPanel id={panel} grammar={grammar} />
+          <GrammarPanel id={panel} grammar={grammar} where={`${where}.grammar`} />
         </div>
       )}
     </div>
@@ -68,11 +74,12 @@ export function ExampleBox({ example, where }: { example: Example; where: string
   return (
     <GrammarNote
       grammar={example.grammar}
+      where={where}
       speak={example.en}
       className="mt-2 rounded-xl bg-tint/70 py-1.5 pr-1 pl-3.5"
     >
       <p lang="en" className="font-semibold">
-        <LinkedText text={example.en} where={where} />
+        <LinkedText text={example.en} where={`${where}.en`} />
       </p>
       <p className="mt-0.5 text-[15px] text-muted">{example.vi}</p>
     </GrammarNote>
@@ -91,7 +98,7 @@ export function Dialogue({ dialogue, index }: { dialogue: Lesson['dialogues'][nu
         </p>
         <BulbButton open={open} panel={panel} onClick={() => setOpen(!open)} />
       </div>
-      {open && <GrammarPanel id={panel} grammar={dialogue.grammar} />}
+      {open && <GrammarPanel id={panel} grammar={dialogue.grammar} where={`dialogues[${index}].grammar`} />}
       {dialogue.lines.map((line, i) => {
         const left = line.speaker === first
         return (

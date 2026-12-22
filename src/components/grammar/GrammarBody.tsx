@@ -1,32 +1,33 @@
-import { ArrowUpRight, Check, X } from 'lucide-react'
+import { Check, X } from 'lucide-react'
 import { useState } from 'react'
 import { plain } from '../../lib/grammar'
-import type { GrammarLesson, TheoryBlock, VocabLink } from '../../lib/types'
+import type { GrammarLesson, TheoryBlock } from '../../lib/types'
 import { SpeakButton } from '../IconButtons'
 import { useLessonContext } from '../lesson/context'
+import { LinkedText } from '../lesson/LinkedText'
 import { GrammarNote } from '../lesson/Sentences'
 import { Tabs, type Tab } from '../lesson/Tabs'
 import { GrammarPractice } from './GrammarPractice'
 import { Rich } from './Rich'
 
-function Block({ block }: { block: TheoryBlock }) {
+function Block({ block, where }: { block: TheoryBlock; where: string }) {
   switch (block.kind) {
     case 'formula':
       return (
         <p className="mt-3 rounded-xl bg-tint px-4 py-3 text-[17px] leading-snug">
-          <Rich text={block.text} />
+          <Rich text={block.text} where={`${where}.text`} />
         </p>
       )
     case 'text':
       return (
         <p className="mt-3">
-          <Rich text={block.text} />
+          <Rich text={block.text} where={`${where}.text`} />
         </p>
       )
     case 'note':
       return (
         <p className="mt-3 rounded-xl bg-green-soft px-4 py-3">
-          <Rich text={block.text} />
+          <Rich text={block.text} where={`${where}.text`} />
         </p>
       )
     case 'example':
@@ -34,7 +35,7 @@ function Block({ block }: { block: TheoryBlock }) {
         <div className="mt-2 flex items-start border-l-3 border-green-line pl-3">
           <div className="min-w-0 flex-1 py-1.5">
             <p lang="en">
-              <Rich text={block.en} />
+              <Rich text={block.en} where={`${where}.en`} />
             </p>
             <p className="mt-0.5 text-[15px] text-muted">{block.vi}</p>
           </div>
@@ -56,11 +57,11 @@ function Block({ block }: { block: TheoryBlock }) {
               </tr>
             </thead>
             <tbody>
-              {block.rows.map((row) => (
+              {block.rows.map((row, y) => (
                 <tr key={row.join('|')} className="border-t border-line align-top">
                   {row.map((cell, i) => (
                     <td key={i} className="px-3 py-2">
-                      <Rich text={cell} />
+                      <Rich text={cell} where={`${where}.rows[${y}][${i}]`} />
                     </td>
                   ))}
                 </tr>
@@ -70,39 +71,6 @@ function Block({ block }: { block: TheoryBlock }) {
         </div>
       )
   }
-}
-
-function Words({ words }: { words: VocabLink[] }) {
-  const { onWord } = useLessonContext()
-  if (words.length === 0) return null
-  const chip = 'inline-flex min-h-9 items-center gap-1 rounded-full border border-line px-3 text-sm'
-  return (
-    <ul className="mt-1 ml-4 flex flex-wrap gap-1.5">
-      {words.map((w) => {
-        const name = (
-          <>
-            <span lang="en" className="font-semibold">
-              {w.word}
-            </span>
-            <span className="text-xs font-bold text-green-deep">{w.level}</span>
-          </>
-        )
-        return (
-          <li key={w.word}>
-            {onWord ? (
-              <button type="button" onClick={() => onWord(w.targetId)} className={chip}>
-                {name}
-                <ArrowUpRight className="size-3.5 text-link" aria-hidden="true" />
-                <span className="sr-only"> (mở bài từ vựng)</span>
-              </button>
-            ) : (
-              <span className={chip}>{name}</span>
-            )}
-          </li>
-        )
-      })}
-    </ul>
-  )
 }
 
 /** Chủ điểm liên quan, theo tên trong danh mục. */
@@ -150,7 +118,7 @@ export function GrammarBody({ collectionId, topic, lesson, practice }: Props) {
       content: lesson.sections.map((s, i) => (
         <section key={s.title} hidden={i !== section} aria-label={s.title}>
           {s.blocks.map((b, n) => (
-            <Block key={n} block={b} />
+            <Block key={n} block={b} where={`sections[${i}].blocks[${n}]`} />
           ))}
         </section>
       )),
@@ -163,13 +131,17 @@ export function GrammarBody({ collectionId, topic, lesson, practice }: Props) {
         <ul className="mt-3 space-y-4">
           {lesson.examples.map((x, i) => (
             <li key={x.en}>
-              <GrammarNote grammar={x.grammar} speak={x.en} className="border-l-3 border-green-line pl-3">
+              <GrammarNote
+                grammar={x.grammar}
+                where={`examples[${i}]`}
+                speak={x.en}
+                className="border-l-3 border-green-line pl-3"
+              >
                 <p lang="en" className="font-semibold">
-                  {x.en}
+                  <LinkedText text={x.en} where={`examples[${i}].en`} />
                 </p>
                 <p className="mt-0.5 text-[15px] text-muted">{x.vi}</p>
               </GrammarNote>
-              <Words words={lesson.vocab[i] ?? []} />
             </li>
           ))}
         </ul>
@@ -182,7 +154,7 @@ export function GrammarBody({ collectionId, topic, lesson, practice }: Props) {
       content: (
         <>
           <ul className="mt-3 space-y-3">
-            {lesson.mistakes.map((m) => (
+            {lesson.mistakes.map((m, i) => (
               <li key={m.wrong} className="rounded-xl border border-line p-3">
                 <p lang="en" className="flex gap-2 text-soft">
                   <X className="mt-1 size-4 shrink-0 text-own" aria-label="Sai:" />
@@ -194,20 +166,20 @@ export function GrammarBody({ collectionId, topic, lesson, practice }: Props) {
                   <p lang="en" className="flex min-w-0 flex-1 gap-2 py-2">
                     <Check className="mt-1 size-4 shrink-0 text-green-deep" aria-label="Đúng:" />
                     <span>
-                      <Rich text={m.right} />
+                      <Rich text={m.right} where={`mistakes[${i}].right`} />
                     </span>
                   </p>
                   <SpeakButton text={plain(m.right)} />
                 </div>
                 <p className="text-[15px] text-soft">
-                  <Rich text={m.why} />
+                  <Rich text={m.why} where={`mistakes[${i}].why`} />
                 </p>
               </li>
             ))}
           </ul>
           <p className="mt-3 rounded-xl bg-green-soft px-4 py-3">
             <strong>Mẹo nhớ: </strong>
-            <Rich text={lesson.tip} />
+            <Rich text={lesson.tip} where="tip" />
           </p>
         </>
       ),

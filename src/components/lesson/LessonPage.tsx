@@ -28,9 +28,7 @@ export interface LessonPageProps {
   starred: boolean
   onToggleStar: () => void
   onStep: (step: 1 | -1) => void
-  onFollow: (id: number) => void
-  /** Mở bài từ vựng của bộ từ đơn, từ câu ví dụ ngữ pháp. */
-  onWord?: (id: number) => void
+  onFollow: (id: number, collection?: string) => void
   titleOf: (id: number) => string
   onBack: () => void
   onClose: () => void
@@ -42,7 +40,7 @@ const step =
 
 export function LessonPage(props: LessonPageProps) {
   const { collectionId, meta, entry, from, active, position, total, starred } = props
-  const { onToggleStar, onStep, onFollow, onWord, titleOf, onBack, onClose } = props
+  const { onToggleStar, onStep, onFollow, titleOf, onBack, onClose } = props
   const { state, retry } = useLesson<AnyLesson>(collectionId, meta, entry.id)
   const { grammar, unit, Unit } = useCollectionKind()
   const title = useRef<HTMLHeadingElement>(null)
@@ -122,7 +120,6 @@ export function LessonPage(props: LessonPageProps) {
               collectionId={collectionId}
               lesson={state.lesson}
               onFollow={onFollow}
-              onWord={onWord}
               titleOf={titleOf}
               topic={en}
               practice={{ pronunciation }}

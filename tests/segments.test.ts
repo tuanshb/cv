@@ -6,7 +6,7 @@ describe('cắt câu để gắn liên kết', () => {
     const text = '"Watch out!" That car almost ran over the dog.'
     const parts = segment(text, [{ phrase: 'Watch out', targetId: 2097 }], ownForms('run over', ['ran over (quá khứ)']))
     expect(parts.map((p) => p.text).join('')).toBe(text)
-    expect(parts.filter((p) => p.targetId)).toEqual([{ text: 'Watch out', targetId: 2097 }])
+    expect(parts.filter((p) => p.link).map((p) => [p.text, p.link?.targetId])).toEqual([['Watch out', 2097]])
     expect(parts.filter((p) => p.own)).toEqual([{ text: 'ran over', own: true }])
   })
   it('không cắt giữa một từ', () => {
@@ -19,7 +19,7 @@ describe('cắt câu để gắn liên kết', () => {
     ]
     expect(segment('I run out of steam', links)).toEqual([
       { text: 'I ' },
-      { text: 'run out of steam', targetId: 9 },
+      { text: 'run out of steam', link: links[1] },
     ])
   })
   it('tô cụm đang học không phân biệt hoa/thường và dấu nháy cong', () => {

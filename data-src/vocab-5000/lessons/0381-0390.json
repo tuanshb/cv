@@ -1,0 +1,1880 @@
+[
+ {
+  "id": 381,
+  "word": "animal",
+  "ipa": "ˈænəməl",
+  "level": "A1",
+  "topics": [
+   "Thiên nhiên & thời tiết"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AN-uh-mul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "động vật",
+    "register": "trung tính",
+    "image": {
+     "alt": "Voi, hươu cao cổ, chim cánh cụt đứng thành hàng trên thuyền gỗ",
+     "prompt": "An elephant, a giraffe and penguins lined up on a wooden boat"
+    },
+    "examples": [
+     {
+      "collocation": "a wild animal",
+      "collocationVi": "động vật hoang dã, thú hoang",
+      "en": "Never touch a wild animal.",
+      "vi": "Đừng bao giờ chạm vào thú hoang.",
+      "grammar": {
+       "structure": "Never + V + tân ngữ",
+       "points": [
+        "wild đứng trước animal",
+        "never + động từ là lệnh cấm"
+       ]
+      }
+     },
+     {
+      "collocation": "farm animals",
+      "collocationVi": "động vật nuôi ở trang trại, con vật ở trang trại",
+      "en": "The kids fed the farm animals.",
+      "vi": "Bọn trẻ cho các con vật ở trang trại ăn.",
+      "grammar": {
+       "structure": "S + fed + farm animals",
+       "points": [
+        "farm giữ số ít",
+        "fed là quá khứ của feed"
+       ]
+      }
+     },
+     {
+      "collocation": "a stuffed animal",
+      "collocationVi": "thú nhồi bông",
+      "en": "She sleeps with three stuffed animals.",
+      "vi": "Con bé ngủ với ba con thú nhồi bông.",
+      "grammar": {
+       "structure": "S + sleeps with + số + stuffed animals",
+       "points": [
+        "đồ chơi trẻ em",
+        "stuffed là được nhồi"
+       ]
+      }
+     },
+     {
+      "collocation": "an animal lover",
+      "collocationVi": "người yêu động vật",
+      "en": "My aunt is a real animal lover.",
+      "vi": "Dì tôi là người yêu động vật thật sự.",
+      "grammar": {
+       "structure": "S + is + a(n) + animal lover",
+       "points": [
+        "animal đứng trước lover",
+        "real nhấn mạnh"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Animal shelter là trại cứu trợ động vật, nơi người Mỹ hay nhận nuôi chó mèo."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "creature",
+      "nuance": "sinh vật",
+      "en": "Octopuses are strange creatures.",
+      "vi": "Bạch tuộc là sinh vật kỳ lạ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Con vật yêu thích của bạn là gì?",
+      "hint": "What's, favorite",
+      "sampleAnswer": "What's your favorite animal?",
+      "alsoCorrect": [
+       "What is your favorite animal?"
+      ]
+     },
+     {
+      "promptVi": "Không được mang động vật vào trong.",
+      "hint": "no, inside",
+      "sampleAnswer": "No animals inside.",
+      "alsoCorrect": [
+       "No animals are allowed inside."
+      ]
+     },
+     {
+      "promptVi": "Một số loài vật ngủ vào ban ngày.",
+      "hint": "some, during the day",
+      "sampleAnswer": "Some animals sleep during the day.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "animals"
+  ]
+ },
+ {
+  "id": 382,
+  "word": "another",
+  "ipa": "əˈnʌðɝ",
+  "level": "A1",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-NUH-ther”. “th” rung cổ."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "từ hạn định",
+    "meaningVi": "cái khác, người khác",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn tay đưa thêm một chiếc bánh vào đĩa đã có một chiếc",
+     "prompt": "A hand adding one more cookie to a plate that already has one"
+    },
+    "examples": [
+     {
+      "collocation": "another cup of",
+      "collocationVi": "thêm một cốc, thêm một ly",
+      "en": "Can I get you another cup of tea?",
+      "vi": "Tôi lấy cho bạn thêm một cốc trà nhé?",
+      "grammar": {
+       "structure": "another + cup of + danh từ",
+       "points": [
+        "another + danh từ số ít",
+        "nghĩa là thêm một"
+       ]
+      }
+     },
+     {
+      "collocation": "another way",
+      "collocationVi": "cách khác",
+      "en": "There must be another way.",
+      "vi": "Chắc phải có cách khác.",
+      "grammar": {
+       "structure": "There must be + another + danh từ",
+       "points": [
+        "must là chắc hẳn",
+        "nghĩa ở đây là khác"
+       ]
+      }
+     },
+     {
+      "collocation": "one after another",
+      "collocationVi": "hết cái này đến cái khác, lần lượt",
+      "en": "The lights went out one after another.",
+      "vi": "Các ngọn đèn lần lượt tắt.",
+      "grammar": {
+       "structure": "S + V2 + one after another",
+       "points": [
+        "chỉ việc nối tiếp",
+        "đứng cuối câu"
+       ]
+      }
+     },
+     {
+      "collocation": "another ten minutes",
+      "collocationVi": "thêm mười phút, mười phút nữa",
+      "en": "Give it another ten minutes.",
+      "vi": "Để thêm mười phút nữa đi.",
+      "grammar": {
+       "structure": "another + số + danh từ số nhiều",
+       "points": [
+        "với con số thì dùng được số nhiều",
+        "coi mười phút là một khối"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Another + số ít (another book), other + số nhiều (other books), the other là cái còn lại trong hai."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "one more",
+      "nuance": "thêm một",
+      "en": "One more bite, please.",
+      "vi": "Thêm một miếng nữa nào."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "the same",
+      "nuance": "cùng một, y như cũ",
+      "en": "He wore the same shirt.",
+      "vi": "Anh ấy mặc y cái áo cũ."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi cần một cây bút khác.",
+      "hint": "pen",
+      "sampleAnswer": "I need another pen.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hãy hỏi tôi một câu khác.",
+      "hint": "ask, question",
+      "sampleAnswer": "Ask me another question.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó là một câu chuyện khác.",
+      "hint": "story",
+      "sampleAnswer": "That's another story.",
+      "alsoCorrect": [
+       "That is another story."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 383,
+  "word": "hit",
+  "ipa": "ˈhɪt",
+  "level": "A2",
+  "topics": [
+   "Động từ thông dụng",
+   "Đi lại & du lịch",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Quá khứ và phân từ hai giữ nguyên là hit."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đánh, đập, tông",
+    "register": "trung tính",
+    "image": {
+     "alt": "Quả bóng chày bay khỏi gậy, bụi tung lên",
+     "prompt": "A baseball flying off a bat with dust in the air"
+    },
+    "examples": [
+     {
+      "collocation": "hit the ball",
+      "collocationVi": "đánh bóng, đánh trúng bóng",
+      "en": "She hit the ball over the fence.",
+      "vi": "Cô ấy đánh bóng bay qua hàng rào.",
+      "grammar": {
+       "structure": "S + hit + the ball + trạng ngữ",
+       "points": [
+        "hit quá khứ không đổi",
+        "over là qua phía trên"
+       ]
+      }
+     },
+     {
+      "collocation": "hit your head",
+      "collocationVi": "đập đầu, va đầu",
+      "en": "I hit my head on the shelf.",
+      "vi": "Tôi đập đầu vào kệ.",
+      "grammar": {
+       "structure": "S + hit + sở hữu + bộ phận + on + danh từ",
+       "points": [
+        "on + thứ va phải",
+        "phải có my trước head"
+       ]
+      }
+     },
+     {
+      "collocation": "get hit by a car",
+      "collocationVi": "bị xe tông",
+      "en": "Their cat got hit by a car.",
+      "vi": "Con mèo của họ bị xe tông.",
+      "grammar": {
+       "structure": "S + got + hit + by + danh từ",
+       "points": [
+        "get + V3 là bị động thân mật",
+        "by + thứ gây ra"
+       ]
+      }
+     },
+     {
+      "collocation": "hit a tree",
+      "collocationVi": "tông vào cây, đâm vào cây",
+      "en": "The truck hit a tree.",
+      "vi": "Chiếc xe tải đâm vào cây.",
+      "grammar": {
+       "structure": "S + hit + tân ngữ",
+       "points": [
+        "hit không cần into",
+        "quá khứ giữ nguyên"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Hit là đánh trúng một lần. Beat là đánh nhiều lần, hoặc thắng ai."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "strike",
+      "nuance": "đánh, giáng",
+      "en": "Lightning struck the barn.",
+      "vi": "Sét đánh trúng nhà kho."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "miss",
+      "nuance": "đánh trượt",
+      "en": "He swung and missed.",
+      "vi": "Anh ấy vung gậy mà trượt."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đừng đánh em con!",
+      "hint": "your brother",
+      "sampleAnswer": "Don't hit your brother!",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Quả bóng đập trúng mặt tôi.",
+      "hint": "me in the face, quá khứ",
+      "sampleAnswer": "The ball hit me in the face.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy tông vào một chiếc xe đang đậu.",
+      "hint": "a parked car, quá khứ",
+      "sampleAnswer": "He hit a parked car.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "ghé, lên đường",
+    "register": "thân mật",
+    "image": {
+     "alt": "Xe chất đồ lăn bánh ra đường lúc bình minh, tay vẫy ngoài cửa kính",
+     "prompt": "A packed car pulling onto a road at sunrise with a hand waving out the window"
+    },
+    "examples": [
+     {
+      "collocation": "hit the road",
+      "collocationVi": "lên đường",
+      "en": "It's six already. Let's hit the road.",
+      "vi": "Sáu giờ rồi. Mình lên đường thôi.",
+      "grammar": {
+       "structure": "Let's + hit the road",
+       "points": [
+        "thành ngữ, luôn có the",
+        "nghĩa là khởi hành"
+       ]
+      }
+     },
+     {
+      "collocation": "hit the store",
+      "collocationVi": "ghé cửa hàng, tạt qua cửa hàng",
+      "en": "I need to hit the store on the way home.",
+      "vi": "Trên đường về tôi cần ghé cửa hàng.",
+      "grammar": {
+       "structure": "S + need to + hit + the + nơi",
+       "points": [
+        "hit ở đây là ghé nhanh",
+        "on the way home không có to"
+       ]
+      }
+     },
+     {
+      "collocation": "hit the gym",
+      "collocationVi": "đi tập, tới phòng tập",
+      "en": "He hits the gym before work.",
+      "vi": "Anh ấy đi tập trước giờ làm.",
+      "grammar": {
+       "structure": "S + hits + the gym",
+       "points": [
+        "hits thêm s vì he",
+        "before work không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Hit the sack, hit the hay đều là đi ngủ, nói vui."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "head out",
+      "nuance": "lên đường, đi",
+      "en": "We're heading out at noon.",
+      "vi": "Trưa chúng tôi lên đường."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Mình ra biển đi!",
+      "hint": "the beach",
+      "sampleAnswer": "Let's hit the beach!",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi lên đường lúc năm giờ sáng.",
+      "hint": "the road, at five a.m., quá khứ",
+      "sampleAnswer": "We hit the road at five a.m.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn muốn ghé trung tâm mua sắm không?",
+      "hint": "want to, the mall",
+      "sampleAnswer": "Do you want to hit the mall?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bản hit, thành công lớn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đĩa vàng treo tường cạnh sân khấu, đám đông hát theo",
+     "prompt": "A gold record on a wall beside a stage with a crowd singing along"
+    },
+    "examples": [
+     {
+      "collocation": "a huge hit",
+      "collocationVi": "thành công lớn, thành công rực rỡ",
+      "en": "The new show is a huge hit.",
+      "vi": "Chương trình mới là một thành công lớn.",
+      "grammar": {
+       "structure": "S + is + a huge hit",
+       "points": [
+        "dùng cho phim, món ăn, trò chơi",
+        "huge đứng trước hit"
+       ]
+      }
+     },
+     {
+      "collocation": "a hit song",
+      "collocationVi": "bài hát ăn khách, bài ăn khách",
+      "en": "They only had one hit song.",
+      "vi": "Họ chỉ có một bài hát ăn khách.",
+      "grammar": {
+       "structure": "S + had + số + hit song",
+       "points": [
+        "hit đứng trước song",
+        "one-hit wonder là nghệ sĩ chỉ nổi một bài"
+       ]
+      }
+     },
+     {
+      "collocation": "be a hit with",
+      "collocationVi": "được yêu thích, rất được lòng",
+      "en": "Your cookies were a hit with my kids.",
+      "vi": "Bánh của bạn rất được lòng bọn trẻ nhà tôi.",
+      "grammar": {
+       "structure": "S + be + a hit with + người",
+       "points": [
+        "with + người thích",
+        "số ít dù cookies số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Đánh trúng đích thì thành công: a hit. Đánh trượt là a miss: a hit or miss, lúc được lúc không."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "success",
+      "nuance": "thành công",
+      "en": "The party was a success.",
+      "vi": "Bữa tiệc là một thành công."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "flop",
+      "nuance": "thất bại thảm hại",
+      "en": "His second film was a flop.",
+      "vi": "Phim thứ hai của anh ấy thất bại thảm hại."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bài hát đó là một thành công lớn năm 1985.",
+      "hint": "big, quá khứ",
+      "sampleAnswer": "That song was a big hit in 1985.",
+      "alsoCorrect": [
+       "That song was a huge hit in 1985."
+      ]
+     },
+     {
+      "promptVi": "Món rau trộn của bạn được mọi người mê.",
+      "hint": "your salad, a, with everyone, quá khứ",
+      "sampleAnswer": "Your salad was a hit with everyone.",
+      "alsoCorrect": [
+       "Your salad was a big hit with everyone."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy đã viết sáu bài ăn khách.",
+      "hint": "six, songs, hiện tại hoàn thành",
+      "sampleAnswer": "She has written six hit songs.",
+      "alsoCorrect": [
+       "She's written six hit songs."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "hits",
+   "hitting"
+  ]
+ },
+ {
+  "id": 384,
+  "word": "rather",
+  "ipa": "ˈræðɝ",
+  "level": "A2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “RATH-er”. “th” rung cổ."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "thay vì, chứ không phải",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đi cầu thang bộ trong khi thang máy mở sẵn bên cạnh",
+     "prompt": "A person taking the stairs while an elevator stands open beside them"
+    },
+    "examples": [
+     {
+      "collocation": "rather than",
+      "collocationVi": "thay vì, hơn là",
+      "en": "We walked rather than wait for the bus.",
+      "vi": "Chúng tôi đi bộ thay vì chờ xe buýt.",
+      "grammar": {
+       "structure": "S + V2 + rather than + V",
+       "points": [
+        "nối hai việc cùng loại",
+        "sau rather than hay dùng động từ nguyên thể"
+       ]
+      }
+     },
+     {
+      "collocation": "or rather",
+      "collocationVi": "hay nói đúng hơn, nói đúng hơn",
+      "en": "He quit, or rather, he was fired.",
+      "vi": "Anh ấy nghỉ việc, hay nói đúng hơn là bị sa thải.",
+      "grammar": {
+       "structure": "S + V, or rather, + S + V",
+       "points": [
+        "dùng để tự sửa lời mình",
+        "có dấu phẩy trước và sau"
+       ]
+      }
+     },
+     {
+      "collocation": "not a but rather",
+      "collocationVi": "không phải mà là, mà là",
+      "en": "It's not a problem but rather a chance.",
+      "vi": "Đó không phải vấn đề mà là cơ hội.",
+      "grammar": {
+       "structure": "S + be + not + A + but rather + B",
+       "points": [
+        "trang trọng hơn but",
+        "A và B cùng loại từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Rather + tính từ (rather cold) nghĩa là khá, nghe kiểu Anh. Người Mỹ hay nói pretty cold."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "instead of",
+      "nuance": "thay vì",
+      "en": "I had tea instead of coffee.",
+      "vi": "Tôi uống trà thay vì cà phê."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Hãy gọi điện thay vì gửi email.",
+      "hint": "call, email",
+      "sampleAnswer": "Call rather than email.",
+      "alsoCorrect": [
+       "Call her rather than email."
+      ]
+     },
+     {
+      "promptVi": "Tôi chọn màu xanh lá thay vì màu xám.",
+      "hint": "choose, green, gray, quá khứ",
+      "sampleAnswer": "I chose green rather than gray.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó là lỗi của tôi chứ không phải của cô ấy.",
+      "hint": "my fault, hers, quá khứ",
+      "sampleAnswer": "It was my fault rather than hers.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "thà, thích hơn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mèo chọn nằm trong hộp giấy thay vì chiếc giường êm",
+     "prompt": "A cat choosing a cardboard box over a fancy pet bed"
+    },
+    "examples": [
+     {
+      "collocation": "would rather",
+      "collocationVi": "thà, thích ở nhà hơn",
+      "en": "I'd rather stay home tonight.",
+      "vi": "Tối nay tôi thích ở nhà hơn.",
+      "grammar": {
+       "structure": "S + would rather + V",
+       "points": [
+        "sau would rather là động từ nguyên thể không to",
+        "I'd là I would"
+       ]
+      }
+     },
+     {
+      "collocation": "would rather not",
+      "collocationVi": "không muốn, thà không",
+      "en": "I'd rather not talk about it.",
+      "vi": "Tôi không muốn nói về chuyện đó.",
+      "grammar": {
+       "structure": "S + would rather not + V",
+       "points": [
+        "not đứng trước động từ",
+        "từ chối lịch sự"
+       ]
+      }
+     },
+     {
+      "collocation": "would rather than",
+      "collocationVi": "thà còn hơn, còn hơn",
+      "en": "She'd rather walk than drive with him.",
+      "vi": "Cô ấy thà đi bộ còn hơn đi xe với anh ta.",
+      "grammar": {
+       "structure": "S + would rather + V + than + V",
+       "points": [
+        "hai động từ nguyên thể",
+        "she'd là she would"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "I'd rather là I would rather, không phải I had. Hỏi: Would you rather eat in or out?"
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "prefer",
+      "nuance": "thích hơn",
+      "en": "I prefer window seats.",
+      "vi": "Tôi thích ghế cạnh cửa sổ hơn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn thích xem gì hơn?",
+      "hint": "What would, watch",
+      "sampleAnswer": "What would you rather watch?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không muốn đi thì hơn.",
+      "hint": "not, go",
+      "sampleAnswer": "I'd rather not go.",
+      "alsoCorrect": [
+       "I would rather not go."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy thà ngủ còn hơn ăn.",
+      "hint": "sleep, eat, would",
+      "sampleAnswer": "He'd rather sleep than eat.",
+      "alsoCorrect": [
+       "He would rather sleep than eat."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 385,
+  "word": "current",
+  "ipa": "ˈkɝːənt",
+  "level": "B1",
+  "topics": [
+   "Thiên nhiên & thời tiết",
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KUR-unt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hiện tại, hiện hành",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tờ lịch với ngày hôm nay được khoanh, đồng hồ bên cạnh",
+     "prompt": "A calendar with today's date circled next to a clock"
+    },
+    "examples": [
+     {
+      "collocation": "current job",
+      "collocationVi": "công việc hiện tại",
+      "en": "How long have you had your current job?",
+      "vi": "Bạn làm công việc hiện tại bao lâu rồi?",
+      "grammar": {
+       "structure": "How long + have you had + tân ngữ?",
+       "points": [
+        "hiện tại hoàn thành với how long",
+        "current đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "the current president",
+      "collocationVi": "tổng thống đương nhiệm, đương nhiệm",
+      "en": "The current president took office in January.",
+      "vi": "Tổng thống đương nhiệm nhậm chức vào tháng Một.",
+      "grammar": {
+       "structure": "The current + chức danh + V2",
+       "points": [
+        "take office là nhậm chức",
+        "the vì chỉ có một"
+       ]
+      }
+     },
+     {
+      "collocation": "current events",
+      "collocationVi": "thời sự",
+      "en": "We discuss current events in class.",
+      "vi": "Chúng tôi thảo luận thời sự trong lớp.",
+      "grammar": {
+       "structure": "S + discuss + current events",
+       "points": [
+        "discuss không cần about",
+        "events số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Current là hiện tại, không phải thịnh hành. Actual là thật sự, không phải hiện tại."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "present",
+      "nuance": "hiện tại",
+      "en": "My present address is on the form.",
+      "vi": "Địa chỉ hiện tại của tôi ghi trên đơn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "former",
+      "nuance": "cũ, trước đây",
+      "en": "Her former boss wrote a letter.",
+      "vi": "Sếp cũ của cô ấy viết một lá thư."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Địa chỉ hiện tại của bạn là gì?",
+      "hint": "What's, address",
+      "sampleAnswer": "What's your current address?",
+      "alsoCorrect": [
+       "What is your current address?"
+      ]
+     },
+     {
+      "promptVi": "Giá hiện hành là bốn đô.",
+      "hint": "the, price",
+      "sampleAnswer": "The current price is four dollars.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi thích kiểu tóc hiện tại của bạn.",
+      "hint": "haircut",
+      "sampleAnswer": "I like your current haircut.",
+      "alsoCorrect": [
+       "I love your current haircut."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "dòng nước, dòng điện",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chiếc lá trôi nhanh theo dòng nước xoáy quanh tảng đá",
+     "prompt": "A leaf racing along swirling water around a rock"
+    },
+    "examples": [
+     {
+      "collocation": "a strong current",
+      "collocationVi": "dòng nước mạnh, dòng chảy mạnh",
+      "en": "Be careful. There's a strong current here.",
+      "vi": "Cẩn thận. Ở đây có dòng chảy mạnh.",
+      "grammar": {
+       "structure": "There's + a strong current + here",
+       "points": [
+        "strong đi với current",
+        "hay thấy trên biển báo ở biển"
+       ]
+      }
+     },
+     {
+      "collocation": "against the current",
+      "collocationVi": "ngược dòng",
+      "en": "Salmon swim against the current.",
+      "vi": "Cá hồi bơi ngược dòng.",
+      "grammar": {
+       "structure": "S + V + against the current",
+       "points": [
+        "against là ngược lại",
+        "trái lại là with the current"
+       ]
+      }
+     },
+     {
+      "collocation": "electric current",
+      "collocationVi": "dòng điện",
+      "en": "Electric current flows through the wire.",
+      "vi": "Dòng điện chạy qua dây.",
+      "grammar": {
+       "structure": "Electric current + flows + through + danh từ",
+       "points": [
+        "flow là chảy, dùng cho cả điện",
+        "flows thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Nghĩa gốc là đang chảy: nước đang chảy, điện đang chạy, thời điểm đang diễn ra."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "flow",
+      "nuance": "dòng chảy",
+      "en": "The flow of the river is slow.",
+      "vi": "Dòng chảy của sông chậm."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Dòng nước cuốn anh ấy ra biển.",
+      "hint": "carry, out to sea, quá khứ",
+      "sampleAnswer": "The current carried him out to sea.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Dòng điện quá yếu.",
+      "hint": "the, weak",
+      "sampleAnswer": "The current is too weak.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đừng cố bơi ngược dòng.",
+      "hint": "try to",
+      "sampleAnswer": "Don't try to swim against the current.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "currently",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "hiện nay"
+   },
+   {
+    "word": "currency",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tiền tệ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "currents"
+  ]
+ },
+ {
+  "id": 386,
+  "word": "currently",
+  "ipa": "ˈkɝːəntli",
+  "level": "B1",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KUR-unt-lee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "hiện nay, hiện đang",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Biển tiệm sách treo chữ X, thợ sơn bên trong",
+     "prompt": "A bookstore under renovation with painters visible through the window"
+    },
+    "examples": [
+     {
+      "collocation": "is currently",
+      "collocationVi": "hiện đang",
+      "en": "The elevator is currently out of order.",
+      "vi": "Thang máy hiện đang hỏng.",
+      "grammar": {
+       "structure": "S + be + currently + tính từ",
+       "points": [
+        "currently đứng sau be",
+        "out of order là bị hỏng"
+       ]
+      }
+     },
+     {
+      "collocation": "currently working on",
+      "collocationVi": "hiện đang làm, đang làm",
+      "en": "I'm currently working on a new book.",
+      "vi": "Tôi hiện đang làm một cuốn sách mới.",
+      "grammar": {
+       "structure": "S + be + currently + V-ing",
+       "points": [
+        "đứng giữa be và V-ing",
+        "work on + việc đang làm"
+       ]
+      }
+     },
+     {
+      "collocation": "currently live in",
+      "collocationVi": "hiện sống ở",
+      "en": "We currently live in Denver.",
+      "vi": "Chúng tôi hiện sống ở Denver.",
+      "grammar": {
+       "structure": "S + currently + V",
+       "points": [
+        "đứng trước động từ thường",
+        "ngụ ý sau này có thể đổi"
+       ]
+      }
+     },
+     {
+      "collocation": "currently unavailable",
+      "collocationVi": "hiện không có, hiện không liên lạc được",
+      "en": "This item is currently unavailable.",
+      "vi": "Món hàng này hiện không có.",
+      "grammar": {
+       "structure": "S + is + currently + unavailable",
+       "points": [
+        "câu quen thuộc trên trang mua sắm",
+        "item là món hàng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Khi nói chuyện dùng right now: I'm eating right now. Currently hợp email, thông báo."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "right now",
+      "nuance": "ngay lúc này, thường ngày",
+      "en": "I'm busy right now.",
+      "vi": "Ngay lúc này tôi bận."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "previously",
+      "nuance": "trước đây",
+      "en": "She previously worked in a bank.",
+      "vi": "Trước đây cô ấy làm ở ngân hàng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Hiện nay anh ấy đang thất nghiệp.",
+      "hint": "out of work",
+      "sampleAnswer": "He's currently out of work.",
+      "alsoCorrect": [
+       "He is currently out of work."
+      ]
+     },
+     {
+      "promptVi": "Hiện có hai chỗ trống.",
+      "hint": "there are, openings",
+      "sampleAnswer": "There are currently two openings.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hiện tôi đang học để lấy bằng.",
+      "hint": "study for my degree, tiếp diễn",
+      "sampleAnswer": "I'm currently studying for my degree.",
+      "alsoCorrect": [
+       "I am currently studying for my degree."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "current",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hiện tại"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 387,
+  "word": "classic",
+  "ipa": "ˈklæsɪk",
+  "level": "B2",
+  "topics": [
+   "Từ khái niệm chung",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KLASS-ik”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "điển hình, đúng kiểu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người trượt vỏ chuối như trong phim hoạt hình",
+     "prompt": "A person slipping on a banana peel like in an old cartoon"
+    },
+    "examples": [
+     {
+      "collocation": "a classic example",
+      "collocationVi": "ví dụ điển hình",
+      "en": "This is a classic example of bad planning.",
+      "vi": "Đây là ví dụ điển hình của việc tính toán kém.",
+      "grammar": {
+       "structure": "S + is + a classic example + of + danh từ",
+       "points": [
+        "classic đứng trước example",
+        "of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "a classic mistake",
+      "collocationVi": "lỗi kinh điển, lỗi điển hình",
+      "en": "Replying to all is a classic mistake.",
+      "vi": "Bấm trả lời tất cả là lỗi kinh điển.",
+      "grammar": {
+       "structure": "V-ing + is + a classic mistake",
+       "points": [
+        "V-ing làm chủ ngữ",
+        "ai cũng từng mắc"
+       ]
+      }
+     },
+     {
+      "collocation": "that's classic",
+      "collocationVi": "đúng kiểu, đúng kiểu luôn",
+      "en": "He forgot his own party? That's classic Dave.",
+      "vi": "Anh ấy quên tiệc của chính mình à? Đúng kiểu Dave luôn.",
+      "grammar": {
+       "structure": "That's classic + tên người",
+       "points": [
+        "nói vui: rất giống tính người đó",
+        "tên đứng sau classic"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "A classic mistake là lỗi hay gặp. Nhạc cổ điển là classical music, không nói classic music."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "typical",
+      "nuance": "điển hình",
+      "en": "It was a typical Monday.",
+      "vi": "Đó là một thứ Hai điển hình."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đó là một trường hợp điển hình của ghen tị.",
+      "hint": "case, jealousy",
+      "sampleAnswer": "It's a classic case of jealousy.",
+      "alsoCorrect": [
+       "That's a classic case of jealousy."
+      ]
+     },
+     {
+      "promptVi": "Các triệu chứng của cô ấy rất điển hình.",
+      "hint": "symptoms, quá khứ",
+      "sampleAnswer": "Her symptoms were classic.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó là một mánh lừa kinh điển.",
+      "hint": "trick",
+      "sampleAnswer": "It's a classic trick.",
+      "alsoCorrect": [
+       "That's a classic trick."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tác phẩm kinh điển",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cuốn sách cũ bìa da nổi bật giữa kệ sách mới",
+     "prompt": "An old leather-bound book glowing among modern paperbacks"
+    },
+    "examples": [
+     {
+      "collocation": "an American classic",
+      "collocationVi": "kinh điển của Mỹ, tác phẩm kinh điển của Mỹ",
+      "en": "That movie is an American classic.",
+      "vi": "Bộ phim đó là tác phẩm kinh điển của Mỹ.",
+      "grammar": {
+       "structure": "S + is + an American classic",
+       "points": [
+        "classic ở đây là danh từ",
+        "an vì American bắt đầu bằng nguyên âm"
+       ]
+      }
+     },
+     {
+      "collocation": "read the classics",
+      "collocationVi": "đọc các tác phẩm kinh điển, tác phẩm kinh điển",
+      "en": "I want to read the classics this year.",
+      "vi": "Năm nay tôi muốn đọc các tác phẩm kinh điển.",
+      "grammar": {
+       "structure": "S + want to + read + the classics",
+       "points": [
+        "the classics số nhiều",
+        "chỉ văn học lớn"
+       ]
+      }
+     },
+     {
+      "collocation": "an instant classic",
+      "collocationVi": "kinh điển ngay khi ra mắt, thành kinh điển ngay",
+      "en": "The song was an instant classic.",
+      "vi": "Bài hát thành kinh điển ngay khi ra mắt.",
+      "grammar": {
+       "structure": "S + was + an instant classic",
+       "points": [
+        "instant là tức thì",
+        "lời khen mạnh"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Dùng cho sách, phim, bài hát, cả món ăn: Mac and cheese is a classic."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "masterpiece",
+      "nuance": "kiệt tác",
+      "en": "The painting is a masterpiece.",
+      "vi": "Bức tranh là một kiệt tác."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cuốn sách này là một tác phẩm kinh điển.",
+      "hint": "book",
+      "sampleAnswer": "This book is a classic.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ chiếu các phim kinh điển vào thứ Sáu.",
+      "hint": "show, movie, số nhiều, on Fridays",
+      "sampleAnswer": "They show movie classics on Fridays.",
+      "alsoCorrect": [
+       "They show classic movies on Fridays."
+      ]
+     },
+     {
+      "promptVi": "Bà tôi thích các tác phẩm kinh điển.",
+      "hint": "my grandmother, the",
+      "sampleAnswer": "My grandmother loves the classics.",
+      "alsoCorrect": [
+       "My grandma loves the classics."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "cổ điển, không lỗi mốt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chiếc áo khoác dáng dài màu be treo riêng dưới ánh đèn",
+     "prompt": "A beige trench coat displayed alone under a spotlight"
+    },
+    "examples": [
+     {
+      "collocation": "a classic look",
+      "collocationVi": "phong cách cổ điển, vẻ cổ điển",
+      "en": "A white shirt and jeans is a classic look.",
+      "vi": "Áo sơ mi trắng với quần bò là phong cách cổ điển.",
+      "grammar": {
+       "structure": "S + is + a classic look",
+       "points": [
+        "look ở đây là phong cách ăn mặc",
+        "cả bộ tính là số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "a classic car",
+      "collocationVi": "xe cổ",
+      "en": "He restores classic cars.",
+      "vi": "Anh ấy phục chế xe cổ.",
+      "grammar": {
+       "structure": "S + restores + classic cars",
+       "points": [
+        "xe cũ có giá trị sưu tầm",
+        "restores thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "classic style",
+      "collocationVi": "kiểu dáng cổ điển, dáng cổ điển",
+      "en": "The watch has a classic style.",
+      "vi": "Chiếc đồng hồ có kiểu dáng cổ điển.",
+      "grammar": {
+       "structure": "S + has + a classic style",
+       "points": [
+        "ý là không lỗi thời",
+        "classic đứng trước style"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Classic (đẹp mãi) khác old-fashioned (lỗi thời) và vintage (đồ xưa)."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "timeless",
+      "nuance": "trường tồn",
+      "en": "Black dresses are timeless.",
+      "vi": "Váy đen thì đẹp mãi với thời gian."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "trendy",
+      "nuance": "hợp mốt nhất thời",
+      "en": "That haircut is trendy now.",
+      "vi": "Kiểu tóc đó đang hợp mốt."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đó là một thiết kế cổ điển.",
+      "hint": "design",
+      "sampleAnswer": "It's a classic design.",
+      "alsoCorrect": [
+       "That's a classic design."
+      ]
+     },
+     {
+      "promptVi": "Tôi thích những đôi giày cổ điển hơn.",
+      "hint": "prefer, shoes",
+      "sampleAnswer": "I prefer classic shoes.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy luôn mặc màu sắc cổ điển.",
+      "hint": "always, wear, colors",
+      "sampleAnswer": "She always wears classic colors.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "classical",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "cổ điển (nhạc, nghệ thuật)"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "classics"
+  ]
+ },
+ {
+  "id": 388,
+  "word": "collapse",
+  "ipa": "kəˈlæps",
+  "level": "B2",
+  "topics": [
+   "Nhà cửa & sinh hoạt",
+   "Thành phố & nơi chốn"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “kuh-LAPS”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "sụp đổ, đổ sập",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mái nhà cũ võng xuống dưới lớp tuyết dày",
+     "prompt": "An old roof caving in under heavy snow"
+    },
+    "examples": [
+     {
+      "collocation": "the roof collapsed",
+      "collocationVi": "mái nhà sập, sập",
+      "en": "The roof collapsed under the snow.",
+      "vi": "Mái nhà sập dưới sức nặng của tuyết.",
+      "grammar": {
+       "structure": "S + collapsed + trạng ngữ",
+       "points": [
+        "không cần tân ngữ",
+        "collapsed đọc cuối là /t/"
+       ]
+      }
+     },
+     {
+      "collocation": "collapse into bed",
+      "collocationVi": "ngã vật ra giường, vật ra giường",
+      "en": "After the race, I collapsed into bed.",
+      "vi": "Sau cuộc đua, tôi ngã vật ra giường.",
+      "grammar": {
+       "structure": "S + collapsed into + danh từ",
+       "points": [
+        "vì quá mệt",
+        "bed không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "collapse from",
+      "collocationVi": "ngã quỵ vì, ngất vì",
+      "en": "A worker collapsed from the heat.",
+      "vi": "Một công nhân ngã quỵ vì nóng.",
+      "grammar": {
+       "structure": "S + collapsed from + danh từ",
+       "points": [
+        "from + nguyên nhân",
+        "the heat có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Collapse là sập xuống. Fall là rơi, ngã. Collapsible chairs là ghế gấp được."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "cave in",
+      "nuance": "sập lún xuống",
+      "en": "The tunnel caved in.",
+      "vi": "Đường hầm sập xuống."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "hold up",
+      "nuance": "trụ vững",
+      "en": "The old bridge held up.",
+      "vi": "Cây cầu cũ vẫn trụ vững."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cái ghế sập dưới người anh ấy.",
+      "hint": "under him, quá khứ",
+      "sampleAnswer": "The chair collapsed under him.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ngân hàng sụp đổ năm 2008.",
+      "hint": "the bank",
+      "sampleAnswer": "The bank collapsed in 2008.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy ngã quỵ trên sân khấu.",
+      "hint": "on stage, quá khứ",
+      "sampleAnswer": "She collapsed on stage.",
+      "alsoCorrect": [
+       "She collapsed on the stage."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự sụp đổ, cú đổ sập",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đám bụi bốc lên từ tòa nhà vừa đổ, xe cứu hộ chạy tới",
+     "prompt": "A dust cloud rising from a fallen building as rescue trucks arrive"
+    },
+    "examples": [
+     {
+      "collocation": "the collapse of",
+      "collocationVi": "sự sụp đổ của, sự sụp đổ",
+      "en": "The collapse of the company shocked everyone.",
+      "vi": "Sự sụp đổ của công ty làm mọi người sốc.",
+      "grammar": {
+       "structure": "The collapse of + danh từ + V2",
+       "points": [
+        "collapse đi với of, có the",
+        "danh từ và động từ viết giống nhau"
+       ]
+      }
+     },
+     {
+      "collocation": "on the verge of collapse",
+      "collocationVi": "bên bờ sụp đổ",
+      "en": "The hospital is on the verge of collapse.",
+      "vi": "Bệnh viện đang bên bờ sụp đổ.",
+      "grammar": {
+       "structure": "S + be + on the verge of + danh từ",
+       "points": [
+        "on the verge of là sắp sửa",
+        "collapse ở đây không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "a building collapse",
+      "collocationVi": "vụ sập nhà, vụ sập tòa nhà",
+      "en": "Six people survived the building collapse.",
+      "vi": "Sáu người sống sót sau vụ sập tòa nhà.",
+      "grammar": {
+       "structure": "S + survived + danh từ",
+       "points": [
+        "survive đi thẳng với tân ngữ, không có from",
+        "building đứng trước"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Dùng cho nhà cửa, công ty, chính phủ, sức khỏe: economic collapse, mental collapse."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "fall",
+      "nuance": "sự sụp đổ",
+      "en": "The book is about the fall of Rome.",
+      "vi": "Cuốn sách nói về sự sụp đổ của La Mã."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Điều gì gây ra vụ sập?",
+      "hint": "What, cause, quá khứ",
+      "sampleAnswer": "What caused the collapse?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ lo sợ một cuộc sụp đổ kinh tế.",
+      "hint": "fear, economic, hiện tại",
+      "sampleAnswer": "They fear an economic collapse.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Không ai dự đoán được sự sụp đổ.",
+      "hint": "nobody, predict, quá khứ",
+      "sampleAnswer": "Nobody predicted the collapse.",
+      "alsoCorrect": [
+       "No one predicted the collapse."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "collapses",
+   "collapsed",
+   "collapsing"
+  ]
+ },
+ {
+  "id": 389,
+  "word": "accumulate",
+  "ipa": "əˈkjuːmjəleɪt",
+  "level": "C1",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-KYOO-myuh-layt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tích luỹ, dồn lại",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tuyết rơi phủ dày dần trên nắp hộp thư",
+     "prompt": "Snow piling higher and higher on top of a mailbox"
+    },
+    "examples": [
+     {
+      "collocation": "dust accumulates",
+      "collocationVi": "bụi bám dày, bụi đọng lại, bụi đọng",
+      "en": "Dust accumulates under the bed.",
+      "vi": "Bụi đọng lại dưới gầm giường.",
+      "grammar": {
+       "structure": "S + accumulates + trạng ngữ",
+       "points": [
+        "tự dồn lại, không cần tân ngữ",
+        "accumulates thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "accumulate debt",
+      "collocationVi": "nợ chồng chất, chồng chất",
+      "en": "He accumulated a lot of debt in college.",
+      "vi": "Anh ấy nợ chồng chất hồi đại học.",
+      "grammar": {
+       "structure": "S + accumulated + tân ngữ",
+       "points": [
+        "ở đây có tân ngữ",
+        "debt không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "accumulate points",
+      "collocationVi": "tích điểm",
+      "en": "You accumulate points with every purchase.",
+      "vi": "Bạn tích điểm mỗi lần mua hàng.",
+      "grammar": {
+       "structure": "S + accumulate + points",
+       "points": [
+        "hay gặp với thẻ thành viên",
+        "every + danh từ số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "accumulate wealth",
+      "collocationVi": "tích lũy của cải",
+      "en": "It took them decades to accumulate their wealth.",
+      "vi": "Họ mất hàng chục năm để tích lũy của cải.",
+      "grammar": {
+       "structure": "It took + người + thời gian + to V",
+       "points": [
+        "wealth không đếm được",
+        "decades là hàng chục năm"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Accumulate là dồn dần theo thời gian. Collect là chủ động sưu tầm, thu gom."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "build up",
+      "nuance": "dồn lại, thường ngày",
+      "en": "Wax builds up in your ears.",
+      "vi": "Ráy tai dồn lại trong tai."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tuyết đang dồn dày trên đường.",
+      "hint": "on the roads, tiếp diễn",
+      "sampleAnswer": "Snow is accumulating on the roads.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi tích trữ quá nhiều đồ đạc.",
+      "hint": "too much stuff, hiện tại hoàn thành",
+      "sampleAnswer": "We've accumulated too much stuff.",
+      "alsoCorrect": [
+       "We have accumulated too much stuff."
+      ]
+     },
+     {
+      "promptVi": "Email dồn lại khi tôi đi nghỉ.",
+      "hint": "while, on vacation, quá khứ",
+      "sampleAnswer": "Emails accumulated while I was on vacation.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "accumulation",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự tích tụ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "accumulates",
+   "accumulated",
+   "accumulating"
+  ]
+ },
+ {
+  "id": 390,
+  "word": "accumulation",
+  "ipa": "əkjuːmjəˈleɪʃən",
+  "level": "C1",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm tư: “uh-kyoo-myuh-LAY-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự tích tụ, sự tích luỹ",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Thước cắm trong lớp tuyết, đo tới vạch cao",
+     "prompt": "A ruler stuck in deep snow showing its height"
+    },
+    "examples": [
+     {
+      "collocation": "snow accumulation",
+      "collocationVi": "lượng tuyết tích tụ, tuyết tích tụ",
+      "en": "Expect six inches of snow accumulation tonight.",
+      "vi": "Dự báo tối nay tuyết tích tụ dày sáu inch.",
+      "grammar": {
+       "structure": "Expect + số đo + of + danh từ",
+       "points": [
+        "câu dự báo thời tiết",
+        "six inches khoảng 15 cm"
+       ]
+      }
+     },
+     {
+      "collocation": "the accumulation of",
+      "collocationVi": "sự tích tụ, việc tích lũy",
+      "en": "The accumulation of trash is a health risk.",
+      "vi": "Sự tích tụ rác là mối nguy cho sức khỏe.",
+      "grammar": {
+       "structure": "The accumulation of + danh từ + is",
+       "points": [
+        "có of nên cần the",
+        "động từ số ít theo accumulation"
+       ]
+      }
+     },
+     {
+      "collocation": "a slow accumulation",
+      "collocationVi": "sự tích tụ chậm, tích tụ dần dần",
+      "en": "Trust is a slow accumulation of small moments.",
+      "vi": "Lòng tin là sự tích tụ chậm của những khoảnh khắc nhỏ.",
+      "grammar": {
+       "structure": "S + is + a slow accumulation of + danh từ số nhiều",
+       "points": [
+        "có tính từ thì dùng a",
+        "of + những thứ góp lại"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Từ trang trọng. Nói thường ngày dùng buildup hoặc pile."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "buildup",
+      "nuance": "sự dồn ứ",
+      "en": "The buildup of ice broke the gutter.",
+      "vi": "Băng dồn lại làm gãy máng nước."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bụi tích tụ có thể gây cháy.",
+      "hint": "dust, cause a fire",
+      "sampleAnswer": "Dust accumulation can cause a fire.",
+      "alsoCorrect": [
+       "Dust accumulation can cause fires."
+      ]
+     },
+     {
+      "promptVi": "Có sự tích tụ nước trong phổi.",
+      "hint": "there, fluid in the lungs, an, hiện tại",
+      "sampleAnswer": "There is an accumulation of fluid in the lungs.",
+      "alsoCorrect": [
+       "There's an accumulation of fluid in the lungs."
+      ]
+     },
+     {
+      "promptVi": "Hôm nay không có tuyết đọng lại.",
+      "hint": "no snow, today, quá khứ",
+      "sampleAnswer": "There was no snow accumulation today.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "accumulate",
+    "partOfSpeech": "động từ",
+    "meaningVi": "tích lũy, dồn lại"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "accumulations"
+  ]
+ }
+]

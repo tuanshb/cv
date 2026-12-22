@@ -47,7 +47,7 @@ const pill = (on: boolean) =>
 export function DeckPicker(props: Props) {
   const { meta, entries, stars, remembered, cards, face, onFace, onReset } = props
   const { deck, onDeck, onStart, onClose } = props
-  const { words, unit } = useCollectionKind()
+  const { words, grammar, unit } = useCollectionKind()
   const [now] = useState(Date.now)
   const [size, setSize] = useSetting('roundSize', DEFAULT_ROUND_SIZE, isSize)
   const [expanded, setExpanded] = useState(false)
@@ -113,7 +113,7 @@ export function DeckPicker(props: Props) {
             })}
           </div>
 
-          <h3 className="mt-6 font-bold text-heading">{words ? 'Chủ đề' : 'Tình huống'}</h3>
+          <h3 className="mt-6 font-bold text-heading">{grammar ? 'Nhóm' : words ? 'Chủ đề' : 'Tình huống'}</h3>
           <div className="mt-2 flex flex-wrap gap-2">
             <button
               type="button"
@@ -208,7 +208,7 @@ export function DeckPicker(props: Props) {
                 ? `Bạn chưa gắn sao ${unit} nào. Gắn sao ở danh sách để ôn riêng các ${unit} đó.`
                 : chosen.length > 0
                   ? 'Bộ này không còn từ mới, và hôm nay không có thẻ nào đến hạn.'
-                  : `Không có thẻ nào trong lựa chọn này. Hãy chọn ${words ? 'chủ đề' : 'tình huống'} khác.`}
+                  : `Không có thẻ nào trong lựa chọn này. Hãy chọn ${grammar ? 'nhóm' : words ? 'chủ đề' : 'tình huống'} khác.`}
             </p>
           )}
         </div>

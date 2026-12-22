@@ -1,10 +1,24 @@
+import { fullAnswer, plain } from './grammar'
 import { speakable } from './text'
-import type { LessonSource, WordLessonSource } from './types'
+import type { GrammarLessonSource, LessonSource, WordLessonSource } from './types'
 import type { Gender } from './voices'
 import { senseSentences } from './words'
 
 export const wordTexts = (l: WordLessonSource): string[] => [
   ...new Set([l.word, ...l.senses.flatMap(senseSentences)].map(speakable)),
+]
+
+/** Câu có nút loa của một chủ điểm ngữ pháp; `name` là tên tiếng Anh của chủ điểm. */
+export const grammarTexts = (l: GrammarLessonSource, name: string): string[] => [
+  ...new Set(
+    [
+      name,
+      ...l.sections.flatMap((s) => s.blocks.flatMap((b) => (b.kind === 'example' ? [plain(b.en)] : []))),
+      ...l.examples.map((x) => x.en),
+      ...l.mistakes.map((m) => plain(m.right)),
+      ...l.practice.map(fullAnswer),
+    ].map(speakable),
+  ),
 ]
 
 /** Mọi câu tiếng Anh có nút loa trong một bài, đúng chữ sẽ đưa cho giọng đọc. */

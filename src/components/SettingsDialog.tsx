@@ -88,8 +88,12 @@ function voiceNote(gender: Gender, picked: ReturnType<typeof pickVoice>): string
 
 /** Câu nghe thử lấy từ một bài đã có giọng đọc sẵn. */
 const SAMPLES = {
-  phrases: { text: 'Can we run over the schedule one more time?', lesson: 1073 },
-  words: { text: 'It took an hour to clean up the mess.', lesson: 5 },
+  phrases: { text: 'Can we run over the schedule one more time?', lesson: { collection: 'everyday-american', id: 1073 } },
+  words: { text: 'It took an hour to clean up the mess.', lesson: { collection: 'vocab-5000', id: 5 } },
+  grammar: {
+    text: 'If I had more time, I would learn the piano.',
+    lesson: { collection: 'grammar', id: 66 },
+  },
 }
 
 function VoiceList({ voices }: { voices: readonly SpeechSynthesisVoice[] }) {
@@ -143,8 +147,8 @@ const STATUS: Partial<Record<SpeechStatus, string>> = {
 }
 
 export function SettingsDialog({ onClose }: { onClose: () => void }) {
-  const { words } = useCollectionKind()
-  const sample = words ? SAMPLES.words : SAMPLES.phrases
+  const { words, grammar } = useCollectionKind()
+  const sample = grammar ? SAMPLES.grammar : words ? SAMPLES.words : SAMPLES.phrases
   const gender = useStore(genderStore)
   const speed = useStore(rateStore)
   const theme = useTheme()

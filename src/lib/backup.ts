@@ -37,7 +37,7 @@ const SHAPES = {
   },
   events: {
     ...base,
-    kind: (v: unknown) => ['flashcard', 'rewrite', 'sentence', 'translate', 'pronunciation'].includes(v as string),
+    kind: (v: unknown) => ['flashcard', 'rewrite', 'sentence', 'translate', 'grammar', 'pronunciation'].includes(v as string),
     ok: isFlag,
     at: isNumber,
     item: optional(isNumber),

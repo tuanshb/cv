@@ -2,6 +2,7 @@ import { Settings, X } from 'lucide-react'
 import { useCallback, useRef, useState, type ReactNode } from 'react'
 import { useCollectionKind } from '../../hooks/useCollectionKind'
 import { useLiveQuery } from '../../hooks/useLiveQuery'
+import { TASK_LABELS, TASKS, TASKS_TO_LEARN } from '../../lib/grammar'
 import { openPanel } from '../../lib/panels'
 import { computeStats, type Rate } from '../../lib/progress'
 import { readSetting, writeSetting } from '../../lib/settings'
@@ -67,7 +68,7 @@ const button = 'h-11 rounded-full border border-line px-5 text-sm font-semibold 
 export function ProfilePanel({ collection, meta, entries, onReviewStarred, onReplaced, onClose }: Props) {
   const query = useCallback(() => readProgress(collection.id), [collection.id])
   const { data, failed } = useLiveQuery(query)
-  const { words, unit } = useCollectionKind()
+  const { words, grammar, unit, Unit } = useCollectionKind()
   const [now] = useState(Date.now)
   const [message, setMessage] = useState('')
   const [confirm, setConfirm] = useState(false)
@@ -108,13 +109,21 @@ export function ProfilePanel({ collection, meta, entries, onReviewStarred, onRep
     })
 
   const kinds = stats && [
-    ...(words
+    ...(grammar
+      ? (['fill', 'rewrite', 'translate'] as const).map((type) => ({
+          label: TASK_LABELS[type],
+          rate: stats.grammar[type],
+          text: percent(stats.grammar[type]),
+        }))
+      : words
       ? [{ label: 'Dịch câu', rate: stats.byKind.translate, text: percent(stats.byKind.translate) }]
       : [
           { label: 'Viết lại câu', rate: stats.byKind.rewrite, text: percent(stats.byKind.rewrite) },
           { label: 'Đặt câu mới', rate: stats.byKind.sentence, text: percent(stats.byKind.sentence) },
         ]),
-    { label: 'Phát âm', rate: stats.byKind.pronunciation, text: percent(stats.byKind.pronunciation) },
+    ...(grammar
+      ? []
+      : [{ label: 'Phát âm', rate: stats.byKind.pronunciation, text: percent(stats.byKind.pronunciation) }]),
     {
       label: 'Flashcard đã nhớ',
       rate: stats.byKind.flashcard,
@@ -155,7 +164,7 @@ export function ProfilePanel({ collection, meta, entries, onReviewStarred, onRep
               <div className="grid grid-cols-2 gap-2.5">
                 <Big
                   value={formatNumber(stats.learned)}
-                  label={words ? 'Từ đã học' : 'Cụm đã học'}
+                  label={`${Unit} đã học`}
                   note={`trên ${formatNumber(stats.total)} · đã mở ${formatNumber(stats.opened)}`}
                 />
                 <Big
@@ -168,15 +177,28 @@ export function ProfilePanel({ collection, meta, entries, onReviewStarred, onRep
                   label="Câu làm đúng"
                   note={`${formatNumber(stats.practice.ok)} / ${formatNumber(stats.practice.tries)} lượt`}
                 />
+                {grammar ? (
+                  <Big
+                    value={formatNumber(stats.byKind.flashcard.ok)}
+                    label="Flashcard đã nhớ"
+                    note={`${formatNumber(stats.byKind.flashcard.tries)} lượt`}
+                  />
+                ) : (
                 <Big
                   value={percent(stats.byKind.pronunciation)}
                   label="Phát âm đạt chuẩn"
                   note={`${formatNumber(stats.byKind.pronunciation.ok)} / ${formatNumber(stats.byKind.pronunciation.tries)} lượt`}
                 />
+                )}
               </div>
               <p className="mt-2 text-sm text-muted">
                 Đã học là {unit} bạn đã nhớ ở Flashcard, hoặc làm xong{' '}
-                {words ? 'ba câu dịch của một nghĩa' : 'một phần luyện tập của bài'}.
+                {grammar
+                  ? `đúng ${TASKS_TO_LEARN} trong ${TASKS} câu luyện tập`
+                  : words
+                    ? 'ba câu dịch của một nghĩa'
+                    : 'một phần luyện tập của bài'}
+                .
               </p>
 
               <Heading>Theo cấp độ</Heading>
@@ -211,7 +233,7 @@ export function ProfilePanel({ collection, meta, entries, onReviewStarred, onRep
                 ))}
               </ul>
 
-              <Heading>{words ? 'Từ' : 'Cụm'} gắn sao</Heading>
+              <Heading>{Unit} gắn sao</Heading>
               <div className="mt-2 flex items-center justify-between gap-3">
                 <p>
                   {stats.starred > 0 ? `${formatNumber(stats.starred)} ${unit} cần ôn` : `Chưa gắn sao ${unit} nào.`}
@@ -229,7 +251,7 @@ export function ProfilePanel({ collection, meta, entries, onReviewStarred, onRep
 
               {stats.situations.length > 0 && (
                 <>
-                  <Heading>Chủ đề học nhiều nhất</Heading>
+                  <Heading>{grammar ? 'Nhóm' : 'Chủ đề'} học nhiều nhất</Heading>
                   <ul className="mt-2 flex flex-wrap gap-2">
                     {stats.situations.slice(0, 5).map((s) => (
                       <li

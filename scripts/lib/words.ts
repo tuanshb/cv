@@ -9,6 +9,7 @@ import type {
   WordLesson,
   WordLessonSource,
 } from '../../src/lib/types'
+import { PARTS_OF_SPEECH } from '../../src/lib/words'
 import { readAudio, readJson, ROOT, SHARD_SIZE, shardName, SRC_DIR } from './source'
 
 export const IMAGE_DIR = join(ROOT, 'public/images')
@@ -126,6 +127,7 @@ export function checkWordLesson(l: WordLessonSource, seed: SeedWord | undefined)
       const at = `nghĩa ${i + 1}`
       if (s.senseNo !== i + 1) err(`${at}: senseNo phải là ${i + 1}`)
       if (![s.partOfSpeech, s.meaningVi, s.register].every(filled)) err(`${at}: thiếu loại từ, nghĩa hoặc sắc thái`)
+      if (!(s.partOfSpeech in PARTS_OF_SPEECH)) err(`${at}: loại từ lạ "${s.partOfSpeech}"`)
       if (!filled(s.image.alt) || !filled(s.image.prompt)) err(`${at}: thiếu mô tả hình`)
       count(`${at}: examples`, s.examples, 3, 5)
       for (const x of s.examples) {

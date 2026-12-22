@@ -29,7 +29,8 @@ interface Options<G> {
   slots: { kind: StudyKind; item?: number }[]
   /** Chấm một hoặc nhiều bài trong một lần gọi; bài AI bỏ sót thì trả về null. */
   ask: (which: number[], answers: string[]) => Promise<(G | null)[]>
-  result: (grade: G) => { ok: boolean; score?: number }
+  /** Kết quả ghi vào lịch sử; null thì không ghi. */
+  result: (grade: G) => { ok: boolean; score?: number } | null
 }
 
 /**
@@ -67,12 +68,13 @@ export function useGrader<G>({ collectionId, phraseId, slots, ask, result }: Opt
       for (const [n, index] of which.entries()) {
         const grade = grades[n]
         const slot = slots[index]
-        if (!grade || !slot) continue
+        const outcome = grade && result(grade)
+        if (!outcome || !slot) continue
         await recordStudy({
           collection: collectionId,
           phraseId,
           ...slot,
-          ...result(grade),
+          ...outcome,
           answer: answers[n] ?? '',
         })
       }

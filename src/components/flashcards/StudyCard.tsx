@@ -5,7 +5,7 @@ import type { CollectionMeta, PhraseEntry } from '../../lib/types'
 import { SpeakButton } from '../IconButtons'
 import { MeaningRow } from '../lesson/LessonBody'
 import { LessonContent, type AnyLesson } from '../lesson/LessonContent'
-import { LessonIdContext } from '../LessonIdContext'
+import { LessonRefContext } from '../LessonRefContext'
 import { LevelBadge } from '../LevelBadge'
 
 interface Props {
@@ -51,7 +51,7 @@ export function StudyCard({ collectionId, meta, entry, face, flipped, onFlip, on
   }
 
   return (
-    <LessonIdContext value={entry.id}>
+    <LessonRefContext value={{ collection: collectionId, id: entry.id }}>
       <div
         ref={box}
         onPointerDown={down}
@@ -66,16 +66,21 @@ export function StudyCard({ collectionId, meta, entry, face, flipped, onFlip, on
             <div className="flex items-start justify-between gap-2">
               <div className="min-w-0">
                 <LevelBadge level={entry.level} label={levelLabel} full />
-                <h3 lang="en" className="mt-1 text-2xl font-extrabold break-words text-heading">
+                <h3 lang={entry.en ? undefined : 'en'} className="mt-1 text-2xl font-extrabold break-words text-heading">
                   {entry.phrase}
                 </h3>
+                {entry.en && (
+                  <p lang="en" className="text-muted">
+                    {entry.en}
+                  </p>
+                )}
                 {entry.ipa && (
                   <p lang="en-fonipa" className="font-medium text-ipa">
                     /{entry.ipa}/
                   </p>
                 )}
               </div>
-              <SpeakButton text={entry.phrase} className="border border-line" />
+              <SpeakButton text={entry.en ?? entry.phrase} className="border border-line" />
             </div>
             {lesson ? (
               // Không có liên kết và luyện tập, để không rời lượt học giữa chừng.
@@ -102,7 +107,7 @@ export function StudyCard({ collectionId, meta, entry, face, flipped, onFlip, on
             <div>
               <LevelBadge level={entry.level} label={levelLabel} full />
               <h3
-                lang={face === 'word' ? 'en' : undefined}
+                lang={face === 'word' && !entry.en ? 'en' : undefined}
                 className={`mt-3 leading-tight font-extrabold break-words text-heading ${
                   face === 'word' ? 'text-[2.1rem]' : 'text-2xl'
                 }`}
@@ -122,7 +127,7 @@ export function StudyCard({ collectionId, meta, entry, face, flipped, onFlip, on
               </h3>
               {face !== 'meaning' && (
                 <SpeakButton
-                  text={entry.phrase}
+                  text={entry.en ?? entry.phrase}
                   // Không để tên nút lộ đáp án cho người dùng trình đọc màn hình.
                   label={face === 'listen' ? 'Nghe từ' : undefined}
                   className={`relative z-10 mx-auto mt-4 border border-line ${face === 'listen' ? 'size-20! bg-tint' : ''}`}
@@ -133,6 +138,6 @@ export function StudyCard({ collectionId, meta, entry, face, flipped, onFlip, on
           </div>
         )}
       </div>
-    </LessonIdContext>
+    </LessonRefContext>
   )
 }

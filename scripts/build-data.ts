@@ -3,6 +3,7 @@ import { dirname, join } from 'node:path'
 import type { CollectionInfo } from '../src/lib/types'
 import { buildCollection } from './lib/build'
 import { checkSource } from './lib/checks'
+import { buildGrammar, checkGrammar, readGrammar } from './lib/grammar'
 import { OUT_DIR, readCollection, readCollections } from './lib/source'
 import { buildWords, checkWords, readWords } from './lib/words'
 
@@ -10,6 +11,10 @@ function build(info: CollectionInfo) {
   if (info.kind === 'words') {
     const src = readWords(info.id)
     return { errors: checkWords(src), total: src.words.length, lessons: src.lessons.length, files: () => buildWords(src) }
+  }
+  if (info.kind === 'grammar') {
+    const src = readGrammar(info.id)
+    return { errors: checkGrammar(src), total: src.topics.length, lessons: src.lessons.length, files: () => buildGrammar(src) }
   }
   const src = readCollection(info.id)
   return {

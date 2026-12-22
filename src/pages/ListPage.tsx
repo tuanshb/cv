@@ -57,7 +57,7 @@ function filterGuard(meta: CollectionMeta) {
 }
 
 export function ListPage({ collectionId, meta, entries, showIpa, stars, onToggleStar }: Props) {
-  const { words, unit } = useCollectionKind()
+  const { words, grammar, unit } = useCollectionKind()
   const [query, setQuery] = useState('')
   const [filters, setFilters] = useSetting(`filters:${collectionId}`, NO_FILTERS, filterGuard(meta))
   const [size, setSize] = useSetting(
@@ -109,7 +109,7 @@ export function ListPage({ collectionId, meta, entries, showIpa, stars, onToggle
         }}
       />
 
-      {!words && showIpa && lessonCount < entries.length && (
+      {!words && !grammar && showIpa && lessonCount < entries.length && (
         <p className="mt-2 text-sm text-muted">
           Mới có IPA cho {formatNumber(lessonCount)} / {formatNumber(entries.length)} cụm. Các cụm khác
           sẽ có khi biên soạn xong bài học.
@@ -149,6 +149,7 @@ export function ListPage({ collectionId, meta, entries, showIpa, stars, onToggle
               ))}
             </select>
           </label>
+          {!grammar && (
           <button
             type="button"
             aria-pressed={hideMeaning}
@@ -164,6 +165,7 @@ export function ListPage({ collectionId, meta, entries, showIpa, stars, onToggle
             )}
             Che nghĩa
           </button>
+          )}
         </div>
       </div>
 
@@ -191,7 +193,7 @@ export function ListPage({ collectionId, meta, entries, showIpa, stars, onToggle
                 levelLabel={levelLabels.get(entry.level) ?? entry.level}
                 starred={stars.has(entry.id)}
                 showIpa={showIpa}
-                hideMeaning={hideMeaning}
+                hideMeaning={hideMeaning && !grammar}
                 onToggleStar={onToggleStar}
                 onOpen={open}
               />

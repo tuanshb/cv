@@ -104,3 +104,34 @@ p câu tiếng Việt | gợi ý | đáp án | đáp án khác
 fam từ cùng gốc | từ loại | nghĩa
 q medium | điểm chưa chắc
 ```
+
+## Bài học ngữ pháp
+
+Lệnh `qc` ghi thêm tên bộ `grammar`. Mỗi bài có 2-4 phần lý thuyết, 6-8 ví dụ, 3-5 lỗi thường gặp và đúng 10 câu luyện: 4 điền chỗ trống, 3 viết lại, 3 dịch.
+
+```
+npx tsx scripts/content/compile-grammar.ts nhap.txt data-src/grammar/lessons/01-10.json
+```
+
+```
+#66
+goal học xong làm được gì
+pre 21, 30                                      (chủ điểm nên học trước)
+next 72                                         (chủ điểm học tiếp)
+s tên phần lý thuyết                            (các dòng f, t, ok, e, h, r dưới đây thuộc phần đó)
+f công thức
+t đoạn giải thích
+ok ghi chú nền xanh
+e câu tiếng Anh | bản dịch
+h cột | cột | cột                               (mở bảng)
+r ô | ô | ô                                     (một hàng của bảng)
+x câu | bản dịch | khung câu | ý ;; ý | từ, từ  (từ phải có trong Vocab 5000)
+w câu sai | câu đúng | vì sao
+tip mẹo nhớ
+pf câu có ___ | gợi ý | đáp án ;; đáp án khác | giải thích
+pr câu gốc (Mở đầu...) | gợi ý | đáp án ;; đáp án khác | giải thích
+pt câu tiếng Việt | gợi ý | đáp án ;; đáp án khác | giải thích
+q medium | điểm chưa chắc
+```
+
+Chữ giữa hai dấu `**` được in đậm. Máy so đáp án không phân biệt hoa thường, dấu câu và cách viết tắt, nên không cần ghi cả `don't` lẫn `do not`.

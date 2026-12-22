@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { buildWords, checkCatalog, checkWordLesson, checkWords, readWords, wordLinks } from '../scripts/lib/words'
 import { wordTexts } from '../src/lib/audio-pack'
 import type { PhraseEntry, WordLesson } from '../src/lib/types'
-import { meaningPattern, phrasePattern, split, targetPattern } from '../src/lib/words'
+import { meaningPattern, phrasePattern, posLabel, split, targetPattern } from '../src/lib/words'
 
 const src = readWords('vocab-5000')
 const mess = src.lessons.find((l) => l.id === 5)
@@ -27,11 +27,15 @@ describe('danh mục Vocab 5000', () => {
 })
 
 describe('bài học theo nghĩa', () => {
-  it('bài mẫu mess đủ 3 nghĩa, 3 hình', () => {
+  it('bài mẫu mess đủ 3 nghĩa, tạm thời không kèm hình', () => {
     expect(checkWordLesson(mess, seed)).toEqual([])
-    const shard = JSON.parse(buildWords(src)['lessons/0001-0100.json'] ?? '[]') as WordLesson[]
-    const images = shard.find((l) => l.id === 5)?.senses.map((s) => s.image.src)
-    expect(images).toEqual([1, 2, 3].map((n) => expect.stringMatching(`^0005-${n}\\.webp\\?v=\\w{8}$`)))
+    expect(posLabel(mess.senses)).toBe('(n, v)')
+    const shardOf = (images: Record<string, string>) => {
+      const shard = JSON.parse(buildWords({ ...src, images })['lessons/0001-0100.json'] ?? '[]') as WordLesson[]
+      return shard.find((l) => l.id === 5)?.senses.map((s) => s.image.src)
+    }
+    expect(shardOf({})).toEqual([undefined, undefined, undefined])
+    expect(shardOf({ '0005-2.webp': 'abcd1234' })).toEqual([undefined, '0005-2.webp?v=abcd1234', undefined])
   })
   it('phải giữ đúng số nghĩa của danh mục và 3 câu luyện', () => {
     const copy = structuredClone(mess)

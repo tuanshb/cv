@@ -1,0 +1,93 @@
+{
+  "version": "b7e862b8a666",
+  "total": 93,
+  "levels": [
+    {
+      "id": "A1",
+      "label": "A1"
+    },
+    {
+      "id": "A2",
+      "label": "A2"
+    },
+    {
+      "id": "B1",
+      "label": "B1"
+    },
+    {
+      "id": "B2",
+      "label": "B2"
+    },
+    {
+      "id": "C1",
+      "label": "C1"
+    }
+  ],
+  "types": [],
+  "situations": [
+    "Cấu trúc câu",
+    "Đại từ",
+    "Danh từ",
+    "Mạo từ",
+    "Từ hạn định",
+    "Thì",
+    "Giới từ",
+    "Trạng từ",
+    "Liên từ",
+    "Modal verbs",
+    "So sánh",
+    "Tính từ",
+    "Hòa hợp S–V",
+    "To V và V-ing",
+    "Bị động",
+    "Điều kiện",
+    "Mệnh đề",
+    "Cấu tạo từ",
+    "Câu tường thuật",
+    "Nhấn mạnh",
+    "Đảo ngữ",
+    "Giả định"
+  ],
+  "shardSize": 100,
+  "shards": {
+    "0001-0100.json": 18
+  },
+  "audio": {
+    "0001-f.bin": "3a017184",
+    "0001-m.bin": "7d3ad8e9",
+    "0002-f.bin": "1ef2ba24",
+    "0002-m.bin": "8c0535df",
+    "0003-f.bin": "4abe0f4d",
+    "0003-m.bin": "d63cabc5",
+    "0004-f.bin": "e880002c",
+    "0004-m.bin": "966460e2",
+    "0005-f.bin": "a447cd13",
+    "0005-m.bin": "5b795f2e",
+    "0006-f.bin": "a0d1dd3e",
+    "0006-m.bin": "e97a90b6",
+    "0007-f.bin": "253e7462",
+    "0007-m.bin": "3faf9fe3",
+    "0008-f.bin": "d7e2dc21",
+    "0008-m.bin": "4cbd85a6",
+    "0009-f.bin": "e79624ae",
+    "0009-m.bin": "2fac8514",
+    "0010-f.bin": "208e7da1",
+    "0010-m.bin": "dfe4168a",
+    "0011-f.bin": "803412f7",
+    "0011-m.bin": "2a267d27",
+    "0012-f.bin": "87761245",
+    "0012-m.bin": "b18d69bd",
+    "0013-f.bin": "41fbe740",
+    "0013-m.bin": "78049f18",
+    "0014-f.bin": "fd2933b4",
+    "0014-m.bin": "bde19824",
+    "0015-f.bin": "f48f5a3f",
+    "0015-m.bin": "dc9ce1a5",
+    "0016-f.bin": "e36af657",
+    "0016-m.bin": "a35603c4",
+    "0017-f.bin": "432ed89f",
+    "0017-m.bin": "cd04b6c8",
+    "0066-f.bin": "7e17edae",
+    "0066-m.bin": "4f741e0a"
+  }
+}

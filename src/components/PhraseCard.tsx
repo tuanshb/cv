@@ -1,8 +1,9 @@
 import { memo, useState } from 'react'
+import { useCollectionKind } from '../hooks/useCollectionKind'
 import { hasLesson } from '../lib/filter'
 import type { PhraseEntry } from '../lib/types'
 import { SpeakButton, StarButton } from './IconButtons'
-import { LessonIdContext } from './LessonIdContext'
+import { LessonRefContext } from './LessonRefContext'
 import { LevelBadge } from './LevelBadge'
 import { PhraseTitle } from './PhraseTitle'
 
@@ -26,7 +27,8 @@ export const PhraseCard = memo(function PhraseCard({
   onToggleStar,
   onOpen,
 }: Props) {
-  const { id, phrase, level, meanings, ipa, ipaTokens } = entry
+  const { id, phrase, en, level, meanings, ipa, ipaTokens } = entry
+  const { collection } = useCollectionKind()
   const [shown, setShown] = useState(false)
   return (
     <li className="relative flex gap-1 rounded-xl border border-l-[5px] border-line border-l-navy bg-surface py-3 pr-1.5 pl-3.5 shadow-sm shadow-navy/5 hover:border-link/40 hover:border-l-navy">
@@ -40,7 +42,7 @@ export const PhraseCard = memo(function PhraseCard({
             </span>
           )}
         </div>
-        <h2 lang="en" className="mt-1 text-lg leading-snug font-bold break-words text-heading">
+        <h2 lang={en ? undefined : 'en'} className="mt-1 text-lg leading-snug font-bold break-words text-heading">
           {/* Vùng bấm của nút phủ cả thẻ; nút sao và loa nằm trên lớp này. */}
           <button
             type="button"
@@ -55,6 +57,11 @@ export const PhraseCard = memo(function PhraseCard({
             /{ipa}/
           </p>
         )}
+        {en && (
+          <p lang="en" className="text-[15px] text-muted">
+            {en}
+          </p>
+        )}
         {hideMeaning && !shown ? (
           <button
             type="button"
@@ -63,8 +70,8 @@ export const PhraseCard = memo(function PhraseCard({
           >
             Xem nghĩa
           </button>
-        ) : meanings.length === 1 ? (
-          <p className="mt-1 text-[15px] text-soft">{meanings[0]}</p>
+        ) : meanings.length <= 1 ? (
+          meanings[0] && <p className="mt-1 text-[15px] text-soft">{meanings[0]}</p>
         ) : (
           <ol className="mt-1 list-decimal space-y-0.5 pl-5 text-[15px] text-soft">
             {meanings.map((m) => (
@@ -75,9 +82,9 @@ export const PhraseCard = memo(function PhraseCard({
       </div>
       <div className="z-10 flex shrink-0 flex-col self-start">
         <StarButton phrase={phrase} starred={starred} onToggle={() => onToggleStar(id)} />
-        <LessonIdContext value={id}>
-          <SpeakButton text={phrase} />
-        </LessonIdContext>
+        <LessonRefContext value={collection && { collection: collection.id, id }}>
+          <SpeakButton text={en ?? phrase} />
+        </LessonRefContext>
       </div>
     </li>
   )

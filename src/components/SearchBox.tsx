@@ -9,8 +9,8 @@ interface Props {
 
 export function SearchBox({ value, onChange }: Props) {
   const input = useRef<HTMLInputElement>(null)
-  const { words } = useCollectionKind()
-  const label = words ? 'Tìm từ hoặc nghĩa' : 'Tìm cụm từ hoặc nghĩa'
+  const { words, grammar } = useCollectionKind()
+  const label = grammar ? 'Tìm chủ điểm' : words ? 'Tìm từ hoặc nghĩa' : 'Tìm cụm từ hoặc nghĩa'
   return (
     <div className="relative">
       <Search

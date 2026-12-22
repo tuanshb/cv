@@ -26,8 +26,9 @@ from kokoro_onnx import Kokoro
 
 VOICES = {"female": "af_heart", "male": "am_michael"}
 OUT = Path("public/audio")
-# Chữ bộ đọc phát âm sai: "24/7" bị đọc thành "twenty-four slash seven".
-SPOKEN = {"24/7": "twenty-four seven"}
+# Chữ bộ đọc phát âm sai: "24/7" bị đọc thành "twenty-four slash seven", "vs." thành "V S",
+# còn chữ cái A đứng thay cho một vật bị đọc như mạo từ "a".
+SPOKEN = {"24/7": "twenty-four seven", " vs. ": " versus ", "is A ": "is eigh ", "of A and": "of eigh and"}
 
 
 def read_pack(path: Path) -> dict[str, bytes]:

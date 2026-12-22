@@ -154,6 +154,7 @@ const WEAK: Record<string, string> = {
   an: 'ən',
   and: 'ən ənd',
   your: 'jər',
+  here: 'hɪr',
   you: 'jə',
   can: 'kən',
   at: 'ət',
@@ -194,6 +195,7 @@ export function ipaMatches(word: string, ipa: string): boolean | null {
     .toLowerCase()
     .replace(/[’]/g, "'")
     .replace(/^[^a-z']+|[^a-z']+$/g, '')
+    .replace(/^vs$/, 'versus')
   const dict = dictionary as Record<string, string | undefined>
   const known: string[] = []
   for (let i = 0; ; i++) {
@@ -237,7 +239,7 @@ const viWords = new Set(
     .split('\n')
     .map((w) => toneless(w.split('/')[0] ?? '')),
 )
-for (const w of ['phượt', 'trừu', 'ing', 'ừm', 'nguôi', 'ngoai', 'cược', 'cún', 'nghía', 'điềm']) viWords.add(toneless(w))
+for (const w of ['phượt', 'trừu', 'ing', 'ừm', 'nguôi', 'ngoai', 'cược', 'cún', 'nghía', 'điềm', 'sạc']) viWords.add(toneless(w))
 
 /** "hoà" và "hòa" đều đúng: đưa dấu thanh về cuối để so như nhau. */
 function toneless(word: string): string {

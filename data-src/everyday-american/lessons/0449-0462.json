@@ -1,0 +1,3540 @@
+[
+ {
+  "id": 449,
+  "phrase": "to move up",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tə muv ʌp/",
+   "ipaTokens": [
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "move",
+     "ipa": "muv"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up. Âm v của move nối sang up."
+  },
+  "meanings": [
+   {
+    "vi": "Thăng tiến, lên cao hơn",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Nhích lên, tiến lên phía trước",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Dời lên sớm hơn",
+    "register": "trung tính",
+    "note": "Nói về lịch, cuộc hẹn."
+   }
+  ],
+  "explanation": {
+   "core": "Up là lên. Lên bậc trong công ty, lên phía đầu hàng, hoặc với lịch hẹn thì là kéo lên gần hiện tại hơn, tức sớm hơn.",
+   "usagePatterns": [
+    {
+     "pattern": "move up",
+     "note": "Thăng tiến, nhích lên.",
+     "example": {
+      "en": "She moved up fast.",
+      "vi": "Cô ấy thăng tiến nhanh.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "moved: quá khứ có quy tắc",
+        "fast: nhanh, là trạng từ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "move up to + vị trí",
+     "note": "Lên tới đâu.",
+     "example": {
+      "en": "We moved up to second place.",
+      "vi": "Tụi tôi vươn lên hạng nhì.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "to + vị trí",
+        "second place không có the"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "move + lịch + up",
+     "note": "Dời sớm hơn.",
+     "example": {
+      "en": "Can we move the meeting up?",
+      "vi": "Mình dời cuộc họp sớm hơn được không?",
+      "grammar": {
+       "structure": "Câu hỏi với Can we",
+       "points": [
+        "the meeting đứng giữa được",
+        "up: sớm hơn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dời lịch trễ hơn là push back hoặc move back.",
+    "Move up in the world là làm ăn khấm khá, địa vị cao hơn."
+   ],
+   "commonMistakes": [
+    "Hiểu move the meeting up là dời trễ hơn. Ngược lại, là sớm hơn.",
+    "Đặt đại từ sau up: “move up it”. Phải là move it up."
+   ],
+   "contrasts": [
+    {
+     "phrase": "move on",
+     "difference": "Move on là bước tiếp, chuyển sang chuyện khác."
+    },
+    {
+     "phrase": "move in",
+     "difference": "Move in là dọn vào ở."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "get promoted",
+     "nuance": "Được thăng chức."
+    },
+    {
+     "phrase": "advance",
+     "nuance": "Tiến lên, trang trọng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "move down",
+     "nuance": "Tụt xuống, nhích xuống."
+    },
+    {
+     "phrase": "push back",
+     "nuance": "Dời lại trễ hơn."
+    }
+   ],
+   "collocations": [
+    "move up the ladder",
+    "move up in line",
+    "move the date up",
+    "move up a level"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "move up",
+    "moves up",
+    "moved up",
+    "moving up"
+   ],
+   "grammarNote": "Nghĩa thăng tiến, nhích lên thì không có tân ngữ. Nghĩa dời lịch thì tách được."
+  },
+  "examples": [
+   {
+    "en": "He moved up from cashier to manager.",
+    "vi": "Anh ấy đi từ thu ngân lên quản lý.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "from... to: từ... lên",
+      "cashier: thu ngân"
+     ]
+    }
+   },
+   {
+    "en": "The line is moving up. Pay attention!",
+    "vi": "Hàng nhích lên rồi kìa. Để ý đi!",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, rồi mệnh lệnh",
+     "points": [
+      "pay attention: chú ý",
+      "The line: hàng người"
+     ]
+    }
+   },
+   {
+    "en": "They moved the wedding up to June.",
+    "vi": "Họ dời đám cưới sớm lên tháng Sáu.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "the wedding đứng giữa",
+      "to + mốc mới"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "It's hard to move up in a small company.",
+    "vi": "Ở công ty nhỏ khó mà thăng tiến.",
+    "grammar": {
+     "structure": "It's + tính từ + to + động từ",
+     "points": [
+      "hard to: khó",
+      "in a small company: trong công ty nhỏ"
+     ]
+    }
+   },
+   {
+    "en": "Can you move up a little? I can't close the door.",
+    "vi": "Bạn nhích lên chút được không? Tôi đóng cửa không được.",
+    "grammar": {
+     "structure": "Câu hỏi với Can you",
+     "points": [
+      "a little: một chút",
+      "can't + động từ"
+     ]
+    }
+   },
+   {
+    "en": "Our song moved up to number four.",
+    "vi": "Bài của tụi tôi lên hạng tư rồi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "to number four: tới hạng tư",
+      "Our song: bài hát của tụi tôi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người xếp hàng mua bánh mì",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The line moved up! Go!",
+      "vi": "Hàng nhích lên rồi! Đi đi!"
+     },
+     {
+      "speaker": "B",
+      "en": "One person. In twenty minutes.",
+      "vi": "Được một người. Trong hai mươi phút."
+     },
+     {
+      "speaker": "A",
+      "en": "It's the best bread in town.",
+      "vi": "Bánh ngon nhất thành phố mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Nhắc nhở và than",
+     "points": [
+      "twenty minutes: hai mươi phút",
+      "one person: một người"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She got a better position at work.",
+     "hint": "Dùng at work.",
+     "sampleAnswer": "She moved up at work."
+    },
+    {
+     "prompt": "Let's have the party earlier.",
+     "hint": "Bắt đầu bằng Let's.",
+     "sampleAnswer": "Let's move the party up."
+    },
+    {
+     "prompt": "Take one step forward, please.",
+     "hint": "Dùng a step.",
+     "sampleAnswer": "Move up a step, please."
+    }
+   ],
+   "sampleSentences": [
+    "I want to move up in this company.",
+    "The dentist moved my appointment up."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 450,
+  "phrase": "to be behind",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tə bi bɪˈhaɪnd/",
+   "ipaTokens": [
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "be",
+     "ipa": "bi"
+    },
+    {
+     "word": "behind",
+     "ipa": "bɪˈhaɪnd"
+    }
+   ],
+   "stressNote": "Nhấn vào HIND."
+  },
+  "meanings": [
+   {
+    "vi": "Chậm trễ, tụt lại",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ủng hộ, đứng sau hậu thuẫn",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đứng sau, là người gây ra",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Behind là phía sau. Đứng sau lịch trình là trễ, đứng sau lưng ai là đỡ cho họ, còn đứng sau một vụ việc là kẻ giật dây.",
+   "usagePatterns": [
+    {
+     "pattern": "be behind on / in + việc",
+     "note": "Trễ việc gì.",
+     "example": {
+      "en": "I'm behind on my homework.",
+      "vi": "Tôi còn thiếu bài tập chưa làm.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "on + việc bị trễ",
+        "I'm = I am"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be behind + người",
+     "note": "Ủng hộ.",
+     "example": {
+      "en": "Your family is behind you.",
+      "vi": "Gia đình luôn ủng hộ bạn.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "is vì family tính là số ít",
+        "you: người được ủng hộ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be behind + sự việc",
+     "note": "Là nguyên nhân, thủ phạm.",
+     "example": {
+      "en": "Who's behind this mess?",
+      "vi": "Ai gây ra đống lộn xộn này?",
+      "grammar": {
+       "structure": "Câu hỏi với be",
+       "points": [
+        "Who's = Who is",
+        "this mess: đống lộn xộn này"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Trong thể thao: We're behind by two points là đang thua hai điểm.",
+    "I'm behind you all the way là câu ủng hộ hết lòng."
+   ],
+   "commonMistakes": [
+    "Nói “I'm behind of schedule”. Không có of: behind schedule.",
+    "Nói “late with my rent” cũng được, nhưng nợ tiền nhà thường nói behind on rent."
+   ],
+   "contrasts": [
+    {
+     "phrase": "fall behind",
+     "difference": "Fall behind là bắt đầu tụt lại, chỉ quá trình."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "be late",
+     "nuance": "Trễ."
+    },
+    {
+     "phrase": "back",
+     "nuance": "Ủng hộ, là động từ: I back you."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "be ahead",
+     "nuance": "Đi trước, dẫn trước."
+    },
+    {
+     "phrase": "be caught up",
+     "nuance": "Đã theo kịp."
+    }
+   ],
+   "collocations": [
+    "be behind schedule",
+    "be behind on rent",
+    "be behind by two points",
+    "be right behind you"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "behind on",
+    "behind schedule",
+    "is behind",
+    "are behind",
+    "was behind",
+    "were behind",
+    "I'm behind",
+    "we're behind",
+    "he's behind",
+    "who's behind"
+   ],
+   "grammarNote": "Be chia theo ngôi và thì. Việc bị trễ đi với on hoặc in, schedule thì không có giới từ."
+  },
+  "examples": [
+   {
+    "en": "We're behind schedule. No lunch break today.",
+    "vi": "Trễ tiến độ rồi. Hôm nay khỏi nghỉ trưa.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "behind schedule: trễ lịch",
+      "lunch break: giờ nghỉ trưa"
+     ]
+    }
+   },
+   {
+    "en": "He's behind on his rent again.",
+    "vi": "Anh ấy lại thiếu tiền nhà.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "on + khoản phải trả",
+      "again: lại"
+     ]
+    }
+   },
+   {
+    "en": "The whole town is behind the team.",
+    "vi": "Cả thị trấn ủng hộ đội bóng.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "The whole + danh từ số ít",
+      "behind: ủng hộ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I think my sister is behind this prank.",
+    "vi": "Tôi nghĩ chị tôi đứng sau trò chơi khăm này.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "prank: trò chơi khăm",
+      "I think: tôi nghĩ"
+     ]
+    }
+   },
+   {
+    "en": "We were behind by ten points, and then we won.",
+    "vi": "Tụi tôi bị dẫn mười điểm, vậy mà thắng.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "by + khoảng cách",
+      "won: quá khứ của win"
+     ]
+    }
+   },
+   {
+    "en": "Whatever you decide, I'm behind you.",
+    "vi": "Bạn quyết sao tôi cũng ủng hộ.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "Whatever: bất cứ điều gì",
+      "behind you: đứng về phía bạn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai bạn học nhắn nhau trước hạn nộp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'm so behind on this essay.",
+      "vi": "Bài luận này tôi trễ quá rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Me too. I'm only on page two.",
+      "vi": "Tôi cũng vậy. Mới tới trang hai."
+     },
+     {
+      "speaker": "A",
+      "en": "I'm on the title.",
+      "vi": "Tôi mới tới cái tựa."
+     }
+    ],
+    "grammar": {
+     "structure": "Lo và an ủi",
+     "points": [
+      "page two: trang hai",
+      "the title: cái tựa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I haven't answered my emails in days.",
+     "hint": "Dùng on.",
+     "sampleAnswer": "I'm behind on my emails."
+    },
+    {
+     "prompt": "The project should be done by now, but it isn't.",
+     "hint": "Dùng schedule.",
+     "sampleAnswer": "The project is behind schedule."
+    },
+    {
+     "prompt": "We support you, Coach.",
+     "hint": "Dùng all.",
+     "sampleAnswer": "We're all behind you, Coach."
+    }
+   ],
+   "sampleSentences": [
+    "I'm two weeks behind on laundry.",
+    "The police know who's behind it."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 451,
+  "phrase": "go without something",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡoʊ wɪˈðaʊt ˈsʌmθɪŋ/",
+   "ipaTokens": [
+    {
+     "word": "go",
+     "ipa": "ɡoʊ"
+    },
+    {
+     "word": "without",
+     "ipa": "wɪˈðaʊt"
+    },
+    {
+     "word": "something",
+     "ipa": "ˈsʌmθɪŋ"
+    }
+   ],
+   "stressNote": "Nhấn vào THOUT."
+  },
+  "meanings": [
+   {
+    "vi": "Nhịn, chịu thiếu, sống mà không có",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Go ở đây là trải qua một khoảng thời gian. Without là không có. Trải qua ngày tháng mà thiếu thứ mình cần hoặc muốn: nhịn ăn, nhịn ngủ, không điện thoại.",
+   "usagePatterns": [
+    {
+     "pattern": "go without + danh từ",
+     "note": "Nhịn, thiếu thứ gì.",
+     "example": {
+      "en": "I can't go without coffee.",
+      "vi": "Tôi không nhịn cà phê được.",
+      "grammar": {
+       "structure": "can't + động từ",
+       "points": [
+        "without + danh từ",
+        "go: động từ nguyên mẫu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "go + thời gian + without + danh từ / V-ing",
+     "note": "Nêu bao lâu.",
+     "example": {
+      "en": "He went two days without sleep.",
+      "vi": "Anh ấy thức suốt hai ngày.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "went: quá khứ của go",
+        "two days đứng giữa"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "go without",
+     "note": "Không cần nêu vật.",
+     "example": {
+      "en": "There's no sugar. We'll go without.",
+      "vi": "Hết đường rồi. Mình chịu vậy.",
+      "grammar": {
+       "structure": "Hiện tại đơn, rồi tương lai đơn",
+       "points": [
+        "bỏ danh từ vì đã rõ",
+        "We'll = We will"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "It goes without saying là câu khác: chuyện hiển nhiên, khỏi cần nói.",
+    "Hay dùng khi kể về thời khó khăn của ông bà, cha mẹ."
+   ],
+   "commonMistakes": [
+    "Dùng to + động từ sau without: “without to sleep”. Phải là without sleeping.",
+    "Dùng khi bỏ hẳn thói quen. Bỏ hẳn là give up, quit."
+   ],
+   "contrasts": [
+    {
+     "phrase": "do without",
+     "difference": "Do without là xoay xở được dù không có, gần như nhau."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "do without",
+     "nuance": "Không có cũng xong."
+    },
+    {
+     "phrase": "give up",
+     "nuance": "Từ bỏ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "have plenty of",
+     "nuance": "Có dư dả."
+    }
+   ],
+   "collocations": [
+    "go without food",
+    "go without sleep",
+    "go without saying a word",
+    "have to go without"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "go without",
+    "went without",
+    "going without",
+    "goes without",
+    "go a day without",
+    "gone without",
+    "went two days without"
+   ],
+   "grammarNote": "Go, went, gone. Khoảng thời gian đứng giữa go và without."
+  },
+  "examples": [
+   {
+    "en": "My phone can go three days without a charge.",
+    "vi": "Điện thoại tôi ba ngày mới phải sạc.",
+    "grammar": {
+     "structure": "can + động từ",
+     "points": [
+      "three days đứng giữa",
+      "a charge: một lần sạc"
+     ]
+    }
+   },
+   {
+    "en": "I can't go a day without calling my mom.",
+    "vi": "Ngày nào tôi cũng phải gọi cho mẹ mới được.",
+    "grammar": {
+     "structure": "can't + động từ, without + V-ing",
+     "points": [
+      "a day: một ngày",
+      "calling: V-ing sau without"
+     ]
+    }
+   },
+   {
+    "en": "Camels can go without water for weeks.",
+    "vi": "Lạc đà nhịn nước được cả mấy tuần.",
+    "grammar": {
+     "structure": "can + động từ",
+     "points": [
+      "for weeks: nhiều tuần",
+      "water không đếm được"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We went without heat all weekend.",
+    "vi": "Cả cuối tuần nhà tôi không có sưởi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "went: quá khứ của go",
+      "heat: hệ thống sưởi"
+     ]
+    }
+   },
+   {
+    "en": "She went without lunch to finish the report.",
+    "vi": "Cô ấy nhịn trưa để làm xong báo cáo.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ",
+     "points": [
+      "to finish: để làm xong",
+      "lunch không có a"
+     ]
+    }
+   },
+   {
+    "en": "My kids can't go an hour without fighting.",
+    "vi": "Mấy đứa con tôi không yên nổi một tiếng.",
+    "grammar": {
+     "structure": "can't + động từ, without + V-ing",
+     "points": [
+      "an hour đứng giữa",
+      "fighting: cãi nhau"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn thử thách nhau",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Let's go a whole day without our phones.",
+      "vi": "Mình thử nguyên ngày không điện thoại đi."
+     },
+     {
+      "speaker": "B",
+      "en": "Deal. How will we know when it's over?",
+      "vi": "Chốt. Sao biết khi nào hết giờ?"
+     },
+     {
+      "speaker": "A",
+      "en": "I'll set a timer on my phone.",
+      "vi": "Tôi hẹn giờ trên điện thoại."
+     }
+    ],
+    "grammar": {
+     "structure": "Thách và thua",
+     "points": [
+      "a whole day: nguyên một ngày",
+      "set a timer: hẹn giờ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He didn't eat breakfast today.",
+     "hint": "Dùng quá khứ của go.",
+     "sampleAnswer": "He went without breakfast today."
+    },
+    {
+     "prompt": "I need my glasses every minute.",
+     "hint": "Dùng can't.",
+     "sampleAnswer": "I can't go a minute without my glasses."
+    },
+    {
+     "prompt": "There's no butter left, so we won't have any.",
+     "hint": "Dùng We'll have to.",
+     "sampleAnswer": "There's no butter left. We'll have to go without."
+    }
+   ],
+   "sampleSentences": [
+    "Could you go a week without social media?",
+    "My grandparents went without a lot of things."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 452,
+  "phrase": "give away",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡɪv əˈweɪ/",
+   "ipaTokens": [
+    {
+     "word": "give",
+     "ipa": "ɡɪv"
+    },
+    {
+     "word": "away",
+     "ipa": "əˈweɪ"
+    }
+   ],
+   "stressNote": "Nhấn vào WAY. Give nối liền sang away."
+  },
+  "meanings": [
+   {
+    "vi": "Cho đi, tặng không",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Làm lộ, để lộ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đưa cô dâu vào lễ đường",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Give là cho, away là đi khỏi mình. Đồ cho đi thì hết là của mình, bí mật cho đi thì lộ, còn ngày cưới thì người cha trao con gái cho chú rể.",
+   "usagePatterns": [
+    {
+     "pattern": "give away + đồ",
+     "note": "Cho, tặng.",
+     "example": {
+      "en": "They're giving away free samples.",
+      "vi": "Họ đang phát hàng mẫu miễn phí.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn",
+       "points": [
+        "free samples: hàng mẫu",
+        "giving: bỏ e thêm ing"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "give + it / them + away",
+     "note": "Dùng đại từ.",
+     "example": {
+      "en": "I don't need these. I'll give them away.",
+      "vi": "Tôi không cần mấy cái này. Tôi sẽ đem cho.",
+      "grammar": {
+       "structure": "Hiện tại đơn, rồi tương lai đơn",
+       "points": [
+        "them đứng giữa",
+        "I'll = I will"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "give away + bí mật",
+     "note": "Làm lộ.",
+     "example": {
+      "en": "Don't give away the ending!",
+      "vi": "Đừng tiết lộ đoạn kết!",
+      "grammar": {
+       "structure": "Mệnh lệnh phủ định",
+       "points": [
+        "the ending: đoạn kết",
+        "Don't + động từ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Your face gives it away nghĩa là nhìn mặt bạn là biết ngay.",
+    "Danh từ giveaway là quà tặng khuyến mãi, hoặc dấu hiệu làm lộ."
+   ],
+   "commonMistakes": [
+    "Đặt đại từ cuối: “give away it”. Phải là give it away.",
+    "Nói “give away for free” không sai, nhưng give away đã là miễn phí rồi."
+   ],
+   "contrasts": [
+    {
+     "phrase": "give up",
+     "difference": "Give up là bỏ cuộc."
+    },
+    {
+     "phrase": "give back",
+     "difference": "Give back là trả lại."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "donate",
+     "nuance": "Quyên tặng."
+    },
+    {
+     "phrase": "reveal",
+     "nuance": "Tiết lộ, trang trọng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "keep",
+     "nuance": "Giữ lại."
+    }
+   ],
+   "collocations": [
+    "give away old clothes",
+    "give away a secret",
+    "give the bride away",
+    "give away the ending"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "gave away",
+    "giving away",
+    "gives away",
+    "given away",
+    "gave it away"
+   ],
+   "grammarNote": "Tách được, đại từ đứng giữa. Give, gave, given."
+  },
+  "examples": [
+   {
+    "en": "We gave away our old couch.",
+    "vi": "Nhà tôi cho cái ghế sofa cũ rồi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "gave: quá khứ của give",
+      "our old couch: sofa cũ của nhà"
+     ]
+    }
+   },
+   {
+    "en": "Your smile gave you away.",
+    "vi": "Bạn cười là lộ ngay.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "you đứng giữa gave và away",
+      "Your smile: chủ ngữ"
+     ]
+    }
+   },
+   {
+    "en": "Her uncle gave her away at the wedding.",
+    "vi": "Ở đám cưới, chú cô ấy dắt cô ấy vào lễ đường.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "her đứng giữa",
+      "at the wedding: ở đám cưới"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Somebody gave away our surprise party.",
+    "vi": "Ai đó làm lộ vụ tiệc bất ngờ rồi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "Somebody: ai đó",
+      "surprise party: tiệc bất ngờ"
+     ]
+    }
+   },
+   {
+    "en": "The bakery gives away bread at closing time.",
+    "vi": "Tiệm bánh phát bánh mì miễn phí lúc đóng cửa.",
+    "grammar": {
+     "structure": "Hiện tại đơn, thói quen",
+     "points": [
+      "gives: thêm s",
+      "closing time: giờ đóng cửa"
+     ]
+    }
+   },
+   {
+    "en": "I'd never give away your secret.",
+    "vi": "Tôi không bao giờ để lộ bí mật của bạn.",
+    "grammar": {
+     "structure": "would + động từ",
+     "points": [
+      "I'd = I would",
+      "never đứng giữa would và động từ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em giấu quà cho mẹ",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Mom's coming. Don't give it away.",
+      "vi": "Mẹ tới kìa. Đừng để lộ nha."
+     },
+     {
+      "speaker": "B",
+      "en": "I won't. Act normal.",
+      "vi": "Không đâu. Cứ tự nhiên."
+     },
+     {
+      "speaker": "A",
+      "en": "Hi, Mom!",
+      "vi": "Chào mẹ!"
+     },
+     {
+      "speaker": "B",
+      "en": "We didn't buy you a present!",
+      "vi": "Tụi con đâu có mua quà cho mẹ!"
+     }
+    ],
+    "grammar": {
+     "structure": "Dặn dò và lỡ miệng",
+     "points": [
+      "Act normal: cứ tự nhiên",
+      "a present: một món quà"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I donated my winter coats.",
+     "hint": "Dùng quá khứ của give.",
+     "sampleAnswer": "I gave away my winter coats."
+    },
+    {
+     "prompt": "Don't tell people the answer.",
+     "hint": "Dùng the answer.",
+     "sampleAnswer": "Don't give away the answer."
+    },
+    {
+     "prompt": "You can have this bike. I don't want money for it.",
+     "hint": "Bắt đầu bằng I'm.",
+     "sampleAnswer": "I'm giving away this bike."
+    }
+   ],
+   "sampleSentences": [
+    "The store is giving away T-shirts today.",
+    "His red face gave him away."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 453,
+  "phrase": "intense",
+  "level": "A",
+  "type": "other",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Nói về người khác"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɪnˈtɛns/",
+   "ipaTokens": [
+    {
+     "word": "intense",
+     "ipa": "ɪnˈtɛns"
+    }
+   ],
+   "stressNote": "Nhấn vào TENSE."
+  },
+  "meanings": [
+   {
+    "vi": "Dữ dội, rất mạnh",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Căng, kịch tính",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Nghiêm quá, dữ quá (nói về người)",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Intense là ở mức rất cao, dồn nén lại. Cơn đau intense là đau dữ, trận đấu intense là căng tới nghẹt thở, còn người intense là người lúc nào cũng hừng hực, dễ làm người khác ngợp.",
+   "usagePatterns": [
+    {
+     "pattern": "be intense",
+     "note": "Mô tả mức độ.",
+     "example": {
+      "en": "The heat was intense.",
+      "vi": "Nóng kinh khủng.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "intense đứng sau be",
+        "The heat: cái nóng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "intense + danh từ",
+     "note": "Đứng trước danh từ.",
+     "example": {
+      "en": "It was an intense game.",
+      "vi": "Trận đấu căng thật.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "an vì intense bắt đầu bằng nguyên âm",
+        "game: trận đấu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "người + be + so / a little intense",
+     "note": "Nói về tính cách.",
+     "example": {
+      "en": "My boss is a little intense.",
+      "vi": "Sếp tôi hơi dữ.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "a little: hơi, nói cho nhẹ",
+        "tính từ sau be"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nói a little intense về ai thường là cách chê khéo.",
+    "Khen phim, trò chơi là intense nghĩa là gay cấn, cuốn."
+   ],
+   "commonMistakes": [
+    "Nhầm với intensive. Intensive là chuyên sâu, dồn dập: an intensive course.",
+    "Dùng để nói đông người. Đông là crowded."
+   ],
+   "contrasts": [
+    {
+     "phrase": "intensive",
+     "difference": "Intensive nói về khoá học, chăm sóc đặc biệt."
+    },
+    {
+     "phrase": "tense",
+     "difference": "Tense là căng thẳng, lo lắng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "strong",
+     "nuance": "Mạnh."
+    },
+    {
+     "phrase": "extreme",
+     "nuance": "Cực độ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "mild",
+     "nuance": "Nhẹ."
+    },
+    {
+     "phrase": "relaxed",
+     "nuance": "Thoải mái, dễ chịu."
+    }
+   ],
+   "collocations": [
+    "intense pain",
+    "intense heat",
+    "an intense workout",
+    "an intense look"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "intensely (trạng từ)"
+   ],
+   "grammarNote": "Tính từ, đứng trước danh từ hoặc sau be. Trạng từ là intensely."
+  },
+  "examples": [
+   {
+    "en": "That workout was so intense, I couldn't walk.",
+    "vi": "Buổi tập đó nặng tới mức tôi đi không nổi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, couldn't + động từ",
+     "points": [
+      "so + tính từ: tới mức",
+      "walk: đi bộ"
+     ]
+    }
+   },
+   {
+    "en": "She felt an intense pain in her tooth.",
+    "vi": "Cô ấy thấy răng đau dữ dội.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "felt: quá khứ của feel",
+      "an + intense"
+     ]
+    }
+   },
+   {
+    "en": "He's a nice guy, but he's kind of intense.",
+    "vi": "Anh ấy tốt, nhưng hơi dữ dội quá.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "kind of: hơi hơi",
+      "nice guy: người tốt"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The last ten minutes of the movie are intense!",
+    "vi": "Mười phút cuối phim căng thật sự!",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "minutes số nhiều nên dùng are",
+      "the last + số + danh từ"
+     ]
+    }
+   },
+   {
+    "en": "There was intense pressure to finish on time.",
+    "vi": "Áp lực phải xong đúng hạn rất lớn.",
+    "grammar": {
+     "structure": "There was + danh từ",
+     "points": [
+      "pressure không đếm được nên không có an",
+      "on time: đúng hạn"
+     ]
+    }
+   },
+   {
+    "en": "Why is your cat giving me that intense look?",
+    "vi": "Sao con mèo của bạn nhìn tôi dữ vậy?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn",
+     "points": [
+      "give someone a look: nhìn ai",
+      "look: cái nhìn, danh từ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn chơi cờ tỷ phú",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You owe me six hundred dollars. Pay me.",
+      "vi": "Bạn nợ tôi sáu trăm đô. Trả đi."
+     },
+     {
+      "speaker": "B",
+      "en": "Relax. You're so intense.",
+      "vi": "Thư giãn đi. Bạn dữ quá."
+     },
+     {
+      "speaker": "A",
+      "en": "It's a board game. There are no friends.",
+      "vi": "Đây là trò chơi. Không có bạn bè gì hết."
+     }
+    ],
+    "grammar": {
+     "structure": "Trêu và cãi",
+     "points": [
+      "It's a board game: trò chơi trên bàn thôi",
+      "Pay me: trả tiền cho tôi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The smell in that room was extremely strong.",
+     "hint": "Bỏ extremely strong.",
+     "sampleAnswer": "The smell in that room was intense."
+    },
+    {
+     "prompt": "The final match was very exciting and close.",
+     "hint": "Dùng such an.",
+     "sampleAnswer": "The final match was such an intense game."
+    },
+    {
+     "prompt": "Your coach is too serious.",
+     "hint": "Dùng a little.",
+     "sampleAnswer": "Your coach is a little intense."
+    }
+   ],
+   "sampleSentences": [
+    "The first week of training was intense.",
+    "I love intense colors in paintings."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 454,
+  "phrase": "chance for / chance to / chance of",
+  "level": "A",
+  "type": "collocation",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tʃæns fər tʃæns tə tʃæns əv/",
+   "ipaTokens": [
+    {
+     "word": "chance",
+     "ipa": "tʃæns"
+    },
+    {
+     "word": "for",
+     "ipa": "fər"
+    },
+    {
+     "word": "chance",
+     "ipa": "tʃæns"
+    },
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "chance",
+     "ipa": "tʃæns"
+    },
+    {
+     "word": "of",
+     "ipa": "əv"
+    }
+   ],
+   "stressNote": "Nhấn vào chance. Các giới từ đọc lướt."
+  },
+  "meanings": [
+   {
+    "vi": "Cơ hội cho ai, cho điều gì (chance for)",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Cơ hội làm gì (chance to)",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Khả năng xảy ra (chance of)",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cùng một chữ chance, giới từ đổi thì nghĩa đổi. For là dành cho, to là để làm, of là bao nhiêu phần trăm xảy ra.",
+   "usagePatterns": [
+    {
+     "pattern": "a chance to + động từ",
+     "note": "Cơ hội làm gì.",
+     "example": {
+      "en": "I got a chance to meet her.",
+      "vi": "Tôi có dịp gặp cô ấy.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "to + động từ nguyên mẫu",
+        "got: quá khứ của get"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a chance of + danh từ / V-ing",
+     "note": "Khả năng xảy ra.",
+     "example": {
+      "en": "There's a chance of rain.",
+      "vi": "Có khả năng mưa.",
+      "grammar": {
+       "structure": "There is + danh từ số ít",
+       "points": [
+        "of + danh từ",
+        "rain không đếm được"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a chance for + người / điều gì",
+     "note": "Cơ hội dành cho.",
+     "example": {
+      "en": "It's a chance for us to talk.",
+      "vi": "Đây là dịp để tụi mình nói chuyện.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "for + người, rồi to + động từ",
+        "us: tụi mình"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nói phần trăm: a fifty percent chance of snow.",
+    "No chance! đứng một mình là đời nào, không đâu."
+   ],
+   "commonMistakes": [
+    "Nói “chance of winning” và “chance to win” lẫn lộn. Of winning là khả năng thắng, to win là được trao dịp để thắng.",
+    "Dùng V-ing sau to: “a chance to meeting”. Phải là a chance to meet."
+   ],
+   "contrasts": [
+    {
+     "phrase": "take a chance",
+     "difference": "Take a chance là liều thử."
+    },
+    {
+     "phrase": "by chance",
+     "difference": "By chance là tình cờ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "opportunity",
+     "nuance": "Cơ hội, trang trọng hơn."
+    },
+    {
+     "phrase": "possibility",
+     "nuance": "Khả năng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "no chance",
+     "nuance": "Không có cửa."
+    }
+   ],
+   "collocations": [
+    "a chance to win",
+    "a good chance of",
+    "a second chance",
+    "a chance for everyone"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "chance for",
+    "chance to",
+    "chance of",
+    "chances of"
+   ],
+   "grammarNote": "Chance to + động từ nguyên mẫu, chance of + danh từ hoặc V-ing, chance for + người hoặc danh từ."
+  },
+  "examples": [
+   {
+    "en": "Give me a chance to explain.",
+    "vi": "Cho tôi cơ hội giải thích.",
+    "grammar": {
+     "structure": "Mệnh lệnh",
+     "points": [
+      "give + người + vật",
+      "explain: động từ nguyên mẫu"
+     ]
+    }
+   },
+   {
+    "en": "What are our chances of winning?",
+    "vi": "Khả năng mình thắng là bao nhiêu?",
+    "grammar": {
+     "structure": "Câu hỏi với be",
+     "points": [
+      "chances of + V-ing",
+      "chances số nhiều hay dùng khi nói khả năng"
+     ]
+    }
+   },
+   {
+    "en": "This is a big chance for our little band.",
+    "vi": "Đây là cơ hội lớn cho ban nhạc nhỏ của tụi mình.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "for + người, nhóm",
+      "little: nhỏ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "There's a thirty percent chance of snow tonight.",
+    "vi": "Tối nay có ba mươi phần trăm khả năng có tuyết.",
+    "grammar": {
+     "structure": "There is + danh từ số ít",
+     "points": [
+      "percent không thêm s",
+      "of + danh từ"
+     ]
+    }
+   },
+   {
+    "en": "I never had a chance to say goodbye.",
+    "vi": "Tôi chưa kịp có dịp nói lời tạm biệt.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "had: quá khứ của have",
+      "to say: để nói"
+     ]
+    }
+   },
+   {
+    "en": "Is there any chance of getting a refund?",
+    "vi": "Có khả năng được hoàn tiền không?",
+    "grammar": {
+     "structure": "Câu hỏi với Is there",
+     "points": [
+      "of + V-ing",
+      "refund: tiền hoàn lại"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn mua vé số",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "What's our chance of winning?",
+      "vi": "Khả năng mình trúng là bao nhiêu?"
+     },
+     {
+      "speaker": "B",
+      "en": "One in ten million.",
+      "vi": "Một phần mười triệu."
+     },
+     {
+      "speaker": "A",
+      "en": "So there's a chance!",
+      "vi": "Vậy là có cửa!"
+     },
+     {
+      "speaker": "B",
+      "en": "There's a better chance of losing the ticket.",
+      "vi": "Khả năng làm mất tấm vé còn cao hơn."
+     }
+    ],
+    "grammar": {
+     "structure": "Mơ mộng và tỉnh táo",
+     "points": [
+      "one in ten million: một phần mười triệu",
+      "the ticket: tấm vé"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "It may rain on Sunday.",
+     "hint": "Dùng There's.",
+     "sampleAnswer": "There's a chance of rain on Sunday."
+    },
+    {
+     "prompt": "The class lets us practice English.",
+     "hint": "Dùng gives us.",
+     "sampleAnswer": "The class gives us a chance to practice English."
+    },
+    {
+     "prompt": "New players can show their skills in this game.",
+     "hint": "Dùng for.",
+     "sampleAnswer": "This game is a chance for new players."
+    }
+   ],
+   "sampleSentences": [
+    "Everybody deserves a chance to try.",
+    "There's a small chance of delays today."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 456,
+  "phrase": "pick it up",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pɪk ɪt ʌp/",
+   "ipaTokens": [
+    {
+     "word": "pick",
+     "ipa": "pɪk"
+    },
+    {
+     "word": "it",
+     "ipa": "ɪt"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up. Ba chữ nối liền, âm t đọc như d."
+  },
+  "meanings": [
+   {
+    "vi": "Nhặt lên, cầm lên",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Nhanh tay lên, tăng tốc",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Nhấc máy, nghe điện thoại",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Pick up là lấy một thứ từ dưới lên. It có thể là món đồ dưới đất, cái điện thoại đang reo, hoặc tốc độ của mình.",
+   "usagePatterns": [
+    {
+     "pattern": "pick it up",
+     "note": "Nhặt lên.",
+     "example": {
+      "en": "You dropped your glove. Pick it up.",
+      "vi": "Bạn làm rơi găng tay. Nhặt lên đi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, rồi mệnh lệnh",
+       "points": [
+        "it: chiếc găng",
+        "dropped: gấp đôi p"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pick it up!",
+     "note": "Giục nhanh lên.",
+     "example": {
+      "en": "Pick it up, team! We're late!",
+      "vi": "Nhanh lên cả đội! Trễ rồi!",
+      "grammar": {
+       "structure": "Mệnh lệnh, rồi hiện tại đơn",
+       "points": [
+        "it: tốc độ",
+        "team: gọi cả đội"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "the phone's ringing, pick it up",
+     "note": "Nghe máy.",
+     "example": {
+      "en": "The phone is ringing. Pick it up!",
+      "vi": "Điện thoại reo kìa. Nghe đi!",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn, rồi mệnh lệnh",
+       "points": [
+        "it: điện thoại",
+        "is ringing: đang reo"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Pick it up còn là học lỏm được: She picked it up from TV.",
+    "Quát người khác Pick it up nghe như huấn luyện viên. Thêm please khi nhờ."
+   ],
+   "commonMistakes": [
+    "Đặt it cuối: “pick up it”. Đại từ luôn đứng giữa.",
+    "Dùng với số nhiều mà giữ it. Nhiều món thì pick them up."
+   ],
+   "contrasts": [
+    {
+     "phrase": "pick up",
+     "difference": "Pick up còn là đón ai, ghé mua gì."
+    },
+    {
+     "phrase": "pick on",
+     "difference": "Pick on là bắt nạt, kiếm chuyện."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "hurry up",
+     "nuance": "Nhanh lên."
+    },
+    {
+     "phrase": "grab it",
+     "nuance": "Cầm lấy."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "put it down",
+     "nuance": "Đặt xuống."
+    }
+   ],
+   "collocations": [
+    "just pick it up",
+    "pick it up off the floor",
+    "pick it up a little",
+    "go pick it up"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "picked it up",
+    "picking it up",
+    "picks it up"
+   ],
+   "grammarNote": "It đứng giữa pick và up. Pick chia theo thì."
+  },
+  "examples": [
+   {
+    "en": "That's my hat. Can you pick it up for me?",
+    "vi": "Nón của tôi đó. Bạn nhặt giùm được không?",
+    "grammar": {
+     "structure": "Hiện tại đơn, câu hỏi với Can you",
+     "points": [
+      "for me: giùm tôi",
+      "it: cái nón"
+     ]
+    }
+   },
+   {
+    "en": "The baby threw the spoon, and I picked it up.",
+    "vi": "Em bé ném cái muỗng, tôi nhặt lên.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "threw: quá khứ của throw",
+      "picked: quá khứ có quy tắc"
+     ]
+    }
+   },
+   {
+    "en": "I saw your name on the screen but didn't pick it up.",
+    "vi": "Tôi thấy tên bạn hiện lên mà không nghe máy.",
+    "grammar": {
+     "structure": "Quá khứ đơn phủ định",
+     "points": [
+      "pick: nguyên mẫu sau didn't",
+      "saw: quá khứ của see"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Pick it up, guys. Only one mile left.",
+    "vi": "Nhanh lên mấy ông. Còn có một dặm nữa thôi.",
+    "grammar": {
+     "structure": "Mệnh lệnh, rồi câu rút gọn",
+     "points": [
+      "left: còn lại",
+      "it: tốc độ"
+     ]
+    }
+   },
+   {
+    "en": "If it falls on the floor, don't pick it up and eat it.",
+    "vi": "Rớt xuống đất rồi thì đừng nhặt lên ăn.",
+    "grammar": {
+     "structure": "If + hiện tại, mệnh lệnh phủ định",
+     "points": [
+      "falls: thêm s",
+      "on the floor: xuống sàn"
+     ]
+    }
+   },
+   {
+    "en": "She found a wallet and picked it up.",
+    "vi": "Cô ấy thấy một cái ví và nhặt lên.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "found: quá khứ của find",
+      "it: cái ví"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai mẹ con trong phòng ngủ bừa bộn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "What's that on the floor?",
+      "vi": "Cái gì dưới sàn vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "That's a sock.",
+      "vi": "Chiếc vớ."
+     },
+     {
+      "speaker": "A",
+      "en": "Pick it up and put it in the basket.",
+      "vi": "Nhặt lên bỏ vào giỏ."
+     },
+     {
+      "speaker": "B",
+      "en": "Can the dog do it? He likes it more.",
+      "vi": "Để con chó làm được không? Nó thích vớ hơn con."
+     }
+    ],
+    "grammar": {
+     "structure": "Ra lệnh và lách luật",
+     "points": [
+      "That's a sock: đó là chiếc vớ",
+      "and put it: rồi để nó"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Your pen fell. Take it from the floor.",
+     "hint": "Dùng it.",
+     "sampleAnswer": "Your pen fell. Pick it up."
+    },
+    {
+     "prompt": "Run faster, everybody!",
+     "hint": "Dùng it.",
+     "sampleAnswer": "Pick it up, everybody!"
+    },
+    {
+     "prompt": "I heard the phone and answered.",
+     "hint": "Dùng quá khứ, dùng it.",
+     "sampleAnswer": "The phone rang, and I picked it up."
+    }
+   ],
+   "sampleSentences": [
+    "You dropped something. Pick it up, please.",
+    "The box is too heavy. I can't pick it up."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 457,
+  "phrase": "pass it on",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pæs ɪt ɑn/",
+   "ipaTokens": [
+    {
+     "word": "pass",
+     "ipa": "pæs"
+    },
+    {
+     "word": "it",
+     "ipa": "ɪt"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào on. Ba chữ nối liền."
+  },
+  "meanings": [
+   {
+    "vi": "Chuyển tiếp, truyền lại",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Lây sang người khác",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Pass là chuyền, on là tiếp tục đi tới. Nhận được rồi thì chuyền tiếp cho người sau: một tin nhắn, một công thức nấu ăn, hay cả con vi rút.",
+   "usagePatterns": [
+    {
+     "pattern": "pass it on",
+     "note": "Chuyển tiếp.",
+     "example": {
+      "en": "Good news! Pass it on.",
+      "vi": "Tin vui nè! Nhắn mọi người nhé.",
+      "grammar": {
+       "structure": "Mệnh lệnh",
+       "points": [
+        "it: tin tức",
+        "Pass: động từ nguyên mẫu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pass it on to + người",
+     "note": "Nêu người nhận.",
+     "example": {
+      "en": "I read the book and passed it on to Ana.",
+      "vi": "Tôi đọc xong rồi chuyền sách cho Ana.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "to + người nhận",
+        "read: quá khứ viết giống nguyên mẫu"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Thấy cuối tin nhắn hoặc biển hiệu: đọc rồi truyền cho người khác biết.",
+    "Hay nói về lòng tốt: ai giúp bạn thì bạn giúp người khác, pass it on."
+   ],
+   "commonMistakes": [
+    "Đặt it cuối: “pass on it”. Pass on something lại là từ chối không lấy.",
+    "Bỏ to trước người nhận: “pass it on him”. Phải là pass it on to him."
+   ],
+   "contrasts": [
+    {
+     "phrase": "pass on",
+     "difference": "Pass on + danh từ còn là bỏ qua, từ chối: I'll pass on dessert."
+    },
+    {
+     "phrase": "pass away",
+     "difference": "Pass away là qua đời."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "share it",
+     "nuance": "Chia sẻ."
+    },
+    {
+     "phrase": "spread the word",
+     "nuance": "Loan tin."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "keep it to yourself",
+     "nuance": "Giữ riêng cho mình."
+    }
+   ],
+   "collocations": [
+    "pass it on to your friends",
+    "please pass it on",
+    "pass it on to the next person",
+    "read it and pass it on"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "passed it on",
+    "passing it on",
+    "passes it on",
+    "pass them on",
+    "passed them on"
+   ],
+   "grammarNote": "It đứng giữa pass và on. Người nhận đi sau to."
+  },
+  "examples": [
+   {
+    "en": "My grandma gave me this ring, and I'll pass it on.",
+    "vi": "Bà cho tôi chiếc nhẫn này, sau này tôi sẽ truyền lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, tương lai đơn",
+     "points": [
+      "gave: quá khứ của give",
+      "ring: chiếc nhẫn"
+     ]
+    }
+   },
+   {
+    "en": "Got a cold? Please don't pass it on to me.",
+    "vi": "Bị cảm hả? Đừng lây cho tôi nha.",
+    "grammar": {
+     "structure": "Câu hỏi rút gọn, mệnh lệnh phủ định",
+     "points": [
+      "Got = Have you got",
+      "to me: sang tôi"
+     ]
+    }
+   },
+   {
+    "en": "Take one cookie and pass it on.",
+    "vi": "Lấy một cái bánh rồi chuyền tiếp đi.",
+    "grammar": {
+     "structure": "Mệnh lệnh nối bằng and",
+     "points": [
+      "it: hộp bánh",
+      "one cookie: một cái"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I told Jim, and he passed it on to the boss.",
+    "vi": "Tôi nói với Jim, rồi anh ấy báo lại cho sếp.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "told: quá khứ của tell",
+      "passed: quá khứ có quy tắc"
+     ]
+    }
+   },
+   {
+    "en": "No school tomorrow! Pass it on!",
+    "vi": "Mai nghỉ học! Truyền đi!",
+    "grammar": {
+     "structure": "Câu rút gọn, rồi mệnh lệnh",
+     "points": [
+      "No school: không có học",
+      "it: tin này"
+     ]
+    }
+   },
+   {
+    "en": "She learned the recipe and passed it on to her son.",
+    "vi": "Cô ấy học công thức rồi truyền lại cho con trai.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "recipe: công thức",
+      "to her son: cho con trai"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Trò truyền tin trong lớp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Lunch is at noon. Pass it on.",
+      "vi": "Mười hai giờ ăn trưa. Truyền đi."
+     },
+     {
+      "speaker": "B",
+      "en": "Got it. Lunch is a balloon. Pass it on.",
+      "vi": "Biết rồi. Bữa trưa là bong bóng. Truyền đi."
+     },
+     {
+      "speaker": "A",
+      "en": "Wait, what?",
+      "vi": "Khoan, cái gì?"
+     }
+    ],
+    "grammar": {
+     "structure": "Nghe và truyền sai",
+     "points": [
+      "Lunch is at noon: mười hai giờ ăn trưa",
+      "a balloon: bong bóng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Tell the other people about this message.",
+     "hint": "Dùng it.",
+     "sampleAnswer": "Read this message and pass it on."
+    },
+    {
+     "prompt": "He gave his cold to the whole office.",
+     "hint": "Dùng passed it.",
+     "sampleAnswer": "He had a cold and passed it on to the whole office."
+    },
+    {
+     "prompt": "When you finish the magazine, give it to Leo.",
+     "hint": "Dùng to Leo.",
+     "sampleAnswer": "When you finish the magazine, pass it on to Leo."
+    }
+   ],
+   "sampleSentences": [
+    "It's a great song. Pass it on!",
+    "My dad taught me to fish, and I'll pass it on."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 458,
+  "phrase": "hand over",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/hænd ˈoʊvər/",
+   "ipaTokens": [
+    {
+     "word": "hand",
+     "ipa": "hænd"
+    },
+    {
+     "word": "over",
+     "ipa": "ˈoʊvər"
+    }
+   ],
+   "stressNote": "Nhấn vào O. Âm d của hand nối sang over."
+  },
+  "meanings": [
+   {
+    "vi": "Bàn giao (việc, quyền)",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Giao nộp, đưa ra",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Nhường lời cho",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hand là bàn tay, over là sang bên kia. Đưa từ tay mình sang tay người khác: chìa khoá, công việc, hay cái micro. Nhiều khi là đưa vì buộc phải đưa.",
+   "usagePatterns": [
+    {
+     "pattern": "hand over + vật",
+     "note": "Giao nộp.",
+     "example": {
+      "en": "Hand over your phone.",
+      "vi": "Đưa điện thoại đây.",
+      "grammar": {
+       "structure": "Mệnh lệnh",
+       "points": [
+        "your phone: vật phải nộp",
+        "giọng ra lệnh"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hand + it + over (to + người)",
+     "note": "Bàn giao cho ai.",
+     "example": {
+      "en": "I handed it over to the new manager.",
+      "vi": "Tôi bàn giao cho quản lý mới rồi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "it đứng giữa",
+        "to + người nhận"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "I'll hand you over to + người",
+     "note": "Nhường lời, chuyển máy.",
+     "example": {
+      "en": "I'll hand you over to my colleague.",
+      "vi": "Tôi chuyển máy cho đồng nghiệp nhé.",
+      "grammar": {
+       "structure": "Tương lai đơn",
+       "points": [
+        "you: người đang nghe",
+        "colleague: đồng nghiệp"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hand it over! là câu quen trong phim cướp, và giữa anh em giành đồ.",
+    "Danh từ handover là việc bàn giao."
+   ],
+   "commonMistakes": [
+    "Đặt đại từ cuối: “hand over it”. Phải là hand it over.",
+    "Dùng cho việc nộp bài. Nộp bài cho thầy cô là hand in."
+   ],
+   "contrasts": [
+    {
+     "phrase": "hand in",
+     "difference": "Hand in là nộp bài, nộp đơn."
+    },
+    {
+     "phrase": "hand out",
+     "difference": "Hand out là phát cho nhiều người."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "give up",
+     "nuance": "Giao ra, chịu nhường."
+    },
+    {
+     "phrase": "turn over",
+     "nuance": "Giao cho, bàn giao."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "hold onto",
+     "nuance": "Giữ lại."
+    },
+    {
+     "phrase": "take over",
+     "nuance": "Tiếp quản."
+    }
+   ],
+   "collocations": [
+    "hand over the keys",
+    "hand over the money",
+    "hand it over",
+    "hand over control"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "hand it over",
+    "handed over",
+    "handing over",
+    "hands over",
+    "hand you over",
+    "handed it over"
+   ],
+   "grammarNote": "Tách được, đại từ đứng giữa. Người nhận đi sau to."
+  },
+  "examples": [
+   {
+    "en": "I know you have the remote. Hand it over.",
+    "vi": "Tôi biết bạn giữ cái điều khiển. Đưa đây.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi mệnh lệnh",
+     "points": [
+      "the remote: cái điều khiển",
+      "it đứng giữa"
+     ]
+    }
+   },
+   {
+    "en": "We hand over the apartment keys on Friday.",
+    "vi": "Thứ Sáu tụi tôi giao lại chìa khoá căn hộ.",
+    "grammar": {
+     "structure": "Hiện tại đơn chỉ lịch đã định",
+     "points": [
+      "on + thứ trong tuần",
+      "keys: chìa khoá"
+     ]
+    }
+   },
+   {
+    "en": "He handed over the business to his daughter.",
+    "vi": "Ông ấy giao lại việc kinh doanh cho con gái.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "to + người nhận",
+      "handed: quá khứ có quy tắc"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Now I'll hand you over to Mark for the weather.",
+    "vi": "Giờ xin nhường lời cho Mark với phần thời tiết.",
+    "grammar": {
+     "structure": "Tương lai đơn",
+     "points": [
+      "for + phần tiếp theo",
+      "Now: bây giờ"
+     ]
+    }
+   },
+   {
+    "en": "The thief handed over the bag and ran.",
+    "vi": "Tên trộm trả cái túi rồi bỏ chạy.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "thief: tên trộm",
+      "ran: quá khứ của run"
+     ]
+    }
+   },
+   {
+    "en": "Did you hand over all your files before you left?",
+    "vi": "Trước khi nghỉ bạn có bàn giao hết hồ sơ không?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "before + quá khứ đơn",
+      "hand: nguyên mẫu sau did"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai chị em và miếng bánh cuối",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Hand over the last cookie.",
+      "vi": "Đưa cái bánh cuối đây."
+     },
+     {
+      "speaker": "B",
+      "en": "What cookie?",
+      "vi": "Bánh nào?"
+     },
+     {
+      "speaker": "A",
+      "en": "The one on your chin.",
+      "vi": "Cái dính trên cằm em đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Đòi và chối",
+     "points": [
+      "What cookie: bánh nào",
+      "on your chin: trên cằm em"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Give me your tickets, please.",
+     "hint": "Dùng your tickets.",
+     "sampleAnswer": "Hand over your tickets, please."
+    },
+    {
+     "prompt": "She gave the project to her coworker.",
+     "hint": "Dùng quá khứ của hand.",
+     "sampleAnswer": "She handed over the project to her coworker."
+    },
+    {
+     "prompt": "That's my wallet! Give it to me!",
+     "hint": "Dùng it.",
+     "sampleAnswer": "That's my wallet! Hand it over!"
+    }
+   ],
+   "sampleSentences": [
+    "They handed over the house on time.",
+    "Hand over the keys. You're too tired to drive."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 459,
+  "phrase": "hold back",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/hoʊld bæk/",
+   "ipaTokens": [
+    {
+     "word": "hold",
+     "ipa": "hoʊld"
+    },
+    {
+     "word": "back",
+     "ipa": "bæk"
+    }
+   ],
+   "stressNote": "Nhấn vào back."
+  },
+  "meanings": [
+   {
+    "vi": "Kìm lại, kiềm chế",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Cản trở, làm chậm bước tiến",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Giấu, giữ lại không nói",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hold là giữ, back là phía sau. Giữ cho nước mắt không trào ra, giữ chân ai không cho tiến lên, hoặc giữ một phần sự thật lại phía sau.",
+   "usagePatterns": [
+    {
+     "pattern": "hold back + tears / laughter",
+     "note": "Kìm cảm xúc.",
+     "example": {
+      "en": "I couldn't hold back my tears.",
+      "vi": "Tôi không cầm được nước mắt.",
+      "grammar": {
+       "structure": "couldn't + động từ",
+       "points": [
+        "my tears: nước mắt",
+        "hold: động từ nguyên mẫu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hold + người + back",
+     "note": "Cản bước ai.",
+     "example": {
+      "en": "Fear is holding you back.",
+      "vi": "Nỗi sợ đang cản bước bạn.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn",
+       "points": [
+        "you đứng giữa",
+        "Fear không có the"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "don't hold back",
+     "note": "Cứ nói hết, làm hết sức.",
+     "example": {
+      "en": "Tell me the truth. Don't hold back.",
+      "vi": "Nói thật đi. Đừng giấu gì hết.",
+      "grammar": {
+       "structure": "Mệnh lệnh",
+       "points": [
+        "the truth: sự thật",
+        "Don't + động từ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Don't hold back còn là lời mời ăn uống, vui chơi thoải mái.",
+    "She didn't hold back nghĩa là cô ấy nói thẳng, không nể nang."
+   ],
+   "commonMistakes": [
+    "Đặt đại từ cuối: “holding back me”. Phải là holding me back.",
+    "Nhầm với hold on là chờ chút."
+   ],
+   "contrasts": [
+    {
+     "phrase": "hold on",
+     "difference": "Hold on là chờ một chút."
+    },
+    {
+     "phrase": "hold up",
+     "difference": "Hold up là làm trễ, hoặc giơ lên."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "keep in",
+     "nuance": "Giữ trong lòng."
+    },
+    {
+     "phrase": "slow down",
+     "nuance": "Làm chậm lại."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "let out",
+     "nuance": "Thả ra, bật ra."
+    },
+    {
+     "phrase": "push forward",
+     "nuance": "Thúc đẩy tiến lên."
+    }
+   ],
+   "collocations": [
+    "hold back tears",
+    "hold back a laugh",
+    "hold you back",
+    "hold back information"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "held back",
+    "holding back",
+    "holds back",
+    "holding you back",
+    "hold me back"
+   ],
+   "grammarNote": "Tách được, đại từ đứng giữa. Hold, held, held."
+  },
+  "examples": [
+   {
+    "en": "He held back a laugh during the meeting.",
+    "vi": "Trong cuộc họp anh ấy phải nín cười.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "held: quá khứ của hold",
+      "a laugh: tiếng cười"
+     ]
+    }
+   },
+   {
+    "en": "Don't let one bad grade hold you back.",
+    "vi": "Đừng để một điểm kém cản bước bạn.",
+    "grammar": {
+     "structure": "Mệnh lệnh, let + vật + động từ",
+     "points": [
+      "hold: nguyên mẫu không to",
+      "grade: điểm số"
+     ]
+    }
+   },
+   {
+    "en": "I feel like you're holding something back.",
+    "vi": "Tôi thấy hình như bạn đang giấu gì đó.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "something đứng giữa",
+      "feel like: có cảm giác"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The food is free tonight, so don't hold back!",
+    "vi": "Tối nay đồ ăn miễn phí, cứ ăn thoải mái nha!",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi mệnh lệnh",
+     "points": [
+      "so: nên",
+      "free: miễn phí"
+     ]
+    }
+   },
+   {
+    "en": "Two guards held back the crowd.",
+    "vi": "Hai người bảo vệ chặn đám đông lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "guards: bảo vệ",
+      "the crowd: đám đông"
+     ]
+    }
+   },
+   {
+    "en": "What's holding you back from applying?",
+    "vi": "Điều gì cản bạn nộp đơn vậy?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn",
+     "points": [
+      "from + V-ing",
+      "apply: nộp đơn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn trước bàn đồ ăn cưới",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Eat! Don't hold back!",
+      "vi": "Ăn đi! Đừng ngại!"
+     },
+     {
+      "speaker": "B",
+      "en": "This dress is holding me back.",
+      "vi": "Cái đầm này nó không cho tôi ăn thêm."
+     },
+     {
+      "speaker": "A",
+      "en": "Is that cheesecake?",
+      "vi": "Kia là bánh phô mai hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "Okay, bye, dress.",
+      "vi": "Rồi, tạm biệt cái đầm."
+     }
+    ],
+    "grammar": {
+     "structure": "Động viên và lo cho áo",
+     "points": [
+      "this dress: cái đầm này",
+      "Is that cheesecake: kia là bánh phô mai hả"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She tried not to cry.",
+     "hint": "Dùng her tears.",
+     "sampleAnswer": "She held back her tears."
+    },
+    {
+     "prompt": "Your bad habits stop you from growing.",
+     "hint": "Dùng holding.",
+     "sampleAnswer": "Your bad habits are holding you back."
+    },
+    {
+     "prompt": "Say everything you think.",
+     "hint": "Bắt đầu bằng Don't.",
+     "sampleAnswer": "Don't hold back."
+    }
+   ],
+   "sampleSentences": [
+    "I couldn't hold back my smile.",
+    "Is money holding you back?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 460,
+  "phrase": "save my spot",
+  "level": "A",
+  "type": "other",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/seɪv maɪ spɑt/",
+   "ipaTokens": [
+    {
+     "word": "save",
+     "ipa": "seɪv"
+    },
+    {
+     "word": "my",
+     "ipa": "maɪ"
+    },
+    {
+     "word": "spot",
+     "ipa": "spɑt"
+    }
+   ],
+   "stressNote": "Nhấn vào spot."
+  },
+  "meanings": [
+   {
+    "vi": "Giữ chỗ giùm tôi",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Save ở đây là để dành, không cho người khác lấy. Spot là chỗ: chỗ ngồi, chỗ trong hàng, chỗ đậu xe. Nhờ người bên cạnh canh giùm một lát.",
+   "usagePatterns": [
+    {
+     "pattern": "save my spot",
+     "note": "Nhờ giữ chỗ.",
+     "example": {
+      "en": "I'll be right back. Save my spot.",
+      "vi": "Tôi quay lại liền. Giữ chỗ giùm nhé.",
+      "grammar": {
+       "structure": "Tương lai đơn, rồi mệnh lệnh",
+       "points": [
+        "be right back: quay lại ngay",
+        "Save: động từ nguyên mẫu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "save + người + a spot",
+     "note": "Để dành một chỗ cho ai.",
+     "example": {
+      "en": "We saved you a spot by the window.",
+      "vi": "Tụi tôi để dành cho bạn một chỗ gần cửa sổ.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "save + người + vật",
+        "by the window: gần cửa sổ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Khi xếp hàng ở Mỹ, giữ chỗ cho một người thì được, cho cả nhóm thì dễ bị phàn nàn.",
+    "Để túi hay áo khoác lên ghế là cách giữ chỗ quen thuộc."
+   ],
+   "commonMistakes": [
+    "Nói “keep my place” cũng hiểu được, nhưng người Mỹ quen nói save my spot, save my seat.",
+    "Dùng để đặt bàn nhà hàng. Đặt trước là book hoặc reserve."
+   ],
+   "contrasts": [
+    {
+     "phrase": "save the date",
+     "difference": "Save the date là nhớ dành ngày đó nhé, trên thiệp cưới."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "save my seat",
+     "nuance": "Giữ ghế giùm tôi."
+    },
+    {
+     "phrase": "hold my place",
+     "nuance": "Giữ chỗ cho tôi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "take my spot",
+     "nuance": "Chiếm chỗ của tôi."
+    }
+   ],
+   "collocations": [
+    "please save my spot",
+    "save my spot in line",
+    "can you save my spot",
+    "save me a spot"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "save me a spot",
+    "saved you a spot",
+    "save us a spot",
+    "saved my spot",
+    "save your spot",
+    "saving a spot",
+    "save a spot"
+   ],
+   "grammarNote": "Save chia theo thì. My đổi thành your, his, her. Nêu người nhận: save + người + a spot."
+  },
+  "examples": [
+   {
+    "en": "Can you save my spot in line? I forgot the eggs.",
+    "vi": "Bạn giữ chỗ xếp hàng giùm tôi nha? Tôi quên trứng.",
+    "grammar": {
+     "structure": "Câu hỏi với Can you, rồi quá khứ đơn",
+     "points": [
+      "in line: trong hàng",
+      "forgot: quá khứ của forget"
+     ]
+    }
+   },
+   {
+    "en": "Save me a spot at your table!",
+    "vi": "Để dành cho tôi một chỗ ở bàn bạn nha!",
+    "grammar": {
+     "structure": "Mệnh lệnh",
+     "points": [
+      "save + người + a spot",
+      "at your table: ở bàn của bạn"
+     ]
+    }
+   },
+   {
+    "en": "She saved my spot while I got popcorn.",
+    "vi": "Lúc tôi đi mua bắp rang, cô ấy giữ chỗ giùm.",
+    "grammar": {
+     "structure": "Quá khứ đơn với while",
+     "points": [
+      "while: trong lúc",
+      "got: quá khứ của get"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I'm saving a spot for my wife.",
+    "vi": "Tôi đang giữ chỗ cho vợ tôi.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "for + người",
+      "saving: bỏ e thêm ing"
+     ]
+    }
+   },
+   {
+    "en": "Go to the bathroom. I'll save your spot.",
+    "vi": "Đi vệ sinh đi. Tôi giữ chỗ cho.",
+    "grammar": {
+     "structure": "Mệnh lệnh, rồi tương lai đơn",
+     "points": [
+      "your: của bạn",
+      "I'll = I will"
+     ]
+    }
+   },
+   {
+    "en": "My dog saved my spot on the couch by sleeping on it.",
+    "vi": "Con chó giữ chỗ trên sofa cho tôi bằng cách nằm ngủ luôn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + V-ing",
+     "points": [
+      "by sleeping: bằng cách ngủ",
+      "on it: trên chỗ đó"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn trong rạp phim",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you save my spot?",
+      "vi": "Bạn có giữ chỗ cho tôi không?"
+     },
+     {
+      "speaker": "B",
+      "en": "I tried, but a tall man sat down.",
+      "vi": "Có cố, mà có ông cao lớn ngồi vào rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "You didn't say anything?",
+      "vi": "Bạn không nói gì hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "I said enjoy the movie.",
+      "vi": "Tôi nói chúc ông xem phim vui."
+     }
+    ],
+    "grammar": {
+     "structure": "Nhờ vả và xin lỗi",
+     "points": [
+      "a tall man: một ông cao lớn",
+      "sat down: ngồi xuống"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Don't let anyone sit here while I'm gone.",
+     "hint": "Câu nhờ ngắn, thêm please.",
+     "sampleAnswer": "Please save my spot while I'm gone."
+    },
+    {
+     "prompt": "We'll keep a place for you at the front.",
+     "hint": "Dùng save you.",
+     "sampleAnswer": "We'll save you a spot at the front."
+    },
+    {
+     "prompt": "Can you watch my place in the line?",
+     "hint": "Dùng spot.",
+     "sampleAnswer": "Can you save my spot in the line?"
+    }
+   ],
+   "sampleSentences": [
+    "Save my spot. I need to make a call.",
+    "Did anyone save me a spot?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 461,
+  "phrase": "bring down",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/brɪŋ daʊn/",
+   "ipaTokens": [
+    {
+     "word": "bring",
+     "ipa": "brɪŋ"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào down."
+  },
+  "meanings": [
+   {
+    "vi": "Làm giảm, hạ xuống",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Lật đổ, làm sụp",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Làm ai buồn, mất vui",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bring là đem, down là xuống. Đem giá xuống thấp, đem một chính quyền xuống đài, hoặc đem tâm trạng của ai tụt xuống.",
+   "usagePatterns": [
+    {
+     "pattern": "bring down + mức độ",
+     "note": "Hạ giá, hạ sốt.",
+     "example": {
+      "en": "This will bring down the fever.",
+      "vi": "Cái này sẽ hạ sốt.",
+      "grammar": {
+       "structure": "Tương lai đơn",
+       "points": [
+        "the fever: cơn sốt",
+        "bring: động từ nguyên mẫu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "bring + người + down",
+     "note": "Làm mất vui.",
+     "example": {
+      "en": "Sad songs bring me down.",
+      "vi": "Nhạc buồn làm tôi buồn theo.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "me đứng giữa",
+        "songs số nhiều nên bring không s"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "bring down + chính quyền, tổ chức",
+     "note": "Làm sụp đổ.",
+     "example": {
+      "en": "One email brought down the company.",
+      "vi": "Một cái email làm sụp cả công ty.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "brought: quá khứ của bring",
+        "the company: công ty"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nghĩa đen vẫn dùng hằng ngày: Bring down the box from the shelf.",
+    "Don't let it bring you down là lời an ủi quen thuộc."
+   ],
+   "commonMistakes": [
+    "Thêm ed vào bring. Quá khứ là brought.",
+    "Đặt đại từ cuối: “bring down me”. Phải là bring me down."
+   ],
+   "contrasts": [
+    {
+     "phrase": "come down",
+     "difference": "Come down là tự giảm xuống, không ai làm."
+    },
+    {
+     "phrase": "break down",
+     "difference": "Break down là hỏng máy, suy sụp."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "lower",
+     "nuance": "Làm giảm."
+    },
+    {
+     "phrase": "upset",
+     "nuance": "Làm buồn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "raise",
+     "nuance": "Nâng lên."
+    },
+    {
+     "phrase": "cheer up",
+     "nuance": "Làm vui lên."
+    }
+   ],
+   "collocations": [
+    "bring down the price",
+    "bring down a fever",
+    "bring down the mood",
+    "bring me down"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "brought down",
+    "bringing down",
+    "brings down",
+    "bring me down",
+    "bring you down",
+    "brings me down"
+   ],
+   "grammarNote": "Tách được, đại từ đứng giữa. Bring, brought, brought."
+  },
+  "examples": [
+   {
+    "en": "The new store brought down prices in our area.",
+    "vi": "Cửa hàng mới làm giá cả khu tôi giảm xuống.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "brought: quá khứ của bring",
+      "prices: giá cả"
+     ]
+    }
+   },
+   {
+    "en": "I don't want to bring down the mood, but we're lost.",
+    "vi": "Tôi không muốn làm mất vui, nhưng mình lạc rồi.",
+    "grammar": {
+     "structure": "want to + động từ",
+     "points": [
+      "the mood: không khí",
+      "lost: bị lạc"
+     ]
+    }
+   },
+   {
+    "en": "Don't let his comment bring you down.",
+    "vi": "Đừng để lời anh ta làm bạn buồn.",
+    "grammar": {
+     "structure": "Mệnh lệnh, let + vật + động từ",
+     "points": [
+      "bring: nguyên mẫu không to",
+      "comment: lời nhận xét"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Walking every day brings down your blood pressure.",
+    "vi": "Đi bộ mỗi ngày giúp hạ huyết áp.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ",
+     "points": [
+      "brings: thêm s",
+      "blood pressure: huyết áp"
+     ]
+    }
+   },
+   {
+    "en": "The scandal brought down the mayor.",
+    "vi": "Vụ bê bối làm ông thị trưởng mất chức.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "scandal: vụ bê bối",
+      "mayor: thị trưởng"
+     ]
+    }
+   },
+   {
+    "en": "Can you bring down the cat? She's on the roof.",
+    "vi": "Bạn đem con mèo xuống được không? Nó ở trên mái nhà.",
+    "grammar": {
+     "structure": "Câu hỏi với Can you",
+     "points": [
+      "nghĩa đen: đem xuống",
+      "on the roof: trên mái"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người trả giá ở chợ trời",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Can you bring down the price? This hat has a hole.",
+      "vi": "Bớt giá được không? Nón này bị lủng một lỗ."
+     },
+     {
+      "speaker": "B",
+      "en": "That's for air.",
+      "vi": "Cái đó cho thoáng."
+     },
+     {
+      "speaker": "A",
+      "en": "And the stain?",
+      "vi": "Còn vết bẩn?"
+     },
+     {
+      "speaker": "B",
+      "en": "Okay, five dollars.",
+      "vi": "Thôi, năm đô."
+     }
+    ],
+    "grammar": {
+     "structure": "Trả giá và đáp trả",
+     "points": [
+      "it has a hole: nó bị lủng lỗ",
+      "For air: cho thoáng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The medicine lowered her temperature.",
+     "hint": "Dùng quá khứ của bring.",
+     "sampleAnswer": "The medicine brought down her temperature."
+    },
+    {
+     "prompt": "Rainy days make me sad.",
+     "hint": "Dùng me.",
+     "sampleAnswer": "Rainy days bring me down."
+    },
+    {
+     "prompt": "We need to reduce our costs.",
+     "hint": "Dùng our costs.",
+     "sampleAnswer": "We need to bring down our costs."
+    }
+   ],
+   "sampleSentences": [
+    "They finally brought down the rent.",
+    "Bad news always brings me down."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 462,
+  "phrase": "close down",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/kloʊz daʊn/",
+   "ipaTokens": [
+    {
+     "word": "close",
+     "ipa": "kloʊz"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào down. Close ở đây đọc với âm z cuối."
+  },
+  "meanings": [
+   {
+    "vi": "Đóng cửa hẳn, dẹp tiệm",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Close là đóng cửa. Thêm down là đóng hẳn, thôi hoạt động, chứ không phải đóng rồi mai mở lại.",
+   "usagePatterns": [
+    {
+     "pattern": "nơi chốn + close down",
+     "note": "Đóng cửa hẳn.",
+     "example": {
+      "en": "My favorite cafe closed down.",
+      "vi": "Quán cà phê tôi thích đóng cửa luôn rồi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "closed: quá khứ có quy tắc",
+        "không cần tân ngữ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "close down + nơi chốn",
+     "note": "Buộc đóng, dẹp.",
+     "example": {
+      "en": "The city closed down the bar.",
+      "vi": "Thành phố buộc quán rượu đó đóng cửa.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "the bar là tân ngữ",
+        "The city: chính quyền thành phố"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Cửa hàng treo bảng Closing down sale là bán thanh lý để dẹp tiệm. Ở Mỹ hay ghi Going out of business.",
+    "Nói về nhà máy, trường học, chi nhánh đều được."
+   ],
+   "commonMistakes": [
+    "Dùng khi chỉ đóng cửa cuối ngày. Đóng cửa cuối ngày chỉ là close: We close at nine.",
+    "Nói “was close down”. Bị động là was closed down."
+   ],
+   "contrasts": [
+    {
+     "phrase": "close up",
+     "difference": "Close up là khoá cửa tiệm cuối ngày."
+    },
+    {
+     "phrase": "shut up",
+     "difference": "Shut up là im đi, khác hẳn."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "shut down",
+     "nuance": "Ngừng hoạt động, còn dùng cho máy móc."
+    },
+    {
+     "phrase": "go out of business",
+     "nuance": "Phá sản, dẹp tiệm."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "open up",
+     "nuance": "Khai trương, mở ra."
+    }
+   ],
+   "collocations": [
+    "close down a factory",
+    "close down for good",
+    "close down the store",
+    "have to close down"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "closed down",
+    "closing down",
+    "closes down",
+    "close it down",
+    "closed it down"
+   ],
+   "grammarNote": "Có hoặc không có tân ngữ đều được. Tách được: close it down."
+  },
+  "examples": [
+   {
+    "en": "The bookstore is closing down after forty years.",
+    "vi": "Tiệm sách sắp đóng cửa hẳn sau bốn mươi năm.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn chỉ việc sắp tới",
+     "points": [
+      "after + khoảng thời gian",
+      "bookstore: tiệm sách"
+     ]
+    }
+   },
+   {
+    "en": "They closed down the school and sold the building.",
+    "vi": "Họ đóng cửa trường rồi bán toà nhà.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "sold: quá khứ của sell",
+      "closed: cùng thì với sold"
+     ]
+    }
+   },
+   {
+    "en": "If nobody comes, we'll have to close down.",
+    "vi": "Không ai tới thì tụi tôi phải dẹp tiệm.",
+    "grammar": {
+     "structure": "Câu điều kiện loại 1",
+     "points": [
+      "have to + động từ",
+      "Nobody đi với comes"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Why did that pizza place close down?",
+    "vi": "Sao tiệm pizza đó dẹp vậy?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "close: nguyên mẫu sau did",
+      "place: quán"
+     ]
+    }
+   },
+   {
+    "en": "The health inspector found mice and closed it down.",
+    "vi": "Thanh tra vệ sinh thấy chuột nên bắt đóng cửa.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "it đứng giữa",
+      "found: quá khứ của find"
+     ]
+    }
+   },
+   {
+    "en": "Three factories closed down here last year.",
+    "vi": "Năm ngoái ở đây có ba nhà máy đóng cửa.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "factories: đổi y thành i rồi thêm es",
+      "here: ở đây"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người đứng trước tiệm kem",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The ice cream shop closed down!",
+      "vi": "Tiệm kem đóng cửa luôn rồi!"
+     },
+     {
+      "speaker": "B",
+      "en": "Did you ever buy anything there?",
+      "vi": "Bạn có bao giờ mua gì ở đó không?"
+     },
+     {
+      "speaker": "A",
+      "en": "I had free samples. Every day.",
+      "vi": "Tôi ăn thử miễn phí. Ngày nào cũng ăn."
+     },
+     {
+      "speaker": "B",
+      "en": "Well, now we know why.",
+      "vi": "Ờ, giờ thì biết lý do rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Buồn và nghi ngờ thủ phạm",
+     "points": [
+      "free samples: phần nếm thử miễn phí",
+      "Every day: ngày nào cũng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The gym stopped operating forever last month.",
+     "hint": "Dùng quá khứ của close.",
+     "sampleAnswer": "The gym closed down last month."
+    },
+    {
+     "prompt": "The bank will shut its office in our town.",
+     "hint": "Dùng is closing.",
+     "sampleAnswer": "The bank is closing down its office in our town."
+    },
+    {
+     "prompt": "The police made the club stop its business.",
+     "hint": "Dùng quá khứ của close.",
+     "sampleAnswer": "The police closed down the club."
+    }
+   ],
+   "sampleSentences": [
+    "The mall is closing down next month.",
+    "I hope they don't close down the library."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

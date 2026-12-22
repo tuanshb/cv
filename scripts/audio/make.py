@@ -14,6 +14,7 @@ Chỉ tạo câu mới hoặc câu đã sửa. Định dạng gói mô tả ở 
 
 import io
 import json
+import re
 import struct
 import sys
 from multiprocessing import Pool
@@ -26,9 +27,30 @@ from kokoro_onnx import Kokoro
 
 VOICES = {"female": "af_heart", "male": "am_michael"}
 OUT = Path("public/audio")
-# Chữ bộ đọc phát âm sai: "24/7" bị đọc thành "twenty-four slash seven", "vs." thành "V S",
-# còn chữ cái A đứng thay cho một vật bị đọc như mạo từ "a".
-SPOKEN = {"24/7": "twenty-four seven", " vs. ": " versus ", "is A ": "is eigh ", "of A and": "of eigh and"}
+RESPELL = "--respell" in sys.argv
+# Chỗ bộ đọc phát âm sai, viết lại theo âm cần đọc. Chủ yếu là chữ có hai cách đọc: động từ close /z/
+# và tính từ close /s/, read hiện tại và quá khứ. Thêm mẫu mới thì chạy
+# make.py với --respell để đọc lại những câu khớp mẫu trong bài đã có giọng.
+SPOKEN = [
+    (r"24/7", "twenty-four seven"),
+    (r" vs\.? ", " versus "),
+    (r"\bis A ", "is eigh "),
+    (r"\bof A and", "of eigh and"),
+    (r"(?i)\bclose (?=down|the |your |her |his |my |it)", "cloze "),
+    (r"\bAm I close\?", "Am I cloce?"),
+    (r"(?i)\bexcuse me\b", "excuze me"),
+    (r"\buse (?=this|the |your |my )", "yooze "),
+    (r"\bused to\b", "yoost to"),
+    (r"\brecord the\b", "recoard the"),
+    (r"\bresume\b", "rezoomay"),
+    (r"\bread (?=his theory|his texts|it, but|the book and passed)", "red "),
+]
+
+
+def spoken(text: str) -> str:
+    for pattern, sound in SPOKEN:
+        text = re.sub(pattern, sound, text)
+    return text
 
 
 def read_pack(path: Path) -> dict[str, bytes]:
@@ -64,9 +86,7 @@ def load(models: str) -> None:
 
 
 def say(text: str, voice: str) -> bytes:
-    for written, spoken in SPOKEN.items():
-        text = text.replace(written, spoken)
-    audio, rate = kokoro.create(text, voice=VOICES[voice], speed=0.95, lang="en-us")
+    audio, rate = kokoro.create(spoken(text), voice=VOICES[voice], speed=0.95, lang="en-us")
     # Khoảng lặng ngắn hai đầu để trình duyệt không cắt mất âm đầu và âm cuối.
     pad = np.zeros(int(rate * 0.12), dtype=np.float32)
     audio = np.concatenate([pad, audio * (0.89 / max(np.abs(audio).max(), 1e-6)), pad])
@@ -77,7 +97,7 @@ def say(text: str, voice: str) -> bytes:
 
 def make(job: dict) -> str:
     path = OUT / job["path"]
-    old = read_pack(path)
+    old = {t: clip for t, clip in read_pack(path).items() if not (RESPELL and spoken(t) != t)}
     if list(old) == job["texts"]:
         return ""
     write_pack(path, {t: old.get(t) or say(t, job["voice"]) for t in job["texts"]})

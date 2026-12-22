@@ -38,6 +38,11 @@ In bài bằng `npm run qc -- --sheet 11-20` rồi đọc lại toàn bộ với
 
 Sửa xong thì chạy lại lớp 1, rồi ghi nhận bằng `npm run qc -- --approve 11-20`. Kết quả nằm ở `data-src/<bộ>/reviews.json` dưới dạng mã nội dung: sửa một chữ là bài phải rà lại.
 
+## Giọng đọc
+
+Bộ tạo giọng có thể đọc sai chữ có hai cách phát âm (close, read, record, used to) và ký hiệu như 24/7. Khi bài mới
+có những chữ này, xem bảng `SPOKEN` trong `scripts/audio/make.py`, thêm mẫu còn thiếu rồi chạy với `--respell`.
+
 ## 3. Điểm còn phân vân
 
 Điều không chắc thì ghi vào `quality.flags` và hạ `confidence`. Chỉ những điểm này mới cần hỏi chủ dự án.

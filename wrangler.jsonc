@@ -3,5 +3,7 @@
   // Tên phải trùng với Worker đã tạo trên Cloudflare.
   "name": "cv",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./dist" }
+  "assets": { "directory": "./dist" },
+  // Bản xem thử của nhánh (`wrangler preview`) bắt buộc có khối này, để trống cũng được.
+  "previews": {}
 }

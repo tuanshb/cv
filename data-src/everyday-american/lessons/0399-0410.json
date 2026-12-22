@@ -1,0 +1,3228 @@
+[
+ {
+  "id": 399,
+  "phrase": "dude",
+  "level": "A",
+  "type": "slang",
+  "situations": [
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/dud/",
+   "ipaTokens": [
+    {
+     "word": "dude",
+     "ipa": "dud"
+    }
+   ],
+   "stressNote": "Âm u kéo dài. Kéo càng dài càng tỏ ý ngạc nhiên."
+  },
+  "meanings": [
+   {
+    "vi": "Ông bạn, ông, bồ (tiếng gọi)",
+    "register": "tiếng lóng",
+    "note": "Hay dùng giữa bạn bè trẻ, nam lẫn nữ."
+   },
+   {
+    "vi": "Anh chàng, gã",
+    "register": "tiếng lóng",
+    "note": null
+   },
+   {
+    "vi": "Trời ơi, ê nè (tỏ ngạc nhiên, bực, phấn khích)",
+    "register": "tiếng lóng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Dude vừa là tiếng gọi bạn bè, vừa là một anh nào đó, vừa là tiếng kêu. Cùng một chữ, giọng khác nhau thì nghĩa khác nhau.",
+   "usagePatterns": [
+    {
+     "pattern": "dude, + câu nói",
+     "note": "Gọi bạn.",
+     "example": {
+      "en": "Dude, your zipper is down.",
+      "vi": "Ê ông, khoá quần chưa kéo kìa.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "dấu phẩy sau tiếng gọi",
+        "be down: đang ở vị trí thấp, chưa kéo lên"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a / some / this dude",
+     "note": "Chỉ một anh nào đó.",
+     "example": {
+      "en": "Some dude asked for your number.",
+      "vi": "Có anh nào đó hỏi xin số của bạn.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "some + danh từ số ít: một ai đó",
+        "ask for: xin"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "Dude!",
+     "note": "Tiếng kêu.",
+     "example": {
+      "en": "Dude! That was my sandwich!",
+      "vi": "Trời! Bánh của tôi mà!",
+      "grammar": {
+       "structure": "Thán từ, rồi quá khứ đơn",
+       "points": [
+        "That was: cái đó là",
+        "giọng bực mà vẫn thân"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Chỉ dùng với bạn bè cùng lứa. Không gọi thầy cô, sếp hay người lớn tuổi là dude.",
+    "Nhiều bạn nữ cũng gọi nhau là dude. Nhưng nói a dude thì thường là nam."
+   ],
+   "commonMistakes": [
+    "Dùng trong email công việc hoặc phỏng vấn. Quá suồng sã.",
+    "Nói dude mỗi câu một lần. Nghe như đóng phim, một hai lần là đủ."
+   ],
+   "contrasts": [
+    {
+     "phrase": "guy",
+     "difference": "Guy cũng là anh chàng nhưng trung tính, dùng được ở nhiều nơi hơn."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "man",
+     "nuance": "Ông bạn, dùng rất giống."
+    },
+    {
+     "phrase": "bro",
+     "nuance": "Ông anh, bồ, thân hơn nữa."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "sir",
+     "nuance": "Thưa ông, lịch sự."
+    }
+   ],
+   "collocations": [
+    "hey, dude",
+    "some dude",
+    "this dude",
+    "dude, no way"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "dudes (số nhiều)"
+   ],
+   "grammarNote": "Danh từ đếm được khi chỉ người: a dude, two dudes. Khi gọi thì không có a, the."
+  },
+  "examples": [
+   {
+    "en": "Dude, where have you been?",
+    "vi": "Ông bạn, nãy giờ đi đâu vậy?",
+    "grammar": {
+     "structure": "Hiện tại hoàn thành",
+     "points": [
+      "where have you been: đi đâu tới giờ",
+      "dấu phẩy sau dude"
+     ]
+    }
+   },
+   {
+    "en": "This dude on the bus was singing opera.",
+    "vi": "Có gã trên xe buýt hát nhạc kịch.",
+    "grammar": {
+     "structure": "Quá khứ tiếp diễn",
+     "points": [
+      "This dude: một gã nọ, khi kể chuyện",
+      "was singing: đang hát"
+     ]
+    }
+   },
+   {
+    "en": "Dude! We got the tickets!",
+    "vi": "Trời ơi! Tụi mình có vé rồi!",
+    "grammar": {
+     "structure": "Thán từ, rồi quá khứ đơn",
+     "points": [
+      "got: quá khứ của get",
+      "giọng phấn khích"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My dentist is a cool dude.",
+    "vi": "Nha sĩ của tôi là một ông rất ngầu.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "a cool dude: đếm được nên có a",
+      "cool: ngầu, dễ chịu"
+     ]
+    }
+   },
+   {
+    "en": "Dude, chill. I'll pay you back tomorrow.",
+    "vi": "Bình tĩnh ông ơi. Mai tôi trả tiền.",
+    "grammar": {
+     "structure": "Mệnh lệnh, rồi tương lai đơn",
+     "points": [
+      "chill: bình tĩnh",
+      "pay back: trả lại tiền"
+     ]
+    }
+   },
+   {
+    "en": "Two dudes in suits are looking for you.",
+    "vi": "Có hai anh mặc vest đang tìm bạn.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "dudes: số nhiều",
+      "in suits: mặc vest"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai bạn cùng phòng buổi sáng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Dude, get up! We're late for class!",
+      "vi": "Ê, dậy đi! Trễ học rồi!"
+     },
+     {
+      "speaker": "B",
+      "en": "Dude. It's Saturday.",
+      "vi": "Ông ơi. Hôm nay thứ Bảy."
+     },
+     {
+      "speaker": "A",
+      "en": "Oh. Go back to bed.",
+      "vi": "À. Ngủ tiếp đi."
+     }
+    ],
+    "grammar": {
+     "structure": "Hiện tại đơn và ngạc nhiên",
+     "points": [
+      "It's Saturday: hôm nay thứ Bảy",
+      "Go back to bed: ngủ tiếp đi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "A man at the gym gave me this towel.",
+     "hint": "Dùng some.",
+     "sampleAnswer": "Some dude at the gym gave me this towel."
+    },
+    {
+     "prompt": "Hey, my friend, you forgot your keys.",
+     "hint": "Dùng tiếng gọi suồng sã.",
+     "sampleAnswer": "Dude, you forgot your keys."
+    },
+    {
+     "prompt": "He's a really nice guy.",
+     "hint": "Dùng a.",
+     "sampleAnswer": "He's a really nice dude."
+    }
+   ],
+   "sampleSentences": [
+    "Dude, you have to try this taco.",
+    "Dude! You cut your hair!"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 400,
+  "phrase": "back at you!",
+  "level": "A",
+  "type": "other",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/bæk ət ju/",
+   "ipaTokens": [
+    {
+     "word": "back",
+     "ipa": "bæk"
+    },
+    {
+     "word": "at",
+     "ipa": "ət"
+    },
+    {
+     "word": "you",
+     "ipa": "ju"
+    }
+   ],
+   "stressNote": "Nhấn vào you. Back at nối liền."
+  },
+  "meanings": [
+   {
+    "vi": "Bạn cũng vậy nhé (đáp lời chúc, lời khen)",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Người kia gửi tới bạn một lời tốt đẹp, bạn ném y nguyên lời đó trở lại cho họ. Vì vậy chỉ dùng khi lời đó đúng cho cả hai.",
+   "usagePatterns": [
+    {
+     "pattern": "Back at you!",
+     "note": "Đáp lời khen, lời chúc.",
+     "example": {
+      "en": "You're awesome! – Back at you!",
+      "vi": "Bạn tuyệt thật! – Bạn cũng vậy!",
+      "grammar": {
+       "structure": "Hiện tại đơn và câu đáp cố định",
+       "points": [
+        "You're = You are",
+        "Back at you lặp lại lời khen"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "Right back at you",
+     "note": "Nhấn mạnh hơn.",
+     "example": {
+      "en": "Right back at you, my friend.",
+      "vi": "Bạn cũng y vậy đó, bạn của tôi.",
+      "grammar": {
+       "structure": "Câu rút gọn",
+       "points": [
+        "Right nhấn mạnh: đúng y như vậy",
+        "my friend: tiếng gọi thân"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nói nhanh, at you nghe dính lại thành một tiếng, và người ta cũng hay viết dính như vậy cho vui.",
+    "Cũng dùng để đáp lại lời châm chọc: ông cũng vậy thôi."
+   ],
+   "commonMistakes": [
+    "Dùng khi lời chúc chỉ hợp với một người. Ai nói Happy birthday mà không phải sinh nhật họ thì chỉ đáp Thank you.",
+    "Nhầm với Back to you là nhường lời nói."
+   ],
+   "contrasts": [
+    {
+     "phrase": "get back at",
+     "difference": "Get back at someone là trả thù ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "same to you",
+     "nuance": "Bạn cũng vậy, lịch sự hơn, hợp với lời chúc."
+    },
+    {
+     "phrase": "you too",
+     "nuance": "Bạn cũng vậy, thông dụng nhất."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "thanks",
+     "nuance": "Cảm ơn, chỉ nhận mà không đáp lại."
+    }
+   ],
+   "collocations": [
+    "right back at you",
+    "well, back at you",
+    "thanks, back at you",
+    "back at you, buddy"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "right back at you"
+   ],
+   "grammarNote": "Câu cố định, không đổi ngôi, không đổi thì."
+  },
+  "examples": [
+   {
+    "en": "Great game today! – Back at you!",
+    "vi": "Hôm nay chơi hay lắm! – Bạn cũng vậy!",
+    "grammar": {
+     "structure": "Câu cảm thán rút gọn",
+     "points": [
+      "Great game = You played a great game",
+      "Back at you: khen lại"
+     ]
+    }
+   },
+   {
+    "en": "Thanks, and back at you. You did half the work.",
+    "vi": "Cảm ơn, bạn cũng vậy. Bạn làm phân nửa mà.",
+    "grammar": {
+     "structure": "Câu đáp, rồi quá khứ đơn",
+     "points": [
+      "did: quá khứ của do",
+      "half the work: một nửa công việc"
+     ]
+    }
+   },
+   {
+    "en": "You look nice tonight. – Right back at you.",
+    "vi": "Tối nay nhìn bạn đẹp quá. – Bạn cũng vậy.",
+    "grammar": {
+     "structure": "Hiện tại đơn và câu đáp",
+     "points": [
+      "look + tính từ: trông",
+      "Right nhấn mạnh thêm"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Love you, sis. – Back at you, little brother.",
+    "vi": "Thương chị. – Chị cũng vậy, em trai.",
+    "grammar": {
+     "structure": "Câu rút gọn",
+     "points": [
+      "Love you: bỏ I khi nói thân mật",
+      "little brother: em trai"
+     ]
+    }
+   },
+   {
+    "en": "She said I was funny, and I said, back at you.",
+    "vi": "Cô ấy khen tôi vui tính, tôi đáp cô cũng vậy.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "said: quá khứ của say",
+      "funny: vui tính"
+     ]
+    }
+   },
+   {
+    "en": "You drive like my grandma! – Back at you!",
+    "vi": "Ông lái xe như bà tôi! – Ông cũng vậy thôi!",
+    "grammar": {
+     "structure": "Hiện tại đơn, lời chọc đáp lại",
+     "points": [
+      "like + danh từ: giống như",
+      "back at you: trả lại lời chọc"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp ra về",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Thanks for your help today. You're the best.",
+      "vi": "Cảm ơn hôm nay đã giúp tôi. Bạn là số một."
+     },
+     {
+      "speaker": "B",
+      "en": "Right back at you. Now go home!",
+      "vi": "Bạn cũng vậy. Giờ về đi!"
+     },
+     {
+      "speaker": "A",
+      "en": "You don't have to say it twice.",
+      "vi": "Khỏi phải nói tới hai lần."
+     }
+    ],
+    "grammar": {
+     "structure": "Khen và đáp lời",
+     "points": [
+      "Thanks for your help: cảm ơn đã giúp",
+      "Go home: về đi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I think the same about you, buddy!",
+     "hint": "Câu đáp lời khen.",
+     "sampleAnswer": "Back at you, buddy!"
+    },
+    {
+     "prompt": "You're a great friend, too.",
+     "hint": "Đáp lại, nhấn mạnh bằng Right.",
+     "sampleAnswer": "Right back at you!"
+    },
+    {
+     "prompt": "Thanks! You're also a talented cook.",
+     "hint": "Bắt đầu bằng Thanks.",
+     "sampleAnswer": "Thanks! Back at you!"
+    }
+   ],
+   "sampleSentences": [
+    "Nice shoes! – Back at you!",
+    "Right back at you, partner."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 401,
+  "phrase": "lose track of ~",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/luz træk əv/",
+   "ipaTokens": [
+    {
+     "word": "lose",
+     "ipa": "luz"
+    },
+    {
+     "word": "track",
+     "ipa": "træk"
+    },
+    {
+     "word": "of",
+     "ipa": "əv"
+    }
+   ],
+   "stressNote": "Nhấn vào track. Lose đọc với âm z, không phải s."
+  },
+  "meanings": [
+   {
+    "vi": "Mất dấu, không theo dõi nổi nữa",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Quên khuấy, không để ý tới (thời gian, số đếm)",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Track là dấu vết, đường đi. Mất dấu vết của thứ gì là không còn biết nó đang ở đâu hoặc đã tới mức nào. Với thời gian thì là mải làm quên cả giờ.",
+   "usagePatterns": [
+    {
+     "pattern": "lose track of time",
+     "note": "Quên cả giờ giấc.",
+     "example": {
+      "en": "I lost track of time.",
+      "vi": "Tôi quên cả giờ.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "lost: quá khứ của lose",
+        "time không có the"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "lose track of + người / đồ",
+     "note": "Mất dấu.",
+     "example": {
+      "en": "We lost track of the dog.",
+      "vi": "Tụi tôi mất dấu con chó.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "of + người hoặc vật",
+        "the dog: con chó đã biết"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "lose track of how many / what",
+     "note": "Không nhớ nổi.",
+     "example": {
+      "en": "I lost track of how many I ate.",
+      "vi": "Tôi không nhớ mình ăn bao nhiêu cái.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "how many I ate: trật tự câu kể",
+        "ate: quá khứ của eat"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Sorry, I lost track of time là lời xin lỗi tới trễ nghe rất tự nhiên.",
+    "Dùng cả khi rối chuyện: I've lost track of who's dating who."
+   ],
+   "commonMistakes": [
+    "Viết loose thay cho lose. Loose là lỏng, lose mới là mất.",
+    "Nói “lose track the time”. Cần of, và nói time không có the."
+   ],
+   "contrasts": [
+    {
+     "phrase": "lose touch",
+     "difference": "Lose touch là mất liên lạc với bạn bè."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "forget",
+     "nuance": "Quên, nghĩa rộng hơn."
+    },
+    {
+     "phrase": "lose count",
+     "nuance": "Đếm lộn, quên mất đã đếm bao nhiêu."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "keep track of",
+     "nuance": "Theo dõi sát, ghi nhớ."
+    }
+   ],
+   "collocations": [
+    "lose track of time",
+    "lose track of the days",
+    "lose track of my keys",
+    "easy to lose track of"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Không tách, luôn có of. Lose, lost, lost."
+  },
+  "examples": [
+   {
+    "en": "Sorry I'm late. I lost track of time.",
+    "vi": "Xin lỗi tôi tới trễ. Tôi quên để ý giờ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi quá khứ đơn",
+     "points": [
+      "Sorry I'm late: câu xin lỗi quen",
+      "lost: quá khứ của lose"
+     ]
+    }
+   },
+   {
+    "en": "On vacation, I always lose track of the days.",
+    "vi": "Đi nghỉ là tôi luôn quên hôm nay thứ mấy.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "always đứng trước động từ",
+      "the days: ngày trong tuần"
+     ]
+    }
+   },
+   {
+    "en": "I've lost track of how many jobs he's had.",
+    "vi": "Anh ấy làm qua bao nhiêu chỗ, tôi không nhớ nổi.",
+    "grammar": {
+     "structure": "Hiện tại hoàn thành",
+     "points": [
+      "he's had = he has had",
+      "how many jobs: bao nhiêu công việc"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Don't lose track of your sister at the fair.",
+    "vi": "Đi hội chợ đừng để lạc mất em con.",
+    "grammar": {
+     "structure": "Mệnh lệnh phủ định",
+     "points": [
+      "Don't + động từ",
+      "the fair: hội chợ"
+     ]
+    }
+   },
+   {
+    "en": "She was reading and lost track of time.",
+    "vi": "Cô ấy mải đọc nên quên cả giờ.",
+    "grammar": {
+     "structure": "Quá khứ tiếp diễn, rồi quá khứ đơn",
+     "points": [
+      "was reading: đang đọc",
+      "time không có the"
+     ]
+    }
+   },
+   {
+    "en": "It's easy to lose track of small expenses.",
+    "vi": "Mấy khoản chi nhỏ rất dễ quên.",
+    "grammar": {
+     "structure": "It's + tính từ + to + động từ",
+     "points": [
+      "easy to: dễ",
+      "expenses: khoản chi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Mẹ gọi con đang chơi ở nhà bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Where are you? It's almost nine!",
+      "vi": "Con đâu rồi? Gần chín giờ rồi!"
+     },
+     {
+      "speaker": "B",
+      "en": "Sorry, Mom! We lost track of time.",
+      "vi": "Con xin lỗi! Tụi con quên để ý giờ."
+     },
+     {
+      "speaker": "A",
+      "en": "Come home now, please.",
+      "vi": "Về ngay cho mẹ."
+     },
+     {
+      "speaker": "B",
+      "en": "Okay. Just one more level!",
+      "vi": "Dạ. Một màn nữa thôi!"
+     }
+    ],
+    "grammar": {
+     "structure": "Trách nhẹ và xin lỗi",
+     "points": [
+      "It's almost nine: gần chín giờ rồi",
+      "one more level: thêm một màn nữa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "We were talking and didn't notice how late it was.",
+     "hint": "Dùng time.",
+     "sampleAnswer": "We were talking and lost track of time."
+    },
+    {
+     "prompt": "I don't remember how many cups I drank.",
+     "hint": "Dùng how many cups.",
+     "sampleAnswer": "I lost track of how many cups I drank."
+    },
+    {
+     "prompt": "The police didn't know where the car went.",
+     "hint": "Dùng the car.",
+     "sampleAnswer": "The police lost track of the car."
+    }
+   ],
+   "sampleSentences": [
+    "I lose track of time when I paint.",
+    "He lost track of his friends in the crowd."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 402,
+  "phrase": "to lose touch or lose contact",
+  "level": "A",
+  "type": "idiom",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tə luz tʌtʃ ər luz ˈkɑnˌtækt/",
+   "ipaTokens": [
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "lose",
+     "ipa": "luz"
+    },
+    {
+     "word": "touch",
+     "ipa": "tʌtʃ"
+    },
+    {
+     "word": "or",
+     "ipa": "ər"
+    },
+    {
+     "word": "lose",
+     "ipa": "luz"
+    },
+    {
+     "word": "contact",
+     "ipa": "ˈkɑnˌtækt"
+    }
+   ],
+   "stressNote": "Nhấn vào touch và CON. Lose đọc với âm z cuối."
+  },
+  "meanings": [
+   {
+    "vi": "Mất liên lạc (dần dần)",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Xa rời, không còn nắm được (thực tế, kỹ năng)",
+    "register": "trung tính",
+    "note": "Nghĩa này chỉ dùng lose touch."
+   },
+   {
+    "vi": "Mất tín hiệu, đứt liên lạc",
+    "register": "trung tính",
+    "note": "Nghĩa này hay dùng lose contact."
+   }
+  ],
+  "explanation": {
+   "core": "Touch và contact đều là chạm. Hai người còn nói chuyện là còn chạm tới nhau, thôi nói chuyện là mất chỗ chạm. Với bạn bè, chuyện này thường xảy ra từ từ, không ai cố ý.",
+   "usagePatterns": [
+    {
+     "pattern": "lose touch with + người",
+     "note": "Mất liên lạc dần.",
+     "example": {
+      "en": "I lost touch with my old roommate.",
+      "vi": "Tôi mất liên lạc với bạn cùng phòng cũ.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "lost: quá khứ của lose",
+        "with + người"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "lose contact with + người / thiết bị",
+     "note": "Đứt liên lạc.",
+     "example": {
+      "en": "They lost contact with the ship.",
+      "vi": "Họ mất liên lạc với con tàu.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "with + thứ đang liên lạc",
+        "contact không có the"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "lose touch with + thực tế, kỹ năng",
+     "note": "Xa rời.",
+     "example": {
+      "en": "He's losing touch with real life.",
+      "vi": "Anh ấy đang xa rời đời thực.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn",
+       "points": [
+        "losing: bỏ e thêm ing",
+        "real life không có the"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Với bạn bè, lose touch tự nhiên và ấm hơn. Lose contact nghe trang trọng, kỹ thuật.",
+    "Muốn hẹn giữ liên lạc thì nói Let's keep in touch."
+   ],
+   "commonMistakes": [
+    "Nói “lose the touch with”. Không có the khi nói về liên lạc.",
+    "Nói “lost contact him”. Cần with: lost contact with him."
+   ],
+   "contrasts": [
+    {
+     "phrase": "out of touch",
+     "difference": "Out of touch là đã mất liên lạc, hoặc lạc hậu, xa rời thực tế."
+    },
+    {
+     "phrase": "lose track of",
+     "difference": "Lose track of là mất dấu, không theo dõi được."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "drift apart",
+     "nuance": "Xa cách dần."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "keep in touch",
+     "nuance": "Giữ liên lạc."
+    },
+    {
+     "phrase": "get back in touch",
+     "nuance": "Liên lạc lại."
+    }
+   ],
+   "collocations": [
+    "lose touch with friends",
+    "lose touch over the years",
+    "lose contact with",
+    "lose touch with reality"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "lose touch",
+    "lost touch",
+    "losing touch",
+    "lose contact",
+    "lost contact",
+    "losing contact"
+   ],
+   "grammarNote": "Lose, lost, lost. Nêu người hoặc thứ mất liên lạc thì thêm with."
+  },
+  "examples": [
+   {
+    "en": "We lost touch after high school.",
+    "vi": "Hết cấp ba là tụi tôi mất liên lạc.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "after + mốc thời gian",
+      "high school không có the"
+     ]
+    }
+   },
+   {
+    "en": "I don't want to lose touch with you.",
+    "vi": "Tôi không muốn mất liên lạc với bạn.",
+    "grammar": {
+     "structure": "want to + động từ",
+     "points": [
+      "don't want to: không muốn",
+      "lose: động từ nguyên mẫu"
+     ]
+    }
+   },
+   {
+    "en": "Mission control lost contact with the robot.",
+    "vi": "Trung tâm điều khiển mất tín hiệu với con rô bốt.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "mission control: trung tâm điều khiển",
+      "lost contact: đứt liên lạc"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "How did you two lose touch?",
+    "vi": "Sao hai bạn lại mất liên lạc?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "you two: hai bạn",
+      "lose: nguyên mẫu sau did"
+     ]
+    }
+   },
+   {
+    "en": "Famous people can lose touch with normal life.",
+    "vi": "Người nổi tiếng có thể xa rời cuộc sống bình thường.",
+    "grammar": {
+     "structure": "can + động từ",
+     "points": [
+      "normal life: đời thường",
+      "can: có thể xảy ra"
+     ]
+    }
+   },
+   {
+    "en": "She lost contact with her brother during the war.",
+    "vi": "Cô ấy mất liên lạc với anh trai trong chiến tranh.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "during + danh từ: trong thời gian",
+      "lost: quá khứ của lose"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người gặp lại nhau ở sân bay",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Anna? Is that you?",
+      "vi": "Anna? Phải bạn không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Oh my gosh! How did we lose touch?",
+      "vi": "Trời ơi! Sao tụi mình lại mất liên lạc vậy?"
+     },
+     {
+      "speaker": "A",
+      "en": "You moved, and I lost my phone.",
+      "vi": "Bạn thì chuyển nhà, tôi thì mất điện thoại."
+     },
+     {
+      "speaker": "B",
+      "en": "Here, take my new number.",
+      "vi": "Đây, lưu số mới của tôi đi."
+     }
+    ],
+    "grammar": {
+     "structure": "Bất ngờ và hẹn hò",
+     "points": [
+      "Is that you: có phải bạn không",
+      "my new number: số mới của tôi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "My cousin and I don't talk anymore.",
+     "hint": "Dùng My cousin and I.",
+     "sampleAnswer": "My cousin and I lost touch."
+    },
+    {
+     "prompt": "The pilot couldn't talk to the tower anymore.",
+     "hint": "Dùng contact.",
+     "sampleAnswer": "The pilot lost contact with the tower."
+    },
+    {
+     "prompt": "Please keep talking to your grandparents.",
+     "hint": "Dùng Don't.",
+     "sampleAnswer": "Don't lose touch with your grandparents."
+    }
+   ],
+   "sampleSentences": [
+    "I lost touch with most of my college friends.",
+    "They lost contact with the plane for ten minutes."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 403,
+  "phrase": "hang up",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/hæŋ ʌp/",
+   "ipaTokens": [
+    {
+     "word": "hang",
+     "ipa": "hæŋ"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up. Âm cuối của hang đọc bằng mũi rồi nối sang up."
+  },
+  "meanings": [
+   {
+    "vi": "Cúp máy",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Treo lên, máng lên",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Giải nghệ, bỏ nghề (hang up + đồ nghề)",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Điện thoại xưa treo trên tường: nói xong thì treo ống nghe lên, từ đó thành cúp máy. Treo áo cũng là hang up, và treo đôi giày lên là thôi thi đấu.",
+   "usagePatterns": [
+    {
+     "pattern": "hang up",
+     "note": "Cúp máy.",
+     "example": {
+      "en": "Don't hang up!",
+      "vi": "Đừng cúp máy!",
+      "grammar": {
+       "structure": "Mệnh lệnh phủ định",
+       "points": [
+        "Don't + động từ nguyên mẫu",
+        "không cần nói the phone"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hang up on + người",
+     "note": "Cúp ngang, bất lịch sự.",
+     "example": {
+      "en": "She hung up on me.",
+      "vi": "Cô ấy cúp máy ngang với tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "hung: quá khứ của hang",
+        "on + người bị cúp"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hang + đồ + up",
+     "note": "Treo lên.",
+     "example": {
+      "en": "Hang your coat up, please.",
+      "vi": "Con treo áo khoác lên đi.",
+      "grammar": {
+       "structure": "Mệnh lệnh",
+       "points": [
+        "your coat đứng giữa được",
+        "please ở cuối"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hang up on someone là hành động thô, thường khi đang giận.",
+    "Điện thoại thông minh bấm nút thôi nhưng người Mỹ vẫn nói hang up."
+   ],
+   "commonMistakes": [
+    "Dùng hanged. Treo đồ hay cúp máy đều là hung.",
+    "Nói “hang up him” khi cúp máy ngang ai. Phải là hang up on him."
+   ],
+   "contrasts": [
+    {
+     "phrase": "hang out",
+     "difference": "Hang out là đi chơi, tụ tập."
+    },
+    {
+     "phrase": "hang on",
+     "difference": "Hang on là chờ chút, đừng cúp máy."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "end the call",
+     "nuance": "Kết thúc cuộc gọi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "pick up",
+     "nuance": "Nhấc máy."
+    },
+    {
+     "phrase": "hang on",
+     "nuance": "Giữ máy."
+    }
+   ],
+   "collocations": [
+    "hang up the phone",
+    "hang up on someone",
+    "hang up your clothes",
+    "just hang up"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "hung up",
+    "hanging up"
+   ],
+   "grammarNote": "Hang, hung, hung. Nghĩa treo thì tách được. Nghĩa cúp máy với ai thì on + người."
+  },
+  "examples": [
+   {
+    "en": "If it's a robot, just hang up.",
+    "vi": "Nếu là máy tự gọi thì cứ cúp.",
+    "grammar": {
+     "structure": "If + hiện tại, mệnh lệnh",
+     "points": [
+      "just: cứ",
+      "a robot: cuộc gọi tự động"
+     ]
+    }
+   },
+   {
+    "en": "I have to hang up now. My boss is here.",
+    "vi": "Tôi phải cúp máy đây. Sếp tới rồi.",
+    "grammar": {
+     "structure": "have to + động từ",
+     "points": [
+      "have to: phải",
+      "is here: đang ở đây"
+     ]
+    }
+   },
+   {
+    "en": "He got angry and hung up on his brother.",
+    "vi": "Anh ấy nổi giận rồi cúp máy ngang với em trai.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "got + tính từ: trở nên",
+      "hung: quá khứ của hang"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We hung up some lights in the backyard.",
+    "vi": "Tụi tôi treo ít đèn ở sân sau.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "some lights: vài dây đèn",
+      "the backyard: sân sau"
+     ]
+    }
+   },
+   {
+    "en": "After twenty years, the boxer hung up his gloves.",
+    "vi": "Sau hai mươi năm, võ sĩ đó treo găng giải nghệ.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "his gloves: hình ảnh cho nghề đấm bốc",
+      "After + khoảng thời gian"
+     ]
+    }
+   },
+   {
+    "en": "Did you hang up your wet towel?",
+    "vi": "Con treo khăn ướt lên chưa?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "hang: nguyên mẫu sau did",
+      "wet: ướt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai bạn trẻ nói chuyện điện thoại buổi tối",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Okay, you hang up first.",
+      "vi": "Rồi, bạn cúp trước đi."
+     },
+     {
+      "speaker": "B",
+      "en": "No, you hang up!",
+      "vi": "Không, bạn cúp đi!"
+     },
+     {
+      "speaker": "A",
+      "en": "Fine. We'll do it on three.",
+      "vi": "Thôi được. Đếm tới ba thì cúp."
+     },
+     {
+      "speaker": "B",
+      "en": "One, two... Hello?",
+      "vi": "Một, hai... A lô?"
+     }
+    ],
+    "grammar": {
+     "structure": "Đùa và mệnh lệnh",
+     "points": [
+      "You first: bạn trước đi",
+      "on three: đếm tới ba"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "End the call. It's a scam.",
+     "hint": "Câu ra lệnh.",
+     "sampleAnswer": "Hang up. It's a scam."
+    },
+    {
+     "prompt": "He ended the call while I was talking.",
+     "hint": "Dùng on me.",
+     "sampleAnswer": "He hung up on me."
+    },
+    {
+     "prompt": "Put your jacket on the hook.",
+     "hint": "Dùng your jacket.",
+     "sampleAnswer": "Hang up your jacket."
+    }
+   ],
+   "sampleSentences": [
+    "Please don't hang up. I can explain.",
+    "I hung up my new painting in the hall."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 404,
+  "phrase": "do it over",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/du ɪt ˈoʊvər/",
+   "ipaTokens": [
+    {
+     "word": "do",
+     "ipa": "du"
+    },
+    {
+     "word": "it",
+     "ipa": "ɪt"
+    },
+    {
+     "word": "over",
+     "ipa": "ˈoʊvər"
+    }
+   ],
+   "stressNote": "Nhấn vào O của over. Do it nối liền."
+  },
+  "meanings": [
+   {
+    "vi": "Làm lại từ đầu",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tân trang, sửa sang lại (do over + phòng, nhà)",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Over ở đây là lần nữa, từ đầu. Lần trước hỏng hoặc chưa đạt thì xoá đi, làm lại nguyên cả việc.",
+   "usagePatterns": [
+    {
+     "pattern": "do it over",
+     "note": "Làm lại.",
+     "example": {
+      "en": "It's wrong. Do it over.",
+      "vi": "Sai rồi. Làm lại đi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, rồi mệnh lệnh",
+       "points": [
+        "it đứng giữa do và over",
+        "Do: động từ nguyên mẫu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "have to do it over",
+     "note": "Phải làm lại.",
+     "example": {
+      "en": "I had to do it over.",
+      "vi": "Tôi phải làm lại.",
+      "grammar": {
+       "structure": "had to + động từ",
+       "points": [
+        "had to: đã phải",
+        "do: động từ nguyên mẫu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "do + phòng + over",
+     "note": "Sửa sang lại.",
+     "example": {
+      "en": "We did the kitchen over.",
+      "vi": "Nhà tôi sửa lại bếp.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "did: quá khứ của do",
+        "the kitchen đứng giữa"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "If I could do it over nghĩa là nếu được làm lại, câu hay gặp khi nói về hối tiếc.",
+    "Do it over nói trống không nghe như ra lệnh. Nhẹ hơn: Let's do it over."
+   ],
+   "commonMistakes": [
+    "Đặt it cuối: “do over it”. Phải là do it over.",
+    "Thêm again thừa: “do it over again” người Mỹ vẫn nói để nhấn, nhưng khi viết thì một chữ là đủ."
+   ],
+   "contrasts": [
+    {
+     "phrase": "overdo it",
+     "difference": "Overdo it là làm quá sức, quá mức."
+    },
+    {
+     "phrase": "do-over",
+     "difference": "Do-over là danh từ: một cơ hội làm lại."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "start over",
+     "nuance": "Bắt đầu lại từ đầu."
+    },
+    {
+     "phrase": "redo it",
+     "nuance": "Làm lại, dùng cả khi viết."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "leave it as is",
+     "nuance": "Để nguyên vậy."
+    }
+   ],
+   "collocations": [
+    "do it over again",
+    "have to do it over",
+    "if I could do it over",
+    "let's do it over"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "did it over",
+    "doing it over",
+    "do the whole thing over"
+   ],
+   "grammarNote": "Do, did, done. Tân ngữ đứng giữa do và over."
+  },
+  "examples": [
+   {
+    "en": "The cake fell, so we did it over.",
+    "vi": "Cái bánh bị rớt nên tụi tôi làm lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "fell: quá khứ của fall",
+      "did: quá khứ của do"
+     ]
+    }
+   },
+   {
+    "en": "If I could do it over, I'd study music.",
+    "vi": "Nếu được làm lại, tôi sẽ học nhạc.",
+    "grammar": {
+     "structure": "Câu điều kiện loại 2",
+     "points": [
+      "could: giả định",
+      "I'd = I would"
+     ]
+    }
+   },
+   {
+    "en": "The teacher made me do it over.",
+    "vi": "Cô giáo bắt tôi làm lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, make + người + động từ",
+     "points": [
+      "made: quá khứ của make",
+      "do: nguyên mẫu không to"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Your answer is messy. Please do it over.",
+    "vi": "Bài con lộn xộn quá. Con làm lại nhé.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi mệnh lệnh",
+     "points": [
+      "messy: lộn xộn",
+      "Please cho nhẹ giọng"
+     ]
+    }
+   },
+   {
+    "en": "I'm not doing it over just because of one typo.",
+    "vi": "Tôi không làm lại chỉ vì một lỗi gõ đâu.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, ý kiên quyết",
+     "points": [
+      "because of + danh từ",
+      "typo: lỗi gõ"
+     ]
+    }
+   },
+   {
+    "en": "We want to do the whole thing over with better lighting.",
+    "vi": "Tụi tôi muốn làm lại hết với ánh sáng tốt hơn.",
+    "grammar": {
+     "structure": "want to + động từ",
+     "points": [
+      "the whole thing: toàn bộ",
+      "lighting không đếm được"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng sơn tường",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "This side is darker than the other wall.",
+      "vi": "Bên này đậm hơn bức tường kia."
+     },
+     {
+      "speaker": "B",
+      "en": "Do we have to do it over?",
+      "vi": "Mình phải làm lại hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "Or we could hang a big picture there.",
+      "vi": "Hoặc mình treo tấm hình lớn lên đó."
+     },
+     {
+      "speaker": "B",
+      "en": "I love how you think.",
+      "vi": "Em thích cách anh nghĩ đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Nhận xét và quyết định",
+     "points": [
+      "the other wall: bức tường kia",
+      "Do we have to: có phải vậy không"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The first letter was full of mistakes, so I wrote it again.",
+     "hint": "Dùng so I.",
+     "sampleAnswer": "The first letter was full of mistakes, so I did it over."
+    },
+    {
+     "prompt": "You have to start this test again.",
+     "hint": "Dùng this test.",
+     "sampleAnswer": "You have to do this test over."
+    },
+    {
+     "prompt": "Let's try the dance again from the beginning.",
+     "hint": "Bắt đầu bằng Let's.",
+     "sampleAnswer": "Let's do it over."
+    }
+   ],
+   "sampleSentences": [
+    "I spilled coffee on my homework and had to do it over.",
+    "If I could do it over, I'd say yes."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 405,
+  "phrase": "dress up",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Đi chơi, hẹn hò, giải trí",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/drɛs ʌp/",
+   "ipaTokens": [
+    {
+     "word": "dress",
+     "ipa": "drɛs"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up. Âm s cuối dress nối sang up."
+  },
+  "meanings": [
+   {
+    "vi": "Ăn mặc đẹp, diện",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Hoá trang, mặc đồ giả làm nhân vật",
+    "register": "trung tính",
+    "note": "Đi với as."
+   },
+   {
+    "vi": "Tô điểm cho đẹp hơn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Dress là mặc đồ, up là nâng lên một bậc. Mặc đẹp hơn ngày thường, mặc thành một nhân vật, hay làm một món đồ trông sang hơn.",
+   "usagePatterns": [
+    {
+     "pattern": "dress up",
+     "note": "Mặc đẹp.",
+     "example": {
+      "en": "Do we need to dress up?",
+      "vi": "Mình có cần mặc đẹp không?",
+      "grammar": {
+       "structure": "Câu hỏi hiện tại đơn",
+       "points": [
+        "need to + động từ",
+        "dress up: diện đồ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "dress up as + nhân vật",
+     "note": "Hoá trang.",
+     "example": {
+      "en": "He dressed up as a banana.",
+      "vi": "Nó hoá trang thành trái chuối.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "as + nhân vật: thành",
+        "dressed: quá khứ có quy tắc"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "dress up + đồ vật",
+     "note": "Tô điểm.",
+     "example": {
+      "en": "Lemon dresses up a plain salad.",
+      "vi": "Chút chanh làm món rau trộn đơn giản ngon hẳn lên.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "dresses: thêm es",
+        "plain: đơn giản, nhạt"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Thiệp mời ghi casual là khỏi cần dress up.",
+    "Trò chơi mặc đồ của trẻ con gọi là play dress-up."
+   ],
+   "commonMistakes": [
+    "Dùng dress up cho việc mặc đồ hằng ngày. Mặc đồ bình thường là get dressed.",
+    "Nói “dress up like formal”. Nói dress up, hoặc wear formal clothes."
+   ],
+   "contrasts": [
+    {
+     "phrase": "get dressed",
+     "difference": "Get dressed là mặc quần áo vào."
+    },
+    {
+     "phrase": "dress down",
+     "difference": "Dress down là mặc xuề xoà, giản dị."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "look sharp",
+     "nuance": "Trông bảnh bao."
+    },
+    {
+     "phrase": "wear a costume",
+     "nuance": "Mặc đồ hoá trang."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "dress down",
+     "nuance": "Mặc giản dị."
+    }
+   ],
+   "collocations": [
+    "dress up for work",
+    "dress up as a ghost",
+    "all dressed up",
+    "dress up for the party"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "dressed up",
+    "all dressed up (đang diện)"
+   ],
+   "grammarNote": "Nghĩa mặc đẹp thì không cần tân ngữ. Đang diện sẵn thì nói be dressed up."
+  },
+  "examples": [
+   {
+    "en": "I love to dress up for the theater.",
+    "vi": "Tôi thích diện đồ đi xem kịch.",
+    "grammar": {
+     "structure": "love to + động từ",
+     "points": [
+      "for + dịp",
+      "the theater: nhà hát, kịch"
+     ]
+    }
+   },
+   {
+    "en": "Why are you all dressed up?",
+    "vi": "Sao bạn diện dữ vậy?",
+    "grammar": {
+     "structure": "Câu hỏi với be",
+     "points": [
+      "all: hết cỡ, nhấn mạnh",
+      "dressed up: đang mặc đẹp"
+     ]
+    }
+   },
+   {
+    "en": "The kids dressed up as pirates for Halloween.",
+    "vi": "Halloween tụi nhỏ hoá trang thành cướp biển.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "as + nhân vật",
+      "pirates: số nhiều"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "You don't have to dress up. Jeans are fine.",
+    "vi": "Không cần mặc đẹp đâu. Quần jean là được.",
+    "grammar": {
+     "structure": "don't have to + động từ",
+     "points": [
+      "don't have to: không cần",
+      "Jeans luôn số nhiều"
+     ]
+    }
+   },
+   {
+    "en": "She dressed up the table with candles and flowers.",
+    "vi": "Cô ấy trang trí cái bàn bằng nến và hoa.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "with + đồ trang trí",
+      "the table: cái bàn"
+     ]
+    }
+   },
+   {
+    "en": "My dad hates dressing up, even for weddings.",
+    "vi": "Bố tôi ghét diện đồ, kể cả đi đám cưới.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hate + V-ing",
+     "points": [
+      "dressing up: V-ing sau hate",
+      "even: kể cả"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn chuẩn bị đi tiệc",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Why are you dressed up as a chicken?",
+      "vi": "Sao bạn hoá trang thành con gà vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "It's a costume party, right?",
+      "vi": "Tiệc hoá trang mà, đúng không?"
+     },
+     {
+      "speaker": "A",
+      "en": "No, that's next week.",
+      "vi": "Đâu, cái đó tuần sau."
+     },
+     {
+      "speaker": "B",
+      "en": "And you tell me at the door?",
+      "vi": "Giờ tới cửa bạn mới nói hả?"
+     }
+    ],
+    "grammar": {
+     "structure": "Hỏi trang phục",
+     "points": [
+      "It's a costume party: tiệc hoá trang mà",
+      "at the door: ngay cửa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Wear nice clothes for the interview.",
+     "hint": "Dùng dress.",
+     "sampleAnswer": "Dress up for the interview."
+    },
+    {
+     "prompt": "My son wore a lion costume.",
+     "hint": "Dùng as.",
+     "sampleAnswer": "My son dressed up as a lion."
+    },
+    {
+     "prompt": "Do I have to wear something fancy tonight?",
+     "hint": "Dùng dress.",
+     "sampleAnswer": "Do I have to dress up tonight?"
+    }
+   ],
+   "sampleSentences": [
+    "We dressed up for dinner on the ship.",
+    "I dressed up as a mailman last year."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 406,
+  "phrase": "you know what they say~",
+  "level": "A",
+  "type": "other",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ju noʊ wʌt ðeɪ seɪ/",
+   "ipaTokens": [
+    {
+     "word": "you",
+     "ipa": "ju"
+    },
+    {
+     "word": "know",
+     "ipa": "noʊ"
+    },
+    {
+     "word": "what",
+     "ipa": "wʌt"
+    },
+    {
+     "word": "they",
+     "ipa": "ðeɪ"
+    },
+    {
+     "word": "say",
+     "ipa": "seɪ"
+    }
+   ],
+   "stressNote": "Nhấn vào say, giọng lơ lửng rồi nói tiếp."
+  },
+  "meanings": [
+   {
+    "vi": "Người ta hay nói mà, tục ngữ có câu",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "They ở đây không phải nhóm người nào cụ thể mà là thiên hạ nói chung. Câu này mở đường cho một câu tục ngữ hoặc điều ai cũng từng nghe.",
+   "usagePatterns": [
+    {
+     "pattern": "You know what they say: + câu quen",
+     "note": "Dẫn câu tục ngữ.",
+     "example": {
+      "en": "You know what they say: time is money.",
+      "vi": "Người ta hay nói mà: thời gian là tiền bạc.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "they: thiên hạ nói chung",
+        "what they say: trật tự câu kể"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "You know what they say about + chủ đề",
+     "note": "Nói lấp lửng.",
+     "example": {
+      "en": "You know what they say about cheap shoes.",
+      "vi": "Bạn biết người ta nói gì về giày rẻ rồi đó.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "about + danh từ",
+        "người nghe tự hiểu phần còn lại"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Có khi chỉ nói nửa câu rồi thôi, vì người nghe đã biết phần sau.",
+    "Hay dùng với giọng đùa, tự chế ra tục ngữ của riêng mình."
+   ],
+   "commonMistakes": [
+    "Đảo ngữ: “You know what do they say”. Phải là what they say.",
+    "Đổi they thành people trong câu này không sai, nhưng they nghe tự nhiên hơn."
+   ],
+   "contrasts": [
+    {
+     "phrase": "you know what",
+     "difference": "You know what là này, nghe nè, chỉ để mở lời."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "as they say",
+     "nuance": "Như người ta vẫn nói."
+    },
+    {
+     "phrase": "like my mom always says",
+     "nuance": "Như mẹ tôi hay nói."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "nobody says that",
+     "nuance": "Có ai nói vậy đâu."
+    }
+   ],
+   "collocations": [
+    "well, you know what they say",
+    "you know what they say about love",
+    "and you know what they say",
+    "hey, you know what they say"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Câu cố định, luôn ở hiện tại đơn. Sau đó là dấu phẩy, dấu hai chấm hoặc một câu mới."
+  },
+  "examples": [
+   {
+    "en": "You know what they say, no pain, no gain.",
+    "vi": "Người ta hay nói mà, có khổ mới có thành.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi câu tục ngữ",
+     "points": [
+      "no pain, no gain: tục ngữ",
+      "câu tục ngữ giữ nguyên"
+     ]
+    }
+   },
+   {
+    "en": "Try again! You know what they say, third time's the charm.",
+    "vi": "Thử lại đi! Người ta nói quá tam ba bận mà.",
+    "grammar": {
+     "structure": "Mệnh lệnh, rồi câu cố định",
+     "points": [
+      "third time's the charm: lần thứ ba sẽ được",
+      "Try again: thử lại"
+     ]
+    }
+   },
+   {
+    "en": "You know what they say about first impressions.",
+    "vi": "Bạn biết người ta nói gì về ấn tượng đầu tiên rồi đó.",
+    "grammar": {
+     "structure": "Hiện tại đơn, nói lấp lửng",
+     "points": [
+      "about + chủ đề",
+      "impressions: ấn tượng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Well, you know what they say: happy wife, happy life.",
+    "vi": "Thì người ta hay nói mà: vợ vui thì nhà yên.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi câu quen",
+     "points": [
+      "Well: thì, à mà",
+      "happy wife, happy life: câu nói vần"
+     ]
+    }
+   },
+   {
+    "en": "It rained on our wedding, but you know what they say.",
+    "vi": "Đám cưới tụi tôi trời mưa, nhưng người ta nói sao bạn biết rồi đó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, nói lấp lửng",
+     "points": [
+      "rained: quá khứ có quy tắc",
+      "ý nói mưa là điềm may"
+     ]
+    }
+   },
+   {
+    "en": "You know what they say, never shop when you're hungry.",
+    "vi": "Người ta hay dặn mà, đừng đi chợ lúc đói.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi lời khuyên",
+     "points": [
+      "never + động từ: đừng bao giờ",
+      "when + hiện tại đơn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn ăn bánh giữa buổi sáng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Cake? It's nine a.m.!",
+      "vi": "Bánh kem hả? Mới chín giờ sáng mà!"
+     },
+     {
+      "speaker": "B",
+      "en": "You know what they say: cake is breakfast.",
+      "vi": "Người ta hay nói mà: bánh kem là bữa sáng."
+     },
+     {
+      "speaker": "A",
+      "en": "Who says that?",
+      "vi": "Ai nói vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Me. Just now.",
+      "vi": "Tôi. Vừa mới xong."
+     }
+    ],
+    "grammar": {
+     "structure": "Đùa và phản ứng",
+     "points": [
+      "It's nine a.m.: mới chín giờ sáng",
+      "Who says that: ai nói vậy"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "There's a famous saying: practice makes perfect.",
+     "hint": "Dùng câu mở đầu quen thuộc.",
+     "sampleAnswer": "You know what they say: practice makes perfect."
+    },
+    {
+     "prompt": "People always say the same thing about free lunches.",
+     "hint": "Dùng about.",
+     "sampleAnswer": "You know what they say about free lunches."
+    },
+    {
+     "prompt": "As the saying goes, better late than never.",
+     "hint": "Đổi phần đầu.",
+     "sampleAnswer": "You know what they say, better late than never."
+    }
+   ],
+   "sampleSentences": [
+    "You know what they say, home is where the heart is.",
+    "You know what they say about old dogs and new tricks."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 407,
+  "phrase": "same to you!",
+  "level": "A",
+  "type": "other",
+  "situations": [
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/seɪm tə ju/",
+   "ipaTokens": [
+    {
+     "word": "same",
+     "ipa": "seɪm"
+    },
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "you",
+     "ipa": "ju"
+    }
+   ],
+   "stressNote": "Nhấn vào you, đôi khi nhấn cả same."
+  },
+  "meanings": [
+   {
+    "vi": "Bạn cũng vậy nhé, chúc bạn y như vậy",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Câu rút gọn của I wish the same to you: tôi chúc bạn điều y như bạn vừa chúc tôi.",
+   "usagePatterns": [
+    {
+     "pattern": "Same to you!",
+     "note": "Đáp lời chúc.",
+     "example": {
+      "en": "Happy New Year! – Same to you!",
+      "vi": "Chúc mừng năm mới! – Bạn cũng vậy nhé!",
+      "grammar": {
+       "structure": "Lời chúc và câu đáp rút gọn",
+       "points": [
+        "Same to you = I wish the same to you",
+        "không cần the khi nói nhanh"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "Thanks, same to you",
+     "note": "Cảm ơn rồi chúc lại.",
+     "example": {
+      "en": "Thanks, same to you.",
+      "vi": "Cảm ơn, bạn cũng vậy nhé.",
+      "grammar": {
+       "structure": "Câu rút gọn",
+       "points": [
+        "Thanks đứng trước",
+        "dấu phẩy ngăn hai phần"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Lịch sự, dùng được với cả người lạ và đồng nghiệp.",
+    "Nói bằng giọng lạnh sau một câu xúc phạm thì thành đốp lại: đồ của ông trả ông."
+   ],
+   "commonMistakes": [
+    "Dùng khi người phục vụ nói Enjoy your meal. Họ đâu có ăn, chỉ cần Thank you.",
+    "Nói “Same for you” để đáp lời chúc. Câu quen là Same to you."
+   ],
+   "contrasts": [
+    {
+     "phrase": "same here",
+     "difference": "Same here là tôi cũng vậy, khi cùng cảnh ngộ hoặc cùng ý."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "you too",
+     "nuance": "Bạn cũng vậy, ngắn gọn nhất."
+    },
+    {
+     "phrase": "back at you",
+     "nuance": "Bạn cũng vậy, vui và suồng sã hơn."
+    },
+    {
+     "phrase": "likewise",
+     "nuance": "Tôi cũng vậy, lịch sự."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "and same to you",
+    "thanks, same to you",
+    "same to you and your family",
+    "same to you, sir"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "the same to you (đầy đủ hơn)"
+   ],
+   "grammarNote": "Câu cố định. Muốn nêu thêm người thì nối bằng and."
+  },
+  "examples": [
+   {
+    "en": "Have a great weekend! – Same to you!",
+    "vi": "Cuối tuần vui nha! – Bạn cũng vậy!",
+    "grammar": {
+     "structure": "Mệnh lệnh dùng để chúc",
+     "points": [
+      "Have a + danh từ: chúc",
+      "Same to you: chúc lại"
+     ]
+    }
+   },
+   {
+    "en": "Same to you and your family.",
+    "vi": "Chúc bạn và gia đình cũng vậy.",
+    "grammar": {
+     "structure": "Câu rút gọn",
+     "points": [
+      "and + người khác",
+      "your family: gia đình bạn"
+     ]
+    }
+   },
+   {
+    "en": "Good luck on your test! – Thanks, same to you.",
+    "vi": "Chúc bạn thi tốt! – Cảm ơn, bạn cũng vậy.",
+    "grammar": {
+     "structure": "Lời chúc và câu đáp",
+     "points": [
+      "luck on + kỳ thi",
+      "hai người đều đi thi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "He said Merry Christmas, and I said, same to you.",
+    "vi": "Anh ấy chúc Giáng sinh, tôi đáp chúc anh cũng vậy.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "said: quá khứ của say",
+      "dẫn lại lời nói"
+     ]
+    }
+   },
+   {
+    "en": "Safe travels, Maria. – Same to you, Ben.",
+    "vi": "Đi bình an nha Maria. – Anh Ben cũng vậy.",
+    "grammar": {
+     "structure": "Lời chúc rút gọn",
+     "points": [
+      "Safe travels: chúc đi đường bình an",
+      "tên đứng sau dấu phẩy"
+     ]
+    }
+   },
+   {
+    "en": "You're a bad driver! – Same to you, buddy!",
+    "vi": "Ông lái xe dở quá! – Ông cũng vậy thôi!",
+    "grammar": {
+     "structure": "Hiện tại đơn, câu đốp lại",
+     "points": [
+      "giọng gắt thì thành đốp chát",
+      "buddy ở đây có ý mỉa"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai hàng xóm đêm giao thừa",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Happy New Year, Mr. Lee!",
+      "vi": "Chúc mừng năm mới, chú Lee!"
+     },
+     {
+      "speaker": "B",
+      "en": "Same to you! Any plans tonight?",
+      "vi": "Cháu cũng vậy nhé! Tối nay có kế hoạch gì không?"
+     },
+     {
+      "speaker": "A",
+      "en": "Yes. Sleep.",
+      "vi": "Dạ có. Ngủ."
+     }
+    ],
+    "grammar": {
+     "structure": "Lời chúc và đáp lời",
+     "points": [
+      "Any plans tonight: tối nay có kế hoạch gì không",
+      "Sleep: ngủ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I hope you have a nice evening, too.",
+     "hint": "Đáp lời chúc, ngắn gọn.",
+     "sampleAnswer": "Same to you!"
+    },
+    {
+     "prompt": "Thank you. Happy holidays to you as well.",
+     "hint": "Bắt đầu bằng Thank you.",
+     "sampleAnswer": "Thank you, and same to you."
+    },
+    {
+     "prompt": "We hope you and your kids have a great summer, too.",
+     "hint": "Dùng and your kids.",
+     "sampleAnswer": "Same to you and your kids."
+    }
+   ],
+   "sampleSentences": [
+    "Happy Thanksgiving! – Same to you!",
+    "Thank you, same to you. See you next year!"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 408,
+  "phrase": "could have, should have, would have",
+  "level": "A",
+  "type": "collocation",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/kʊd əv ʃʊd əv wʊd əv/",
+   "ipaTokens": [
+    {
+     "word": "could",
+     "ipa": "kʊd"
+    },
+    {
+     "word": "have",
+     "ipa": "əv"
+    },
+    {
+     "word": "should",
+     "ipa": "ʃʊd"
+    },
+    {
+     "word": "have",
+     "ipa": "əv"
+    },
+    {
+     "word": "would",
+     "ipa": "wʊd"
+    },
+    {
+     "word": "have",
+     "ipa": "əv"
+    }
+   ],
+   "stressNote": "Have đọc lướt, nghe giống of. Nhấn vào động từ phía sau."
+  },
+  "meanings": [
+   {
+    "vi": "Đã có thể (mà không làm, không xảy ra)",
+    "register": "trung tính",
+    "note": "could have"
+   },
+   {
+    "vi": "Lẽ ra nên (mà không làm)",
+    "register": "trung tính",
+    "note": "should have"
+   },
+   {
+    "vi": "Đã làm rồi, nếu như không bị cản trở",
+    "register": "trung tính",
+    "note": "would have"
+   }
+  ],
+  "explanation": {
+   "core": "Cả ba đều nhìn lại chuyện đã qua và nói về điều không xảy ra. Could là có khả năng, should là đáng lẽ nên, would là đã định làm nếu mọi thứ khác đi.",
+   "usagePatterns": [
+    {
+     "pattern": "could have + quá khứ phân từ",
+     "note": "Đã có khả năng.",
+     "example": {
+      "en": "We could have won.",
+      "vi": "Tụi mình đã có thể thắng.",
+      "grammar": {
+       "structure": "could have + quá khứ phân từ",
+       "points": [
+        "won: quá khứ phân từ của win",
+        "thực tế là không thắng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "should have + quá khứ phân từ",
+     "note": "Tiếc, trách.",
+     "example": {
+      "en": "I should have brought a jacket.",
+      "vi": "Lẽ ra tôi nên mang áo khoác.",
+      "grammar": {
+       "structure": "should have + quá khứ phân từ",
+       "points": [
+        "brought: phân từ của bring",
+        "thực tế là không mang"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "would have + quá khứ phân từ, but...",
+     "note": "Định làm mà bị cản.",
+     "example": {
+      "en": "I would have called, but my phone died.",
+      "vi": "Tôi định gọi rồi, mà điện thoại hết pin.",
+      "grammar": {
+       "structure": "would have + quá khứ phân từ",
+       "points": [
+        "but + lý do",
+        "died: hết pin"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nói liền một hơi could have, should have, would have là câu đùa: tiếc cũng chẳng ích gì.",
+    "You should have told me là lời trách, nói giọng nhẹ thì đỡ gắt."
+   ],
+   "commonMistakes": [
+    "Viết “should of”, “could of”. Nghe giống vậy nhưng phải viết should have.",
+    "Dùng quá khứ đơn sau have: “should have went”. Phải là should have gone."
+   ],
+   "contrasts": [
+    {
+     "phrase": "must have",
+     "difference": "Must have là chắc hẳn đã, để đoán."
+    },
+    {
+     "phrase": "might have",
+     "difference": "Might have là có thể đã, không chắc."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "was supposed to",
+     "nuance": "Đáng lẽ phải, theo lịch hoặc quy định."
+    },
+    {
+     "phrase": "ought to have",
+     "nuance": "Lẽ ra nên, ít dùng hơn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "shouldn't have",
+     "nuance": "Lẽ ra không nên."
+    }
+   ],
+   "collocations": [
+    "should have known",
+    "could have been worse",
+    "would have been nice",
+    "shouldn't have said that"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "could have",
+    "should have",
+    "would have",
+    "could've",
+    "should've",
+    "would've",
+    "shouldn't have (phủ định)",
+    "couldn't have",
+    "wouldn't have"
+   ],
+   "grammarNote": "Could, should, would + have + quá khứ phân từ, giống nhau với mọi ngôi. Phủ định thêm not trước have."
+  },
+  "examples": [
+   {
+    "en": "You should have seen his face!",
+    "vi": "Bạn mà thấy cái mặt anh ấy lúc đó!",
+    "grammar": {
+     "structure": "should have + quá khứ phân từ",
+     "points": [
+      "seen: quá khứ phân từ của see",
+      "câu kể chuyện vui"
+     ]
+    }
+   },
+   {
+    "en": "It could have been worse. Nobody got hurt.",
+    "vi": "Còn may đó. Không ai bị thương.",
+    "grammar": {
+     "structure": "could have + quá khứ phân từ, rồi quá khứ đơn",
+     "points": [
+      "been: phân từ của be",
+      "got hurt: bị thương"
+     ]
+    }
+   },
+   {
+    "en": "I would have helped, but nobody asked me.",
+    "vi": "Tôi đã giúp rồi, mà có ai nhờ đâu.",
+    "grammar": {
+     "structure": "would have + quá khứ phân từ",
+     "points": [
+      "helped: phân từ có quy tắc",
+      "nobody asked: không ai hỏi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We should have left an hour ago.",
+    "vi": "Lẽ ra mình phải đi từ một tiếng trước.",
+    "grammar": {
+     "structure": "should have + quá khứ phân từ",
+     "points": [
+      "left: phân từ của leave",
+      "an hour ago: một tiếng trước"
+     ]
+    }
+   },
+   {
+    "en": "I shouldn't have eaten that last taco.",
+    "vi": "Lẽ ra tôi không nên ăn cái taco cuối cùng đó.",
+    "grammar": {
+     "structure": "should have, dạng phủ định",
+     "points": [
+      "eaten: phân từ của eat",
+      "last: cuối cùng"
+     ]
+    }
+   },
+   {
+    "en": "She could have been a singer, but she loves teaching.",
+    "vi": "Cô ấy đã có thể làm ca sĩ, nhưng cô ấy mê dạy học.",
+    "grammar": {
+     "structure": "could have + quá khứ phân từ, rồi hiện tại đơn",
+     "points": [
+      "been: phân từ của be",
+      "love + V-ing"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn đứng trước nhà hàng đóng cửa",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Closed? You should have checked first.",
+      "vi": "Đóng cửa hả? Lẽ ra bạn phải xem trước chứ."
+     },
+     {
+      "speaker": "B",
+      "en": "I would have, but you said you did.",
+      "vi": "Tôi định xem rồi, mà bạn nói bạn xem rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "I said I would!",
+      "vi": "Tôi nói là tôi sẽ xem mà!"
+     }
+    ],
+    "grammar": {
+     "structure": "Trách và chống chế",
+     "points": [
+      "You should have checked: lẽ ra bạn phải xem trước",
+      "you said you did: bạn nói là bạn xem rồi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "It was a mistake not to buy those tickets.",
+     "hint": "Dùng should.",
+     "sampleAnswer": "I should have bought those tickets."
+    },
+    {
+     "prompt": "It was possible for him to get hurt.",
+     "hint": "Dùng could.",
+     "sampleAnswer": "He could have gotten hurt."
+    },
+    {
+     "prompt": "I wanted to come, but I was sick.",
+     "hint": "Dùng would.",
+     "sampleAnswer": "I would have come, but I was sick."
+    }
+   ],
+   "sampleSentences": [
+    "I should have listened to my mom.",
+    "You could have told me earlier."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 409,
+  "phrase": "to get by",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tə ɡɛt baɪ/",
+   "ipaTokens": [
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "get",
+     "ipa": "ɡɛt"
+    },
+    {
+     "word": "by",
+     "ipa": "baɪ"
+    }
+   ],
+   "stressNote": "Nhấn vào by. Âm t cuối get gần như nuốt."
+  },
+  "meanings": [
+   {
+    "vi": "Xoay xở sống được, sống tạm qua ngày",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Xoay xở tạm đủ dùng (kỹ năng, đồ đạc)",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đi qua, lách qua",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "By là ngang qua. Get by là qua được, lọt được, dù không dư dả gì. Tiền ít mà vẫn qua tháng, tiếng Anh ít mà vẫn xoay xở được, đường chật mà vẫn lách qua được.",
+   "usagePatterns": [
+    {
+     "pattern": "get by on + số tiền",
+     "note": "Sống được với chừng đó.",
+     "example": {
+      "en": "We get by on one salary.",
+      "vi": "Nhà tôi sống bằng một đầu lương.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "on + khoản tiền",
+        "get by: đủ sống"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "get by with + thứ ít ỏi",
+     "note": "Tạm đủ dùng.",
+     "example": {
+      "en": "I can get by with a little Spanish.",
+      "vi": "Biết chút tiếng Tây Ban Nha là tôi xoay xở được.",
+      "grammar": {
+       "structure": "can + động từ",
+       "points": [
+        "with + thứ đang có",
+        "a little + danh từ không đếm được"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "get by",
+     "note": "Lách qua.",
+     "example": {
+      "en": "Excuse me, can I get by?",
+      "vi": "Xin lỗi, cho tôi qua với.",
+      "grammar": {
+       "structure": "Câu hỏi với Can I",
+       "points": [
+        "get by: đi ngang qua",
+        "Excuse me: mở lời lịch sự"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Đáp How are you? bằng I'm getting by nghĩa là cũng tạm ổn, chưa khá lắm.",
+    "Can I get by? rất tiện khi lách qua người khác trong siêu thị hay trên máy bay."
+   ],
+   "commonMistakes": [
+    "Nhầm với get away: get away là thoát đi, đi nghỉ.",
+    "Dùng get by cho người dư dả. Cụm này luôn có ý vừa đủ."
+   ],
+   "contrasts": [
+    {
+     "phrase": "get over",
+     "difference": "Get over là vượt qua nỗi buồn, cơn bệnh."
+    },
+    {
+     "phrase": "pass by",
+     "difference": "Pass by là đi ngang qua mà không dừng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "make ends meet",
+     "nuance": "Vừa đủ tiền trang trải."
+    },
+    {
+     "phrase": "manage",
+     "nuance": "Xoay xở được."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "live comfortably",
+     "nuance": "Sống thoải mái."
+    }
+   ],
+   "collocations": [
+    "barely get by",
+    "just getting by",
+    "get by on",
+    "enough to get by"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "get by",
+    "gets by",
+    "got by",
+    "getting by"
+   ],
+   "grammarNote": "Không tách. Get, got, gotten. Sống bằng gì thì on, dùng tạm cái gì thì with."
+  },
+  "examples": [
+   {
+    "en": "They barely get by on his pension.",
+    "vi": "Họ sống chật vật bằng lương hưu của ông ấy.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "barely: chật vật lắm mới",
+      "pension: lương hưu"
+     ]
+    }
+   },
+   {
+    "en": "How did you get by without a car?",
+    "vi": "Không có xe thì hồi đó bạn xoay xở sao?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "without + danh từ: không có",
+      "get: nguyên mẫu sau did"
+     ]
+    }
+   },
+   {
+    "en": "I know enough French to get by.",
+    "vi": "Tôi biết đủ tiếng Pháp để xoay xở.",
+    "grammar": {
+     "structure": "Hiện tại đơn, enough + danh từ + to",
+     "points": [
+      "enough French: đủ tiếng Pháp",
+      "to get by: để xoay xở"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Can you move your bag? I can't get by.",
+    "vi": "Bạn dời cái túi được không? Tôi đi qua không được.",
+    "grammar": {
+     "structure": "Câu hỏi với Can you",
+     "points": [
+      "can't + động từ",
+      "move: dời"
+     ]
+    }
+   },
+   {
+    "en": "We got by with two chairs and a box.",
+    "vi": "Tụi tôi xài tạm hai cái ghế với một cái thùng.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "got: quá khứ của get",
+      "with + thứ dùng tạm"
+     ]
+    }
+   },
+   {
+    "en": "He's getting by, but it's been a hard year.",
+    "vi": "Anh ấy cũng tạm sống được, nhưng năm nay khó khăn.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, hiện tại hoàn thành",
+     "points": [
+      "it's been = it has been",
+      "a hard year: một năm vất vả"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn cũ gọi điện",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How are things since the layoff?",
+      "vi": "Từ hồi bị cho nghỉ việc tới giờ sao rồi?"
+     },
+     {
+      "speaker": "B",
+      "en": "We're getting by. I drive for a taxi app now.",
+      "vi": "Cũng tạm sống được. Giờ tôi chạy xe công nghệ."
+     },
+     {
+      "speaker": "A",
+      "en": "Come over for dinner Friday. My treat.",
+      "vi": "Thứ Sáu qua ăn tối đi. Tôi đãi."
+     }
+    ],
+    "grammar": {
+     "structure": "Hỏi thăm và mời ăn",
+     "points": [
+      "How are things: dạo này sao rồi",
+      "My treat: tôi đãi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "It's hard to live on this salary, but we manage.",
+     "hint": "Dùng just.",
+     "sampleAnswer": "We're just getting by on this salary."
+    },
+    {
+     "prompt": "Please let me pass.",
+     "hint": "Dùng Can I.",
+     "sampleAnswer": "Can I get by, please?"
+    },
+    {
+     "prompt": "Twenty dollars is enough for me today.",
+     "hint": "Dùng on.",
+     "sampleAnswer": "I can get by on twenty dollars today."
+    }
+   ],
+   "sampleSentences": [
+    "My grandparents got by on very little.",
+    "I can get by with four hours of sleep."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 410,
+  "phrase": "are you still vs. you are still",
+  "level": "A",
+  "type": "other",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɑr ju stɪl ˈvɝsəz ju ər stɪl/",
+   "ipaTokens": [
+    {
+     "word": "are",
+     "ipa": "ɑr"
+    },
+    {
+     "word": "you",
+     "ipa": "ju"
+    },
+    {
+     "word": "still",
+     "ipa": "stɪl"
+    },
+    {
+     "word": "versus",
+     "ipa": "ˈvɝsəz"
+    },
+    {
+     "word": "you",
+     "ipa": "ju"
+    },
+    {
+     "word": "are",
+     "ipa": "ər"
+    },
+    {
+     "word": "still",
+     "ipa": "stɪl"
+    }
+   ],
+   "stressNote": "Câu hỏi thì giọng lên cuối câu. Câu kể thì nhấn vào still."
+  },
+  "meanings": [
+   {
+    "vi": "Bạn còn... không? (are you still)",
+    "register": "trung tính",
+    "note": "Hỏi thật vì chưa biết."
+   },
+   {
+    "vi": "Bạn vẫn còn... (you are still)",
+    "register": "trung tính",
+    "note": "Khẳng định, hoặc lên giọng để tỏ ngạc nhiên."
+   }
+  ],
+  "explanation": {
+   "core": "Đảo are lên trước là hỏi vì chưa biết. Giữ you trước là mình đã thấy rồi: hoặc kể ra, hoặc lên giọng cuối câu để tỏ ý không ngờ.",
+   "usagePatterns": [
+    {
+     "pattern": "Are you still + V-ing / tính từ?",
+     "note": "Hỏi thông tin.",
+     "example": {
+      "en": "Are you still hungry?",
+      "vi": "Bạn còn đói không?",
+      "grammar": {
+       "structure": "Câu hỏi với be",
+       "points": [
+        "are đứng trước you",
+        "still đứng trước tính từ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "You're still + V-ing / tính từ",
+     "note": "Khẳng định.",
+     "example": {
+      "en": "You're still my best friend.",
+      "vi": "Bạn vẫn là bạn thân nhất của tôi.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "still đứng sau are",
+        "You're = You are"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "You're still + V-ing?",
+     "note": "Ngạc nhiên, lên giọng.",
+     "example": {
+      "en": "You're still working? It's midnight!",
+      "vi": "Bạn còn làm việc hả? Nửa đêm rồi!",
+      "grammar": {
+       "structure": "Câu kể dùng làm câu hỏi",
+       "points": [
+        "giữ trật tự câu kể",
+        "lên giọng ở cuối"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Câu kể lên giọng có thể nghe như trách: You're still here? là sao giờ còn ở đây.",
+    "Hỏi khách sáo, trung lập thì dùng Are you still...?"
+   ],
+   "commonMistakes": [
+    "Đặt still sai chỗ: “Are still you there?”. Still đứng sau you trong câu hỏi.",
+    "Dùng still cho câu hỏi đã xong chưa. Lúc đó dùng yet: Are you done yet?"
+   ],
+   "contrasts": [
+    {
+     "phrase": "yet",
+     "difference": "Yet là chưa, dùng trong câu hỏi và phủ định."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "do you still",
+     "nuance": "Bạn còn... không, đi với động từ thường."
+    },
+    {
+     "phrase": "you haven't stopped",
+     "nuance": "Bạn chưa dừng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "not anymore",
+     "nuance": "Không còn nữa."
+    }
+   ],
+   "collocations": [
+    "are you still there?",
+    "are you still up?",
+    "are you still mad?",
+    "you're still young"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "are you still",
+    "you are still",
+    "you're still"
+   ],
+   "grammarNote": "Be + chủ ngữ + still khi hỏi, chủ ngữ + be + still khi kể. Với động từ thường thì dùng do you still, you still."
+  },
+  "examples": [
+   {
+    "en": "Are you still at the store? We need eggs.",
+    "vi": "Bạn còn ở cửa hàng không? Nhà cần trứng.",
+    "grammar": {
+     "structure": "Câu hỏi với be",
+     "points": [
+      "at the store: ở cửa hàng",
+      "still: còn"
+     ]
+    }
+   },
+   {
+    "en": "You're still in your pajamas? It's two o'clock!",
+    "vi": "Bạn còn mặc đồ ngủ hả? Hai giờ rồi!",
+    "grammar": {
+     "structure": "Câu kể dùng làm câu hỏi",
+     "points": [
+      "in + quần áo: đang mặc",
+      "lên giọng vì ngạc nhiên"
+     ]
+    }
+   },
+   {
+    "en": "Are you still seeing that guy from work?",
+    "vi": "Bạn còn quen anh ở chỗ làm đó không?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn",
+     "points": [
+      "see + người: đang hẹn hò",
+      "from work: ở chỗ làm"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "You're still learning, so don't be so hard on yourself.",
+    "vi": "Bạn vẫn đang học mà, đừng khắt khe với mình quá.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, mệnh lệnh phủ định",
+     "points": [
+      "be hard on: khắt khe với",
+      "yourself: chính bạn"
+     ]
+    }
+   },
+   {
+    "en": "Hello? Are you still there?",
+    "vi": "A lô? Bạn còn đó không?",
+    "grammar": {
+     "structure": "Câu hỏi với be",
+     "points": [
+      "there: ở đầu dây bên kia",
+      "hay dùng khi gọi điện"
+     ]
+    }
+   },
+   {
+    "en": "You are still the funniest person I know.",
+    "vi": "Bạn vẫn là người hài hước nhất tôi biết.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so sánh nhất",
+     "points": [
+      "funniest: so sánh nhất của funny",
+      "không rút gọn are để nhấn mạnh"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai bạn cùng phòng lúc nửa đêm",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Are you still up?",
+      "vi": "Bạn còn thức hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yeah, just one more episode.",
+      "vi": "Ừ, một tập nữa thôi."
+     },
+     {
+      "speaker": "A",
+      "en": "You said that at ten. You're still on the couch!",
+      "vi": "Mười giờ bạn cũng nói vậy. Giờ vẫn còn nằm ghế sofa!"
+     }
+    ],
+    "grammar": {
+     "structure": "Hỏi và ngạc nhiên",
+     "points": [
+      "one more episode: thêm một tập",
+      "You said that: bạn nói vậy"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I want to know if you live in Boston now, like before.",
+     "hint": "Dùng living.",
+     "sampleAnswer": "Are you still living in Boston?"
+    },
+    {
+     "prompt": "Wow, you haven't finished eating?",
+     "hint": "Câu kể lên giọng.",
+     "sampleAnswer": "You're still eating?"
+    },
+    {
+     "prompt": "I'd like to know if you're angry.",
+     "hint": "Câu hỏi trung lập, dùng mad.",
+     "sampleAnswer": "Are you still mad?"
+    }
+   ],
+   "sampleSentences": [
+    "Are you still coming to the party?",
+    "You're still my favorite neighbor."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

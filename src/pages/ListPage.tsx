@@ -1,9 +1,11 @@
 import { Columns2, Square } from 'lucide-react'
 import { useCallback, useDeferredValue, useMemo, useRef, useState } from 'react'
+import { LessonDialog } from '../components/lesson/LessonDialog'
 import { FilterBar } from '../components/FilterBar'
 import { Pagination } from '../components/Pagination'
 import { PhraseCard } from '../components/PhraseCard'
 import { SearchBox } from '../components/SearchBox'
+import { useLessonStack } from '../hooks/useLessonStack'
 import { useSetting } from '../hooks/useSetting'
 import { useStars } from '../hooks/useStars'
 import {
@@ -59,6 +61,9 @@ export function ListPage({ collectionId, meta, entries, showIpa }: Props) {
   const results = useMemo(() => applyFilters(found, filters, stars), [found, filters, stars])
   const levelLabels = useMemo(() => new Map(meta.levels.map((l) => [l.id, l.label])), [meta])
   const lessonCount = useMemo(() => entries.filter((e) => e.ipaTokens).length, [entries])
+
+  const { visits, push, move, back, close } = useLessonStack()
+  const open = useCallback((id: number) => push(id, results.map((e) => e.id)), [push, results])
 
   const info = pageInfo(results.length, offset, size)
   const goToPage = useCallback(
@@ -160,11 +165,26 @@ export function ListPage({ collectionId, meta, entries, showIpa }: Props) {
                 starred={stars.has(entry.id)}
                 showIpa={showIpa}
                 onToggleStar={toggle}
+                onOpen={open}
               />
             ))}
           </ul>
           <Pagination info={info} total={results.length} size={size} onPage={goToPage} />
         </>
+      )}
+      {visits.length > 0 && (
+        <LessonDialog
+          collectionId={collectionId}
+          meta={meta}
+          entries={entries}
+          visits={visits}
+          stars={stars}
+          onToggleStar={toggle}
+          onPush={push}
+          onMove={move}
+          onBack={back}
+          onClose={close}
+        />
       )}
     </main>
   )

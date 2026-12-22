@@ -2,7 +2,7 @@
 
 Ứng dụng web cá nhân để học 2.106 cụm từ giao tiếp Mỹ. Chạy hoàn toàn trên trình duyệt: không đăng nhập, không máy chủ, dữ liệu học lưu trên thiết bị.
 
-Trạng thái: xong giai đoạn 1 trên 6 (khung dự án, dữ liệu, trang danh sách).
+Trạng thái: xong giai đoạn 2 trên 6 (khung dự án, dữ liệu, trang danh sách, trang bài học). Đã biên soạn 11 bài học trên 2.106 cụm.
 
 ## Chạy trên máy
 

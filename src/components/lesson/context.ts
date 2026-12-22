@@ -4,9 +4,8 @@ import type { LessonLink } from '../../lib/types'
 export interface LessonContextValue {
   links: LessonLink[]
   own: string[]
-  onFollow: (id: number) => void
-  /** Mở bài từ vựng của Vocab 5000. Bỏ trống thì từ chỉ hiện, không bấm được. */
-  onWord?: (id: number) => void
+  /** Mở một bài; `collection` là bộ chứa bài đó, bỏ trống là cùng bộ. */
+  onFollow: (id: number, collection?: string) => void
   /** Tên một mục khác của bộ, để gọi tên khi liên kết. Bỏ trống thì không hiện liên kết. */
   titleOf?: (id: number) => string
 }

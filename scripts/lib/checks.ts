@@ -1,5 +1,6 @@
+import { fullAnswer, plain } from '../../src/lib/grammar'
 import { fold } from '../../src/lib/text'
-import type { Example, Grammar, Lesson, LessonSource } from '../../src/lib/types'
+import type { Example, Grammar, GrammarLesson, GrammarTask, LessonLink, LessonSource } from '../../src/lib/types'
 import type { CollectionSource, SeedPhrase, Taxonomy } from './source'
 
 const REGISTERS = ['trang trọng', 'trung tính', 'thân mật', 'tiếng lóng', 'thô tục nhẹ', 'thô tục']
@@ -112,16 +113,26 @@ export function checkLesson(l: LessonSource, seed: SeedPhrase | undefined): stri
   return errors
 }
 
-export function checkLinks(l: Lesson, ids: ReadonlySet<number>): string[] {
-  return l.links.flatMap(({ phrase, targetId, where }) => {
+/** `catalogs`: các id có thật của từng bộ. */
+export function checkLinks(
+  l: { id: number; links: LessonLink[] },
+  own: string,
+  catalogs: ReadonlyMap<string, ReadonlySet<number>>,
+): string[] {
+  return l.links.flatMap(({ phrase, targetId, collection, where }) => {
     const at = `Bài #${l.id}, liên kết "${phrase}" tại ${where}`
-    if (targetId === l.id) return [`${at}: trỏ về chính nó`]
-    if (!ids.has(targetId)) return [`${at}: đích #${targetId} không tồn tại`]
-    const value = where
+    if (collection === own) return [`${at}: ghi thừa tên bộ`]
+    if (targetId === l.id && !collection) return [`${at}: trỏ về chính nó`]
+    if (!catalogs.get(collection ?? own)?.has(targetId)) return [`${at}: đích #${targetId} không tồn tại`]
+    // Đáp án được ghép lúc hiển thị, không nằm sẵn trong bài.
+    const task = 'sections' in l ? /^practice\[(\d+)\]\.answer$/.exec(where) : null
+    const value = task
+      ? fullAnswer((l as GrammarLesson).practice[Number(task[1])] as GrammarTask)
+      : where
       .split(/[.[\]]+/)
       .filter(Boolean)
       .reduce<unknown>((o, k) => (o as Record<string, unknown> | undefined)?.[k], l)
-    return typeof value === 'string' && value.includes(phrase) ? [] : [`${at}: không thấy chữ này`]
+    return typeof value === 'string' && plain(value).includes(phrase) ? [] : [`${at}: không thấy chữ này`]
   })
 }
 

@@ -80,6 +80,13 @@
 - **Soạn cấp A trước**, theo số thứ tự.
 - **Bài mẫu #1073** được sửa phần nói về đại từ: “run over it” vẫn dùng được ở nghĩa rà soát.
 
+## Liên kết giữa ba phần
+
+- **Từ và cụm từ đã có bài ở phần khác mang liên kết ngay trong câu**, theo yêu cầu của Hien, thay cho hàng từ tách riêng dưới câu ví dụ ngữ pháp. Bấm vào là mở thẳng bài, quay lại thì về đúng chỗ đang đọc.
+- **Chỉ mục đã có bài học mới nhận liên kết từ phần khác.** Soạn thêm bài rồi chạy `npm run data` thì liên kết tự có ở mọi câu.
+- **Tên chủ điểm ngữ pháp** (ví dụ `quá khứ đơn`, `used to`) khai ở `data-src/grammar/terms.json`, dùng để liên kết từ lời giải thích và câu ví dụ của hai phần kia. Cụm dễ hiểu sang nghĩa khác như `should have` thì không khai.
+- **Lời giải thích ngữ pháp dưới câu chỉ nhận liên kết tới chủ điểm ngữ pháp**; chip từ liên quan chỉ mở phần khác khi trùng cả tên.
+
 ## Vocab 5000
 
 - **Chung một ứng dụng, chuyển qua nhãn ở tiêu đề**, theo yêu cầu của Hien, thay cho dự án tách riêng nối bằng đường dẫn như đặc tả. Cài đặt, key AI và sao lưu dùng chung; tiến độ, thẻ ghi nhớ và thống kê tính riêng từng bộ.
@@ -97,6 +104,5 @@
 - **So với đáp án có sẵn trước, chỉ hỏi AI khi khác đáp án.** Câu điền chỗ trống không cần AI. Không có key vẫn luyện được: câu khác đáp án thì báo là chưa chắc và không ghi vào thống kê.
 - **Đã học một chủ điểm** nghĩa là làm đúng 8 trong 10 câu luyện, hoặc đã nhớ ở Flashcard.
 - **Flashcard ngữ pháp** có tên chủ điểm ở mặt trước, lý thuyết, ví dụ và lỗi thường gặp ở mặt sau. Chỉ gồm chủ điểm đã có bài.
-- **Từ dưới câu ví dụ mở thẳng bài của Vocab 5000**, bấm quay lại thì về đúng chỗ đang đọc. Từ không được khó hơn cấp của chủ điểm.
-- **Chưa làm:** gắn thẻ chủ điểm ngữ pháp vào câu ví dụ của Everyday American và Vocab 5000.
+- **Từ vựng trong câu ví dụ không được khó hơn cấp của chủ điểm**, kiểm tra theo danh sách `words` của từng câu.
 - **Chủ điểm gắn nhãn A1 đến C1 như Vocab 5000**, theo yêu cầu của Hien, thay cho A, B, C trong đặc tả. Mức A tách thành A1 và A2, mức B thành B1 và B2, mức C thành C1; số thứ tự học giữ nguyên. Đặc tả không ghi mức chi tiết nên ranh giới do Claude xếp theo độ khó thường gặp trong khung CEFR.

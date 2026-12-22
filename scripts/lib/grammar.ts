@@ -1,15 +1,15 @@
 import { createHash } from 'node:crypto'
 import { existsSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
-import { TASK_COUNTS, taskTypeAt, TASKS } from '../../src/lib/grammar'
+import { fullAnswer, plain, TASK_COUNTS, taskTypeAt, TASKS } from '../../src/lib/grammar'
 import type {
   CollectionMeta,
   GrammarLesson,
   GrammarLessonSource,
   LabeledId,
   PhraseEntry,
-  VocabLink,
 } from '../../src/lib/types'
+import { findLinks, type Field, type ForeignForms } from './links'
 import { readAudio, readJson, SHARD_SIZE, shardName, SRC_DIR } from './source'
 import type { SeedWord } from './words'
 
@@ -28,8 +28,10 @@ export interface GrammarSource {
   taxonomy: { levels: LabeledId[]; groups: string[] }
   lessons: GrammarLessonSource[]
   audio: Record<string, string>
-  /** Từ của Vocab 5000, để gắn vào câu ví dụ. */
-  vocab: ReadonlyMap<string, VocabLink>
+  /** Từ của Vocab 5000 và cấp của từ. */
+  vocab: ReadonlyMap<string, string>
+  /** Cách gọi tên từng chủ điểm trong câu văn, theo id. */
+  terms: Record<string, string[]>
 }
 
 /** Số chủ điểm mỗi cấp chủ dự án đã chốt. */
@@ -51,9 +53,8 @@ export function readGrammar(id: string): GrammarSource {
     taxonomy: readJson(join(dir, 'taxonomy.json')),
     lessons: files.flatMap((f) => readJson<GrammarLessonSource[]>(join(lessonDir, f))),
     audio: readAudio(id),
-    vocab: new Map(
-      words.map((w) => [w.word.toLowerCase(), { word: w.word, level: w.level, targetId: w.id }]),
-    ),
+    vocab: new Map(words.map((w) => [w.word.toLowerCase(), w.level])),
+    terms: readJson(join(dir, 'terms.json')),
   }
 }
 
@@ -109,9 +110,9 @@ export function checkGrammarLesson(l: GrammarLessonSource, src: Pick<GrammarSour
       if (![x.en, x.vi, x.grammar.structure].every(filled)) err(`ví dụ thiếu nội dung (${x.en})`)
       count(`giải thích của "${x.en}"`, x.grammar.points, 1, 4)
       for (const w of x.words) {
-        const found = src.vocab.get(w.toLowerCase())
-        if (!found) err(`"${w}" không có trong Vocab 5000`)
-        else if (!VOCAB_LEVELS[topic.level.charAt(0)]?.includes(found.level)) err(`"${w}" (${found.level}) quá khó cho cấp ${topic.level}`)
+        const level = src.vocab.get(w.toLowerCase())
+        if (!level) err(`"${w}" không có trong Vocab 5000`)
+        else if (!VOCAB_LEVELS[topic.level.charAt(0)]?.includes(level)) err(`"${w}" (${level}) quá khó cho cấp ${topic.level}`)
       }
     }
     count('mistakes', l.mistakes, 3, 5)
@@ -131,8 +132,20 @@ export function checkGrammarLesson(l: GrammarLessonSource, src: Pick<GrammarSour
   return errors
 }
 
+function checkTerms({ terms, topics }: GrammarSource): string[] {
+  const seen = new Set<string>()
+  return Object.entries(terms).flatMap(([id, list]) => {
+    const errors = topics.some((t) => t.id === Number(id)) ? [] : [`terms.json: không có chủ điểm #${id}`]
+    for (const term of list) {
+      if (!filled(term) || !term.includes(' ') || seen.has(term)) errors.push(`terms.json: "${term}" trùng hoặc chỉ có một từ`)
+      seen.add(term)
+    }
+    return errors
+  })
+}
+
 export function checkGrammar(src: GrammarSource): string[] {
-  const errors = checkTopics(src)
+  const errors = [...checkTopics(src), ...checkTerms(src)]
   const seen = new Set<number>()
   for (const l of src.lessons) {
     if (seen.has(l.id)) errors.push(`Bài #${l.id}: có hai bản trong lessons/`)
@@ -142,9 +155,33 @@ export function checkGrammar(src: GrammarSource): string[] {
   return errors
 }
 
+/** Chữ trong bài ngữ pháp có thể mở bài của bộ khác. */
+function foreignFields(l: GrammarLessonSource): Field[] {
+  const prose = (where: string, text: string): Field => ({ where, text: plain(text), kind: 'prose' })
+  const en = (where: string, text: string): Field => ({ where, text: plain(text) })
+  return [
+    ...l.sections.flatMap((s, i) =>
+      s.blocks.flatMap((b, j): Field[] => {
+        const at = `sections[${i}].blocks[${j}]`
+        if (b.kind === 'example') return [en(`${at}.en`, b.en)]
+        if (b.kind === 'table') return b.rows.flatMap((r, y) => r.map((c, x) => prose(`${at}.rows[${y}][${x}]`, c)))
+        return [prose(`${at}.text`, b.text)]
+      }),
+    ),
+    ...l.examples.map((x, i) => en(`examples[${i}].en`, x.en)),
+    ...l.mistakes.flatMap((m, i) => [en(`mistakes[${i}].right`, m.right), prose(`mistakes[${i}].why`, m.why)]),
+    prose('tip', l.tip),
+    ...l.practice.flatMap((p, i) => [
+      ...(p.type === 'translate' ? [] : [en(`practice[${i}].prompt`, p.prompt)]),
+      en(`practice[${i}].answer`, fullAnswer(p)),
+      prose(`practice[${i}].note`, p.note),
+    ]),
+  ]
+}
+
 const rows = (items: unknown[]) => `[\n${items.map((i) => JSON.stringify(i)).join(',\n')}\n]\n`
 
-export function buildGrammar(src: GrammarSource): Record<string, string> {
+export function buildGrammar(src: GrammarSource, foreign: ForeignForms[] = []): Record<string, string> {
   const files: Record<string, string> = {}
   const written = new Set(src.lessons.map((l) => l.id))
   files['index.json'] = rows(
@@ -164,9 +201,9 @@ export function buildGrammar(src: GrammarSource): Record<string, string> {
   )
   const shards = new Map<string, GrammarLesson[]>()
   for (const l of src.lessons.toSorted((a, b) => a.id - b.id)) {
-    const vocab = l.examples.map((x) => x.words.flatMap((w) => src.vocab.get(w.toLowerCase()) ?? []))
+    const links = findLinks(foreignFields(l), { foreign, own: new Set(src.terms[l.id]), ownId: l.id })
     const name = shardName(l.id)
-    shards.set(name, [...(shards.get(name) ?? []), { ...l, vocab }])
+    shards.set(name, [...(shards.get(name) ?? []), { ...l, links }])
   }
   for (const [name, lessons] of shards) files[`lessons/${name}`] = rows(lessons)
 

@@ -12,9 +12,7 @@ interface Props {
   collectionId: string
   lesson: AnyLesson
   /** Mở bài khác từ liên kết. Bỏ trống thì không có liên kết, dùng cho mặt sau Flashcard. */
-  onFollow?: (id: number) => void
-  /** Mở bài từ vựng của bộ từ đơn. */
-  onWord?: (id: number) => void
+  onFollow?: (id: number, collection?: string) => void
   titleOf?: (id: number) => string
   /** Tên tiếng Anh của chủ điểm ngữ pháp. */
   topic?: string
@@ -26,16 +24,15 @@ const NO_LINKS: Lesson['links'] = []
 const nowhere = () => undefined
 
 /** Nội dung bài học, theo kiểu của bộ: cụm từ, từ đơn hay ngữ pháp. */
-export function LessonContent({ collectionId, lesson, onFollow, onWord, titleOf, topic = '', practice }: Props) {
+export function LessonContent({ collectionId, lesson, onFollow, titleOf, topic = '', practice }: Props) {
   const context = useMemo(
     () => ({
       links: onFollow && 'links' in lesson ? lesson.links : NO_LINKS,
       own: 'dialogues' in lesson ? ownForms(lesson.phrase, lesson.forms.variants) : [],
       onFollow: onFollow ?? nowhere,
-      onWord,
       titleOf,
     }),
-    [lesson, onFollow, onWord, titleOf],
+    [lesson, onFollow, titleOf],
   )
   return (
     <LessonContext value={context}>

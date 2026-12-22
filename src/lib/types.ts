@@ -69,6 +69,8 @@ export interface LessonLink {
   /** Đoạn chữ đúng như xuất hiện tại `where`, để giao diện gắn liên kết đúng chỗ. */
   phrase: string
   targetId: number
+  /** Bộ chứa bài đích. Bỏ trống là cùng bộ với bài này. */
+  collection?: string
   /** Đường dẫn trường trong bài, ví dụ `extraExamples[2].en`. */
   where: string
 }
@@ -193,7 +195,7 @@ export interface GrammarLessonSource {
   before: number[]
   next: number[]
   sections: { title: string; blocks: TheoryBlock[] }[]
-  /** `words` là từ có trong Vocab 5000 để mở thẳng bài từ vựng. */
+  /** `words` là từ có trong Vocab 5000, để kiểm tra câu không khó hơn cấp của chủ điểm. */
   examples: (Example & { words: string[] })[]
   mistakes: { wrong: string; right: string; why: string }[]
   tip: string
@@ -201,13 +203,6 @@ export interface GrammarLessonSource {
   quality: { confidence: 'high' | 'medium' | 'low'; flags: string[] }
 }
 
-export interface VocabLink {
-  word: string
-  level: string
-  targetId: number
-}
-
 export interface GrammarLesson extends GrammarLessonSource {
-  /** Từ vựng của từng câu ví dụ, theo đúng thứ tự `examples`. */
-  vocab: VocabLink[][]
+  links: LessonLink[]
 }

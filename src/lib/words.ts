@@ -39,11 +39,18 @@ function inflect(word: string): string[] {
 
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]")
 
+type Inflected = Pick<WordLessonSource, 'word' | 'forms'>
+
+/** Mọi dạng của một từ, viết thường. */
+export const wordForms = ({ word, forms = [] }: Inflected): string[] => [
+  ...new Set([...inflect(word.replace(/™/g, '').toLowerCase()), ...forms]),
+]
+
 /** Mẫu tìm từ đích trong câu tiếng Anh, kể cả khi từ đã biến đổi. */
-export function targetPattern(lesson: Pick<WordLessonSource, 'word' | 'forms'>): RegExp {
-  const word = lesson.word.replace(/™/g, '').toLowerCase()
-  const forms = [...inflect(word), ...(lesson.forms ?? [])]
-  const any = [...new Set(forms)].sort((a, b) => b.length - a.length).map(escape)
+export function targetPattern(lesson: Inflected): RegExp {
+  const any = wordForms(lesson)
+    .sort((a, b) => b.length - a.length)
+    .map(escape)
   return new RegExp(`(?<![\\p{L}\\p{N}])(?:${any.join('|')})(?![\\p{L}\\p{N}])`, 'giu')
 }
 

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { buildGrammar, checkGrammar, checkGrammarLesson, checkTopics, readGrammar } from '../scripts/lib/grammar'
+import { checkLinks } from '../scripts/lib/checks'
 import { grammarPrompt, parseGrammar } from '../src/lib/ai/grammar'
 import { grammarTexts } from '../src/lib/audio-pack'
 import { answerKey, fullAnswer, matchesAnswer, taskTypeAt, TASKS_TO_LEARN } from '../src/lib/grammar'
@@ -36,11 +37,16 @@ describe('bài học ngữ pháp', () => {
     expect(errors).toContain('câu 1 phải là fill')
     expect(errors).toContain('"khongco" không có trong Vocab 5000')
   })
-  it('gắn từ vựng kèm cấp và số thứ tự để mở bài', () => {
-    const shard = JSON.parse(files['lessons/0001-0100.json'] ?? '[]') as GrammarLesson[]
-    const vocab = shard.find((l) => l.id === 66)?.vocab[0]
-    expect(vocab?.map((v) => v.word)).toEqual(['learn', 'piano'])
-    expect(vocab?.every((v) => v.targetId > 0 && v.level.startsWith('A'))).toBe(true)
+  it('từ và cụm từ đã có bài ở bộ khác mang liên kết ngay trong câu', () => {
+    const table = new Map([['live by', 7], ['rich', 8]])
+    const built = buildGrammar(src, [{ collection: 'everyday-american', table }])
+    const shard = JSON.parse(built['lessons/0001-0100.json'] ?? '[]') as GrammarLesson[]
+    const links = shard.find((l) => l.id === 66)?.links ?? []
+    expect(links.length).toBeGreaterThan(1)
+    expect(links.every((l) => l.collection === 'everyday-american')).toBe(true)
+    expect(links).toContainEqual(expect.objectContaining({ phrase: 'live by', targetId: 7 }))
+    const catalogs = new Map([['everyday-american', new Set([7, 8])]])
+    for (const l of shard) expect(checkLinks(l, 'grammar', catalogs)).toEqual([])
   })
   it('giọng đọc nhận câu đã ghép đáp án và bỏ dấu in đậm', () => {
     const texts = grammarTexts(lesson, 'Second conditional')

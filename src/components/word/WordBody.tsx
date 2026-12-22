@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import type { RelatedWord, WordExample, WordLesson, WordSense } from '../../lib/types'
 import { meaningPattern, targetPattern } from '../../lib/words'
 import { SpeakButton } from '../IconButtons'
-import { TermChip } from '../lesson/LinkedText'
+import { LinkedText, TermChip } from '../lesson/LinkedText'
 import { GrammarNote } from '../lesson/Sentences'
 import { Tabs, type Tab } from '../lesson/Tabs'
 import { Marked } from './Marked'
@@ -12,16 +12,16 @@ import { TranslatePractice } from './TranslatePractice'
 const bold = 'font-bold text-ink'
 const quote = 'mt-1 border-l-3 border-green-line pl-3'
 
-function Collocation({ example, target }: { example: WordExample; target: RegExp }) {
+function Collocation({ example, target, where }: { example: WordExample; target: RegExp; where: string }) {
   return (
     <li>
       <p lang="en" className="text-lg leading-snug text-green-deep">
-        <Marked text={example.collocation} pattern={target} className="font-extrabold" />
+        <Marked text={example.collocation} pattern={target} className="font-extrabold" where={`${where}.collocation`} />
       </p>
       <p className="text-[15px] text-muted">{example.collocationVi}</p>
-      <GrammarNote grammar={example.grammar} speak={example.en} className={quote}>
+      <GrammarNote grammar={example.grammar} where={where} speak={example.en} className={quote}>
         <p lang="en">
-          <Marked text={example.en} pattern={target} className={bold} />
+          <Marked text={example.en} pattern={target} className={bold} where={`${where}.en`} />
         </p>
         <p className="mt-0.5 text-[15px] text-muted">
           <Marked text={example.vi} pattern={meaningPattern(example.collocationVi)} className="font-semibold text-soft" />
@@ -43,7 +43,9 @@ function Related({ label, items, where }: { label: string; items: RelatedWord[];
             <p className="mt-1 text-[15px] text-soft">{x.nuance}</p>
             <div className={`${quote} flex items-start`}>
               <div className="min-w-0 flex-1 py-1.5">
-                <p lang="en">{x.en}</p>
+                <p lang="en">
+                  <LinkedText text={x.en} where={`${where}[${i}].en`} />
+                </p>
                 <p className="mt-0.5 text-[15px] text-muted">{x.vi}</p>
               </div>
               <SpeakButton text={x.en} />
@@ -78,8 +80,8 @@ export function WordBody({ collectionId, lesson, practice = false }: Props) {
       active: 'bg-navy text-white',
       content: (
         <ul className="mt-3 space-y-5">
-          {s.examples.map((x) => (
-            <Collocation key={x.en} example={x} target={target} />
+          {s.examples.map((x, n) => (
+            <Collocation key={x.en} example={x} target={target} where={`senses[${i}].examples[${n}]`} />
           ))}
         </ul>
       ),
@@ -97,7 +99,9 @@ export function WordBody({ collectionId, lesson, practice = false }: Props) {
                   <h4 className="font-bold text-heading">
                     {n + 1}. {x.title}
                   </h4>
-                  <p className="mt-0.5">{x.body}</p>
+                  <p className="mt-0.5">
+                    <LinkedText text={x.body} where={`senses[${i}].extraExplanation[${n}].body`} />
+                  </p>
                 </li>
               ))}
             </ol>
@@ -142,7 +146,7 @@ export function WordBody({ collectionId, lesson, practice = false }: Props) {
             label: 'Luyện tập',
             tone: 'green' as const,
             active: 'bg-green-deep text-surface',
-            content: <TranslatePractice collectionId={collectionId} lesson={lesson} sense={s} />,
+            content: <TranslatePractice collectionId={collectionId} lesson={lesson} sense={s} where={`senses[${i}]`} />,
           },
         ]
       : []),

@@ -9,16 +9,19 @@ import type { TranslateItem, WordLesson, WordSense } from '../../lib/types'
 import { phrasePattern } from '../../lib/words'
 import { AiMessage } from '../ai/AiMessage'
 import { SpeakButton } from '../IconButtons'
+import { LinkedText } from '../lesson/LinkedText'
 import { Toggle } from '../lesson/Practice'
 import { Marked } from './Marked'
 
-function Answer({ sample, also }: { sample: string; also: string[] }) {
+function Answer({ sample, also, where }: { sample: string; also: string[]; where: string }) {
   return (
     <div className="mt-2 rounded-lg bg-answer py-1 pr-1 pl-3">
       <div className="flex items-start">
         <p className="min-w-0 flex-1 py-2">
           <span className="block text-sm text-muted">Đáp án gợi ý</span>
-          <strong lang="en">{sample}</strong>
+          <strong lang="en">
+            <LinkedText text={sample} where={where} />
+          </strong>
         </p>
         <SpeakButton text={sample} />
       </div>
@@ -72,13 +75,15 @@ function Result({ grade, word }: { grade: TranslationGrade; word: string }) {
 
 interface ItemProps {
   item: TranslateItem
+  /** Đường dẫn của câu trong bài. */
+  where: string
   index: number
   word: string
   exercise: Exercise<TranslationGrade>
   onGrade: () => void
 }
 
-function Item({ item, index, word, exercise, onGrade }: ItemProps) {
+function Item({ item, where, index, word, exercise, onGrade }: ItemProps) {
   const [hint, setHint] = useState(false)
   const [answer, setAnswer] = useState(false)
   const [listening, setListening] = useState(false)
@@ -166,7 +171,7 @@ function Item({ item, index, word, exercise, onGrade }: ItemProps) {
       {error !== null && <AiMessage error={error} />}
       {grade && <Result grade={grade} word={word} />}
       {hint && <p className="mt-2 rounded-lg bg-hint px-3 py-2 text-[15px]">{item.hint}</p>}
-      {(answer || grade) && <Answer sample={item.sampleAnswer} also={item.alsoCorrect} />}
+      {(answer || grade) && <Answer sample={item.sampleAnswer} also={item.alsoCorrect} where={`${where}.sampleAnswer`} />}
       {history.length > 0 && (
         <p className="mt-2 text-sm text-muted tabular-nums">
           Đã chấm {history.length} lần, đúng {history.filter((e) => e.ok).length} lần
@@ -180,9 +185,10 @@ interface Props {
   collectionId: string
   lesson: WordLesson
   sense: WordSense
+  where: string
 }
 
-export function TranslatePractice({ collectionId, lesson, sense }: Props) {
+export function TranslatePractice({ collectionId, lesson, sense, where }: Props) {
   const { exercise, runOne, runAll, all } = useTranslateGrader(collectionId, lesson, sense)
   return (
     <div className="mt-2">
@@ -194,6 +200,7 @@ export function TranslatePractice({ collectionId, lesson, sense }: Props) {
           <Item
             key={item.promptVi}
             item={item}
+            where={`${where}.practice[${i}]`}
             index={i}
             word={lesson.word}
             exercise={exercise(i)}

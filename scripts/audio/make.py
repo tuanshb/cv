@@ -42,7 +42,7 @@ SPOKEN = [
     (r"(?i)\bexcuse me\b", "excuze me"),
     (r"\bexcuse the\b", "excuze the"),
     (r"(?i)\blive and learn\b", "liv and learn"),
-    (r"(?i)\buse (?=this|the |your |my |up|it up|them up|water)", "yooze "),
+    (r"(?i)\buse (?=this|the |a |your |my |up|it up|them |water)", "yooze "),
     (r"\buses up\b", "yoozes up"),
     (r"\b(your|my|his|her) resume\b", r"\1 résumé"),
     (r"\bin 1970\b", "in nineteen seventy"),

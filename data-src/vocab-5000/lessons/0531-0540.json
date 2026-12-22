@@ -1,0 +1,1380 @@
+[
+ {
+  "id": 531,
+  "word": "bank",
+  "ipa": "ˈbæŋk",
+  "level": "A1",
+  "topics": [
+   "Mua sắm & tiền bạc"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “bank”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ngân hàng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khách đứng trước quầy giao dịch, phía sau là cửa két tròn",
+     "prompt": "A customer at a teller window with a round vault door behind"
+    },
+    "examples": [
+     {
+      "collocation": "go to the bank",
+      "collocationVi": "ra ngân hàng, đi ngân hàng",
+      "en": "I need to go to the bank before five.",
+      "vi": "Tôi cần ra ngân hàng trước năm giờ.",
+      "grammar": {
+       "structure": "S + need to + go to the bank",
+       "points": [
+        "luôn có the dù không nói ngân hàng nào",
+        "before + giờ"
+       ]
+      }
+     },
+     {
+      "collocation": "bank account",
+      "collocationVi": "tài khoản ngân hàng",
+      "en": "She opened a bank account online.",
+      "vi": "Cô ấy mở tài khoản ngân hàng trên mạng.",
+      "grammar": {
+       "structure": "S + opened + a bank account",
+       "points": [
+        "bank đứng trước account",
+        "hai loại: checking và savings"
+       ]
+      }
+     },
+     {
+      "collocation": "in the bank",
+      "collocationVi": "trong ngân hàng, gửi ngân hàng",
+      "en": "He has ten thousand dollars in the bank.",
+      "vi": "Anh ấy có mười nghìn đô trong ngân hàng.",
+      "grammar": {
+       "structure": "S + has + số tiền + in the bank",
+       "points": [
+        "nghĩa là tiền tiết kiệm",
+        "đi với in"
+       ]
+      }
+     },
+     {
+      "collocation": "break the bank",
+      "collocationVi": "tốn quá nhiều tiền, tốn kém quá",
+      "en": "Dinner there won't break the bank.",
+      "vi": "Ăn tối ở đó không tốn quá nhiều tiền đâu.",
+      "grammar": {
+       "structure": "S + won't + break the bank",
+       "points": [
+        "thành ngữ, hay dùng phủ định",
+        "won't là will not"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Bank còn là bờ sông: the river bank. Blood bank là ngân hàng máu."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Ngân hàng có mở cửa thứ Bảy không?",
+      "hint": "the, open, on Saturday",
+      "sampleAnswer": "Is the bank open on Saturday?",
+      "alsoCorrect": [
+       "Is the bank open on Saturdays?"
+      ]
+     },
+     {
+      "promptVi": "Anh ấy vay tiền ngân hàng.",
+      "hint": "borrow money from the, quá khứ",
+      "sampleAnswer": "He borrowed money from the bank.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mẹ tôi làm ở một ngân hàng.",
+      "hint": "work at, hiện tại đơn",
+      "sampleAnswer": "My mom works at a bank.",
+      "alsoCorrect": [
+       "My mother works at a bank."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "banker",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nhân viên ngân hàng cấp cao"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "banks"
+  ]
+ },
+ {
+  "id": 532,
+  "word": "bar",
+  "ipa": "ˈbɑːr",
+  "level": "A1",
+  "topics": [
+   "Ăn uống & nấu nướng",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “bahr”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "quán bar",
+    "register": "trung tính",
+    "image": {
+     "alt": "Dãy ghế cao, người pha chế rót đồ uống dưới đèn vàng",
+     "prompt": "Tall stools and a bartender pouring under warm lights"
+    },
+    "examples": [
+     {
+      "collocation": "at the bar",
+      "collocationVi": "ở quầy bar, ở quán bar",
+      "en": "We sat at the bar and watched the game.",
+      "vi": "Chúng tôi ngồi ở quầy bar xem trận đấu.",
+      "grammar": {
+       "structure": "S + sat at the bar",
+       "points": [
+        "bar cũng là quầy pha chế",
+        "đi với at"
+       ]
+      }
+     },
+     {
+      "collocation": "a sports bar",
+      "collocationVi": "quán bar thể thao",
+      "en": "There's a sports bar on the corner.",
+      "vi": "Có một quán bar thể thao ở góc phố.",
+      "grammar": {
+       "structure": "There's + a sports bar + trạng ngữ",
+       "points": [
+        "sports luôn có s",
+        "on the corner là ở góc phố"
+       ]
+      }
+     },
+     {
+      "collocation": "go to a bar",
+      "collocationVi": "đi bar",
+      "en": "We went to a bar after the show.",
+      "vi": "Chúng tôi đi bar sau buổi diễn.",
+      "grammar": {
+       "structure": "S + went to + a bar",
+       "points": [
+        "after + danh từ",
+        "bar hopping là đi hết quán này tới quán khác"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Bar còn là thanh, thỏi: a chocolate bar, a bar of soap."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "pub",
+      "nuance": "quán rượu",
+      "en": "The pub serves fish on Fridays.",
+      "vi": "Quán rượu có món cá vào thứ Sáu."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Anh ấy sở hữu một quán rượu ở Austin.",
+      "hint": "own, từ có ba chữ cái, hiện tại đơn",
+      "sampleAnswer": "He owns a bar in Austin.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Quán rượu ồn quá.",
+      "hint": "từ có ba chữ cái, the, too loud, quá khứ",
+      "sampleAnswer": "The bar was too loud.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ gặp nhau ở một quán rượu.",
+      "hint": "từ có ba chữ cái, meet, at, quá khứ",
+      "sampleAnswer": "They met at a bar.",
+      "alsoCorrect": [
+       "They met in a bar."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "bartender",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người pha chế"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "bars"
+  ]
+ },
+ {
+  "id": 533,
+  "word": "achieve",
+  "ipa": "əˈtʃiːv",
+  "level": "A2",
+  "topics": [
+   "Học tập & trường lớp",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-CHEEV”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đạt được, làm được",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người cắm cờ nhỏ lên đỉnh chồng sách cao",
+     "prompt": "A person planting a tiny flag atop a tall stack of books"
+    },
+    "examples": [
+     {
+      "collocation": "achieve a goal",
+      "collocationVi": "đạt mục tiêu, đạt được mục tiêu",
+      "en": "She achieved her goal in one year.",
+      "vi": "Cô ấy đạt được mục tiêu trong một năm.",
+      "grammar": {
+       "structure": "S + achieved + sở hữu + goal",
+       "points": [
+        "achieve đi thẳng với tân ngữ",
+        "in one year là trong vòng một năm"
+       ]
+      }
+     },
+     {
+      "collocation": "achieve success",
+      "collocationVi": "đạt được thành công, thành công",
+      "en": "He achieved success late in life.",
+      "vi": "Ông ấy đạt được thành công khi đã có tuổi.",
+      "grammar": {
+       "structure": "S + achieved + success",
+       "points": [
+        "success không đếm được ở đây",
+        "late in life là lúc lớn tuổi"
+       ]
+      }
+     },
+     {
+      "collocation": "achieve anything",
+      "collocationVi": "làm được gì, đạt được gì",
+      "en": "We won't achieve anything by yelling.",
+      "vi": "La hét thì chúng ta chẳng làm được gì.",
+      "grammar": {
+       "structure": "S + won't achieve + anything + by + V-ing",
+       "points": [
+        "anything trong câu phủ định",
+        "by + V-ing là bằng cách"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Achieve là đạt được nhờ cố gắng. Get là có được nói chung."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "accomplish",
+      "nuance": "hoàn thành, làm được",
+      "en": "What did you accomplish today?",
+      "vi": "Hôm nay bạn làm được gì?"
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "fail",
+      "nuance": "thất bại",
+      "en": "The first plan failed.",
+      "vi": "Kế hoạch đầu tiên thất bại."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn có thể đạt được bất cứ điều gì.",
+      "hint": "can, anything",
+      "sampleAnswer": "You can achieve anything.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đội đã đạt kết quả tuyệt vời.",
+      "hint": "the team, great results, quá khứ",
+      "sampleAnswer": "The team achieved great results.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn muốn đạt được điều gì?",
+      "hint": "What, want to",
+      "sampleAnswer": "What do you want to achieve?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "achievement",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thành tựu"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "achieves",
+   "achieved",
+   "achieving"
+  ]
+ },
+ {
+  "id": 534,
+  "word": "advertise",
+  "ipa": "ˈædvɝtaɪz",
+  "level": "A2",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Tin tức & truyền thông"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AD-ver-tyz”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "quảng cáo, đăng tin",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đội biển hình bánh pizza vẫy tay bên đường",
+     "prompt": "A person in a pizza-shaped sign waving at the roadside"
+    },
+    "examples": [
+     {
+      "collocation": "advertise on",
+      "collocationVi": "quảng cáo trên",
+      "en": "They advertise on the radio.",
+      "vi": "Họ quảng cáo trên đài.",
+      "grammar": {
+       "structure": "S + advertise on + kênh",
+       "points": [
+        "on + radio, TV, mạng",
+        "in + báo giấy"
+       ]
+      }
+     },
+     {
+      "collocation": "advertise a job",
+      "collocationVi": "đăng tin tuyển dụng, đăng tuyển",
+      "en": "The hospital is advertising a job for a cook.",
+      "vi": "Bệnh viện đang đăng tuyển một đầu bếp.",
+      "grammar": {
+       "structure": "S + be + advertising + a job",
+       "points": [
+        "tân ngữ là thứ được đăng",
+        "for + vị trí cần tuyển"
+       ]
+      }
+     },
+     {
+      "collocation": "as advertised",
+      "collocationVi": "đúng như quảng cáo, như quảng cáo",
+      "en": "The mop works as advertised.",
+      "vi": "Cây lau nhà dùng đúng như quảng cáo.",
+      "grammar": {
+       "structure": "S + V + as advertised",
+       "points": [
+        "cụm rút gọn, không cần chủ ngữ",
+        "hay gặp trong đánh giá sản phẩm"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Advertise là động từ. Ad và advertisement là danh từ: mẩu quảng cáo."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "promote",
+      "nuance": "quảng bá",
+      "en": "She's promoting her new book.",
+      "vi": "Cô ấy đang quảng bá cuốn sách mới."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chúng tôi không quảng cáo nhiều.",
+      "hint": "much, hiện tại đơn",
+      "sampleAnswer": "We don't advertise much.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ quảng cáo giá thấp.",
+      "hint": "low prices, quá khứ",
+      "sampleAnswer": "They advertised low prices.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn đăng tin bán xe ở đâu?",
+      "hint": "where, the car, did",
+      "sampleAnswer": "Where did you advertise the car?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "advertisement",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "mẩu quảng cáo"
+   },
+   {
+    "word": "advertiser",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bên quảng cáo"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "advertises",
+   "advertised",
+   "advertising"
+  ]
+ },
+ {
+  "id": 535,
+  "word": "eventually",
+  "ipa": "ɪˈvɛntʃəwəli",
+  "level": "B1",
+  "topics": [
+   "Từ nối & trạng từ",
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ih-VEN-choo-uh-lee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "cuối cùng, rồi thì",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con rùa băng qua vạch đích dưới ánh trăng",
+     "prompt": "A turtle crossing a finish line under moonlight"
+    },
+    "examples": [
+     {
+      "collocation": "eventually found",
+      "collocationVi": "cuối cùng chúng tôi cũng tìm được, cuối cùng cũng tìm được",
+      "en": "We eventually found the right road.",
+      "vi": "Cuối cùng chúng tôi cũng tìm được đúng đường.",
+      "grammar": {
+       "structure": "S + eventually + V2",
+       "points": [
+        "đứng trước động từ thường",
+        "ý là sau một thời gian dài"
+       ]
+      }
+     },
+     {
+      "collocation": "will eventually",
+      "collocationVi": "rồi sẽ, sớm muộn rồi sẽ",
+      "en": "The pain will eventually go away.",
+      "vi": "Cơn đau rồi sẽ hết.",
+      "grammar": {
+       "structure": "S + will + eventually + V",
+       "points": [
+        "đứng giữa will và động từ",
+        "chưa rõ khi nào"
+       ]
+      }
+     },
+     {
+      "collocation": "eventually",
+      "collocationVi": "rốt cuộc",
+      "en": "Eventually, he told us everything.",
+      "vi": "Rốt cuộc anh ấy kể hết cho chúng tôi.",
+      "grammar": {
+       "structure": "Eventually, + S + V2",
+       "points": [
+        "đứng đầu câu thì có dấu phẩy",
+        "everything số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Eventually là sau một thời gian. Finally là cuối cùng cũng được, có ý mong đợi. At last mạnh hơn nữa."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "in the end",
+      "nuance": "cuối cùng",
+      "en": "In the end, nobody won.",
+      "vi": "Cuối cùng không ai thắng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "immediately",
+      "nuance": "ngay lập tức",
+      "en": "She answered immediately.",
+      "vi": "Cô ấy trả lời ngay lập tức."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Rồi bạn sẽ hiểu.",
+      "hint": "understand, will",
+      "sampleAnswer": "You'll eventually understand.",
+      "alsoCorrect": [
+       "You will eventually understand."
+      ]
+     },
+     {
+      "promptVi": "Cuối cùng cơn mưa cũng tạnh.",
+      "hint": "the rain, stop, quá khứ",
+      "sampleAnswer": "The rain eventually stopped.",
+      "alsoCorrect": [
+       "Eventually, the rain stopped."
+      ]
+     },
+     {
+      "promptVi": "Rồi ai cũng rời đi.",
+      "hint": "everyone, leave, hiện tại đơn",
+      "sampleAnswer": "Everyone eventually leaves.",
+      "alsoCorrect": [
+       "Eventually, everyone leaves."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 536,
+  "word": "excitement",
+  "ipa": "ɪkˈsaɪtmənt",
+  "level": "B1",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ik-SYT-ment”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự phấn khích, háo hức",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bọn trẻ nhảy cẫng quanh cây thông sáng sớm",
+     "prompt": "Kids bouncing around a decorated tree at dawn"
+    },
+    "examples": [
+     {
+      "collocation": "jump with excitement",
+      "collocationVi": "nhảy lên vì phấn khích, vì phấn khích",
+      "en": "The kids were jumping with excitement.",
+      "vi": "Bọn trẻ nhảy lên vì phấn khích.",
+      "grammar": {
+       "structure": "S + V + with excitement",
+       "points": [
+        "with + cảm xúc là nguyên nhân",
+        "không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "full of excitement",
+      "collocationVi": "đầy háo hức",
+      "en": "Her voice was full of excitement.",
+      "vi": "Giọng cô ấy đầy háo hức.",
+      "grammar": {
+       "structure": "S + be + full of + danh từ",
+       "points": [
+        "full of + danh từ",
+        "không có mạo từ"
+       ]
+      }
+     },
+     {
+      "collocation": "in all the excitement",
+      "collocationVi": "vì mải vui, trong lúc mải vui",
+      "en": "In all the excitement, I forgot the camera.",
+      "vi": "Vì mải vui, tôi quên máy ảnh.",
+      "grammar": {
+       "structure": "In all the excitement, + S + V2",
+       "points": [
+        "cụm giải thích vì sao quên, sai",
+        "có the trong cụm này"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Excited tả người, exciting tả sự việc, excitement là danh từ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "thrill",
+      "nuance": "sự hồi hộp thích thú",
+      "en": "I love the thrill of racing.",
+      "vi": "Tôi thích cảm giác hồi hộp khi đua."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "boredom",
+      "nuance": "sự buồn chán",
+      "en": "He ate out of boredom.",
+      "vi": "Anh ấy ăn vì buồn chán."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi không giấu nổi sự phấn khích.",
+      "hint": "can't hide my",
+      "sampleAnswer": "I can't hide my excitement.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Có nhiều sự háo hức về trò chơi mới.",
+      "hint": "there's a lot of, about the new game",
+      "sampleAnswer": "There's a lot of excitement about the new game.",
+      "alsoCorrect": [
+       "There is a lot of excitement about the new game."
+      ]
+     },
+     {
+      "promptVi": "Con chó sủa vì phấn khích.",
+      "hint": "bark with, quá khứ",
+      "sampleAnswer": "The dog barked with excitement.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "excite",
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm phấn khích"
+   },
+   {
+    "word": "excited",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "phấn khích"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 537,
+  "word": "criterion",
+  "ipa": "kraɪˈtɪriːən",
+  "level": "B2",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “kry-TEER-ee-un”. Số nhiều criteria đọc “kry-TEER-ee-uh”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tiêu chí, tiêu chuẩn",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Phiếu chấm điểm có nhiều ô đánh dấu",
+     "prompt": "A scoring sheet with rows of checked boxes"
+    },
+    "examples": [
+     {
+      "collocation": "meet the criteria",
+      "collocationVi": "đáp ứng tiêu chí, đạt tiêu chí",
+      "en": "Only two houses met our criteria.",
+      "vi": "Chỉ hai căn nhà đáp ứng tiêu chí của chúng tôi.",
+      "grammar": {
+       "structure": "S + met + sở hữu + criteria",
+       "points": [
+        "đi với meet",
+        "criteria là số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "the main criterion",
+      "collocationVi": "tiêu chí chính",
+      "en": "Price is the main criterion.",
+      "vi": "Giá là tiêu chí chính.",
+      "grammar": {
+       "structure": "S + is + the main criterion",
+       "points": [
+        "một tiêu chí thì dùng criterion",
+        "main đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "criteria for",
+      "collocationVi": "tiêu chí để, tiêu chí",
+      "en": "What are the criteria for choosing a winner?",
+      "vi": "Tiêu chí để chọn người thắng là gì?",
+      "grammar": {
+       "structure": "What are the criteria for + V-ing?",
+       "points": [
+        "criteria số nhiều nên dùng are",
+        "for + V-ing"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Một criterion, hai criteria. Nhiều người Mỹ nói criteria cho cả số ít, văn viết nên tránh."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "standard",
+      "nuance": "tiêu chuẩn",
+      "en": "The hotel meets a high standard.",
+      "vi": "Khách sạn đạt tiêu chuẩn cao."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tuổi không phải là một tiêu chí.",
+      "hint": "age, a, not",
+      "sampleAnswer": "Age isn't a criterion.",
+      "alsoCorrect": [
+       "Age is not a criterion."
+      ]
+     },
+     {
+      "promptVi": "Chúng tôi dùng ba tiêu chí.",
+      "hint": "use, quá khứ",
+      "sampleAnswer": "We used three criteria.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tiêu chí quan trọng nhất là an toàn.",
+      "hint": "the most important, safety",
+      "sampleAnswer": "The most important criterion is safety.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "criteria"
+  ]
+ },
+ {
+  "id": 538,
+  "word": "critic",
+  "ipa": "ˈkrɪtɪk",
+  "level": "B2",
+  "topics": [
+   "Giao tiếp & ý kiến",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KRIT-ik”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nhà phê bình",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người ngồi rạp ghi chú vào sổ dưới ánh đèn nhỏ",
+     "prompt": "A person in a dark theater taking notes with a tiny light"
+    },
+    "examples": [
+     {
+      "collocation": "a movie critic",
+      "collocationVi": "nhà phê bình phim",
+      "en": "The movie critic gave it two stars.",
+      "vi": "Nhà phê bình phim cho nó hai sao.",
+      "grammar": {
+       "structure": "The movie critic + gave + tân ngữ",
+       "points": [
+        "give + cái gì + điểm số",
+        "movie đứng trước critic"
+       ]
+      }
+     },
+     {
+      "collocation": "a food critic",
+      "collocationVi": "nhà phê bình ẩm thực",
+      "en": "A food critic visited the diner in secret.",
+      "vi": "Một nhà phê bình ẩm thực bí mật ghé quán ăn.",
+      "grammar": {
+       "structure": "A food critic + V2",
+       "points": [
+        "in secret là một cách bí mật",
+        "food đứng trước critic"
+       ]
+      }
+     },
+     {
+      "collocation": "critics loved it",
+      "collocationVi": "giới phê bình khen, giới phê bình rất thích",
+      "en": "Critics loved it, but audiences didn't.",
+      "vi": "Giới phê bình rất thích, nhưng khán giả thì không.",
+      "grammar": {
+       "structure": "Critics + V2",
+       "points": [
+        "số nhiều nói chung không cần the",
+        "didn't thay cho didn't love it"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Critic là người. Critique là bài phê bình. Critical là tính từ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "reviewer",
+      "nuance": "người viết đánh giá",
+      "en": "One reviewer called it boring.",
+      "vi": "Một người viết đánh giá gọi nó là nhàm chán."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Các nhà phê bình ghét bộ phim.",
+      "hint": "hate, the movie, quá khứ",
+      "sampleAnswer": "The critics hated the movie.",
+      "alsoCorrect": [
+       "Critics hated the movie."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy là nhà phê bình nghệ thuật.",
+      "hint": "art, an",
+      "sampleAnswer": "She's an art critic.",
+      "alsoCorrect": [
+       "She is an art critic."
+      ]
+     },
+     {
+      "promptVi": "Tôi hiếm khi đồng ý với các nhà phê bình.",
+      "hint": "rarely, agree with",
+      "sampleAnswer": "I rarely agree with critics.",
+      "alsoCorrect": [
+       "I rarely agree with the critics."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người chỉ trích, người hay chê",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người khoanh tay lắc đầu trước bài phát biểu",
+     "prompt": "A person with crossed arms shaking their head at a speech"
+    },
+    "examples": [
+     {
+      "collocation": "my worst critic",
+      "collocationVi": "người chê tôi nặng nhất, người khắt khe nhất",
+      "en": "I'm my own worst critic.",
+      "vi": "Tôi là người khắt khe nhất với chính mình.",
+      "grammar": {
+       "structure": "S + be + sở hữu + own worst critic",
+       "points": [
+        "cụm cố định: tự chê mình nhiều nhất",
+        "own nhấn mạnh"
+       ]
+      }
+     },
+     {
+      "collocation": "critics of",
+      "collocationVi": "những người chỉ trích, người chỉ trích",
+      "en": "Critics of the law say it goes too far.",
+      "vi": "Những người chỉ trích luật này nói nó đi quá xa.",
+      "grammar": {
+       "structure": "Critics of + danh từ + say",
+       "points": [
+        "of + thứ bị chỉ trích",
+        "go too far là quá đà"
+       ]
+      }
+     },
+     {
+      "collocation": "an outspoken critic",
+      "collocationVi": "người chỉ trích thẳng thắn, người thẳng thắn chỉ trích",
+      "en": "She's an outspoken critic of the mayor.",
+      "vi": "Cô ấy là người thẳng thắn chỉ trích thị trưởng.",
+      "grammar": {
+       "structure": "S + be + an outspoken critic of + người",
+       "points": [
+        "an trước nguyên âm",
+        "outspoken là nói thẳng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Nghề phê bình phải nêu cả hay và dở. Người chỉ trích thì chỉ nói cái dở."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "supporter",
+      "nuance": "người ủng hộ",
+      "en": "He's a longtime supporter of the team.",
+      "vi": "Anh ấy là người ủng hộ đội lâu năm."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Những người chỉ trích ông ấy đã sai.",
+      "hint": "his, wrong, quá khứ",
+      "sampleAnswer": "His critics were wrong.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy phớt lờ những người chê bai mình.",
+      "hint": "ignore, her, hiện tại đơn",
+      "sampleAnswer": "She ignores her critics.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Kế hoạch có nhiều người chỉ trích.",
+      "hint": "the plan, many, has",
+      "sampleAnswer": "The plan has many critics.",
+      "alsoCorrect": [
+       "The plan has a lot of critics."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "criticize",
+    "partOfSpeech": "động từ",
+    "meaningVi": "chỉ trích"
+   },
+   {
+    "word": "critical",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hay chỉ trích; then chốt"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "critics"
+  ]
+ },
+ {
+  "id": 539,
+  "word": "alike",
+  "ipa": "əˈlaɪk",
+  "level": "C1",
+  "topics": [
+   "Từ khái niệm chung",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-LYK”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "giống nhau",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai bé sinh đôi mặc đồ trùng màu",
+     "prompt": "Twin toddlers in matching outfits"
+    },
+    "examples": [
+     {
+      "collocation": "look alike",
+      "collocationVi": "trông giống nhau, giống nhau",
+      "en": "The twins look alike.",
+      "vi": "Cặp song sinh trông giống nhau.",
+      "grammar": {
+       "structure": "S số nhiều + look + alike",
+       "points": [
+        "alike đứng sau động từ, không trước danh từ",
+        "chủ ngữ phải từ hai trở lên"
+       ]
+      }
+     },
+     {
+      "collocation": "very much alike",
+      "collocationVi": "rất giống nhau",
+      "en": "You and your dad are very much alike.",
+      "vi": "Bạn và bố rất giống nhau.",
+      "grammar": {
+       "structure": "A and B + are + very much alike",
+       "points": [
+        "nói very much alike, ít nói very alike",
+        "are vì hai người"
+       ]
+      }
+     },
+     {
+      "collocation": "think alike",
+      "collocationVi": "nghĩ giống nhau, nghĩ như nhau",
+      "en": "Great minds think alike!",
+      "vi": "Tư tưởng lớn thường nghĩ giống nhau!",
+      "grammar": {
+       "structure": "S số nhiều + think alike",
+       "points": [
+        "câu nói vui khi trùng ý",
+        "ở đây alike là trạng từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Alike đứng sau động từ: They're alike. Trước danh từ dùng similar: similar shoes."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "similar",
+      "nuance": "tương tự",
+      "en": "Our names are similar.",
+      "vi": "Tên chúng tôi tương tự nhau."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "different",
+      "nuance": "khác nhau",
+      "en": "The two cities are different.",
+      "vi": "Hai thành phố khác nhau."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Không có hai bông tuyết nào giống nhau.",
+      "hint": "no two snowflakes, are",
+      "sampleAnswer": "No two snowflakes are alike.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Những ngôi nhà này đều trông giống nhau.",
+      "hint": "these houses, all, look",
+      "sampleAnswer": "These houses all look alike.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Các chị em gái nghe giọng rất giống nhau.",
+      "hint": "the sisters, sound, hiện tại",
+      "sampleAnswer": "The sisters sound alike.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "cả … lẫn …, như nhau",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người trẻ và người già cùng nhảy trên sàn",
+     "prompt": "Young and old people dancing together"
+    },
+    "examples": [
+     {
+      "collocation": "young and old alike",
+      "collocationVi": "cả người trẻ lẫn người già",
+      "en": "The show pleases young and old alike.",
+      "vi": "Chương trình làm hài lòng cả người trẻ lẫn người già.",
+      "grammar": {
+       "structure": "A and B + alike",
+       "points": [
+        "alike đứng sau hai nhóm",
+        "the bị lược trong cụm này"
+       ]
+      }
+     },
+     {
+      "collocation": "students and teachers alike",
+      "collocationVi": "cả học sinh lẫn giáo viên",
+      "en": "Students and teachers alike were surprised.",
+      "vi": "Cả học sinh lẫn giáo viên đều ngạc nhiên.",
+      "grammar": {
+       "structure": "A and B alike + V",
+       "points": [
+        "nhấn mạnh cả hai bên",
+        "động từ số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "treat everyone alike",
+      "collocationVi": "đối xử với mọi học sinh như nhau, đối xử như nhau",
+      "en": "She treats all her students alike.",
+      "vi": "Cô ấy đối xử với mọi học sinh như nhau.",
+      "grammar": {
+       "structure": "S + treats + tân ngữ + alike",
+       "points": [
+        "alike đứng sau tân ngữ",
+        "treats thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "A and B alike hợp văn viết. Khi nói: both kids and adults."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "equally",
+      "nuance": "ngang nhau",
+      "en": "Divide it equally.",
+      "vi": "Chia đều ra nhé."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cả trẻ em lẫn người lớn đều thích nó.",
+      "hint": "kids, adults, love, hiện tại",
+      "sampleAnswer": "Kids and adults alike love it.",
+      "alsoCorrect": [
+       "Children and adults alike love it."
+      ]
+     },
+     {
+      "promptVi": "Cả bạn lẫn thù đều tôn trọng ông ấy.",
+      "hint": "friends, enemies, respect, quá khứ",
+      "sampleAnswer": "Friends and enemies alike respected him.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Luật đối xử với mọi người như nhau.",
+      "hint": "the law, all people, hiện tại",
+      "sampleAnswer": "The law treats all people alike.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 540,
+  "word": "allegation",
+  "ipa": "æləˈgeɪʃən",
+  "level": "C1",
+  "topics": [
+   "Tin tức & truyền thông",
+   "Luật pháp & tội phạm"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “al-uh-GAY-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lời cáo buộc",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Phóng viên chĩa micro quanh người bước ra khỏi tòa nhà",
+     "prompt": "Reporters pushing microphones at a person leaving a building"
+    },
+    "examples": [
+     {
+      "collocation": "deny the allegations",
+      "collocationVi": "bác bỏ cáo buộc, bác bỏ các cáo buộc",
+      "en": "The senator denied the allegations.",
+      "vi": "Thượng nghị sĩ bác bỏ các cáo buộc.",
+      "grammar": {
+       "structure": "S + denied + the allegations",
+       "points": [
+        "hay dùng số nhiều",
+        "deny đi thẳng với tân ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "allegations of",
+      "collocationVi": "cáo buộc về, cáo buộc",
+      "en": "He faces allegations of fraud.",
+      "vi": "Ông ấy đối mặt với cáo buộc gian lận.",
+      "grammar": {
+       "structure": "S + faces + allegations of + danh từ",
+       "points": [
+        "of + hành vi bị cáo buộc",
+        "faces thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "investigate an allegation",
+      "collocationVi": "điều tra cáo buộc",
+      "en": "The school is investigating the allegation.",
+      "vi": "Trường đang điều tra cáo buộc đó.",
+      "grammar": {
+       "structure": "S + be + investigating + the allegation",
+       "points": [
+        "tân ngữ đứng ngay sau",
+        "tiếp diễn: việc đang làm"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Allegation là cáo buộc chưa có bằng chứng, hay gặp trên báo. Accusation dùng rộng hơn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "accusation",
+      "nuance": "lời buộc tội",
+      "en": "She answered the accusation calmly.",
+      "vi": "Cô ấy bình tĩnh đáp lại lời buộc tội."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Các cáo buộc là nghiêm trọng.",
+      "hint": "the, serious, hiện tại",
+      "sampleAnswer": "The allegations are serious.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Không có bằng chứng cho lời cáo buộc này.",
+      "hint": "there's no evidence for, this",
+      "sampleAnswer": "There's no evidence for this allegation.",
+      "alsoCorrect": [
+       "There is no evidence for this allegation."
+      ]
+     },
+     {
+      "promptVi": "Cáo buộc mới xuất hiện hôm qua.",
+      "hint": "new, come out, yesterday, số nhiều, quá khứ",
+      "sampleAnswer": "New allegations came out yesterday.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "allege",
+    "partOfSpeech": "động từ",
+    "meaningVi": "cáo buộc"
+   },
+   {
+    "word": "allegedly",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "theo cáo buộc"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "allegations"
+  ]
+ }
+]

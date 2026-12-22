@@ -1,0 +1,2888 @@
+[
+ {
+  "id": 2020,
+  "phrase": "send back",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/sɛnd bæk/",
+   "ipaTokens": [
+    {
+     "word": "send",
+     "ipa": "sɛnd"
+    },
+    {
+     "word": "back",
+     "ipa": "bæk"
+    }
+   ],
+   "stressNote": "Nhấn vào back. Chữ d trong send đọc rất nhẹ."
+  },
+  "meanings": [
+   {
+    "vi": "Gửi trả lại, hoàn trả",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Cho về, đưa về lại nơi cũ",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đẩy ngược về nơi xuất phát. Đôi giày chật thì gửi trả, tô súp nguội thì trả bếp, người thì cho về lại chỗ cũ.",
+   "usagePatterns": [
+    {
+     "pattern": "send + đồ + back",
+     "note": "Gửi trả.",
+     "example": {
+      "en": "The shoes were small, so I sent them back.",
+      "vi": "Giày chật nên tôi gửi trả.",
+      "grammar": {
+       "structure": "Quá khứ đơn, so nối kết quả",
+       "points": [
+        "sent: quá khứ của send",
+        "them đứng giữa"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "send back + món ăn",
+     "note": "Trả lại bếp.",
+     "example": {
+      "en": "He sent back the soup.",
+      "vi": "Anh ấy trả tô súp lại.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "the soup: tô súp",
+        "sent back: trả lại"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "send + người + back (to + chỗ)",
+     "note": "Cho về lại.",
+     "example": {
+      "en": "They sent her back to class.",
+      "vi": "Họ cho em ấy về lớp.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "her đứng giữa",
+        "to class: về lớp"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Trả món ở nhà hàng Mỹ là chuyện thường nếu món làm sai. Nói nhẹ nhàng: Could I send this back?",
+    "Nhắn tin, gửi tài liệu cũng dùng: Sign it and send it back."
+   ],
+   "commonMistakes": [
+    "Nói “send back it”. Đại từ đứng giữa: send it back.",
+    "Nói “sended back”. Quá khứ là sent back."
+   ],
+   "contrasts": [
+    {
+     "phrase": "take back",
+     "difference": "Take back là tự đem ra tiệm trả."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "return",
+     "nuance": "Trả lại."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "keep",
+     "nuance": "Giữ lại."
+    }
+   ],
+   "collocations": [
+    "send back a package",
+    "send back the food",
+    "send it back for a refund",
+    "send him back home"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "sent back",
+    "sends back",
+    "sending back",
+    "send it back",
+    "sent it back",
+    "send them back",
+    "sent them back",
+    "sent her back",
+    "send this back",
+    "sent the kids back",
+    "send him back",
+    "sent us back"
+   ],
+   "grammarNote": "Send, sent, sent. Tách được, đại từ đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "My steak is still moving. Can I send it back?",
+    "vi": "Miếng bò còn nhúc nhích. Tôi trả lại được không?",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, rồi câu hỏi với Can I",
+     "points": [
+      "steak: bò bít tết",
+      "it đứng giữa"
+     ]
+    }
+   },
+   {
+    "en": "She sends back half of what she buys online.",
+    "vi": "Đồ mua trên mạng cô ấy trả lại một nửa.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "half: một nửa",
+      "sends: thêm s"
+     ]
+    }
+   },
+   {
+    "en": "Please sign the form and send it back by Friday.",
+    "vi": "Ký đơn rồi gửi lại trước thứ Sáu giùm.",
+    "grammar": {
+     "structure": "Hai câu mệnh lệnh nối bằng and",
+     "points": [
+      "sign: ký",
+      "by Friday: trước thứ Sáu"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The nurse sent him back to bed.",
+    "vi": "Y tá bắt anh ấy về giường nằm.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "nurse: y tá",
+      "him đứng giữa"
+     ]
+    }
+   },
+   {
+    "en": "We're sending back the lamp because it hums.",
+    "vi": "Tụi tôi gửi trả cái đèn vì nó kêu ù ù.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, because + mệnh đề",
+     "points": [
+      "lamp: cái đèn",
+      "hums: kêu ù ù"
+     ]
+    }
+   },
+   {
+    "en": "I ordered one pillow, got forty, and sent them back.",
+    "vi": "Tôi đặt một cái gối, nhận bốn chục cái, đành gửi trả.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "pillow: cái gối",
+      "ordered: đã đặt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng mở thùng hàng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The sofa is here! Why is it so small?",
+      "vi": "Ghế sofa tới rồi! Sao nhỏ xíu vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "It looked bigger in the picture.",
+      "vi": "Trong hình thấy to hơn mà."
+     },
+     {
+      "speaker": "A",
+      "en": "It's for a doll. Send it back.",
+      "vi": "Ghế cho búp bê đó. Gửi trả đi."
+     },
+     {
+      "speaker": "B",
+      "en": "Too late. The cat is on it.",
+      "vi": "Muộn rồi. Con mèo nằm lên rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Đồ mua mạng",
+     "points": [
+      "sofa: ghế sofa",
+      "picture: tấm hình"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The dress was the wrong color, so I returned it by mail.",
+     "hint": "Dùng I, it, quá khứ.",
+     "sampleAnswer": "The dress was the wrong color, so I sent it back."
+    },
+    {
+     "prompt": "Return the forms to us by Monday.",
+     "hint": "Dùng Please, the forms.",
+     "sampleAnswer": "Please send back the forms by Monday."
+    },
+    {
+     "prompt": "The guard told us to return to the hotel.",
+     "hint": "Dùng The guard, us, quá khứ.",
+     "sampleAnswer": "The guard sent us back to the hotel."
+    }
+   ],
+   "sampleSentences": [
+    "I had to send it back.",
+    "You can send it back for free."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2024,
+  "phrase": "shut down",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ʃʌt daʊn/",
+   "ipaTokens": [
+    {
+     "word": "shut",
+     "ipa": "ʃʌt"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào down. Chữ t trong shut gần như câm."
+  },
+  "meanings": [
+   {
+    "vi": "Tắt máy hoàn toàn",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đóng cửa, ngừng hoạt động",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ngăn chặn, dập tắt",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đóng sập hoàn toàn. Máy tính tối màn hình, nhà máy khoá cổng, còn ý tưởng vừa nói ra đã bị gạt phăng.",
+   "usagePatterns": [
+    {
+     "pattern": "shut down + máy",
+     "note": "Tắt hẳn.",
+     "example": {
+      "en": "Shut down your computer.",
+      "vi": "Tắt máy tính đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "your computer: máy tính",
+        "Shut down: tắt hẳn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "nơi chốn + shut down",
+     "note": "Đóng cửa.",
+     "example": {
+      "en": "The old factory shut down.",
+      "vi": "Nhà máy cũ đóng cửa rồi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "factory: nhà máy",
+        "shut: quá khứ vẫn là shut"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "shut + người, ý kiến + down",
+     "note": "Gạt đi.",
+     "example": {
+      "en": "My boss shut down my idea.",
+      "vi": "Sếp gạt ý của tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "my idea: ý của tôi",
+        "my boss: sếp tôi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Danh từ shutdown viết liền: a government shutdown.",
+    "Người cũng shut down: buồn hay quá tải nên khép mình, không nói gì nữa."
+   ],
+   "commonMistakes": [
+    "Nhầm với shut up. Shut up là câm miệng, rất thô.",
+    "Quá khứ là shut, không phải “shutted”."
+   ],
+   "contrasts": [
+    {
+     "phrase": "turn off",
+     "difference": "Turn off là tắt nói chung. Shut down là tắt hẳn cả hệ thống."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "close down",
+     "nuance": "Đóng cửa hẳn."
+    },
+    {
+     "phrase": "power off",
+     "nuance": "Tắt nguồn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "start up",
+     "nuance": "Khởi động."
+    }
+   ],
+   "collocations": [
+    "shut down the computer",
+    "shut down a business",
+    "shut down for the winter",
+    "shut down an idea"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "shuts down",
+    "shutting down",
+    "shut it down",
+    "shut him down",
+    "shut me down",
+    "shut the party down",
+    "shut the oven down"
+   ],
+   "grammarNote": "Shut, shut, shut. Tách được, đại từ đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "My laptop shuts down in the middle of every meeting.",
+    "vi": "Họp lần nào máy tính tôi cũng tắt ngang.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "laptop: máy tính xách tay",
+      "in the middle of: giữa lúc"
+     ]
+    }
+   },
+   {
+    "en": "The police shut the party down at midnight.",
+    "vi": "Nửa đêm cảnh sát dẹp bữa tiệc.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "the party đứng giữa",
+      "at midnight: lúc nửa đêm"
+     ]
+    }
+   },
+   {
+    "en": "The bakery is shutting down, and I'm heartbroken.",
+    "vi": "Tiệm bánh sắp đóng cửa hẳn, tôi buồn đứt ruột.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, rồi hiện tại đơn",
+     "points": [
+      "heartbroken: rất buồn",
+      "shutting: thêm t rồi ing"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I asked for a raise, and she shut me down.",
+    "vi": "Tôi xin tăng lương mà sếp gạt liền.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "a raise: tăng lương",
+      "me đứng giữa"
+     ]
+    }
+   },
+   {
+    "en": "When he's sad, he shuts down and plays games.",
+    "vi": "Lúc buồn anh ấy khép mình lại rồi chơi game.",
+    "grammar": {
+     "structure": "Hiện tại đơn, when + mệnh đề",
+     "points": [
+      "sad: buồn",
+      "plays games: chơi game"
+     ]
+    }
+   },
+   {
+    "en": "Don't shut down the computer. It's still updating.",
+    "vi": "Đừng tắt máy tính. Nó còn đang cập nhật.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh phủ định, rồi hiện tại tiếp diễn",
+     "points": [
+      "updating: cập nhật",
+      "still: vẫn còn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp trong văn phòng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "My computer is frozen.",
+      "vi": "Máy tính tôi đứng hình rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Shut it down and wait a minute.",
+      "vi": "Tắt đi rồi chờ một phút."
+     },
+     {
+      "speaker": "A",
+      "en": "I did. It's still frozen.",
+      "vi": "Tắt rồi. Vẫn đứng."
+     },
+     {
+      "speaker": "B",
+      "en": "That's a picture on the wall, Bob.",
+      "vi": "Đó là tấm hình treo tường mà Bob."
+     }
+    ],
+    "grammar": {
+     "structure": "Máy tính treo",
+     "points": [
+      "frozen: đứng hình",
+      "picture: tấm hình"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Turn off the machine completely.",
+     "hint": "Dùng câu mệnh lệnh, the machine.",
+     "sampleAnswer": "Shut down the machine completely."
+    },
+    {
+     "prompt": "The bookstore closed forever last spring.",
+     "hint": "Dùng The bookstore, quá khứ.",
+     "sampleAnswer": "The bookstore shut down last spring."
+    },
+    {
+     "prompt": "The coach said no to our plan right away.",
+     "hint": "Dùng The coach, our plan, quá khứ.",
+     "sampleAnswer": "The coach shut down our plan right away."
+    }
+   ],
+   "sampleSentences": [
+    "I forgot to shut down my computer.",
+    "They had to shut it down."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2025,
+  "phrase": "start up",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/stɑrt ʌp/",
+   "ipaTokens": [
+    {
+     "word": "start",
+     "ipa": "stɑrt"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up. Chữ t nối sang up, nghe như d nhẹ."
+  },
+  "meanings": [
+   {
+    "vi": "Khởi động, nổ máy",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Thành lập, mở công ty hoặc dự án",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bắt đầu xảy ra, vang lên",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Từ im lìm mà chạy lên. Máy nổ, công ty mới mở cửa, tiếng nhạc bỗng vang lên.",
+   "usagePatterns": [
+    {
+     "pattern": "máy + start up",
+     "note": "Khởi động.",
+     "example": {
+      "en": "The car won't start up.",
+      "vi": "Xe nổ máy không được.",
+      "grammar": {
+       "structure": "will + phủ định",
+       "points": [
+        "the car: chiếc xe",
+        "won't: nhất định không"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "start up + công ty",
+     "note": "Mở.",
+     "example": {
+      "en": "They started up a bakery.",
+      "vi": "Họ mở một tiệm bánh.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "a bakery: tiệm bánh",
+        "started: thêm ed"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "âm thanh, chuyện + start up",
+     "note": "Bắt đầu.",
+     "example": {
+      "en": "The music started up again.",
+      "vi": "Nhạc lại nổi lên.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "the music: nhạc",
+        "again: lại"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Danh từ startup viết liền: a tech startup là công ty khởi nghiệp công nghệ.",
+    "Mở công ty thì nói start a company cũng đủ, thêm up nghe rõ là từ số không."
+   ],
+   "commonMistakes": [
+    "Nói “I work for a start up” khi viết. Danh từ viết liền: startup.",
+    "Nói “start up to run”. Bắt đầu làm gì thì chỉ dùng start: start running."
+   ],
+   "contrasts": [
+    {
+     "phrase": "set up",
+     "difference": "Set up là sắp đặt, thiết lập."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "turn on",
+     "nuance": "Bật lên."
+    },
+    {
+     "phrase": "launch",
+     "nuance": "Ra mắt, khởi động."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "shut down",
+     "nuance": "Tắt, đóng cửa."
+    }
+   ],
+   "collocations": [
+    "start up the engine",
+    "start up a business",
+    "start up again",
+    "start up slowly"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "started up",
+    "starts up",
+    "starting up",
+    "start it up",
+    "started it up",
+    "start the truck up",
+    "start the engine up"
+   ],
+   "grammarNote": "Start, started, started. Tách được khi có tân ngữ."
+  },
+  "examples": [
+   {
+    "en": "My laptop takes ten minutes to start up.",
+    "vi": "Máy tính của tôi khởi động mất mười phút.",
+    "grammar": {
+     "structure": "Hiện tại đơn, take + thời gian + to",
+     "points": [
+      "laptop: máy tính xách tay",
+      "takes: thêm s"
+     ]
+    }
+   },
+   {
+    "en": "Start the truck up while I get the dog.",
+    "vi": "Nổ máy xe đi, để tôi ra dắt con chó.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, while + mệnh đề",
+     "points": [
+      "the truck đứng giữa",
+      "while: trong lúc"
+     ]
+    }
+   },
+   {
+    "en": "She started up a dog hotel with her savings.",
+    "vi": "Cô ấy lấy tiền để dành mở khách sạn cho chó.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "savings: tiền để dành",
+      "with: bằng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My neighbor's band is starting up again.",
+    "vi": "Ban nhạc của hàng xóm lại bắt đầu tập rồi.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "neighbor's: của hàng xóm",
+      "starting: thêm ing"
+     ]
+    }
+   },
+   {
+    "en": "The old fan starts up with a cough.",
+    "vi": "Cái quạt cũ khởi động như người ho.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "fan: cái quạt",
+      "cough: tiếng ho"
+     ]
+    }
+   },
+   {
+    "en": "It costs a lot to start up a restaurant.",
+    "vi": "Mở nhà hàng tốn nhiều tiền lắm.",
+    "grammar": {
+     "structure": "It costs + số tiền + to + động từ",
+     "points": [
+      "costs: tốn",
+      "restaurant: nhà hàng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai bố con và chiếc thuyền",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Why won't the boat start up?",
+      "vi": "Sao thuyền không nổ máy vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Maybe it needs gas.",
+      "vi": "Chắc là cần đổ xăng đó bố."
+     },
+     {
+      "speaker": "A",
+      "en": "I filled it this morning.",
+      "vi": "Sáng nay bố đổ đầy rồi mà."
+     },
+     {
+      "speaker": "B",
+      "en": "Dad, this boat only has paddles.",
+      "vi": "Bố, thuyền này chỉ có mái chèo thôi."
+     }
+    ],
+    "grammar": {
+     "structure": "Máy không nổ",
+     "points": [
+      "boat: con thuyền",
+      "paddles: mái chèo"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Turn on the engine, please.",
+     "hint": "Dùng Please, the engine.",
+     "sampleAnswer": "Please start up the engine."
+    },
+    {
+     "prompt": "My aunt opened a small company last year.",
+     "hint": "Dùng My aunt, a small company, quá khứ.",
+     "sampleAnswer": "My aunt started up a small company last year."
+    },
+    {
+     "prompt": "Suddenly, the rain began again.",
+     "hint": "Dùng the rain, again, quá khứ.",
+     "sampleAnswer": "Suddenly, the rain started up again."
+    }
+   ],
+   "sampleSentences": [
+    "It won't start up.",
+    "Let's start it up and see."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2027,
+  "phrase": "log in",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/lɔɡ ɪn/",
+   "ipaTokens": [
+    {
+     "word": "log",
+     "ipa": "lɔɡ"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    }
+   ],
+   "stressNote": "Nhấn vào in. Log nối liền sang in."
+  },
+  "meanings": [
+   {
+    "vi": "Đăng nhập",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ngày xưa thuyền trưởng ghi tên vào sổ nhật ký gọi là log. Giờ gõ tên và mật khẩu cũng là ghi tên để được vào trong.",
+   "usagePatterns": [
+    {
+     "pattern": "log in",
+     "note": "Đăng nhập.",
+     "example": {
+      "en": "I can't log in.",
+      "vi": "Tôi đăng nhập không được.",
+      "grammar": {
+       "structure": "can + phủ định",
+       "points": [
+        "can't: không thể",
+        "log in: đăng nhập"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "log in to + tài khoản, trang",
+     "note": "Vào tài khoản.",
+     "example": {
+      "en": "Log in to your account.",
+      "vi": "Đăng nhập vào tài khoản của bạn.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "your account: tài khoản của bạn",
+        "to: vào"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "log in with + mật khẩu",
+     "note": "Bằng gì.",
+     "example": {
+      "en": "She logged in with her email.",
+      "vi": "Cô ấy đăng nhập bằng email.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "with her email: bằng email",
+        "logged: thêm g rồi ed"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Danh từ login viết liền: my login is wrong.",
+    "Log in và sign in dùng thay nhau được, nút bấm của mỗi trang ghi một kiểu."
+   ],
+   "commonMistakes": [
+    "Viết động từ thành “login”. Động từ viết rời: log in.",
+    "Nói “log in my account”. Phải có to: log in to my account."
+   ],
+   "contrasts": [
+    {
+     "phrase": "sign up",
+     "difference": "Sign up là tạo tài khoản mới."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "sign in",
+     "nuance": "Đăng nhập."
+    },
+    {
+     "phrase": "get into my account",
+     "nuance": "Vào được tài khoản."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "log out",
+     "nuance": "Đăng xuất."
+    }
+   ],
+   "collocations": [
+    "log in to your account",
+    "log in with a password",
+    "log in again",
+    "try to log in"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "logged in",
+    "logs in",
+    "logging in"
+   ],
+   "grammarNote": "Log, logged, logged. Thêm một chữ g."
+  },
+  "examples": [
+   {
+    "en": "I tried to log in with my cat's name, and it worked.",
+    "vi": "Tôi thử đăng nhập bằng tên con mèo, ai ngờ được.",
+    "grammar": {
+     "structure": "Quá khứ đơn, try to + động từ",
+     "points": [
+      "my cat's name: tên con mèo",
+      "worked: có tác dụng"
+     ]
+    }
+   },
+   {
+    "en": "Grandma logs in every morning to check on her farm game.",
+    "vi": "Sáng nào bà cũng đăng nhập coi trang trại trong game.",
+    "grammar": {
+     "structure": "Hiện tại đơn, to + động từ",
+     "points": [
+      "check on: xem tình hình",
+      "logs: thêm s"
+     ]
+    }
+   },
+   {
+    "en": "You need to log in before you can pay.",
+    "vi": "Bạn phải đăng nhập rồi mới trả tiền được.",
+    "grammar": {
+     "structure": "need to + động từ",
+     "points": [
+      "pay: trả tiền",
+      "before: trước khi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Someone logged in from another country.",
+    "vi": "Có người đăng nhập từ nước khác.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "Someone: ai đó",
+      "another country: nước khác"
+     ]
+    }
+   },
+   {
+    "en": "He's logging in with one finger, so please wait.",
+    "vi": "Ông ấy đang gõ một ngón để đăng nhập, chờ chút nha.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "one finger: một ngón tay",
+      "logging: thêm g rồi ing"
+     ]
+    }
+   },
+   {
+    "en": "Are you still logged in on my tablet?",
+    "vi": "Bạn còn đăng nhập trên máy tính bảng của tôi hả?",
+    "grammar": {
+     "structure": "be logged in, câu hỏi",
+     "points": [
+      "tablet: máy tính bảng",
+      "still: vẫn còn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai mẹ con và máy tính",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I can't log in. What's my password?",
+      "vi": "Mẹ không đăng nhập được. Mật khẩu là gì nhỉ?"
+     },
+     {
+      "speaker": "B",
+      "en": "Try my birthday, Mom.",
+      "vi": "Mẹ thử ngày sinh của con đi."
+     },
+     {
+      "speaker": "A",
+      "en": "It says wrong password.",
+      "vi": "Nó báo sai mật khẩu."
+     },
+     {
+      "speaker": "B",
+      "en": "What day did you type?",
+      "vi": "Mẹ gõ ngày nào vậy?"
+     }
+    ],
+    "grammar": {
+     "structure": "Quên mật khẩu",
+     "points": [
+      "password: mật khẩu",
+      "birthday: sinh nhật"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Enter your account to see the photos.",
+     "hint": "Dùng câu mệnh lệnh, to your account.",
+     "sampleAnswer": "Log in to your account to see the photos."
+    },
+    {
+     "prompt": "I got into the system at nine.",
+     "hint": "Dùng I, to the system, quá khứ.",
+     "sampleAnswer": "I logged in to the system at nine."
+    },
+    {
+     "prompt": "The website doesn't accept my password.",
+     "hint": "Dùng I can't, to the website.",
+     "sampleAnswer": "I can't log in to the website."
+    }
+   ],
+   "sampleSentences": [
+    "Do I have to log in first?",
+    "I forgot how to log in."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2028,
+  "phrase": "log out",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/lɔɡ aʊt/",
+   "ipaTokens": [
+    {
+     "word": "log",
+     "ipa": "lɔɡ"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Log nối liền sang out."
+  },
+  "meanings": [
+   {
+    "vi": "Đăng xuất, thoát tài khoản",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ghi tên ra khỏi sổ. Rời tài khoản cho an toàn, nhất là khi dùng máy của người khác.",
+   "usagePatterns": [
+    {
+     "pattern": "log out",
+     "note": "Đăng xuất.",
+     "example": {
+      "en": "Don't forget to log out.",
+      "vi": "Nhớ đăng xuất nha.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định, forget to + động từ",
+       "points": [
+        "forget: quên",
+        "log out: đăng xuất"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "log out of + tài khoản",
+     "note": "Thoát khỏi.",
+     "example": {
+      "en": "I logged out of my email.",
+      "vi": "Tôi thoát email rồi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "my email: email của tôi",
+        "logged: thêm g rồi ed"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "log + người + out",
+     "note": "Tự thoát ra.",
+     "example": {
+      "en": "The app logged me out.",
+      "vi": "Ứng dụng tự thoát tài khoản của tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "me đứng giữa",
+        "The app: ứng dụng"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Người trẻ đùa I'm logging out khi muốn trốn khỏi mạng, khỏi đời một lúc.",
+    "Log off gần như cùng nghĩa, có khi là rời khỏi máy tính luôn."
+   ],
+   "commonMistakes": [
+    "Nói “log out my account”. Phải có of: log out of my account.",
+    "Viết “log-out” khi dùng làm động từ. Động từ viết rời."
+   ],
+   "contrasts": [
+    {
+     "phrase": "sign out",
+     "difference": "Sign out cùng nghĩa, còn là ký sổ ra về."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "sign out",
+     "nuance": "Đăng xuất."
+    },
+    {
+     "phrase": "log off",
+     "nuance": "Thoát ra."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "log in",
+     "nuance": "Đăng nhập."
+    }
+   ],
+   "collocations": [
+    "log out of your account",
+    "log out of all devices",
+    "forget to log out",
+    "log me out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "logged out",
+    "logs out",
+    "logging out",
+    "logged me out",
+    "logs me out",
+    "log everyone out",
+    "log you out"
+   ],
+   "grammarNote": "Log, logged, logged. Thêm một chữ g."
+  },
+  "examples": [
+   {
+    "en": "My brother forgot to log out, so I changed his photo to a potato.",
+    "vi": "Anh tôi quên đăng xuất, tôi đổi hình ảnh thành củ khoai.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so nối kết quả",
+     "points": [
+      "photo: tấm hình",
+      "potato: củ khoai tây"
+     ]
+    }
+   },
+   {
+    "en": "The bank's website logs me out every five minutes.",
+    "vi": "Trang của ngân hàng cứ năm phút lại đẩy tôi ra.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "me đứng giữa",
+      "logs: thêm s"
+     ]
+    }
+   },
+   {
+    "en": "Log out of the library computer when you're done.",
+    "vi": "Dùng xong máy của thư viện thì đăng xuất nha.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, when + mệnh đề",
+     "points": [
+      "library: thư viện",
+      "done: xong"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She logged out and went for a swim.",
+    "vi": "Cô ấy đăng xuất rồi đi bơi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "a swim: bơi",
+      "went: quá khứ của go"
+     ]
+    }
+   },
+   {
+    "en": "I'm logging out for the weekend. Call me if there's a fire.",
+    "vi": "Cuối tuần tôi thoát mạng. Có cháy hãy gọi.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, rồi câu mệnh lệnh",
+     "points": [
+      "the weekend: cuối tuần",
+      "fire: đám cháy"
+     ]
+    }
+   },
+   {
+    "en": "How do I log out of all my devices?",
+    "vi": "Làm sao đăng xuất khỏi mọi thiết bị?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn",
+     "points": [
+      "devices: thiết bị",
+      "How: làm sao"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em dùng chung máy",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you log out of my account?",
+      "vi": "Em đăng xuất khỏi tài khoản của anh chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "Not yet. Why do you ask?",
+      "vi": "Chưa. Sao vậy anh?"
+     },
+     {
+      "speaker": "A",
+      "en": "Someone ordered two hundred balloons.",
+      "vi": "Có người đặt hai trăm quả bong bóng."
+     },
+     {
+      "speaker": "B",
+      "en": "Oh, that. Act surprised on Sunday.",
+      "vi": "À, cái đó. Chủ Nhật anh nhớ giả bộ bất ngờ nha."
+     }
+    ],
+    "grammar": {
+     "structure": "Quên đăng xuất",
+     "points": [
+      "order: đặt hàng",
+      "balloons: bong bóng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Please exit your account before you leave.",
+     "hint": "Dùng Please, of your account.",
+     "sampleAnswer": "Please log out of your account before you leave."
+    },
+    {
+     "prompt": "The system closed my account session by itself.",
+     "hint": "Dùng The system, me, quá khứ.",
+     "sampleAnswer": "The system logged me out by itself."
+    },
+    {
+     "prompt": "He left the website and turned off the light.",
+     "hint": "Dùng He, quá khứ.",
+     "sampleAnswer": "He logged out and turned off the light."
+    }
+   ],
+   "sampleSentences": [
+    "Make sure you log out.",
+    "It keeps logging me out."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2029,
+  "phrase": "sign in",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/saɪn ɪn/",
+   "ipaTokens": [
+    {
+     "word": "sign",
+     "ipa": "saɪn"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    }
+   ],
+   "stressNote": "Nhấn vào in. Chữ g câm, sign nối liền sang in."
+  },
+  "meanings": [
+   {
+    "vi": "Đăng nhập",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ký tên vào sổ khi đến",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ký một chữ để được vào. Ngày xưa ký vào sổ ở quầy, giờ ký bằng tên và mật khẩu.",
+   "usagePatterns": [
+    {
+     "pattern": "sign in (to + tài khoản)",
+     "note": "Đăng nhập.",
+     "example": {
+      "en": "Sign in to see your order.",
+      "vi": "Đăng nhập để xem đơn hàng.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, to + động từ",
+       "points": [
+        "your order: đơn hàng của bạn",
+        "Sign in: đăng nhập"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "sign in (at + quầy)",
+     "note": "Ký tên vào sổ.",
+     "example": {
+      "en": "Please sign in at the desk.",
+      "vi": "Mời ký tên ở quầy ạ.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "at the desk: ở quầy",
+        "Please: mời"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "sign + người + in",
+     "note": "Ký cho khách vào.",
+     "example": {
+      "en": "I'll sign you in as my guest.",
+      "vi": "Tôi ký cho bạn vào với tư cách khách.",
+      "grammar": {
+       "structure": "will + động từ",
+       "points": [
+        "you đứng giữa",
+        "guest: khách"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ở phòng khám, trường học Mỹ hay có tờ sign-in sheet cho khách ghi tên.",
+    "Nhiều trang ghi Sign in with Google hoặc Sign in with Apple cho nhanh."
+   ],
+   "commonMistakes": [
+    "Nhầm với sign up. Sign up là đăng ký lần đầu.",
+    "Nói “sign in my account”. Phải có to: sign in to my account."
+   ],
+   "contrasts": [
+    {
+     "phrase": "sign up",
+     "difference": "Sign up là đăng ký mới."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "log in",
+     "nuance": "Đăng nhập."
+    },
+    {
+     "phrase": "check in",
+     "nuance": "Báo là đã tới."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "sign out",
+     "nuance": "Đăng xuất, ký ra về."
+    }
+   ],
+   "collocations": [
+    "sign in to your account",
+    "sign in at the front desk",
+    "a sign-in sheet",
+    "sign in with email"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "signed in",
+    "signs in",
+    "signing in",
+    "sign you in",
+    "signed me in",
+    "signs us in",
+    "sign a guest in"
+   ],
+   "grammarNote": "Sign, signed, signed. Tách được khi ký cho người khác."
+  },
+  "examples": [
+   {
+    "en": "All visitors must sign in, even the mayor.",
+    "vi": "Khách nào cũng phải ký tên, kể cả thị trưởng.",
+    "grammar": {
+     "structure": "must + động từ",
+     "points": [
+      "visitors: khách tới thăm",
+      "mayor: thị trưởng"
+     ]
+    }
+   },
+   {
+    "en": "I signed in on the hotel TV and forgot about it.",
+    "vi": "Tôi đăng nhập trên tivi khách sạn rồi quên mất.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "forgot: quá khứ của forget",
+      "signed: thêm ed"
+     ]
+    }
+   },
+   {
+    "en": "Kids sign in with a sticker at our school.",
+    "vi": "Ở trường tôi tụi nhỏ dán hình để điểm danh.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "sticker: hình dán",
+      "with: bằng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She signs in under a funny name every time.",
+    "vi": "Lần nào cô ấy cũng ghi một cái tên buồn cười.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "under a funny name: dưới tên buồn cười",
+      "signs: thêm s"
+     ]
+    }
+   },
+   {
+    "en": "Are you having trouble signing in?",
+    "vi": "Bạn đăng nhập không được hả?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, have trouble + V-ing",
+     "points": [
+      "trouble: khó khăn",
+      "signing: thêm ing"
+     ]
+    }
+   },
+   {
+    "en": "My friend signed me in at her gym.",
+    "vi": "Bạn tôi ký cho tôi vào phòng tập của cô ấy.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "me đứng giữa",
+      "gym: phòng tập"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Khách và lễ tân phòng khám",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Good morning. Please sign in here.",
+      "vi": "Chào ông. Mời ông ký tên ở đây."
+     },
+     {
+      "speaker": "B",
+      "en": "Where exactly?",
+      "vi": "Chính xác là ở đâu cô?"
+     },
+     {
+      "speaker": "A",
+      "en": "On the paper, sir. That's a plant.",
+      "vi": "Trên tờ giấy ạ. Đó là chậu cây."
+     },
+     {
+      "speaker": "B",
+      "en": "I'm here for the eye test.",
+      "vi": "Tôi tới đo mắt."
+     }
+    ],
+    "grammar": {
+     "structure": "Ký sổ",
+     "points": [
+      "eye test: đo mắt",
+      "plant: chậu cây"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Write your name in the book at the front desk.",
+     "hint": "Dùng câu mệnh lệnh, at the front desk.",
+     "sampleAnswer": "Sign in at the front desk."
+    },
+    {
+     "prompt": "I entered my account on my new phone.",
+     "hint": "Dùng I, to my account, quá khứ.",
+     "sampleAnswer": "I signed in to my account on my new phone."
+    },
+    {
+     "prompt": "You must use your email to get in.",
+     "hint": "Dùng You have to, with your email.",
+     "sampleAnswer": "You have to sign in with your email."
+    }
+   ],
+   "sampleSentences": [
+    "Where do I sign in?",
+    "You're already signed in."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2030,
+  "phrase": "sign out",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/saɪn aʊt/",
+   "ipaTokens": [
+    {
+     "word": "sign",
+     "ipa": "saɪn"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Chữ g câm, sign nối liền sang out."
+  },
+  "meanings": [
+   {
+    "vi": "Đăng xuất, thoát tài khoản",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ký sổ ra về, ký nhận mượn đồ",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ký một chữ rồi ra. Ra khỏi tài khoản, ra khỏi toà nhà, hay đem món đồ mượn ra khỏi kho.",
+   "usagePatterns": [
+    {
+     "pattern": "sign out (of + tài khoản)",
+     "note": "Đăng xuất.",
+     "example": {
+      "en": "Sign out of your account.",
+      "vi": "Đăng xuất tài khoản đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "your account: tài khoản",
+        "of: khỏi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "sign out (at + quầy)",
+     "note": "Ký ra về.",
+     "example": {
+      "en": "Visitors sign out at the gate.",
+      "vi": "Khách ký tên ở cổng khi về.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "at the gate: ở cổng",
+        "Visitors: khách"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "sign out + đồ",
+     "note": "Ký mượn.",
+     "example": {
+      "en": "He signed out a laptop.",
+      "vi": "Anh ấy ký mượn một cái máy tính.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "a laptop: máy tính xách tay",
+        "signed: thêm ed"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ở trường Mỹ, bố mẹ đón con giữa giờ phải sign the child out.",
+    "Người dẫn chương trình nói This is Joe, signing off khi chào kết thúc. Trường hợp đó là off, không phải out."
+   ],
+   "commonMistakes": [
+    "Nói “sign out my account”. Phải có of: sign out of my account.",
+    "Nhầm với check out. Mượn sách thư viện thì người Mỹ hay nói check out hơn."
+   ],
+   "contrasts": [
+    {
+     "phrase": "log out",
+     "difference": "Log out chỉ dùng cho tài khoản."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "log out",
+     "nuance": "Đăng xuất."
+    },
+    {
+     "phrase": "borrow",
+     "nuance": "Mượn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "sign in",
+     "nuance": "Đăng nhập, ký vào."
+    }
+   ],
+   "collocations": [
+    "sign out of your account",
+    "sign out at the desk",
+    "sign out a key",
+    "sign out of everything"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "signed out",
+    "signs out",
+    "signing out",
+    "sign it out",
+    "signed it out",
+    "signed her son out",
+    "signed me out",
+    "sign the van out"
+   ],
+   "grammarNote": "Sign, signed, signed. Tách được khi có đồ hay người."
+  },
+  "examples": [
+   {
+    "en": "Did you sign out when you left the building?",
+    "vi": "Lúc rời toà nhà bạn có ký tên không?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, when + mệnh đề",
+     "points": [
+      "building: toà nhà",
+      "left: quá khứ của leave"
+     ]
+    }
+   },
+   {
+    "en": "She signed her son out of school for a dentist visit.",
+    "vi": "Cô ấy ký giấy đón con ra khỏi trường đi nha sĩ.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "her son đứng giữa",
+      "dentist: nha sĩ"
+     ]
+    }
+   },
+   {
+    "en": "My computer signs out by itself at lunch.",
+    "vi": "Tới trưa là máy tính tự đăng xuất.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "by itself: tự nó",
+      "signs: thêm s"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "You have to sign the van out before you drive it.",
+    "vi": "Phải ký mượn rồi mới được lái chiếc xe đó.",
+    "grammar": {
+     "structure": "have to + động từ",
+     "points": [
+      "the van đứng giữa",
+      "drive: lái"
+     ]
+    }
+   },
+   {
+    "en": "I signed out of everything and slept like a baby.",
+    "vi": "Tôi thoát hết mọi tài khoản rồi ngủ ngon như em bé.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "everything: mọi thứ",
+      "slept: quá khứ của sleep"
+     ]
+    }
+   },
+   {
+    "en": "The coach is signing out the balls for practice.",
+    "vi": "Huấn luyện viên đang ký mượn bóng để tập.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "balls: bóng",
+      "practice: buổi tập"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Nhân viên kho và đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You need to sign out the ladder.",
+      "vi": "Anh phải ký mượn cái thang."
+     },
+     {
+      "speaker": "B",
+      "en": "I only need it for one light.",
+      "vi": "Tôi chỉ thay một cái bóng đèn thôi mà."
+     },
+     {
+      "speaker": "A",
+      "en": "That's what Frank said in May.",
+      "vi": "Hồi tháng Năm Frank cũng nói vậy."
+     },
+     {
+      "speaker": "B",
+      "en": "Did he ever come back?",
+      "vi": "Rồi anh ấy có quay lại không?"
+     }
+    ],
+    "grammar": {
+     "structure": "Mượn đồ",
+     "points": [
+      "ladder: cái thang",
+      "light: bóng đèn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Leave your account before you close the laptop.",
+     "hint": "Dùng câu mệnh lệnh, of your account.",
+     "sampleAnswer": "Sign out of your account before you close the laptop."
+    },
+    {
+     "prompt": "The nurse wrote her name and went home.",
+     "hint": "Dùng The nurse, quá khứ.",
+     "sampleAnswer": "The nurse signed out and went home."
+    },
+    {
+     "prompt": "I borrowed a camera from the office.",
+     "hint": "Dùng I, a camera, from the office, quá khứ.",
+     "sampleAnswer": "I signed out a camera from the office."
+    }
+   ],
+   "sampleSentences": [
+    "Please sign out before you go.",
+    "How do I sign out on this TV?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2033,
+  "phrase": "scroll through",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/skroʊl θru/",
+   "ipaTokens": [
+    {
+     "word": "scroll",
+     "ipa": "skroʊl"
+    },
+    {
+     "word": "through",
+     "ipa": "θru"
+    }
+   ],
+   "stressNote": "Nhấn vào scroll. Through đưa lưỡi ra giữa răng rồi thổi nhẹ."
+  },
+  "meanings": [
+   {
+    "vi": "Cuộn qua, lướt xem trên màn hình",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Scroll vốn là cuộn giấy da ngày xưa, mở tới đâu đọc tới đó. Giờ ngón tay cuộn màn hình cũng y như vậy.",
+   "usagePatterns": [
+    {
+     "pattern": "scroll through + nội dung",
+     "note": "Lướt xem.",
+     "example": {
+      "en": "I scroll through the news at breakfast.",
+      "vi": "Tôi lướt tin tức lúc ăn sáng.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "the news: tin tức",
+        "at breakfast: lúc ăn sáng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "scroll through + danh sách để tìm",
+     "note": "Lướt tìm.",
+     "example": {
+      "en": "She scrolled through her contacts.",
+      "vi": "Cô ấy lướt danh bạ.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "her contacts: danh bạ",
+        "scrolled: thêm ed"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Keep scrolling là cứ lướt tiếp xuống nữa.",
+    "Chỉ hướng thì nói scroll down, scroll up."
+   ],
+   "commonMistakes": [
+    "Nói “scroll the phone through”. Nói scroll through my phone.",
+    "Nhầm với go through. Go through là xem kỹ từng cái."
+   ],
+   "contrasts": [
+    {
+     "phrase": "flip through",
+     "difference": "Flip through là lật nhanh từng trang giấy."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "browse",
+     "nuance": "Xem lướt."
+    },
+    {
+     "phrase": "swipe through",
+     "nuance": "Vuốt xem."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "read closely",
+     "nuance": "Đọc kỹ."
+    }
+   ],
+   "collocations": [
+    "scroll through my phone",
+    "scroll through photos",
+    "scroll through social media",
+    "scroll through the comments"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "scrolled through",
+    "scrolls through",
+    "scrolling through"
+   ],
+   "grammarNote": "Scroll, scrolled, scrolled. Tân ngữ luôn đứng sau through."
+  },
+  "examples": [
+   {
+    "en": "Stop scrolling through your phone and look at the whale!",
+    "vi": "Đừng lướt điện thoại nữa, nhìn con cá voi kìa!",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, Stop + V-ing",
+     "points": [
+      "whale: cá voi",
+      "look at: nhìn"
+     ]
+    }
+   },
+   {
+    "en": "I scrolled through 400 photos to find one good one.",
+    "vi": "Tôi lướt bốn trăm tấm hình mới thấy một tấm được.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ",
+     "points": [
+      "find: tìm thấy",
+      "one good one: một tấm đẹp"
+     ]
+    }
+   },
+   {
+    "en": "He scrolls through menus for an hour and orders pizza.",
+    "vi": "Anh ấy lướt thực đơn cả tiếng rồi gọi pizza.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "menus: thực đơn",
+      "orders: gọi món"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We were scrolling through old messages and laughing.",
+    "vi": "Tụi tôi ngồi lướt lại tin nhắn cũ mà cười.",
+    "grammar": {
+     "structure": "Quá khứ tiếp diễn",
+     "points": [
+      "old messages: tin nhắn cũ",
+      "laughing: đang cười"
+     ]
+    }
+   },
+   {
+    "en": "Can you scroll through this list and find your name?",
+    "vi": "Bạn lướt danh sách này tìm tên mình được không?",
+    "grammar": {
+     "structure": "Câu hỏi với Can you",
+     "points": [
+      "list: danh sách",
+      "find: tìm"
+     ]
+    }
+   },
+   {
+    "en": "Don't scroll through the comments. They're not kind.",
+    "vi": "Đừng lướt phần bình luận. Người ta nói không hay đâu.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh phủ định, rồi hiện tại đơn",
+     "points": [
+      "comments: bình luận",
+      "kind: tử tế"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng trên giường",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Are you still scrolling through your phone?",
+      "vi": "Anh còn lướt điện thoại hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "No, I'm asleep.",
+      "vi": "Đâu, anh ngủ rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "Then why did you like my photo?",
+      "vi": "Vậy sao anh vừa thích hình của em?"
+     },
+     {
+      "speaker": "B",
+      "en": "You looked nice in my dream.",
+      "vi": "Trong mơ thấy em xinh quá."
+     }
+    ],
+    "grammar": {
+     "structure": "Khuya còn lướt",
+     "points": [
+      "dream: giấc mơ",
+      "asleep: ngủ rồi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She looked quickly at all the pictures on her phone.",
+     "hint": "Dùng She, all the pictures, quá khứ.",
+     "sampleAnswer": "She scrolled through all the pictures on her phone."
+    },
+    {
+     "prompt": "I look at travel videos when I can't sleep.",
+     "hint": "Dùng I, travel videos.",
+     "sampleAnswer": "I scroll through travel videos when I can't sleep."
+    },
+    {
+     "prompt": "He is moving down the page to read the reviews.",
+     "hint": "Dùng He's, the reviews.",
+     "sampleAnswer": "He's scrolling through the reviews."
+    }
+   ],
+   "sampleSentences": [
+    "I was just scrolling through my phone.",
+    "Scroll through and pick one you like."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2034,
+  "phrase": "zoom in",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/zum ɪn/",
+   "ipaTokens": [
+    {
+     "word": "zoom",
+     "ipa": "zum"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    }
+   ],
+   "stressNote": "Nhấn vào in. Zoom nối liền sang in."
+  },
+  "meanings": [
+   {
+    "vi": "Phóng to, quay chụp cận cảnh",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đi sâu, tập trung vào chi tiết",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ống kính chạy vào sát. Khuôn mặt nhỏ xíu trong hình bỗng đầy màn hình, một chi tiết nhỏ bỗng thành chuyện chính.",
+   "usagePatterns": [
+    {
+     "pattern": "zoom in (on + vật)",
+     "note": "Phóng to.",
+     "example": {
+      "en": "Zoom in on the bird.",
+      "vi": "Phóng to con chim đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "the bird: con chim",
+        "on: vào"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "zoom in on + vấn đề",
+     "note": "Đi sâu vào.",
+     "example": {
+      "en": "Let's zoom in on the last question.",
+      "vi": "Mình đi sâu vào câu cuối nha.",
+      "grammar": {
+       "structure": "Let's + động từ",
+       "points": [
+        "the last question: câu hỏi cuối",
+        "Let's: rủ cùng làm"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Trên điện thoại, chụm hai ngón rồi xoè ra là zoom in.",
+    "Trong cuộc họp, zoom in nghe chuyên nghiệp mà vẫn dễ hiểu."
+   ],
+   "commonMistakes": [
+    "Nói “zoom in the picture”. Có vật được nhắm tới thì thêm on: zoom in on the picture.",
+    "Nhầm với Zoom, tên phần mềm họp qua mạng."
+   ],
+   "contrasts": [
+    {
+     "phrase": "zoom out",
+     "difference": "Zoom out là thu nhỏ, lùi ra."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "enlarge",
+     "nuance": "Phóng to."
+    },
+    {
+     "phrase": "focus on",
+     "nuance": "Tập trung vào."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "zoom out",
+     "nuance": "Thu nhỏ."
+    }
+   ],
+   "collocations": [
+    "zoom in on a face",
+    "zoom in closer",
+    "zoom in on the details",
+    "zoom in with two fingers"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "zoomed in",
+    "zooms in",
+    "zooming in"
+   ],
+   "grammarNote": "Zoom, zoomed, zoomed. Có đích thì thêm on."
+  },
+  "examples": [
+   {
+    "en": "I zoomed in and saw a raccoon behind the bride.",
+    "vi": "Tôi phóng to lên thì thấy con gấu mèo sau lưng cô dâu.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "raccoon: gấu mèo",
+      "bride: cô dâu"
+     ]
+    }
+   },
+   {
+    "en": "My mom zooms in until she can see only noses.",
+    "vi": "Mẹ tôi phóng to tới mức chỉ còn thấy mũi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, until + mệnh đề",
+     "points": [
+      "noses: những cái mũi",
+      "zooms: thêm s"
+     ]
+    }
+   },
+   {
+    "en": "Can you zoom in on the map a little?",
+    "vi": "Bạn phóng to bản đồ lên chút được không?",
+    "grammar": {
+     "structure": "Câu hỏi với Can you",
+     "points": [
+      "map: bản đồ",
+      "a little: một chút"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The movie zooms in on one small family.",
+    "vi": "Phim xoáy vào một gia đình nhỏ.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "family: gia đình",
+      "small: nhỏ"
+     ]
+    }
+   },
+   {
+    "en": "Don't zoom in on my face, please!",
+    "vi": "Đừng có quay cận mặt tôi nha!",
+    "grammar": {
+     "structure": "Câu mệnh lệnh phủ định",
+     "points": [
+      "my face: mặt tôi",
+      "on: vào"
+     ]
+    }
+   },
+   {
+    "en": "The teacher is zooming in on the third word.",
+    "vi": "Cô giáo đang phân tích kỹ từ thứ ba.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "third: thứ ba",
+      "word: từ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn xem hình",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Zoom in there. Is that a ghost?",
+      "vi": "Phóng to chỗ đó coi. Ma hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "Oh my gosh, it's huge!",
+      "vi": "Trời ơi, to quá!"
+     },
+     {
+      "speaker": "A",
+      "en": "Wait, zoom in more.",
+      "vi": "Khoan, phóng to nữa đi."
+     },
+     {
+      "speaker": "B",
+      "en": "That's your thumb.",
+      "vi": "Ngón cái của cậu đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Hình ma",
+     "points": [
+      "ghost: con ma",
+      "thumb: ngón tay cái"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Make the picture bigger so I can read the sign.",
+     "hint": "Dùng câu mệnh lệnh, on the picture.",
+     "sampleAnswer": "Zoom in on the picture so I can read the sign."
+    },
+    {
+     "prompt": "The camera moved close to her hands.",
+     "hint": "Dùng The camera, on her hands, quá khứ.",
+     "sampleAnswer": "The camera zoomed in on her hands."
+    },
+    {
+     "prompt": "This chapter looks closely at one year.",
+     "hint": "Dùng This chapter, on one year.",
+     "sampleAnswer": "This chapter zooms in on one year."
+    }
+   ],
+   "sampleSentences": [
+    "I can't see it. Can you zoom in?",
+    "Let's zoom in on the numbers."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2035,
+  "phrase": "zoom out",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/zum aʊt/",
+   "ipaTokens": [
+    {
+     "word": "zoom",
+     "ipa": "zum"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Zoom nối liền sang out."
+  },
+  "meanings": [
+   {
+    "vi": "Thu nhỏ, lùi ra xa",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Lùi lại nhìn bức tranh tổng quan",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ống kính lùi ra. Từ một con phố nhìn ra cả thành phố, từ một ngày tệ nhìn ra cả một năm tốt.",
+   "usagePatterns": [
+    {
+     "pattern": "zoom out",
+     "note": "Thu nhỏ.",
+     "example": {
+      "en": "Zoom out so we can see the lake.",
+      "vi": "Thu nhỏ lại để thấy cái hồ.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, so + mệnh đề",
+       "points": [
+        "the lake: cái hồ",
+        "see: thấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "zoom out and + động từ",
+     "note": "Nhìn toàn cảnh.",
+     "example": {
+      "en": "Let's zoom out and look at the year.",
+      "vi": "Mình lùi lại nhìn cả năm nha.",
+      "grammar": {
+       "structure": "Let's + động từ",
+       "points": [
+        "the year: cả năm",
+        "look at: nhìn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Khi ai đó sa vào chi tiết, câu Can we zoom out for a second? nhắc rất khéo.",
+    "Trên bản đồ điện thoại, chụm hai ngón lại là zoom out."
+   ],
+   "commonMistakes": [
+    "Nói “zoom out the big picture”. Nói zoom out and look at the big picture.",
+    "Nhầm với zone out. Zone out là đầu óc lơ đãng."
+   ],
+   "contrasts": [
+    {
+     "phrase": "zone out",
+     "difference": "Zone out là ngẩn người ra, không để ý gì."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "step back",
+     "nuance": "Lùi lại mà nhìn."
+    },
+    {
+     "phrase": "pull back",
+     "nuance": "Lùi ra."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "zoom in",
+     "nuance": "Phóng to."
+    }
+   ],
+   "collocations": [
+    "zoom out a little",
+    "zoom out on the map",
+    "zoom out and look",
+    "zoom all the way out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "zoomed out",
+    "zooms out",
+    "zooming out",
+    "zoom all the way out"
+   ],
+   "grammarNote": "Zoom, zoomed, zoomed. Không cần tân ngữ."
+  },
+  "examples": [
+   {
+    "en": "Zoom out! You cut off everybody's heads.",
+    "vi": "Lùi hình ra! Bạn chụp mất hết đầu người ta rồi.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, rồi quá khứ đơn",
+     "points": [
+      "cut off: cắt mất",
+      "heads: đầu"
+     ]
+    }
+   },
+   {
+    "en": "When I zoomed out, I saw we were in the ocean.",
+    "vi": "Thu nhỏ bản đồ ra tôi mới thấy mình đang ở giữa biển.",
+    "grammar": {
+     "structure": "Quá khứ đơn, when + mệnh đề",
+     "points": [
+      "ocean: đại dương",
+      "saw: quá khứ của see"
+     ]
+    }
+   },
+   {
+    "en": "If you zoom out, one bad day is very small.",
+    "vi": "Nhìn rộng ra thì một ngày tệ bé tí thôi.",
+    "grammar": {
+     "structure": "if + hiện tại đơn",
+     "points": [
+      "bad day: ngày tệ",
+      "small: nhỏ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The scene zooms out to show the whole city.",
+    "vi": "Cảnh quay lùi ra cho thấy cả thành phố.",
+    "grammar": {
+     "structure": "Hiện tại đơn, to + động từ",
+     "points": [
+      "scene: cảnh quay",
+      "whole: toàn bộ"
+     ]
+    }
+   },
+   {
+    "en": "How do you zoom out on this thing?",
+    "vi": "Cái này thu nhỏ hình kiểu gì vậy?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn",
+     "points": [
+      "this thing: cái này",
+      "How: làm sao"
+     ]
+    }
+   },
+   {
+    "en": "She's zooming out to fit all nine dogs in the picture.",
+    "vi": "Cô ấy đang lùi hình cho đủ chín con chó.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, to + động từ",
+     "points": [
+      "fit: cho vừa",
+      "nine: chín"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng xem bản đồ",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Zoom out. Where's the beach?",
+      "vi": "Thu nhỏ lại coi. Bãi biển đâu?"
+     },
+     {
+      "speaker": "B",
+      "en": "I don't see it yet.",
+      "vi": "Anh chưa thấy."
+     },
+     {
+      "speaker": "A",
+      "en": "Zoom out more.",
+      "vi": "Thu nhỏ nữa đi."
+     },
+     {
+      "speaker": "B",
+      "en": "Found it! It's two states away.",
+      "vi": "Thấy rồi! Cách mình hai tiểu bang."
+     }
+    ],
+    "grammar": {
+     "structure": "Lạc đường",
+     "points": [
+      "states: tiểu bang",
+      "beach: bãi biển"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Make the map smaller so I can see the river.",
+     "hint": "Dùng câu mệnh lệnh, on the map.",
+     "sampleAnswer": "Zoom out on the map so I can see the river."
+    },
+    {
+     "prompt": "Let's stop and think about the whole plan.",
+     "hint": "Dùng Let's, the whole plan.",
+     "sampleAnswer": "Let's zoom out and look at the whole plan."
+    },
+    {
+     "prompt": "The camera moved away, and we saw the crowd.",
+     "hint": "Dùng The camera, quá khứ.",
+     "sampleAnswer": "The camera zoomed out, and we saw the crowd."
+    }
+   ],
+   "sampleSentences": [
+    "Can you zoom out a little?",
+    "Sometimes you just need to zoom out."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2036,
+  "phrase": "print out",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/prɪnt aʊt/",
+   "ipaTokens": [
+    {
+     "word": "print",
+     "ipa": "prɪnt"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Chữ t nối liền sang out."
+  },
+  "meanings": [
+   {
+    "vi": "In ra giấy",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Chữ đang ở trong máy, bấm một cái thì nó chạy ra ngoài thành tờ giấy cầm được.",
+   "usagePatterns": [
+    {
+     "pattern": "print out + tài liệu",
+     "note": "In ra.",
+     "example": {
+      "en": "I printed out the tickets.",
+      "vi": "Tôi in vé ra rồi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "the tickets: vé",
+        "printed: thêm ed"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "print it out",
+     "note": "In nó ra.",
+     "example": {
+      "en": "Can you print it out for me?",
+      "vi": "Bạn in nó ra giùm tôi được không?",
+      "grammar": {
+       "structure": "Câu hỏi với Can you",
+       "points": [
+        "it đứng giữa",
+        "for me: giùm tôi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Danh từ printout viết liền: Bring a printout of the form.",
+    "Nói print không cũng được. Thêm out nhấn mạnh là in ra giấy để cầm."
+   ],
+   "commonMistakes": [
+    "Nói “print out it”. Đại từ đứng giữa: print it out.",
+    "Nhầm với type. Type là gõ chữ, print là in."
+   ],
+   "contrasts": [
+    {
+     "phrase": "fill out",
+     "difference": "Fill out là điền vào đơn."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "print",
+     "nuance": "In."
+    },
+    {
+     "phrase": "make a copy",
+     "nuance": "Làm một bản."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "save as a file",
+     "nuance": "Lưu thành tập tin."
+    }
+   ],
+   "collocations": [
+    "print out a form",
+    "print out a copy",
+    "print it out",
+    "print out the directions"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "printed out",
+    "prints out",
+    "printing out",
+    "print it out",
+    "printed it out",
+    "print them out",
+    "printed them out",
+    "print these forms out",
+    "print this out"
+   ],
+   "grammarNote": "Print, printed, printed. Tách được, đại từ đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "My dad prints out every email and reads it with a pen.",
+    "vi": "Bố tôi in hết email ra, đọc với cây bút trên tay.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "prints: thêm s",
+      "pen: cây bút"
+     ]
+    }
+   },
+   {
+    "en": "Print out the map. There's no signal in the mountains.",
+    "vi": "In bản đồ ra đi. Trên núi không có sóng.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, rồi hiện tại đơn",
+     "points": [
+      "signal: sóng",
+      "mountains: núi"
+     ]
+    }
+   },
+   {
+    "en": "I printed it out, but the printer ate it.",
+    "vi": "Tôi in ra mà máy in nuốt mất rồi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "printer: máy in",
+      "ate: quá khứ của eat"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She printed out his texts and framed them.",
+    "vi": "Cô ấy in tin nhắn của anh ấy ra rồi đóng khung.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "texts: tin nhắn",
+      "framed: đã đóng khung"
+     ]
+    }
+   },
+   {
+    "en": "Do we need to print these forms out?",
+    "vi": "Mấy đơn này có cần in ra không?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, need to + động từ",
+     "points": [
+      "these forms đứng giữa",
+      "need to: cần"
+     ]
+    }
+   },
+   {
+    "en": "The machine is printing out a very long receipt.",
+    "vi": "Máy đang in ra tờ hoá đơn dài thượt.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "receipt: hoá đơn",
+      "machine: cái máy"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp trước cuộc họp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you print out the report?",
+      "vi": "Anh in báo cáo chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes, it's printing now.",
+      "vi": "Rồi, đang in đây."
+     },
+     {
+      "speaker": "A",
+      "en": "Good. We need six copies.",
+      "vi": "Tốt. Mình cần sáu bản."
+     },
+     {
+      "speaker": "B",
+      "en": "Oh no. I typed six hundred.",
+      "vi": "Thôi chết. Tôi gõ sáu trăm."
+     }
+    ],
+    "grammar": {
+     "structure": "In tài liệu",
+     "points": [
+      "copies: bản in",
+      "typed: đã gõ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Make a paper copy of your ticket.",
+     "hint": "Dùng câu mệnh lệnh, your ticket.",
+     "sampleAnswer": "Print out your ticket."
+    },
+    {
+     "prompt": "The recipe is on my phone, but I want it on paper.",
+     "hint": "Dùng I want to, it.",
+     "sampleAnswer": "The recipe is on my phone, but I want to print it out."
+    },
+    {
+     "prompt": "He made paper copies of all the photos.",
+     "hint": "Dùng He, all the photos, quá khứ.",
+     "sampleAnswer": "He printed out all the photos."
+    }
+   ],
+   "sampleSentences": [
+    "Where can I print this out?",
+    "I'll print out a copy for you."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

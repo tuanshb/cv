@@ -1,0 +1,2124 @@
+[
+ {
+  "id": 2066,
+  "phrase": "drink up",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/drɪŋk ʌp/",
+   "ipaTokens": [
+    {
+     "word": "drink",
+     "ipa": "drɪŋk"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up. Chữ k nối liền sang up."
+  },
+  "meanings": [
+   {
+    "vi": "Uống hết, uống cạn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Up là cho tới hết sạch. Ly còn chút nào thì cạn luôn chút đó.",
+   "usagePatterns": [
+    {
+     "pattern": "Drink up!",
+     "note": "Mời, giục uống hết.",
+     "example": {
+      "en": "Drink up! The bar is closing.",
+      "vi": "Uống hết đi! Quán sắp đóng cửa rồi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, rồi hiện tại tiếp diễn",
+       "points": [
+        "the bar: quán rượu",
+        "closing: sắp đóng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "drink up + thức uống",
+     "note": "Uống cạn.",
+     "example": {
+      "en": "He drank up all the milk.",
+      "vi": "Nó uống sạch sữa rồi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "all the milk: hết sữa",
+        "drank: quá khứ của drink"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Không chỉ rượu. Bố mẹ cũng nói Drink up your milk với con.",
+    "Nghĩa bóng là tận hưởng trọn vẹn thì hay dùng drink in: drink in the view."
+   ],
+   "commonMistakes": [
+    "Nói “drink up it”. Đại từ đứng giữa: drink it up.",
+    "Nói “drunk up” cho quá khứ đơn. Quá khứ đơn là drank up."
+   ],
+   "contrasts": [
+    {
+     "phrase": "eat up",
+     "difference": "Eat up là ăn hết."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "finish your drink",
+     "nuance": "Uống hết ly."
+    },
+    {
+     "phrase": "down",
+     "nuance": "Uống cạn một hơi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "sip",
+     "nuance": "Nhấp từng ngụm."
+    }
+   ],
+   "collocations": [
+    "drink up your milk",
+    "drink up all the water",
+    "drink it up",
+    "drink up, everyone"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "drank up",
+    "drinks up",
+    "drinking up",
+    "drink it up",
+    "drank it up",
+    "drink your juice up",
+    "drinks it up"
+   ],
+   "grammarNote": "Drink, drank, drunk. Tách được, đại từ đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "Drink up your soup while it's hot.",
+    "vi": "Uống hết súp lúc còn nóng đi.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, while + mệnh đề",
+     "points": [
+      "soup: súp",
+      "while: trong khi"
+     ]
+    }
+   },
+   {
+    "en": "The plants drank up the water in one day.",
+    "vi": "Mấy cái cây hút cạn nước trong một ngày.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "plants: cây",
+      "one day: một ngày"
+     ]
+    }
+   },
+   {
+    "en": "My horse drinks up a whole bucket every morning.",
+    "vi": "Sáng nào con ngựa cũng uống cạn một xô.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "bucket: cái xô",
+      "drinks: thêm s"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She drank it up and asked for three more.",
+    "vi": "Cô ấy uống cạn rồi xin thêm ba ly.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "it đứng giữa",
+      "three more: ba ly nữa"
+     ]
+    }
+   },
+   {
+    "en": "Drink up, folks. Grandpa made it himself.",
+    "vi": "Uống cạn đi cả nhà. Ông tự pha đó.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, rồi quá khứ đơn",
+     "points": [
+      "folks: mọi người",
+      "himself: tự ông"
+     ]
+    }
+   },
+   {
+    "en": "Who's drinking up all my orange juice?",
+    "vi": "Ai uống hết nước cam của tôi hoài vậy?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn",
+     "points": [
+      "orange juice: nước cam",
+      "Who's: who is"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Mẹ và con bị cảm",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Drink up. It's good for your cold.",
+      "vi": "Uống hết đi. Tốt cho cơn cảm của con."
+     },
+     {
+      "speaker": "B",
+      "en": "It tastes like old socks.",
+      "vi": "Vị như vớ cũ vậy."
+     },
+     {
+      "speaker": "A",
+      "en": "How do you know what socks taste like?",
+      "vi": "Sao con biết vớ có vị gì?"
+     },
+     {
+      "speaker": "B",
+      "en": "Give me the medicine, Mom.",
+      "vi": "Mẹ đưa thuốc đây."
+     }
+    ],
+    "grammar": {
+     "structure": "Uống thuốc",
+     "points": [
+      "medicine: thuốc",
+      "tastes: có vị"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Finish your tea. We have to go.",
+     "hint": "Dùng câu mệnh lệnh, your tea.",
+     "sampleAnswer": "Drink up your tea. We have to go."
+    },
+    {
+     "prompt": "The kids finished all the lemonade.",
+     "hint": "Dùng The kids, all the lemonade, quá khứ.",
+     "sampleAnswer": "The kids drank up all the lemonade."
+    },
+    {
+     "prompt": "This is fresh juice. Finish it now.",
+     "hint": "Dùng câu mệnh lệnh, it.",
+     "sampleAnswer": "This is fresh juice. Drink it up."
+    }
+   ],
+   "sampleSentences": [
+    "Drink up, it's getting late.",
+    "Drink up and let's go home."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2067,
+  "phrase": "finish off",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈfɪnɪʃ ɔf/",
+   "ipaTokens": [
+    {
+     "word": "finish",
+     "ipa": "ˈfɪnɪʃ"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào off. Finish nối liền sang off."
+  },
+  "meanings": [
+   {
+    "vi": "Hoàn thành nốt phần cuối",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ăn uống, dùng hết sạch",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Kết liễu, đánh bại, làm kiệt sức",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Còn chút xíu nữa thôi thì làm cho dứt. Trang cuối của báo cáo, miếng bánh cuối trên đĩa, cú đánh cuối của trận đấu.",
+   "usagePatterns": [
+    {
+     "pattern": "finish off + việc",
+     "note": "Làm nốt.",
+     "example": {
+      "en": "I need to finish off this report.",
+      "vi": "Tôi phải làm nốt báo cáo này.",
+      "grammar": {
+       "structure": "need to + động từ",
+       "points": [
+        "this report: báo cáo này",
+        "need to: cần phải"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "finish off + đồ ăn",
+     "note": "Ăn hết.",
+     "example": {
+      "en": "Who finished off the ice cream?",
+      "vi": "Ai ăn hết kem rồi?",
+      "grammar": {
+       "structure": "Câu hỏi quá khứ đơn, Who làm chủ ngữ",
+       "points": [
+        "the ice cream: kem",
+        "finished: thêm ed"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "finish + người + off",
+     "note": "Hạ gục.",
+     "example": {
+      "en": "That last hill finished me off.",
+      "vi": "Con dốc cuối làm tôi kiệt sức.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "me đứng giữa",
+        "hill: con dốc"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Kết thúc bữa ăn, buổi diễn bằng một thứ: We finished off with coffee.",
+    "Nghĩa kết liễu nghe bạo lực khi nói về người thật. Trong thể thao, trò chơi thì bình thường."
+   ],
+   "commonMistakes": [
+    "Nói “finish off it”. Đại từ đứng giữa: finish it off.",
+    "Nói “finish off to work”. Sau đó phải là danh từ: finish off my work."
+   ],
+   "contrasts": [
+    {
+     "phrase": "finish up",
+     "difference": "Finish up là làm cho xong, đang ở phần cuối."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "complete",
+     "nuance": "Hoàn thành."
+    },
+    {
+     "phrase": "polish off",
+     "nuance": "Ăn sạch."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "start",
+     "nuance": "Bắt đầu."
+    }
+   ],
+   "collocations": [
+    "finish off the cake",
+    "finish off a project",
+    "finish off the night",
+    "finish it off"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "finished off",
+    "finishes off",
+    "finishing off",
+    "finish it off",
+    "finished it off",
+    "finished me off",
+    "finish them off",
+    "finished us off",
+    "finish the pie off"
+   ],
+   "grammarNote": "Finish, finished, finished. Tách được, đại từ đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "There's one slice left. Finish it off!",
+    "vi": "Còn một miếng. Ăn nốt đi!",
+    "grammar": {
+     "structure": "There is, rồi câu mệnh lệnh",
+     "points": [
+      "slice: miếng",
+      "it đứng giữa"
+     ]
+    }
+   },
+   {
+    "en": "She finished off her speech with a magic trick.",
+    "vi": "Cô ấy kết thúc bài phát biểu bằng một trò ảo thuật.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "speech: bài phát biểu",
+      "magic trick: trò ảo thuật"
+     ]
+    }
+   },
+   {
+    "en": "He finishes off everybody's fries, not just his own.",
+    "vi": "Khoai chiên của ai anh ấy cũng ăn nốt, đâu chỉ của mình.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "fries: khoai tây chiên",
+      "his own: của chính mình"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We're finishing off the paint in the hallway.",
+    "vi": "Tụi tôi đang sơn nốt hành lang cho hết thùng.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "paint: sơn",
+      "hallway: hành lang"
+     ]
+    }
+   },
+   {
+    "en": "The team finished us off in the last minute.",
+    "vi": "Đội đó hạ tụi tôi ở phút cuối.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "us đứng giữa",
+      "the last minute: phút cuối"
+     ]
+    }
+   },
+   {
+    "en": "Let's finish off the night with some karaoke.",
+    "vi": "Mình kết thúc buổi tối bằng chút karaoke đi.",
+    "grammar": {
+     "structure": "Let's + động từ",
+     "points": [
+      "the night: buổi tối",
+      "with: bằng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng trước tủ lạnh",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you finish off the cake?",
+      "vi": "Anh ăn hết bánh kem rồi hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "I had to. My diet starts tomorrow.",
+      "vi": "Phải ăn chứ. Mai anh bắt đầu ăn kiêng."
+     },
+     {
+      "speaker": "A",
+      "en": "You said that last cake, too.",
+      "vi": "Cái bánh trước anh cũng nói vậy."
+     },
+     {
+      "speaker": "B",
+      "en": "I believe in tomorrow.",
+      "vi": "Anh luôn tin vào ngày mai."
+     }
+    ],
+    "grammar": {
+     "structure": "Ăn nốt",
+     "points": [
+      "cake: bánh kem",
+      "diet: chế độ ăn kiêng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I have one more page to write.",
+     "hint": "Dùng I need to, the last page.",
+     "sampleAnswer": "I need to finish off the last page."
+    },
+    {
+     "prompt": "We ate the rest of the soup.",
+     "hint": "Dùng We, the soup, quá khứ.",
+     "sampleAnswer": "We finished off the soup."
+    },
+    {
+     "prompt": "The long climb took all my energy.",
+     "hint": "Dùng The long climb, me, quá khứ.",
+     "sampleAnswer": "The long climb finished me off."
+    }
+   ],
+   "sampleSentences": [
+    "Let me finish off this email.",
+    "Can somebody finish off the pizza?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2068,
+  "phrase": "grow back",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡroʊ bæk/",
+   "ipaTokens": [
+    {
+     "word": "grow",
+     "ipa": "ɡroʊ"
+    },
+    {
+     "word": "back",
+     "ipa": "bæk"
+    }
+   ],
+   "stressNote": "Nhấn vào back."
+  },
+  "meanings": [
+   {
+    "vi": "Mọc lại, phát triển trở lại",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Mất rồi mà tự nó mọc lên lại. Tóc cắt hỏng, cỏ bị cắt, đuôi con thằn lằn.",
+   "usagePatterns": [
+    {
+     "pattern": "tóc, cây + grow back",
+     "note": "Mọc lại.",
+     "example": {
+      "en": "Don't worry. Your hair will grow back.",
+      "vi": "Đừng lo. Tóc sẽ mọc lại mà.",
+      "grammar": {
+       "structure": "will + động từ",
+       "points": [
+        "Your hair: tóc bạn",
+        "Don't worry: đừng lo"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "grow back + tính từ",
+     "note": "Mọc lại thế nào.",
+     "example": {
+      "en": "His beard grew back gray.",
+      "vi": "Râu anh ấy mọc lại bạc trắng.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "beard: râu",
+        "grew: quá khứ của grow"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Câu an ủi kinh điển sau khi cắt tóc hỏng: It'll grow back.",
+    "Nói đùa về thứ không mọc lại được: Fingers don't grow back, so be careful!"
+   ],
+   "commonMistakes": [
+    "Nói “grow again” cũng hiểu được, nhưng grow back tự nhiên hơn khi nói mọc lại.",
+    "Quá khứ là grew back, không phải “growed”."
+   ],
+   "contrasts": [
+    {
+     "phrase": "grow up",
+     "difference": "Grow up là lớn lên."
+    },
+    {
+     "phrase": "grow out",
+     "difference": "Grow out là để tóc dài ra."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "come back",
+     "nuance": "Mọc lại, trở lại."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fall out",
+     "nuance": "Rụng."
+    }
+   ],
+   "collocations": [
+    "hair grows back",
+    "grow back thicker",
+    "grow back in the spring",
+    "never grow back"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "grew back",
+    "grows back",
+    "growing back",
+    "grown back"
+   ],
+   "grammarNote": "Grow, grew, grown. Không có tân ngữ."
+  },
+  "examples": [
+   {
+    "en": "I cut my own bangs, and now I'm waiting for them to grow back.",
+    "vi": "Tôi tự cắt tóc mái, giờ ngồi chờ nó mọc lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, rồi hiện tại tiếp diễn",
+     "points": [
+      "bangs: tóc mái",
+      "waiting for: chờ"
+     ]
+    }
+   },
+   {
+    "en": "A lizard's tail grows back in a few weeks.",
+    "vi": "Đuôi thằn lằn vài tuần là mọc lại.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "lizard: thằn lằn",
+      "tail: cái đuôi"
+     ]
+    }
+   },
+   {
+    "en": "The grass is growing back where the pool was.",
+    "vi": "Chỗ để hồ bơi cũ cỏ đang mọc lại.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, where + mệnh đề",
+     "points": [
+      "grass: cỏ",
+      "pool: hồ bơi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "After the fire, the forest slowly grew back.",
+    "vi": "Sau trận cháy, khu rừng dần xanh lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "forest: khu rừng",
+      "slowly: từ từ"
+     ]
+    }
+   },
+   {
+    "en": "Will my eyebrows ever grow back?",
+    "vi": "Lông mày tôi có mọc lại không trời?",
+    "grammar": {
+     "structure": "Câu hỏi với will",
+     "points": [
+      "eyebrows: lông mày",
+      "ever: có bao giờ"
+     ]
+    }
+   },
+   {
+    "en": "His hair grew back curly, and he loves it.",
+    "vi": "Tóc anh ấy mọc lại thì xoăn, ảnh mê lắm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, rồi hiện tại đơn",
+     "points": [
+      "curly: xoăn",
+      "loves: rất thích"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Khách và thợ cắt tóc",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Please don't look in the mirror yet.",
+      "vi": "Khoan nhìn gương nha anh."
+     },
+     {
+      "speaker": "B",
+      "en": "Why? What did you do?",
+      "vi": "Sao? Cô làm gì rồi?"
+     },
+     {
+      "speaker": "A",
+      "en": "It will grow back, I promise.",
+      "vi": "Tóc sẽ mọc lại, tôi hứa."
+     },
+     {
+      "speaker": "B",
+      "en": "Is this haircut free?",
+      "vi": "Vậy cắt miễn phí hả?"
+     }
+    ],
+    "grammar": {
+     "structure": "Cắt hỏng",
+     "points": [
+      "mirror: gương",
+      "free: miễn phí"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I shaved my beard, but I'll have it again in a month.",
+     "hint": "Dùng It will, in a month.",
+     "sampleAnswer": "I shaved my beard, but it will grow back in a month."
+    },
+    {
+     "prompt": "The flowers returned after the winter.",
+     "hint": "Dùng The flowers, quá khứ.",
+     "sampleAnswer": "The flowers grew back after the winter."
+    },
+    {
+     "prompt": "Baby teeth fall out, and new teeth come in only once.",
+     "hint": "Dùng Adult teeth don't.",
+     "sampleAnswer": "Adult teeth don't grow back."
+    }
+   ],
+   "sampleSentences": [
+    "It'll grow back, don't worry.",
+    "How long does it take to grow back?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2093,
+  "phrase": "hang on",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/hæŋ ɑn/",
+   "ipaTokens": [
+    {
+     "word": "hang",
+     "ipa": "hæŋ"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào on. Hang nối liền sang on."
+  },
+  "meanings": [
+   {
+    "vi": "Chờ một chút, đợi một lát",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Bám chặt, giữ chặt",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Kiên trì, ráng cầm cự",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đang treo người thì đừng buông tay. Đừng cúp máy, đừng buông tay vịn, đừng bỏ cuộc.",
+   "usagePatterns": [
+    {
+     "pattern": "Hang on (+ a second, a minute)",
+     "note": "Chờ chút.",
+     "example": {
+      "en": "Hang on a second.",
+      "vi": "Chờ một giây.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "a second: một giây",
+        "Hang on: chờ chút"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hang on to + vật",
+     "note": "Bám, giữ chặt.",
+     "example": {
+      "en": "Hang on to my arm.",
+      "vi": "Bám vào tay tôi nè.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "my arm: cánh tay tôi",
+        "to: vào"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hang on (until + mốc)",
+     "note": "Ráng cầm cự.",
+     "example": {
+      "en": "Hang on until help comes.",
+      "vi": "Ráng chờ tới khi có người tới giúp.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, until + mệnh đề",
+       "points": [
+        "help: người giúp",
+        "until: cho tới khi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hang on! kèm giọng ngạc nhiên nghĩa là khoan đã, có gì đó sai sai.",
+    "Hang on to còn là giữ lại, đừng vứt: Hang on to your receipt."
+   ],
+   "commonMistakes": [
+    "Nhầm với hang out. Hang out là đi chơi.",
+    "Nhầm với hang up. Hang up là cúp máy, ngược hẳn nghĩa."
+   ],
+   "contrasts": [
+    {
+     "phrase": "hang up",
+     "difference": "Hang up là cúp máy."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "hold on",
+     "nuance": "Chờ chút, giữ chặt."
+    },
+    {
+     "phrase": "wait",
+     "nuance": "Chờ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "let go",
+     "nuance": "Buông tay."
+    },
+    {
+     "phrase": "give up",
+     "nuance": "Bỏ cuộc."
+    }
+   ],
+   "collocations": [
+    "hang on a minute",
+    "hang on tight",
+    "hang on to your hat",
+    "hang on a little longer"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "hung on",
+    "hangs on",
+    "hanging on"
+   ],
+   "grammarNote": "Hang, hung, hung. Có vật để bám thì thêm to."
+  },
+  "examples": [
+   {
+    "en": "Hang on, I think I left the bathtub running.",
+    "vi": "Khoan, hình như tôi quên tắt nước bồn tắm.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, rồi hiện tại đơn",
+     "points": [
+      "bathtub: bồn tắm",
+      "left: để quên"
+     ]
+    }
+   },
+   {
+    "en": "The kitten hung on to the curtain and cried.",
+    "vi": "Mèo con bám vào tấm màn mà kêu.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "kitten: mèo con",
+      "curtain: tấm màn"
+     ]
+    }
+   },
+   {
+    "en": "Hang on tight! Grandma is driving.",
+    "vi": "Bám cho chắc! Bà lái xe đó.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, rồi hiện tại tiếp diễn",
+     "points": [
+      "tight: chặt",
+      "driving: đang lái"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Our little shop is hanging on, thanks to you.",
+    "vi": "Nhờ các bạn mà tiệm nhỏ của tụi tôi vẫn trụ được.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "thanks to: nhờ",
+      "shop: tiệm"
+     ]
+    }
+   },
+   {
+    "en": "He hangs on to every ticket from every trip.",
+    "vi": "Đi đâu anh ấy cũng giữ lại vé làm kỷ niệm.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "ticket: vé",
+      "hangs: thêm s"
+     ]
+    }
+   },
+   {
+    "en": "Hang on, did you say your wedding is today?",
+    "vi": "Khoan, bạn nói hôm nay là đám cưới bạn hả?",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, rồi câu hỏi quá khứ đơn",
+     "points": [
+      "wedding: đám cưới",
+      "say: nói"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn nói chuyện điện thoại",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Hang on, someone's at the front door.",
+      "vi": "Chờ chút, có ai ở cửa trước."
+     },
+     {
+      "speaker": "B",
+      "en": "Okay, I'll wait.",
+      "vi": "Ừ, tớ chờ."
+     },
+     {
+      "speaker": "A",
+      "en": "There's nobody here.",
+      "vi": "Có ai đâu."
+     },
+     {
+      "speaker": "B",
+      "en": "I'm at the back door. You lost your key again?",
+      "vi": "Tớ ở cửa sau nè. Cậu lại mất chìa khoá hả?"
+     }
+    ],
+    "grammar": {
+     "structure": "Chờ máy",
+     "points": [
+      "front door: cửa trước",
+      "key: chìa khoá"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Please wait for one minute.",
+     "hint": "Dùng a minute.",
+     "sampleAnswer": "Please hang on a minute."
+    },
+    {
+     "prompt": "Hold the rope and don't let go.",
+     "hint": "Dùng câu mệnh lệnh, to the rope.",
+     "sampleAnswer": "Hang on to the rope."
+    },
+    {
+     "prompt": "It's hard now, but don't give up until spring.",
+     "hint": "Dùng Just, until spring.",
+     "sampleAnswer": "It's hard now, but just hang on until spring."
+    }
+   ],
+   "sampleSentences": [
+    "Hang on, I'm almost ready.",
+    "Hang on tight and don't look down."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2094,
+  "phrase": "hold on",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/hoʊld ɑn/",
+   "ipaTokens": [
+    {
+     "word": "hold",
+     "ipa": "hoʊld"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào on. Chữ d nối liền sang on."
+  },
+  "meanings": [
+   {
+    "vi": "Chờ một chút, giữ máy",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Nắm chặt, bám chặt",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Cố gắng, kiên trì cầm cự",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tay đang nắm thì cứ nắm. Nắm ống nghe đừng cúp, nắm tay vịn đừng buông, nắm lấy hy vọng đừng bỏ.",
+   "usagePatterns": [
+    {
+     "pattern": "Hold on (+ a second)",
+     "note": "Chờ chút.",
+     "example": {
+      "en": "Hold on, I'll get a pen.",
+      "vi": "Chờ chút, tôi lấy cây bút.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, rồi will",
+       "points": [
+        "a pen: cây bút",
+        "I'll: I will"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hold on to + vật",
+     "note": "Nắm chặt.",
+     "example": {
+      "en": "Hold on to the railing.",
+      "vi": "Nắm chặt tay vịn.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "the railing: tay vịn",
+        "to: vào"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hold on (until + mốc)",
+     "note": "Cầm cự.",
+     "example": {
+      "en": "We can hold on until morning.",
+      "vi": "Tụi mình cầm cự được tới sáng.",
+      "grammar": {
+       "structure": "can + động từ",
+       "points": [
+        "until morning: tới sáng",
+        "hold on: cầm cự"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Trên điện thoại công việc, lịch sự hơn là Could you hold, please?",
+    "Hold on dùng được cho cả lời nói trang trọng vừa phải. Hang on nghe thân mật hơn."
+   ],
+   "commonMistakes": [
+    "Nói “hold on the rope”. Có vật thì thêm to: hold on to the rope.",
+    "Nhầm với hold up. Hold up là làm chậm trễ, hoặc giơ lên."
+   ],
+   "contrasts": [
+    {
+     "phrase": "hang on",
+     "difference": "Hang on gần như cùng nghĩa, thân mật hơn."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "wait a moment",
+     "nuance": "Chờ một lát."
+    },
+    {
+     "phrase": "grip",
+     "nuance": "Nắm chặt."
+    },
+    {
+     "phrase": "keep going",
+     "nuance": "Tiếp tục cố gắng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "let go",
+     "nuance": "Buông ra."
+    }
+   ],
+   "collocations": [
+    "hold on a minute",
+    "hold on tight",
+    "hold on to hope",
+    "please hold on"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "held on",
+    "holds on",
+    "holding on"
+   ],
+   "grammarNote": "Hold, held, held. Có vật để nắm thì thêm to."
+  },
+  "examples": [
+   {
+    "en": "Hold on, this isn't my baby!",
+    "vi": "Khoan, đây đâu phải con tôi!",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, rồi hiện tại đơn",
+     "points": [
+      "this isn't: đây không phải",
+      "my baby: con tôi"
+     ]
+    }
+   },
+   {
+    "en": "She held on to his hand during the scary part.",
+    "vi": "Tới đoạn đáng sợ cô ấy nắm chặt tay anh.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "held: quá khứ của hold",
+      "scary part: đoạn đáng sợ"
+     ]
+    }
+   },
+   {
+    "en": "Hold on to your ticket until the end.",
+    "vi": "Giữ vé tới cuối chương trình nha.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh",
+     "points": [
+      "ticket: vé",
+      "the end: lúc kết thúc"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "They held on for two days without food.",
+    "vi": "Họ cầm cự hai ngày không có đồ ăn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, without + danh từ",
+     "points": [
+      "without food: không đồ ăn",
+      "for two days: suốt hai ngày"
+     ]
+    }
+   },
+   {
+    "en": "My toddler holds on to my leg when I cook.",
+    "vi": "Lúc tôi nấu ăn, bé con cứ ôm chân tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, when + mệnh đề",
+     "points": [
+      "toddler: em bé tập đi",
+      "leg: chân"
+     ]
+    }
+   },
+   {
+    "en": "I've been holding on this call for forty minutes.",
+    "vi": "Tôi giữ máy bốn mươi phút rồi.",
+    "grammar": {
+     "structure": "Hiện tại hoàn thành tiếp diễn",
+     "points": [
+      "this call: cuộc gọi này",
+      "forty: bốn mươi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Khách gọi tổng đài",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Please hold on. I'll get my manager.",
+      "vi": "Xin giữ máy. Tôi mời quản lý."
+     },
+     {
+      "speaker": "B",
+      "en": "Wait, not the music again!",
+      "vi": "Khoan, đừng bật nhạc nữa!"
+     },
+     {
+      "speaker": "A",
+      "en": "Is there a problem with the music?",
+      "vi": "Nhạc có vấn đề gì ạ?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes. Now I know all the words.",
+      "vi": "Có. Giờ tôi thuộc hết lời rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Giữ máy",
+     "points": [
+      "manager: quản lý",
+      "music: nhạc"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Wait a minute. I need my glasses.",
+     "hint": "Dùng a minute.",
+     "sampleAnswer": "Hold on a minute. I need my glasses."
+    },
+    {
+     "prompt": "Keep your hand on the rope.",
+     "hint": "Dùng câu mệnh lệnh, to the rope.",
+     "sampleAnswer": "Hold on to the rope."
+    },
+    {
+     "prompt": "The doctors are coming. Don't give up.",
+     "hint": "Dùng Just.",
+     "sampleAnswer": "The doctors are coming. Just hold on."
+    }
+   ],
+   "sampleSentences": [
+    "Hold on, let me check.",
+    "Can you hold on for a minute?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2095,
+  "phrase": "come on",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/kʌm ɑn/",
+   "ipaTokens": [
+    {
+     "word": "come",
+     "ipa": "kʌm"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào on. Come nối liền sang on."
+  },
+  "meanings": [
+   {
+    "vi": "Nhanh lên, cố lên",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Thôi nào, thôi đi mà",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Bật lên, bắt đầu hoạt động",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tiến tới đi nào. Câu này nghĩa gì là do giọng nói: giục, cổ vũ, năn nỉ hay không tin. Còn cái đèn mà come on thì nó tự sáng.",
+   "usagePatterns": [
+    {
+     "pattern": "Come on!",
+     "note": "Giục, cổ vũ.",
+     "example": {
+      "en": "Come on, you can do it!",
+      "vi": "Cố lên, bạn làm được mà!",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, rồi can + động từ",
+       "points": [
+        "you can: bạn có thể",
+        "do it: làm được"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "Oh, come on!",
+     "note": "Không tin, bực mình.",
+     "example": {
+      "en": "Oh, come on! That was a goal!",
+      "vi": "Thôi đi! Bàn thắng rõ ràng mà!",
+      "grammar": {
+       "structure": "Câu cảm thán, rồi quá khứ đơn",
+       "points": [
+        "a goal: bàn thắng",
+        "That was: đó là"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "đèn, máy + come on",
+     "note": "Tự bật.",
+     "example": {
+      "en": "The lights come on at six.",
+      "vi": "Sáu giờ là đèn tự bật.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "The lights: đèn",
+        "at six: lúc sáu giờ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Kéo dài chữ on ra là năn nỉ hoặc chán ngán.",
+    "Come on in! nghĩa là vào đi, rất niềm nở."
+   ],
+   "commonMistakes": [
+    "Nhầm với come on to. Come on to someone là tán tỉnh lộ liễu.",
+    "Nói “come on the light”. Đèn tự come on, còn người thì turn on the light."
+   ],
+   "contrasts": [
+    {
+     "phrase": "come in",
+     "difference": "Come in là mời vào."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "hurry up",
+     "nuance": "Nhanh lên."
+    },
+    {
+     "phrase": "give me a break",
+     "nuance": "Thôi đi mà."
+    },
+    {
+     "phrase": "turn on",
+     "nuance": "Bật lên."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "go off",
+     "nuance": "Tắt, ngưng chạy."
+    }
+   ],
+   "collocations": [
+    "come on, let's go",
+    "oh, come on",
+    "come on in",
+    "the heat comes on",
+    "the lights came on"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "came on",
+    "comes on",
+    "coming on"
+   ],
+   "grammarNote": "Come, came, come. Nghĩa giục giã chỉ dùng dạng come on."
+  },
+  "examples": [
+   {
+    "en": "Come on, the parade is starting!",
+    "vi": "Lẹ lên, đoàn diễu hành bắt đầu rồi!",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, rồi hiện tại tiếp diễn",
+     "points": [
+      "parade: đoàn diễu hành",
+      "starting: đang bắt đầu"
+     ]
+    }
+   },
+   {
+    "en": "Come on, just one dance. Please?",
+    "vi": "Thôi mà, nhảy một bài thôi. Nha?",
+    "grammar": {
+     "structure": "Câu rút gọn năn nỉ",
+     "points": [
+      "one dance: một điệu nhảy",
+      "Please: năn nỉ"
+     ]
+    }
+   },
+   {
+    "en": "The lights came on, and everyone yelled \"Surprise!\"",
+    "vi": "Đèn bật sáng, cả đám hét “Bất ngờ chưa!”",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "yelled: đã hét",
+      "everyone: mọi người"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Our heater comes on by itself at night.",
+    "vi": "Ban đêm máy sưởi tự chạy.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "heater: máy sưởi",
+      "by itself: tự nó"
+     ]
+    }
+   },
+   {
+    "en": "Oh, come on, you ate the whole pie alone?",
+    "vi": "Thôi đi, bạn ăn hết cái bánh một mình hả?",
+    "grammar": {
+     "structure": "Câu hỏi bằng ngữ điệu, quá khứ đơn",
+     "points": [
+      "the whole pie: cả cái bánh",
+      "alone: một mình"
+     ]
+    }
+   },
+   {
+    "en": "My favorite show is coming on in five minutes.",
+    "vi": "Năm phút nữa chương trình tôi thích lên sóng.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn chỉ tương lai",
+     "points": [
+      "show: chương trình",
+      "in five minutes: năm phút nữa"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai bố con ở hồ bơi",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Come on, jump in! The water is warm!",
+      "vi": "Nào, nhảy xuống đi! Nước ấm lắm!"
+     },
+     {
+      "speaker": "B",
+      "en": "Why is it warm, Dad?",
+      "vi": "Sao nước lại ấm hả bố?"
+     },
+     {
+      "speaker": "A",
+      "en": "Because of the sun, of course.",
+      "vi": "Tất nhiên là do nắng rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "It's nighttime, Dad.",
+      "vi": "Giờ là ban đêm mà bố."
+     }
+    ],
+    "grammar": {
+     "structure": "Dụ xuống nước",
+     "points": [
+      "water: nước",
+      "jump: nhảy"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Hurry! The bus is leaving.",
+     "hint": "Mở đầu bằng cụm này.",
+     "sampleAnswer": "Come on! The bus is leaving."
+    },
+    {
+     "prompt": "Please, I don't believe that.",
+     "hint": "Mở đầu bằng Oh.",
+     "sampleAnswer": "Oh, come on. I don't believe that."
+    },
+    {
+     "prompt": "The TV starts by itself every morning.",
+     "hint": "Dùng The TV, by itself.",
+     "sampleAnswer": "The TV comes on by itself every morning."
+    }
+   ],
+   "sampleSentences": [
+    "Come on, let's go!",
+    "Oh, come on! Not again!"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2097,
+  "phrase": "watch out",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/wɑtʃ aʊt/",
+   "ipaTokens": [
+    {
+     "word": "watch",
+     "ipa": "wɑtʃ"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Watch nối liền sang out."
+  },
+  "meanings": [
+   {
+    "vi": "Cẩn thận, coi chừng, đề phòng",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đưa mắt ra xung quanh. Có xe tới, có bậc thang, có kẻ gian, mau để ý.",
+   "usagePatterns": [
+    {
+     "pattern": "Watch out!",
+     "note": "Coi chừng!",
+     "example": {
+      "en": "Watch out! A bike!",
+      "vi": "Coi chừng! Xe đạp kìa!",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "A bike: xe đạp",
+        "Watch out: coi chừng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "watch out for + thứ nguy hiểm",
+     "note": "Đề phòng.",
+     "example": {
+      "en": "Watch out for the bees.",
+      "vi": "Coi chừng mấy con ong.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "the bees: mấy con ong",
+        "for: đề phòng thứ gì"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "watch out for + người thân",
+     "note": "Để ý giùm.",
+     "example": {
+      "en": "She watches out for her little brother.",
+      "vi": "Cô ấy luôn để mắt tới em trai.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "little brother: em trai",
+        "watches: thêm es"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hét to khi nguy hiểm thì Watch out! và Look out! dùng như nhau.",
+    "Nói đùa: Watch out, world! nghĩa là cả thế giới chuẩn bị đi, tôi tới đây."
+   ],
+   "commonMistakes": [
+    "Nói “watch out the dog”. Phải có for: watch out for the dog.",
+    "Nhầm với watch over. Watch over là trông nom, canh chừng."
+   ],
+   "contrasts": [
+    {
+     "phrase": "look out",
+     "difference": "Look out gần như cùng nghĩa."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "be careful",
+     "nuance": "Cẩn thận."
+    },
+    {
+     "phrase": "look out",
+     "nuance": "Coi chừng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "be careless",
+     "nuance": "Bất cẩn."
+    }
+   ],
+   "collocations": [
+    "watch out for cars",
+    "watch out for that step",
+    "watch out for each other",
+    "you'd better watch out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "watched out",
+    "watches out",
+    "watching out"
+   ],
+   "grammarNote": "Watch, watched, watched. Có thứ cần đề phòng thì thêm for."
+  },
+  "examples": [
+   {
+    "en": "Watch out for my dog. He kisses strangers.",
+    "vi": "Coi chừng con chó của tôi. Nó hay hôn người lạ.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, rồi hiện tại đơn",
+     "points": [
+      "strangers: người lạ",
+      "kisses: thêm es"
+     ]
+    }
+   },
+   {
+    "en": "Watch out! The paint is still wet!",
+    "vi": "Coi chừng! Sơn còn ướt!",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, rồi hiện tại đơn",
+     "points": [
+      "paint: sơn",
+      "wet: ướt"
+     ]
+    }
+   },
+   {
+    "en": "My neighbors watch out for each other.",
+    "vi": "Hàng xóm chỗ tôi luôn để ý giùm nhau.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "each other: lẫn nhau",
+      "neighbors: hàng xóm"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Watch out for emails that ask for your password.",
+    "vi": "Coi chừng mấy email hỏi mật khẩu của bạn.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, mệnh đề quan hệ với that",
+     "points": [
+      "password: mật khẩu",
+      "ask for: xin"
+     ]
+    }
+   },
+   {
+    "en": "I was watching out for bears and stepped on a snake.",
+    "vi": "Tôi lo canh gấu mà lại giẫm trúng con rắn.",
+    "grammar": {
+     "structure": "Quá khứ tiếp diễn, rồi quá khứ đơn",
+     "points": [
+      "bears: gấu",
+      "stepped on: giẫm lên"
+     ]
+    }
+   },
+   {
+    "en": "If you don't watch out, the goat will eat your hat.",
+    "vi": "Không coi chừng là con dê ăn mất mũ đó.",
+    "grammar": {
+     "structure": "Câu điều kiện loại 1",
+     "points": [
+      "goat: con dê",
+      "will eat: sẽ ăn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người trong bếp tối",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Watch out for the cabinet door.",
+      "vi": "Coi chừng cánh cửa tủ bếp."
+     },
+     {
+      "speaker": "B",
+      "en": "What cabinet door? Ouch!",
+      "vi": "Cửa tủ nào? Ui da!"
+     },
+     {
+      "speaker": "A",
+      "en": "That one.",
+      "vi": "Cái đó đó."
+     },
+     {
+      "speaker": "B",
+      "en": "Next time, talk faster.",
+      "vi": "Lần sau nói lẹ giùm tôi."
+     }
+    ],
+    "grammar": {
+     "structure": "Coi chừng cửa",
+     "points": [
+      "cabinet: tủ bếp",
+      "faster: lẹ hơn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Be careful! That branch is falling.",
+     "hint": "Mở đầu bằng cụm này.",
+     "sampleAnswer": "Watch out! That branch is falling."
+    },
+    {
+     "prompt": "Be careful of the last step. It's broken.",
+     "hint": "Dùng câu mệnh lệnh, for.",
+     "sampleAnswer": "Watch out for the last step. It's broken."
+    },
+    {
+     "prompt": "Drivers should be careful about deer at night.",
+     "hint": "Dùng Drivers should, for deer.",
+     "sampleAnswer": "Drivers should watch out for deer at night."
+    }
+   ],
+   "sampleSentences": [
+    "Watch out, it's hot!",
+    "You need to watch out for people like that."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2107,
+  "phrase": "kick out",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Xin lỗi, cãi nhau, làm hoà",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/kɪk aʊt/",
+   "ipaTokens": [
+    {
+     "word": "kick",
+     "ipa": "kɪk"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Chữ k nối liền sang out."
+  },
+  "meanings": [
+   {
+    "vi": "Đuổi ra, tống cổ, khai trừ ai đó",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Như đá một phát cho bay ra khỏi cửa. Không ai đá thật, nhưng người bị đuổi thì phải đi ngay.",
+   "usagePatterns": [
+    {
+     "pattern": "kick + người + out (of + chỗ)",
+     "note": "Đuổi ra.",
+     "example": {
+      "en": "They kicked us out of the pool.",
+      "vi": "Họ đuổi tụi tôi ra khỏi hồ bơi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "us đứng giữa",
+        "the pool: hồ bơi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "get kicked out (of + chỗ)",
+     "note": "Bị đuổi.",
+     "example": {
+      "en": "He got kicked out of the band.",
+      "vi": "Anh ấy bị đuổi khỏi ban nhạc.",
+      "grammar": {
+       "structure": "get + quá khứ phân từ",
+       "points": [
+        "the band: ban nhạc",
+        "got: bị"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Đuổi khách nhẹ nhàng thì nói We're closing now, đừng nói I'm kicking you out, trừ khi đùa.",
+    "Đuổi học chính thức gọi là expel, đuổi việc là fire."
+   ],
+   "commonMistakes": [
+    "Nói “kick out him”. Đại từ đứng giữa: kick him out.",
+    "Nhầm với get a kick out of. Cụm đó nghĩa là thấy rất vui, rất thích."
+   ],
+   "contrasts": [
+    {
+     "phrase": "get a kick out of",
+     "difference": "Get a kick out of là thấy thích thú."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "throw out",
+     "nuance": "Tống ra ngoài."
+    },
+    {
+     "phrase": "expel",
+     "nuance": "Đuổi học, khai trừ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "let in",
+     "nuance": "Cho vào."
+    },
+    {
+     "phrase": "invite",
+     "nuance": "Mời."
+    }
+   ],
+   "collocations": [
+    "get kicked out of school",
+    "kick him out of the house",
+    "kick someone out of the game",
+    "get kicked out of the club"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "kicked out",
+    "kick you guys out",
+    "kicked the man out",
+    "kicks out",
+    "kicking out",
+    "kick him out",
+    "kicked him out",
+    "kick us out",
+    "kicked us out",
+    "kicked me out",
+    "kicks me out",
+    "kick me out",
+    "kicking you out",
+    "kicked her out",
+    "kick them out",
+    "kicked them out"
+   ],
+   "grammarNote": "Kick, kicked, kicked. Tách được, đại từ đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "The librarian kicked me out for laughing.",
+    "vi": "Cô thủ thư đuổi tôi ra vì cười.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + V-ing",
+     "points": [
+      "librarian: thủ thư",
+      "laughing: cười"
+     ]
+    }
+   },
+   {
+    "en": "My cat kicks me out of my own chair.",
+    "vi": "Con mèo đuổi tôi khỏi chính ghế của tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "my own chair: ghế của chính tôi",
+      "kicks: thêm s"
+     ]
+    }
+   },
+   {
+    "en": "I hate to kick you guys out, but it's midnight.",
+    "vi": "Không nỡ đuổi các bạn, nhưng nửa đêm rồi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hate to + động từ",
+     "points": [
+      "you guys đứng giữa",
+      "midnight: nửa đêm"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She got kicked out of karaoke for stealing the mic.",
+    "vi": "Cô ấy bị đuổi khỏi quán karaoke vì giành micro.",
+    "grammar": {
+     "structure": "get + quá khứ phân từ, for + V-ing",
+     "points": [
+      "stealing: lấy mất",
+      "mic: micro"
+     ]
+    }
+   },
+   {
+    "en": "Are they going to kick him out of school?",
+    "vi": "Họ sắp đuổi học cậu ấy hả?",
+    "grammar": {
+     "structure": "Câu hỏi be going to",
+     "points": [
+      "him đứng giữa",
+      "school: trường học"
+     ]
+    }
+   },
+   {
+    "en": "The landlord is kicking out the loud band upstairs.",
+    "vi": "Chủ nhà đang đuổi ban nhạc ồn ào trên lầu.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "landlord: chủ nhà",
+      "upstairs: trên lầu"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn nhắn nhau",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I got kicked out of the buffet.",
+      "vi": "Tớ bị đuổi khỏi quán buffet."
+     },
+     {
+      "speaker": "B",
+      "en": "Why? What did you do?",
+      "vi": "Sao vậy? Cậu làm gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "I ate for six hours.",
+      "vi": "Tớ ăn sáu tiếng."
+     },
+     {
+      "speaker": "B",
+      "en": "Did you save me any lobster?",
+      "vi": "Có chừa con tôm hùm nào cho tớ không?"
+     }
+    ],
+    "grammar": {
+     "structure": "Bị đuổi",
+     "points": [
+      "buffet: tiệc tự chọn",
+      "lobster: tôm hùm"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The guard made the man leave the club.",
+     "hint": "Dùng The guard, the man, quá khứ.",
+     "sampleAnswer": "The guard kicked the man out of the club."
+    },
+    {
+     "prompt": "The school made her leave for fighting.",
+     "hint": "Dùng She got, of school.",
+     "sampleAnswer": "She got kicked out of school for fighting."
+    },
+    {
+     "prompt": "If you're loud, they will make us leave.",
+     "hint": "Dùng they'll, us.",
+     "sampleAnswer": "If you're loud, they'll kick us out."
+    }
+   ],
+   "sampleSentences": [
+    "Don't get us kicked out.",
+    "My roommate kicked me out last night."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

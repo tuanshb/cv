@@ -1,0 +1,2604 @@
+[
+ {
+  "id": 1822,
+  "phrase": "work on",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/wɜrk ɑn/",
+   "ipaTokens": [
+    {
+     "word": "work",
+     "ipa": "wɜrk"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào work. Work nối liền sang on."
+  },
+  "meanings": [
+   {
+    "vi": "Tập trung thực hiện dự án, nhiệm vụ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Cải thiện, trau dồi kỹ năng hay điểm yếu",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Cố thuyết phục, tác động đến ai đó",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đặt công sức lên một thứ. Lên bản báo cáo, lên cái tật hay trễ giờ, hay lên ông bố chưa chịu cho nuôi chó.",
+   "usagePatterns": [
+    {
+     "pattern": "work on + dự án, bài",
+     "note": "Đang làm.",
+     "example": {
+      "en": "I'm working on a new song.",
+      "vi": "Tôi đang làm một bài hát mới.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn",
+       "points": [
+        "a new song: bài hát mới",
+        "working: thêm ing"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "work on + kỹ năng, tật",
+     "note": "Rèn cho tốt hơn.",
+     "example": {
+      "en": "You should work on your spelling.",
+      "vi": "Con nên luyện chính tả.",
+      "grammar": {
+       "structure": "should + động từ",
+       "points": [
+        "your spelling: chính tả",
+        "should: nên"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "work on + người",
+     "note": "Thuyết phục dần.",
+     "example": {
+      "en": "She said no, but I'm working on her.",
+      "vi": "Cô ấy từ chối, nhưng tôi đang thuyết phục dần.",
+      "grammar": {
+       "structure": "Quá khứ đơn, rồi hiện tại tiếp diễn",
+       "points": [
+        "her: người cần thuyết phục",
+        "said: quá khứ của say"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Câu I'm working on it nghĩa là đang làm đây, đừng hối.",
+    "Nhận xét nhẹ nhàng: It needs work, nghĩa là còn phải sửa."
+   ],
+   "commonMistakes": [
+    "Nói “work in a project”. Giới từ đúng là on.",
+    "Nhầm với work out. Work out là tập thể dục, hoặc giải quyết xong."
+   ],
+   "contrasts": [
+    {
+     "phrase": "work out",
+     "difference": "Work out là tập thể dục, diễn ra ổn thoả."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "practice",
+     "nuance": "Luyện tập."
+    },
+    {
+     "phrase": "improve",
+     "nuance": "Cải thiện."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "give up on",
+     "nuance": "Bỏ cuộc."
+    }
+   ],
+   "collocations": [
+    "work on a project",
+    "work on my English",
+    "work on it",
+    "work on the car",
+    "keep working on"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "worked on",
+    "works on",
+    "working on"
+   ],
+   "grammarNote": "Work, worked, worked. On luôn đứng trước tân ngữ."
+  },
+  "examples": [
+   {
+    "en": "Dad works on his old car every Sunday.",
+    "vi": "Chủ Nhật nào bố cũng loay hoay với chiếc xe cũ.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "works: thêm s",
+      "old car: xe cũ"
+     ]
+    }
+   },
+   {
+    "en": "She worked on that puzzle for three weeks.",
+    "vi": "Cô ấy ghép bộ hình đó suốt ba tuần.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "puzzle: trò ghép hình",
+      "for three weeks: suốt ba tuần"
+     ]
+    }
+   },
+   {
+    "en": "What are you working on?",
+    "vi": "Bạn đang làm gì đó?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn",
+     "points": [
+      "What: cái gì",
+      "on đứng cuối câu"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "He's working on being more patient.",
+    "vi": "Anh ấy đang tập kiên nhẫn hơn.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, on + V-ing",
+     "points": [
+      "patient: kiên nhẫn",
+      "being: thêm ing"
+     ]
+    }
+   },
+   {
+    "en": "Mom hates camping, but we're working on her.",
+    "vi": "Mẹ ghét cắm trại, nhưng cả nhà đang thuyết phục dần.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi hiện tại tiếp diễn",
+     "points": [
+      "camping: cắm trại",
+      "her: mẹ"
+     ]
+    }
+   },
+   {
+    "en": "Let's work on your speech after lunch.",
+    "vi": "Ăn trưa xong mình sửa bài phát biểu của bạn nha.",
+    "grammar": {
+     "structure": "Let's + động từ",
+     "points": [
+      "speech: bài phát biểu",
+      "after lunch: sau bữa trưa"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Khách hỏi thợ sơn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Is my room ready yet?",
+      "vi": "Phòng tôi xong chưa anh?"
+     },
+     {
+      "speaker": "B",
+      "en": "I'm still working on it.",
+      "vi": "Tôi vẫn đang làm."
+     },
+     {
+      "speaker": "A",
+      "en": "You're lying on the floor.",
+      "vi": "Anh đang nằm trên sàn mà."
+     },
+     {
+      "speaker": "B",
+      "en": "I'm working on the ceiling.",
+      "vi": "Tôi đang làm cái trần nhà."
+     }
+    ],
+    "grammar": {
+     "structure": "Chưa xong",
+     "points": [
+      "ceiling: trần nhà",
+      "floor: sàn nhà"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I'm writing a report right now.",
+     "hint": "Dùng I'm, a report.",
+     "sampleAnswer": "I'm working on a report right now."
+    },
+    {
+     "prompt": "Your guitar playing needs more practice.",
+     "hint": "Dùng You need to, your guitar playing.",
+     "sampleAnswer": "You need to work on your guitar playing."
+    },
+    {
+     "prompt": "He is trying to make his boss say yes.",
+     "hint": "Dùng He's, his boss.",
+     "sampleAnswer": "He's working on his boss to get a yes."
+    }
+   ],
+   "sampleSentences": [
+    "I'm working on it!",
+    "We all have something to work on."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1826,
+  "phrase": "find out",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/faɪnd aʊt/",
+   "ipaTokens": [
+    {
+     "word": "find",
+     "ipa": "faɪnd"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Find nối liền sang out."
+  },
+  "meanings": [
+   {
+    "vi": "Tìm ra, phát hiện ra thông tin, sự thật",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Thông tin đang giấu đâu đó, mình moi nó ra ngoài. Find là tìm thấy cái chìa khoá, find out là biết được sự thật.",
+   "usagePatterns": [
+    {
+     "pattern": "find out + điều",
+     "note": "Biết được.",
+     "example": {
+      "en": "I found out his real age.",
+      "vi": "Tôi biết được tuổi thật của anh ấy.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "found: quá khứ của find",
+        "real age: tuổi thật"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "find out (that/what/if) + mệnh đề",
+     "note": "Biết ra rằng.",
+     "example": {
+      "en": "She found out that he lied.",
+      "vi": "Cô ấy phát hiện anh ta nói dối.",
+      "grammar": {
+       "structure": "Quá khứ đơn, that + mệnh đề",
+       "points": [
+        "lied: đã nói dối",
+        "that: rằng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "find out about + chuyện",
+     "note": "Biết chuyện.",
+     "example": {
+      "en": "Mom found out about the party.",
+      "vi": "Mẹ biết vụ bữa tiệc rồi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "the party: bữa tiệc",
+        "about: về"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Let's find out! là câu rủ thử cho biết.",
+    "Bị phát hiện thì nói get found out."
+   ],
+   "commonMistakes": [
+    "Nói “find out my keys”. Tìm đồ vật thì chỉ dùng find.",
+    "Quá khứ là found, không phải “finded”."
+   ],
+   "contrasts": [
+    {
+     "phrase": "figure out",
+     "difference": "Figure out là tự suy nghĩ mà hiểu ra."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "discover",
+     "nuance": "Khám phá ra."
+    },
+    {
+     "phrase": "learn",
+     "nuance": "Biết được."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "cover up",
+     "nuance": "Che giấu."
+    }
+   ],
+   "collocations": [
+    "find out the truth",
+    "find out about it",
+    "find out why",
+    "find out the hard way"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "found out",
+    "finds out",
+    "finding out",
+    "find that out",
+    "find it out"
+   ],
+   "grammarNote": "Find, found, found. Đại từ it, that đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "How did you find out my middle name?",
+    "vi": "Sao bạn biết tên đệm của tôi?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "middle name: tên đệm",
+      "How: bằng cách nào"
+     ]
+    }
+   },
+   {
+    "en": "Let's call the store and find out.",
+    "vi": "Gọi tiệm hỏi cho biết đi.",
+    "grammar": {
+     "structure": "Let's + động từ",
+     "points": [
+      "the store: cửa tiệm",
+      "call: gọi điện"
+     ]
+    }
+   },
+   {
+    "en": "I found out that my neighbor is a spy novelist.",
+    "vi": "Tôi mới biết hàng xóm mình viết truyện trinh thám.",
+    "grammar": {
+     "structure": "Quá khứ đơn, that + mệnh đề",
+     "points": [
+      "novelist: nhà văn",
+      "spy: điệp viên"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Can you find out what time it opens?",
+    "vi": "Bạn hỏi giùm mấy giờ mở cửa được không?",
+    "grammar": {
+     "structure": "Câu hỏi với Can you",
+     "points": [
+      "what time: mấy giờ",
+      "opens: mở cửa"
+     ]
+    }
+   },
+   {
+    "en": "If Dad finds out, we're in trouble.",
+    "vi": "Bố mà biết là tụi mình chết chắc.",
+    "grammar": {
+     "structure": "Câu điều kiện với hiện tại đơn",
+     "points": [
+      "finds: thêm s",
+      "in trouble: gặp rắc rối"
+     ]
+    }
+   },
+   {
+    "en": "We're finding out the baby's name tomorrow.",
+    "vi": "Mai tụi tôi sẽ biết tên em bé.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn chỉ tương lai",
+     "points": [
+      "the baby's name: tên em bé",
+      "finding: thêm ing"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai chị em nói nhỏ",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Mom can't find out about the vase.",
+      "vi": "Không được để mẹ biết vụ cái lọ hoa."
+     },
+     {
+      "speaker": "B",
+      "en": "I won't say anything.",
+      "vi": "Em không nói gì đâu."
+     },
+     {
+      "speaker": "A",
+      "en": "Promise?",
+      "vi": "Hứa không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Promise. But she's right behind you.",
+      "vi": "Hứa. Mà mẹ đang đứng ngay sau lưng chị."
+     }
+    ],
+    "grammar": {
+     "structure": "Bí mật",
+     "points": [
+      "promise: hứa",
+      "vase: lọ hoa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I learned the truth yesterday.",
+     "hint": "Dùng the truth.",
+     "sampleAnswer": "I found out the truth yesterday."
+    },
+    {
+     "prompt": "Ask who won the game.",
+     "hint": "Dùng câu mệnh lệnh, who won.",
+     "sampleAnswer": "Find out who won the game."
+    },
+    {
+     "prompt": "She discovered that the ring was fake.",
+     "hint": "Dùng She, that.",
+     "sampleAnswer": "She found out that the ring was fake."
+    }
+   ],
+   "sampleSentences": [
+    "There's only one way to find out.",
+    "When did you find out?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1827,
+  "phrase": "work out",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/wɜrk aʊt/",
+   "ipaTokens": [
+    {
+     "word": "work",
+     "ipa": "wɜrk"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Work nối liền sang out."
+  },
+  "meanings": [
+   {
+    "vi": "Tập thể dục, rèn luyện thể lực",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Diễn ra suôn sẻ, ổn thỏa",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tìm ra giải pháp, giải quyết vấn đề",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Làm cho tới khi ra kết quả. Tập cho ra mồ hôi, chuyện đời rồi cũng ra ngô ra khoai, bài toán khó cũng ra đáp số.",
+   "usagePatterns": [
+    {
+     "pattern": "work out",
+     "note": "Tập thể dục.",
+     "example": {
+      "en": "I work out three times a week.",
+      "vi": "Tôi tập một tuần ba buổi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, thói quen",
+       "points": [
+        "three times: ba lần",
+        "a week: mỗi tuần"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "chuyện + work out (for + người)",
+     "note": "Ổn thoả.",
+     "example": {
+      "en": "Don't worry. It will work out.",
+      "vi": "Đừng lo. Rồi sẽ ổn thôi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định, rồi will",
+       "points": [
+        "It: chuyện đó",
+        "will: sẽ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "work out + vấn đề",
+     "note": "Giải quyết.",
+     "example": {
+      "en": "We worked out a deal.",
+      "vi": "Tụi tôi thoả thuận xong rồi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "a deal: thoả thuận",
+        "worked: thêm ed"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Danh từ workout viết liền: a hard workout.",
+    "Câu an ủi quen: Everything works out in the end."
+   ],
+   "commonMistakes": [
+    "Nói “do workout”. Nói work out, hoặc do a workout.",
+    "Nói “work out it”. Đại từ đứng giữa: work it out."
+   ],
+   "contrasts": [
+    {
+     "phrase": "work on",
+     "difference": "Work on là đang làm, đang rèn."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "exercise",
+     "nuance": "Tập thể dục."
+    },
+    {
+     "phrase": "figure out",
+     "nuance": "Tìm ra cách."
+    },
+    {
+     "phrase": "turn out well",
+     "nuance": "Có kết quả tốt."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fall apart",
+     "nuance": "Đổ vỡ."
+    }
+   ],
+   "collocations": [
+    "work out at the gym",
+    "work out for the best",
+    "work out a plan",
+    "work it out",
+    "work out in the end"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "worked out",
+    "works out",
+    "working out",
+    "work it out",
+    "worked it out",
+    "work things out",
+    "worked things out",
+    "work this out"
+   ],
+   "grammarNote": "Nghĩa tập và nghĩa ổn thoả không có tân ngữ. Nghĩa giải quyết thì tách được."
+  },
+  "examples": [
+   {
+    "en": "My grandma works out more than I do.",
+    "vi": "Bà tôi tập thể dục nhiều hơn tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so sánh hơn",
+     "points": [
+      "works: thêm s",
+      "than I do: hơn tôi"
+     ]
+    }
+   },
+   {
+    "en": "They fought a lot, but they worked it out.",
+    "vi": "Họ cãi nhau nhiều nhưng rồi cũng giải quyết được.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "fought: quá khứ của fight",
+      "it đứng giữa"
+     ]
+    }
+   },
+   {
+    "en": "The new job didn't work out.",
+    "vi": "Công việc mới không đi tới đâu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, phủ định",
+     "points": [
+      "didn't + nguyên mẫu",
+      "job: công việc"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "He works out in front of the TV.",
+    "vi": "Anh ấy tập thể dục trước tivi.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "in front of: phía trước",
+      "TV: tivi"
+     ]
+    }
+   },
+   {
+    "en": "Can you two work this out without yelling?",
+    "vi": "Hai đứa giải quyết mà đừng hét được không?",
+    "grammar": {
+     "structure": "Câu hỏi với Can, without + V-ing",
+     "points": [
+      "yelling: hét",
+      "this đứng giữa"
+     ]
+    }
+   },
+   {
+    "en": "I'm glad everything worked out for you.",
+    "vi": "Mừng là mọi chuyện ổn với bạn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi quá khứ đơn",
+     "points": [
+      "glad: mừng",
+      "for you: với bạn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp trong giờ nghỉ",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I started working out last month.",
+      "vi": "Tháng trước tôi bắt đầu tập thể dục."
+     },
+     {
+      "speaker": "B",
+      "en": "Nice! How is it going?",
+      "vi": "Hay! Tới đâu rồi?"
+     },
+     {
+      "speaker": "A",
+      "en": "I can lift two pizza boxes now.",
+      "vi": "Giờ tôi nâng được hai hộp pizza."
+     },
+     {
+      "speaker": "B",
+      "en": "Empty or full?",
+      "vi": "Hộp không hay hộp đầy?"
+     }
+    ],
+    "grammar": {
+     "structure": "Khoe tập luyện",
+     "points": [
+      "lift: nâng",
+      "pizza box: hộp pizza"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I exercise every morning before work.",
+     "hint": "Dùng every morning.",
+     "sampleAnswer": "I work out every morning before work."
+    },
+    {
+     "prompt": "The plan was successful in the end.",
+     "hint": "Dùng The plan, quá khứ.",
+     "sampleAnswer": "The plan worked out in the end."
+    },
+    {
+     "prompt": "We found a way to share the car.",
+     "hint": "Dùng We, a way, quá khứ.",
+     "sampleAnswer": "We worked out a way to share the car."
+    }
+   ],
+   "sampleSentences": [
+    "Do you want to work out together?",
+    "I hope it works out."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1828,
+  "phrase": "come up with",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/kʌm ʌp wɪð/",
+   "ipaTokens": [
+    {
+     "word": "come",
+     "ipa": "kʌm"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    },
+    {
+     "word": "with",
+     "ipa": "wɪð"
+    }
+   ],
+   "stressNote": "Nhấn vào up. Come nối liền sang up."
+  },
+  "meanings": [
+   {
+    "vi": "Nghĩ ra, nảy ra ý tưởng hay giải pháp",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Xoay xở, kiếm ra tiền hay thứ cần thiết",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Thò tay vào túi rồi rút ra được một thứ. Rút ra một ý tưởng, một cái cớ, hay đủ tiền nhà cuối tháng.",
+   "usagePatterns": [
+    {
+     "pattern": "come up with + ý tưởng",
+     "note": "Nghĩ ra.",
+     "example": {
+      "en": "Who came up with this idea?",
+      "vi": "Ai nghĩ ra ý này vậy?",
+      "grammar": {
+       "structure": "Câu hỏi quá khứ, Who là chủ ngữ",
+       "points": [
+        "came: quá khứ của come",
+        "this idea: ý này"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "come up with + tiền",
+     "note": "Kiếm ra.",
+     "example": {
+      "en": "We need to come up with the rent.",
+      "vi": "Mình phải xoay ra tiền nhà.",
+      "grammar": {
+       "structure": "need to + động từ",
+       "points": [
+        "the rent: tiền nhà",
+        "need to: cần phải"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nghe tự nhiên hơn hẳn think of trong công việc nhóm.",
+    "Dùng cho cả lời bào chữa: come up with an excuse."
+   ],
+   "commonMistakes": [
+    "Nói “come up an idea”. Phải có with.",
+    "Quá khứ là came up with, không phải “comed”."
+   ],
+   "contrasts": [
+    {
+     "phrase": "come up",
+     "difference": "Come up không có with là phát sinh, được nhắc tới."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "think of",
+     "nuance": "Nghĩ ra."
+    },
+    {
+     "phrase": "invent",
+     "nuance": "Phát minh, bịa ra."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "draw a blank",
+     "nuance": "Nghĩ hoài không ra."
+    }
+   ],
+   "collocations": [
+    "come up with an idea",
+    "come up with a plan",
+    "come up with an excuse",
+    "come up with the money"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "came up with",
+    "comes up with",
+    "coming up with"
+   ],
+   "grammarNote": "Come, came, come. Tân ngữ đứng sau with."
+  },
+  "examples": [
+   {
+    "en": "He comes up with a new excuse every week.",
+    "vi": "Tuần nào anh ấy cũng nghĩ ra cớ mới.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "excuse: cái cớ",
+      "comes: thêm s"
+     ]
+    }
+   },
+   {
+    "en": "We can't come up with a name for the boat.",
+    "vi": "Tụi tôi nghĩ hoài không ra tên cho chiếc thuyền.",
+    "grammar": {
+     "structure": "can + phủ định",
+     "points": [
+      "a name: cái tên",
+      "boat: chiếc thuyền"
+     ]
+    }
+   },
+   {
+    "en": "She came up with the money in two days.",
+    "vi": "Cô ấy xoay ra tiền trong hai ngày.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "the money: số tiền",
+      "in two days: trong hai ngày"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My son came up with a game using only socks.",
+    "vi": "Con trai tôi nghĩ ra một trò chỉ dùng vớ.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "socks: vớ",
+      "using: dùng"
+     ]
+    }
+   },
+   {
+    "en": "Give me a minute to come up with an answer.",
+    "vi": "Cho tôi một phút nghĩ câu trả lời.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, to + động từ",
+     "points": [
+      "an answer: câu trả lời",
+      "a minute: một phút"
+     ]
+    }
+   },
+   {
+    "en": "They're coming up with a plan to save the library.",
+    "vi": "Họ đang tìm cách cứu thư viện.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "save: cứu",
+      "library: thư viện"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người đặt tên cho tiệm cà phê",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I came up with a name for our coffee shop!",
+      "vi": "Tớ nghĩ ra tên cho quán cà phê rồi!"
+     },
+     {
+      "speaker": "B",
+      "en": "Great! What is it?",
+      "vi": "Hay! Tên gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "Coffee Shop.",
+      "vi": "Quán Cà Phê."
+     },
+     {
+      "speaker": "B",
+      "en": "Did that take you all week?",
+      "vi": "Cậu nghĩ cả tuần mới ra đó hả?"
+     }
+    ],
+    "grammar": {
+     "structure": "Nghĩ tên",
+     "points": [
+      "coffee shop: quán cà phê",
+      "all week: cả tuần"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I thought of a great title for the book.",
+     "hint": "Dùng I, a great title, quá khứ.",
+     "sampleAnswer": "I came up with a great title for the book."
+    },
+    {
+     "prompt": "We must find five hundred dollars by Friday.",
+     "hint": "Dùng We have to.",
+     "sampleAnswer": "We have to come up with five hundred dollars by Friday."
+    },
+    {
+     "prompt": "She always has good ideas.",
+     "hint": "Dùng She, always.",
+     "sampleAnswer": "She always comes up with good ideas."
+    }
+   ],
+   "sampleSentences": [
+    "How did you come up with that?",
+    "I couldn't come up with anything better."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1829,
+  "phrase": "think over",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/θɪŋk ˈoʊvɚ/",
+   "ipaTokens": [
+    {
+     "word": "think",
+     "ipa": "θɪŋk"
+    },
+    {
+     "word": "over",
+     "ipa": "ˈoʊvɚ"
+    }
+   ],
+   "stressNote": "Nhấn vào o-. Think nối liền sang over."
+  },
+  "meanings": [
+   {
+    "vi": "Suy nghĩ kỹ, cân nhắc cẩn thận",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Lật đi lật lại một chuyện trong đầu, coi hết mặt này tới mặt kia rồi mới quyết.",
+   "usagePatterns": [
+    {
+     "pattern": "think + it + over",
+     "note": "Nghĩ kỹ.",
+     "example": {
+      "en": "Think it over tonight.",
+      "vi": "Tối nay nghĩ cho kỹ đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "it đứng giữa",
+        "tonight: tối nay"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "think over + lời đề nghị",
+     "note": "Cân nhắc.",
+     "example": {
+      "en": "I'm thinking over their offer.",
+      "vi": "Tôi đang cân nhắc lời đề nghị của họ.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn",
+       "points": [
+        "offer: lời đề nghị",
+        "thinking: thêm ing"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Câu lịch sự khi chưa muốn trả lời ngay: Let me think it over.",
+    "Đôi khi là cách từ chối khéo của khách mua hàng."
+   ],
+   "commonMistakes": [
+    "Nói “think over it”. Đại từ đứng giữa: think it over.",
+    "Nhầm với overthink. Overthink là nghĩ quá nhiều."
+   ],
+   "contrasts": [
+    {
+     "phrase": "think back",
+     "difference": "Think back là nhớ lại chuyện cũ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "consider",
+     "nuance": "Cân nhắc."
+    },
+    {
+     "phrase": "sleep on it",
+     "nuance": "Để qua đêm rồi quyết."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "rush into",
+     "nuance": "Vội vàng lao vào."
+    }
+   ],
+   "collocations": [
+    "think it over",
+    "think over the offer",
+    "time to think it over",
+    "think things over"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "think it over",
+    "thought it over",
+    "thinks it over",
+    "thinking it over",
+    "thought over",
+    "thinks over",
+    "thinking over",
+    "think things over",
+    "think this over",
+    "thinks everything over"
+   ],
+   "grammarNote": "Think, thought, thought. Tách được, đại từ đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "Take a few days to think it over.",
+    "vi": "Cứ nghĩ vài ngày đi.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, to + động từ",
+     "points": [
+      "a few days: vài ngày",
+      "it đứng giữa"
+     ]
+    }
+   },
+   {
+    "en": "I thought it over, and the answer is still no.",
+    "vi": "Tôi nghĩ kỹ rồi, câu trả lời vẫn là không.",
+    "grammar": {
+     "structure": "Quá khứ đơn, rồi hiện tại đơn",
+     "points": [
+      "thought: quá khứ của think",
+      "still: vẫn"
+     ]
+    }
+   },
+   {
+    "en": "She thinks everything over before she buys it.",
+    "vi": "Trước khi mua gì cô ấy cũng nghĩ kỹ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, before + mệnh đề",
+     "points": [
+      "everything đứng giữa",
+      "buys: mua"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "He went for a walk to think things over.",
+    "vi": "Anh ấy đi dạo để suy nghĩ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ",
+     "points": [
+      "things đứng giữa",
+      "a walk: đi dạo"
+     ]
+    }
+   },
+   {
+    "en": "Did you think over what I said?",
+    "vi": "Bạn nghĩ về điều tôi nói chưa?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "what I said: điều tôi nói",
+      "Did + nguyên mẫu"
+     ]
+    }
+   },
+   {
+    "en": "We're still thinking over the color of the kitchen.",
+    "vi": "Tụi tôi vẫn đang cân nhắc màu sơn bếp.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "the color: màu",
+      "kitchen: nhà bếp"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Chàng trai cầu hôn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Will you marry me?",
+      "vi": "Em cưới anh nha?"
+     },
+     {
+      "speaker": "B",
+      "en": "Can I think it over?",
+      "vi": "Cho em nghĩ kỹ được không?"
+     },
+     {
+      "speaker": "A",
+      "en": "Sure. How long do you need?",
+      "vi": "Được. Em cần bao lâu?"
+     },
+     {
+      "speaker": "B",
+      "en": "Until your knee hurts. Yes!",
+      "vi": "Tới khi anh đau đầu gối. Em đồng ý!"
+     }
+    ],
+    "grammar": {
+     "structure": "Chờ câu trả lời",
+     "points": [
+      "knee: đầu gối",
+      "hurts: đau"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Consider it carefully before you sign.",
+     "hint": "Dùng it.",
+     "sampleAnswer": "Think it over before you sign."
+    },
+    {
+     "prompt": "I need time to consider your plan.",
+     "hint": "Dùng your plan.",
+     "sampleAnswer": "I need time to think over your plan."
+    },
+    {
+     "prompt": "He considered it and said yes.",
+     "hint": "Dùng He, it, quá khứ.",
+     "sampleAnswer": "He thought it over and said yes."
+    }
+   ],
+   "sampleSentences": [
+    "Let me think it over.",
+    "I've been thinking it over all day."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1835,
+  "phrase": "focus on",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈfoʊkəs ɑn/",
+   "ipaTokens": [
+    {
+     "word": "focus",
+     "ipa": "ˈfoʊkəs"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vần đầu của focus. Focus nối liền sang on."
+  },
+  "meanings": [
+   {
+    "vi": "Tập trung vào điều gì đó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Như chỉnh ống kính cho một thứ rõ nét, mấy thứ xung quanh mờ đi hết.",
+   "usagePatterns": [
+    {
+     "pattern": "focus on + việc",
+     "note": "Tập trung vào.",
+     "example": {
+      "en": "Focus on the road, please.",
+      "vi": "Tập trung nhìn đường giùm.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "the road: con đường",
+        "please: làm ơn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "focus on + V-ing",
+     "note": "Tập trung làm gì.",
+     "example": {
+      "en": "She's focusing on finishing school.",
+      "vi": "Cô ấy đang tập trung học cho xong.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn, on + V-ing",
+       "points": [
+        "finishing: hoàn thành",
+        "school: việc học"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng được cho người, bài viết, công ty: This book focuses on sleep.",
+    "Khuyên người đang rối: Focus on one thing at a time."
+   ],
+   "commonMistakes": [
+    "Nói “focus in”. Giới từ quen thuộc là on.",
+    "Nói “focus to study”. Sau on là danh từ hoặc V-ing: focus on studying."
+   ],
+   "contrasts": [
+    {
+     "phrase": "work on",
+     "difference": "Work on là đang làm. Focus on là dồn chú ý vào."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "concentrate on",
+     "nuance": "Tập trung."
+    },
+    {
+     "phrase": "pay attention to",
+     "nuance": "Chú ý tới."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "ignore",
+     "nuance": "Lờ đi."
+    }
+   ],
+   "collocations": [
+    "focus on work",
+    "focus on the positive",
+    "focus on yourself",
+    "focus on one thing",
+    "hard to focus on"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "focused on",
+    "focuses on",
+    "focusing on"
+   ],
+   "grammarNote": "Focus, focused, focused. Một chữ s ở giữa: focusing."
+  },
+  "examples": [
+   {
+    "en": "I can't focus on my book with that drum.",
+    "vi": "Có tiếng trống đó tôi không tập trung đọc sách được.",
+    "grammar": {
+     "structure": "can + phủ định",
+     "points": [
+      "drum: cái trống",
+      "with: khi có"
+     ]
+    }
+   },
+   {
+    "en": "This class focuses on speaking.",
+    "vi": "Lớp này tập trung vào phần nói.",
+    "grammar": {
+     "structure": "Hiện tại đơn, on + V-ing",
+     "points": [
+      "focuses: thêm es",
+      "speaking: kỹ năng nói"
+     ]
+    }
+   },
+   {
+    "en": "Let's focus on what we can change.",
+    "vi": "Mình tập trung vào cái mình đổi được thôi.",
+    "grammar": {
+     "structure": "Let's + động từ",
+     "points": [
+      "what we can change: điều mình đổi được",
+      "change: thay đổi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "He focused on the cake and forgot the candles.",
+    "vi": "Anh ấy lo cái bánh quá mà quên nến.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "candles: nến",
+      "forgot: quá khứ của forget"
+     ]
+    }
+   },
+   {
+    "en": "She quit her job to focus on her art.",
+    "vi": "Cô ấy nghỉ việc để tập trung vẽ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ",
+     "points": [
+      "quit: đã nghỉ",
+      "art: nghệ thuật"
+     ]
+    }
+   },
+   {
+    "en": "My cat focuses on one thing: my sandwich.",
+    "vi": "Con mèo chỉ chăm chú một thứ: cái bánh kẹp của tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "one thing: một thứ",
+      "sandwich: bánh kẹp"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Mẹ gọi cho con ở thư viện",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Are you focusing on your exam?",
+      "vi": "Con có đang tập trung ôn thi không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes, Mom. I'm at the library.",
+      "vi": "Dạ có. Con đang ở thư viện."
+     },
+     {
+      "speaker": "A",
+      "en": "Why do I hear bowling?",
+      "vi": "Sao mẹ nghe tiếng chơi bowling?"
+     },
+     {
+      "speaker": "B",
+      "en": "It's a very fun library.",
+      "vi": "Thư viện này vui lắm mẹ."
+     }
+    ],
+    "grammar": {
+     "structure": "Học bài",
+     "points": [
+      "exam: kỳ thi",
+      "library: thư viện"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Give all your attention to your breathing.",
+     "hint": "Dùng câu mệnh lệnh, your breathing.",
+     "sampleAnswer": "Focus on your breathing."
+    },
+    {
+     "prompt": "The article is mainly about food prices.",
+     "hint": "Dùng The article, food prices.",
+     "sampleAnswer": "The article focuses on food prices."
+    },
+    {
+     "prompt": "I want to give my time to my family.",
+     "hint": "Dùng I want to, my family.",
+     "sampleAnswer": "I want to focus on my family."
+    }
+   ],
+   "sampleSentences": [
+    "I need to focus on this.",
+    "Try to focus on the good things."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1845,
+  "phrase": "stick with",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/stɪk wɪð/",
+   "ipaTokens": [
+    {
+     "word": "stick",
+     "ipa": "stɪk"
+    },
+    {
+     "word": "with",
+     "ipa": "wɪð"
+    }
+   ],
+   "stressNote": "Nhấn vào stick."
+  },
+  "meanings": [
+   {
+    "vi": "Giữ nguyên lựa chọn, kiên trì theo đuổi",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Gắn bó, đồng hành với ai đó",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "In sâu trong tâm trí",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Stick là dính. Dính với quyết định của mình, dính với bạn mình trong chợ đông, còn có câu nói thì dính hoài trong đầu.",
+   "usagePatterns": [
+    {
+     "pattern": "stick with + lựa chọn",
+     "note": "Giữ nguyên.",
+     "example": {
+      "en": "I'll stick with water, thanks.",
+      "vi": "Tôi uống nước lọc thôi, cảm ơn.",
+      "grammar": {
+       "structure": "will + động từ",
+       "points": [
+        "water: nước lọc",
+        "I'll: I will"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "stick with + người",
+     "note": "Đi sát, gắn bó.",
+     "example": {
+      "en": "Stick with me, kid.",
+      "vi": "Bám sát chú nha nhóc.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "me: tôi",
+        "kid: nhóc"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "điều gì + stick with + người",
+     "note": "Nhớ mãi.",
+     "example": {
+      "en": "That story stuck with me.",
+      "vi": "Câu chuyện đó tôi nhớ mãi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "stuck: quá khứ của stick",
+        "That story: câu chuyện đó"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Khi gọi món: I'll stick with the usual, nghĩa là như mọi khi.",
+    "Khuyên kiên trì: Stick with it, nghĩa là ráng theo tiếp."
+   ],
+   "commonMistakes": [
+    "Quá khứ là stuck, không phải “sticked”.",
+    "Nhầm với be stuck with. Be stuck with là bị kẹt với thứ mình không muốn."
+   ],
+   "contrasts": [
+    {
+     "phrase": "stick to",
+     "difference": "Stick to đi với kế hoạch, luật: stick to the plan."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "keep",
+     "nuance": "Giữ nguyên."
+    },
+    {
+     "phrase": "stay with",
+     "nuance": "Ở cạnh, theo tiếp."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "switch to",
+     "nuance": "Đổi sang."
+    },
+    {
+     "phrase": "give up on",
+     "nuance": "Bỏ cuộc."
+    }
+   ],
+   "collocations": [
+    "stick with it",
+    "stick with the plan",
+    "stick with what you know",
+    "stick with me"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "stuck with",
+    "sticks with",
+    "sticking with"
+   ],
+   "grammarNote": "Stick, stuck, stuck. Không tách được."
+  },
+  "examples": [
+   {
+    "en": "Piano is hard, but stick with it.",
+    "vi": "Đàn piano khó, nhưng ráng theo nha.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi câu mệnh lệnh",
+     "points": [
+      "it: việc học đàn",
+      "hard: khó"
+     ]
+    }
+   },
+   {
+    "en": "She stuck with her first choice.",
+    "vi": "Cô ấy giữ nguyên lựa chọn đầu tiên.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "first choice: lựa chọn đầu",
+      "stuck: quá khứ của stick"
+     ]
+    }
+   },
+   {
+    "en": "My dog sticks with me when it thunders.",
+    "vi": "Trời sấm là con chó bám theo tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, when + mệnh đề",
+     "points": [
+      "thunders: có sấm",
+      "sticks: thêm s"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "His advice has stuck with me for years.",
+    "vi": "Lời khuyên của ông ấy theo tôi bao năm nay.",
+    "grammar": {
+     "structure": "Hiện tại hoàn thành",
+     "points": [
+      "advice: lời khuyên",
+      "for years: nhiều năm"
+     ]
+    }
+   },
+   {
+    "en": "We're sticking with the blue paint.",
+    "vi": "Tụi tôi vẫn chọn sơn xanh.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "sticking: thêm ing",
+      "blue paint: sơn xanh"
+     ]
+    }
+   },
+   {
+    "en": "Stick with your partner in the museum.",
+    "vi": "Vào bảo tàng nhớ đi sát bạn cặp của mình.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh",
+     "points": [
+      "partner: bạn đi cặp",
+      "museum: bảo tàng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Khách gọi món ở nhà hàng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Would you like to try our special?",
+      "vi": "Anh thử món đặc biệt không ạ?"
+     },
+     {
+      "speaker": "B",
+      "en": "I'll stick with the burger.",
+      "vi": "Tôi vẫn ăn burger."
+     },
+     {
+      "speaker": "A",
+      "en": "You say that every night.",
+      "vi": "Tối nào anh cũng nói vậy."
+     },
+     {
+      "speaker": "B",
+      "en": "And I'm happy every night.",
+      "vi": "Và tối nào tôi cũng vui."
+     }
+    ],
+    "grammar": {
+     "structure": "Khách khó đổi",
+     "points": [
+      "special: món đặc biệt",
+      "burger: bánh burger"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I won't change my phone company.",
+     "hint": "Dùng I'm, my phone company.",
+     "sampleAnswer": "I'm sticking with my phone company."
+    },
+    {
+     "prompt": "I always remember her words.",
+     "hint": "Dùng Her words, quá khứ.",
+     "sampleAnswer": "Her words stuck with me."
+    },
+    {
+     "prompt": "Stay close to your brother at the fair.",
+     "hint": "Dùng câu mệnh lệnh, your brother.",
+     "sampleAnswer": "Stick with your brother at the fair."
+    }
+   ],
+   "sampleSentences": [
+    "Let's stick with plan A.",
+    "If you stick with it, you'll get better."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1848,
+  "phrase": "look back (on)",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/lʊk bæk ɑn/",
+   "ipaTokens": [
+    {
+     "word": "look",
+     "ipa": "lʊk"
+    },
+    {
+     "word": "back",
+     "ipa": "bæk"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào back."
+  },
+  "meanings": [
+   {
+    "vi": "Nhìn lại, hồi tưởng quá khứ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ngoảnh lại, quay đầu nhìn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Quay đầu nhìn về phía sau. Phía sau có thể là con đường vừa đi, có thể là những năm đã qua.",
+   "usagePatterns": [
+    {
+     "pattern": "look back on + quãng đời",
+     "note": "Nhìn lại.",
+     "example": {
+      "en": "We look back on that trip and laugh.",
+      "vi": "Nhớ lại chuyến đó là tụi tôi cười.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "that trip: chuyến đi đó",
+        "laugh: cười"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "look back (at + vật, người)",
+     "note": "Ngoảnh lại.",
+     "example": {
+      "en": "She looked back at the house.",
+      "vi": "Cô ấy ngoảnh nhìn ngôi nhà.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "the house: ngôi nhà",
+        "looked: thêm ed"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Never look back còn có nghĩa là tiến tới mãi, không hối tiếc.",
+    "Looking back, đặt đầu câu, là nghĩ lại thì thấy."
+   ],
+   "commonMistakes": [
+    "Nói “look back my childhood”. Phải có on: look back on my childhood.",
+    "Nhầm on với at. Nhìn bằng mắt thì at, nhớ bằng lòng thì on."
+   ],
+   "contrasts": [
+    {
+     "phrase": "think back",
+     "difference": "Think back là cố nhớ lại một chuyện."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "remember",
+     "nuance": "Nhớ lại."
+    },
+    {
+     "phrase": "reflect on",
+     "nuance": "Ngẫm lại."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "look ahead",
+     "nuance": "Hướng về phía trước."
+    }
+   ],
+   "collocations": [
+    "look back on my life",
+    "look back and laugh",
+    "don't look back",
+    "look back at old photos"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "looked back",
+    "looks back",
+    "looking back"
+   ],
+   "grammarNote": "Look, looked, looked. Hồi tưởng thì dùng on, quay đầu thì dùng at."
+  },
+  "examples": [
+   {
+    "en": "Looking back, I should have kept that guitar.",
+    "vi": "Nghĩ lại, đáng ra tôi nên giữ cây đàn đó.",
+    "grammar": {
+     "structure": "Looking back mở đầu câu, should have + quá khứ phân từ",
+     "points": [
+      "kept: đã giữ",
+      "guitar: đàn ghi ta"
+     ]
+    }
+   },
+   {
+    "en": "He left town and never looked back.",
+    "vi": "Anh ấy rời thị trấn và chẳng hề ngoái lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "left: đã rời đi",
+      "town: thị trấn"
+     ]
+    }
+   },
+   {
+    "en": "One day you'll look back on this and smile.",
+    "vi": "Rồi có ngày bạn nhớ lại chuyện này mà mỉm cười.",
+    "grammar": {
+     "structure": "will + động từ",
+     "points": [
+      "One day: một ngày nào đó",
+      "smile: mỉm cười"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The deer looked back at us, then ran.",
+    "vi": "Con nai ngoảnh nhìn tụi tôi rồi chạy.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "deer: con nai",
+      "ran: quá khứ của run"
+     ]
+    }
+   },
+   {
+    "en": "My grandma looks back on her school days with joy.",
+    "vi": "Bà tôi nhớ lại thời đi học mà vui.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "school days: thời đi học",
+      "with joy: với niềm vui"
+     ]
+    }
+   },
+   {
+    "en": "Don't look back. Your ex is behind us.",
+    "vi": "Đừng quay lại. Người yêu cũ của cậu ở phía sau.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh phủ định, rồi hiện tại đơn",
+     "points": [
+      "ex: người yêu cũ",
+      "behind: phía sau"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai ông bà xem ảnh ngày xưa",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "When you look back on our life, any regrets?",
+      "vi": "Nhìn lại đời mình, bà có tiếc gì không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Only one.",
+      "vi": "Chỉ một điều thôi."
+     },
+     {
+      "speaker": "A",
+      "en": "What is it?",
+      "vi": "Điều gì vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Your mustache in 1985.",
+      "vi": "Bộ ria của ông năm 1985."
+     }
+    ],
+    "grammar": {
+     "structure": "Kỷ niệm cưới",
+     "points": [
+      "regret: hối tiếc",
+      "mustache: ria mép"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I remember my college years with a smile.",
+     "hint": "Dùng I, my college years.",
+     "sampleAnswer": "I look back on my college years with a smile."
+    },
+    {
+     "prompt": "He turned his head to see us one more time.",
+     "hint": "Dùng He, at us, quá khứ.",
+     "sampleAnswer": "He looked back at us one more time."
+    },
+    {
+     "prompt": "When I think about it now, it was a silly fight.",
+     "hint": "Dùng Looking back.",
+     "sampleAnswer": "Looking back, it was a silly fight."
+    }
+   ],
+   "sampleSentences": [
+    "It's fun to look back on those days.",
+    "Just keep walking and don't look back."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1849,
+  "phrase": "plan ahead",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/plæn əˈhɛd/",
+   "ipaTokens": [
+    {
+     "word": "plan",
+     "ipa": "plæn"
+    },
+    {
+     "word": "ahead",
+     "ipa": "əˈhɛd"
+    }
+   ],
+   "stressNote": "Nhấn vào -head. Plan nối liền sang ahead."
+  },
+  "meanings": [
+   {
+    "vi": "Lên kế hoạch trước, chuẩn bị trước",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ahead là phía trước. Mắt nhìn tới tuần sau, tháng sau, rồi sắp xếp từ bây giờ cho đỡ cuống.",
+   "usagePatterns": [
+    {
+     "pattern": "plan ahead",
+     "note": "Tính trước.",
+     "example": {
+      "en": "Plan ahead and book early.",
+      "vi": "Tính trước rồi đặt chỗ sớm đi.",
+      "grammar": {
+       "structure": "Hai câu mệnh lệnh nối bằng and",
+       "points": [
+        "book: đặt chỗ",
+        "early: sớm"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "plan ahead for + việc",
+     "note": "Chuẩn bị trước cho.",
+     "example": {
+      "en": "We're planning ahead for winter.",
+      "vi": "Tụi tôi đang chuẩn bị trước cho mùa đông.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn",
+       "points": [
+        "winter: mùa đông",
+        "planning: thêm n rồi ing"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Lời khen người chu đáo: You really plan ahead!",
+    "Gần như lúc nào cũng mang ý tốt, là lời khuyên khôn ngoan."
+   ],
+   "commonMistakes": [
+    "Nói “plan ahead the trip”. Có tân ngữ thì nói plan the trip, hoặc plan ahead for the trip.",
+    "Nói “plan before”. Người Mỹ nói plan ahead."
+   ],
+   "contrasts": [
+    {
+     "phrase": "go ahead",
+     "difference": "Go ahead là cứ làm đi."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "think ahead",
+     "nuance": "Nghĩ trước."
+    },
+    {
+     "phrase": "prepare",
+     "nuance": "Chuẩn bị."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "wing it",
+     "nuance": "Tới đâu hay tới đó."
+    },
+    {
+     "phrase": "put off",
+     "nuance": "Trì hoãn."
+    }
+   ],
+   "collocations": [
+    "plan ahead for the holidays",
+    "always plan ahead",
+    "plan ahead of time",
+    "need to plan ahead"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "planned ahead",
+    "plans ahead",
+    "planning ahead"
+   ],
+   "grammarNote": "Plan, planned, planned. Không có tân ngữ, dùng for."
+  },
+  "examples": [
+   {
+    "en": "Parking is hard here, so plan ahead.",
+    "vi": "Ở đây khó đậu xe, nên tính trước đi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi câu mệnh lệnh",
+     "points": [
+      "Parking: đậu xe",
+      "so: nên"
+     ]
+    }
+   },
+   {
+    "en": "She plans ahead and cooks for the whole week.",
+    "vi": "Cô ấy tính trước, nấu luôn cho cả tuần.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "plans: thêm s",
+      "the whole week: cả tuần"
+     ]
+    }
+   },
+   {
+    "en": "We didn't plan ahead, so we slept in the car.",
+    "vi": "Tụi tôi không tính trước nên phải ngủ trong xe.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "slept: quá khứ của sleep",
+      "didn't + nguyên mẫu"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Squirrels plan ahead for the cold months.",
+    "vi": "Sóc biết chuẩn bị trước cho mấy tháng lạnh.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "Squirrels: con sóc",
+      "months: tháng"
+     ]
+    }
+   },
+   {
+    "en": "If you plan ahead, flights are much cheaper.",
+    "vi": "Tính trước thì vé máy bay rẻ hơn nhiều.",
+    "grammar": {
+     "structure": "Câu điều kiện với hiện tại đơn",
+     "points": [
+      "flights: chuyến bay",
+      "much cheaper: rẻ hơn nhiều"
+     ]
+    }
+   },
+   {
+    "en": "I planned ahead and brought two umbrellas.",
+    "vi": "Tôi tính trước nên đem hai cây dù.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "brought: quá khứ của bring",
+      "umbrellas: dù"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng đi cắm trại",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Don't worry. I planned ahead for this trip.",
+      "vi": "Đừng lo. Anh chuẩn bị trước cho chuyến này rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Did you pack the tent?",
+      "vi": "Anh có đem lều không?"
+     },
+     {
+      "speaker": "A",
+      "en": "I packed three phone chargers.",
+      "vi": "Anh đem ba cục sạc điện thoại."
+     },
+     {
+      "speaker": "B",
+      "en": "Wonderful. Where's the outlet in this forest?",
+      "vi": "Tuyệt. Ổ điện trong rừng ở đâu anh?"
+     }
+    ],
+    "grammar": {
+     "structure": "Chu đáo",
+     "points": [
+      "tent: cái lều",
+      "charger: đồ sạc"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Prepare early for the busy season.",
+     "hint": "Dùng for the busy season.",
+     "sampleAnswer": "Plan ahead for the busy season."
+    },
+    {
+     "prompt": "He never prepares for anything early.",
+     "hint": "Dùng He, never.",
+     "sampleAnswer": "He never plans ahead."
+    },
+    {
+     "prompt": "We made our plans early and got great seats.",
+     "hint": "Dùng We, quá khứ.",
+     "sampleAnswer": "We planned ahead and got great seats."
+    }
+   ],
+   "sampleSentences": [
+    "It's always good to plan ahead.",
+    "Next time, I'll plan ahead."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1850,
+  "phrase": "look ahead",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/lʊk əˈhɛd/",
+   "ipaTokens": [
+    {
+     "word": "look",
+     "ipa": "lʊk"
+    },
+    {
+     "word": "ahead",
+     "ipa": "əˈhɛd"
+    }
+   ],
+   "stressNote": "Nhấn vào -head. Look nối liền sang ahead."
+  },
+  "meanings": [
+   {
+    "vi": "Hướng tới tương lai, tính trước",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Nhìn thẳng về phía trước",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Mắt hướng ra trước mũi xe. Trước mắt là con đường, hoặc là tháng sau, năm sau.",
+   "usagePatterns": [
+    {
+     "pattern": "look ahead (to + tương lai)",
+     "note": "Hướng tới.",
+     "example": {
+      "en": "Let's look ahead to next year.",
+      "vi": "Mình hướng tới năm sau nào.",
+      "grammar": {
+       "structure": "Let's + động từ",
+       "points": [
+        "next year: năm sau",
+        "to: tới"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "look ahead",
+     "note": "Nhìn phía trước.",
+     "example": {
+      "en": "Look ahead, not at your phone!",
+      "vi": "Nhìn đằng trước kìa, đừng nhìn điện thoại!",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "not: đừng",
+        "your phone: điện thoại"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Trong cuộc họp, Looking ahead là câu chuyển sang phần kế hoạch sắp tới.",
+    "Khác với look forward to, cụm này không có ý háo hức."
+   ],
+   "commonMistakes": [
+    "Nói “look ahead the future”. Phải có to: look ahead to the future.",
+    "Nhầm với look back. Look back là nhìn lại phía sau."
+   ],
+   "contrasts": [
+    {
+     "phrase": "look forward to",
+     "difference": "Look forward to là trông mong, háo hức."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "think ahead",
+     "nuance": "Nghĩ trước."
+    },
+    {
+     "phrase": "plan ahead",
+     "nuance": "Lên kế hoạch trước."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "look back",
+     "nuance": "Nhìn lại."
+    }
+   ],
+   "collocations": [
+    "look ahead to the future",
+    "look ahead a few weeks",
+    "stop and look ahead",
+    "look ahead while driving"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "looked ahead",
+    "looks ahead",
+    "looking ahead"
+   ],
+   "grammarNote": "Look, looked, looked. Trước danh từ thì thêm to."
+  },
+  "examples": [
+   {
+    "en": "Good chess players look ahead five moves.",
+    "vi": "Người chơi cờ giỏi tính trước năm nước.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "moves: nước cờ",
+      "chess: cờ vua"
+     ]
+    }
+   },
+   {
+    "en": "Looking ahead, we have three birthdays in June.",
+    "vi": "Nhìn tới thì tháng Sáu có ba sinh nhật.",
+    "grammar": {
+     "structure": "Looking ahead mở đầu câu, rồi hiện tại đơn",
+     "points": [
+      "birthdays: sinh nhật",
+      "in June: vào tháng Sáu"
+     ]
+    }
+   },
+   {
+    "en": "I looked ahead and saw a cow on the road.",
+    "vi": "Tôi nhìn đằng trước thì thấy con bò trên đường.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "saw: quá khứ của see",
+      "a cow: con bò"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Stop worrying about last year. Look ahead.",
+    "vi": "Đừng lo chuyện năm ngoái nữa. Nhìn tới trước đi.",
+    "grammar": {
+     "structure": "Hai câu mệnh lệnh",
+     "points": [
+      "Stop + V-ing: ngừng làm gì",
+      "last year: năm ngoái"
+     ]
+    }
+   },
+   {
+    "en": "When you ski, always look ahead.",
+    "vi": "Trượt tuyết thì luôn nhìn phía trước.",
+    "grammar": {
+     "structure": "When + mệnh đề, rồi câu mệnh lệnh",
+     "points": [
+      "ski: trượt tuyết",
+      "always: luôn luôn"
+     ]
+    }
+   },
+   {
+    "en": "She looks ahead and saves a little each month.",
+    "vi": "Cô ấy biết lo xa, mỗi tháng để dành một ít.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "saves: để dành",
+      "each month: mỗi tháng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Bố dạy con gái lái xe",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Look ahead, sweetie.",
+      "vi": "Nhìn đằng trước con."
+     },
+     {
+      "speaker": "B",
+      "en": "I am looking ahead!",
+      "vi": "Con đang nhìn đằng trước mà!"
+     },
+     {
+      "speaker": "A",
+      "en": "What do you see?",
+      "vi": "Con thấy gì?"
+     },
+     {
+      "speaker": "B",
+      "en": "Our garage door. Which one is the brake?",
+      "vi": "Cửa nhà xe mình. Phanh là cái nào bố?"
+     }
+    ],
+    "grammar": {
+     "structure": "Bài học lái xe",
+     "points": [
+      "garage door: cửa nhà xe",
+      "brake: phanh"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Think about the next few months.",
+     "hint": "Dùng Let's, to.",
+     "sampleAnswer": "Let's look ahead to the next few months."
+    },
+    {
+     "prompt": "Keep your eyes on the road in front of you.",
+     "hint": "Dùng câu mệnh lệnh.",
+     "sampleAnswer": "Look ahead and keep your eyes on the road."
+    },
+    {
+     "prompt": "He never thinks about the future.",
+     "hint": "Dùng He, never.",
+     "sampleAnswer": "He never looks ahead."
+    }
+   ],
+   "sampleSentences": [
+    "It's time to look ahead.",
+    "Look ahead! There's a stop sign."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

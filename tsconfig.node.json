@@ -2,7 +2,7 @@
   "compilerOptions": {
     "tsBuildInfoFile": "./node_modules/.tmp/node.tsbuildinfo",
     "target": "ES2023",
-    "lib": ["ES2024"],
+    "lib": ["ES2024", "DOM"],
     "types": ["node"],
     "module": "ESNext",
     "moduleResolution": "bundler",
@@ -15,5 +15,5 @@
     "verbatimModuleSyntax": true,
     "skipLibCheck": true
   },
-  "include": ["src/lib/text.ts", "src/lib/forms.ts", "src/lib/segments.ts", "src/lib/types.ts", "src/lib/filter.ts", "src/lib/pagination.ts", "sw/plugin.ts", "src/lib/voices.ts", "src/lib/flashcards.ts", "scripts", "tests", "vite.config.ts", "eslint.config.js"]
+  "include": ["src/lib/text.ts", "src/lib/forms.ts", "src/lib/segments.ts", "src/lib/types.ts", "src/lib/filter.ts", "src/lib/pagination.ts", "sw/plugin.ts", "src/lib/voices.ts", "src/lib/speaker.ts", "src/lib/flashcards.ts", "scripts", "tests", "vite.config.ts", "eslint.config.js"]
 }

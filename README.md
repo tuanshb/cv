@@ -33,6 +33,6 @@ Học offline chỉ hoạt động ở bản build chạy trên HTTPS hoặc loc
 
 ## Triển khai
 
-Cloudflare Pages: lệnh build `npm run build`, thư mục xuất `dist`. Bản build dùng đường dẫn tương đối nên chạy được cả trên GitHub Pages.
+Đang chạy trên Cloudflare Workers (static assets), nối thẳng với repo: lệnh build `npm run build`, thư mục xuất `dist`. Bản build dùng đường dẫn tương đối nên chạy được cả trên GitHub Pages.
 
 `legacy-site/` giữ trang HTML cũ của repo này và không nằm trong bản build.

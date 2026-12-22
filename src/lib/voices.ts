@@ -13,6 +13,32 @@ const FEMALE =
 const MALE =
   /(?<!fe)male|aaron|alex|evan|nathan|tom\b|david|mark\b|guy\b|christopher|eric|roger|steffan|andrew|brian|fred/i
 const ROBOTIC = /fred|kathy|victoria|compact/i
+/** Giọng máy kiểu cũ của Apple: nghe rõ chữ nhưng rất cứng, nên xếp cuối danh sách. */
+const STIFF = /^(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|fred|kathy|ralph|junior)\b/i
+/** Giọng hiệu ứng của Apple (chuông, bong bóng, thì thầm…), không dùng để học phát âm được. */
+const NOVELTY =
+  /^(albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|pipe organ|superstar|trinoids|whisper|wobble|zarvox|deranged|hysterical)\b/i
+
+const regionOf = (lang: string) => lang.replace('_', '-').split('-')[1]?.toUpperCase() ?? ''
+const REGIONS = new Intl.DisplayNames(['vi'], { type: 'region' })
+
+export function accentOf(lang: string): string {
+  const region = regionOf(lang)
+  return /^[A-Z]{2}$/.test(region) ? `tiếng Anh ${REGIONS.of(region)}` : 'tiếng Anh'
+}
+
+/** Các giọng tiếng Anh để người học tự chọn: giọng Mỹ trước, giọng cứng sau cùng. */
+export function englishVoices<V extends VoiceInfo & { voiceURI: string }>(voices: readonly V[]): V[] {
+  const seen = new Set<string>()
+  const rank = (v: V) => (STIFF.test(v.name) ? 2 : 0) + (regionOf(v.lang) === 'US' ? 0 : 1)
+  return voices
+    .filter((v) => {
+      if (!/^en\b|^en_/i.test(v.lang) || NOVELTY.test(v.name) || seen.has(v.voiceURI)) return false
+      seen.add(v.voiceURI)
+      return true
+    })
+    .toSorted((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name))
+}
 
 export function genderOf(name: string): Gender | null {
   if (FEMALE.test(name)) return 'female'

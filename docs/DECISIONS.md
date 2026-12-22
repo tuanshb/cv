@@ -31,3 +31,12 @@
 - **Giới tính giọng đọc nhận theo tên giọng**, vì trình duyệt không cung cấp thông tin này. Máy không có giọng phù hợp thì Cài đặt ghi rõ đang dùng giọng nào.
 - **Màu nền mặc định theo cài đặt của máy.** Trên màn hình hẹp, nút đổi màu chỉ nằm trong Cài đặt.
 - **Service worker tự viết** (`sw/`), không dùng thư viện, vì chỉ cần lưu sẵn vỏ ứng dụng và lưu dần shard bài học.
+
+## Sửa âm thanh
+
+- **Không đọc ngay sau khi ngắt câu trước.** Safari bỏ câu được xếp hàng ngay sau `cancel()`, nên chờ 150 ms. Khi máy đang rảnh vẫn đọc ngay trong cú chạm, vì iPhone chặn âm thanh không xuất phát từ cú chạm.
+- **Giọng đã chọn không đọc được thì thử lại một lần bằng giọng mặc định của máy**, rồi mới báo lỗi.
+- **Nút loa luôn hiện.** Trình duyệt không hỗ trợ thì bấm vào sẽ báo cách mở bằng Safari hoặc Chrome, thay vì ẩn nút.
+- **Công tắc im lặng của iPhone** có thể tắt tiếng mà máy vẫn báo đã đọc, nên không phát hiện được; Cài đặt có ghi chú nhắc.
+- **Danh sách giọng của máy trong Cài đặt**, ngoài lựa chọn Nam/Nữ của đặc tả, vì chất lượng giọng khác nhau nhiều. Ẩn các giọng hiệu ứng của Apple, xếp giọng máy kiểu cũ xuống cuối. Giọng đã chọn bị gỡ khỏi máy thì quay về tự động.
+- **Có `wrangler.jsonc`** để Cloudflare biết phải đưa `dist` lên. Thiếu file này, lệnh `wrangler versions upload` dùng cho bản xem thử của nhánh báo lỗi. `name` phải trùng tên Worker trên Cloudflare.

@@ -1,0 +1,2339 @@
+[
+ {
+  "id": 1170,
+  "phrase": "bet the house",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Thành công, thất bại, may rủi",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/bɛt ðə haʊs/",
+   "ipaTokens": [
+    {
+     "word": "bet",
+     "ipa": "bɛt"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "house",
+     "ipa": "haʊs"
+    }
+   ],
+   "stressNote": "Nhấn vào bet và house."
+  },
+  "meanings": [
+   {
+    "vi": "Chơi tất tay, liều toàn bộ vốn liếng",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Chắc chắn 100% về một kết quả",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Khoanh tay cười, không cần nhìn bảng điểm cũng biết ai thắng.",
+   "usagePatterns": [
+    {
+     "pattern": "bet the house on + điều gì",
+     "note": "Dốc hết vốn vào.",
+     "example": {
+      "en": "He bet the house on his new restaurant.",
+      "vi": "Anh ấy dốc hết vốn liếng vào nhà hàng mới.",
+      "grammar": {
+       "structure": "Quá khứ đơn của bet, on + danh từ",
+       "points": [
+        "restaurant: nhà hàng",
+        "new: mới"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "I'd bet the house (that/on)",
+     "note": "Tôi chắc như đinh đóng cột.",
+     "example": {
+      "en": "I'd bet the house that she says yes.",
+      "vi": "Tôi chắc như đinh đóng cột là cô ấy sẽ đồng ý.",
+      "grammar": {
+       "structure": "Would + động từ, mệnh đề that",
+       "points": [
+        "yes: đồng ý",
+        "says: nói"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "I wouldn't bet the house on it",
+     "note": "Tôi không dám chắc đâu.",
+     "example": {
+      "en": "It may work, but I wouldn't bet the house on it.",
+      "vi": "Có thể được, nhưng tôi không dám chắc đâu.",
+      "grammar": {
+       "structure": "May + động từ, wouldn't + động từ",
+       "points": [
+        "work: có tác dụng",
+        "may: có thể"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Cũng nói bet the farm. Có thể là tiền, công sức hay danh tiếng.",
+    "Câu phủ định rất hay gặp: tỏ ý còn nghi ngờ."
+   ],
+   "commonMistakes": [
+    "Nói “betted the house”. Quá khứ của bet vẫn là bet."
+   ],
+   "contrasts": [
+    {
+     "phrase": "you bet",
+     "difference": "You bet là câu đáp: tất nhiên rồi, không có chi."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "go all in",
+     "nuance": "Chơi tất tay."
+    },
+    {
+     "phrase": "be dead sure",
+     "nuance": "Chắc chắn hoàn toàn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "play it safe",
+     "nuance": "Chơi an toàn."
+    },
+    {
+     "phrase": "have doubts",
+     "nuance": "Còn nghi ngờ."
+    }
+   ],
+   "collocations": [
+    "bet the house on it",
+    "I'd bet the house",
+    "wouldn't bet the house on it",
+    "don't bet the house"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "bets the house",
+    "betting the house"
+   ],
+   "grammarNote": "Bet bất quy tắc: bet, bet, bet."
+  },
+  "examples": [
+   {
+    "en": "Grandpa bet the house on a snail, and now we live in a tent.",
+    "vi": "Ông cược cả nhà vào con ốc sên, và giờ tụi tôi ở trong lều.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "snail: ốc sên",
+      "tent: cái lều"
+     ]
+    }
+   },
+   {
+    "en": "I'd bet the house that the cat understands taxes.",
+    "vi": "Tôi cược cả nhà là con mèo hiểu chuyện thuế má.",
+    "grammar": {
+     "structure": "Would + động từ, mệnh đề that",
+     "points": [
+      "taxes: thuế",
+      "understands: hiểu"
+     ]
+    }
+   },
+   {
+    "en": "The snail in the race bet the house, too. It was on his back.",
+    "vi": "Con ốc sên trong cuộc đua cũng cược cả nhà. Nhà nằm trên lưng nó mà.",
+    "grammar": {
+     "structure": "Quá khứ đơn, on + vị trí",
+     "points": [
+      "race: cuộc đua",
+      "back: lưng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Never bet the house on a man who owns three kazoos.",
+    "vi": "Đừng bao giờ dốc hết vốn vào người đàn ông có ba cây kèn đồ chơi.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh với never, mệnh đề quan hệ who",
+     "points": [
+      "owns: sở hữu",
+      "three: ba"
+     ]
+    }
+   },
+   {
+    "en": "My parachute was on sale, so I wouldn't bet the house on it.",
+    "vi": "Cái dù của tôi mua giảm giá, nên tôi không dám chắc đâu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, wouldn't + động từ",
+     "points": [
+      "parachute: cái dù",
+      "sale: giảm giá"
+     ]
+    }
+   },
+   {
+    "en": "Did the three little pigs really bet the house on straw?",
+    "vi": "Ba chú heo con thật sự dốc hết vốn vào rơm hả?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "pigs: con heo",
+      "straw: rơm"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng xem đua ngựa",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'd bet the house on horse four.",
+      "vi": "Anh cược cả nhà vào con ngựa số bốn."
+     },
+     {
+      "speaker": "B",
+      "en": "He's eating a carrot.",
+      "vi": "Nó đang ăn cà rốt kìa."
+     },
+     {
+      "speaker": "A",
+      "en": "So? He's relaxed.",
+      "vi": "Thì sao? Nó đang thư giãn mà."
+     },
+     {
+      "speaker": "B",
+      "en": "The race started two minutes ago.",
+      "vi": "Cuộc đua bắt đầu hai phút rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Con ngựa số bốn",
+     "points": [
+      "horse: con ngựa",
+      "carrot: cà rốt"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She put all her savings into one stock.",
+     "hint": "Dùng She, on one stock, quá khứ.",
+     "sampleAnswer": "She bet the house on one stock."
+    },
+    {
+     "prompt": "I'm completely sure they'll win.",
+     "hint": "Dùng I'd, that they'll win.",
+     "sampleAnswer": "I'd bet the house that they'll win."
+    },
+    {
+     "prompt": "He might come, but I'm not very sure.",
+     "hint": "Dùng He might come, but I wouldn't, on it.",
+     "sampleAnswer": "He might come, but I wouldn't bet the house on it."
+    }
+   ],
+   "sampleSentences": [
+    "Don't bet the house on one idea.",
+    "I'd bet the house that he's lying."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1171,
+  "phrase": "if it looks like a duck and quacks like a duck, it's a duck!",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Nói về người khác",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɪf ɪt lʊks laɪk ə dʌk ænd kwæks ɪts/",
+   "ipaTokens": [
+    {
+     "word": "if",
+     "ipa": "ɪf"
+    },
+    {
+     "word": "it",
+     "ipa": "ɪt"
+    },
+    {
+     "word": "looks",
+     "ipa": "lʊks"
+    },
+    {
+     "word": "like",
+     "ipa": "laɪk"
+    },
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "duck",
+     "ipa": "dʌk"
+    },
+    {
+     "word": "and",
+     "ipa": "ænd"
+    },
+    {
+     "word": "quacks",
+     "ipa": "kwæks"
+    },
+    {
+     "word": "it's",
+     "ipa": "ɪts"
+    }
+   ],
+   "stressNote": "Nhấn vào looks, quacks và ba chữ duck."
+  },
+  "meanings": [
+   {
+    "vi": "Rõ như ban ngày, thấy sao thì nó là vậy",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Lông vàng, mỏ dẹt, kêu quạc quạc: khỏi cần thử máu.",
+   "usagePatterns": [
+    {
+     "pattern": "If it looks like a duck and quacks like a duck, it's a duck!",
+     "note": "Thấy sao thì là vậy.",
+     "example": {
+      "en": "It's a date. If it looks like a duck and quacks like a duck, it's a duck!",
+      "vi": "Đó là hẹn hò rồi. Thấy sao thì nó là vậy thôi!",
+      "grammar": {
+       "structure": "Mệnh đề if, hiện tại đơn",
+       "points": [
+        "date: buổi hẹn",
+        "like: giống như"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "if it looks like a duck...",
+     "note": "Nói nửa câu, người nghe tự hiểu.",
+     "example": {
+      "en": "He lied twice. If it looks like a duck...",
+      "vi": "Anh ta nói dối hai lần rồi. Thấy sao thì là vậy thôi...",
+      "grammar": {
+       "structure": "Quá khứ đơn, câu bỏ lửng",
+       "points": [
+        "lied: đã nói dối",
+        "twice: hai lần"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng khi ai đó cố chối điều quá rõ. Có khi thêm vế swims like a duck."
+   ],
+   "commonMistakes": [
+    "Nói “sounds like duck”. Nhớ có a: like a duck."
+   ],
+   "contrasts": [
+    {
+     "phrase": "sitting duck",
+     "difference": "Sitting duck là mục tiêu dễ bị nhắm tới."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "call a spade a spade",
+     "nuance": "Nói thẳng đúng tên sự việc."
+    },
+    {
+     "phrase": "it is what it looks like",
+     "nuance": "Trông sao thì là vậy."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "looks can be deceiving",
+     "nuance": "Bề ngoài dễ đánh lừa."
+    },
+    {
+     "phrase": "don't judge a book by its cover",
+     "nuance": "Đừng trông mặt mà bắt hình dong."
+    }
+   ],
+   "collocations": [
+    "if it looks like a duck",
+    "quacks like a duck",
+    "walks like a duck",
+    "it's probably a duck"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "looks like a duck",
+    "quacks like a duck",
+    "look like a duck",
+    "quack like a duck",
+    "walks like a duck"
+   ],
+   "grammarNote": "Câu cố định ở hiện tại đơn. Hay rút gọn chỉ còn vế đầu."
+  },
+  "examples": [
+   {
+    "en": "If it looks like a duck and quacks like a duck, why is it driving?",
+    "vi": "Nếu trông giống vịt và kêu như vịt, sao nó lại lái xe?",
+    "grammar": {
+     "structure": "Mệnh đề if, câu hỏi hiện tại tiếp diễn",
+     "points": [
+      "driving: lái xe",
+      "why: tại sao"
+     ]
+    }
+   },
+   {
+    "en": "My lawyer looks like a duck and quacks like a duck. We lost.",
+    "vi": "Luật sư của tôi trông giống vịt và kêu như vịt. Tụi tôi thua.",
+    "grammar": {
+     "structure": "Hiện tại đơn, quá khứ đơn",
+     "points": [
+      "lawyer: luật sư",
+      "lost: đã thua"
+     ]
+    }
+   },
+   {
+    "en": "\"If it looks like a duck, it's a duck,\" said the nervous goose.",
+    "vi": "“Trông giống vịt thì là vịt”, con ngỗng lo lắng nói.",
+    "grammar": {
+     "structure": "Mệnh đề if, lời nói trực tiếp",
+     "points": [
+      "goose: con ngỗng",
+      "nervous: lo lắng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad's costume quacks like a duck, but only when he sits.",
+    "vi": "Bộ đồ hoá trang của bố kêu như vịt, nhưng chỉ khi bố ngồi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề when",
+     "points": [
+      "costume: đồ hoá trang",
+      "sits: ngồi"
+     ]
+    }
+   },
+   {
+    "en": "It looks like a duck and quacks like a duck. Fine, it can marry my son.",
+    "vi": "Nó trông giống vịt và kêu như vịt. Thôi được, nó cưới con trai tôi cũng được.",
+    "grammar": {
+     "structure": "Hiện tại đơn, can + động từ",
+     "points": [
+      "marry: cưới",
+      "son: con trai"
+     ]
+    }
+   },
+   {
+    "en": "If it looks like a duck and quacks like a duck, who ordered the chicken?",
+    "vi": "Nếu trông giống vịt và kêu như vịt, vậy ai gọi món gà?",
+    "grammar": {
+     "structure": "Mệnh đề if, câu hỏi với who",
+     "points": [
+      "ordered: đã gọi món",
+      "chicken: con gà"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai chị em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "He brought flowers and candles, but we're only friends.",
+      "vi": "Anh ấy mang hoa với nến qua, mà tụi em chỉ là bạn."
+     },
+     {
+      "speaker": "B",
+      "en": "If it looks like a duck and quacks like a duck, it's a duck!",
+      "vi": "Thấy sao thì nó là vậy đó em!"
+     },
+     {
+      "speaker": "A",
+      "en": "He also brought his mom.",
+      "vi": "Anh ấy còn dẫn theo mẹ."
+     },
+     {
+      "speaker": "B",
+      "en": "Then it's a wedding duck.",
+      "vi": "Vậy là chuẩn bị đám cưới luôn rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Anh hàng xóm",
+     "points": [
+      "flowers: hoa",
+      "candles: cây nến"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "It has all the signs of a scam, so it is one.",
+     "hint": "Dùng It's a scam. If it, it's a duck.",
+     "sampleAnswer": "It's a scam. If it looks like a duck and quacks like a duck, it's a duck."
+    },
+    {
+     "prompt": "Stop denying it. The signs are clear.",
+     "hint": "Dùng Come on, if it, it's a duck!",
+     "sampleAnswer": "Come on, if it looks like a duck, it's a duck!"
+    },
+    {
+     "prompt": "You act like a boss, so you're the boss.",
+     "hint": "Dùng You're the boss. If it, it's a duck.",
+     "sampleAnswer": "You're the boss. If it quacks like a duck, it's a duck."
+    }
+   ],
+   "sampleSentences": [
+    "Well, if it looks like a duck and quacks like a duck...",
+    "He says it's not a sales call, but it quacks like a duck."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1172,
+  "phrase": "bells and whistles",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/bɛlz ænd ˈwɪsəlz/",
+   "ipaTokens": [
+    {
+     "word": "bells",
+     "ipa": "bɛlz"
+    },
+    {
+     "word": "and",
+     "ipa": "ænd"
+    },
+    {
+     "word": "whistles",
+     "ipa": "ˈwɪsəlz"
+    }
+   ],
+   "stressNote": "Nhấn vào bells và âm đầu của whistles. Chữ t trong whistles là âm câm."
+  },
+  "meanings": [
+   {
+    "vi": "Tính năng phụ màu mè, tiện ích bổ sung",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Chiếc xe đạp gắn thêm chuông, còi, đèn nháy, tua rua khắp nơi.",
+   "usagePatterns": [
+    {
+     "pattern": "with all the bells and whistles",
+     "note": "Đủ mọi tính năng.",
+     "example": {
+      "en": "He bought a car with all the bells and whistles.",
+      "vi": "Anh ấy mua chiếc xe đủ mọi tiện ích.",
+      "grammar": {
+       "structure": "Quá khứ đơn, with + danh từ",
+       "points": [
+        "car: xe hơi",
+        "all: tất cả"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "no bells and whistles",
+     "note": "Đơn giản, không màu mè.",
+     "example": {
+      "en": "It's a cheap phone with no bells and whistles.",
+      "vi": "Đó là điện thoại rẻ, không có tính năng màu mè.",
+      "grammar": {
+       "structure": "Hiện tại đơn, with no + danh từ",
+       "points": [
+        "cheap: rẻ",
+        "phone: điện thoại"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Có thể khen là đầy đủ, hoặc chê là thừa thãi, tuỳ câu."
+   ],
+   "commonMistakes": [
+    "Nói “bell and whistle”. Luôn dùng số nhiều cả hai từ."
+   ],
+   "contrasts": [
+    {
+     "phrase": "blow the whistle",
+     "difference": "Blow the whistle là tố giác việc sai trái."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "extra features",
+     "nuance": "Tính năng thêm."
+    },
+    {
+     "phrase": "frills",
+     "nuance": "Thứ thêm thắt cho đẹp."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "the basics",
+     "nuance": "Những thứ cơ bản."
+    },
+    {
+     "phrase": "no-frills",
+     "nuance": "Đơn giản, không màu mè."
+    }
+   ],
+   "collocations": [
+    "all the bells and whistles",
+    "no bells and whistles",
+    "without the bells and whistles",
+    "extra bells and whistles"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "bells and whistles"
+   ],
+   "grammarNote": "Cụm cố định, luôn số nhiều, không đổi thứ tự."
+  },
+  "examples": [
+   {
+    "en": "Our toilet has all the bells and whistles, and now it judges us.",
+    "vi": "Bồn cầu nhà tôi đủ mọi tính năng, và giờ nó phán xét tụi tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "toilet: bồn cầu",
+      "judges: phán xét"
+     ]
+    }
+   },
+   {
+    "en": "The referee's wedding had all the bells and whistles.",
+    "vi": "Đám cưới của ông trọng tài có đủ cả chuông lẫn còi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, sở hữu cách",
+     "points": [
+      "referee: trọng tài",
+      "wedding: đám cưới"
+     ]
+    }
+   },
+   {
+    "en": "I want a plain sandwich, no bells and whistles, no trumpet.",
+    "vi": "Tôi muốn ổ bánh mì kẹp đơn giản, không màu mè, không kèn trống.",
+    "grammar": {
+     "structure": "Hiện tại đơn, no + danh từ",
+     "points": [
+      "plain: đơn giản",
+      "trumpet: kèn trumpet"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma's walker has bells and whistles, plus a small cannon.",
+    "vi": "Khung tập đi của bà đủ thứ tiện ích, cộng thêm khẩu pháo nhỏ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, plus + danh từ",
+     "points": [
+      "walker: khung tập đi",
+      "cannon: khẩu pháo"
+     ]
+    }
+   },
+   {
+    "en": "The robot butler came without bells and whistles, or arms.",
+    "vi": "Con robot quản gia được giao tới không có tiện ích gì thêm, cũng không có tay.",
+    "grammar": {
+     "structure": "Quá khứ đơn, without + danh từ",
+     "points": [
+      "butler: quản gia",
+      "arms: cánh tay"
+     ]
+    }
+   },
+   {
+    "en": "Does the coffin come with all the bells and whistles?",
+    "vi": "Cái quan tài có kèm đủ mọi tiện ích không?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn",
+     "points": [
+      "coffin: quan tài",
+      "come: đi kèm"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Người bán và khách",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "This fridge has all the bells and whistles.",
+      "vi": "Tủ lạnh này có đủ mọi tính năng."
+     },
+     {
+      "speaker": "B",
+      "en": "Can it make ice?",
+      "vi": "Nó làm đá được không?"
+     },
+     {
+      "speaker": "A",
+      "en": "It can make ice, play jazz, and text your mother.",
+      "vi": "Nó làm đá, chơi nhạc jazz và nhắn tin cho mẹ bạn."
+     },
+     {
+      "speaker": "B",
+      "en": "I'll take the old one.",
+      "vi": "Tôi lấy cái đời cũ."
+     }
+    ],
+    "grammar": {
+     "structure": "Mua tủ lạnh",
+     "points": [
+      "fridge: tủ lạnh",
+      "ice: đá"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "This camera has every extra feature you can imagine.",
+     "hint": "Dùng This camera has all the.",
+     "sampleAnswer": "This camera has all the bells and whistles."
+    },
+    {
+     "prompt": "I just need a simple laptop with nothing fancy.",
+     "hint": "Dùng I just need a simple laptop without.",
+     "sampleAnswer": "I just need a simple laptop without the bells and whistles."
+    },
+    {
+     "prompt": "You pay more for the fancy extras.",
+     "hint": "Dùng You pay more for the.",
+     "sampleAnswer": "You pay more for the bells and whistles."
+    }
+   ],
+   "sampleSentences": [
+    "I don't need all the bells and whistles.",
+    "The hotel is clean, but there are no bells and whistles."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1173,
+  "phrase": "swerve",
+  "level": "C",
+  "type": "other",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/swɝv/",
+   "ipaTokens": [
+    {
+     "word": "swerve",
+     "ipa": "swɝv"
+    }
+   ],
+   "stressNote": "Nhấn vào swerve, giữ âm “r” ở giữa."
+  },
+  "meanings": [
+   {
+    "vi": "Đánh lái gấp, đổi hướng đột ngột",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Né tránh, lảng tránh hoặc khước từ",
+    "register": "tiếng lóng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Thấy người cũ ở cuối đường, quẹo ngay vào tiệm bánh.",
+   "usagePatterns": [
+    {
+     "pattern": "swerve (to avoid + vật)",
+     "note": "Đánh lái để tránh.",
+     "example": {
+      "en": "I swerved to avoid a deer.",
+      "vi": "Tôi đánh lái gấp để tránh con nai.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+       "points": [
+        "deer: con nai",
+        "avoid: tránh"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "swerve into/off/across + nơi",
+     "note": "Lạng vào, lạng ra.",
+     "example": {
+      "en": "The truck swerved into our lane.",
+      "vi": "Chiếc xe tải lạng vào làn của mình.",
+      "grammar": {
+       "structure": "Quá khứ đơn, into + danh từ",
+       "points": [
+        "truck: xe tải",
+        "lane: làn đường"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "swerve + người/chuyện",
+     "note": "Né.",
+     "example": {
+      "en": "She swerved my question again.",
+      "vi": "Cô ấy lại né câu hỏi của tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, trạng từ again",
+       "points": [
+        "question: câu hỏi",
+        "again: lại"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho xe, xe đạp, người đang chạy, trái banh.",
+    "Tiếng lóng của giới trẻ, không dùng trong thư trang trọng."
+   ],
+   "commonMistakes": [
+    "Đọc giống “serve”. Phải có âm “w”: swerve."
+   ],
+   "contrasts": [
+    {
+     "phrase": "curve",
+     "difference": "Curve là khúc cua. Tiếng lóng curve someone cũng là từ chối ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "veer",
+     "nuance": "Đổi hướng."
+    },
+    {
+     "phrase": "dodge",
+     "nuance": "Né."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "go straight",
+     "nuance": "Đi thẳng."
+    },
+    {
+     "phrase": "face",
+     "nuance": "Đối mặt."
+    }
+   ],
+   "collocations": [
+    "swerve to avoid",
+    "swerve into traffic",
+    "swerved off the road",
+    "swerve the question"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "swerved",
+    "swerving",
+    "swerves"
+   ],
+   "grammarNote": "Swerve theo quy tắc: swerved, swerving."
+  },
+  "examples": [
+   {
+    "en": "I swerved to miss a squirrel, and he gave me a trophy.",
+    "vi": "Tôi đánh lái để tránh con sóc, và nó tặng tôi chiếc cúp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+     "points": [
+      "squirrel: con sóc",
+      "trophy: chiếc cúp"
+     ]
+    }
+   },
+   {
+    "en": "Grandma swerves her shopping cart like a getaway driver.",
+    "vi": "Bà lạng xe đẩy trong siêu thị như tài xế chở cướp chạy trốn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, like + danh từ",
+     "points": [
+      "cart: xe đẩy",
+      "driver: tài xế"
+     ]
+    }
+   },
+   {
+    "en": "My ex was at the zoo, so I swerved into the penguin house.",
+    "vi": "Người yêu cũ của tôi ở sở thú, nên tôi quẹo ngay vô nhà chim cánh cụt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "zoo: sở thú",
+      "penguin: chim cánh cụt"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The bowling ball swerved, thought about life, and left.",
+    "vi": "Trái bóng bowling đổi hướng, suy ngẫm về cuộc đời rồi bỏ đi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, ba động từ",
+     "points": [
+      "ball: trái bóng",
+      "life: cuộc đời"
+     ]
+    }
+   },
+   {
+    "en": "Dad keeps swerving the talk about his mustache.",
+    "vi": "Bố cứ né cuộc nói chuyện về bộ ria mép của bố.",
+    "grammar": {
+     "structure": "Keep + V-ing, about + danh từ",
+     "points": [
+      "mustache: ria mép",
+      "talk: cuộc nói chuyện"
+     ]
+    }
+   },
+   {
+    "en": "Why did the parade float swerve toward the doughnut shop?",
+    "vi": "Sao chiếc xe hoa diễu hành lại lạng về phía tiệm bánh vòng?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn với why",
+     "points": [
+      "parade: cuộc diễu hành",
+      "doughnut: bánh vòng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn trên xe",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Why did you swerve?",
+      "vi": "Sao bạn đánh lái gấp vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "There was a cat in the road!",
+      "vi": "Có con mèo giữa đường!"
+     },
+     {
+      "speaker": "A",
+      "en": "That was a hat.",
+      "vi": "Đó là cái mũ mà."
+     },
+     {
+      "speaker": "B",
+      "en": "It looked at me.",
+      "vi": "Nó nhìn tôi đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Suýt đụng",
+     "points": [
+      "road: con đường",
+      "hat: cái mũ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He turned the wheel suddenly to miss the hole.",
+     "hint": "Dùng He, to miss the hole, quá khứ.",
+     "sampleAnswer": "He swerved to miss the hole."
+    },
+    {
+     "prompt": "The bike suddenly moved into traffic.",
+     "hint": "Dùng The bike, into traffic, quá khứ.",
+     "sampleAnswer": "The bike swerved into traffic."
+    },
+    {
+     "prompt": "The senator avoided the topic of money.",
+     "hint": "Dùng The senator, the topic of money, quá khứ.",
+     "sampleAnswer": "The senator swerved the topic of money."
+    }
+   ],
+   "sampleSentences": [
+    "A car swerved in front of us.",
+    "Don't swerve. Just slow down."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1174,
+  "phrase": "to have blinders on",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Nói về người khác",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tə hæv ˈblaɪndɚz ɑn/",
+   "ipaTokens": [
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "have",
+     "ipa": "hæv"
+    },
+    {
+     "word": "blinders",
+     "ipa": "ˈblaɪndɚz"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của blinders và on."
+  },
+  "meanings": [
+   {
+    "vi": "Có cái nhìn phiến diện, hạn hẹp",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Con ngựa kéo xe đeo hai miếng da che mắt, chỉ thấy đường trước mặt.",
+   "usagePatterns": [
+    {
+     "pattern": "have blinders on (about/when it comes to + điều gì)",
+     "note": "Nhìn phiến diện.",
+     "example": {
+      "en": "He has blinders on about his son.",
+      "vi": "Ông ấy không chịu nhìn rõ con trai mình.",
+      "grammar": {
+       "structure": "Hiện tại đơn, about + danh từ",
+       "points": [
+        "son: con trai",
+        "has: có"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "take the blinders off",
+     "note": "Mở mắt ra mà nhìn.",
+     "example": {
+      "en": "Take the blinders off. She's using you.",
+      "vi": "Mở mắt ra đi. Cô ta đang lợi dụng bạn đó.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, hiện tại tiếp diễn",
+       "points": [
+        "off: ra khỏi",
+        "using: lợi dụng"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Người Anh nói blinkers. Đôi khi mang nghĩa tốt: tập trung hết mức."
+   ],
+   "commonMistakes": [
+    "Nói “have blinds on”. Blinds là màn sáo cửa sổ, phải là blinders."
+   ],
+   "contrasts": [
+    {
+     "phrase": "turn a blind eye",
+     "difference": "Turn a blind eye là thấy mà cố tình làm lơ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "have tunnel vision",
+     "nuance": "Chỉ nhìn một hướng."
+    },
+    {
+     "phrase": "be narrow-minded",
+     "nuance": "Đầu óc hẹp hòi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "see the big picture",
+     "nuance": "Nhìn được toàn cảnh."
+    },
+    {
+     "phrase": "keep an open mind",
+     "nuance": "Giữ đầu óc cởi mở."
+    }
+   ],
+   "collocations": [
+    "have blinders on",
+    "has blinders on about",
+    "take the blinders off",
+    "with blinders on"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "has blinders on",
+    "had blinders on",
+    "have blinders on",
+    "having blinders on",
+    "the blinders off",
+    "with blinders on",
+    "blinders"
+   ],
+   "grammarNote": "Chia have theo chủ ngữ. Blinders luôn số nhiều."
+  },
+  "examples": [
+   {
+    "en": "My horse has blinders on, yet he found my secret snacks.",
+    "vi": "Con ngựa của tôi đeo miếng che mắt, vậy mà vẫn tìm ra đồ ăn vặt tôi giấu.",
+    "grammar": {
+     "structure": "Hiện tại đơn, quá khứ đơn",
+     "points": [
+      "horse: con ngựa",
+      "snacks: đồ ăn vặt"
+     ]
+    }
+   },
+   {
+    "en": "Mom has blinders on. She calls the burglar \"sweet\" and \"thin.\"",
+    "vi": "Mẹ nhìn đời quá màu hồng. Mẹ khen tên trộm “dễ thương” và “ốm quá”.",
+    "grammar": {
+     "structure": "Hiện tại đơn, call + tân ngữ + tính từ",
+     "points": [
+      "burglar: tên trộm",
+      "thin: ốm"
+     ]
+    }
+   },
+   {
+    "en": "I had blinders on in love, and also a lampshade.",
+    "vi": "Lúc yêu tôi mù quáng lắm, mà trên đầu còn đội cái chụp đèn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, in + danh từ",
+     "points": [
+      "love: tình yêu",
+      "lampshade: chụp đèn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The coach walks around with blinders on, so the mascot is the captain.",
+    "vi": "Huấn luyện viên chẳng nhìn thấy gì, nên con linh vật thành đội trưởng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ + on",
+     "points": [
+      "mascot: linh vật",
+      "captain: đội trưởng"
+     ]
+    }
+   },
+   {
+    "en": "Take the blinders off, Kevin. Your roommate is three raccoons.",
+    "vi": "Mở mắt ra đi Kevin. Bạn cùng phòng của bạn là ba con gấu mèo.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, hiện tại đơn",
+     "points": [
+      "roommate: bạn cùng phòng",
+      "raccoons: gấu mèo"
+     ]
+    }
+   },
+   {
+    "en": "Do pirates have blinders on, or is one patch enough?",
+    "vi": "Cướp biển có nhìn phiến diện không, hay một miếng bịt mắt là đủ rồi?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, lựa chọn với or",
+     "points": [
+      "pirates: cướp biển",
+      "patch: miếng bịt mắt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You have blinders on about Leo.",
+      "vi": "Bạn mù quáng với Leo quá rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "He's perfect. He's a prince!",
+      "vi": "Anh ấy hoàn hảo. Anh ấy là hoàng tử!"
+     },
+     {
+      "speaker": "A",
+      "en": "He asked you for bus money.",
+      "vi": "Anh ta xin bạn tiền xe buýt mà."
+     },
+     {
+      "speaker": "B",
+      "en": "It's a small kingdom.",
+      "vi": "Vương quốc của ảnh nhỏ thôi."
+     }
+    ],
+    "grammar": {
+     "structure": "Bạn trai mới",
+     "points": [
+      "money: tiền",
+      "prince: hoàng tử"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She refuses to see the problems at her company.",
+     "hint": "Dùng She, about her company.",
+     "sampleAnswer": "She has blinders on about her company."
+    },
+    {
+     "prompt": "You only see one side of this. Look at the whole thing.",
+     "hint": "Dùng Take, and look at the whole thing.",
+     "sampleAnswer": "Take the blinders off and look at the whole thing."
+    },
+    {
+     "prompt": "I didn't see any of the warning signs back then.",
+     "hint": "Dùng I, back then, quá khứ.",
+     "sampleAnswer": "I had blinders on back then."
+    }
+   ],
+   "sampleSentences": [
+    "You have blinders on when it comes to him.",
+    "I think we all had blinders on."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1175,
+  "phrase": "knee-jerk reaction",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ni dʒɝk riˈækʃən/",
+   "ipaTokens": [
+    {
+     "word": "knee",
+     "ipa": "ni"
+    },
+    {
+     "word": "jerk",
+     "ipa": "dʒɝk"
+    },
+    {
+     "word": "reaction",
+     "ipa": "riˈækʃən"
+    }
+   ],
+   "stressNote": "Nhấn vào knee và âm giữa của reaction. Chữ k của knee là âm câm."
+  },
+  "meanings": [
+   {
+    "vi": "Phản ứng bộc phát, tức thì thiếu suy nghĩ",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bác sĩ gõ búa vào đầu gối, chân tự đá lên.",
+   "usagePatterns": [
+    {
+     "pattern": "a knee-jerk reaction (to + điều gì)",
+     "note": "Phản ứng bộc phát.",
+     "example": {
+      "en": "It was a knee-jerk reaction to the news.",
+      "vi": "Đó là phản ứng bộc phát khi nghe tin.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + danh từ",
+       "points": [
+        "news: tin tức",
+        "was: đã là"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "knee-jerk + danh từ",
+     "note": "Bộc phát.",
+     "example": {
+      "en": "Don't make a knee-jerk decision.",
+      "vi": "Đừng quyết định bộc phát.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định, tính từ ghép",
+       "points": [
+        "decision: quyết định",
+        "make: đưa ra"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Mang ý chê: chưa nghĩ kỹ đã phản ứng."
+   ],
+   "commonMistakes": [
+    "Viết “knee jerking reaction”. Phải là knee-jerk."
+   ],
+   "contrasts": [
+    {
+     "phrase": "jerk",
+     "difference": "Danh từ jerk là kẻ khó ưa, chẳng liên quan tới đầu gối."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "a gut reaction",
+     "nuance": "Phản ứng theo bản năng."
+    },
+    {
+     "phrase": "a snap decision",
+     "nuance": "Quyết định vội."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a careful response",
+     "nuance": "Câu trả lời cân nhắc kỹ."
+    },
+    {
+     "phrase": "second thoughts",
+     "nuance": "Sự suy nghĩ lại."
+    }
+   ],
+   "collocations": [
+    "a knee-jerk reaction",
+    "knee-jerk response",
+    "avoid knee-jerk reactions",
+    "my knee-jerk reaction was"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "knee-jerk reaction",
+    "knee-jerk reactions",
+    "knee-jerk"
+   ],
+   "grammarNote": "Danh từ đếm được. Knee-jerk có gạch nối, đứng trước danh từ."
+  },
+  "examples": [
+   {
+    "en": "My knee-jerk reaction to the spider was to sell the house.",
+    "vi": "Phản ứng bộc phát của tôi khi thấy con nhện là bán nhà.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ làm bổ ngữ",
+     "points": [
+      "spider: con nhện",
+      "sell: bán"
+     ]
+    }
+   },
+   {
+    "en": "Dad's knee-jerk reaction to music is to dance like a broken fan.",
+    "vi": "Cứ nghe nhạc là bố phản xạ nhảy như cây quạt hư.",
+    "grammar": {
+     "structure": "Hiện tại đơn, like + danh từ",
+     "points": [
+      "dance: nhảy",
+      "fan: cây quạt"
+     ]
+    }
+   },
+   {
+    "en": "Buying a llama was a knee-jerk reaction to a sad movie.",
+    "vi": "Mua con lạc đà là phản ứng bộc phát sau một bộ phim buồn.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ, quá khứ đơn",
+     "points": [
+      "llama: lạc đà không bướu",
+      "movie: phim"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The doctor tapped the giraffe, and the knee-jerk reaction broke the moon.",
+    "vi": "Bác sĩ gõ nhẹ con hươu cao cổ, và cú phản xạ làm bể mặt trăng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "giraffe: hươu cao cổ",
+      "moon: mặt trăng"
+     ]
+    }
+   },
+   {
+    "en": "Her knee-jerk reaction to \"I love you\" was \"How much?\"",
+    "vi": "Nghe câu “Anh yêu em”, cô ấy bật ra ngay “Bao nhiêu?”.",
+    "grammar": {
+     "structure": "Quá khứ đơn, lời nói trực tiếp",
+     "points": [
+      "love: yêu",
+      "much: nhiều"
+     ]
+    }
+   },
+   {
+    "en": "Was hiding in the piano a knee-jerk reaction or a hobby?",
+    "vi": "Trốn trong cây đàn piano là phản ứng bộc phát hay là sở thích?",
+    "grammar": {
+     "structure": "Câu hỏi với be, V-ing làm chủ ngữ",
+     "points": [
+      "hiding: trốn",
+      "hobby: sở thích"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I quit by email. It was a knee-jerk reaction.",
+      "vi": "Tôi gửi email nghỉ việc. Phản ứng bộc phát thôi."
+     },
+     {
+      "speaker": "B",
+      "en": "What did the boss do?",
+      "vi": "Sếp làm gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "She wrote \"lunch at noon.\"",
+      "vi": "Sếp ghi “trưa nay ăn trưa nhé”."
+     },
+     {
+      "speaker": "B",
+      "en": "That was before your email.",
+      "vi": "Cái đó là trước email của bạn mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Email giận dữ",
+     "points": [
+      "email: thư điện tử",
+      "boss: sếp"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He said no right away, without thinking.",
+     "hint": "Dùng His, was to say no.",
+     "sampleAnswer": "His knee-jerk reaction was to say no."
+    },
+    {
+     "prompt": "The new rule was made too fast after the accident.",
+     "hint": "Dùng The new rule was, to the accident.",
+     "sampleAnswer": "The new rule was a knee-jerk reaction to the accident."
+    },
+    {
+     "prompt": "Think first. Don't react right away.",
+     "hint": "Dùng Think first. Avoid.",
+     "sampleAnswer": "Think first. Avoid knee-jerk reactions."
+    }
+   ],
+   "sampleSentences": [
+    "Sorry, that was just a knee-jerk reaction.",
+    "My knee-jerk reaction was to blame him."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1176,
+  "phrase": "pop the question",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pɑp ðə ˈkwɛstʃən/",
+   "ipaTokens": [
+    {
+     "word": "pop",
+     "ipa": "pɑp"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "question",
+     "ipa": "ˈkwɛstʃən"
+    }
+   ],
+   "stressNote": "Nhấn vào pop và âm đầu của question."
+  },
+  "meanings": [
+   {
+    "vi": "Ngỏ lời cầu hôn, hỏi cưới",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Một đầu gối chạm đất, chiếc hộp nhỏ bật mở.",
+   "usagePatterns": [
+    {
+     "pattern": "pop the question (to + người)",
+     "note": "Cầu hôn.",
+     "example": {
+      "en": "He popped the question on the beach.",
+      "vi": "Anh ấy cầu hôn trên bãi biển.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + nơi chốn",
+       "points": [
+        "beach: bãi biển",
+        "he: anh ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "When are you going to pop the question?",
+     "note": "Chừng nào mới cầu hôn?",
+     "example": {
+      "en": "When are you going to pop the question?",
+      "vi": "Chừng nào bạn mới cầu hôn đây?",
+      "grammar": {
+       "structure": "Câu hỏi với when, be going to",
+       "points": [
+        "when: khi nào",
+        "going: sắp"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Giọng vui, thân mật. Trang trọng thì nói propose."
+   ],
+   "commonMistakes": [
+    "Nói “pop a question” khi muốn nói cầu hôn. Phải là the question."
+   ],
+   "contrasts": [
+    {
+     "phrase": "pop quiz",
+     "difference": "Pop quiz là bài kiểm tra bất ngờ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "propose",
+     "nuance": "Cầu hôn."
+    },
+    {
+     "phrase": "get down on one knee",
+     "nuance": "Quỳ một gối cầu hôn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "break up",
+     "nuance": "Chia tay."
+    },
+    {
+     "phrase": "get cold feet",
+     "nuance": "Chùn bước phút cuối."
+    }
+   ],
+   "collocations": [
+    "pop the question",
+    "finally popped the question",
+    "ready to pop the question",
+    "popped the question at dinner"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "popped the question",
+    "popping the question",
+    "pops the question"
+   ],
+   "grammarNote": "Pop nhân đôi p: popped, popping."
+  },
+  "examples": [
+   {
+    "en": "He popped the question by balloon, and the wind said yes.",
+    "vi": "Anh ấy cầu hôn bằng bong bóng bay, và cơn gió đồng ý.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + phương tiện",
+     "points": [
+      "balloon: bóng bay",
+      "wind: cơn gió"
+     ]
+    }
+   },
+   {
+    "en": "My uncle popped the question so loudly that three women accepted.",
+    "vi": "Chú tôi cầu hôn to tới nỗi ba người phụ nữ nhận lời.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + trạng từ + that",
+     "points": [
+      "loudly: to tiếng",
+      "accepted: đã chấp nhận"
+     ]
+    }
+   },
+   {
+    "en": "The magician popped the question and then made the ring disappear.",
+    "vi": "Ảo thuật gia cầu hôn xong thì làm chiếc nhẫn biến mất.",
+    "grammar": {
+     "structure": "Quá khứ đơn, make + tân ngữ + động từ",
+     "points": [
+      "ring: chiếc nhẫn",
+      "disappear: biến mất"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad popped the question at a bowling alley, in rented shoes.",
+    "vi": "Bố cầu hôn ở sân bowling, chân mang giày thuê.",
+    "grammar": {
+     "structure": "Quá khứ đơn, at + nơi chốn",
+     "points": [
+      "shoes: đôi giày",
+      "rented: thuê"
+     ]
+    }
+   },
+   {
+    "en": "When Dracula pops the question, he brings a red wedding dress.",
+    "vi": "Khi Dracula cầu hôn, chàng mang theo một chiếc váy cưới đỏ.",
+    "grammar": {
+     "structure": "Mệnh đề when, hiện tại đơn",
+     "points": [
+      "wedding: đám cưới",
+      "dress: váy"
+     ]
+    }
+   },
+   {
+    "en": "Will he pop the question, or is he tying his shoe again?",
+    "vi": "Anh ấy sắp cầu hôn, hay lại đang cột dây giày?",
+    "grammar": {
+     "structure": "Câu hỏi với will, hiện tại tiếp diễn",
+     "points": [
+      "tying: cột",
+      "shoe: chiếc giày"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Tonight I'm going to pop the question.",
+      "vi": "Tối nay tôi sẽ cầu hôn."
+     },
+     {
+      "speaker": "B",
+      "en": "Where's the ring?",
+      "vi": "Nhẫn đâu?"
+     },
+     {
+      "speaker": "A",
+      "en": "In her soup!",
+      "vi": "Trong tô súp của cô ấy!"
+     },
+     {
+      "speaker": "B",
+      "en": "The waiter just ate that soup.",
+      "vi": "Anh phục vụ vừa ăn tô súp đó rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Kế hoạch cầu hôn",
+     "points": [
+      "ring: chiếc nhẫn",
+      "soup: món súp"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He asked her to marry him last night.",
+     "hint": "Dùng He finally, last night.",
+     "sampleAnswer": "He finally popped the question last night."
+    },
+    {
+     "prompt": "I think Sam will propose at Christmas.",
+     "hint": "Dùng I think Sam will, at Christmas.",
+     "sampleAnswer": "I think Sam will pop the question at Christmas."
+    },
+    {
+     "prompt": "She proposed first.",
+     "hint": "Dùng She was the one who, quá khứ.",
+     "sampleAnswer": "She was the one who popped the question."
+    }
+   ],
+   "sampleSentences": [
+    "So, did he pop the question yet?",
+    "He was so nervous when he popped the question."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1177,
+  "phrase": "firing on all cylinders",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈfaɪrɪŋ ɑn ɔl ˈsɪləndɚz/",
+   "ipaTokens": [
+    {
+     "word": "firing",
+     "ipa": "ˈfaɪrɪŋ"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    },
+    {
+     "word": "all",
+     "ipa": "ɔl"
+    },
+    {
+     "word": "cylinders",
+     "ipa": "ˈsɪləndɚz"
+    }
+   ],
+   "stressNote": "Nhấn vào all và âm đầu của cylinders."
+  },
+  "meanings": [
+   {
+    "vi": "Hoạt động hết công suất, phong độ đỉnh cao",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Động cơ gầm đều, xi lanh nào cũng nổ, xe lao đi êm ru.",
+   "usagePatterns": [
+    {
+     "pattern": "be firing on all cylinders",
+     "note": "Đang ở phong độ cao nhất.",
+     "example": {
+      "en": "Our team is firing on all cylinders.",
+      "vi": "Đội mình đang ở phong độ đỉnh cao.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn",
+       "points": [
+        "team: đội",
+        "our: của chúng tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "not firing on all cylinders",
+     "note": "Chưa tỉnh táo, chưa đủ sức.",
+     "example": {
+      "en": "I'm not firing on all cylinders this morning.",
+      "vi": "Sáng nay đầu óc tôi chưa chạy hết công suất.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn phủ định",
+       "points": [
+        "morning: buổi sáng",
+        "this: này"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Gốc từ động cơ xe. Cũng nói hitting on all cylinders."
+   ],
+   "commonMistakes": [
+    "Nói “firing in all cylinders”. Giới từ đúng là on."
+   ],
+   "contrasts": [
+    {
+     "phrase": "fire someone",
+     "difference": "Fire someone là đuổi việc ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "at the top of your game",
+     "nuance": "Đang ở đỉnh phong độ."
+    },
+    {
+     "phrase": "at full speed",
+     "nuance": "Hết tốc lực."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "running on empty",
+     "nuance": "Cạn sức."
+    },
+    {
+     "phrase": "off your game",
+     "nuance": "Sa sút phong độ."
+    }
+   ],
+   "collocations": [
+    "firing on all cylinders",
+    "not firing on all cylinders",
+    "the company is firing on all cylinders",
+    "started firing on all cylinders"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "firing on all cylinders",
+    "fire on all cylinders",
+    "fires on all cylinders",
+    "fired on all cylinders"
+   ],
+   "grammarNote": "Gần như luôn ở thì tiếp diễn: am, is, are, was firing."
+  },
+  "examples": [
+   {
+    "en": "Grandma had one espresso, and now she's firing on all cylinders.",
+    "vi": "Bà uống một ly cà phê đậm, và giờ bà chạy hết công suất.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại tiếp diễn",
+     "points": [
+      "espresso: cà phê đậm",
+      "now: bây giờ"
+     ]
+    }
+   },
+   {
+    "en": "The kitchen was firing on all cylinders until the lobster escaped.",
+    "vi": "Nhà bếp đang chạy hết công suất thì con tôm hùm trốn mất.",
+    "grammar": {
+     "structure": "Quá khứ tiếp diễn, until + mệnh đề",
+     "points": [
+      "kitchen: nhà bếp",
+      "escaped: đã trốn thoát"
+     ]
+    }
+   },
+   {
+    "en": "My brain fires on all cylinders at midnight and naps through meetings.",
+    "vi": "Não tôi nửa đêm thì chạy hết công suất, còn vào họp thì ngủ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hai động từ nối bằng and",
+     "points": [
+      "brain: bộ não",
+      "midnight: nửa đêm"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad's lawn mower isn't firing on all cylinders. It mooed.",
+    "vi": "Máy cắt cỏ của bố chạy không được trơn tru. Nó vừa kêu như bò.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn phủ định, quá khứ đơn",
+     "points": [
+      "lawn: bãi cỏ",
+      "mooed: kêu như bò"
+     ]
+    }
+   },
+   {
+    "en": "With four snacks in him, the toddler was firing on all cylinders.",
+    "vi": "Ăn xong bốn món vặt, em bé chạy hết công suất.",
+    "grammar": {
+     "structure": "Quá khứ tiếp diễn, with + danh từ",
+     "points": [
+      "snacks: đồ ăn vặt",
+      "toddler: em bé"
+     ]
+    }
+   },
+   {
+    "en": "Is the snail firing on all cylinders, or is the table tilted?",
+    "vi": "Con ốc sên đang bung hết sức, hay cái bàn bị nghiêng?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn",
+     "points": [
+      "snail: ốc sên",
+      "tilted: bị nghiêng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you have your coffee?",
+      "vi": "Bạn uống cà phê chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "No, I'm not firing on all cylinders yet.",
+      "vi": "Chưa, đầu óc tôi chưa chạy hết công suất."
+     },
+     {
+      "speaker": "A",
+      "en": "I can tell. You're talking to a stapler.",
+      "vi": "Nhìn là biết. Bạn đang nói chuyện với đồ bấm giấy kìa."
+     },
+     {
+      "speaker": "B",
+      "en": "He started it.",
+      "vi": "Nó gây chuyện trước mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Sáng thứ hai",
+     "points": [
+      "coffee: cà phê",
+      "stapler: đồ bấm giấy"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The band played extremely well last night.",
+     "hint": "Dùng The band was, last night.",
+     "sampleAnswer": "The band was firing on all cylinders last night."
+    },
+    {
+     "prompt": "I'm sick, so my mind is slow today.",
+     "hint": "Dùng I'm sick, so I'm not, today.",
+     "sampleAnswer": "I'm sick, so I'm not firing on all cylinders today."
+    },
+    {
+     "prompt": "Business is going as well as it can.",
+     "hint": "Dùng The business is.",
+     "sampleAnswer": "The business is firing on all cylinders."
+    }
+   ],
+   "sampleSentences": [
+    "After my coffee, I'm firing on all cylinders.",
+    "The whole team was firing on all cylinders."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1178,
+  "phrase": "brick and mortar",
+  "level": "C",
+  "type": "collocation",
+  "situations": [
+   "Công việc & học tập",
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/brɪk ænd ˈmɔrtɚ/",
+   "ipaTokens": [
+    {
+     "word": "brick",
+     "ipa": "brɪk"
+    },
+    {
+     "word": "and",
+     "ipa": "ænd"
+    },
+    {
+     "word": "mortar",
+     "ipa": "ˈmɔrtɚ"
+    }
+   ],
+   "stressNote": "Nhấn vào brick và âm đầu của mortar."
+  },
+  "meanings": [
+   {
+    "vi": "Cửa hàng truyền thống có mặt bằng thực tế",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tiệm có cửa kính, có chuông leng keng, có người đứng quầy.",
+   "usagePatterns": [
+    {
+     "pattern": "a brick-and-mortar store",
+     "note": "Cửa hàng có mặt bằng.",
+     "example": {
+      "en": "They opened a brick-and-mortar store.",
+      "vi": "Họ mở một cửa hàng có mặt bằng.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tính từ ghép",
+       "points": [
+        "store: cửa hàng",
+        "opened: đã mở"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "brick and mortar",
+     "note": "Kinh doanh có mặt bằng.",
+     "example": {
+      "en": "Brick and mortar still matters in small towns.",
+      "vi": "Ở thị trấn nhỏ, cửa hàng thật vẫn quan trọng.",
+      "grammar": {
+       "structure": "Hiện tại đơn, still",
+       "points": [
+        "towns: thị trấn",
+        "small: nhỏ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng để phân biệt với bán hàng trên mạng. Nghĩa đen là gạch và vữa."
+   ],
+   "commonMistakes": [
+    "Nói “brick and motor”. Phải là mortar, nghĩa là vữa."
+   ],
+   "contrasts": [
+    {
+     "phrase": "pop-up store",
+     "difference": "Pop-up store là cửa hàng mở tạm vài ngày."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "physical store",
+     "nuance": "Cửa hàng thật."
+    },
+    {
+     "phrase": "storefront",
+     "nuance": "Mặt tiền, cửa hàng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "online shop",
+     "nuance": "Cửa hàng trên mạng."
+    },
+    {
+     "phrase": "e-commerce",
+     "nuance": "Thương mại điện tử."
+    }
+   ],
+   "collocations": [
+    "brick-and-mortar store",
+    "brick-and-mortar shop",
+    "brick-and-mortar business",
+    "go from online to brick and mortar"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "brick-and-mortar",
+    "brick and mortar",
+    "bricks and mortar"
+   ],
+   "grammarNote": "Trước danh từ có gạch nối: a brick-and-mortar store."
+  },
+  "examples": [
+   {
+    "en": "The three little pigs only trust brick-and-mortar banks.",
+    "vi": "Ba chú heo con chỉ tin ngân hàng xây bằng gạch.",
+    "grammar": {
+     "structure": "Hiện tại đơn, tính từ ghép",
+     "points": [
+      "pigs: con heo",
+      "banks: ngân hàng"
+     ]
+    }
+   },
+   {
+    "en": "My uncle visited a brick-and-mortar store and asked for the mute button.",
+    "vi": "Chú tôi ghé một cửa hàng thật rồi hỏi nút tắt tiếng ở đâu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "uncle: chú",
+      "button: nút bấm"
+     ]
+    }
+   },
+   {
+    "en": "The ghost opened a brick-and-mortar shop and walked through the wall.",
+    "vi": "Con ma mở cửa hàng có mặt bằng, rồi đi xuyên tường.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "ghost: con ma",
+      "wall: bức tường"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma's cookie empire went from her purse to brick and mortar.",
+    "vi": "Đế chế bánh quy của bà đi từ cái túi xách tới cửa hàng thật.",
+    "grammar": {
+     "structure": "Quá khứ đơn, from ... to",
+     "points": [
+      "cookie: bánh quy",
+      "empire: đế chế"
+     ]
+    }
+   },
+   {
+    "en": "A brick-and-mortar gym is hard to visit from my couch.",
+    "vi": "Phòng gym có mặt bằng thật thì khó ghé từ ghế sofa của tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, tính từ + to + động từ",
+     "points": [
+      "gym: phòng tập",
+      "couch: ghế sofa"
+     ]
+    }
+   },
+   {
+    "en": "Is this a brick-and-mortar bakery, or are the walls gingerbread?",
+    "vi": "Đây là tiệm bánh thật, hay tường làm bằng bánh gừng?",
+    "grammar": {
+     "structure": "Câu hỏi với be, lựa chọn với or",
+     "points": [
+      "bakery: tiệm bánh",
+      "gingerbread: bánh gừng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'm opening a brick-and-mortar store for my candles.",
+      "vi": "Tôi sắp mở cửa hàng thật để bán nến."
+     },
+     {
+      "speaker": "B",
+      "en": "Wow! Do you have customers?",
+      "vi": "Ghê ta! Bạn có khách chưa?"
+     },
+     {
+      "speaker": "A",
+      "en": "Yes, my mom and her email address.",
+      "vi": "Có, mẹ tôi và địa chỉ email của mẹ."
+     },
+     {
+      "speaker": "B",
+      "en": "Then rent something very small.",
+      "vi": "Vậy thuê chỗ nào nho nhỏ thôi nha."
+     }
+    ],
+    "grammar": {
+     "structure": "Cửa hàng nến",
+     "points": [
+      "candles: cây nến",
+      "customers: khách hàng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I like shopping in real stores, not online.",
+     "hint": "Dùng I like shopping in, not online.",
+     "sampleAnswer": "I like shopping in brick-and-mortar stores, not online."
+    },
+    {
+     "prompt": "The website now has an actual shop downtown.",
+     "hint": "Dùng The website now has, downtown.",
+     "sampleAnswer": "The website now has a brick-and-mortar shop downtown."
+    },
+    {
+     "prompt": "Many physical businesses closed that year.",
+     "hint": "Dùng Many, businesses closed that year.",
+     "sampleAnswer": "Many brick-and-mortar businesses closed that year."
+    }
+   ],
+   "sampleSentences": [
+    "Do you have a brick-and-mortar location?",
+    "Online sales are hurting brick-and-mortar shops."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

@@ -47,6 +47,8 @@ SPOKEN = [
     (r"\band live on\b", "and liv on"),
     (r"(?i)\blive(s?) and breathe", r"liv\1 and breathe"),
     (r"^close up$", "cloze up"),
+    (r"^tear (?=down$|apart$|off$|away$|into$|up$)", "tare "),
+    (r"\bmirror tears me\b", "mirror tares me"),
     (r"(?i)\buse (?=this|the |a |your |my |up|it up|them |water)", "yooze "),
     (r"(?i)\buses\b", "yoozes"),
     (r"\bday wind down\b", "day wined down"),

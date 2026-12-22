@@ -1,0 +1,2418 @@
+[
+ {
+  "id": 1674,
+  "phrase": "shut off",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ʃʌt ɔf/",
+   "ipaTokens": [
+    {
+     "word": "shut",
+     "ipa": "ʃʌt"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào off."
+  },
+  "meanings": [
+   {
+    "vi": "Tắt máy, ngắt nguồn",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tự cô lập, tách biệt mọi người",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Rèm kéo kín, điện thoại úp xuống, chuông cửa reo không ai mở.",
+   "usagePatterns": [
+    {
+     "pattern": "shut off + máy, nước, điện",
+     "note": "Tắt, khoá.",
+     "example": {
+      "en": "Shut off the water before you leave.",
+      "vi": "Khoá nước trước khi đi nha.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, before + mệnh đề",
+       "points": [
+        "water: nước",
+        "leave: rời đi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "shut (itself) off",
+     "note": "Tự tắt.",
+     "example": {
+      "en": "The heater shuts off at midnight.",
+      "vi": "Máy sưởi tự tắt lúc nửa đêm.",
+      "grammar": {
+       "structure": "Hiện tại đơn, at + giờ",
+       "points": [
+        "heater: máy sưởi",
+        "midnight: nửa đêm"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "shut yourself off (from + người)",
+     "note": "Tự tách mình.",
+     "example": {
+      "en": "He shut himself off from his friends.",
+      "vi": "Anh ấy tự tách mình khỏi bạn bè.",
+      "grammar": {
+       "structure": "Quá khứ đơn, đại từ phản thân",
+       "points": [
+        "friends: bạn bè",
+        "himself: chính anh ấy"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Mạnh hơn turn off: cắt hẳn nguồn điện, nước, ga.",
+    "Thường do buồn, căng thẳng. Cần được hỏi han nhẹ nhàng."
+   ],
+   "commonMistakes": [
+    "Viết “shutted off”. Shut không đổi: shut, shut, shut."
+   ],
+   "contrasts": [
+    {
+     "phrase": "shut up",
+     "difference": "Shut up là câm miệng, rất thô."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "turn off",
+     "nuance": "Tắt."
+    },
+    {
+     "phrase": "withdraw",
+     "nuance": "Thu mình lại."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "turn on",
+     "nuance": "Bật."
+    },
+    {
+     "phrase": "open up",
+     "nuance": "Mở lòng."
+    }
+   ],
+   "collocations": [
+    "shut off the engine",
+    "shut off the water",
+    "the lights shut off",
+    "shut yourself off from the world"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "shuts off",
+    "shutting off",
+    "shut it off",
+    "shut himself off",
+    "shut herself off",
+    "shut yourself off",
+    "shut myself off",
+    "shuts it off",
+    "shut them off",
+    "shutting himself off",
+    "shut the engine off",
+    "shutting herself off",
+    "shut themselves off",
+    "shut the alarm off",
+    "shut me off",
+    "shutting it off"
+   ],
+   "grammarNote": "Shut, shut, shut, shutting. Tách được: shut it off."
+  },
+  "examples": [
+   {
+    "en": "I shut off my alarm with my foot, and now the lamp is in France.",
+    "vi": "Tôi tắt báo thức bằng chân, và giờ cái đèn văng sang tận Pháp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "alarm: báo thức",
+      "foot: bàn chân"
+     ]
+    }
+   },
+   {
+    "en": "The motion light shuts off if you sit still. We wave during dinner.",
+    "vi": "Đèn cảm ứng tự tắt nếu ngồi yên. Tụi tôi vừa ăn tối vừa vẫy tay.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề if",
+     "points": [
+      "motion: chuyển động",
+      "wave: vẫy tay"
+     ]
+    }
+   },
+   {
+    "en": "The turtle shut himself off from the world. It took one second.",
+    "vi": "Con rùa tự tách mình khỏi thế giới. Mất đúng một giây.",
+    "grammar": {
+     "structure": "Quá khứ đơn, đại từ phản thân",
+     "points": [
+      "turtle: con rùa",
+      "second: giây"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandpa shut off the radio, but his uncle kept singing.",
+    "vi": "Ông tắt radio, mà chú của ông vẫn hát tiếp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, keep + V-ing",
+     "points": [
+      "radio: đài",
+      "singing: hát"
+     ]
+    }
+   },
+   {
+    "en": "My brain shuts off when someone says \"spreadsheet.\"",
+    "vi": "Não tôi tự tắt khi ai đó nói chữ “bảng tính”.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề when",
+     "points": [
+      "brain: bộ não",
+      "spreadsheet: bảng tính"
+     ]
+    }
+   },
+   {
+    "en": "Can you shut off the moon? It's shining on my pizza.",
+    "vi": "Bạn tắt mặt trăng được không? Nó chiếu vô pizza của tôi.",
+    "grammar": {
+     "structure": "Câu hỏi với can, hiện tại tiếp diễn",
+     "points": [
+      "moon: mặt trăng",
+      "shining: đang chiếu"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng trên máy bay",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you shut off the stove?",
+      "vi": "Anh tắt bếp chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "I think so.",
+      "vi": "Chắc rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "You think?",
+      "vi": "Chắc là sao?"
+     },
+     {
+      "speaker": "B",
+      "en": "Ask the pilot to fly over our house.",
+      "vi": "Nhờ phi công bay ngang nhà mình coi thử đi."
+     }
+    ],
+    "grammar": {
+     "structure": "Quên gì đó",
+     "points": [
+      "stove: bếp",
+      "pilot: phi công"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Turn the engine off while you wait.",
+     "hint": "Dùng, the engine while you wait.",
+     "sampleAnswer": "Shut off the engine while you wait."
+    },
+    {
+     "prompt": "The city stopped our electricity yesterday.",
+     "hint": "Dùng The city, our electricity yesterday.",
+     "sampleAnswer": "The city shut off our electricity yesterday."
+    },
+    {
+     "prompt": "After the divorce, she avoided everyone.",
+     "hint": "Dùng After the divorce, she, from everyone.",
+     "sampleAnswer": "After the divorce, she shut herself off from everyone."
+    }
+   ],
+   "sampleSentences": [
+    "The printer shuts off by itself after ten minutes.",
+    "Don't shut yourself off. Call me anytime."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1675,
+  "phrase": "sit back",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Đi chơi, hẹn hò, giải trí",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/sɪt bæk/",
+   "ipaTokens": [
+    {
+     "word": "sit",
+     "ipa": "sɪt"
+    },
+    {
+     "word": "back",
+     "ipa": "bæk"
+    }
+   ],
+   "stressNote": "Nhấn vào back."
+  },
+  "meanings": [
+   {
+    "vi": "Ngồi ngả lưng thư giãn",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Khoanh tay đứng nhìn, thụ động",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bạn bị chọc ghẹo mà cả đám chỉ ngồi im coi.",
+   "usagePatterns": [
+    {
+     "pattern": "sit back and relax",
+     "note": "Ngả lưng thư giãn.",
+     "example": {
+      "en": "Sit back and relax. I'll cook tonight.",
+      "vi": "Cứ ngả lưng nghỉ đi. Tối nay tôi nấu.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, tương lai với will",
+       "points": [
+        "relax: thư giãn",
+        "cook: nấu ăn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "sit back and watch/let",
+     "note": "Khoanh tay đứng nhìn.",
+     "example": {
+      "en": "I can't sit back and watch him fail.",
+      "vi": "Tôi không thể khoanh tay nhìn anh ấy thất bại.",
+      "grammar": {
+       "structure": "can't + động từ, watch + tân ngữ",
+       "points": [
+        "fail: thất bại",
+        "watch: nhìn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Câu quen thuộc của tiếp viên: Sit back, relax, and enjoy the flight.",
+    "Nghĩa này chê, hay đi với can't, won't, just."
+   ],
+   "commonMistakes": [
+    "Nói “sit behind and relax”. Đúng là sit back."
+   ],
+   "contrasts": [
+    {
+     "phrase": "sit down",
+     "difference": "Sit down là ngồi xuống từ tư thế đứng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "kick back",
+     "nuance": "Nằm ngồi thư giãn."
+    },
+    {
+     "phrase": "do nothing",
+     "nuance": "Không làm gì."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "sit up straight",
+     "nuance": "Ngồi thẳng lưng."
+    },
+    {
+     "phrase": "take action",
+     "nuance": "Hành động."
+    }
+   ],
+   "collocations": [
+    "sit back and relax",
+    "just sit back and enjoy",
+    "sit back and watch",
+    "can't just sit back"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "sat back",
+    "sits back",
+    "sitting back"
+   ],
+   "grammarNote": "Sit bất quy tắc: sit, sat, sat."
+  },
+  "examples": [
+   {
+    "en": "\"Sit back and relax,\" said the dentist, starting a chainsaw.",
+    "vi": "“Cứ ngả lưng thư giãn nha”, ông nha sĩ nói, tay nổ máy cưa.",
+    "grammar": {
+     "structure": "Lời nói trực tiếp, V-ing bổ nghĩa",
+     "points": [
+      "dentist: nha sĩ",
+      "chainsaw: cưa máy"
+     ]
+    }
+   },
+   {
+    "en": "My chair and I sat back at the same time. Only one of us broke.",
+    "vi": "Cái ghế với tôi cùng ngả ra sau. Chỉ một trong hai bị gãy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, one of + đại từ",
+     "points": [
+      "chair: cái ghế",
+      "broke: đã gãy"
+     ]
+    }
+   },
+   {
+    "en": "The cat sits back while I chase the mouse.",
+    "vi": "Con mèo ngả lưng ngồi coi tôi rượt con chuột.",
+    "grammar": {
+     "structure": "Hiện tại đơn, while + mệnh đề",
+     "points": [
+      "chase: rượt theo",
+      "mouse: con chuột"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We can't sit back and let the pigeons win the bakery war.",
+    "vi": "Mình không thể khoanh tay nhìn lũ bồ câu thắng cuộc chiến tiệm bánh.",
+    "grammar": {
+     "structure": "can't + động từ, let + tân ngữ",
+     "points": [
+      "pigeons: bồ câu",
+      "war: cuộc chiến"
+     ]
+    }
+   },
+   {
+    "en": "Dad sat back and enjoyed the fireworks from his own kitchen.",
+    "vi": "Bố ngả lưng ngắm pháo hoa từ chính nhà bếp của mình.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "fireworks: pháo hoa",
+      "kitchen: nhà bếp"
+     ]
+    }
+   },
+   {
+    "en": "Will the captain sit back and relax, or will he land the plane?",
+    "vi": "Cơ trưởng ngả lưng thư giãn, hay sẽ hạ cánh máy bay đây?",
+    "grammar": {
+     "structure": "Câu hỏi với will, lựa chọn với or",
+     "points": [
+      "captain: cơ trưởng",
+      "land: hạ cánh"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Sit back and relax. I'll build the cabinet.",
+      "vi": "Em ngồi nghỉ đi. Để anh ráp tủ."
+     },
+     {
+      "speaker": "B",
+      "en": "Are you sure?",
+      "vi": "Anh chắc không?"
+     },
+     {
+      "speaker": "A",
+      "en": "Done! And I have thirty screws left.",
+      "vi": "Xong! Mà còn dư ba mươi con ốc."
+     },
+     {
+      "speaker": "B",
+      "en": "I'll sit back over there, then.",
+      "vi": "Vậy em ra đằng kia ngồi nghỉ."
+     }
+    ],
+    "grammar": {
+     "structure": "Nhờ ráp tủ",
+     "points": [
+      "cabinet: cái tủ",
+      "screws: con ốc"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "You've done enough work. Now rest and enjoy the show.",
+     "hint": "Dùng Now, and enjoy the show.",
+     "sampleAnswer": "Now sit back and enjoy the show."
+    },
+    {
+     "prompt": "We have to act. We can't just watch this happen.",
+     "hint": "Dùng We can't just, and watch this happen.",
+     "sampleAnswer": "We can't just sit back and watch this happen."
+    },
+    {
+     "prompt": "He leaned into his chair and closed his eyes.",
+     "hint": "Dùng He, in his chair and closed his eyes.",
+     "sampleAnswer": "He sat back in his chair and closed his eyes."
+    }
+   ],
+   "sampleSentences": [
+    "Sit back, grab some popcorn, and enjoy the movie.",
+    "She won't sit back while others do the work."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1678,
+  "phrase": "sleep through",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/slip θru/",
+   "ipaTokens": [
+    {
+     "word": "sleep",
+     "ipa": "slip"
+    },
+    {
+     "word": "through",
+     "ipa": "θru"
+    }
+   ],
+   "stressNote": "Nhấn vào through."
+  },
+  "meanings": [
+   {
+    "vi": "Ngủ say không bị đánh thức",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ngủ một mạch, ngủ xuyên suốt",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đèn ngủ tắt lúc tám giờ, sáng mai em bé mới mở mắt.",
+   "usagePatterns": [
+    {
+     "pattern": "sleep through + tiếng ồn, sự kiện",
+     "note": "Ngủ mà không hay.",
+     "example": {
+      "en": "I slept through my alarm.",
+      "vi": "Tôi ngủ say không nghe báo thức.",
+      "grammar": {
+       "structure": "Quá khứ đơn của sleep",
+       "points": [
+        "alarm: báo thức",
+        "slept: đã ngủ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "sleep through the night",
+     "note": "Ngủ một mạch tới sáng.",
+     "example": {
+      "en": "The baby finally sleeps through the night.",
+      "vi": "Em bé cuối cùng cũng ngủ một mạch tới sáng.",
+      "grammar": {
+       "structure": "Hiện tại đơn, trạng từ finally",
+       "points": [
+        "baby: em bé",
+        "night: đêm"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Lời xin lỗi quen thuộc khi trễ: Sorry, I slept through my alarm.",
+    "Câu cha mẹ có con nhỏ nói nhiều nhất."
+   ],
+   "commonMistakes": [
+    "Nói “sleep over my alarm”. Đúng là sleep through my alarm."
+   ],
+   "contrasts": [
+    {
+     "phrase": "oversleep",
+     "difference": "Oversleep là ngủ quên, dậy trễ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "not hear",
+     "nuance": "Không nghe thấy."
+    },
+    {
+     "phrase": "sleep all night",
+     "nuance": "Ngủ cả đêm."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "wake up to",
+     "nuance": "Thức dậy vì tiếng gì."
+    },
+    {
+     "phrase": "wake up every hour",
+     "nuance": "Cứ một tiếng lại tỉnh."
+    }
+   ],
+   "collocations": [
+    "slept through my alarm",
+    "sleep through the night",
+    "sleep through anything",
+    "slept through the storm"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "slept through",
+    "sleeps through",
+    "sleeping through"
+   ],
+   "grammarNote": "Sleep bất quy tắc: sleep, slept, slept."
+  },
+  "examples": [
+   {
+    "en": "I slept through the alarm, the fire drill, and Tuesday.",
+    "vi": "Tôi ngủ qua luôn báo thức, buổi tập chữa cháy, và cả thứ ba.",
+    "grammar": {
+     "structure": "Quá khứ đơn, liệt kê danh từ",
+     "points": [
+      "drill: buổi diễn tập",
+      "Tuesday: thứ ba"
+     ]
+    }
+   },
+   {
+    "en": "The rooster slept through sunrise. The farm voted him out.",
+    "vi": "Con gà trống ngủ qua luôn bình minh. Cả nông trại bỏ phiếu đuổi nó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, vote + tân ngữ + out",
+     "points": [
+      "sunrise: bình minh",
+      "farm: nông trại"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa slept through the opera, and the opera slept through him.",
+    "vi": "Ông ngủ hết buổi opera, và buổi opera cũng ngủ theo ông.",
+    "grammar": {
+     "structure": "Quá khứ đơn, and + mệnh đề",
+     "points": [
+      "opera: nhạc kịch",
+      "grandpa: ông"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The baby sleeps through the night, and the parents watch him do it.",
+    "vi": "Em bé ngủ một mạch tới sáng, còn bố mẹ thì thức coi bé ngủ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, watch + tân ngữ + động từ",
+     "points": [
+      "parents: bố mẹ",
+      "night: đêm"
+     ]
+    }
+   },
+   {
+    "en": "Our night guard slept through three robberies and one parade.",
+    "vi": "Bảo vệ đêm của tụi tôi ngủ qua ba vụ trộm và một đoàn diễu hành.",
+    "grammar": {
+     "structure": "Quá khứ đơn, liệt kê",
+     "points": [
+      "robberies: vụ trộm",
+      "parade: diễu hành"
+     ]
+    }
+   },
+   {
+    "en": "Did you sleep through the earthquake, or did you cause it?",
+    "vi": "Bạn ngủ say qua trận động đất, hay bạn gây ra nó?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, lựa chọn với or",
+     "points": [
+      "earthquake: động đất",
+      "cause: gây ra"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You're three hours late!",
+      "vi": "Bạn trễ ba tiếng rồi!"
+     },
+     {
+      "speaker": "B",
+      "en": "Sorry, I slept through my alarm.",
+      "vi": "Xin lỗi, tôi ngủ say không nghe báo thức."
+     },
+     {
+      "speaker": "A",
+      "en": "And my nine calls?",
+      "vi": "Còn chín cuộc gọi của tôi?"
+     },
+     {
+      "speaker": "B",
+      "en": "They were in my dream. You sang well.",
+      "vi": "Nó vô giấc mơ của tôi. Bạn hát hay lắm."
+     }
+    ],
+    "grammar": {
+     "structure": "Trễ làm",
+     "points": [
+      "late: trễ",
+      "calls: cuộc gọi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The storm was loud, but my kids didn't wake up.",
+     "hint": "Dùng My kids, the storm.",
+     "sampleAnswer": "My kids slept through the storm."
+    },
+    {
+     "prompt": "I keep waking up at 3 a.m.",
+     "hint": "Dùng I can't.",
+     "sampleAnswer": "I can't sleep through the night."
+    },
+    {
+     "prompt": "He was asleep for the whole movie.",
+     "hint": "Dùng He, the whole movie.",
+     "sampleAnswer": "He slept through the whole movie."
+    }
+   ],
+   "sampleSentences": [
+    "My husband can sleep through anything.",
+    "I took some tea so I could sleep through the night."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1680,
+  "phrase": "stay behind",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/steɪ bəˈhaɪnd/",
+   "ipaTokens": [
+    {
+     "word": "stay",
+     "ipa": "steɪ"
+    },
+    {
+     "word": "behind",
+     "ipa": "bəˈhaɪnd"
+    }
+   ],
+   "stressNote": "Nhấn vào âm sau của behind."
+  },
+  "meanings": [
+   {
+    "vi": "Ở lại sau, nán lại",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cả lớp ùa ra cửa, một người còn ngồi lại cạnh bàn cô giáo.",
+   "usagePatterns": [
+    {
+     "pattern": "stay behind (after + việc)",
+     "note": "Nán lại.",
+     "example": {
+      "en": "Can you stay behind after class?",
+      "vi": "Tan học em ở lại chút được không?",
+      "grammar": {
+       "structure": "Câu hỏi với can, after + danh từ",
+       "points": [
+        "class: lớp học",
+        "after: sau"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "stay behind to + động từ",
+     "note": "Ở lại để làm gì.",
+     "example": {
+      "en": "She stayed behind to help me.",
+      "vi": "Cô ấy ở lại để giúp tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+       "points": [
+        "help: giúp",
+        "stayed: đã ở lại"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Người khác đi rồi, mình còn ở lại. Cũng dùng khi cả nhà đi chơi mà một người ở nhà."
+   ],
+   "commonMistakes": [
+    "Nói “stay behind of the class”. Không có of."
+   ],
+   "contrasts": [
+    {
+     "phrase": "fall behind",
+     "difference": "Fall behind là tụt lại, chậm tiến độ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "hang back",
+     "nuance": "Nán lại."
+    },
+    {
+     "phrase": "remain",
+     "nuance": "Ở lại."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "go ahead",
+     "nuance": "Đi trước."
+    },
+    {
+     "phrase": "leave with everyone",
+     "nuance": "Về cùng mọi người."
+    }
+   ],
+   "collocations": [
+    "stay behind after class",
+    "stayed behind to help",
+    "stay behind with the kids",
+    "had to stay behind"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "stayed behind",
+    "stays behind",
+    "staying behind"
+   ],
+   "grammarNote": "Stay, stayed, stayed. Không có tân ngữ."
+  },
+  "examples": [
+   {
+    "en": "We all went to Paris. My suitcase stayed behind to find itself.",
+    "vi": "Cả nhà đi Paris. Vali của tôi ở lại để tìm chính mình.",
+    "grammar": {
+     "structure": "Quá khứ đơn, đại từ phản thân",
+     "points": [
+      "suitcase: hành lý",
+      "find: tìm"
+     ]
+    }
+   },
+   {
+    "en": "One noodle always stays behind to guard the bowl.",
+    "vi": "Lúc nào cũng có một cọng mì ở lại canh tô.",
+    "grammar": {
+     "structure": "Hiện tại đơn với always, to + động từ",
+     "points": [
+      "noodle: cọng mì",
+      "bowl: cái tô"
+     ]
+    }
+   },
+   {
+    "en": "The geese flew south, but Kevin stayed behind for the football season.",
+    "vi": "Đàn ngỗng bay về nam, mà Kevin ở lại coi mùa bóng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + danh từ",
+     "points": [
+      "geese: con ngỗng",
+      "south: phía nam"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma stayed behind after bingo to count the exits.",
+    "vi": "Bà nán lại sau trò bingo để đếm cửa thoát.",
+    "grammar": {
+     "structure": "Quá khứ đơn, after + danh từ",
+     "points": [
+      "exits: lối ra",
+      "count: đếm"
+     ]
+    }
+   },
+   {
+    "en": "My hair moved on. Only the eyebrows stayed behind.",
+    "vi": "Tóc tôi bỏ đi rồi. Chỉ còn cặp chân mày ở lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ only",
+     "points": [
+      "hair: tóc",
+      "eyebrows: chân mày"
+     ]
+    }
+   },
+   {
+    "en": "Who will stay behind and explain the llama to the police?",
+    "vi": "Ai ở lại giải thích vụ con lạc đà với cảnh sát đây?",
+    "grammar": {
+     "structure": "Câu hỏi với will, hai động từ nối bằng and",
+     "points": [
+      "explain: giải thích",
+      "police: cảnh sát"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Cô giáo và học sinh",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Tim, please stay behind.",
+      "vi": "Tim, em ở lại chút nha."
+     },
+     {
+      "speaker": "B",
+      "en": "Is it about my homework?",
+      "vi": "Về bài tập của em hả cô?"
+     },
+     {
+      "speaker": "A",
+      "en": "Did your dog really eat it?",
+      "vi": "Con chó của em ăn bài thật hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes. He got a B.",
+      "vi": "Dạ. Nó được điểm khá."
+     }
+    ],
+    "grammar": {
+     "structure": "Cuối giờ",
+     "points": [
+      "homework: bài tập",
+      "dog: con chó"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Everyone went home, but I didn't leave because I had to clean.",
+     "hint": "Dùng Everyone went home, but I, to clean.",
+     "sampleAnswer": "Everyone went home, but I stayed behind to clean."
+    },
+    {
+     "prompt": "You go. I'll be here with the baby.",
+     "hint": "Dùng You go. I'll, with the baby.",
+     "sampleAnswer": "You go. I'll stay behind with the baby."
+    },
+    {
+     "prompt": "Two players didn't leave after practice.",
+     "hint": "Dùng Two players, after practice.",
+     "sampleAnswer": "Two players stayed behind after practice."
+    }
+   ],
+   "sampleSentences": [
+    "A few of us stayed behind to talk.",
+    "You don't have to stay behind for me."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1683,
+  "phrase": "tear down",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tɛr daʊn/",
+   "ipaTokens": [
+    {
+     "word": "tear",
+     "ipa": "tɛr"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    }
+   ],
+   "stressNote": "Tear đọc vần với chữ hair. Nhấn vào down."
+  },
+  "meanings": [
+   {
+    "vi": "Phá dỡ, đập bỏ công trình",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tháo rời, mổ xẻ linh kiện máy móc",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Chỉ trích thậm tệ, hạ bệ ai đó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bình luận nối nhau, câu nào cũng chê từ đầu tới chân.",
+   "usagePatterns": [
+    {
+     "pattern": "tear down + công trình",
+     "note": "Phá bỏ.",
+     "example": {
+      "en": "They tore down the old theater.",
+      "vi": "Họ phá bỏ rạp hát cũ rồi.",
+      "grammar": {
+       "structure": "Quá khứ đơn của tear",
+       "points": [
+        "theater: rạp hát",
+        "old: cũ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "tear down + máy",
+     "note": "Rã máy.",
+     "example": {
+      "en": "He tore down the engine to clean it.",
+      "vi": "Anh ấy rã động cơ ra để chùi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+       "points": [
+        "engine: động cơ",
+        "clean: chùi, lau"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "tear + người + down",
+     "note": "Dìm ai xuống.",
+     "example": {
+      "en": "Good friends don't tear you down.",
+      "vi": "Bạn tốt không dìm bạn xuống.",
+      "grammar": {
+       "structure": "Hiện tại đơn, phủ định",
+       "points": [
+        "friends: bạn bè",
+        "good: tốt"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Phá hẳn, không phải sửa. Cũng dùng cho hàng rào, áp phích.",
+    "Từ của thợ máy, dân kỹ thuật.",
+    "Trái nghĩa là build someone up. Hay gặp trong lời khuyên."
+   ],
+   "commonMistakes": [
+    "Viết “teared down”. Quá khứ là tore, phân từ là torn."
+   ],
+   "contrasts": [
+    {
+     "phrase": "tear up",
+     "difference": "Tear up là xé nhỏ, hoặc rưng rưng nước mắt."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "demolish",
+     "nuance": "Phá huỷ."
+    },
+    {
+     "phrase": "take apart",
+     "nuance": "Tháo rời."
+    },
+    {
+     "phrase": "put someone down",
+     "nuance": "Hạ thấp ai."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "build",
+     "nuance": "Xây."
+    },
+    {
+     "phrase": "put together",
+     "nuance": "Ráp lại."
+    },
+    {
+     "phrase": "build someone up",
+     "nuance": "Nâng ai lên."
+    }
+   ],
+   "collocations": [
+    "tear down the wall",
+    "tore down the building",
+    "tear down an engine",
+    "tear people down"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "tore down",
+    "tears down",
+    "tearing down",
+    "torn down",
+    "tear it down",
+    "tore it down",
+    "tear you down",
+    "tear people down",
+    "tear me down",
+    "tore me down",
+    "tear him down",
+    "tear them down",
+    "tearing it down",
+    "tears people down",
+    "tearing people down",
+    "tore him down",
+    "tore the wall down",
+    "tear her down",
+    "tear each other down",
+    "tearing me down"
+   ],
+   "grammarNote": "Tear bất quy tắc: tear, tore, torn."
+  },
+  "examples": [
+   {
+    "en": "The three pigs tore down the brick house for a pool.",
+    "vi": "Ba chú heo phá căn nhà gạch để làm hồ bơi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + danh từ",
+     "points": [
+      "pigs: con heo",
+      "brick: gạch"
+     ]
+    }
+   },
+   {
+    "en": "Dad tore down the toaster and rebuilt it as a smaller toaster.",
+    "vi": "Bố rã cái máy nướng bánh ra, ráp lại thành cái máy nhỏ hơn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so sánh hơn",
+     "points": [
+      "toaster: máy nướng bánh",
+      "rebuilt: đã ráp lại"
+     ]
+    }
+   },
+   {
+    "en": "My mirror tears me down, so I bought a kinder window.",
+    "vi": "Cái gương toàn dìm tôi, nên tôi mua cái cửa sổ tử tế hơn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so + mệnh đề",
+     "points": [
+      "mirror: cái gương",
+      "kinder: tử tế hơn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "They tore down the haunted hotel, and the ghosts are camping.",
+    "vi": "Người ta phá khách sạn ma, và mấy con ma đang đi cắm trại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại tiếp diễn",
+     "points": [
+      "hotel: khách sạn",
+      "camping: cắm trại"
+     ]
+    }
+   },
+   {
+    "en": "The puppy tore down the fence, then waited for applause.",
+    "vi": "Con chó con phá sập hàng rào, rồi ngồi đợi vỗ tay.",
+    "grammar": {
+     "structure": "Quá khứ đơn, then + động từ",
+     "points": [
+      "fence: hàng rào",
+      "applause: tràng vỗ tay"
+     ]
+    }
+   },
+   {
+    "en": "Did you tear down that wall, or did the couch win?",
+    "vi": "Bạn phá bức tường đó, hay là cái ghế sofa thắng?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "wall: bức tường",
+      "win: thắng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I tore down the wall! We have a bigger kitchen!",
+      "vi": "Anh phá bức tường rồi! Bếp mình rộng hơn!"
+     },
+     {
+      "speaker": "B",
+      "en": "That's not our kitchen.",
+      "vi": "Đó đâu phải bếp nhà mình."
+     },
+     {
+      "speaker": "A",
+      "en": "Then who are those people?",
+      "vi": "Vậy mấy người đó là ai?"
+     },
+     {
+      "speaker": "B",
+      "en": "Our neighbors. Wave.",
+      "vi": "Hàng xóm. Vẫy tay đi."
+     }
+    ],
+    "grammar": {
+     "structure": "Sửa nhà",
+     "points": [
+      "wall: bức tường",
+      "neighbors: hàng xóm"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The city is going to destroy the old bridge.",
+     "hint": "Dùng The city is going to, the old bridge.",
+     "sampleAnswer": "The city is going to tear down the old bridge."
+    },
+    {
+     "prompt": "The mechanic took the motor completely apart.",
+     "hint": "Dùng The mechanic, the motor.",
+     "sampleAnswer": "The mechanic tore down the motor."
+    },
+    {
+     "prompt": "Stop criticizing each other so harshly.",
+     "hint": "Dùng Stop, với each other.",
+     "sampleAnswer": "Stop tearing each other down."
+    }
+   ],
+   "sampleSentences": [
+    "They're going to tear down the mall next year.",
+    "She never tears people down. She builds them up."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1684,
+  "phrase": "turn over",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tɝn ˈoʊvɚ/",
+   "ipaTokens": [
+    {
+     "word": "turn",
+     "ipa": "tɝn"
+    },
+    {
+     "word": "over",
+     "ipa": "ˈoʊvɚ"
+    }
+   ],
+   "stressNote": "Nhấn vào over."
+  },
+  "meanings": [
+   {
+    "vi": "Lật lại, trở mặt, bị lật úp",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bàn giao, chuyển giao, giao nộp",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Suy đi tính lại, cân nhắc kỹ",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Nằm nhìn trần nhà, một câu hỏi cứ xoay vòng trong đầu.",
+   "usagePatterns": [
+    {
+     "pattern": "turn over",
+     "note": "Lật qua, trở mình.",
+     "example": {
+      "en": "Turn over the pancakes after two minutes.",
+      "vi": "Hai phút sau thì lật bánh kếp lại.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, after + thời gian",
+       "points": [
+        "pancakes: bánh kếp",
+        "minutes: phút"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "turn + vật/người + over to + ai",
+     "note": "Giao cho ai.",
+     "example": {
+      "en": "I turned the wallet over to the police.",
+      "vi": "Tôi giao cái ví cho cảnh sát.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + người nhận",
+       "points": [
+        "wallet: cái ví",
+        "police: cảnh sát"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "turn + điều gì + over in your mind",
+     "note": "Nghĩ tới nghĩ lui.",
+     "example": {
+      "en": "I turned the idea over in my mind all night.",
+      "vi": "Tôi nghĩ tới nghĩ lui ý đó cả đêm.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "idea: ý tưởng",
+        "mind: tâm trí"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho bánh, tờ giấy, xe, thuyền, cả người đang ngủ.",
+    "Trang trọng hơn give. Hay gặp với cảnh sát, công việc, quyền điều hành.",
+    "Thường có in my mind phía sau cho rõ nghĩa."
+   ],
+   "commonMistakes": [
+    "Nói “turn over it”. Đại từ đứng giữa: turn it over."
+   ],
+   "contrasts": [
+    {
+     "phrase": "turn around",
+     "difference": "Turn around là quay người lại, đổi chiều."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "flip",
+     "nuance": "Lật."
+    },
+    {
+     "phrase": "hand over",
+     "nuance": "Giao nộp."
+    },
+    {
+     "phrase": "think over",
+     "nuance": "Suy nghĩ kỹ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "leave as is",
+     "nuance": "Để nguyên vậy."
+    },
+    {
+     "phrase": "keep",
+     "nuance": "Giữ lại."
+    },
+    {
+     "phrase": "decide on the spot",
+     "nuance": "Quyết ngay tại chỗ."
+    }
+   ],
+   "collocations": [
+    "turn over the page",
+    "turn it over",
+    "turn it over to the police",
+    "turn it over in my mind"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "turned over",
+    "turns over",
+    "turning over",
+    "turn it over",
+    "turned it over",
+    "turned the wallet over",
+    "turned the idea over",
+    "turn him over",
+    "turned him over",
+    "turn the page over",
+    "turn them over",
+    "turned the question over",
+    "turning it over",
+    "turned herself over",
+    "turn the card over",
+    "turned me over",
+    "turns it over",
+    "turned the company over",
+    "turned the turtle over",
+    "turn the steaks over"
+   ],
+   "grammarNote": "Turn, turned, turned. Tách được: turn it over."
+  },
+  "examples": [
+   {
+    "en": "I turned over in bed and met the dog's elbow.",
+    "vi": "Tôi trở mình trên giường, và gặp ngay cái cùi chỏ con chó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "bed: cái giường",
+      "elbow: cùi chỏ"
+     ]
+    }
+   },
+   {
+    "en": "The boss turned the company over to his parrot. Sales went up.",
+    "vi": "Sếp giao công ty lại cho con vẹt. Doanh số tăng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + người nhận",
+     "points": [
+      "company: công ty",
+      "sales: doanh số"
+     ]
+    }
+   },
+   {
+    "en": "We turned the turtle over, and he had notes on the bottom.",
+    "vi": "Tụi tôi lật con rùa lại, và dưới bụng nó có ghi chú.",
+    "grammar": {
+     "structure": "Quá khứ đơn, and + mệnh đề",
+     "points": [
+      "turtle: con rùa",
+      "notes: ghi chú"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandpa turned the question over in his mind until lunch turned cold.",
+    "vi": "Ông nghĩ tới nghĩ lui câu hỏi cho tới khi bữa trưa nguội ngắt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, until + mệnh đề",
+     "points": [
+      "question: câu hỏi",
+      "cold: nguội, lạnh"
+     ]
+    }
+   },
+   {
+    "en": "My brother turned over the board game. He was winning, too.",
+    "vi": "Em tôi lật úp bàn cờ. Mà nó đang thắng nữa chứ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, quá khứ tiếp diễn",
+     "points": [
+      "board: bàn cờ",
+      "winning: đang thắng"
+     ]
+    }
+   },
+   {
+    "en": "Should I turn over the evidence, or finish eating it first?",
+    "vi": "Tôi nên giao nộp bằng chứng, hay ăn cho xong đã?",
+    "grammar": {
+     "structure": "Câu hỏi với should, finish + V-ing",
+     "points": [
+      "evidence: bằng chứng",
+      "finish: hoàn thành"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Đầu bếp và phụ bếp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you turn over the steaks?",
+      "vi": "Lật thịt chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes, chef. I turned them over to a dog.",
+      "vi": "Dạ rồi. Em giao lại cho một con chó."
+     },
+     {
+      "speaker": "A",
+      "en": "You what?",
+      "vi": "Cái gì?"
+     },
+     {
+      "speaker": "B",
+      "en": "He had a badge.",
+      "vi": "Nó có đeo phù hiệu mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Nướng thịt",
+     "points": [
+      "steaks: miếng bít tết",
+      "grill: vỉ nướng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Flip the paper and write your name on the back.",
+     "hint": "Dùng, the paper and write your name on the back.",
+     "sampleAnswer": "Turn over the paper and write your name on the back."
+    },
+    {
+     "prompt": "She gave the documents to her lawyer.",
+     "hint": "Dùng She, the documents to her lawyer.",
+     "sampleAnswer": "She turned over the documents to her lawyer."
+    },
+    {
+     "prompt": "I kept thinking about his offer.",
+     "hint": "Dùng I kept, dùng his offer, in my mind.",
+     "sampleAnswer": "I kept turning over his offer in my mind."
+    }
+   ],
+   "sampleSentences": [
+    "The boat turned over in the storm.",
+    "He turned the business over to his daughter."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1687,
+  "phrase": "speak out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/spik aʊt/",
+   "ipaTokens": [
+    {
+     "word": "speak",
+     "ipa": "spik"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Lên tiếng công khai, bày tỏ quan điểm",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Một người bước ra khỏi đám đông im lặng, cầm lấy micro.",
+   "usagePatterns": [
+    {
+     "pattern": "speak out against + điều gì",
+     "note": "Lên tiếng phản đối.",
+     "example": {
+      "en": "Many doctors spoke out against the plan.",
+      "vi": "Nhiều bác sĩ lên tiếng phản đối kế hoạch.",
+      "grammar": {
+       "structure": "Quá khứ đơn, against + danh từ",
+       "points": [
+        "doctors: bác sĩ",
+        "plan: kế hoạch"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "speak out about/on + điều gì",
+     "note": "Lên tiếng về chuyện gì.",
+     "example": {
+      "en": "She spoke out about unfair pay.",
+      "vi": "Cô ấy lên tiếng về chuyện trả lương bất công.",
+      "grammar": {
+       "structure": "Quá khứ đơn, about + danh từ",
+       "points": [
+        "unfair: bất công",
+        "pay: tiền lương"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ngụ ý cần can đảm, nói trước nhiều người. Hay gặp trong tin tức."
+   ],
+   "commonMistakes": [
+    "Nói “speak out loud” khi muốn nói lên tiếng. Speak out loud chỉ là nói thành tiếng."
+   ],
+   "contrasts": [
+    {
+     "phrase": "speak up",
+     "difference": "Speak up là nói to lên, hoặc dám nói trong nhóm nhỏ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "voice your opinion",
+     "nuance": "Nêu ý kiến."
+    },
+    {
+     "phrase": "take a stand",
+     "nuance": "Tỏ rõ lập trường."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "stay silent",
+     "nuance": "Im lặng."
+    },
+    {
+     "phrase": "look the other way",
+     "nuance": "Làm ngơ."
+    }
+   ],
+   "collocations": [
+    "speak out against violence",
+    "brave enough to speak out",
+    "speak out about the problem",
+    "afraid to speak out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "spoke out",
+    "speaks out",
+    "speaking out",
+    "spoken out"
+   ],
+   "grammarNote": "Speak bất quy tắc: speak, spoke, spoken."
+  },
+  "examples": [
+   {
+    "en": "The broccoli finally spoke out about being steamed.",
+    "vi": "Bông cải xanh cuối cùng cũng lên tiếng về vụ bị hấp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, about + being + phân từ",
+     "points": [
+      "broccoli: bông cải xanh",
+      "steamed: bị hấp"
+     ]
+    }
+   },
+   {
+    "en": "My uncle speaks out against salad at every wedding.",
+    "vi": "Chú tôi lên tiếng phản đối rau trộn ở mọi đám cưới.",
+    "grammar": {
+     "structure": "Hiện tại đơn, against + danh từ",
+     "points": [
+      "salad: rau trộn",
+      "wedding: đám cưới"
+     ]
+    }
+   },
+   {
+    "en": "The mime wanted to speak out, but there were rules.",
+    "vi": "Anh diễn kịch câm muốn lên tiếng, mà nghề có luật.",
+    "grammar": {
+     "structure": "Quá khứ đơn, there were + danh từ",
+     "points": [
+      "mime: diễn viên kịch câm",
+      "rules: luật lệ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Our goldfish spoke out about the plastic castle. Bubbles, mostly.",
+    "vi": "Con cá vàng lên tiếng về cái lâu đài nhựa. Chủ yếu là bong bóng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ mostly",
+     "points": [
+      "goldfish: cá vàng",
+      "bubbles: bong bóng"
+     ]
+    }
+   },
+   {
+    "en": "Grandma spoke out for longer naps and shorter sermons.",
+    "vi": "Bà lên tiếng đòi ngủ trưa dài hơn và bài giảng ngắn hơn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so sánh hơn",
+     "points": [
+      "naps: giấc ngủ trưa",
+      "sermons: bài giảng đạo"
+     ]
+    }
+   },
+   {
+    "en": "Who will speak out for the last slice of pizza?",
+    "vi": "Ai sẽ lên tiếng vì miếng pizza cuối cùng đây?",
+    "grammar": {
+     "structure": "Câu hỏi với will, for + danh từ",
+     "points": [
+      "slice: miếng",
+      "last: cuối cùng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Someone has to speak out about these chairs.",
+      "vi": "Phải có người lên tiếng về mấy cái ghế này."
+     },
+     {
+      "speaker": "B",
+      "en": "You're so brave.",
+      "vi": "Bạn can đảm ghê."
+     },
+     {
+      "speaker": "A",
+      "en": "I meant you.",
+      "vi": "Ý tôi là bạn đó."
+     },
+     {
+      "speaker": "B",
+      "en": "I can't. I built them.",
+      "vi": "Không được. Tôi đóng mấy cái ghế đó mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Trong phòng họp",
+     "points": [
+      "chairs: cái ghế",
+      "brave: can đảm"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The actor publicly criticized the new law.",
+     "hint": "Dùng The actor, against the new law.",
+     "sampleAnswer": "The actor spoke out against the new law."
+    },
+    {
+     "prompt": "People were too scared to say anything in public.",
+     "hint": "Dùng People were too scared to.",
+     "sampleAnswer": "People were too scared to speak out."
+    },
+    {
+     "prompt": "Thank you for talking publicly about this problem.",
+     "hint": "Dùng Thank you for, about this problem.",
+     "sampleAnswer": "Thank you for speaking out about this problem."
+    }
+   ],
+   "sampleSentences": [
+    "It takes courage to speak out.",
+    "More parents are speaking out about school lunches."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1688,
+  "phrase": "talk over",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tɔk ˈoʊvɚ/",
+   "ipaTokens": [
+    {
+     "word": "talk",
+     "ipa": "tɔk"
+    },
+    {
+     "word": "over",
+     "ipa": "ˈoʊvɚ"
+    }
+   ],
+   "stressNote": "Nhấn vào over."
+  },
+  "meanings": [
+   {
+    "vi": "Bàn bạc, thảo luận kỹ lưỡng",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Nói át lời, nói chen ngang người khác",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Một người vừa mở miệng, giọng kia đã trùm lên.",
+   "usagePatterns": [
+    {
+     "pattern": "talk + điều gì + over (with + người)",
+     "note": "Bàn kỹ với ai.",
+     "example": {
+      "en": "I need to talk it over with my wife.",
+      "vi": "Tôi cần bàn với vợ đã.",
+      "grammar": {
+       "structure": "Hiện tại đơn, need to + động từ",
+       "points": [
+        "wife: vợ",
+        "need: cần"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "talk over + người",
+     "note": "Nói át lời ai.",
+     "example": {
+      "en": "He always talks over me in meetings.",
+      "vi": "Họp hành anh ấy cứ nói át lời tôi.",
+      "grammar": {
+       "structure": "Hiện tại đơn với always",
+       "points": [
+        "meetings: cuộc họp",
+        "always: luôn luôn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Câu rất hay dùng khi chưa muốn quyết định liền.",
+    "Nghĩa này không tách: talk over me. Nghĩa bàn bạc thì tách: talk it over."
+   ],
+   "commonMistakes": [
+    "Nói “talk over it” khi muốn bàn. Đúng là talk it over."
+   ],
+   "contrasts": [
+    {
+     "phrase": "talk down to",
+     "difference": "Talk down to là nói giọng kẻ cả với ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "discuss",
+     "nuance": "Thảo luận."
+    },
+    {
+     "phrase": "interrupt",
+     "nuance": "Ngắt lời."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "decide alone",
+     "nuance": "Tự quyết một mình."
+    },
+    {
+     "phrase": "let someone finish",
+     "nuance": "Để ai nói cho hết."
+    }
+   ],
+   "collocations": [
+    "talk it over",
+    "talk it over with your family",
+    "stop talking over me",
+    "talk over the plan"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "talk it over",
+    "talked it over",
+    "talking it over",
+    "talked over",
+    "talks over",
+    "talking over",
+    "talk this over",
+    "talk things over",
+    "talked things over",
+    "talk that over"
+   ],
+   "grammarNote": "Talk, talked, talked. Đại từ it đứng giữa: talk it over."
+  },
+  "examples": [
+   {
+    "en": "We talked it over with the cow. She wants to stay a cow.",
+    "vi": "Tụi tôi bàn chuyện đó với con bò. Nó muốn cứ làm bò.",
+    "grammar": {
+     "structure": "Quá khứ đơn, want to + động từ",
+     "points": [
+      "cow: con bò",
+      "stay: giữ nguyên"
+     ]
+    }
+   },
+   {
+    "en": "My GPS talks over my mother, and only one of them says \"turn left.\"",
+    "vi": "Máy chỉ đường nói át lời mẹ tôi, và chỉ một bên nói “rẽ trái”.",
+    "grammar": {
+     "structure": "Hiện tại đơn, one of + đại từ",
+     "points": [
+      "mother: mẹ",
+      "left: bên trái"
+     ]
+    }
+   },
+   {
+    "en": "The twins talk things over by pulling the same toy.",
+    "vi": "Hai đứa sinh đôi bàn bạc bằng cách giành nhau món đồ chơi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, by + V-ing",
+     "points": [
+      "twins: cặp sinh đôi",
+      "pulling: kéo"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Two parrots talked over each other until the pirate retired.",
+    "vi": "Hai con vẹt nói át nhau cho tới khi tên cướp biển về hưu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, until + mệnh đề",
+     "points": [
+      "parrots: con vẹt",
+      "retired: về hưu"
+     ]
+    }
+   },
+   {
+    "en": "I'll talk it over with my stomach and call you back.",
+    "vi": "Để tôi bàn lại với cái bụng rồi gọi bạn sau.",
+    "grammar": {
+     "structure": "Tương lai với will, hai động từ nối bằng and",
+     "points": [
+      "stomach: cái bụng",
+      "call: gọi"
+     ]
+    }
+   },
+   {
+    "en": "Can we talk this over before you marry the vending machine?",
+    "vi": "Mình bàn kỹ chuyện này trước khi bạn cưới cái máy bán nước được không?",
+    "grammar": {
+     "structure": "Câu hỏi với can, before + mệnh đề",
+     "points": [
+      "marry: cưới",
+      "machine: cái máy"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Người bán xe và khách",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "So, do you want the car?",
+      "vi": "Vậy anh lấy xe chứ?"
+     },
+     {
+      "speaker": "B",
+      "en": "Let me talk it over with my wife.",
+      "vi": "Để tôi bàn với vợ đã."
+     },
+     {
+      "speaker": "A",
+      "en": "Is she here?",
+      "vi": "Chị có ở đây không?"
+     },
+     {
+      "speaker": "B",
+      "en": "She's in the trunk, testing the button.",
+      "vi": "Đang trong cốp xe, thử cái nút bấm."
+     }
+    ],
+    "grammar": {
+     "structure": "Mua xe",
+     "points": [
+      "wife: vợ",
+      "button: nút bấm"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Let's discuss the price at lunch.",
+     "hint": "Dùng Let's, the price at lunch.",
+     "sampleAnswer": "Let's talk over the price at lunch."
+    },
+    {
+     "prompt": "Please let her finish. Don't interrupt her.",
+     "hint": "Dùng Please let her finish. Don't.",
+     "sampleAnswer": "Please let her finish. Don't talk over her."
+    },
+    {
+     "prompt": "We discussed it and decided to stay.",
+     "hint": "Dùng We, and decided to stay, dùng it.",
+     "sampleAnswer": "We talked it over and decided to stay."
+    }
+   ],
+   "sampleSentences": [
+    "Take the weekend and talk it over.",
+    "Sorry, I didn't mean to talk over you."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1689,
+  "phrase": "talk through",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tɔk θru/",
+   "ipaTokens": [
+    {
+     "word": "talk",
+     "ipa": "tɔk"
+    },
+    {
+     "word": "through",
+     "ipa": "θru"
+    }
+   ],
+   "stressNote": "Nhấn vào through."
+  },
+  "meanings": [
+   {
+    "vi": "Hướng dẫn, giải thích từng bước cặn kẽ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Thảo luận, bàn bạc kỹ lưỡng",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hai ly trà, từng chuyện một được lôi ra nói cho hết.",
+   "usagePatterns": [
+    {
+     "pattern": "talk + người + through + việc",
+     "note": "Chỉ ai từng bước.",
+     "example": {
+      "en": "She talked me through the recipe.",
+      "vi": "Cô ấy chỉ tôi từng bước công thức nấu.",
+      "grammar": {
+       "structure": "Quá khứ đơn, hai tân ngữ",
+       "points": [
+        "recipe: công thức nấu ăn",
+        "talked: đã nói"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "talk + vấn đề + through",
+     "note": "Nói cho hết lẽ.",
+     "example": {
+      "en": "We should talk this through.",
+      "vi": "Mình nên nói chuyện này cho rõ ràng.",
+      "grammar": {
+       "structure": "should + động từ, tân ngữ đứng giữa",
+       "points": [
+        "should: nên",
+        "this: chuyện này"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay gặp qua điện thoại, tổng đài hỗ trợ.",
+    "Gần với talk over, nhưng nhấn vào việc gỡ từng khúc mắc."
+   ],
+   "commonMistakes": [
+    "Nói “talk me the steps through”. Đúng thứ tự: talk me through the steps."
+   ],
+   "contrasts": [
+    {
+     "phrase": "talk into",
+     "difference": "Talk someone into là dụ, thuyết phục ai làm gì."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "walk someone through",
+     "nuance": "Dẫn ai qua từng bước."
+    },
+    {
+     "phrase": "hash out",
+     "nuance": "Bàn cho ra lẽ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "let someone figure it out",
+     "nuance": "Để ai tự mò."
+    },
+    {
+     "phrase": "avoid the subject",
+     "nuance": "Né chuyện."
+    }
+   ],
+   "collocations": [
+    "talk me through it",
+    "talked her through the steps",
+    "talk it through",
+    "talk through the problem"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "talk it through",
+    "talk me through",
+    "talked me through",
+    "talk him through",
+    "talked him through",
+    "talk you through",
+    "talked her through",
+    "talk her through",
+    "talk this through",
+    "talked it through",
+    "talked through",
+    "talks me through",
+    "talking me through",
+    "talks you through",
+    "talking it through",
+    "talk things through",
+    "talks him through",
+    "talked us through",
+    "talk us through",
+    "talks through"
+   ],
+   "grammarNote": "Talk, talked, talked. Người đứng ngay sau talk."
+  },
+  "examples": [
+   {
+    "en": "Grandma talked me through the soup. Step one was \"sit down.\"",
+    "vi": "Bà chỉ tôi từng bước nấu súp. Bước một là “ngồi xuống”.",
+    "grammar": {
+     "structure": "Quá khứ đơn, quá khứ đơn của be",
+     "points": [
+      "soup: súp",
+      "step: bước"
+     ]
+    }
+   },
+   {
+    "en": "A pilot talked the goose through its first landing.",
+    "vi": "Một phi công chỉ con ngỗng từng bước hạ cánh lần đầu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai tân ngữ",
+     "points": [
+      "pilot: phi công",
+      "goose: con ngỗng"
+     ]
+    }
+   },
+   {
+    "en": "The bomb squad talked Dad through opening the pickle jar.",
+    "vi": "Đội gỡ bom chỉ bố từng bước mở hũ dưa chua.",
+    "grammar": {
+     "structure": "Quá khứ đơn, through + V-ing",
+     "points": [
+      "squad: đội",
+      "pickle: dưa chua"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My wife and I talked it through, and the cat got the bed.",
+    "vi": "Vợ chồng tôi nói cho ra lẽ, và con mèo được cái giường.",
+    "grammar": {
+     "structure": "Quá khứ đơn, and + mệnh đề",
+     "points": [
+      "bed: cái giường",
+      "wife: vợ"
+     ]
+    }
+   },
+   {
+    "en": "Tech support talked me through turning it on. It was a brick.",
+    "vi": "Hỗ trợ kỹ thuật chỉ tôi từng bước bật máy. Đó là cục gạch.",
+    "grammar": {
+     "structure": "Quá khứ đơn, through + V-ing",
+     "points": [
+      "support: sự hỗ trợ",
+      "brick: cục gạch"
+     ]
+    }
+   },
+   {
+    "en": "Can you talk me through this kiss, or should I read the manual?",
+    "vi": "Bạn chỉ tôi từng bước nụ hôn này được không, hay tôi nên đọc sách hướng dẫn?",
+    "grammar": {
+     "structure": "Câu hỏi với can, câu hỏi với should",
+     "points": [
+      "kiss: nụ hôn",
+      "manual: sách hướng dẫn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Con gái gọi cho mẹ",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Mom, talk me through the roast chicken.",
+      "vi": "Mẹ ơi, chỉ con từng bước món gà nướng đi."
+     },
+     {
+      "speaker": "B",
+      "en": "Okay. First, turn on the oven.",
+      "vi": "Được. Đầu tiên bật lò lên."
+     },
+     {
+      "speaker": "A",
+      "en": "The chicken won't sit still.",
+      "vi": "Con gà không chịu ngồi yên."
+     },
+     {
+      "speaker": "B",
+      "en": "Honey, go to the store.",
+      "vi": "Con yêu, ra tiệm mua gà đi con."
+     }
+    ],
+    "grammar": {
+     "structure": "Nấu gà",
+     "points": [
+      "chicken: con gà",
+      "oven: lò nướng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He explained the form to me step by step.",
+     "hint": "Dùng He, the form.",
+     "sampleAnswer": "He talked me through the form."
+    },
+    {
+     "prompt": "Let's discuss the problem until it's solved.",
+     "hint": "Dùng Let's, the problem.",
+     "sampleAnswer": "Let's talk through the problem."
+    },
+    {
+     "prompt": "The nurse explained every step to her.",
+     "hint": "Dùng The nurse, every step.",
+     "sampleAnswer": "The nurse talked her through every step."
+    }
+   ],
+   "sampleSentences": [
+    "Could you talk me through the process?",
+    "I'm glad we talked it through."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

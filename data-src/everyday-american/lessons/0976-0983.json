@@ -1,0 +1,2164 @@
+[
+ {
+  "id": 976,
+  "phrase": "head in the sand",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Nói về người khác",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/hɛd ɪn ðə sænd/",
+   "ipaTokens": [
+    {
+     "word": "head",
+     "ipa": "hɛd"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "sand",
+     "ipa": "sænd"
+    }
+   ],
+   "stressNote": "Nhấn vào head và sand."
+  },
+  "meanings": [
+   {
+    "vi": "Trốn tránh thực tế, phớt lờ vấn đề",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Con đà điểu cắm đầu xuống cát, tưởng không nhìn thì chuyện biến mất.",
+   "usagePatterns": [
+    {
+     "pattern": "have/bury your head in the sand",
+     "note": "Làm ngơ vấn đề.",
+     "example": {
+      "en": "He has his head in the sand about his debt.",
+      "vi": "Anh ấy làm ngơ khoản nợ của mình.",
+      "grammar": {
+       "structure": "Hiện tại đơn, about + danh từ",
+       "points": [
+        "debt: khoản nợ",
+        "about: về"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "stick your head in the sand",
+     "note": "Chọn cách trốn tránh.",
+     "example": {
+      "en": "Don't stick your head in the sand.",
+      "vi": "Đừng trốn tránh thực tế.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định",
+       "points": [
+        "stick: cắm",
+        "Don't: đừng"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Đổi tính từ sở hữu: my, his, their heads.",
+    "Thật ra đà điểu không hề chôn đầu xuống cát."
+   ],
+   "commonMistakes": [
+    "Nói “head under the sand”. Cụm cố định dùng in."
+   ],
+   "contrasts": [
+    {
+     "phrase": "head in the clouds",
+     "difference": "Head in the clouds là mơ mộng trên mây."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "ignore the problem",
+     "nuance": "Lờ vấn đề đi."
+    },
+    {
+     "phrase": "look the other way",
+     "nuance": "Ngoảnh mặt làm ngơ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "face the music",
+     "nuance": "Đối mặt hậu quả."
+    },
+    {
+     "phrase": "face facts",
+     "nuance": "Nhìn thẳng sự thật."
+    }
+   ],
+   "collocations": [
+    "bury your head in the sand",
+    "keep his head in the sand",
+    "heads in the sand",
+    "stop burying your head in the sand"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "heads in the sand"
+   ],
+   "grammarNote": "Nhiều người thì nói their heads in the sand."
+  },
+  "examples": [
+   {
+    "en": "My bank called, but my head in the sand can't hear phones.",
+    "vi": "Ngân hàng gọi, mà cái đầu cắm dưới cát của tôi không nghe điện thoại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, can't + động từ",
+     "points": [
+      "bank: ngân hàng",
+      "phones: điện thoại"
+     ]
+    }
+   },
+   {
+    "en": "The ostrich keeps his head in the sand to avoid family photos.",
+    "vi": "Con đà điểu cắm đầu xuống cát để né chụp hình gia đình.",
+    "grammar": {
+     "structure": "Hiện tại đơn, to + động từ chỉ mục đích",
+     "points": [
+      "ostrich: đà điểu",
+      "avoid: né tránh"
+     ]
+    }
+   },
+   {
+    "en": "Dad has his head in the sand about the size of his pants.",
+    "vi": "Bố làm ngơ chuyện cỡ quần của mình.",
+    "grammar": {
+     "structure": "Hiện tại đơn, about + danh từ",
+     "points": [
+      "size: kích cỡ",
+      "pants: quần"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She buried her head in the sand, and a crab gave her advice.",
+    "vi": "Cô ấy cắm đầu trốn dưới cát, và một con cua cho lời khuyên.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "crab: con cua",
+      "advice: lời khuyên"
+     ]
+    }
+   },
+   {
+    "en": "The mayor sticks his head in the sand whenever the bridge squeaks.",
+    "vi": "Cứ cây cầu kêu cót két là ông thị trưởng làm ngơ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề whenever",
+     "points": [
+      "mayor: thị trưởng",
+      "bridge: cây cầu"
+     ]
+    }
+   },
+   {
+    "en": "Is your head in the sand, or did you drop an earring?",
+    "vi": "Bạn đang trốn tránh thực tế hay làm rơi bông tai?",
+    "grammar": {
+     "structure": "Câu hỏi với be và quá khứ đơn",
+     "points": [
+      "earring: bông tai",
+      "drop: làm rơi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The car is making a strange noise.",
+      "vi": "Xe kêu tiếng gì lạ quá."
+     },
+     {
+      "speaker": "B",
+      "en": "I don't hear it anymore.",
+      "vi": "Anh đâu còn nghe nữa."
+     },
+     {
+      "speaker": "A",
+      "en": "You turned up the radio. That's a head in the sand.",
+      "vi": "Anh vặn to radio mà. Vậy là trốn tránh thực tế đó."
+     },
+     {
+      "speaker": "B",
+      "en": "What? I can't hear you.",
+      "vi": "Gì? Anh không nghe em nói."
+     }
+    ],
+    "grammar": {
+     "structure": "Tiếng động lạ trên xe",
+     "points": [
+      "noise: tiếng ồn",
+      "radio: máy phát thanh"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He refuses to see that his business is failing.",
+     "hint": "Dùng He's burying, about his business.",
+     "sampleAnswer": "He's burying his head in the sand about his business."
+    },
+    {
+     "prompt": "We can't ignore climate change.",
+     "hint": "Dùng We can't bury, about climate change.",
+     "sampleAnswer": "We can't bury our heads in the sand about climate change."
+    },
+    {
+     "prompt": "Stop pretending the problem isn't there.",
+     "hint": "Dùng Stop keeping, your.",
+     "sampleAnswer": "Stop keeping your head in the sand."
+    }
+   ],
+   "sampleSentences": [
+    "I had my head in the sand for years.",
+    "You can't just stick your head in the sand."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 977,
+  "phrase": "lay down the law",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/leɪ daʊn ðə lɔ/",
+   "ipaTokens": [
+    {
+     "word": "lay",
+     "ipa": "leɪ"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "law",
+     "ipa": "lɔ"
+    }
+   ],
+   "stressNote": "Nhấn vào down và law."
+  },
+  "meanings": [
+   {
+    "vi": "Siết chặt kỷ luật, áp đặt luật lệ",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đập tay xuống bàn: từ nay trong nhà này là phải như vậy.",
+   "usagePatterns": [
+    {
+     "pattern": "lay down the law (with/to + người)",
+     "note": "Ra lệnh rõ ràng.",
+     "example": {
+      "en": "Mom laid down the law with us.",
+      "vi": "Mẹ siết kỷ luật với tụi tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn của lay",
+       "points": [
+        "Mom: mẹ",
+        "with: với"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "lay down the law about + chuyện gì",
+     "note": "Đặt luật về chuyện gì.",
+     "example": {
+      "en": "She laid down the law about bedtime.",
+      "vi": "Cô ấy đặt luật rõ ràng về giờ đi ngủ.",
+      "grammar": {
+       "structure": "Quá khứ đơn, about + danh từ",
+       "points": [
+        "bedtime: giờ đi ngủ",
+        "about: về"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Người nói là cha mẹ, sếp, thầy cô. Giọng cương quyết."
+   ],
+   "commonMistakes": [
+    "Viết “lied down the law”. Quá khứ của lay là laid."
+   ],
+   "contrasts": [
+    {
+     "phrase": "lay down",
+     "difference": "Lay down một mình là đặt xuống."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "put your foot down",
+     "nuance": "Kiên quyết không nhường."
+    },
+    {
+     "phrase": "set the rules",
+     "nuance": "Đặt ra luật."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "let things slide",
+     "nuance": "Bỏ qua cho."
+    },
+    {
+     "phrase": "go easy on",
+     "nuance": "Nhẹ tay với."
+    }
+   ],
+   "collocations": [
+    "lay down the law with the kids",
+    "time to lay down the law",
+    "laid down the law about phones",
+    "lay down the law at home"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "laid down the law",
+    "laying down the law",
+    "lays down the law",
+    "lay the law down",
+    "laid the law down"
+   ],
+   "grammarNote": "Lay bất quy tắc: lay, laid, laid."
+  },
+  "examples": [
+   {
+    "en": "Grandma laid down the law: no ghosts at the dinner table.",
+    "vi": "Bà ra luật: không có ma ở bàn ăn.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "ghosts: con ma",
+      "table: cái bàn"
+     ]
+    }
+   },
+   {
+    "en": "The kitten lays down the law, and the big dog takes notes.",
+    "vi": "Con mèo con ra lệnh, còn con chó to ghi chép.",
+    "grammar": {
+     "structure": "Hiện tại đơn, ngôi thứ ba",
+     "points": [
+      "kitten: mèo con",
+      "notes: ghi chú"
+     ]
+    }
+   },
+   {
+    "en": "Dad laid down the law about snacks with chocolate on his chin.",
+    "vi": "Bố đặt luật cấm ăn vặt mà cằm dính đầy sô cô la.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "snacks: đồ ăn vặt",
+      "chin: cái cằm"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The librarian laid down the law without making a sound.",
+    "vi": "Cô thủ thư siết kỷ luật mà không phát ra một tiếng động.",
+    "grammar": {
+     "structure": "Quá khứ đơn, without + V-ing",
+     "points": [
+      "librarian: thủ thư",
+      "sound: âm thanh"
+     ]
+    }
+   },
+   {
+    "en": "The sheriff is laying down the law, but his horse disagrees.",
+    "vi": "Cảnh sát trưởng đang ra luật, mà con ngựa của ông không đồng ý.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, hiện tại đơn",
+     "points": [
+      "sheriff: cảnh sát trưởng",
+      "disagrees: không đồng ý"
+     ]
+    }
+   },
+   {
+    "en": "Who laid down the law about dancing with the mop?",
+    "vi": "Ai ra luật cấm nhảy với cây lau nhà vậy?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn với who",
+     "points": [
+      "mop: cây lau nhà",
+      "dancing: nhảy múa"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You need to lay down the law with the kids.",
+      "vi": "Anh phải siết kỷ luật với tụi nhỏ đi."
+     },
+     {
+      "speaker": "B",
+      "en": "I did. No tablets after nine.",
+      "vi": "Anh làm rồi. Sau chín giờ cấm máy tính bảng."
+     },
+     {
+      "speaker": "A",
+      "en": "And? Are they asleep?",
+      "vi": "Rồi sao? Tụi nó ngủ chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "They took mine.",
+      "vi": "Tụi nó tịch thu máy của anh."
+     }
+    ],
+    "grammar": {
+     "structure": "Con thức khuya",
+     "points": [
+      "tablet: máy tính bảng",
+      "asleep: ngủ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The new coach gave the team very strict rules.",
+     "hint": "Dùng The new coach, with the team, quá khứ.",
+     "sampleAnswer": "The new coach laid down the law with the team."
+    },
+    {
+     "prompt": "My dad was very firm about homework.",
+     "hint": "Dùng My dad, about homework, quá khứ.",
+     "sampleAnswer": "My dad laid down the law about homework."
+    },
+    {
+     "prompt": "It's time to be strict about being late.",
+     "hint": "Dùng It's time to, about being late.",
+     "sampleAnswer": "It's time to lay down the law about being late."
+    }
+   ],
+   "sampleSentences": [
+    "I had to lay down the law at home.",
+    "Our boss laid down the law this morning."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 978,
+  "phrase": "get your head out of the clouds",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡɛt jɚ hɛd aʊt əv ðə klaʊdz/",
+   "ipaTokens": [
+    {
+     "word": "get",
+     "ipa": "ɡɛt"
+    },
+    {
+     "word": "your",
+     "ipa": "jɚ"
+    },
+    {
+     "word": "head",
+     "ipa": "hɛd"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    },
+    {
+     "word": "of",
+     "ipa": "əv"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "clouds",
+     "ipa": "klaʊdz"
+    }
+   ],
+   "stressNote": "Nhấn vào head và clouds. Out of đọc nối."
+  },
+  "meanings": [
+   {
+    "vi": "Bớt mơ mộng đi, trở về với thực tế",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Nắm chân kéo cái đầu đang bay lơ lửng xuống lại mặt đất.",
+   "usagePatterns": [
+    {
+     "pattern": "Get your head out of the clouds!",
+     "note": "Tỉnh lại đi.",
+     "example": {
+      "en": "Get your head out of the clouds and study!",
+      "vi": "Bớt mơ mộng đi, lo học bài!",
+      "grammar": {
+       "structure": "Câu mệnh lệnh nối bằng and",
+       "points": [
+        "study: học bài",
+        "and: và"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "have your head in the clouds",
+     "note": "Đang mơ mộng.",
+     "example": {
+      "en": "He always has his head in the clouds.",
+      "vi": "Lúc nào anh ấy cũng mơ mộng trên mây.",
+      "grammar": {
+       "structure": "Hiện tại đơn với always",
+       "points": [
+        "always: luôn luôn",
+        "his: của anh ấy"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nghe như mắng yêu. Với người lạ thì khá thô."
+   ],
+   "commonMistakes": [
+    "Nói “get your head off the clouds”. Dùng out of."
+   ],
+   "contrasts": [
+    {
+     "phrase": "on cloud nine",
+     "difference": "On cloud nine là sung sướng tột cùng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "come back to earth",
+     "nuance": "Trở về mặt đất."
+    },
+    {
+     "phrase": "wake up",
+     "nuance": "Tỉnh lại đi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "dream big",
+     "nuance": "Cứ mơ lớn."
+    },
+    {
+     "phrase": "daydream",
+     "nuance": "Mơ mộng."
+    }
+   ],
+   "collocations": [
+    "get your head out of the clouds and focus",
+    "get his head out of the clouds",
+    "I need to get my head out of the clouds",
+    "get your head out of the clouds for once"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "get my head out of the clouds",
+    "get his head out of the clouds",
+    "get her head out of the clouds",
+    "got her head out of the clouds",
+    "get their heads out of the clouds",
+    "got his head out of the clouds",
+    "gets his head out of the clouds",
+    "head in the clouds",
+    "heads out of the clouds"
+   ],
+   "grammarNote": "Đổi your thành my, his, her. Nhiều người thì heads."
+  },
+  "examples": [
+   {
+    "en": "Pilots never get their heads out of the clouds. It's the job.",
+    "vi": "Phi công chẳng bao giờ rời được đám mây. Nghề nó vậy.",
+    "grammar": {
+     "structure": "Hiện tại đơn với never",
+     "points": [
+      "pilots: phi công",
+      "job: công việc"
+     ]
+    }
+   },
+   {
+    "en": "The giraffe got his head out of the clouds and hit a lamp.",
+    "vi": "Con hươu cao cổ rút đầu khỏi mây rồi đụng cái đèn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "giraffe: hươu cao cổ",
+      "lamp: cây đèn"
+     ]
+    }
+   },
+   {
+    "en": "Get your head out of the clouds, Romeo. The balcony is closed.",
+    "vi": "Tỉnh mộng đi, Romeo. Ban công đóng cửa rồi.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh",
+     "points": [
+      "balcony: ban công",
+      "closed: đóng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She got her head out of the clouds and finally paid the rent.",
+    "vi": "Cô ấy thôi mơ mộng và cuối cùng cũng trả tiền nhà.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "rent: tiền thuê nhà",
+      "finally: cuối cùng"
+     ]
+    }
+   },
+   {
+    "en": "I'd get my head out of the clouds, but the view is great.",
+    "vi": "Tôi cũng muốn về thực tế lắm, mà trên này cảnh đẹp quá.",
+    "grammar": {
+     "structure": "would + động từ, but + mệnh đề",
+     "points": [
+      "view: khung cảnh",
+      "great: tuyệt"
+     ]
+    }
+   },
+   {
+    "en": "When will Santa get his head out of the clouds and buy a car?",
+    "vi": "Chừng nào ông già Noel mới bớt bay bổng mà mua xe hơi?",
+    "grammar": {
+     "structure": "Câu hỏi tương lai với when",
+     "points": [
+      "Santa: ông già Noel",
+      "car: xe hơi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Thầy giáo và học sinh",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Get your head out of the clouds, Leo.",
+      "vi": "Bớt mơ mộng đi, Leo."
+     },
+     {
+      "speaker": "B",
+      "en": "Sorry. What was the question?",
+      "vi": "Em xin lỗi. Câu hỏi là gì ạ?"
+     },
+     {
+      "speaker": "A",
+      "en": "What's nine times six?",
+      "vi": "Chín nhân sáu bằng mấy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Are penguins allowed to answer?",
+      "vi": "Chim cánh cụt được trả lời không thầy?"
+     }
+    ],
+    "grammar": {
+     "structure": "Giờ toán",
+     "points": [
+      "question: câu hỏi",
+      "penguin: chim cánh cụt"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Stop dreaming and focus on your job.",
+     "hint": "Dùng Get, and focus on your job.",
+     "sampleAnswer": "Get your head out of the clouds and focus on your job."
+    },
+    {
+     "prompt": "My brother is a dreamer. He should be more realistic.",
+     "hint": "Dùng My brother needs to.",
+     "sampleAnswer": "My brother needs to get his head out of the clouds."
+    },
+    {
+     "prompt": "I've been daydreaming too much. I need to be practical.",
+     "hint": "Dùng I need to.",
+     "sampleAnswer": "I need to get my head out of the clouds."
+    }
+   ],
+   "sampleSentences": [
+    "Hey, get your head out of the clouds!",
+    "I need to get my head out of the clouds and work."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 979,
+  "phrase": "carry over",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈkɛri ˈoʊvɚ/",
+   "ipaTokens": [
+    {
+     "word": "carry",
+     "ipa": "ˈkɛri"
+    },
+    {
+     "word": "over",
+     "ipa": "ˈoʊvɚ"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của mỗi từ. Đọc nối liền."
+  },
+  "meanings": [
+   {
+    "vi": "Chuyển tiếp, cộng dồn sang kỳ sau",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Kéo dài thêm, ảnh hưởng lan sang",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Nhớ sang hàng kế tiếp khi cộng nhân",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Viết con số nhỏ xíu trên đầu cột bên trái.",
+   "usagePatterns": [
+    {
+     "pattern": "carry over (to/into + kỳ sau)",
+     "note": "Chuyển sang.",
+     "example": {
+      "en": "Vacation days carry over to next year.",
+      "vi": "Ngày phép được cộng dồn sang năm sau.",
+      "grammar": {
+       "structure": "Hiện tại đơn, to + danh từ",
+       "points": [
+        "vacation: kỳ nghỉ",
+        "next year: năm sau"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "carry over into + chỗ khác",
+     "note": "Lan sang.",
+     "example": {
+      "en": "Work stress carries over into my weekend.",
+      "vi": "Căng thẳng công việc lan sang cả cuối tuần.",
+      "grammar": {
+       "structure": "Hiện tại đơn, into + danh từ",
+       "points": [
+        "stress: căng thẳng",
+        "weekend: cuối tuần"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "carry over the + số",
+     "note": "Nhớ mấy.",
+     "example": {
+      "en": "Write the five and carry over the one.",
+      "vi": "Viết năm, nhớ một.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh nối bằng and",
+       "points": [
+        "write: viết",
+        "five: số năm"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho ngày phép, số dư, điểm, nợ, dữ liệu điện thoại.",
+    "Danh từ là a carryover.",
+    "Người Mỹ hay nói gọn carry the one."
+   ],
+   "commonMistakes": [
+    "Nói “carry over for next month”. Dùng to hoặc into."
+   ],
+   "contrasts": [
+    {
+     "phrase": "carry on",
+     "difference": "Carry on là tiếp tục."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "roll over",
+     "nuance": "Chuyển sang kỳ sau."
+    },
+    {
+     "phrase": "spill over",
+     "nuance": "Tràn sang."
+    },
+    {
+     "phrase": "carry the one",
+     "nuance": "Nhớ một."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "expire",
+     "nuance": "Hết hạn, mất luôn."
+    },
+    {
+     "phrase": "stay separate",
+     "nuance": "Tách bạch."
+    },
+    {
+     "phrase": "borrow",
+     "nuance": "Mượn, trong phép trừ."
+    }
+   ],
+   "collocations": [
+    "carry over to next month",
+    "carry over into your personal life",
+    "unused days carry over",
+    "carry over the two"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "carries over",
+    "carried over",
+    "carrying over"
+   ],
+   "grammarNote": "Đổi y thành i: carries over, carried over."
+  },
+  "examples": [
+   {
+    "en": "My unused naps carry over to the next meeting.",
+    "vi": "Số giấc ngủ trưa chưa dùng được cộng dồn sang cuộc họp sau.",
+    "grammar": {
+     "structure": "Hiện tại đơn, to + danh từ",
+     "points": [
+      "unused: chưa dùng",
+      "meeting: cuộc họp"
+     ]
+    }
+   },
+   {
+    "en": "I forgot to carry over the one, so we ordered ninety pizzas.",
+    "vi": "Tôi quên nhớ một, thế là đặt nhầm chín mươi cái pizza.",
+    "grammar": {
+     "structure": "Quá khứ đơn, forget to + động từ",
+     "points": [
+      "forgot: đã quên",
+      "ordered: đã đặt"
+     ]
+    }
+   },
+   {
+    "en": "Her love of whistles carried over into marriage.",
+    "vi": "Tình yêu còi của cô ấy lan sang tận đời sống hôn nhân.",
+    "grammar": {
+     "structure": "Quá khứ đơn, into + danh từ",
+     "points": [
+      "whistles: cái còi",
+      "marriage: hôn nhân"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Christmas cookies carry over into my January pants.",
+    "vi": "Bánh quy Giáng sinh theo tôi vào tận chiếc quần tháng giêng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, into + danh từ",
+     "points": [
+      "cookies: bánh quy",
+      "pants: quần"
+     ]
+    }
+   },
+   {
+    "en": "The argument carried over from Monday, with snacks and guest speakers.",
+    "vi": "Cuộc cãi nhau kéo dài từ thứ hai, có đồ ăn vặt với cả diễn giả khách mời.",
+    "grammar": {
+     "structure": "Quá khứ đơn, from + mốc thời gian",
+     "points": [
+      "argument: cuộc cãi nhau",
+      "speakers: diễn giả"
+     ]
+    }
+   },
+   {
+    "en": "Do good hair days carry over if I skip Tuesday?",
+    "vi": "Tôi bỏ qua thứ ba thì ngày tóc đẹp có được cộng dồn không?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, mệnh đề if",
+     "points": [
+      "skip: bỏ qua",
+      "hair: tóc"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Do sick days carry over to next year?",
+      "vi": "Ngày nghỉ bệnh có cộng dồn sang năm sau không?"
+     },
+     {
+      "speaker": "B",
+      "en": "No, you lose them in December.",
+      "vi": "Không, hết tháng mười hai là mất."
+     },
+     {
+      "speaker": "A",
+      "en": "Then I feel a cold coming, for eleven days.",
+      "vi": "Vậy tôi thấy sắp bị cảm, tận mười một ngày."
+     },
+     {
+      "speaker": "B",
+      "en": "Funny. The dentist's office called for you, too.",
+      "vi": "Lạ ghê. Phòng nha sĩ cũng vừa gọi bạn đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Hỏi về ngày phép",
+     "points": [
+      "December: tháng mười hai",
+      "dentist: nha sĩ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Data you don't use moves to the next month.",
+     "hint": "Dùng Unused data, the next month.",
+     "sampleAnswer": "Unused data carries over to the next month."
+    },
+    {
+     "prompt": "His bad mood at work affects his home life.",
+     "hint": "Dùng His bad mood, his home life.",
+     "sampleAnswer": "His bad mood carries over into his home life."
+    },
+    {
+     "prompt": "Eight plus six is fourteen. Write four and remember one.",
+     "hint": "Dùng Write the four, then, the one.",
+     "sampleAnswer": "Write the four, then carry over the one."
+    }
+   ],
+   "sampleSentences": [
+    "Do my points carry over?",
+    "Don't let work carry over into dinner."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 980,
+  "phrase": "pull through",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Thành công, thất bại, may rủi",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pʊl θru/",
+   "ipaTokens": [
+    {
+     "word": "pull",
+     "ipa": "pʊl"
+    },
+    {
+     "word": "through",
+     "ipa": "θru"
+    }
+   ],
+   "stressNote": "Nhấn vào through."
+  },
+  "meanings": [
+   {
+    "vi": "Qua khỏi nguy kịch, hồi phục sức khỏe",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Vượt qua giai đoạn khó khăn, thử thách",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Kéo nhau từng bước qua đường hầm tối, thấy ánh sáng ở cuối.",
+   "usagePatterns": [
+    {
+     "pattern": "someone will pull through",
+     "note": "Sẽ qua khỏi.",
+     "example": {
+      "en": "The doctors say he'll pull through.",
+      "vi": "Bác sĩ nói anh ấy sẽ qua khỏi.",
+      "grammar": {
+       "structure": "Tương lai với will",
+       "points": [
+        "doctors: bác sĩ",
+        "say: nói"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pull through + giai đoạn khó",
+     "note": "Vượt qua.",
+     "example": {
+      "en": "We pulled through a hard winter.",
+      "vi": "Tụi tôi vượt qua một mùa đông khó khăn.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "winter: mùa đông",
+        "hard: khó khăn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pull someone through",
+     "note": "Giúp ai vượt qua.",
+     "example": {
+      "en": "Her friends pulled her through.",
+      "vi": "Bạn bè giúp cô ấy vượt qua.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "friends: bạn bè",
+        "her: cô ấy"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho bệnh nặng, tai nạn, không dùng cho cảm vặt trừ khi đùa.",
+    "Come through cũng gần nghĩa này."
+   ],
+   "commonMistakes": [
+    "Nói “pull over it”. Pull over là tấp xe vào lề."
+   ],
+   "contrasts": [
+    {
+     "phrase": "pull off",
+     "difference": "Pull off là làm được chuyện khó."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "recover",
+     "nuance": "Hồi phục."
+    },
+    {
+     "phrase": "get through",
+     "nuance": "Vượt qua."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "take a turn for the worse",
+     "nuance": "Trở nặng."
+    },
+    {
+     "phrase": "give up",
+     "nuance": "Bỏ cuộc."
+    }
+   ],
+   "collocations": [
+    "pull through surgery",
+    "she'll pull through",
+    "help him pull through",
+    "pull through a tough time"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "pulled through",
+    "pulling through",
+    "pulls through",
+    "pulled her through",
+    "pulled him through",
+    "pull us through",
+    "pull me through",
+    "pull him through",
+    "pulled me through",
+    "pulled us through",
+    "pulls me through",
+    "pulls us through"
+   ],
+   "grammarNote": "Theo quy tắc: pulled through."
+  },
+  "examples": [
+   {
+    "en": "The cactus pulled through, no thanks to Dad's hugs.",
+    "vi": "Cây xương rồng qua khỏi, dù chẳng nhờ gì mấy cái ôm của bố.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "cactus: cây xương rồng",
+      "hugs: cái ôm"
+     ]
+    }
+   },
+   {
+    "en": "My phone fell in soup, but the doctor says it'll pull through.",
+    "vi": "Điện thoại tôi rớt vào súp, nhưng bác sĩ nói nó sẽ qua khỏi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, tương lai với will",
+     "points": [
+      "soup: món súp",
+      "fell: đã rớt"
+     ]
+    }
+   },
+   {
+    "en": "Chocolate pulls me through every family reunion.",
+    "vi": "Sô cô la giúp tôi vượt qua mọi buổi họp mặt gia đình.",
+    "grammar": {
+     "structure": "Hiện tại đơn, tân ngữ đứng giữa",
+     "points": [
+      "chocolate: sô cô la",
+      "reunion: buổi họp mặt"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The snowman won't pull through. It's June.",
+    "vi": "Người tuyết không qua khỏi đâu. Tháng sáu rồi.",
+    "grammar": {
+     "structure": "Tương lai phủ định, hiện tại đơn",
+     "points": [
+      "snowman: người tuyết",
+      "June: tháng sáu"
+     ]
+    }
+   },
+   {
+    "en": "We pulled through the long meeting by sharing one mint.",
+    "vi": "Tụi tôi sống sót qua cuộc họp dài nhờ chia nhau một viên kẹo bạc hà.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + V-ing",
+     "points": [
+      "sharing: chia nhau",
+      "mint: kẹo bạc hà"
+     ]
+    }
+   },
+   {
+    "en": "Will the sofa pull through after Uncle Bob's visit?",
+    "vi": "Chú Bob tới chơi xong cái ghế sô pha có qua khỏi không?",
+    "grammar": {
+     "structure": "Câu hỏi với will, after + danh từ",
+     "points": [
+      "sofa: ghế sô pha",
+      "visit: chuyến thăm"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How's Grandpa's truck?",
+      "vi": "Xe tải của ông sao rồi?"
+     },
+     {
+      "speaker": "B",
+      "en": "The mechanic thinks it'll pull through.",
+      "vi": "Thợ máy nói chắc sẽ qua khỏi."
+     },
+     {
+      "speaker": "A",
+      "en": "And how's Grandpa?",
+      "vi": "Còn ông thì sao?"
+     },
+     {
+      "speaker": "B",
+      "en": "He's holding its mirror.",
+      "vi": "Ông đang nắm kính chiếu hậu của nó."
+     }
+    ],
+    "grammar": {
+     "structure": "Ở tiệm sửa xe",
+     "points": [
+      "mechanic: thợ máy",
+      "truck: xe tải"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She was very sick, but she survived.",
+     "hint": "Dùng She was very sick, but she, quá khứ.",
+     "sampleAnswer": "She was very sick, but she pulled through."
+    },
+    {
+     "prompt": "Our company survived a difficult year.",
+     "hint": "Dùng Our company, a difficult year, quá khứ.",
+     "sampleAnswer": "Our company pulled through a difficult year."
+    },
+    {
+     "prompt": "My family helped me survive the divorce.",
+     "hint": "Dùng My family, the divorce, quá khứ, me.",
+     "sampleAnswer": "My family pulled me through the divorce."
+    }
+   ],
+   "sampleSentences": [
+    "I know you'll pull through.",
+    "He's strong. He'll pull through."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 981,
+  "phrase": "man the grill",
+  "level": "B",
+  "type": "collocation",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/mæn ðə ɡrɪl/",
+   "ipaTokens": [
+    {
+     "word": "man",
+     "ipa": "mæn"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "grill",
+     "ipa": "ɡrɪl"
+    }
+   ],
+   "stressNote": "Nhấn vào man và grill."
+  },
+  "meanings": [
+   {
+    "vi": "Đứng bếp nướng, phụ trách nướng đồ ăn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tạp dề, kẹp gắp thịt, khói bay mù, đứng canh từng miếng.",
+   "usagePatterns": [
+    {
+     "pattern": "man the grill",
+     "note": "Lo phần nướng.",
+     "example": {
+      "en": "Dad mans the grill every Sunday.",
+      "vi": "Chủ nhật nào bố cũng đứng bếp nướng.",
+      "grammar": {
+       "structure": "Hiện tại đơn, ngôi thứ ba",
+       "points": [
+        "every: mỗi",
+        "Sunday: chủ nhật"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be manning the grill",
+     "note": "Đang lo bếp nướng.",
+     "example": {
+      "en": "Who's manning the grill tonight?",
+      "vi": "Tối nay ai lo bếp nướng?",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn, câu hỏi với who",
+       "points": [
+        "tonight: tối nay",
+        "who: ai"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Man còn đi với vị trí khác: man the front desk, man the phones.",
+    "Man ở đây là động từ, ai cũng làm được, không riêng đàn ông.",
+    "Muốn trung tính thì nói run the grill, staff the desk."
+   ],
+   "commonMistakes": [
+    "Nói “man on the grill”. Man đi thẳng với tân ngữ."
+   ],
+   "contrasts": [
+    {
+     "phrase": "grill someone",
+     "difference": "Grill someone là tra hỏi dồn dập."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "run the grill",
+     "nuance": "Lo bếp nướng."
+    },
+    {
+     "phrase": "do the grilling",
+     "nuance": "Phụ trách nướng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "order takeout",
+     "nuance": "Gọi đồ về."
+    },
+    {
+     "phrase": "sit back",
+     "nuance": "Ngồi chơi."
+    }
+   ],
+   "collocations": [
+    "man the grill tonight",
+    "mans the grill",
+    "while Dad mans the grill",
+    "ask him to man the grill"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "mans the grill",
+    "manned the grill",
+    "manning the grill"
+   ],
+   "grammarNote": "Man gấp đôi chữ n: manned, manning."
+  },
+  "examples": [
+   {
+    "en": "The penguin manned the grill in a full tuxedo.",
+    "vi": "Con chim cánh cụt đứng bếp nướng trong bộ lễ phục chỉnh tề.",
+    "grammar": {
+     "structure": "Quá khứ đơn, in + trang phục",
+     "points": [
+      "penguin: chim cánh cụt",
+      "tuxedo: bộ lễ phục"
+     ]
+    }
+   },
+   {
+    "en": "My uncle mans the grill like he's landing a plane.",
+    "vi": "Chú tôi đứng bếp nướng mà như đang hạ cánh máy bay.",
+    "grammar": {
+     "structure": "Hiện tại đơn, like + mệnh đề",
+     "points": [
+      "uncle: chú, bác",
+      "plane: máy bay"
+     ]
+    }
+   },
+   {
+    "en": "A vegan manned the grill, and the carrots were terrified.",
+    "vi": "Một người ăn chay đứng bếp nướng, làm mấy củ cà rốt hoảng hồn.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "carrots: củ cà rốt",
+      "terrified: sợ hãi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma is manning the grill, and the firemen are bringing buns.",
+    "vi": "Bà đang đứng bếp nướng, và lính cứu hoả đang mang bánh mì tới.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "firemen: lính cứu hoả",
+      "buns: bánh mì tròn"
+     ]
+    }
+   },
+   {
+    "en": "He manned the grill for six hours and served one hot dog.",
+    "vi": "Anh ấy đứng bếp nướng sáu tiếng, dọn ra đúng một cái xúc xích.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + khoảng thời gian",
+     "points": [
+      "served: dọn ra",
+      "hours: giờ"
+     ]
+    }
+   },
+   {
+    "en": "Can the dragon man the grill, or is that cheating?",
+    "vi": "Để con rồng đứng nướng được không, hay vậy là ăn gian?",
+    "grammar": {
+     "structure": "Câu hỏi với can và be",
+     "points": [
+      "dragon: con rồng",
+      "cheating: gian lận"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Can you man the grill while I set the table?",
+      "vi": "Anh đứng bếp nướng trong lúc em dọn bàn nha?"
+     },
+     {
+      "speaker": "B",
+      "en": "Sure. I love this job.",
+      "vi": "Được. Anh thích việc này lắm."
+     },
+     {
+      "speaker": "A",
+      "en": "Why is there so much smoke?",
+      "vi": "Sao nhiều khói vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "I'm hiding from the guests.",
+      "vi": "Anh đang trốn khách mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Tiệc ngoài sân",
+     "points": [
+      "smoke: khói",
+      "guests: khách"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I'll do the grilling tonight.",
+     "hint": "Dùng I'll, tonight.",
+     "sampleAnswer": "I'll man the grill tonight."
+    },
+    {
+     "prompt": "Who was cooking the burgers at the party?",
+     "hint": "Dùng Who was, at the party?",
+     "sampleAnswer": "Who was manning the grill at the party?"
+    },
+    {
+     "prompt": "My brother cooked the steaks outside all afternoon.",
+     "hint": "Dùng My brother, all afternoon, quá khứ.",
+     "sampleAnswer": "My brother manned the grill all afternoon."
+    }
+   ],
+   "sampleSentences": [
+    "I'll man the grill. You make the salad.",
+    "Who wants to man the grill?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 982,
+  "phrase": "to shadow",
+  "level": "B",
+  "type": "other",
+  "situations": [
+   "Công việc & học tập",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tə ˈʃædoʊ/",
+   "ipaTokens": [
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "shadow",
+     "ipa": "ˈʃædoʊ"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của shadow."
+  },
+  "meanings": [
+   {
+    "vi": "Đi theo học việc, quan sát công việc",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Theo dõi, bám đuôi ai đó bí mật",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Nghe và nói đuổi theo để luyện phát âm",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tai vừa nghe, miệng nói theo ngay, chậm hơn nửa nhịp.",
+   "usagePatterns": [
+    {
+     "pattern": "shadow + người",
+     "note": "Đi theo học việc.",
+     "example": {
+      "en": "She shadowed a nurse for a week.",
+      "vi": "Cô ấy đi theo một y tá học việc cả tuần.",
+      "grammar": {
+       "structure": "Quá khứ đơn, for + khoảng thời gian",
+       "points": [
+        "nurse: y tá",
+        "week: tuần"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "shadow + nghi phạm",
+     "note": "Theo dõi bí mật.",
+     "example": {
+      "en": "A detective shadowed him all day.",
+      "vi": "Một thám tử bám theo anh ấy cả ngày.",
+      "grammar": {
+       "structure": "Quá khứ đơn, all + thời gian",
+       "points": [
+        "detective: thám tử",
+        "all day: cả ngày"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "shadow + bài nói, người nói",
+     "note": "Nói đuổi.",
+     "example": {
+      "en": "I shadow a podcast every morning.",
+      "vi": "Sáng nào tôi cũng nói đuổi theo một podcast.",
+      "grammar": {
+       "structure": "Hiện tại đơn, every + thời gian",
+       "points": [
+        "podcast: chương trình phát thanh trên mạng",
+        "morning: buổi sáng"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Danh từ là job shadowing.",
+    "Hay gặp trong phim trinh thám, tin tức.",
+    "Người học ngoại ngữ gọi cách này là shadowing."
+   ],
+   "commonMistakes": [
+    "Nói “shadow after him”. Shadow đi thẳng với tân ngữ."
+   ],
+   "contrasts": [
+    {
+     "phrase": "shade",
+     "difference": "Shade là bóng râm, shadow là cái bóng có hình."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "observe",
+     "nuance": "Quan sát."
+    },
+    {
+     "phrase": "tail",
+     "nuance": "Bám đuôi."
+    },
+    {
+     "phrase": "repeat along",
+     "nuance": "Đọc theo."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "train someone",
+     "nuance": "Đào tạo ai."
+    },
+    {
+     "phrase": "lose someone",
+     "nuance": "Cắt đuôi ai."
+    },
+    {
+     "phrase": "read silently",
+     "nuance": "Đọc thầm."
+    }
+   ],
+   "collocations": [
+    "shadow a doctor",
+    "shadow your boss for a day",
+    "shadow a suspect",
+    "shadow native speakers"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "shadow",
+    "shadowed",
+    "shadowing",
+    "shadows"
+   ],
+   "grammarNote": "Theo quy tắc: shadowed, shadowing."
+  },
+  "examples": [
+   {
+    "en": "I shadowed a lion tamer. Now I shadow a nurse, on a stretcher.",
+    "vi": "Tôi đi theo học nghề thuần sư tử. Giờ tôi nằm cáng theo cô y tá.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "lion: sư tử",
+      "stretcher: cái cáng"
+     ]
+    }
+   },
+   {
+    "en": "The spy shadowed the wrong man and learned to bake.",
+    "vi": "Điệp viên bám nhầm người, rồi học được nghề làm bánh.",
+    "grammar": {
+     "structure": "Quá khứ đơn, learn to + động từ",
+     "points": [
+      "spy: điệp viên",
+      "bake: nướng bánh"
+     ]
+    }
+   },
+   {
+    "en": "My parrot shadows me perfectly, including the snoring.",
+    "vi": "Con vẹt nói đuổi theo tôi rất chuẩn, kể cả tiếng ngáy.",
+    "grammar": {
+     "structure": "Hiện tại đơn, including + danh từ",
+     "points": [
+      "parrot: con vẹt",
+      "snoring: tiếng ngáy"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "A duck has been shadowing the mayor since the bread speech.",
+    "vi": "Có con vịt cứ bám theo ông thị trưởng từ sau bài phát biểu về bánh mì.",
+    "grammar": {
+     "structure": "Hiện tại hoàn thành tiếp diễn, since + danh từ",
+     "points": [
+      "mayor: thị trưởng",
+      "bread: bánh mì"
+     ]
+    }
+   },
+   {
+    "en": "The intern shadows Bob, and Bob shadows the coffee machine.",
+    "vi": "Thực tập sinh đi theo Bob, còn Bob đi theo cái máy pha cà phê.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "intern: thực tập sinh",
+      "machine: cái máy"
+     ]
+    }
+   },
+   {
+    "en": "Can I shadow you today, or is it bath time?",
+    "vi": "Hôm nay tôi đi theo học việc được không, hay tới giờ tắm rồi?",
+    "grammar": {
+     "structure": "Câu hỏi với can",
+     "points": [
+      "bath: tắm bồn",
+      "today: hôm nay"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Quản lý và nhân viên mới",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Today you'll shadow Karen.",
+      "vi": "Hôm nay em đi theo Karen học việc."
+     },
+     {
+      "speaker": "B",
+      "en": "Great. What does she do?",
+      "vi": "Dạ được. Chị ấy làm gì vậy?"
+     },
+     {
+      "speaker": "A",
+      "en": "Nobody is sure. Take notes.",
+      "vi": "Không ai chắc cả. Nhớ ghi chép."
+     },
+     {
+      "speaker": "B",
+      "en": "So far it's four lunches.",
+      "vi": "Tới giờ là bốn bữa trưa rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Ngày đầu đi làm",
+     "points": [
+      "notebook: sổ tay",
+      "lunch: bữa trưa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I followed a chef for a day to learn the job.",
+     "hint": "Dùng I, a chef, for a day, quá khứ.",
+     "sampleAnswer": "I shadowed a chef for a day."
+    },
+    {
+     "prompt": "The police secretly followed the suspect.",
+     "hint": "Dùng The police, the suspect, quá khứ.",
+     "sampleAnswer": "The police shadowed the suspect."
+    },
+    {
+     "prompt": "I repeat after native speakers right as they talk.",
+     "hint": "Dùng I, native speakers, to practice.",
+     "sampleAnswer": "I shadow native speakers to practice."
+    }
+   ],
+   "sampleSentences": [
+    "Could I shadow you for a day?",
+    "I shadow English videos to improve my accent."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 983,
+  "phrase": "to dish out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tə dɪʃ aʊt/",
+   "ipaTokens": [
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "dish",
+     "ipa": "dɪʃ"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Dish nối sang out."
+  },
+  "meanings": [
+   {
+    "vi": "Phân phát, ban phát nhiều hay tùy tiện",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Múc, chia thức ăn ra bát đĩa",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cái muôi múc đều từng tô, chuyền quanh bàn.",
+   "usagePatterns": [
+    {
+     "pattern": "dish out + lời khuyên, phạt, tiền",
+     "note": "Phát tràn lan.",
+     "example": {
+      "en": "He dishes out advice to everyone.",
+      "vi": "Anh ấy gặp ai cũng khuyên bảo.",
+      "grammar": {
+       "structure": "Hiện tại đơn, to + người",
+       "points": [
+        "advice: lời khuyên",
+        "everyone: mọi người"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "can dish it out but can't take it",
+     "note": "Chê người thì được, bị chê thì giận.",
+     "example": {
+      "en": "You can dish it out, but you can't take it.",
+      "vi": "Bạn chọc người ta thì được, bị chọc lại thì giận.",
+      "grammar": {
+       "structure": "can và can't + động từ",
+       "points": [
+        "take: chịu được",
+        "but: nhưng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "dish out + món ăn",
+     "note": "Múc ra chia.",
+     "example": {
+      "en": "Grandma dished out the stew.",
+      "vi": "Bà múc món hầm ra chia.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "stew: món hầm",
+        "Grandma: bà"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay đi với advice, punishment, insults, compliments.",
+    "Nghĩa này cũng nói dish up."
+   ],
+   "commonMistakes": [
+    "Nói “dish off advice”. Dùng out."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dish on someone",
+     "difference": "Dish on someone là kể chuyện hậu trường về ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "hand out",
+     "nuance": "Phát ra."
+    },
+    {
+     "phrase": "serve",
+     "nuance": "Dọn ra, phục vụ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "hold back",
+     "nuance": "Giữ lại."
+    },
+    {
+     "phrase": "clear the table",
+     "nuance": "Dọn bàn."
+    }
+   ],
+   "collocations": [
+    "dish out advice",
+    "dish out punishment",
+    "dish out compliments",
+    "dish out the soup"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "dishes out",
+    "dished out",
+    "dishing out",
+    "dish it out",
+    "dished it out",
+    "dishing it out"
+   ],
+   "grammarNote": "Theo quy tắc: dishes out, dished out."
+  },
+  "examples": [
+   {
+    "en": "The fortune cookie dished out advice and then crumbled.",
+    "vi": "Bánh may mắn ban phát lời khuyên rồi vỡ vụn.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "crumbled: vỡ vụn",
+      "then: rồi"
+     ]
+    }
+   },
+   {
+    "en": "Our gym teacher dishes out compliments like they cost money.",
+    "vi": "Thầy thể dục khen ai cũng dè dặt như phải trả tiền.",
+    "grammar": {
+     "structure": "Hiện tại đơn, like + mệnh đề",
+     "points": [
+      "compliments: lời khen",
+      "cost: tốn"
+     ]
+    }
+   },
+   {
+    "en": "Dad dished out the lasagna with a snow shovel.",
+    "vi": "Bố dùng xẻng xúc tuyết để chia món lasagna.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + công cụ",
+     "points": [
+      "lasagna: mì lá nướng",
+      "shovel: cái xẻng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The queen is dishing out free castles. The line is medium.",
+    "vi": "Nữ hoàng đang phát lâu đài miễn phí. Hàng chờ cũng vừa vừa.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, hiện tại đơn",
+     "points": [
+      "queen: nữ hoàng",
+      "castles: lâu đài"
+     ]
+    }
+   },
+   {
+    "en": "My cat can dish it out, but she cries when I meow back.",
+    "vi": "Con mèo chọc tôi thì được, tôi kêu lại thì nó khóc.",
+    "grammar": {
+     "structure": "can + động từ, mệnh đề when",
+     "points": [
+      "cries: khóc",
+      "meow: kêu meo meo"
+     ]
+    }
+   },
+   {
+    "en": "Who's dishing out parking tickets at a funeral?",
+    "vi": "Ai lại đi phát giấy phạt đậu xe ở đám tang vậy?",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, câu hỏi với who",
+     "points": [
+      "funeral: đám tang",
+      "tickets: giấy phạt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Is that a shirt or a tablecloth?",
+      "vi": "Đó là áo hay khăn trải bàn vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Is that a haircut or an accident?",
+      "vi": "Đó là kiểu tóc hay tai nạn vậy?"
+     },
+     {
+      "speaker": "A",
+      "en": "Hey, that hurt.",
+      "vi": "Ê, đau nha."
+     },
+     {
+      "speaker": "B",
+      "en": "You dish it out all day. Now it's my turn.",
+      "vi": "Bạn chọc người ta cả ngày rồi. Giờ tới lượt tôi."
+     }
+    ],
+    "grammar": {
+     "structure": "Chọc nhau",
+     "points": [
+      "shirt: áo sơ mi",
+      "tablecloth: khăn trải bàn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The judge gave heavy fines to all of them.",
+     "hint": "Dùng The judge, heavy fines, quá khứ.",
+     "sampleAnswer": "The judge dished out heavy fines."
+    },
+    {
+     "prompt": "Can you put the rice on the plates?",
+     "hint": "Dùng Can you, the rice?",
+     "sampleAnswer": "Can you dish out the rice?"
+    },
+    {
+     "prompt": "She gives compliments to everybody.",
+     "hint": "Dùng She, compliments, to everybody.",
+     "sampleAnswer": "She dishes out compliments to everybody."
+    }
+   ],
+   "sampleSentences": [
+    "Sit down. I'll dish out the soup.",
+    "He loves to dish it out."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

@@ -51,6 +51,7 @@ SPOKEN = [
     (r"20/20", "twenty twenty"),
     (r"\bRSVPed\b", "R S V peed"),
     (r"\bRSVPs\b", "R S V peas"),
+    (r"\bTGIF\b", "T G I F"),
     (r"\bbow (?=to\b|your|out\b|when)", "bough "),
     (r"^bow$", "bough"),
     (r"\b(will|[Pp]lease|[Cc]lasses) resume\b", r"\1 rezoom"),

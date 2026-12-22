@@ -1,0 +1,2382 @@
+[
+ {
+  "id": 1017,
+  "phrase": "hold one's own",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Nói về người khác",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/hoʊld wʌnz oʊn/",
+   "ipaTokens": [
+    {
+     "word": "hold",
+     "ipa": "hoʊld"
+    },
+    {
+     "word": "one's",
+     "ipa": "wʌnz"
+    },
+    {
+     "word": "own",
+     "ipa": "oʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào hold và own."
+  },
+  "meanings": [
+   {
+    "vi": "Không hề lép vế, giữ vững vị thế",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Cầm cự được, sức khỏe không xấu đi",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Máy đo nhịp tim vẫn đều, chưa khá hơn mà cũng không tệ thêm.",
+   "usagePatterns": [
+    {
+     "pattern": "hold your own (against + người)",
+     "note": "Không thua kém ai.",
+     "example": {
+      "en": "She held her own against the champion.",
+      "vi": "Cô ấy không hề lép vế trước nhà vô địch.",
+      "grammar": {
+       "structure": "Quá khứ đơn, against + người",
+       "points": [
+        "champion: nhà vô địch",
+        "held: quá khứ của hold"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hold your own in + lĩnh vực",
+     "note": "Đủ sức ở lĩnh vực nào.",
+     "example": {
+      "en": "He can hold his own in the kitchen.",
+      "vi": "Vào bếp anh ấy cũng không thua ai.",
+      "grammar": {
+       "structure": "can + động từ, in + danh từ",
+       "points": [
+        "kitchen: nhà bếp",
+        "can: có thể"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be holding one's own",
+     "note": "Đang cầm cự.",
+     "example": {
+      "en": "The patient is holding his own.",
+      "vi": "Bệnh nhân đang cầm cự được.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn",
+       "points": [
+        "patient: bệnh nhân",
+        "his: của anh ấy"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hàm ý người ta tưởng mình sẽ thua.",
+    "Hay gặp trong lời bác sĩ báo tin."
+   ],
+   "commonMistakes": [
+    "Nói “hold my own self”. Dừng ở own."
+   ],
+   "contrasts": [
+    {
+     "phrase": "on my own",
+     "difference": "On my own là một mình, tự mình."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "stand your ground",
+     "nuance": "Giữ vững lập trường."
+    },
+    {
+     "phrase": "hang in there",
+     "nuance": "Cố cầm cự."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "get beaten badly",
+     "nuance": "Thua đậm."
+    },
+    {
+     "phrase": "take a turn for the worse",
+     "nuance": "Trở nặng."
+    }
+   ],
+   "collocations": [
+    "hold your own in an argument",
+    "hold her own against the boys",
+    "more than hold his own",
+    "still holding his own"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "held her own",
+    "hold his own",
+    "holding his own",
+    "hold your own",
+    "held his own",
+    "hold my own",
+    "hold her own",
+    "held my own",
+    "holding her own",
+    "held their own",
+    "holds his own",
+    "holds her own",
+    "held its own",
+    "hold their own",
+    "holding my own"
+   ],
+   "grammarNote": "Hold bất quy tắc: hold, held, held."
+  },
+  "examples": [
+   {
+    "en": "My toddler held her own against the lawyer. We kept the house.",
+    "vi": "Đứa con mới biết đi của tôi không lép vế trước luật sư. Nhà tôi giữ được căn nhà.",
+    "grammar": {
+     "structure": "Quá khứ đơn, against + người",
+     "points": [
+      "lawyer: luật sư",
+      "kept: đã giữ"
+     ]
+    }
+   },
+   {
+    "en": "The houseplant is holding its own, unlike the goldfish.",
+    "vi": "Chậu cây trong nhà vẫn cầm cự được, không như con cá vàng.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, unlike + danh từ",
+     "points": [
+      "houseplant: cây trong nhà",
+      "goldfish: cá vàng"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa can hold his own on the dance floor and at the buffet.",
+    "vi": "Trên sàn nhảy hay ở quầy buffet, ông đều không thua ai.",
+    "grammar": {
+     "structure": "can + động từ",
+     "points": [
+      "dance: khiêu vũ",
+      "buffet: tiệc tự chọn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "A tiny umbrella held its own in the hurricane, then moved to Ohio.",
+    "vi": "Cây dù nhỏ xíu trụ được trong cơn bão, rồi bay luôn qua Ohio.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "tiny: nhỏ xíu",
+      "hurricane: cơn bão lớn"
+     ]
+    }
+   },
+   {
+    "en": "I held my own at chess until the dog sighed at my move.",
+    "vi": "Tôi đánh cờ không hề kém, cho tới khi con chó thở dài vì nước đi của tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, until + mệnh đề",
+     "points": [
+      "chess: cờ vua",
+      "sighed: thở dài"
+     ]
+    }
+   },
+   {
+    "en": "Can one onion hold its own in a fruit salad?",
+    "vi": "Một củ hành có đứng vững được trong món trái cây trộn không?",
+    "grammar": {
+     "structure": "Câu hỏi với can",
+     "points": [
+      "onion: củ hành",
+      "fruit: trái cây"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How did you do in the hot pepper contest?",
+      "vi": "Bạn thi ăn ớt sao rồi?"
+     },
+     {
+      "speaker": "B",
+      "en": "I held my own for a while.",
+      "vi": "Tôi trụ được một lúc."
+     },
+     {
+      "speaker": "A",
+      "en": "How long?",
+      "vi": "Bao lâu?"
+     },
+     {
+      "speaker": "B",
+      "en": "Until they opened the jar.",
+      "vi": "Tới lúc họ mở nắp hũ."
+     }
+    ],
+    "grammar": {
+     "structure": "Thi ăn cay",
+     "points": [
+      "pepper: ớt",
+      "jar: cái hũ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The new player was as good as the stars.",
+     "hint": "Dùng The new player, against the stars, quá khứ.",
+     "sampleAnswer": "The new player held his own against the stars."
+    },
+    {
+     "prompt": "Your grandmother is still weak, but she isn't getting worse.",
+     "hint": "Dùng Your grandmother is.",
+     "sampleAnswer": "Your grandmother is holding her own."
+    },
+    {
+     "prompt": "Don't worry about me. I can compete with anybody.",
+     "hint": "Dùng Don't worry about me. I can.",
+     "sampleAnswer": "Don't worry about me. I can hold my own."
+    }
+   ],
+   "sampleSentences": [
+    "I can hold my own in an argument.",
+    "She held her own in a tough interview."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1018,
+  "phrase": "put some elbow into it",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pʊt sʌm ˈɛlboʊ ˈɪntu ɪt/",
+   "ipaTokens": [
+    {
+     "word": "put",
+     "ipa": "pʊt"
+    },
+    {
+     "word": "some",
+     "ipa": "sʌm"
+    },
+    {
+     "word": "elbow",
+     "ipa": "ˈɛlboʊ"
+    },
+    {
+     "word": "into",
+     "ipa": "ˈɪntu"
+    },
+    {
+     "word": "it",
+     "ipa": "ɪt"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của elbow. Put some đọc nhanh."
+  },
+  "meanings": [
+   {
+    "vi": "Dùng thêm sức, ra sức lên",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Xắn tay áo, dồn sức từ khuỷu tay mà chà.",
+   "usagePatterns": [
+    {
+     "pattern": "Put some elbow into it!",
+     "note": "Mạnh tay lên!",
+     "example": {
+      "en": "Scrub harder! Put some elbow into it!",
+      "vi": "Chà mạnh lên! Dùng thêm sức đi!",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "scrub: chà, cọ",
+        "harder: mạnh hơn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "put some elbow grease into + việc",
+     "note": "Bỏ công sức vào.",
+     "example": {
+      "en": "He put some elbow grease into the old car.",
+      "vi": "Anh ấy bỏ nhiều công sức vào chiếc xe cũ.",
+      "grammar": {
+       "structure": "Quá khứ đơn, into + danh từ",
+       "points": [
+        "old: cũ",
+        "car: xe hơi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay nói khi chà nồi, lau sàn, đánh bóng, nhào bột.",
+    "Elbow grease là công sức tay chân, không phải dầu mỡ."
+   ],
+   "commonMistakes": [
+    "Nói “put some elbows”. Elbow ở đây không có s."
+   ],
+   "contrasts": [
+    {
+     "phrase": "rub elbows with",
+     "difference": "Rub elbows with là giao du với người nổi tiếng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "put your back into it",
+     "nuance": "Dốc sức vào."
+    },
+    {
+     "phrase": "try harder",
+     "nuance": "Cố thêm đi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "take it easy",
+     "nuance": "Từ từ thôi."
+    },
+    {
+     "phrase": "slack off",
+     "nuance": "Lơ là, lười."
+    }
+   ],
+   "collocations": [
+    "come on, put some elbow into it",
+    "put a little elbow into it",
+    "put some elbow grease into it",
+    "you have to put some elbow into it"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "put a little elbow into it",
+    "put some elbow grease into",
+    "putting some elbow into it",
+    "puts some elbow into it",
+    "put more elbow into it",
+    "putting some elbow grease into"
+   ],
+   "grammarNote": "Put không đổi: put, put, put. Hay dùng ở dạng mệnh lệnh."
+  },
+  "examples": [
+   {
+    "en": "Put some elbow into it, Cinderella. The mice are filming.",
+    "vi": "Mạnh tay lên, Lọ Lem. Mấy con chuột đang quay phim đó.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, hiện tại tiếp diễn",
+     "points": [
+      "mice: những con chuột",
+      "filming: quay phim"
+     ]
+    }
+   },
+   {
+    "en": "The snake was told to put some elbow into it. He cried.",
+    "vi": "Người ta bảo con rắn dùng khuỷu tay mạnh lên. Nó khóc luôn.",
+    "grammar": {
+     "structure": "Bị động quá khứ, to + động từ",
+     "points": [
+      "snake: con rắn",
+      "cried: đã khóc"
+     ]
+    }
+   },
+   {
+    "en": "Grandma puts some elbow into it, and the pan becomes a mirror.",
+    "vi": "Bà mà ra sức chà thì cái chảo thành tấm gương.",
+    "grammar": {
+     "structure": "Hiện tại đơn, and + mệnh đề",
+     "points": [
+      "pan: cái chảo",
+      "mirror: cái gương"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I put some elbow into it and polished the cat by mistake.",
+    "vi": "Tôi ra sức đánh bóng, rồi lỡ đánh bóng luôn con mèo.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by mistake",
+     "points": [
+      "polished: đánh bóng",
+      "mistake: nhầm lẫn"
+     ]
+    }
+   },
+   {
+    "en": "He put more elbow into it, and the piano filed a complaint.",
+    "vi": "Anh ấy dùng thêm sức, và cây đàn piano gửi đơn khiếu nại.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "piano: đàn piano",
+      "complaint: lời khiếu nại"
+     ]
+    }
+   },
+   {
+    "en": "Could you put some elbow into it, or is this a massage for pots?",
+    "vi": "Bạn mạnh tay thêm được không, hay đang mát xa cho nồi vậy?",
+    "grammar": {
+     "structure": "Câu hỏi với could và be",
+     "points": [
+      "massage: mát xa",
+      "pots: cái nồi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "This stain won't come out.",
+      "vi": "Vết bẩn này chà không ra."
+     },
+     {
+      "speaker": "B",
+      "en": "Put some elbow into it!",
+      "vi": "Mạnh tay lên anh!"
+     },
+     {
+      "speaker": "A",
+      "en": "I've been scrubbing for an hour.",
+      "vi": "Anh chà cả tiếng rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Wait. That's just the shadow of the lamp.",
+      "vi": "Khoan. Đó là bóng của cây đèn mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Lau vết bẩn",
+     "points": [
+      "stain: vết bẩn",
+      "floor: sàn nhà"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Push harder when you clean the window.",
+     "hint": "Dùng When you clean the window.",
+     "sampleAnswer": "When you clean the window, put some elbow into it."
+    },
+    {
+     "prompt": "You need to use more force on that dough.",
+     "hint": "Dùng You need to, a little.",
+     "sampleAnswer": "You need to put a little elbow into it."
+    },
+    {
+     "prompt": "The floor will shine if you work hard at it.",
+     "hint": "Dùng The floor will shine if you.",
+     "sampleAnswer": "The floor will shine if you put some elbow into it."
+    }
+   ],
+   "sampleSentences": [
+    "Come on, put some elbow into it!",
+    "It's stuck. Put some elbow into it."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1019,
+  "phrase": "put a dent in something",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pʊt ə dɛnt ɪn ˈsʌmθɪŋ/",
+   "ipaTokens": [
+    {
+     "word": "put",
+     "ipa": "pʊt"
+    },
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "dent",
+     "ipa": "dɛnt"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    },
+    {
+     "word": "something",
+     "ipa": "ˈsʌmθɪŋ"
+    }
+   ],
+   "stressNote": "Nhấn vào dent."
+  },
+  "meanings": [
+   {
+    "vi": "Làm hao hụt đáng kể tiền bạc, ngân sách",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Giải quyết bớt một phần công việc lớn",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Làm sứt mẻ, tổn hại danh tiếng, sự tự tin",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Vết lõm nhỏ trên lớp vỏ sáng bóng, ai nhìn cũng thấy.",
+   "usagePatterns": [
+    {
+     "pattern": "put a dent in + tiền, ngân sách",
+     "note": "Hao một khoản lớn.",
+     "example": {
+      "en": "The new roof put a dent in our savings.",
+      "vi": "Làm mái mới tốn hẳn một khoản tiết kiệm của tụi tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, in + danh từ",
+       "points": [
+        "roof: mái nhà",
+        "savings: tiền tiết kiệm"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "put a dent in + đống việc",
+     "note": "Làm vơi bớt.",
+     "example": {
+      "en": "I finally put a dent in my homework.",
+      "vi": "Cuối cùng tôi cũng làm vơi được đống bài tập.",
+      "grammar": {
+       "structure": "Quá khứ đơn với finally",
+       "points": [
+        "homework: bài tập",
+        "finally: cuối cùng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "put a dent in + danh tiếng, tự tin",
+     "note": "Làm tổn hại.",
+     "example": {
+      "en": "The loss put a dent in his confidence.",
+      "vi": "Trận thua làm sứt mẻ sự tự tin của anh ấy.",
+      "grammar": {
+       "structure": "Quá khứ đơn, in + danh từ",
+       "points": [
+        "loss: trận thua",
+        "confidence: sự tự tin"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Barely put a dent in là chẳng hao bao nhiêu.",
+    "Cũng nói make a dent in.",
+    "Hay đi với confidence, pride, reputation, image."
+   ],
+   "commonMistakes": [
+    "Nói “put a dent on my budget”. Dùng in."
+   ],
+   "contrasts": [
+    {
+     "phrase": "a dent in the car",
+     "difference": "A dent in the car là vết móp trên xe, nghĩa đen."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "take a bite out of",
+     "nuance": "Ngốn một khoản."
+    },
+    {
+     "phrase": "make headway on",
+     "nuance": "Tiến triển được."
+    },
+    {
+     "phrase": "hurt",
+     "nuance": "Làm tổn hại."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "save money",
+     "nuance": "Tiết kiệm."
+    },
+    {
+     "phrase": "make no difference",
+     "nuance": "Chẳng thay đổi gì."
+    },
+    {
+     "phrase": "boost",
+     "nuance": "Tăng cường."
+    }
+   ],
+   "collocations": [
+    "put a dent in my wallet",
+    "put a dent in the pile",
+    "put a dent in his pride",
+    "barely put a dent in it"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "puts a dent in",
+    "putting a dent in",
+    "make a dent in",
+    "made a dent in",
+    "makes a dent in",
+    "making a dent in"
+   ],
+   "grammarNote": "Put không đổi: put, put, put."
+  },
+  "examples": [
+   {
+    "en": "Dad's cheese hobby put a dent in our vacation. We're camping in Ohio.",
+    "vi": "Thú chơi phô mai của bố ngốn mất chuyến đi chơi. Nhà tôi cắm trại ở Ohio.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại tiếp diễn",
+     "points": [
+      "hobby: sở thích",
+      "vacation: kỳ nghỉ"
+     ]
+    }
+   },
+   {
+    "en": "Nine cousins put a dent in the turkey and in the sofa.",
+    "vi": "Chín đứa em họ xử hết một mảng gà tây, và làm lún cả ghế sô pha.",
+    "grammar": {
+     "structure": "Quá khứ đơn, in + danh từ",
+     "points": [
+      "turkey: gà tây",
+      "sofa: ghế sô pha"
+     ]
+    }
+   },
+   {
+    "en": "Falling off the stage puts a dent in your mystery, said the wizard.",
+    "vi": "Phù thuỷ nói: té khỏi sân khấu làm sứt mẻ vẻ bí ẩn.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ",
+     "points": [
+      "stage: sân khấu",
+      "wizard: phù thuỷ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I studied for a week and barely put a dent in the phone contract.",
+    "vi": "Tôi đọc cả tuần mà hợp đồng điện thoại vẫn chẳng vơi mấy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ barely",
+     "points": [
+      "contract: hợp đồng",
+      "barely: hầu như không"
+     ]
+    }
+   },
+   {
+    "en": "The seagull is putting a dent in the beach's reputation and my lunch.",
+    "vi": "Con hải âu đang làm sứt mẻ danh tiếng bãi biển và bữa trưa của tôi.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "reputation: danh tiếng",
+      "lunch: bữa trưa"
+     ]
+    }
+   },
+   {
+    "en": "Will one squirrel really put a dent in the national debt?",
+    "vi": "Một con sóc thật sự làm vơi được nợ quốc gia không?",
+    "grammar": {
+     "structure": "Câu hỏi với will",
+     "points": [
+      "debt: khoản nợ",
+      "national: thuộc quốc gia"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai bạn cùng phòng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I washed dishes for an hour.",
+      "vi": "Tôi rửa chén cả tiếng rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Did you put a dent in the pile?",
+      "vi": "Có vơi được chút nào không?"
+     },
+     {
+      "speaker": "A",
+      "en": "I found the sink.",
+      "vi": "Tôi tìm thấy cái bồn rửa rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "We have a sink?",
+      "vi": "Nhà mình có bồn rửa hả?"
+     }
+    ],
+    "grammar": {
+     "structure": "Rửa chén",
+     "points": [
+      "dishes: chén dĩa",
+      "sink: bồn rửa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The car repair used up a large part of my money.",
+     "hint": "Dùng The car repair, my wallet, quá khứ.",
+     "sampleAnswer": "The car repair put a dent in my wallet."
+    },
+    {
+     "prompt": "We finished a good part of the work today.",
+     "hint": "Dùng We, the work today, quá khứ.",
+     "sampleAnswer": "We put a dent in the work today."
+    },
+    {
+     "prompt": "The scandal hurt her reputation a little.",
+     "hint": "Dùng The scandal, her reputation, quá khứ.",
+     "sampleAnswer": "The scandal put a dent in her reputation."
+    }
+   ],
+   "sampleSentences": [
+    "That trip put a dent in my budget.",
+    "I've barely put a dent in my to-do list."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1020,
+  "phrase": "fall flat",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/fɔl flæt/",
+   "ipaTokens": [
+    {
+     "word": "fall",
+     "ipa": "fɔl"
+    },
+    {
+     "word": "flat",
+     "ipa": "flæt"
+    }
+   ],
+   "stressNote": "Nhấn vào flat."
+  },
+  "meanings": [
+   {
+    "vi": "Thất bại, không đạt hiệu quả mong đợi",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ngã sõng soài, ngã bẹp xuống đất",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Vấp một cái, hai tay dang ra, người áp hết xuống sàn.",
+   "usagePatterns": [
+    {
+     "pattern": "a joke/plan falls flat",
+     "note": "Không ăn thua.",
+     "example": {
+      "en": "His joke fell flat.",
+      "vi": "Câu đùa của anh ấy chẳng ai cười.",
+      "grammar": {
+       "structure": "Quá khứ đơn của fall",
+       "points": [
+        "joke: câu đùa",
+        "fell: quá khứ của fall"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "fall flat on + sở hữu + face/back",
+     "note": "Ngã sấp, ngã ngửa.",
+     "example": {
+      "en": "She fell flat on her face.",
+      "vi": "Cô ấy ngã sấp mặt.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + danh từ",
+       "points": [
+        "face: khuôn mặt",
+        "her: của cô ấy"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay đi với joke, speech, attempt, party, plan.",
+    "Fall flat on your face cũng dùng nghĩa bóng: thất bại ê chề."
+   ],
+   "commonMistakes": [
+    "Nói “fall flatly”. Dùng flat."
+   ],
+   "contrasts": [
+    {
+     "phrase": "flat out",
+     "difference": "Flat out là thẳng thừng, hoặc hết tốc lực."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "flop",
+     "nuance": "Thất bại."
+    },
+    {
+     "phrase": "bomb",
+     "nuance": "Kể đùa mà không ai cười."
+    },
+    {
+     "phrase": "take a tumble",
+     "nuance": "Té nhào."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "be a hit",
+     "nuance": "Thành công lớn."
+    },
+    {
+     "phrase": "stay on your feet",
+     "nuance": "Đứng vững."
+    }
+   ],
+   "collocations": [
+    "the joke fell flat",
+    "fall flat on your face",
+    "the show fell flat",
+    "the party fell flat"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "fell flat",
+    "falls flat",
+    "falling flat",
+    "fallen flat"
+   ],
+   "grammarNote": "Fall bất quy tắc: fall, fell, fallen."
+  },
+  "examples": [
+   {
+    "en": "The pancake fell flat, which was the whole idea.",
+    "vi": "Cái bánh kếp rơi xuống bẹp lép, đúng như ý đồ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề which",
+     "points": [
+      "pancake: bánh kếp",
+      "idea: ý tưởng"
+     ]
+    }
+   },
+   {
+    "en": "My knock-knock joke fell flat. Nobody asked who was there.",
+    "vi": "Câu đùa cốc cốc của tôi thất bại. Chẳng ai hỏi ai đó.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "asked: đã hỏi",
+      "nobody: không ai"
+     ]
+    }
+   },
+   {
+    "en": "The penguin fell flat on his belly and called it sledding.",
+    "vi": "Con chim cánh cụt ngã sấp bụng rồi gọi đó là trượt tuyết.",
+    "grammar": {
+     "structure": "Quá khứ đơn, call + it + danh từ",
+     "points": [
+      "belly: cái bụng",
+      "sledding: trượt tuyết"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "His speech about gravity fell flat, and so did he.",
+    "vi": "Bài phát biểu về trọng lực của anh ấy thất bại, và anh ấy cũng ngã.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so did + chủ ngữ",
+     "points": [
+      "gravity: trọng lực",
+      "speech: bài phát biểu"
+     ]
+    }
+   },
+   {
+    "en": "Every party falls flat when Dad brings his tax slides.",
+    "vi": "Bữa tiệc nào bố đem slide về thuế tới là cũng xìu.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề when",
+     "points": [
+      "party: bữa tiệc",
+      "tax: thuế"
+     ]
+    }
+   },
+   {
+    "en": "Did the cake fall flat, or is that a cookie?",
+    "vi": "Bánh kem bị xẹp hay đó là bánh quy?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn và be",
+     "points": [
+      "cookie: bánh quy",
+      "that: cái đó"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How was your comedy show?",
+      "vi": "Buổi diễn hài của bạn sao rồi?"
+     },
+     {
+      "speaker": "B",
+      "en": "Every joke fell flat.",
+      "vi": "Câu nào cũng chẳng ai cười."
+     },
+     {
+      "speaker": "A",
+      "en": "Maybe it was the wrong crowd.",
+      "vi": "Chắc tại sai khán giả thôi."
+     },
+     {
+      "speaker": "B",
+      "en": "It was a funeral.",
+      "vi": "Đó là đám tang."
+     }
+    ],
+    "grammar": {
+     "structure": "Sau buổi diễn hài",
+     "points": [
+      "crowd: khán giả",
+      "funeral: đám tang"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The new product didn't succeed in stores.",
+     "hint": "Dùng The new product, in stores, quá khứ.",
+     "sampleAnswer": "The new product fell flat in stores."
+    },
+    {
+     "prompt": "He tripped and landed on his back.",
+     "hint": "Dùng He tripped and, on his back.",
+     "sampleAnswer": "He tripped and fell flat on his back."
+    },
+    {
+     "prompt": "I'm afraid my idea won't impress anyone.",
+     "hint": "Dùng I'm afraid my idea will.",
+     "sampleAnswer": "I'm afraid my idea will fall flat."
+    }
+   ],
+   "sampleSentences": [
+    "Well, that joke fell flat.",
+    "I slipped on the ice and fell flat on my back."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1021,
+  "phrase": "hit the big time",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/hɪt ðə bɪɡ taɪm/",
+   "ipaTokens": [
+    {
+     "word": "hit",
+     "ipa": "hɪt"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "big",
+     "ipa": "bɪɡ"
+    },
+    {
+     "word": "time",
+     "ipa": "taɪm"
+    }
+   ],
+   "stressNote": "Nhấn vào big và time."
+  },
+  "meanings": [
+   {
+    "vi": "Đạt thành công lớn, chạm đỉnh danh vọng",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hôm qua hát quán cà phê, hôm nay tên chạy trên bảng đèn quảng trường.",
+   "usagePatterns": [
+    {
+     "pattern": "hit the big time",
+     "note": "Thành công lớn.",
+     "example": {
+      "en": "She hit the big time with one song.",
+      "vi": "Cô ấy nổi đình nổi đám nhờ một bài hát.",
+      "grammar": {
+       "structure": "Quá khứ đơn, with + danh từ",
+       "points": [
+        "song: bài hát",
+        "one: một"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "before/when he hit the big time",
+     "note": "Trước, khi nổi tiếng.",
+     "example": {
+      "en": "He drove a cab before he hit the big time.",
+      "vi": "Trước khi nổi tiếng anh ấy lái taxi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, mệnh đề before",
+       "points": [
+        "cab: taxi",
+        "drove: đã lái"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay nói về ca sĩ, diễn viên, vận động viên, doanh nhân."
+   ],
+   "commonMistakes": [
+    "Nói “hit a big time”. Dùng the."
+   ],
+   "contrasts": [
+    {
+     "phrase": "big time",
+     "difference": "Big time đứng sau động từ nghĩa là rất nhiều: You owe me big time."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "make it big",
+     "nuance": "Thành công lớn."
+    },
+    {
+     "phrase": "become a star",
+     "nuance": "Thành ngôi sao."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "stay unknown",
+     "nuance": "Mãi vô danh."
+    },
+    {
+     "phrase": "hit rock bottom",
+     "nuance": "Chạm đáy."
+    }
+   ],
+   "collocations": [
+    "hit the big time overnight",
+    "finally hit the big time",
+    "before they hit the big time",
+    "dream of hitting the big time"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "hits the big time",
+    "hitting the big time",
+    "made the big time",
+    "the big time"
+   ],
+   "grammarNote": "Hit không đổi: hit, hit, hit."
+  },
+  "examples": [
+   {
+    "en": "The potato hit the big time after someone saw a face on it.",
+    "vi": "Củ khoai nổi như cồn sau khi có người nhìn thấy khuôn mặt trên nó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, after + mệnh đề",
+     "points": [
+      "potato: củ khoai",
+      "face: khuôn mặt"
+     ]
+    }
+   },
+   {
+    "en": "Uncle Bob hit the big time. The hardware store knows his name.",
+    "vi": "Chú Bob thành công lớn rồi. Tiệm kim khí biết tên chú luôn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "hardware: đồ kim khí",
+      "name: tên"
+     ]
+    }
+   },
+   {
+    "en": "My hamster hit the big time and now demands sparkling water.",
+    "vi": "Con chuột cảnh của tôi nổi tiếng rồi, giờ đòi uống nước có ga.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "hamster: chuột cảnh",
+      "demands: đòi hỏi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Before hitting the big time, Dracula worked nights at a bakery.",
+    "vi": "Trước khi nổi tiếng, Dracula làm ca đêm ở tiệm bánh.",
+    "grammar": {
+     "structure": "before + V-ing, quá khứ đơn",
+     "points": [
+      "nights: ban đêm",
+      "bakery: tiệm bánh"
+     ]
+    }
+   },
+   {
+    "en": "Every mime dreams of hitting the big time quietly.",
+    "vi": "Diễn viên kịch câm nào cũng mơ nổi tiếng một cách yên lặng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, dream of + V-ing",
+     "points": [
+      "mime: diễn viên kịch câm",
+      "quietly: yên lặng"
+     ]
+    }
+   },
+   {
+    "en": "If I hit the big time, will the ducks still call?",
+    "vi": "Nếu tôi nổi tiếng thì bầy vịt còn gọi điện cho tôi không?",
+    "grammar": {
+     "structure": "Câu điều kiện loại 1",
+     "points": [
+      "ducks: con vịt",
+      "still: vẫn còn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "My neighbor is a singer. He just hit the big time!",
+      "vi": "Hàng xóm của tôi là ca sĩ. Anh ấy vừa nổi như cồn!"
+     },
+     {
+      "speaker": "B",
+      "en": "Cool! Did you get his autograph?",
+      "vi": "Hay vậy! Bạn xin được chữ ký chưa?"
+     },
+     {
+      "speaker": "A",
+      "en": "Yes, on a noise complaint.",
+      "vi": "Rồi, trên đơn khiếu nại tiếng ồn."
+     },
+     {
+      "speaker": "B",
+      "en": "That'll be worth money someday.",
+      "vi": "Sau này bán được tiền đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Đăng bài hát lên mạng",
+     "points": [
+      "singer: ca sĩ",
+      "autograph: chữ ký"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The band became famous after that show.",
+     "hint": "Dùng The band, after that show, quá khứ.",
+     "sampleAnswer": "The band hit the big time after that show."
+    },
+    {
+     "prompt": "They were poor until they became successful.",
+     "hint": "Dùng They were poor until they.",
+     "sampleAnswer": "They were poor until they hit the big time."
+    },
+    {
+     "prompt": "Many young actors hope to become stars.",
+     "hint": "Dùng Many young actors dream of.",
+     "sampleAnswer": "Many young actors dream of hitting the big time."
+    }
+   ],
+   "sampleSentences": [
+    "One day we'll hit the big time.",
+    "He hit the big time and never looked back."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1022,
+  "phrase": "easy on the eyes",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Sức khoẻ, ngoại hình, ngủ nghỉ",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈizi ɑn ði aɪz/",
+   "ipaTokens": [
+    {
+     "word": "easy",
+     "ipa": "ˈizi"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    },
+    {
+     "word": "the",
+     "ipa": "ði"
+    },
+    {
+     "word": "eyes",
+     "ipa": "aɪz"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của easy và vào eyes."
+  },
+  "meanings": [
+   {
+    "vi": "Ưa nhìn, bắt mắt, dễ chịu khi nhìn",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Mắt lướt tới đâu thấy êm tới đó, muốn nhìn thêm một chút.",
+   "usagePatterns": [
+    {
+     "pattern": "someone is easy on the eyes",
+     "note": "Ưa nhìn.",
+     "example": {
+      "en": "The new waiter is easy on the eyes.",
+      "vi": "Anh phục vụ mới nhìn cũng ưa mắt.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "waiter: người phục vụ",
+        "new: mới"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "màu, màn hình + be easy on the eyes",
+     "note": "Dịu mắt.",
+     "example": {
+      "en": "Dark mode is easy on the eyes.",
+      "vi": "Chế độ tối dịu mắt hơn.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "dark: tối",
+        "mode: chế độ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Khen người thì hơi suồng sã, đừng nói ở chỗ làm."
+   ],
+   "commonMistakes": [
+    "Nói “easy for the eyes” khi khen người. Dùng on."
+   ],
+   "contrasts": [
+    {
+     "phrase": "go easy on",
+     "difference": "Go easy on là nhẹ tay với ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "good-looking",
+     "nuance": "Ưa nhìn."
+    },
+    {
+     "phrase": "pleasant to look at",
+     "nuance": "Dễ nhìn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "an eyesore",
+     "nuance": "Chướng mắt."
+    },
+    {
+     "phrase": "hard on the eyes",
+     "nuance": "Mỏi mắt, xấu."
+    }
+   ],
+   "collocations": [
+    "easy on the eyes",
+    "a design that's easy on the eyes",
+    "he's pretty easy on the eyes",
+    "a font that's easy on the eyes"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "easier on the eyes"
+   ],
+   "grammarNote": "So sánh: easier on the eyes."
+  },
+  "examples": [
+   {
+    "en": "The scarecrow is easy on the eyes. The crows bring him flowers.",
+    "vi": "Con bù nhìn trông cũng ưa mắt. Bầy quạ còn tặng hoa cho nó.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "scarecrow: bù nhìn",
+      "crows: con quạ"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa says his toupee is easy on the eyes. It's also a hat.",
+    "vi": "Ông nói bộ tóc giả của ông ưa nhìn. Nó cũng là cái mũ luôn.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "toupee: tóc giả",
+      "hat: cái mũ"
+     ]
+    }
+   },
+   {
+    "en": "This gray wall is easy on the eyes and hard on the soul.",
+    "vi": "Bức tường xám này dịu mắt mà nặng lòng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hai tính từ đối nhau",
+     "points": [
+      "wall: bức tường",
+      "soul: tâm hồn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The burger in the ad was easy on the eyes. Mine needed therapy.",
+    "vi": "Cái bánh kẹp trong quảng cáo nhìn thích mắt lắm. Cái của tôi thì cần trị liệu.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "ad: quảng cáo",
+      "needed: cần"
+     ]
+    }
+   },
+   {
+    "en": "My date was easy on the eyes and allergic to all my cats.",
+    "vi": "Người hẹn hò với tôi ưa nhìn, và dị ứng với tất cả mèo của tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "date: người hẹn hò",
+      "allergic: dị ứng"
+     ]
+    }
+   },
+   {
+    "en": "Is the sunset easy on the eyes, or did I forget my glasses?",
+    "vi": "Hoàng hôn dịu mắt thật, hay tại tôi quên đeo kính?",
+    "grammar": {
+     "structure": "Câu hỏi với be và quá khứ đơn",
+     "points": [
+      "sunset: hoàng hôn",
+      "glasses: kính"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai chị em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "What do you think of my new wallpaper?",
+      "vi": "Chị thấy giấy dán tường mới của em sao?"
+     },
+     {
+      "speaker": "B",
+      "en": "I wanted something easy on the eyes.",
+      "vi": "Chị thích thứ gì dịu mắt hơn."
+     },
+     {
+      "speaker": "A",
+      "en": "It's just flamingos.",
+      "vi": "Có hình hồng hạc thôi mà."
+     },
+     {
+      "speaker": "B",
+      "en": "They're neon, and they're looking at me.",
+      "vi": "Màu chói quá, mà tụi nó nhìn chằm chằm chị kìa."
+     }
+    ],
+    "grammar": {
+     "structure": "Xem phòng khách mới",
+     "points": [
+      "wallpaper: giấy dán tường",
+      "flamingo: hồng hạc"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The actor in that show is very handsome.",
+     "hint": "Dùng The actor in that show is.",
+     "sampleAnswer": "The actor in that show is easy on the eyes."
+    },
+    {
+     "prompt": "This font is comfortable to read.",
+     "hint": "Dùng This font is.",
+     "sampleAnswer": "This font is easy on the eyes."
+    },
+    {
+     "prompt": "The new design looks nicer than the old one.",
+     "hint": "Dùng The new design is, so sánh hơn.",
+     "sampleAnswer": "The new design is easier on the eyes."
+    }
+   ],
+   "sampleSentences": [
+    "I like soft colors that are easy on the eyes.",
+    "He's smart, funny, and easy on the eyes."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1023,
+  "phrase": "not carved in stone",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/nɑt kɑrvd ɪn stoʊn/",
+   "ipaTokens": [
+    {
+     "word": "not",
+     "ipa": "nɑt"
+    },
+    {
+     "word": "carved",
+     "ipa": "kɑrvd"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    },
+    {
+     "word": "stone",
+     "ipa": "stoʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào not, carved và stone."
+  },
+  "meanings": [
+   {
+    "vi": "Chưa cố định, vẫn có thể thay đổi được",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Chữ mới viết bằng bút chì, chưa đục vào đá, tẩy cái là xong.",
+   "usagePatterns": [
+    {
+     "pattern": "something is not carved in stone",
+     "note": "Còn đổi được.",
+     "example": {
+      "en": "The date is not carved in stone.",
+      "vi": "Ngày đó chưa chốt cứng đâu.",
+      "grammar": {
+       "structure": "Hiện tại đơn, bị động phủ định",
+       "points": [
+        "date: ngày",
+        "not: không"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "nothing is carved in stone (yet)",
+     "note": "Chưa có gì chắc.",
+     "example": {
+      "en": "Nothing is carved in stone yet.",
+      "vi": "Chưa có gì cố định cả.",
+      "grammar": {
+       "structure": "Hiện tại đơn, nothing + be",
+       "points": [
+        "nothing: không có gì",
+        "yet: chưa"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Set in stone thông dụng hơn. Written in stone cũng gặp."
+   ],
+   "commonMistakes": [
+    "Nói “carved on the stone”. Cụm cố định là in stone."
+   ],
+   "contrasts": [
+    {
+     "phrase": "a stone's throw",
+     "difference": "A stone's throw là rất gần."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "not set in stone",
+     "nuance": "Chưa cố định."
+    },
+    {
+     "phrase": "up for discussion",
+     "nuance": "Còn bàn được."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "final",
+     "nuance": "Đã chốt."
+    },
+    {
+     "phrase": "a done deal",
+     "nuance": "Chuyện đã xong."
+    }
+   ],
+   "collocations": [
+    "the plan's not carved in stone",
+    "nothing's carved in stone",
+    "the schedule isn't carved in stone",
+    "these rules aren't carved in stone"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "nothing is carved in stone",
+    "nothing's carved in stone",
+    "isn't carved in stone",
+    "aren't carved in stone",
+    "wasn't carved in stone",
+    "carved in stone",
+    "not set in stone"
+   ],
+   "grammarNote": "Đi với be: is not, isn't, aren't, wasn't carved in stone."
+  },
+  "examples": [
+   {
+    "en": "My diet isn't carved in stone. It's drawn in gravy.",
+    "vi": "Chế độ ăn kiêng của tôi chưa cố định. Nó được vẽ bằng nước sốt.",
+    "grammar": {
+     "structure": "Bị động phủ định",
+     "points": [
+      "diet: ăn kiêng",
+      "gravy: nước sốt"
+     ]
+    }
+   },
+   {
+    "en": "The rules aren't carved in stone, except the ones on the mountain.",
+    "vi": "Mấy điều luật chưa cố định, trừ mấy điều khắc trên núi.",
+    "grammar": {
+     "structure": "Bị động phủ định, except + danh từ",
+     "points": [
+      "rules: quy định",
+      "mountain: ngọn núi"
+     ]
+    }
+   },
+   {
+    "en": "\"Nothing is carved in stone,\" said the lazy sculptor.",
+    "vi": "Ông thợ điêu khắc lười nói “chưa có gì được khắc vào đá cả”.",
+    "grammar": {
+     "structure": "Bị động, câu trích dẫn",
+     "points": [
+      "lazy: lười",
+      "sculptor: thợ điêu khắc"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The baby's name wasn't carved in stone, so he's Steve on Mondays.",
+    "vi": "Tên em bé chưa chốt nên thứ hai nó tên là Steve.",
+    "grammar": {
+     "structure": "Bị động quá khứ, so + mệnh đề",
+     "points": [
+      "baby: em bé",
+      "Mondays: thứ hai"
+     ]
+    }
+   },
+   {
+    "en": "Our wedding menu is not carved in stone, but the llama is.",
+    "vi": "Thực đơn đám cưới còn đổi được, chứ con lạc đà thì chốt rồi.",
+    "grammar": {
+     "structure": "Bị động phủ định, lược động từ",
+     "points": [
+      "menu: thực đơn",
+      "wedding: đám cưới"
+     ]
+    }
+   },
+   {
+    "en": "If bedtime isn't carved in stone, why do you own a chisel?",
+    "vi": "Giờ ngủ chưa cố định thì sao mẹ lại có cái đục?",
+    "grammar": {
+     "structure": "Mệnh đề if, câu hỏi với why",
+     "points": [
+      "bedtime: giờ đi ngủ",
+      "chisel: cái đục"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Is the Friday deadline final?",
+      "vi": "Hạn chót thứ sáu là chắc luôn hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "It's not carved in stone.",
+      "vi": "Chưa cố định đâu."
+     },
+     {
+      "speaker": "A",
+      "en": "Great! So next month?",
+      "vi": "Tuyệt! Vậy tháng sau nha?"
+     },
+     {
+      "speaker": "B",
+      "en": "I said stone. The boss has it as a tattoo.",
+      "vi": "Tôi nói không khắc đá. Chứ sếp xăm lên người rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Hạn nộp báo cáo",
+     "points": [
+      "deadline: hạn chót",
+      "tattoo: hình xăm"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The plan can still change.",
+     "hint": "Dùng The plan, phủ định rút gọn.",
+     "sampleAnswer": "The plan isn't carved in stone."
+    },
+    {
+     "prompt": "We can still move the meeting time.",
+     "hint": "Dùng The meeting time is.",
+     "sampleAnswer": "The meeting time is not carved in stone."
+    },
+    {
+     "prompt": "Don't worry, we haven't decided anything for sure.",
+     "hint": "Dùng Don't worry, nothing.",
+     "sampleAnswer": "Don't worry, nothing is carved in stone."
+    }
+   ],
+   "sampleSentences": [
+    "We can change it. It's not carved in stone.",
+    "The price isn't carved in stone, right?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1024,
+  "phrase": "takes one to know one",
+  "level": "B",
+  "type": "other",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/teɪks wʌn tə noʊ/",
+   "ipaTokens": [
+    {
+     "word": "takes",
+     "ipa": "teɪks"
+    },
+    {
+     "word": "one",
+     "ipa": "wʌn"
+    },
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "know",
+     "ipa": "noʊ"
+    }
+   ],
+   "stressNote": "Nhấn vào takes và know."
+  },
+  "meanings": [
+   {
+    "vi": "Cậu cũng thế mà thôi, cùng một giuộc cả",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ngón tay chỉ vào mặt mình, mình cười chỉ ngược lại.",
+   "usagePatterns": [
+    {
+     "pattern": "(It) takes one to know one!",
+     "note": "Đáp lại lời chê.",
+     "example": {
+      "en": "\"You're a nerd!\" \"Takes one to know one!\"",
+      "vi": "“Đồ mọt sách!” “Cậu cũng vậy thôi!”",
+      "grammar": {
+       "structure": "Hiện tại đơn, câu cố định",
+       "points": [
+        "nerd: mọt sách",
+        "know: biết"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Trẻ con hay cãi nhau bằng câu này. Người lớn nói cho vui.",
+    "Ý là phải cùng loại mới nhận ra nhau."
+   ],
+   "commonMistakes": [
+    "Nói “take one to know one”. Có s vì chủ ngữ ẩn là it."
+   ],
+   "contrasts": [
+    {
+     "phrase": "one of a kind",
+     "difference": "One of a kind là độc nhất vô nhị."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "look who's talking",
+     "nuance": "Coi ai nói kìa."
+    },
+    {
+     "phrase": "same to you",
+     "nuance": "Bạn cũng vậy."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "I'm nothing like you",
+     "nuance": "Tôi chẳng giống bạn chút nào."
+    },
+    {
+     "phrase": "speak for yourself",
+     "nuance": "Nói phần bạn thôi."
+    }
+   ],
+   "collocations": [
+    "well, it takes one to know one",
+    "ha, takes one to know one",
+    "I guess it takes one to know one",
+    "you know what they say, it takes one to know one"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "it takes one to know one"
+   ],
+   "grammarNote": "Câu cố định. Bỏ it khi nói nhanh."
+  },
+  "examples": [
+   {
+    "en": "The parrot called me a bird. Takes one to know one.",
+    "vi": "Con vẹt gọi tôi là chim. Đúng là cùng loài mới nhận ra.",
+    "grammar": {
+     "structure": "Quá khứ đơn, call + người + danh từ",
+     "points": [
+      "parrot: con vẹt",
+      "bird: con chim"
+     ]
+    }
+   },
+   {
+    "en": "\"Clown!\" yelled the clown. \"It takes one to know one,\" I said politely.",
+    "vi": "Chú hề hét “đồ hề!”. Tôi lịch sự đáp “ông cũng vậy thôi”.",
+    "grammar": {
+     "structure": "Quá khứ đơn, câu trích dẫn",
+     "points": [
+      "clown: chú hề",
+      "politely: lịch sự"
+     ]
+    }
+   },
+   {
+    "en": "You think I'm a robot? Takes one to know one. Beep.",
+    "vi": "Bạn nghĩ tôi là robot hả? Bạn cũng vậy thôi. Tít.",
+    "grammar": {
+     "structure": "Câu hỏi dạng nói, hiện tại đơn",
+     "points": [
+      "robot: người máy",
+      "think: nghĩ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The detective spotted the cookie thief quickly. It takes one to know one.",
+    "vi": "Thám tử nhận ra tên trộm bánh rất nhanh. Cùng một giuộc cả thôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "detective: thám tử",
+      "thief: tên trộm"
+     ]
+    }
+   },
+   {
+    "en": "My twin said I look tired. Well, it takes one to know one.",
+    "vi": "Em sinh đôi nói mặt tôi mệt mỏi. Ờ, em cũng vậy thôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "twin: anh chị em sinh đôi",
+      "tired: mệt"
+     ]
+    }
+   },
+   {
+    "en": "If it takes one to know one, how did the goat spot the lawyer?",
+    "vi": "Nếu cùng loại mới nhận ra nhau thì sao con dê nhận ra ông luật sư?",
+    "grammar": {
+     "structure": "Mệnh đề if, câu hỏi với how",
+     "points": [
+      "goat: con dê",
+      "lawyer: luật sư"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You're so stubborn!",
+      "vi": "Em bướng quá!"
+     },
+     {
+      "speaker": "B",
+      "en": "Takes one to know one!",
+      "vi": "Anh cũng vậy thôi!"
+     },
+     {
+      "speaker": "A",
+      "en": "I am not stubborn, and I'll sit here until you agree.",
+      "vi": "Anh không bướng, và anh sẽ ngồi đây tới khi em đồng ý."
+     },
+     {
+      "speaker": "B",
+      "en": "I brought snacks.",
+      "vi": "Em có đem đồ ăn vặt nè."
+     }
+    ],
+    "grammar": {
+     "structure": "Cãi nhau",
+     "points": [
+      "stubborn: bướng",
+      "snacks: đồ ăn vặt"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "You call me lazy? You're lazy, too!",
+     "hint": "Dùng You call me lazy?",
+     "sampleAnswer": "You call me lazy? Takes one to know one!"
+    },
+    {
+     "prompt": "He says she's a liar, but he lies as well.",
+     "hint": "Dùng He says she's a liar. Well.",
+     "sampleAnswer": "He says she's a liar. Well, it takes one to know one."
+    },
+    {
+     "prompt": "Only a genius like you could see that I'm a genius.",
+     "hint": "Dùng You think I'm a genius?",
+     "sampleAnswer": "You think I'm a genius? It takes one to know one."
+    }
+   ],
+   "sampleSentences": [
+    "Ha! Takes one to know one!",
+    "I guess it takes one to know one."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1025,
+  "phrase": "a force to be reckoned with",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Nói về người khác",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ə fɔrs tə bi ˈrɛkənd wɪθ/",
+   "ipaTokens": [
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "force",
+     "ipa": "fɔrs"
+    },
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "be",
+     "ipa": "bi"
+    },
+    {
+     "word": "reckoned",
+     "ipa": "ˈrɛkənd"
+    },
+    {
+     "word": "with",
+     "ipa": "wɪθ"
+    }
+   ],
+   "stressNote": "Nhấn vào force và âm đầu của reckoned."
+  },
+  "meanings": [
+   {
+    "vi": "Thế lực đáng gờm, không thể xem thường",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bước vào phòng là đối thủ phải ngồi thẳng dậy.",
+   "usagePatterns": [
+    {
+     "pattern": "be a force to be reckoned with",
+     "note": "Là thế lực đáng gờm.",
+     "example": {
+      "en": "She's a force to be reckoned with in court.",
+      "vi": "Ở toà cô ấy là đối thủ đáng gờm.",
+      "grammar": {
+       "structure": "Hiện tại đơn, to be + phân từ hai",
+       "points": [
+        "court: toà án",
+        "force: thế lực"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "become a force to be reckoned with",
+     "note": "Trở nên đáng gờm.",
+     "example": {
+      "en": "The team became a force to be reckoned with.",
+      "vi": "Đội đó trở thành thế lực đáng gờm.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "team: đội",
+        "became: đã trở thành"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Khen mạnh: người, đội bóng, công ty, quốc gia."
+   ],
+   "commonMistakes": [
+    "Bỏ mất with ở cuối. Phải là reckoned with."
+   ],
+   "contrasts": [
+    {
+     "phrase": "reckon",
+     "difference": "Reckon một mình nghĩa là nghĩ rằng, đoán rằng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "a serious rival",
+     "nuance": "Đối thủ nặng ký."
+    },
+    {
+     "phrase": "a powerhouse",
+     "nuance": "Thế lực mạnh."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a pushover",
+     "nuance": "Người dễ bị bắt nạt."
+    },
+    {
+     "phrase": "a weak opponent",
+     "nuance": "Đối thủ yếu."
+    }
+   ],
+   "collocations": [
+    "a force to be reckoned with in business",
+    "become a force to be reckoned with",
+    "still a force to be reckoned with",
+    "prove she's a force to be reckoned with"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "force to be reckoned with",
+    "forces to be reckoned with"
+   ],
+   "grammarNote": "Số nhiều: forces to be reckoned with."
+  },
+  "examples": [
+   {
+    "en": "Grandma with a coupon is a force to be reckoned with.",
+    "vi": "Bà mà cầm phiếu giảm giá là thế lực đáng gờm.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "coupon: phiếu giảm giá",
+      "force: thế lực"
+     ]
+    }
+   },
+   {
+    "en": "The tiny dog became a force to be reckoned with after midnight.",
+    "vi": "Nửa đêm trở đi, con chó tí hon thành thế lực đáng gờm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, after + thời điểm",
+     "points": [
+      "tiny: tí hon",
+      "midnight: nửa đêm"
+     ]
+    }
+   },
+   {
+    "en": "Our chess club is a force to be reckoned with at naps.",
+    "vi": "Câu lạc bộ cờ vua của tụi tôi là thế lực đáng gờm về khoản ngủ trưa.",
+    "grammar": {
+     "structure": "Hiện tại đơn, at + danh từ",
+     "points": [
+      "chess: cờ vua",
+      "naps: giấc ngủ ngắn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "That wind is a force to be reckoned with. It has my umbrella and my uncle.",
+    "vi": "Cơn gió đó không phải dạng vừa. Nó cuốn mất cái dù với ông chú của tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "wind: gió",
+      "umbrella: cái dù"
+     ]
+    }
+   },
+   {
+    "en": "The twins are forces to be reckoned with, mostly near paint.",
+    "vi": "Cặp sinh đôi là hai thế lực đáng gờm, nhất là khi ở gần sơn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, số nhiều",
+     "points": [
+      "twins: cặp sinh đôi",
+      "paint: sơn"
+     ]
+    }
+   },
+   {
+    "en": "Is the new vacuum a force to be reckoned with, or just loud?",
+    "vi": "Máy hút bụi mới là thế lực đáng gờm hay chỉ ồn thôi?",
+    "grammar": {
+     "structure": "Câu hỏi với be",
+     "points": [
+      "vacuum: máy hút bụi",
+      "just: chỉ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The new intern is a force to be reckoned with.",
+      "vi": "Thực tập sinh mới là thế lực đáng gờm đó."
+     },
+     {
+      "speaker": "B",
+      "en": "Already? It's her first day.",
+      "vi": "Mới đó hả? Ngày đầu tiên mà."
+     },
+     {
+      "speaker": "A",
+      "en": "She has your parking spot.",
+      "vi": "Cô ấy lấy chỗ đậu xe của bạn rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "And my chair. I see it now.",
+      "vi": "Cả cái ghế của tôi. Giờ tôi thấy rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Nói về người mới",
+     "points": [
+      "intern: thực tập sinh",
+      "parking: đậu xe"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Their company is powerful, and rivals must take it seriously.",
+     "hint": "Dùng Their company is.",
+     "sampleAnswer": "Their company is a force to be reckoned with."
+    },
+    {
+     "prompt": "After years of training, he became a serious opponent.",
+     "hint": "Dùng After years of training, he became.",
+     "sampleAnswer": "After years of training, he became a force to be reckoned with."
+    },
+    {
+     "prompt": "Those two players are very strong.",
+     "hint": "Dùng Those two players are, số nhiều.",
+     "sampleAnswer": "Those two players are forces to be reckoned with."
+    }
+   ],
+   "sampleSentences": [
+    "My mom is a force to be reckoned with.",
+    "They're a force to be reckoned with this season."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

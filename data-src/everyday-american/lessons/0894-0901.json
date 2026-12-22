@@ -1,0 +1,2110 @@
+[
+ {
+  "id": 894,
+  "phrase": "dump something out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/dʌmp ˈsʌmθɪŋ aʊt/",
+   "ipaTokens": [
+    {
+     "word": "dump",
+     "ipa": "dʌmp"
+    },
+    {
+     "word": "something",
+     "ipa": "ˈsʌmθɪŋ"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào dump và out."
+  },
+  "meanings": [
+   {
+    "vi": "Dốc ra, trút ra, đổ ra ngoài",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đổ bỏ, vứt bỏ đi",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ly sữa có mùi lạ, nghiêng xuống bồn rửa, mở nước xối.",
+   "usagePatterns": [
+    {
+     "pattern": "dump something out (on/onto + chỗ)",
+     "note": "Đổ hết ra.",
+     "example": {
+      "en": "She dumped out her purse on the bed.",
+      "vi": "Cô ấy đổ hết đồ trong ví ra giường.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + danh từ",
+       "points": [
+        "purse: ví, túi xách",
+        "bed: cái giường"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "dump out + chất lỏng",
+     "note": "Đổ bỏ.",
+     "example": {
+      "en": "Dump out that old milk.",
+      "vi": "Đổ bỏ sữa cũ đó đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "milk: sữa",
+        "old: cũ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Tân ngữ có thể là đồ bên trong hoặc cái hộp đựng.",
+    "Mạnh tay hơn pour out, đổ một cái là hết."
+   ],
+   "commonMistakes": [
+    "Nói “dump out it”. Đại từ đứng giữa: dump it out."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dump someone",
+     "difference": "Dump someone là đá người yêu."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "empty out",
+     "nuance": "Đổ cho trống."
+    },
+    {
+     "phrase": "pour out",
+     "nuance": "Rót ra, đổ ra."
+    },
+    {
+     "phrase": "get rid of",
+     "nuance": "Bỏ đi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fill up",
+     "nuance": "Đổ đầy."
+    },
+    {
+     "phrase": "save",
+     "nuance": "Để dành."
+    }
+   ],
+   "collocations": [
+    "dump it out",
+    "dumped out the water",
+    "dump out your bag",
+    "dump the toys out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "dump out",
+    "dumped out",
+    "dumping out",
+    "dump it out",
+    "dumped it out",
+    "dumps out",
+    "dumped them out",
+    "dump them out",
+    "dumping it out",
+    "dumped the toys out"
+   ],
+   "grammarNote": "Cụm động từ tách được. Dump theo quy tắc: dumped."
+  },
+  "examples": [
+   {
+    "en": "I dumped out my backpack and found three lunches from May.",
+    "vi": "Tôi đổ ba lô ra và thấy ba phần cơm trưa từ hồi tháng năm.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "backpack: ba lô",
+      "lunches: bữa trưa"
+     ]
+    }
+   },
+   {
+    "en": "The wizard dumped out the potion, and the sink grew hair.",
+    "vi": "Phù thuỷ đổ bỏ bình thuốc, thế là cái bồn rửa mọc tóc.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "potion: thuốc phép",
+      "sink: bồn rửa"
+     ]
+    }
+   },
+   {
+    "en": "Dad dumps out the puzzle, then asks where the couch went.",
+    "vi": "Bố đổ bộ xếp hình ra, rồi hỏi ghế sofa biến đâu mất.",
+    "grammar": {
+     "structure": "Hiện tại đơn, câu hỏi gián tiếp",
+     "points": [
+      "puzzle: bộ xếp hình",
+      "couch: ghế sofa"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She's dumping out the coffee because it blinked at her.",
+    "vi": "Cô ấy đang đổ bỏ ly cà phê vì nó nháy mắt với cô ấy.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, because + mệnh đề",
+     "points": [
+      "coffee: cà phê",
+      "blinked: nháy mắt"
+     ]
+    }
+   },
+   {
+    "en": "We dumped it out, and it was mostly spoons.",
+    "vi": "Tụi tôi đổ nó ra, hầu hết là muỗng.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "mostly: hầu hết",
+      "spoons: cái muỗng"
+     ]
+    }
+   },
+   {
+    "en": "Did you dump out the fish tank before moving the fish?",
+    "vi": "Bạn đổ hồ cá trước khi dời cá đi hả?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, before + V-ing",
+     "points": [
+      "tank: bể, hồ",
+      "fish: con cá"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I can't find my keys.",
+      "vi": "Em không tìm được chìa khoá."
+     },
+     {
+      "speaker": "B",
+      "en": "Dump out your bag and look.",
+      "vi": "Đổ túi ra mà tìm."
+     },
+     {
+      "speaker": "A",
+      "en": "I did. I found your keys, a sandwich, and a frog.",
+      "vi": "Em đổ rồi. Có chìa khoá của anh, ổ bánh mì với con ếch."
+     },
+     {
+      "speaker": "B",
+      "en": "So that's where Steve went.",
+      "vi": "Thì ra Steve ở đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Tìm chìa khoá",
+     "points": [
+      "keys: chìa khoá",
+      "bag: cái túi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He emptied the box onto the floor.",
+     "hint": "Dùng He, the box onto the floor, quá khứ.",
+     "sampleAnswer": "He dumped out the box onto the floor."
+    },
+    {
+     "prompt": "This soup is bad. Pour it away.",
+     "hint": "Dùng This soup is bad.",
+     "sampleAnswer": "This soup is bad. Dump it out."
+    },
+    {
+     "prompt": "The kids emptied all their toys on the rug.",
+     "hint": "Dùng The kids, the toys, on the rug, quá khứ.",
+     "sampleAnswer": "The kids dumped the toys out on the rug."
+    }
+   ],
+   "sampleSentences": [
+    "Just dump it out on the table.",
+    "Can you dump out the old water?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 895,
+  "phrase": "bail on someone",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Xin lỗi, cãi nhau, làm hoà",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/beɪl ɑn ˈsʌmwʌn/",
+   "ipaTokens": [
+    {
+     "word": "bail",
+     "ipa": "beɪl"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    },
+    {
+     "word": "someone",
+     "ipa": "ˈsʌmwʌn"
+    }
+   ],
+   "stressNote": "Nhấn vào bail. Nối bail on thành một hơi."
+  },
+  "meanings": [
+   {
+    "vi": "Bùng kèo, hủy hẹn phút chót",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Bỏ rơi, bỏ mặc ai đó lúc khó khăn",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Thuyền vừa vô nước đã thấy một người nhảy xuống bơi vào bờ.",
+   "usagePatterns": [
+    {
+     "pattern": "bail on someone",
+     "note": "Huỷ hẹn với ai sát giờ.",
+     "example": {
+      "en": "Sorry, I have to bail on you tonight.",
+      "vi": "Xin lỗi, tối nay tôi phải huỷ hẹn với bạn.",
+      "grammar": {
+       "structure": "Hiện tại đơn, have to + động từ",
+       "points": [
+        "tonight: tối nay",
+        "Sorry: xin lỗi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "bail on someone",
+     "note": "Bỏ đi khi ai đang cần mình.",
+     "example": {
+      "en": "He bailed on his team in March.",
+      "vi": "Tháng ba anh ấy bỏ rơi cả đội.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + người",
+       "points": [
+        "team: đội",
+        "March: tháng ba"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nhẹ hơn blow someone off, vì ít ra có báo.",
+    "Nghĩa này trách nặng hơn nhiều."
+   ],
+   "commonMistakes": [
+    "Nói “bail you”. Phải có on, vì bail someone out lại là cứu ai."
+   ],
+   "contrasts": [
+    {
+     "phrase": "bail someone out",
+     "difference": "Bail someone out là cứu ai khỏi rắc rối, hay về tiền."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "cancel on",
+     "nuance": "Huỷ hẹn với."
+    },
+    {
+     "phrase": "flake on",
+     "nuance": "Hẹn rồi bỏ."
+    },
+    {
+     "phrase": "abandon",
+     "nuance": "Bỏ rơi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "show up",
+     "nuance": "Có mặt."
+    },
+    {
+     "phrase": "stick by",
+     "nuance": "Ở bên lúc khó khăn."
+    }
+   ],
+   "collocations": [
+    "bail on me",
+    "bailed on us",
+    "bail on the plan",
+    "sorry to bail on you"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "bail on you",
+    "bailed on me",
+    "bailed on us",
+    "bailed on his team",
+    "bails on me",
+    "bailing on us",
+    "bail on us",
+    "bailed on him",
+    "bailed on her",
+    "bail on me",
+    "bail on the plan",
+    "bails on her",
+    "bailing on you",
+    "bailed on"
+   ],
+   "grammarNote": "Bail theo quy tắc: bailed, bailing. Sau on là người hoặc kế hoạch."
+  },
+  "examples": [
+   {
+    "en": "My shadow bailed on me at noon.",
+    "vi": "Cái bóng bỏ rơi tôi đúng mười hai giờ trưa.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "shadow: cái bóng",
+      "noon: buổi trưa"
+     ]
+    }
+   },
+   {
+    "en": "The magician's rabbit bailed on him for a salad bar.",
+    "vi": "Con thỏ bỏ rơi ông ảo thuật gia để theo quầy salad.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "magician: ảo thuật gia",
+      "rabbit: con thỏ"
+     ]
+    }
+   },
+   {
+    "en": "My gym buddy bails on me weekly. I send thank-you cards.",
+    "vi": "Tuần nào bạn tập cũng huỷ hẹn với tôi. Tôi còn gửi thiệp cảm ơn.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "gym: phòng tập",
+      "weekly: hằng tuần"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "All four wheels bailed on us in Ohio.",
+    "vi": "Tới Ohio thì cả bốn cái bánh xe bỏ tụi tôi mà đi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "wheels: bánh xe",
+      "four: bốn"
+     ]
+    }
+   },
+   {
+    "en": "She's not bailing on you. She's hiding in the cake.",
+    "vi": "Cô ấy đâu có bùng kèo. Cô ấy đang trốn trong cái bánh kem.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn phủ định",
+     "points": [
+      "hiding: đang trốn",
+      "cake: bánh kem"
+     ]
+    }
+   },
+   {
+    "en": "Would a real pirate bail on us before the snacks?",
+    "vi": "Cướp biển thật có bỏ tụi mình trước giờ ăn vặt không?",
+    "grammar": {
+     "structure": "Câu hỏi với would",
+     "points": [
+      "pirate: cướp biển",
+      "snacks: đồ ăn vặt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Please don't bail on me tonight.",
+      "vi": "Tối nay đừng bùng kèo với tôi nha."
+     },
+     {
+      "speaker": "B",
+      "en": "My throat hurts.",
+      "vi": "Cổ họng tôi đau."
+     },
+     {
+      "speaker": "A",
+      "en": "It's karaoke, not opera.",
+      "vi": "Hát karaoke chứ có phải opera đâu."
+     },
+     {
+      "speaker": "B",
+      "en": "My throat hurts from your last song.",
+      "vi": "Đau từ hồi nghe bạn hát bài trước đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Đi hát karaoke",
+     "points": [
+      "karaoke: hát karaoke",
+      "throat: cổ họng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She canceled our dinner at the last minute.",
+     "hint": "Dùng She, at the last minute, me, quá khứ.",
+     "sampleAnswer": "She bailed on me at the last minute."
+    },
+    {
+     "prompt": "I'm sorry, but I can't come after all.",
+     "hint": "Dùng I'm sorry to, you.",
+     "sampleAnswer": "I'm sorry to bail on you."
+    },
+    {
+     "prompt": "His friends left him when he lost his job.",
+     "hint": "Dùng His friends, him when he lost his job, quá khứ.",
+     "sampleAnswer": "His friends bailed on him when he lost his job."
+    }
+   ],
+   "sampleSentences": [
+    "You can't bail on me now.",
+    "Did he bail on us again?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 896,
+  "phrase": "my day winds down",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/maɪ deɪ waɪndz daʊn/",
+   "ipaTokens": [
+    {
+     "word": "my",
+     "ipa": "maɪ"
+    },
+    {
+     "word": "day",
+     "ipa": "deɪ"
+    },
+    {
+     "word": "winds",
+     "ipa": "waɪndz"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào day, winds và down. Winds ở đây đọc như “oai-nz”."
+  },
+  "meanings": [
+   {
+    "vi": "Một ngày của tôi dần khép lại",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đồng hồ dây cót quay chậm dần, đèn trong nhà tắt bớt từng cái.",
+   "usagePatterns": [
+    {
+     "pattern": "my day winds down (at + giờ)",
+     "note": "Hết việc, bắt đầu nghỉ.",
+     "example": {
+      "en": "My day winds down around nine.",
+      "vi": "Khoảng chín giờ là tôi bắt đầu nghỉ ngơi.",
+      "grammar": {
+       "structure": "Hiện tại đơn ngôi thứ ba",
+       "points": [
+        "around: khoảng",
+        "nine: chín giờ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "wind down (with/by + hoạt động)",
+     "note": "Thư giãn cuối ngày.",
+     "example": {
+      "en": "I wind down with a book.",
+      "vi": "Tôi thư giãn bằng cách đọc sách.",
+      "grammar": {
+       "structure": "Hiện tại đơn, with + danh từ",
+       "points": [
+        "book: quyển sách",
+        "with: bằng, với"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay kể về thói quen buổi tối: trà, sách, nhạc nhẹ.",
+    "Cũng nói về bữa tiệc, cuộc họp sắp tàn."
+   ],
+   "commonMistakes": [
+    "Đọc winds như gió. Động từ này đọc /waɪndz/."
+   ],
+   "contrasts": [
+    {
+     "phrase": "wind up",
+     "difference": "Wind up là rốt cuộc, kết thúc ở đâu đó."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "my day comes to an end",
+     "nuance": "Ngày của tôi kết thúc."
+    },
+    {
+     "phrase": "I relax",
+     "nuance": "Tôi thư giãn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "my day gets going",
+     "nuance": "Ngày của tôi bắt đầu."
+    },
+    {
+     "phrase": "things pick up",
+     "nuance": "Mọi thứ sôi động lên."
+    }
+   ],
+   "collocations": [
+    "when my day winds down",
+    "as my day winds down",
+    "wind down with a book",
+    "wind down before bed"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "day winds down",
+    "wind down",
+    "winds down",
+    "winding down",
+    "wound down"
+   ],
+   "grammarNote": "Wind bất quy tắc: wind, wound, wound."
+  },
+  "examples": [
+   {
+    "en": "My day winds down when the coffee and I give up.",
+    "vi": "Ngày của tôi khép lại khi tôi và ly cà phê cùng bỏ cuộc.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề when",
+     "points": [
+      "coffee: cà phê",
+      "give up: bỏ cuộc"
+     ]
+    }
+   },
+   {
+    "en": "As my day winds down, my toddler's battery hits a hundred percent.",
+    "vi": "Lúc tôi sắp nghỉ thì cục pin của nhóc nhà tôi đầy một trăm phần trăm.",
+    "grammar": {
+     "structure": "Mệnh đề as, hiện tại đơn",
+     "points": [
+      "toddler: trẻ mới biết đi",
+      "battery: cục pin"
+     ]
+    }
+   },
+   {
+    "en": "The vampire's day winds down at sunrise with warm milk.",
+    "vi": "Ngày của ma cà rồng khép lại lúc mặt trời mọc với ly sữa ấm.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "vampire: ma cà rồng",
+      "sunrise: bình minh"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma winds down by beating strangers at online chess.",
+    "vi": "Bà thư giãn bằng cách thắng cờ người lạ trên mạng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, by + V-ing",
+     "points": [
+      "strangers: người lạ",
+      "chess: cờ vua"
+     ]
+    }
+   },
+   {
+    "en": "The party was winding down, so the DJ played whale songs.",
+    "vi": "Bữa tiệc sắp tàn nên DJ mở tiếng cá voi hát.",
+    "grammar": {
+     "structure": "Quá khứ tiếp diễn, so + mệnh đề",
+     "points": [
+      "party: bữa tiệc",
+      "whale: cá voi"
+     ]
+    }
+   },
+   {
+    "en": "Does your day wind down, or does it just fall over?",
+    "vi": "Ngày của bạn khép lại từ từ hay đổ cái rầm?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn với does",
+     "points": [
+      "fall over: ngã xuống",
+      "just: chỉ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "My day winds down with tea and a candle.",
+      "vi": "Cuối ngày tôi thư giãn với trà và nến."
+     },
+     {
+      "speaker": "B",
+      "en": "That sounds so peaceful.",
+      "vi": "Nghe yên bình ghê."
+     },
+     {
+      "speaker": "A",
+      "en": "Then I remember I have three kids.",
+      "vi": "Rồi tôi nhớ ra mình có ba đứa con."
+     },
+     {
+      "speaker": "B",
+      "en": "Where's the candle now?",
+      "vi": "Giờ cây nến đâu?"
+     }
+    ],
+    "grammar": {
+     "structure": "Thói quen buổi tối",
+     "points": [
+      "tea: trà",
+      "candle: nến"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I start to relax after dinner.",
+     "hint": "Dùng My day, after dinner.",
+     "sampleAnswer": "My day winds down after dinner."
+    },
+    {
+     "prompt": "I listen to music to relax at night.",
+     "hint": "Dùng I, with music at night.",
+     "sampleAnswer": "I wind down with music at night."
+    },
+    {
+     "prompt": "When my day is ending, I call my mom.",
+     "hint": "Dùng When my day, I call my mom.",
+     "sampleAnswer": "When my day winds down, I call my mom."
+    }
+   ],
+   "sampleSentences": [
+    "My day winds down around ten.",
+    "I need an hour to wind down before bed."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 897,
+  "phrase": "hit the sack",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/hɪt ðə sæk/",
+   "ipaTokens": [
+    {
+     "word": "hit",
+     "ipa": "hɪt"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "sack",
+     "ipa": "sæk"
+    }
+   ],
+   "stressNote": "Nhấn vào hit và sack."
+  },
+  "meanings": [
+   {
+    "vi": "Đi ngủ, lên giường ngủ",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ngả lưng cái phịch xuống nệm, chưa kịp tắt đèn đã ngáy.",
+   "usagePatterns": [
+    {
+     "pattern": "hit the sack",
+     "note": "Đi ngủ.",
+     "example": {
+      "en": "I'm going to hit the sack.",
+      "vi": "Tôi đi ngủ đây.",
+      "grammar": {
+       "structure": "be going to + động từ",
+       "points": [
+        "going to: sắp",
+        "sack: cái giường, tiếng lóng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hit the sack early/late",
+     "note": "Ngủ sớm, ngủ muộn.",
+     "example": {
+      "en": "We hit the sack early on Sundays.",
+      "vi": "Chủ nhật tụi tôi đi ngủ sớm.",
+      "grammar": {
+       "structure": "Hiện tại đơn, on + thứ trong tuần",
+       "points": [
+        "early: sớm",
+        "Sundays: chủ nhật"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng khi mệt và muốn đi ngủ liền.",
+    "Hit the hay nghĩa y hệt."
+   ],
+   "commonMistakes": [
+    "Nói “hit a sack”. Luôn là the."
+   ],
+   "contrasts": [
+    {
+     "phrase": "get the sack",
+     "difference": "Get the sack là bị đuổi việc, tiếng Anh kiểu Anh."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "hit the hay",
+     "nuance": "Đi ngủ."
+    },
+    {
+     "phrase": "go to bed",
+     "nuance": "Đi ngủ."
+    },
+    {
+     "phrase": "turn in",
+     "nuance": "Đi ngủ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "stay up",
+     "nuance": "Thức khuya."
+    },
+    {
+     "phrase": "get up",
+     "nuance": "Thức dậy."
+    }
+   ],
+   "collocations": [
+    "hit the sack early",
+    "time to hit the sack",
+    "ready to hit the sack",
+    "about to hit the sack"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "hits the sack",
+    "hitting the sack"
+   ],
+   "grammarNote": "Hit bất quy tắc, giữ nguyên ở quá khứ."
+  },
+  "examples": [
+   {
+    "en": "The cow hit the sack at eight and dreamed of shorter grass.",
+    "vi": "Con bò đi ngủ lúc tám giờ và mơ về đám cỏ thấp hơn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, dream of + danh từ",
+     "points": [
+      "cow: con bò",
+      "grass: cỏ"
+     ]
+    }
+   },
+   {
+    "en": "Dad hits the sack at nine, and the snoring starts right away.",
+    "vi": "Bố đi ngủ lúc chín giờ, và bắt đầu ngáy liền.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "snoring: tiếng ngáy",
+      "starts: bắt đầu"
+     ]
+    }
+   },
+   {
+    "en": "I hit the sack with my shoes on and dreamed I was late.",
+    "vi": "Tôi mang nguyên giày đi ngủ rồi mơ thấy mình bị trễ.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "shoes: đôi giày",
+      "late: trễ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Hitting the sack is my favorite sport.",
+    "vi": "Đi ngủ là môn thể thao yêu thích của tôi.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ",
+     "points": [
+      "favorite: yêu thích",
+      "sport: thể thao"
+     ]
+    }
+   },
+   {
+    "en": "The owl hit the sack at breakfast and missed the pancakes.",
+    "vi": "Con cú đi ngủ lúc ăn sáng nên lỡ mất bánh kếp.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "owl: con cú",
+      "pancakes: bánh kếp"
+     ]
+    }
+   },
+   {
+    "en": "Is it too early to hit the sack at lunchtime?",
+    "vi": "Giờ ăn trưa mà đi ngủ thì có sớm quá không?",
+    "grammar": {
+     "structure": "Câu hỏi với be, too + tính từ + to",
+     "points": [
+      "lunchtime: giờ ăn trưa",
+      "early: sớm"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'm tired. I'm ready to hit the sack.",
+      "vi": "Em mệt rồi. Em đi ngủ đây."
+     },
+     {
+      "speaker": "B",
+      "en": "The movie just started.",
+      "vi": "Phim mới bắt đầu mà."
+     },
+     {
+      "speaker": "A",
+      "en": "Tell me the ending tomorrow.",
+      "vi": "Mai kể em nghe đoạn kết."
+     },
+     {
+      "speaker": "B",
+      "en": "You've said that about nine movies.",
+      "vi": "Em nói câu đó với chín phim rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Xem phim khuya",
+     "points": [
+      "movie: bộ phim",
+      "tired: mệt"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I'm really tired, so I'm going to bed.",
+     "hint": "Dùng I'm really tired, so I'm going to.",
+     "sampleAnswer": "I'm really tired, so I'm going to hit the sack."
+    },
+    {
+     "prompt": "She went to bed right after dinner.",
+     "hint": "Dùng She, right after dinner, quá khứ.",
+     "sampleAnswer": "She hit the sack right after dinner."
+    },
+    {
+     "prompt": "It's midnight. We should go to sleep.",
+     "hint": "Dùng It's midnight. Time to.",
+     "sampleAnswer": "It's midnight. Time to hit the sack."
+    }
+   ],
+   "sampleSentences": [
+    "I think I'll hit the sack.",
+    "What time do you usually hit the sack?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 898,
+  "phrase": "beats me",
+  "level": "B",
+  "type": "other",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/bits mi/",
+   "ipaTokens": [
+    {
+     "word": "beats",
+     "ipa": "bits"
+    },
+    {
+     "word": "me",
+     "ipa": "mi"
+    }
+   ],
+   "stressNote": "Nhấn vào me."
+  },
+  "meanings": [
+   {
+    "vi": "Tôi chịu, tôi không biết",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Câu hỏi đánh gục mình luôn, chỉ biết giơ hai tay lên trời.",
+   "usagePatterns": [
+    {
+     "pattern": "Beats me.",
+     "note": "Đáp khi không biết.",
+     "example": {
+      "en": "Where's Tom? Beats me.",
+      "vi": "Tom đâu rồi? Chịu, tôi không biết.",
+      "grammar": {
+       "structure": "Câu hỏi với where, câu đáp rút gọn",
+       "points": [
+        "Where: ở đâu",
+        "me: tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "(It) beats me how/why + câu",
+     "note": "Không hiểu nổi vì sao.",
+     "example": {
+      "en": "It beats me how he passed.",
+      "vi": "Tôi không hiểu sao anh ấy đậu được.",
+      "grammar": {
+       "structure": "Hiện tại đơn, mệnh đề với how",
+       "points": [
+        "passed: đậu",
+        "how: bằng cách nào"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Thân mật. Với sếp, khách hàng thì nói I'm not sure."
+   ],
+   "commonMistakes": [
+    "Nói “beat me”. Phải có s, vì chủ ngữ ẩn là it."
+   ],
+   "contrasts": [
+    {
+     "phrase": "beat it",
+     "difference": "Beat it là biến đi, nghe gắt."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "no idea",
+     "nuance": "Không biết."
+    },
+    {
+     "phrase": "I have no clue",
+     "nuance": "Tôi chẳng biết gì."
+    },
+    {
+     "phrase": "your guess is as good as mine",
+     "nuance": "Tôi cũng mù tịt như bạn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "I know",
+     "nuance": "Tôi biết."
+    },
+    {
+     "phrase": "of course",
+     "nuance": "Dĩ nhiên rồi."
+    }
+   ],
+   "collocations": [
+    "beats me",
+    "beats me why",
+    "it beats me how",
+    "beats me, ask Tom"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "it beats me"
+   ],
+   "grammarNote": "Thường bỏ it. Chỉ dùng ở hiện tại đơn."
+  },
+  "examples": [
+   {
+    "en": "Why is there a canoe in the kitchen? Beats me.",
+    "vi": "Sao có chiếc xuồng trong bếp? Tôi chịu.",
+    "grammar": {
+     "structure": "Câu hỏi với why, câu đáp rút gọn",
+     "points": [
+      "canoe: chiếc xuồng",
+      "kitchen: nhà bếp"
+     ]
+    }
+   },
+   {
+    "en": "It beats me how the turtle got on the roof.",
+    "vi": "Tôi không hiểu con rùa leo lên mái nhà kiểu gì.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề với how",
+     "points": [
+      "turtle: con rùa",
+      "roof: mái nhà"
+     ]
+    }
+   },
+   {
+    "en": "\"Beats me,\" said the detective, eating the evidence.",
+    "vi": "“Tôi chịu,” ông thám tử vừa nói vừa ăn vật chứng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, cụm V-ing",
+     "points": [
+      "detective: thám tử",
+      "evidence: vật chứng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Beats me why Dad salutes the toaster every morning.",
+    "vi": "Chịu, không hiểu sao sáng nào bố cũng chào cái máy nướng bánh.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề với why",
+     "points": [
+      "salutes: chào kiểu nhà binh",
+      "toaster: máy nướng bánh"
+     ]
+    }
+   },
+   {
+    "en": "What does this button do? Beats me, but the lights in Ohio went out.",
+    "vi": "Nút này để làm gì? Chịu, mà cả bang Ohio mất điện rồi.",
+    "grammar": {
+     "structure": "Câu hỏi với what, quá khứ đơn",
+     "points": [
+      "button: cái nút",
+      "lights: đèn"
+     ]
+    }
+   },
+   {
+    "en": "Beats me. Do I look like a person who reads maps?",
+    "vi": "Tôi chịu. Nhìn tôi giống người biết đọc bản đồ không?",
+    "grammar": {
+     "structure": "Câu hỏi với do, mệnh đề quan hệ",
+     "points": [
+      "maps: bản đồ",
+      "person: người"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "What's this meeting about?",
+      "vi": "Họp về chuyện gì vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Beats me.",
+      "vi": "Tôi chịu."
+     },
+     {
+      "speaker": "A",
+      "en": "Who called it?",
+      "vi": "Ai gọi họp?"
+     },
+     {
+      "speaker": "B",
+      "en": "The boss just asked me the same thing.",
+      "vi": "Sếp cũng mới hỏi tôi câu đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Cuộc họp bí ẩn",
+     "points": [
+      "meeting: cuộc họp",
+      "boss: sếp"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I have no idea why the store is closed.",
+     "hint": "Dùng why the store is closed.",
+     "sampleAnswer": "Beats me why the store is closed."
+    },
+    {
+     "prompt": "Who took the last doughnut? I don't know.",
+     "hint": "Dùng Who ate the last one?",
+     "sampleAnswer": "Who ate the last one? Beats me."
+    },
+    {
+     "prompt": "I can't understand how she does it.",
+     "hint": "Dùng It, how she does it.",
+     "sampleAnswer": "It beats me how she does it."
+    }
+   ],
+   "sampleSentences": [
+    "Beats me. Ask your sister.",
+    "It beats me why anyone would do that."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 899,
+  "phrase": "crush, smash, squash",
+  "level": "B",
+  "type": "other",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/krʌʃ smæʃ skwɑʃ/",
+   "ipaTokens": [
+    {
+     "word": "crush",
+     "ipa": "krʌʃ"
+    },
+    {
+     "word": "smash",
+     "ipa": "smæʃ"
+    },
+    {
+     "word": "squash",
+     "ipa": "skwɑʃ"
+    }
+   ],
+   "stressNote": "Cả ba kết thúc bằng âm sh. Môi chu ra, hơi thoát nhẹ."
+  },
+  "meanings": [
+   {
+    "vi": "Nghiền nát, ép bẹp",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đập vỡ tan tành",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đè bẹp dí, bóp nát",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Quả cà chua dưới gót giày, xẹp lép, nước văng ra.",
+   "usagePatterns": [
+    {
+     "pattern": "crush + tỏi, đá, lon",
+     "note": "Ép tới vỡ vụn hoặc bẹp.",
+     "example": {
+      "en": "Crush two cloves of garlic.",
+      "vi": "Nghiền hai tép tỏi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "garlic: tỏi",
+        "cloves: tép"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "smash + kính, dĩa, điện thoại",
+     "note": "Va mạnh làm vỡ.",
+     "example": {
+      "en": "He smashed his phone by accident.",
+      "vi": "Anh ấy lỡ làm vỡ tan điện thoại.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "phone: điện thoại",
+        "by accident: vô tình"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "squash + con bọ, trái cây, bánh",
+     "note": "Đè bẹp thứ mềm.",
+     "example": {
+      "en": "Don't squash the bread.",
+      "vi": "Đừng đè bẹp ổ bánh mì.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định",
+       "points": [
+        "bread: bánh mì",
+        "Don't: đừng"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Crush nhấn vào sức ép từ từ. Crushed ice là đá bào, đá vụn.",
+    "Smash nhấn vào cú va mạnh và tiếng ồn.",
+    "Squash dùng cho đồ mềm. Vật bị bẹp dí nhưng ít khi vỡ."
+   ],
+   "commonMistakes": [
+    "Nói “crush the window” khi đập kính. Kính thì smash."
+   ],
+   "contrasts": [
+    {
+     "phrase": "have a crush on",
+     "difference": "Have a crush on là thầm thích ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "grind",
+     "nuance": "Xay, nghiền."
+    },
+    {
+     "phrase": "shatter",
+     "nuance": "Vỡ tan."
+    },
+    {
+     "phrase": "flatten",
+     "nuance": "Làm bẹp."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fix",
+     "nuance": "Sửa lại."
+    },
+    {
+     "phrase": "protect",
+     "nuance": "Bảo vệ."
+    }
+   ],
+   "collocations": [
+    "crush garlic",
+    "smash a window",
+    "squash a bug",
+    "crushed ice"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "crush",
+    "crushed",
+    "crushes",
+    "crushing",
+    "smash",
+    "smashed",
+    "smashes",
+    "smashing",
+    "squash",
+    "squashed",
+    "squashes",
+    "squashing"
+   ],
+   "grammarNote": "Cả ba theo quy tắc, thêm es ở ngôi thứ ba: crushes, smashes, squashes."
+  },
+  "examples": [
+   {
+    "en": "Grandpa crushed the walnut with his chin. Nobody asked him to.",
+    "vi": "Ông nghiền quả óc chó bằng cằm. Đâu ai nhờ ông.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + công cụ",
+     "points": [
+      "walnut: quả óc chó",
+      "chin: cái cằm"
+     ]
+    }
+   },
+   {
+    "en": "She smashed the piggy bank and found a note: \"I owe you.\"",
+    "vi": "Cô ấy đập heo đất và thấy tờ giấy: “Tôi nợ bạn”.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "piggy bank: heo đất",
+      "note: tờ giấy nhắn"
+     ]
+    }
+   },
+   {
+    "en": "The sumo wrestler squashed my hat, then apologized to it.",
+    "vi": "Võ sĩ sumo ngồi bẹp cái nón của tôi rồi xin lỗi nó.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "hat: cái nón",
+      "apologized: xin lỗi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Someone squashed the wedding cake, and the cat has frosting ears.",
+    "vi": "Ai đó đè bẹp bánh cưới, còn con mèo thì tai dính đầy kem.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "frosting: lớp kem phủ",
+      "ears: đôi tai"
+     ]
+    }
+   },
+   {
+    "en": "My son smashes his alarm clock daily. We buy them in boxes.",
+    "vi": "Ngày nào con trai tôi cũng đập nát đồng hồ báo thức. Tụi tôi mua cả thùng.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "alarm clock: đồng hồ báo thức",
+      "daily: hằng ngày"
+     ]
+    }
+   },
+   {
+    "en": "Did you crush the can, smash it, or squash it with your face?",
+    "vi": "Bạn ép cái lon, đập nó hay lấy mặt đè bẹp nó?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn với did",
+     "points": [
+      "can: cái lon",
+      "face: khuôn mặt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng đi chợ về",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You squashed the bananas.",
+      "vi": "Anh đè bẹp mấy trái chuối rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Sorry. How are the eggs?",
+      "vi": "Xin lỗi. Trứng sao rồi?"
+     },
+     {
+      "speaker": "A",
+      "en": "Smashed.",
+      "vi": "Vỡ tan hết."
+     },
+     {
+      "speaker": "B",
+      "en": "Great. We're having banana pancakes.",
+      "vi": "Tuyệt. Nhà mình ăn bánh kếp chuối."
+     }
+    ],
+    "grammar": {
+     "structure": "Xếp đồ vào túi",
+     "points": [
+      "eggs: trứng",
+      "bananas: chuối"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The ball hit the window and broke it into pieces.",
+     "hint": "Dùng The ball, the window, quá khứ.",
+     "sampleAnswer": "The ball smashed the window."
+    },
+    {
+     "prompt": "I sat on my sandwich, and now it's flat.",
+     "hint": "Dùng I, my sandwich, quá khứ, bẹp dí.",
+     "sampleAnswer": "I squashed my sandwich."
+    },
+    {
+     "prompt": "Press the garlic until it breaks into small bits.",
+     "hint": "Dùng First, the garlic.",
+     "sampleAnswer": "First, crush the garlic."
+    }
+   ],
+   "sampleSentences": [
+    "Be careful not to squash the cake.",
+    "Can I get this with crushed ice?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 900,
+  "phrase": "eat, sleep & breathe something",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Nói về người khác",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/it slip ənd brið ˈsʌmθɪŋ/",
+   "ipaTokens": [
+    {
+     "word": "eat",
+     "ipa": "it"
+    },
+    {
+     "word": "sleep",
+     "ipa": "slip"
+    },
+    {
+     "word": "and",
+     "ipa": "ənd"
+    },
+    {
+     "word": "breathe",
+     "ipa": "brið"
+    },
+    {
+     "word": "something",
+     "ipa": "ˈsʌmθɪŋ"
+    }
+   ],
+   "stressNote": "Nhấn vào eat, sleep và breathe. Dấu & đọc là and."
+  },
+  "meanings": [
+   {
+    "vi": "Cực kỳ đam mê, ăn ngủ cùng cái gì đó",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Mở mắt ra đã nghĩ tới, trong bữa ăn cũng nói tới, ngủ còn mơ thấy.",
+   "usagePatterns": [
+    {
+     "pattern": "eat, sleep, and breathe + đam mê",
+     "note": "Sống chết vì thứ gì.",
+     "example": {
+      "en": "He eats, sleeps, and breathes soccer.",
+      "vi": "Anh ấy ăn ngủ gì cũng với bóng đá.",
+      "grammar": {
+       "structure": "Hiện tại đơn ngôi thứ ba",
+       "points": [
+        "soccer: bóng đá",
+        "breathes: thở"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho thể thao, âm nhạc, công việc, sở thích.",
+    "Có thể khen là tận tâm, hoặc chê là quá đà."
+   ],
+   "commonMistakes": [
+    "Quên s ở một trong ba động từ. Với he, she thì cả ba đều có s.",
+    "Viết breath thay vì breathe. Động từ có e ở cuối."
+   ],
+   "contrasts": [
+    {
+     "phrase": "save your breath",
+     "difference": "Save your breath là khỏi nói cho mất công."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "live for",
+     "nuance": "Sống vì."
+    },
+    {
+     "phrase": "be crazy about",
+     "nuance": "Mê mẩn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "not care about",
+     "nuance": "Không quan tâm."
+    },
+    {
+     "phrase": "do it for fun",
+     "nuance": "Làm cho vui thôi."
+    }
+   ],
+   "collocations": [
+    "eat, sleep, and breathe music",
+    "eats, sleeps, and breathes baseball",
+    "I eat, sleep, and breathe this job",
+    "eating, sleeping, and breathing chess"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "eat, sleep, and breathe",
+    "eats, sleeps, and breathes",
+    "ate, slept, and breathed",
+    "eating, sleeping, and breathing"
+   ],
+   "grammarNote": "Ba động từ chia cùng thì. Viết thường ngày thì dùng and, có dấu phẩy."
+  },
+  "examples": [
+   {
+    "en": "My son eats, sleeps, and breathes dinosaurs. He bit the mailman.",
+    "vi": "Con trai tôi mê khủng long tới ăn ngủ cũng nghĩ. Nó cắn ông đưa thư rồi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, quá khứ đơn",
+     "points": [
+      "dinosaurs: khủng long",
+      "mailman: người đưa thư"
+     ]
+    }
+   },
+   {
+    "en": "Fish eat, sleep, and breathe water, so it's not a hobby.",
+    "vi": "Con cá ăn ngủ và thở với nước, nên đâu tính là sở thích.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so + mệnh đề",
+     "points": [
+      "fish: con cá",
+      "hobby: sở thích"
+     ]
+    }
+   },
+   {
+    "en": "Aunt Rita ate, slept, and breathed bingo until she won a goat.",
+    "vi": "Dì Rita mê bingo quên ăn quên ngủ cho tới khi trúng một con dê.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề until",
+     "points": [
+      "bingo: trò lô tô",
+      "goat: con dê"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We eat, sleep, and breathe cheese. Mostly we eat it.",
+    "vi": "Tụi tôi sống chết vì phô mai. Mà chủ yếu là ăn.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "cheese: phô mai",
+      "mostly: chủ yếu"
+     ]
+    }
+   },
+   {
+    "en": "She eats, sleeps, and breathes yoga, sometimes upside down.",
+    "vi": "Cô ấy mê yoga cả lúc ăn, ngủ, thở, đôi khi trong tư thế lộn ngược.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "yoga: môn yoga",
+      "upside down: lộn ngược"
+     ]
+    }
+   },
+   {
+    "en": "Do you eat, sleep, and breathe accordion, or just at 3 a.m.?",
+    "vi": "Bạn mê đàn xếp cả ngày hay chỉ lúc ba giờ sáng thôi?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn với do",
+     "points": [
+      "accordion: đàn xếp",
+      "just: chỉ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "He eats, sleeps, and breathes basketball.",
+      "vi": "Anh ấy ăn ngủ gì cũng với bóng rổ."
+     },
+     {
+      "speaker": "B",
+      "en": "Is that a problem?",
+      "vi": "Vậy có sao không?"
+     },
+     {
+      "speaker": "A",
+      "en": "He wants a referee at the wedding.",
+      "vi": "Anh ấy muốn có trọng tài trong đám cưới."
+     },
+     {
+      "speaker": "B",
+      "en": "Can your aunt get a red card?",
+      "vi": "Có rút thẻ đỏ cho dì bạn được không?"
+     }
+    ],
+    "grammar": {
+     "structure": "Bạn trai mê bóng rổ",
+     "points": [
+      "basketball: bóng rổ",
+      "wedding: đám cưới"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Music is everything to her.",
+     "hint": "Dùng She, music.",
+     "sampleAnswer": "She eats, sleeps, and breathes music."
+    },
+    {
+     "prompt": "I think about my business all day and night.",
+     "hint": "Dùng I, my business.",
+     "sampleAnswer": "I eat, sleep, and breathe my business."
+    },
+    {
+     "prompt": "Those kids are completely crazy about chess.",
+     "hint": "Dùng Those kids, chess.",
+     "sampleAnswer": "Those kids eat, sleep, and breathe chess."
+    }
+   ],
+   "sampleSentences": [
+    "I eat, sleep, and breathe this stuff.",
+    "My brother eats, sleeps, and breathes video games."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 901,
+  "phrase": "freeze my butt off",
+  "level": "B",
+  "type": "slang",
+  "situations": [
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/friz maɪ bʌt ɔf/",
+   "ipaTokens": [
+    {
+     "word": "freeze",
+     "ipa": "friz"
+    },
+    {
+     "word": "my",
+     "ipa": "maɪ"
+    },
+    {
+     "word": "butt",
+     "ipa": "bʌt"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào freeze, butt và off."
+  },
+  "meanings": [
+   {
+    "vi": "Lạnh cóng, lạnh thấu xương",
+    "register": "tiếng lóng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đứng chờ xe buýt giữa mùa đông, hai hàm răng đánh lập cập.",
+   "usagePatterns": [
+    {
+     "pattern": "freeze one's butt off",
+     "note": "Lạnh muốn chết.",
+     "example": {
+      "en": "I froze my butt off at the bus stop.",
+      "vi": "Tôi đứng ở trạm xe buýt lạnh muốn chết.",
+      "grammar": {
+       "structure": "Quá khứ đơn của freeze",
+       "points": [
+        "bus stop: trạm xe buýt",
+        "froze: đông cứng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be freezing one's butt off",
+     "note": "Đang rất lạnh.",
+     "example": {
+      "en": "Close the door! I'm freezing my butt off.",
+      "vi": "Đóng cửa lại! Tôi lạnh muốn chết đây.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, hiện tại tiếp diễn",
+       "points": [
+        "door: cửa",
+        "Close: đóng"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Suồng sã, chỉ nói với bạn bè, người nhà.",
+    "Lịch sự hơn thì nói I'm freezing."
+   ],
+   "commonMistakes": [
+    "Nói “freeze off my butt”. Trật tự đúng là freeze my butt off."
+   ],
+   "contrasts": [
+    {
+     "phrase": "work my butt off",
+     "difference": "Work my butt off là làm việc quần quật."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "I'm freezing",
+     "nuance": "Tôi lạnh cóng."
+    },
+    {
+     "phrase": "chilled to the bone",
+     "nuance": "Lạnh thấu xương."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "burning up",
+     "nuance": "Nóng hầm hập."
+    },
+    {
+     "phrase": "warm and cozy",
+     "nuance": "Ấm áp dễ chịu."
+    }
+   ],
+   "collocations": [
+    "freezing my butt off",
+    "froze my butt off",
+    "freeze your butt off",
+    "we froze our butts off"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "froze my butt off",
+    "freezing my butt off",
+    "freeze your butt off",
+    "froze our butts off",
+    "freezes his butt off",
+    "froze his butt off",
+    "froze her butt off",
+    "freezing our butts off",
+    "freezing your butt off",
+    "froze their butts off",
+    "freeze our butts off"
+   ],
+   "grammarNote": "Freeze bất quy tắc: freeze, froze, frozen. My đổi theo chủ ngữ."
+  },
+  "examples": [
+   {
+    "en": "The penguin wore a swimsuit and froze his butt off.",
+    "vi": "Con chim cánh cụt mặc đồ bơi nên lạnh muốn chết.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "penguin: chim cánh cụt",
+      "swimsuit: đồ bơi"
+     ]
+    }
+   },
+   {
+    "en": "I'm freezing my butt off, and Dad is grilling in shorts.",
+    "vi": "Tôi lạnh cóng đây, còn bố thì mặc quần đùi nướng thịt.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "grilling: nướng thịt",
+      "shorts: quần đùi"
+     ]
+    }
+   },
+   {
+    "en": "We froze our butts off for a parade with one float.",
+    "vi": "Tụi tôi chịu lạnh cóng để xem cuộc diễu hành có đúng một chiếc xe hoa.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "parade: diễu hành",
+      "float: xe hoa"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "You'll freeze your butt off in that cape, Batman.",
+    "vi": "Mặc áo choàng đó thì bạn lạnh cóng cho coi, Người Dơi ơi.",
+    "grammar": {
+     "structure": "Tương lai với will",
+     "points": [
+      "cape: áo choàng",
+      "You'll: bạn sẽ"
+     ]
+    }
+   },
+   {
+    "en": "Santa freezes his butt off once a year and calls it a career.",
+    "vi": "Ông già Noel mỗi năm chịu lạnh cóng một lần rồi gọi đó là sự nghiệp.",
+    "grammar": {
+     "structure": "Hiện tại đơn, call + A + B",
+     "points": [
+      "Santa: ông già Noel",
+      "career: sự nghiệp"
+     ]
+    }
+   },
+   {
+    "en": "Why are we freezing our butts off outside an ice cream shop?",
+    "vi": "Sao mình lại đứng chịu lạnh trước tiệm kem vậy?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn với why",
+     "points": [
+      "ice cream: kem",
+      "outside: bên ngoài"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn đi cắm trại",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'm freezing my butt off in this tent.",
+      "vi": "Tôi nằm trong lều này lạnh muốn chết."
+     },
+     {
+      "speaker": "B",
+      "en": "I told you to bring a blanket.",
+      "vi": "Tôi dặn bạn mang chăn rồi mà."
+     },
+     {
+      "speaker": "A",
+      "en": "I did. The raccoon has it.",
+      "vi": "Tôi có mang. Con gấu mèo lấy rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "He does look warm.",
+      "vi": "Nhìn nó ấm thật."
+     }
+    ],
+    "grammar": {
+     "structure": "Lều mùa đông",
+     "points": [
+      "tent: cái lều",
+      "blanket: cái chăn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "It was extremely cold at the game last night.",
+     "hint": "Dùng We, at the game last night, quá khứ.",
+     "sampleAnswer": "We froze our butts off at the game last night."
+    },
+    {
+     "prompt": "Wear a coat, or you'll be very cold.",
+     "hint": "Dùng Wear a coat, or you'll.",
+     "sampleAnswer": "Wear a coat, or you'll freeze your butt off."
+    },
+    {
+     "prompt": "He's very cold waiting out there.",
+     "hint": "Dùng He, waiting out there, quá khứ.",
+     "sampleAnswer": "He froze his butt off waiting out there."
+    }
+   ],
+   "sampleSentences": [
+    "Turn on the heat. I'm freezing my butt off!",
+    "I froze my butt off this morning."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

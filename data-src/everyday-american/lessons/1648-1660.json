@@ -1,0 +1,2449 @@
+[
+ {
+  "id": 1648,
+  "phrase": "set up",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/sɛt ʌp/",
+   "ipaTokens": [
+    {
+     "word": "set",
+     "ipa": "sɛt"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up. Chữ t nối sang up, nghe như d nhẹ."
+  },
+  "meanings": [
+   {
+    "vi": "Cài đặt, thiết lập, sắp xếp",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Thành lập công ty, dự án",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Gài bẫy, dàn cảnh",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Set là đặt, up là cho đứng lên. Dựng cái lều, dựng một công ty, hay dựng một màn kịch để người khác mắc bẫy.",
+   "usagePatterns": [
+    {
+     "pattern": "set up + đồ, lịch",
+     "note": "Cài đặt, sắp xếp.",
+     "example": {
+      "en": "Can you set up the printer?",
+      "vi": "Bạn cài máy in giùm được không?",
+      "grammar": {
+       "structure": "Câu hỏi với Can you",
+       "points": [
+        "the printer: tân ngữ",
+        "set up: cài cho chạy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "set up + công ty, tổ chức",
+     "note": "Lập ra.",
+     "example": {
+      "en": "They set up a small business.",
+      "vi": "Họ lập một công ty nhỏ.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "set: quá khứ không đổi",
+        "business: công việc làm ăn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "set + người + up",
+     "note": "Gài bẫy.",
+     "example": {
+      "en": "Someone set me up!",
+      "vi": "Có người gài bẫy tôi!",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "me đứng giữa",
+        "Someone: ai đó"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Set someone up with someone là mai mối: She set me up with her cousin.",
+    "Danh từ viết liền là setup: cách bố trí, hoặc một cái bẫy."
+   ],
+   "commonMistakes": [
+    "Nói “set up it”. Đại từ đứng giữa: set it up.",
+    "Quá khứ vẫn là set, không thêm đuôi."
+   ],
+   "contrasts": [
+    {
+     "phrase": "set off",
+     "difference": "Set off là lên đường, hoặc làm chuông reo."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "put together",
+     "nuance": "Lắp ráp, tổ chức."
+    },
+    {
+     "phrase": "arrange",
+     "nuance": "Sắp xếp."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "take down",
+     "nuance": "Tháo xuống."
+    }
+   ],
+   "collocations": [
+    "set up a meeting",
+    "set up a tent",
+    "set up an account",
+    "set up a company"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "set it up",
+    "sets up",
+    "setting up",
+    "set me up",
+    "set us up",
+    "set him up",
+    "set them up"
+   ],
+   "grammarNote": "Set không đổi ở quá khứ. Tách được, đại từ đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "Let's set up the tent before dark.",
+    "vi": "Mình dựng lều trước khi trời tối đi.",
+    "grammar": {
+     "structure": "Let's + động từ",
+     "points": [
+      "before dark: trước khi tối",
+      "tent: cái lều"
+     ]
+    }
+   },
+   {
+    "en": "I bought the TV, but Mom set it up.",
+    "vi": "Tôi mua tivi, còn mẹ thì cài đặt.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "it đứng giữa",
+      "bought: quá khứ của buy"
+     ]
+    }
+   },
+   {
+    "en": "Her parents set up a school in Kenya.",
+    "vi": "Bố mẹ cô ấy lập một ngôi trường ở Kenya.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "set: ở đây là quá khứ",
+      "in Kenya: ở Kenya"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I'm setting up a call for Tuesday.",
+    "vi": "Tôi đang xếp lịch gọi vào thứ Ba.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "setting: thêm t rồi ing",
+      "for Tuesday: vào thứ Ba"
+     ]
+    }
+   },
+   {
+    "en": "I didn't steal the ring. They set me up.",
+    "vi": "Tôi không ăn trộm chiếc nhẫn. Họ gài bẫy tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "didn't steal: phủ định",
+      "me đứng giữa"
+     ]
+    }
+   },
+   {
+    "en": "My friend set us up, and now we're married.",
+    "vi": "Bạn tôi mai mối, giờ tụi tôi cưới nhau rồi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, rồi hiện tại đơn",
+     "points": [
+      "us đứng giữa",
+      "married: đã kết hôn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Gọi cho con trai nhờ cài điện thoại",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I set up my new phone by myself!",
+      "vi": "Bố tự cài điện thoại mới đấy!"
+     },
+     {
+      "speaker": "B",
+      "en": "Great! What's your password?",
+      "vi": "Hay quá! Mật khẩu của bố là gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "It's a secret.",
+      "vi": "Bí mật."
+     },
+     {
+      "speaker": "B",
+      "en": "You forgot it, didn't you?",
+      "vi": "Bố quên rồi phải không?"
+     }
+    ],
+    "grammar": {
+     "structure": "Kiên nhẫn",
+     "points": [
+      "password: mật khẩu",
+      "secret: bí mật"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Let's choose a time for our meeting.",
+     "hint": "Dùng a time.",
+     "sampleAnswer": "Let's set up a time for our meeting."
+    },
+    {
+     "prompt": "He started a company at nineteen.",
+     "hint": "Dùng a company.",
+     "sampleAnswer": "He set up a company at nineteen."
+    },
+    {
+     "prompt": "I'm innocent. The police were tricked by the real thief.",
+     "hint": "Dùng The real thief, me.",
+     "sampleAnswer": "I'm innocent. The real thief set me up."
+    }
+   ],
+   "sampleSentences": [
+    "It only takes a minute to set up.",
+    "Who set up all these chairs?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1650,
+  "phrase": "turn on",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tɜrn ɑn/",
+   "ipaTokens": [
+    {
+     "word": "turn",
+     "ipa": "tɜrn"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào on. Turn nối liền sang on."
+  },
+  "meanings": [
+   {
+    "vi": "Bật, mở thiết bị",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Kích thích, tạo sự cuốn hút",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Quay sang tấn công, chống đối",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Turn là xoay. Ngày xưa đèn, bếp, vòi nước đều phải xoay núm mới chạy. Turn on someone thì là xoay lại chống người ta.",
+   "usagePatterns": [
+    {
+     "pattern": "turn on + thiết bị",
+     "note": "Bật.",
+     "example": {
+      "en": "Turn on the lights.",
+      "vi": "Bật đèn lên đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "the lights: tân ngữ",
+        "Turn on: bật"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "turn + người + on",
+     "note": "Cuốn hút.",
+     "example": {
+      "en": "Smart people turn me on.",
+      "vi": "Người thông minh làm tôi mê.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "me đứng giữa",
+        "turn: people là số nhiều"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "turn on + người",
+     "note": "Trở mặt, tấn công.",
+     "example": {
+      "en": "The dog turned on its owner.",
+      "vi": "Con chó quay lại cắn chủ.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "its owner đứng sau on",
+        "turned: thêm ed"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nghĩa cuốn hút thường mang ý gợi cảm. Đừng dùng với đồng nghiệp, người mới quen.",
+    "Bật vòi nước cũng dùng turn on: turn on the water."
+   ],
+   "commonMistakes": [
+    "Nói “open the light”. Đèn, tivi, máy lạnh đều dùng turn on.",
+    "Nói “turn on it” khi bật máy. Đại từ đứng giữa: turn it on."
+   ],
+   "contrasts": [
+    {
+     "phrase": "turn up",
+     "difference": "Turn up là vặn to lên, hoặc xuất hiện."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "switch on",
+     "nuance": "Bật."
+    },
+    {
+     "phrase": "start",
+     "nuance": "Khởi động."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "turn off",
+     "nuance": "Tắt."
+    }
+   ],
+   "collocations": [
+    "turn on the TV",
+    "turn on the heat",
+    "turn it on",
+    "turn on the oven",
+    "turn on the charm"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "turned on",
+    "turns on",
+    "turning on",
+    "turn it on",
+    "turn me on",
+    "turned it on",
+    "turn that on",
+    "turns me on"
+   ],
+   "grammarNote": "Nghĩa bật thì tách được. Nghĩa trở mặt thì không tách."
+  },
+  "examples": [
+   {
+    "en": "It's cold. Can you turn on the heat?",
+    "vi": "Lạnh quá. Bạn bật máy sưởi được không?",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi câu hỏi với Can you",
+     "points": [
+      "the heat: máy sưởi",
+      "Can you: nhờ vả"
+     ]
+    }
+   },
+   {
+    "en": "I turned on the radio and heard our song.",
+    "vi": "Tôi mở radio thì nghe bài hát của tụi mình.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "turned: thêm ed",
+      "heard: quá khứ của hear"
+     ]
+    }
+   },
+   {
+    "en": "The oven is dirty. Don't turn it on.",
+    "vi": "Lò nướng dơ lắm. Đừng bật.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi câu mệnh lệnh phủ định",
+     "points": [
+      "it đứng giữa",
+      "oven: lò nướng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "His fans turned on him after one bad game.",
+    "vi": "Fan quay lưng với anh ấy chỉ sau một trận dở.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "on him: chống lại anh ấy",
+      "after: sau"
+     ]
+    }
+   },
+   {
+    "en": "A man who can cook really turns me on.",
+    "vi": "Đàn ông biết nấu ăn thật sự cuốn hút tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề với who",
+     "points": [
+      "turns: thêm s",
+      "me đứng giữa"
+     ]
+    }
+   },
+   {
+    "en": "She turns on the TV just for the noise.",
+    "vi": "Cô ấy mở tivi chỉ để có tiếng ồn.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "turns: thêm s",
+      "for the noise: để có tiếng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng trong phòng khách tối om",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Can you turn on the TV?",
+      "vi": "Em bật tivi được không?"
+     },
+     {
+      "speaker": "B",
+      "en": "I can't find the remote.",
+      "vi": "Em tìm không thấy đồ điều khiển."
+     },
+     {
+      "speaker": "A",
+      "en": "Did you check the couch?",
+      "vi": "Em coi trên sofa chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "You're sitting on it, aren't you?",
+      "vi": "Anh đang ngồi lên nó phải không?"
+     }
+    ],
+    "grammar": {
+     "structure": "Tìm điều khiển",
+     "points": [
+      "remote: đồ điều khiển",
+      "sitting on: ngồi lên"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "It's dark in here. We need the lamp.",
+     "hint": "Dùng the lamp.",
+     "sampleAnswer": "It's dark in here. Turn on the lamp."
+    },
+    {
+     "prompt": "The computer is off. Please start it.",
+     "hint": "Dùng it.",
+     "sampleAnswer": "The computer is off. Please turn it on."
+    },
+    {
+     "prompt": "His old friends suddenly attacked him.",
+     "hint": "Dùng His old friends, him.",
+     "sampleAnswer": "His old friends suddenly turned on him."
+    }
+   ],
+   "sampleSentences": [
+    "I forgot to turn on the dishwasher.",
+    "Turn on the fan, please."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1651,
+  "phrase": "turn off",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tɜrn ɔf/",
+   "ipaTokens": [
+    {
+     "word": "turn",
+     "ipa": "tɜrn"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào off. Turn nối liền sang off."
+  },
+  "meanings": [
+   {
+    "vi": "Tắt thiết bị, khóa nguồn",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Làm ai đó mất hứng",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Rẽ, chuyển hướng",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Xoay cho ngắt. Ngắt điện, ngắt nước, ngắt luôn cả cảm tình của người ta. Còn trên đường, turn off là rẽ ra khỏi đường đang đi.",
+   "usagePatterns": [
+    {
+     "pattern": "turn off + thiết bị",
+     "note": "Tắt.",
+     "example": {
+      "en": "Turn off your phone.",
+      "vi": "Tắt điện thoại đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "your phone: tân ngữ",
+        "Turn off: tắt"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "turn + người + off",
+     "note": "Làm mất hứng.",
+     "example": {
+      "en": "His bad manners turned me off.",
+      "vi": "Cái tính bất lịch sự của anh ta làm tôi cụt hứng.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "me đứng giữa",
+        "manners: cách cư xử"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "turn off (+ đường)",
+     "note": "Rẽ khỏi.",
+     "example": {
+      "en": "We turned off the highway.",
+      "vi": "Tụi tôi rẽ khỏi xa lộ.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "the highway: xa lộ",
+        "turned: thêm ed"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Danh từ a turn-off là điều làm mất hứng: Bad breath is a turn-off.",
+    "Khoá vòi nước cũng nói turn off the water."
+   ],
+   "commonMistakes": [
+    "Nói “close the light”. Phải là turn off the light.",
+    "Viết “turn of”. Phải là off, hai chữ f."
+   ],
+   "contrasts": [
+    {
+     "phrase": "turn down",
+     "difference": "Turn down là vặn nhỏ, hoặc từ chối."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "switch off",
+     "nuance": "Tắt."
+    },
+    {
+     "phrase": "shut off",
+     "nuance": "Ngắt, khoá."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "turn on",
+     "nuance": "Bật."
+    }
+   ],
+   "collocations": [
+    "turn off the lights",
+    "turn it off",
+    "turn off the stove",
+    "turn off the main road"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "turned off",
+    "turns off",
+    "turning off",
+    "turn it off",
+    "turned me off",
+    "turn that off",
+    "turned it off",
+    "turns me off"
+   ],
+   "grammarNote": "Nghĩa tắt và mất hứng thì tách được. Nghĩa rẽ thì không."
+  },
+  "examples": [
+   {
+    "en": "Did I turn off the stove?",
+    "vi": "Tôi tắt bếp chưa ta?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "Did I: tôi đã ... chưa",
+      "stove: bếp"
+     ]
+    }
+   },
+   {
+    "en": "Turn that off and go to sleep.",
+    "vi": "Tắt cái đó rồi đi ngủ đi.",
+    "grammar": {
+     "structure": "Hai câu mệnh lệnh nối bằng and",
+     "points": [
+      "that đứng giữa",
+      "go to sleep: đi ngủ"
+     ]
+    }
+   },
+   {
+    "en": "Loud chewing turns me off.",
+    "vi": "Ai nhai chóp chép là tôi mất cảm tình.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "chewing: tiếng nhai",
+      "turns: thêm s"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Turn off at the next exit.",
+    "vi": "Rẽ ở lối ra kế tiếp.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh",
+     "points": [
+      "the next exit: lối ra kế",
+      "không có tân ngữ"
+     ]
+    }
+   },
+   {
+    "en": "He turned off his alarm and slept until ten.",
+    "vi": "Anh ấy tắt báo thức rồi ngủ tới mười giờ.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "alarm: báo thức",
+      "slept: quá khứ của sleep"
+     ]
+    }
+   },
+   {
+    "en": "The heat turns off by itself at midnight.",
+    "vi": "Máy sưởi tự tắt lúc nửa đêm.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "by itself: tự nó",
+      "turns: thêm s"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng trên đường ra sân bay",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you turn off the iron?",
+      "vi": "Em tắt bàn ủi chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "I'm not sure.",
+      "vi": "Em không chắc."
+     },
+     {
+      "speaker": "A",
+      "en": "Should we go back and check?",
+      "vi": "Mình quay lại coi không?"
+     },
+     {
+      "speaker": "B",
+      "en": "No need. I put it in the trunk.",
+      "vi": "Khỏi. Em bỏ nó vào cốp xe rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Lo tắt bếp",
+     "points": [
+      "iron: bàn ủi",
+      "trunk: cốp xe"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The TV is on, but nobody is watching it.",
+     "hint": "Dùng câu mệnh lệnh, the TV.",
+     "sampleAnswer": "Nobody is watching. Turn off the TV."
+    },
+    {
+     "prompt": "The music is too loud. Make it stop.",
+     "hint": "Dùng it.",
+     "sampleAnswer": "The music is too loud. Turn it off."
+    },
+    {
+     "prompt": "Her rude jokes made him lose interest.",
+     "hint": "Dùng him.",
+     "sampleAnswer": "Her rude jokes turned him off."
+    }
+   ],
+   "sampleSentences": [
+    "Please turn off the lights when you leave.",
+    "The smell really turned me off."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1653,
+  "phrase": "turn down",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tɜrn daʊn/",
+   "ipaTokens": [
+    {
+     "word": "turn",
+     "ipa": "tɜrn"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào down."
+  },
+  "meanings": [
+   {
+    "vi": "Từ chối, bác bỏ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Vặn nhỏ, giảm bớt",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Xoay núm xuống thì nhỏ lại. Với lời mời, lời cầu hôn, đơn xin việc thì xoay xuống là lắc đầu.",
+   "usagePatterns": [
+    {
+     "pattern": "turn down + lời mời, việc",
+     "note": "Từ chối.",
+     "example": {
+      "en": "She turned down the job.",
+      "vi": "Cô ấy từ chối công việc đó.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "turned: thêm ed",
+        "the job: tân ngữ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "turn + người + down",
+     "note": "Từ chối ai.",
+     "example": {
+      "en": "The bank turned us down.",
+      "vi": "Ngân hàng từ chối tụi tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "us đứng giữa",
+        "The bank: ngân hàng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "turn down + nhạc, máy lạnh",
+     "note": "Vặn nhỏ.",
+     "example": {
+      "en": "Turn down the music, please.",
+      "vi": "Vặn nhạc nhỏ lại giùm.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "the music: tân ngữ",
+        "please: làm ơn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Từ chối trang trọng trong thư thì dùng decline: I must decline your offer.",
+    "Chuyện tình cảm thì turn someone down là từ chối lời hẹn hò, lời cầu hôn."
+   ],
+   "commonMistakes": [
+    "Nói “turn down it”. Đại từ đứng giữa: turn it down.",
+    "Nói “she refused him down”. Dùng một trong hai: refused him hoặc turned him down."
+   ],
+   "contrasts": [
+    {
+     "phrase": "turn off",
+     "difference": "Turn off là tắt hẳn."
+    },
+    {
+     "phrase": "let down",
+     "difference": "Let down là làm thất vọng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "say no to",
+     "nuance": "Nói không với."
+    },
+    {
+     "phrase": "lower",
+     "nuance": "Hạ xuống."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "accept",
+     "nuance": "Nhận lời."
+    },
+    {
+     "phrase": "turn up",
+     "nuance": "Vặn to lên."
+    }
+   ],
+   "collocations": [
+    "turn down an offer",
+    "turn down the volume",
+    "turn it down",
+    "turn someone down"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "turned down",
+    "turns down",
+    "turning down",
+    "turned us down",
+    "turn it down",
+    "turned me down",
+    "turned him down",
+    "turn me down",
+    "turned it down",
+    "turn that down"
+   ],
+   "grammarNote": "Tách được, đại từ đứng giữa. Turn, turned, turned."
+  },
+  "examples": [
+   {
+    "en": "I asked for a raise, but he turned me down.",
+    "vi": "Tôi xin tăng lương, nhưng ông ấy từ chối.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "raise: tăng lương",
+      "me đứng giữa"
+     ]
+    }
+   },
+   {
+    "en": "Never turn down free pizza.",
+    "vi": "Đừng bao giờ từ chối pizza miễn phí.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh phủ định",
+     "points": [
+      "Never: đừng bao giờ",
+      "free: miễn phí"
+     ]
+    }
+   },
+   {
+    "en": "It's freezing. Turn down the air conditioner.",
+    "vi": "Lạnh cóng rồi. Vặn máy lạnh nhỏ lại đi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi câu mệnh lệnh",
+     "points": [
+      "freezing: lạnh cóng",
+      "air conditioner: máy lạnh"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "He proposed twice, and she turned him down twice.",
+    "vi": "Anh ấy cầu hôn hai lần, cô ấy từ chối cả hai.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "proposed: đã cầu hôn",
+      "him đứng giữa"
+     ]
+    }
+   },
+   {
+    "en": "Can you turn that down? I'm on the phone.",
+    "vi": "Vặn nhỏ cái đó được không? Tôi đang nghe điện thoại.",
+    "grammar": {
+     "structure": "Câu hỏi với Can you, rồi hiện tại đơn",
+     "points": [
+      "that đứng giữa",
+      "on the phone: đang gọi điện"
+     ]
+    }
+   },
+   {
+    "en": "We turned down the offer because it was too low.",
+    "vi": "Tụi tôi từ chối lời đề nghị vì giá thấp quá.",
+    "grammar": {
+     "structure": "Quá khứ đơn, because + mệnh đề",
+     "points": [
+      "offer: lời đề nghị",
+      "low: thấp"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn hỏi chuyện mời đi dạ hội",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you ask Ella to the prom?",
+      "vi": "Cậu mời Ella đi dạ hội chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yeah. She turned me down.",
+      "vi": "Rồi. Bạn ấy từ chối."
+     },
+     {
+      "speaker": "A",
+      "en": "Did she say why?",
+      "vi": "Bạn ấy có nói tại sao không?"
+     },
+     {
+      "speaker": "B",
+      "en": "She has to wash her hamster.",
+      "vi": "Bạn ấy phải tắm cho con chuột cảnh."
+     }
+    ],
+    "grammar": {
+     "structure": "An ủi",
+     "points": [
+      "prom: dạ hội trường",
+      "hamster: chuột cảnh"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He said no to our invitation.",
+     "hint": "Dùng our invitation.",
+     "sampleAnswer": "He turned down our invitation."
+    },
+    {
+     "prompt": "The TV is too loud for the baby.",
+     "hint": "Dùng câu mệnh lệnh, the TV.",
+     "sampleAnswer": "Turn down the TV. The baby is asleep."
+    },
+    {
+     "prompt": "The school didn't accept her.",
+     "hint": "Dùng The school, her.",
+     "sampleAnswer": "The school turned her down."
+    }
+   ],
+   "sampleSentences": [
+    "I can't turn down chocolate.",
+    "It's too loud. Turn it down!"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1654,
+  "phrase": "switch on",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/swɪtʃ ɑn/",
+   "ipaTokens": [
+    {
+     "word": "switch",
+     "ipa": "swɪtʃ"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào on. Switch nối liền sang on."
+  },
+  "meanings": [
+   {
+    "vi": "Bật, mở thiết bị điện",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bật biểu cảm, thái độ đột ngột",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Switch là cái công tắc. Gạt một cái là đèn sáng. Có người cũng gạt một cái là nụ cười bật lên như có công tắc.",
+   "usagePatterns": [
+    {
+     "pattern": "switch on + thiết bị",
+     "note": "Bật.",
+     "example": {
+      "en": "Switch on the lamp.",
+      "vi": "Bật cái đèn bàn lên.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "the lamp: tân ngữ",
+        "Switch on: bật"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "switch on + the charm / a smile",
+     "note": "Bật thái độ.",
+     "example": {
+      "en": "He switched on the charm.",
+      "vi": "Anh ta bật chế độ dẻo miệng ngay.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "the charm: vẻ duyên dáng",
+        "switched: thêm ed"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Người Anh dùng nhiều. Người Mỹ hay nói turn on hoặc flip on hơn.",
+    "Nghĩa thái độ thường ngầm chê là không thật lòng."
+   ],
+   "commonMistakes": [
+    "Nói “switch on it”. Đại từ đứng giữa: switch it on.",
+    "Dùng cho vòi nước. Nước thì nói turn on the water."
+   ],
+   "contrasts": [
+    {
+     "phrase": "switch",
+     "difference": "Switch là đổi, chuyển sang."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "turn on",
+     "nuance": "Bật, dùng được cho mọi thứ."
+    },
+    {
+     "phrase": "flip on",
+     "nuance": "Gạt công tắc bật lên."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "switch off",
+     "nuance": "Tắt."
+    }
+   ],
+   "collocations": [
+    "switch on the light",
+    "switch on the engine",
+    "switch it on",
+    "switch on the charm"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "switched on",
+    "switches on",
+    "switching on",
+    "switch it on",
+    "switched it on"
+   ],
+   "grammarNote": "Switch, switched, switched. Tách được, đại từ đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "I switched on the light and saw a mouse.",
+    "vi": "Tôi bật đèn lên thì thấy con chuột.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "switched: thêm ed",
+      "saw: quá khứ của see"
+     ]
+    }
+   },
+   {
+    "en": "Is it broken, or did you forget to switch it on?",
+    "vi": "Nó hư hay bạn quên bật?",
+    "grammar": {
+     "structure": "Câu hỏi với be, rồi câu hỏi quá khứ",
+     "points": [
+      "forget to + động từ",
+      "it đứng giữa"
+     ]
+    }
+   },
+   {
+    "en": "She switches on a smile for every photo.",
+    "vi": "Cứ chụp hình là cô ấy bật nụ cười.",
+    "grammar": {
+     "structure": "Hiện tại đơn, thói quen",
+     "points": [
+      "switches: thêm es",
+      "for every photo: mỗi tấm hình"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Switch on the kettle. I want some tea.",
+    "vi": "Bật ấm nước đi. Tôi thèm trà.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, rồi hiện tại đơn",
+     "points": [
+      "kettle: ấm đun nước",
+      "some tea: chút trà"
+     ]
+    }
+   },
+   {
+    "en": "The heater switches on at six every morning.",
+    "vi": "Sáng nào máy sưởi cũng tự bật lúc sáu giờ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, lịch cố định",
+     "points": [
+      "switches: thêm es",
+      "heater: máy sưởi"
+     ]
+    }
+   },
+   {
+    "en": "My brain doesn't switch on before coffee.",
+    "vi": "Chưa có cà phê thì não tôi chưa chạy.",
+    "grammar": {
+     "structure": "Hiện tại đơn, phủ định",
+     "points": [
+      "brain: bộ não",
+      "nói vui"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp với cái máy chiếu",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The projector is broken.",
+      "vi": "Máy chiếu hư rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Did you switch it on?",
+      "vi": "Cậu bật lên chưa?"
+     },
+     {
+      "speaker": "A",
+      "en": "Of course I did.",
+      "vi": "Dĩ nhiên là rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Great. Now let's plug it in.",
+      "vi": "Tốt. Giờ mình cắm điện vào nhé."
+     }
+    ],
+    "grammar": {
+     "structure": "Tìm lỗi",
+     "points": [
+      "projector: máy chiếu",
+      "plug: cắm điện"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "It's dark. We need the porch light.",
+     "hint": "Dùng the porch light.",
+     "sampleAnswer": "It's dark. Switch on the porch light."
+    },
+    {
+     "prompt": "The fan isn't running. Start it, please.",
+     "hint": "Dùng it.",
+     "sampleAnswer": "The fan isn't running. Switch it on, please."
+    },
+    {
+     "prompt": "He suddenly started smiling when the boss came.",
+     "hint": "Dùng a smile.",
+     "sampleAnswer": "He switched on a smile when the boss came."
+    }
+   ],
+   "sampleSentences": [
+    "Don't switch on the light. The baby's asleep.",
+    "How do I switch on this machine?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1655,
+  "phrase": "switch off",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/swɪtʃ ɔf/",
+   "ipaTokens": [
+    {
+     "word": "switch",
+     "ipa": "swɪtʃ"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào off. Switch nối liền sang off."
+  },
+  "meanings": [
+   {
+    "vi": "Tắt thiết bị",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Thư giãn, nghỉ ngơi đầu óc",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Thay phiên nhau, đổi lượt",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Gạt công tắc xuống. Máy tắt, đầu óc cũng tắt để nghỉ. Riêng người Mỹ còn dùng switch off cho chuyện đổi ca: bạn một lượt, tôi một lượt.",
+   "usagePatterns": [
+    {
+     "pattern": "switch off + thiết bị",
+     "note": "Tắt.",
+     "example": {
+      "en": "Switch off the engine.",
+      "vi": "Tắt máy xe đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "the engine: động cơ",
+        "Switch off: tắt"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "người + switch off",
+     "note": "Cho đầu óc nghỉ.",
+     "example": {
+      "en": "I can't switch off after work.",
+      "vi": "Hết giờ làm mà đầu tôi không nghỉ được.",
+      "grammar": {
+       "structure": "can + phủ định",
+       "points": [
+        "after work: sau giờ làm",
+        "không có tân ngữ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "switch off (with + người)",
+     "note": "Đổi lượt.",
+     "example": {
+      "en": "We switch off driving on long trips.",
+      "vi": "Đi xa thì tụi tôi thay nhau lái.",
+      "grammar": {
+       "structure": "Hiện tại đơn, switch off + V-ing",
+       "points": [
+        "driving: thêm ing",
+        "long trips: chuyến đi xa"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Người Mỹ tắt thiết bị thì hay nói turn off hơn.",
+    "Nghĩa nghỉ ngơi đầu óc hợp để nói về ngày nghỉ, kỳ nghỉ."
+   ],
+   "commonMistakes": [
+    "Nói “switch off it”. Đại từ đứng giữa: switch it off.",
+    "Nhầm với switch. Switch jobs là đổi việc, không có off."
+   ],
+   "contrasts": [
+    {
+     "phrase": "switch over",
+     "difference": "Switch over là chuyển hẳn sang cái khác."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "turn off",
+     "nuance": "Tắt."
+    },
+    {
+     "phrase": "unwind",
+     "nuance": "Xả hơi."
+    },
+    {
+     "phrase": "take turns",
+     "nuance": "Thay phiên nhau."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "switch on",
+     "nuance": "Bật."
+    }
+   ],
+   "collocations": [
+    "switch off the light",
+    "switch it off",
+    "hard to switch off",
+    "switch off with someone"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "switched off",
+    "switches off",
+    "switching off",
+    "switch it off",
+    "switched it off",
+    "switch that off"
+   ],
+   "grammarNote": "Nghĩa tắt máy thì tách được. Hai nghĩa kia không có tân ngữ đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "Switch it off before you clean it.",
+    "vi": "Tắt máy trước khi lau nhé.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, before + hiện tại đơn",
+     "points": [
+      "it đứng giữa",
+      "before: trước khi"
+     ]
+    }
+   },
+   {
+    "en": "Fishing helps Dad switch off.",
+    "vi": "Câu cá giúp bố tôi thư giãn đầu óc.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ, help + người + động từ",
+     "points": [
+      "Fishing: chủ ngữ",
+      "helps: thêm s"
+     ]
+    }
+   },
+   {
+    "en": "The nurses switch off every eight hours.",
+    "vi": "Các y tá đổi ca mỗi tám tiếng.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "every eight hours: mỗi tám tiếng",
+      "switch: nurses là số nhiều"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She switched off her camera and ate lunch.",
+    "vi": "Cô ấy tắt máy quay rồi ăn trưa.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "switched: thêm ed",
+      "ate: quá khứ của eat"
+     ]
+    }
+   },
+   {
+    "en": "You're on vacation. Switch off for a week.",
+    "vi": "Bạn đang nghỉ phép mà. Cho đầu óc nghỉ một tuần đi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi câu mệnh lệnh",
+     "points": [
+      "on vacation: đang nghỉ",
+      "for a week: trong một tuần"
+     ]
+    }
+   },
+   {
+    "en": "My sister and I switched off holding the baby.",
+    "vi": "Hai chị em tôi thay nhau bế em bé.",
+    "grammar": {
+     "structure": "Quá khứ đơn, switch off + V-ing",
+     "points": [
+      "holding: thêm ing",
+      "My sister and I: hai chị em"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng ngày đầu nghỉ mát",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You need to switch off, honey.",
+      "vi": "Anh cần cho đầu óc nghỉ đi."
+     },
+     {
+      "speaker": "B",
+      "en": "I am. Look, my toes are in the sand.",
+      "vi": "Anh nghỉ rồi nè. Nhìn đi, chân anh ở trên cát."
+     },
+     {
+      "speaker": "A",
+      "en": "And your phone?",
+      "vi": "Còn điện thoại?"
+     },
+     {
+      "speaker": "B",
+      "en": "My toes are answering emails too.",
+      "vi": "Mấy ngón chân anh cũng đang trả lời email."
+     }
+    ],
+    "grammar": {
+     "structure": "Không chịu nghỉ",
+     "points": [
+      "emails: thư công việc",
+      "toes: ngón chân"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Leave the computer without power at night.",
+     "hint": "Dùng the computer.",
+     "sampleAnswer": "Switch off the computer at night."
+    },
+    {
+     "prompt": "Yoga lets my mind rest.",
+     "hint": "Dùng helps me.",
+     "sampleAnswer": "Yoga helps me switch off."
+    },
+    {
+     "prompt": "You cook today and I'll cook tomorrow, and so on.",
+     "hint": "Dùng Let's, cooking.",
+     "sampleAnswer": "Let's switch off cooking every other day."
+    }
+   ],
+   "sampleSentences": [
+    "It's hard to switch off at night.",
+    "Did you switch off the lights downstairs?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1656,
+  "phrase": "lock up",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/lɑk ʌp/",
+   "ipaTokens": [
+    {
+     "word": "lock",
+     "ipa": "lɑk"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up. Lock nối liền sang up."
+  },
+  "meanings": [
+   {
+    "vi": "Khóa cửa cẩn thận",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bắt giam, nhốt tù",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Bị treo, bị bó cứng",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Khoá lại, chặt cứng. Khoá tiệm trước khi về, khoá tên trộm trong tù. Máy tính mà lock up thì cứng ngắc, bấm gì cũng không nhúc nhích.",
+   "usagePatterns": [
+    {
+     "pattern": "lock up (+ nhà, tiệm)",
+     "note": "Khoá cửa hết.",
+     "example": {
+      "en": "Don't forget to lock up.",
+      "vi": "Đừng quên khoá cửa nha.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định, forget to + động từ",
+       "points": [
+        "lock up: khoá hết các cửa",
+        "Don't: đừng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "lock + người + up",
+     "note": "Nhốt tù.",
+     "example": {
+      "en": "They locked him up for ten years.",
+      "vi": "Họ nhốt hắn mười năm.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "him đứng giữa",
+        "for ten years: trong mười năm"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "máy, phanh, cơ thể + lock up",
+     "note": "Cứng đơ.",
+     "example": {
+      "en": "My laptop locked up again.",
+      "vi": "Máy tính của tôi lại bị treo.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "locked: thêm ed",
+        "again: lại"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Người về cuối ở tiệm, văn phòng thường được dặn Can you lock up?",
+    "Danh từ lockup là chỗ tạm giam."
+   ],
+   "commonMistakes": [
+    "Nói “lock up him”. Đại từ đứng giữa: lock him up.",
+    "Nhầm với look up. Look up là tra cứu, hoặc nhìn lên."
+   ],
+   "contrasts": [
+    {
+     "phrase": "lock out",
+     "difference": "Lock out là bị khoá ở ngoài, không vào được."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "put away",
+     "nuance": "Tống giam."
+    },
+    {
+     "phrase": "freeze",
+     "nuance": "Bị treo, đứng máy."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "set free",
+     "nuance": "Thả tự do."
+    }
+   ],
+   "collocations": [
+    "lock up the store",
+    "lock up for the night",
+    "lock him up",
+    "the brakes locked up"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "locked up",
+    "locks up",
+    "locking up",
+    "lock him up",
+    "locked him up",
+    "lock it up",
+    "locked it up",
+    "lock them up",
+    "locked them up"
+   ],
+   "grammarNote": "Lock, locked, locked. Tách được khi có tân ngữ."
+  },
+  "examples": [
+   {
+    "en": "I'll lock up. You go home.",
+    "vi": "Để tôi khoá cửa. Bạn về đi.",
+    "grammar": {
+     "structure": "will + động từ, rồi câu mệnh lệnh",
+     "points": [
+      "I'll: I will",
+      "go home: về nhà"
+     ]
+    }
+   },
+   {
+    "en": "She locks up her bike everywhere she goes.",
+    "vi": "Đi đâu cô ấy cũng khoá xe đạp cẩn thận.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "locks: thêm s",
+      "everywhere she goes: bất cứ đâu cô ấy tới"
+     ]
+    }
+   },
+   {
+    "en": "The brakes locked up on the ice.",
+    "vi": "Phanh xe bị bó cứng trên băng.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "brakes: phanh",
+      "on the ice: trên mặt băng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My knees lock up when it's cold.",
+    "vi": "Trời lạnh là đầu gối tôi cứng đơ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, when + mệnh đề",
+     "points": [
+      "lock: knees là số nhiều",
+      "when: khi"
+     ]
+    }
+   },
+   {
+    "en": "The sheriff locked them up for the night.",
+    "vi": "Cảnh sát trưởng nhốt họ một đêm.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "them đứng giữa",
+      "for the night: qua đêm"
+     ]
+    }
+   },
+   {
+    "en": "Who locked up last night? The door was open!",
+    "vi": "Tối qua ai khoá cửa vậy? Cửa mở toang!",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ, Who là chủ ngữ",
+     "points": [
+      "was: đã",
+      "open: mở"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Chủ tiệm và nhân viên mới",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you lock up last night?",
+      "vi": "Tối qua em khoá cửa chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes. Doors, windows, alarm, everything.",
+      "vi": "Dạ rồi. Cửa lớn, cửa sổ, chuông báo, đủ hết."
+     },
+     {
+      "speaker": "A",
+      "en": "Perfect. Where are the keys?",
+      "vi": "Tuyệt. Chìa khoá đâu?"
+     },
+     {
+      "speaker": "B",
+      "en": "Safe inside the store.",
+      "vi": "Dạ, an toàn ở trong tiệm."
+     }
+    ],
+    "grammar": {
+     "structure": "Dặn dò",
+     "points": [
+      "keys: chìa khoá",
+      "alarm: chuông báo động"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Secure all the shop doors before you leave.",
+     "hint": "Dùng the shop.",
+     "sampleAnswer": "Lock up the shop before you leave."
+    },
+    {
+     "prompt": "The thief should be in jail.",
+     "hint": "Dùng They should, the thief.",
+     "sampleAnswer": "They should lock up the thief."
+    },
+    {
+     "prompt": "My screen froze during the meeting.",
+     "hint": "Dùng My screen làm chủ ngữ.",
+     "sampleAnswer": "My screen locked up during the meeting."
+    }
+   ],
+   "sampleSentences": [
+    "It's late. Let's lock up and go.",
+    "Lock up your valuables at the hotel."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1659,
+  "phrase": "move in",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/muv ɪn/",
+   "ipaTokens": [
+    {
+     "word": "move",
+     "ipa": "muv"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    }
+   ],
+   "stressNote": "Nhấn vào in. Move nối liền sang in."
+  },
+  "meanings": [
+   {
+    "vi": "Dọn vào nơi ở mới",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tiếp cận, bao vây",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Move là di chuyển, in là vào trong. Khuân thùng vào nhà mới, hoặc cảnh sát khép vòng vây tiến vào.",
+   "usagePatterns": [
+    {
+     "pattern": "move in",
+     "note": "Dọn vào ở.",
+     "example": {
+      "en": "We move in on Friday.",
+      "vi": "Thứ Sáu tụi tôi dọn vào.",
+      "grammar": {
+       "structure": "Hiện tại đơn, lịch cố định",
+       "points": [
+        "on Friday: vào thứ Sáu",
+        "move: We không thêm s"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "move in with + người",
+     "note": "Dọn tới ở chung.",
+     "example": {
+      "en": "She moved in with her sister.",
+      "vi": "Cô ấy dọn tới ở với chị.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "with: với ai",
+        "moved: thêm d"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "move in (on + mục tiêu)",
+     "note": "Áp sát.",
+     "example": {
+      "en": "The police moved in on the house.",
+      "vi": "Cảnh sát áp sát ngôi nhà.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "on the house: về phía ngôi nhà",
+        "moved: đã tiến"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Với cặp đôi, move in together là dọn về sống chung, một bước lớn.",
+    "Move-in ready là nhà vào ở được ngay, không cần sửa."
+   ],
+   "commonMistakes": [
+    "Nói “move in the house”. Có tên chỗ thì dùng move into the house.",
+    "Nói “move in with together”. Chọn một: move in together hoặc move in with him."
+   ],
+   "contrasts": [
+    {
+     "phrase": "move into",
+     "difference": "Move into cần nơi chốn theo sau: move into an apartment."
+    },
+    {
+     "phrase": "move on",
+     "difference": "Move on là bước tiếp, bỏ qua chuyện cũ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "settle in",
+     "nuance": "Ổn định chỗ mới."
+    },
+    {
+     "phrase": "close in",
+     "nuance": "Khép vòng vây."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "move out",
+     "nuance": "Dọn đi."
+    }
+   ],
+   "collocations": [
+    "move in together",
+    "move in with my parents",
+    "ready to move in",
+    "just moved in"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "moved in",
+    "moves in",
+    "moving in"
+   ],
+   "grammarNote": "Nội động từ. Move, moved, moved."
+  },
+  "examples": [
+   {
+    "en": "We just moved in, so excuse the boxes.",
+    "vi": "Tụi tôi mới dọn vào, bề bộn thùng đồ bạn thông cảm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, rồi câu mệnh lệnh",
+     "points": [
+      "just: vừa mới",
+      "excuse: bỏ qua cho"
+     ]
+    }
+   },
+   {
+    "en": "My mother-in-law is moving in next month.",
+    "vi": "Tháng sau mẹ vợ tôi dọn tới ở.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn chỉ tương lai",
+     "points": [
+      "mother-in-law: mẹ vợ, mẹ chồng",
+      "next month: tháng sau"
+     ]
+    }
+   },
+   {
+    "en": "They moved in together after a year.",
+    "vi": "Quen một năm thì họ dọn về sống chung.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "together: cùng nhau",
+      "after a year: sau một năm"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The lion waited, then moved in.",
+    "vi": "Con sư tử chờ, rồi áp sát.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "waited: đã chờ",
+      "then: rồi"
+     ]
+    }
+   },
+   {
+    "en": "When can I move in?",
+    "vi": "Khi nào tôi dọn vào được?",
+    "grammar": {
+     "structure": "Câu hỏi với can",
+     "points": [
+      "When: khi nào",
+      "can I: hỏi xin phép"
+     ]
+    }
+   },
+   {
+    "en": "A family with a drum set moved in upstairs.",
+    "vi": "Một gia đình có bộ trống vừa dọn vào tầng trên.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "upstairs: tầng trên",
+      "drum set: bộ trống"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Người thuê nhà gặp hàng xóm",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Hi! I just moved in next door.",
+      "vi": "Chào bác! Cháu mới dọn vào nhà bên cạnh."
+     },
+     {
+      "speaker": "B",
+      "en": "I know. You sing in the shower.",
+      "vi": "Bác biết. Cháu hay hát lúc tắm."
+     },
+     {
+      "speaker": "A",
+      "en": "Oh no. Are the walls that thin?",
+      "vi": "Trời. Tường mỏng vậy hả bác?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes. Learn a new song, please.",
+      "vi": "Ừ. Học bài mới giùm bác nhé."
+     }
+    ],
+    "grammar": {
+     "structure": "Chào hỏi",
+     "points": [
+      "the walls: tường",
+      "thin: mỏng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I'm going to live with my best friend.",
+     "hint": "Dùng with.",
+     "sampleAnswer": "I'm moving in with my best friend."
+    },
+    {
+     "prompt": "The new owners will start living here in June.",
+     "hint": "Dùng The new owners.",
+     "sampleAnswer": "The new owners will move in this June."
+    },
+    {
+     "prompt": "The soldiers came closer at night.",
+     "hint": "Dùng The soldiers làm chủ ngữ.",
+     "sampleAnswer": "The soldiers moved in at night."
+    }
+   ],
+   "sampleSentences": [
+    "Did the new neighbors move in yet?",
+    "I moved in last weekend."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1660,
+  "phrase": "move out",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/muv aʊt/",
+   "ipaTokens": [
+    {
+     "word": "move",
+     "ipa": "muv"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Move nối liền sang out."
+  },
+  "meanings": [
+   {
+    "vi": "Dọn đi, chuyển khỏi nơi ở",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Xuất quân, rời vị trí",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Gói đồ ra khỏi chỗ cũ. Con lớn dọn ra riêng, người thuê trả nhà, đoàn quân rời trại lên đường.",
+   "usagePatterns": [
+    {
+     "pattern": "move out (of + nơi)",
+     "note": "Dọn ra khỏi.",
+     "example": {
+      "en": "I moved out of my parents' house.",
+      "vi": "Tôi dọn ra khỏi nhà bố mẹ.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "of + nơi ở",
+        "moved: thêm d"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "move out",
+     "note": "Dọn đi.",
+     "example": {
+      "en": "He's moving out tomorrow.",
+      "vi": "Mai anh ấy dọn đi.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn chỉ tương lai",
+       "points": [
+        "moving: bỏ e thêm ing",
+        "tomorrow: ngày mai"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "quân đội, đoàn người + move out",
+     "note": "Lên đường.",
+     "example": {
+      "en": "The troops moved out at dawn.",
+      "vi": "Đoàn quân lên đường lúc rạng sáng.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "troops: đoàn quân",
+        "at dawn: lúc rạng sáng"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nhiều người Mỹ dọn ra riêng ở tuổi mười tám để học đại học.",
+    "Trong phim quân đội, Move out! là lệnh xuất phát."
+   ],
+   "commonMistakes": [
+    "Nói “move out my house”. Phải có of: move out of my house.",
+    "Nói “move out from”. Người Mỹ quen dùng move out of."
+   ],
+   "contrasts": [
+    {
+     "phrase": "move away",
+     "difference": "Move away là chuyển tới nơi xa."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "leave home",
+     "nuance": "Rời nhà ra riêng."
+    },
+    {
+     "phrase": "pack up and go",
+     "nuance": "Gói đồ lên đường."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "move in",
+     "nuance": "Dọn vào."
+    }
+   ],
+   "collocations": [
+    "move out of the apartment",
+    "move out by Friday",
+    "ready to move out",
+    "time to move out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "moved out",
+    "moves out",
+    "moving out"
+   ],
+   "grammarNote": "Nội động từ, cần of trước nơi chốn. Move, moved, moved."
+  },
+  "examples": [
+   {
+    "en": "My son moved out, but his laundry didn't.",
+    "vi": "Con trai tôi dọn ra riêng, còn đồ dơ của nó thì không.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "laundry: đồ giặt",
+      "didn't: thay cho didn't move out"
+     ]
+    }
+   },
+   {
+    "en": "We have to move out by the end of the month.",
+    "vi": "Cuối tháng là tụi tôi phải dọn đi.",
+    "grammar": {
+     "structure": "have to + động từ",
+     "points": [
+      "by: chậm nhất là",
+      "the end of the month: cuối tháng"
+     ]
+    }
+   },
+   {
+    "en": "She's saving money to move out.",
+    "vi": "Cô ấy đang để dành tiền ra riêng.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, to + động từ",
+     "points": [
+      "saving: đang để dành",
+      "to move out: để dọn ra"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "When did the last tenant move out?",
+    "vi": "Người thuê trước dọn đi khi nào?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "tenant: người thuê nhà",
+      "did + nguyên mẫu"
+     ]
+    }
+   },
+   {
+    "en": "\"Grab your bags. Move out!\" yelled the captain.",
+    "vi": "\"Xách túi lên. Xuất phát!\" đội trưởng hét.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, rồi quá khứ đơn",
+     "points": [
+      "yelled: đã hét",
+      "Grab: cầm lấy"
+     ]
+    }
+   },
+   {
+    "en": "I cried when my roommate moved out.",
+    "vi": "Lúc bạn cùng phòng dọn đi, tôi khóc.",
+    "grammar": {
+     "structure": "Quá khứ đơn, when + mệnh đề",
+     "points": [
+      "cried: quá khứ của cry",
+      "roommate: bạn cùng phòng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Mẹ và con trai ba mươi tuổi",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'm thinking about moving out.",
+      "vi": "Con đang tính dọn ra riêng."
+     },
+     {
+      "speaker": "B",
+      "en": "Really? That's wonderful! I mean, so sad.",
+      "vi": "Thật hả? Tuyệt quá! À không, buồn quá."
+     },
+     {
+      "speaker": "A",
+      "en": "You already measured the basement, Mom.",
+      "vi": "Mẹ đo sẵn tầng hầm luôn rồi mà."
+     },
+     {
+      "speaker": "B",
+      "en": "It will be a very sad gym.",
+      "vi": "Nó sẽ là một phòng tập rất buồn."
+     }
+    ],
+    "grammar": {
+     "structure": "Gợi ý ra riêng",
+     "points": [
+      "the basement: tầng hầm",
+      "a gym: phòng tập"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The neighbors don't live here anymore. They left in May.",
+     "hint": "Dùng The neighbors.",
+     "sampleAnswer": "The neighbors moved out in May."
+    },
+    {
+     "prompt": "I want to leave this apartment.",
+     "hint": "Dùng of.",
+     "sampleAnswer": "I want to move out of this apartment."
+    },
+    {
+     "prompt": "Their daughter now lives on her own.",
+     "hint": "Dùng Their daughter, quá khứ.",
+     "sampleAnswer": "Their daughter moved out last year."
+    }
+   ],
+   "sampleSentences": [
+    "I can't wait to move out.",
+    "Why did you move out of the city?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

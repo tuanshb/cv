@@ -72,3 +72,10 @@
 - **Các phần của bài nằm trong tab, ngay sau phần nghĩa** (Cách dùng, Ví dụ, Lưu ý, Liên quan, Luyện tập), theo yêu cầu và ảnh mẫu của Hien, thay cho một trang dài. Hàng tab bám đầu trang khi cuộn. Mặt sau Flashcard dùng chung cách dàn này, không có tab Luyện tập.
 - **Ghi âm luyện phát âm chuyển vào tab Luyện tập**, để hàng tab nằm sát phần nghĩa. Cụm chưa có bài học vẫn hiện phần ghi âm dưới phần nghĩa.
 - **Tab không chọn chỉ ẩn đi**, nên chữ đang nhập và kết quả chấm không mất khi đổi tab. Mở cụm khác thì về tab đầu.
+
+## Nội dung bài học
+
+- **Chất lượng do quy trình kiểm soát, không do Hien đọc từng bài**, theo yêu cầu của Hien. Quy trình ở `docs/QUALITY.md`.
+- **Lượt rà soát do Claude làm**, cùng một người với lượt soạn, nên không độc lập hoàn toàn. Vì vậy những gì máy đo được đều để máy kiểm tra.
+- **Soạn cấp A trước**, theo số thứ tự.
+- **Bài mẫu #1073** được sửa phần nói về đại từ: “run over it” vẫn dùng được ở nghĩa rà soát.

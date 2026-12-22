@@ -16,9 +16,11 @@ import io
 import json
 import struct
 import sys
+from multiprocessing import Pool
 from pathlib import Path
 
 import numpy as np
+import onnxruntime as ort
 import soundfile as sf
 from kokoro_onnx import Kokoro
 
@@ -46,27 +48,43 @@ def write_pack(path: Path, clips: dict[str, bytes]) -> None:
     path.write_bytes(struct.pack("<I", len(head)) + head + b"".join(clips.values()))
 
 
+kokoro: Kokoro
+
+
+def load(models: str) -> None:
+    """Mỗi tiến trình giữ một mô hình chạy một luồng: nhanh hơn hẳn một mô hình chạy nhiều luồng."""
+    global kokoro
+    options = ort.SessionOptions()
+    options.intra_op_num_threads = 1
+    session = ort.InferenceSession(f"{models}/kokoro-v1.0.int8.onnx", options)
+    kokoro = Kokoro.from_session(session, f"{models}/voices-v1.0.bin")
+
+
+def say(text: str, voice: str) -> bytes:
+    audio, rate = kokoro.create(text, voice=VOICES[voice], speed=0.95, lang="en-us")
+    # Khoảng lặng ngắn hai đầu để trình duyệt không cắt mất âm đầu và âm cuối.
+    pad = np.zeros(int(rate * 0.12), dtype=np.float32)
+    audio = np.concatenate([pad, audio * (0.89 / max(np.abs(audio).max(), 1e-6)), pad])
+    out = io.BytesIO()
+    sf.write(out, audio, rate, format="MP3")
+    return out.getvalue()
+
+
+def make(job: dict) -> str:
+    path = OUT / job["path"]
+    old = read_pack(path)
+    if list(old) == job["texts"]:
+        return ""
+    write_pack(path, {t: old.get(t) or say(t, job["voice"]) for t in job["texts"]})
+    return f"{path} {len(job['texts'])} câu, {path.stat().st_size // 1024} KB"
+
+
 def main() -> None:
-    models = Path(sys.argv[1])
-    kokoro = Kokoro(str(models / "kokoro-v1.0.int8.onnx"), str(models / "voices-v1.0.bin"))
-
-    def say(text: str, voice: str) -> bytes:
-        audio, rate = kokoro.create(text, voice=VOICES[voice], speed=0.95, lang="en-us")
-        # Khoảng lặng ngắn hai đầu để trình duyệt không cắt mất âm đầu và âm cuối.
-        pad = np.zeros(int(rate * 0.12), dtype=np.float32)
-        audio = np.concatenate([pad, audio * (0.89 / max(np.abs(audio).max(), 1e-6)), pad])
-        out = io.BytesIO()
-        sf.write(out, audio, rate, format="MP3")
-        return out.getvalue()
-
     jobs = json.load(sys.stdin)
-    for job in jobs:
-        path = OUT / job["path"]
-        old = read_pack(path)
-        if list(old) == job["texts"]:
-            continue
-        write_pack(path, {t: old.get(t) or say(t, job["voice"]) for t in job["texts"]})
-        print(path, len(job["texts"]), "câu,", path.stat().st_size // 1024, "KB", flush=True)
+    with Pool(initializer=load, initargs=(sys.argv[1],)) as pool:
+        for line in pool.imap_unordered(make, jobs):
+            if line:
+                print(line, flush=True)
 
     wanted = {OUT / job["path"] for job in jobs}
     for path in OUT.glob("*/*.bin"):

@@ -17,6 +17,7 @@ jobs:
       - run: npm ci
       # Kiểm tra trước khi build, vì build tự sinh lại dữ liệu và sẽ che mất phần lệch.
       - run: npm run validate
+      - run: npm run qc
       - run: npm run lint
       - run: npm test
       - run: npm run build

@@ -66,3 +66,9 @@
 - **Thời gian học** cộng mỗi 15 giây khi đang mở bài hoặc Flashcard, dừng sau 2 phút không thao tác.
 - **Nhập tiến độ là gộp**: Flashcard giữ kết quả mới hơn, lịch sử không nhân đôi.
 - **Trên màn hẹp hơn 360 px**, nút API nằm trong Cài đặt vì đầu trang không đủ chỗ.
+
+## Bài học chia thành tab
+
+- **Các phần của bài nằm trong tab, ngay sau phần nghĩa** (Cách dùng, Ví dụ, Lưu ý, Liên quan, Luyện tập), theo yêu cầu và ảnh mẫu của Hien, thay cho một trang dài. Hàng tab bám đầu trang khi cuộn. Mặt sau Flashcard dùng chung cách dàn này, không có tab Luyện tập.
+- **Ghi âm luyện phát âm chuyển vào tab Luyện tập**, để hàng tab nằm sát phần nghĩa. Cụm chưa có bài học vẫn hiện phần ghi âm dưới phần nghĩa.
+- **Tab không chọn chỉ ẩn đi**, nên chữ đang nhập và kết quả chấm không mất khi đổi tab. Mở cụm khác thì về tab đầu.

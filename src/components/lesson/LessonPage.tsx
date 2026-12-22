@@ -59,6 +59,14 @@ export function LessonPage(props: Props) {
     }),
     [lesson, onFollow],
   )
+  const practice = (
+    <Pronunciation
+      collectionId={collectionId}
+      phraseId={entry.id}
+      phrase={entry.phrase}
+      ipa={entry.ipaTokens}
+    />
+  )
   const levelLabel = meta.levels.find((l) => l.id === entry.level)?.label ?? entry.level
 
   return (
@@ -103,16 +111,13 @@ export function LessonPage(props: Props) {
             <SpeakButton text={entry.phrase} className="border border-line" />
           </div>
 
-          <Pronunciation
-            collectionId={collectionId}
-            phraseId={entry.id}
-            phrase={entry.phrase}
-            ipa={entry.ipaTokens}
-          />
-
           {state.kind === 'ready' && (
             <LessonContext value={context}>
-              <LessonBody lesson={state.lesson} collectionId={collectionId} />
+              <LessonBody
+                lesson={state.lesson}
+                collectionId={collectionId}
+                pronunciationPractice={practice}
+              />
             </LessonContext>
           )}
           {state.kind === 'loading' && (
@@ -132,6 +137,7 @@ export function LessonPage(props: Props) {
               <p className="mt-4 text-[15px] text-muted">
                 Cụm này chưa có bài học đầy đủ. Hiện có nghĩa ngắn và phát âm.
               </p>
+              {practice}
             </>
           )}
           {state.kind === 'error' && (

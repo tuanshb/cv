@@ -1,15 +1,17 @@
 import type { ReactNode } from 'react'
 
-const TONES = {
+export const TONES = {
   yellow: 'bg-amber-soft text-amber-deep',
   blue: 'bg-blue-soft text-link',
   green: 'bg-green-soft text-green-deep',
   orange: 'bg-orange-soft text-orange-deep',
 }
 
+export type Tone = keyof typeof TONES
+
 interface Props {
   title: string
-  tone: keyof typeof TONES
+  tone: Tone
   /** Nút nằm cùng hàng với nhãn. */
   action?: ReactNode
   children: ReactNode
@@ -17,7 +19,7 @@ interface Props {
 
 export function Section({ title, tone, action, children }: Props) {
   return (
-    <section className="mt-7">
+    <section className="mt-3">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h3 className={`rounded-lg px-2.5 py-1 text-sm font-bold ${TONES[tone]}`}>{title}</h3>
         {action}

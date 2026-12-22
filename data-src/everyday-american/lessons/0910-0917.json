@@ -1,0 +1,2127 @@
+[
+ {
+  "id": 910,
+  "phrase": "pet name",
+  "level": "B",
+  "type": "collocation",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pɛt neɪm/",
+   "ipaTokens": [
+    {
+     "word": "pet",
+     "ipa": "pɛt"
+    },
+    {
+     "word": "name",
+     "ipa": "neɪm"
+    }
+   ],
+   "stressNote": "Nhấn vào pet."
+  },
+  "meanings": [
+   {
+    "vi": "Tên gọi âu yếm, biệt danh thân mật",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tên trên giấy tờ là một chuyện, còn ở nhà thì được gọi bằng tên khác, ngọt hơn.",
+   "usagePatterns": [
+    {
+     "pattern": "a pet name for + người",
+     "note": "Tên gọi yêu cho ai.",
+     "example": {
+      "en": "\"Peanut\" is his pet name for his daughter.",
+      "vi": "“Đậu Phộng” là tên gọi yêu anh ấy đặt cho con gái.",
+      "grammar": {
+       "structure": "Hiện tại đơn, for + người",
+       "points": [
+        "daughter: con gái",
+        "his: của anh ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "call someone by a pet name",
+     "note": "Gọi ai bằng tên thân mật.",
+     "example": {
+      "en": "She calls me by my pet name in public.",
+      "vi": "Cô ấy gọi tên thân mật của tôi giữa chỗ đông người.",
+      "grammar": {
+       "structure": "Hiện tại đơn, by + danh từ",
+       "points": [
+        "in public: ở nơi công cộng",
+        "calls: gọi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay gặp ở Mỹ: honey, babe, sweetie, pumpkin.",
+    "Đừng dùng với đồng nghiệp, dễ bị coi là thiếu tôn trọng."
+   ],
+   "commonMistakes": [
+    "Hiểu là tên của thú cưng. Tên thú cưng là a pet's name."
+   ],
+   "contrasts": [
+    {
+     "phrase": "pet peeve",
+     "difference": "Pet peeve là điều làm mình bực mình."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "a nickname",
+     "nuance": "Biệt danh."
+    },
+    {
+     "phrase": "a term of endearment",
+     "nuance": "Tiếng gọi yêu."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a full name",
+     "nuance": "Tên đầy đủ."
+    },
+    {
+     "phrase": "an insult",
+     "nuance": "Lời xúc phạm."
+    }
+   ],
+   "collocations": [
+    "a cute pet name",
+    "her pet name for him",
+    "give someone a pet name",
+    "silly pet names"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "pet names",
+    "pet name"
+   ],
+   "grammarNote": "Danh từ đếm được: a pet name, two pet names."
+  },
+  "examples": [
+   {
+    "en": "My pet name is \"Muffin,\" and my dog's name is Robert.",
+    "vi": "Tên gọi yêu của tôi là “Bánh Nướng”, còn con chó thì tên Robert.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "dog: con chó",
+      "name: tên"
+     ]
+    }
+   },
+   {
+    "en": "The boxer blushed when Mom used his pet name on TV.",
+    "vi": "Võ sĩ đỏ mặt khi mẹ gọi tên yêu của anh ấy trên ti vi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề when",
+     "points": [
+      "boxer: võ sĩ quyền Anh",
+      "blushed: đỏ mặt"
+     ]
+    }
+   },
+   {
+    "en": "They have so many pet names that the mailman gave up.",
+    "vi": "Họ có nhiều tên gọi yêu tới mức ông đưa thư bó tay.",
+    "grammar": {
+     "structure": "so many + danh từ + that",
+     "points": [
+      "mailman: người đưa thư",
+      "gave up: bỏ cuộc"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma's pet name for Grandpa is \"Turn That Down.\"",
+    "vi": "Tên yêu bà đặt cho ông là “Vặn Nhỏ Lại”.",
+    "grammar": {
+     "structure": "Hiện tại đơn, for + người",
+     "points": [
+      "Grandpa: ông",
+      "down: xuống, nhỏ lại"
+     ]
+    }
+   },
+   {
+    "en": "He gave his car a pet name and a birthday cake.",
+    "vi": "Anh ấy đặt cho chiếc xe một cái tên yêu và mua bánh sinh nhật cho nó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, give + người, vật + danh từ",
+     "points": [
+      "car: xe hơi",
+      "birthday: sinh nhật"
+     ]
+    }
+   },
+   {
+    "en": "Is \"Captain Noodle\" a pet name or your job title?",
+    "vi": "“Thuyền trưởng Sợi Mì” là tên gọi yêu hay chức danh của bạn?",
+    "grammar": {
+     "structure": "Câu hỏi với be",
+     "points": [
+      "captain: thuyền trưởng",
+      "title: chức danh"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did your wife just call you \"Pickle\"?",
+      "vi": "Vợ bạn vừa gọi bạn là “Dưa Chua” hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "It's a pet name. Please forget it.",
+      "vi": "Tên gọi yêu thôi. Làm ơn quên đi."
+     },
+     {
+      "speaker": "A",
+      "en": "Sure. Nobody will know.",
+      "vi": "Được. Không ai biết đâu."
+     },
+     {
+      "speaker": "B",
+      "en": "Why does my door say \"Pickle\"?",
+      "vi": "Sao cửa phòng tôi ghi “Dưa Chua” vậy?"
+     }
+    ],
+    "grammar": {
+     "structure": "Nghe lỏm điện thoại",
+     "points": [
+      "wife: vợ",
+      "phone: điện thoại"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "My mom calls me \"Bean\" at home. It's a sweet nickname.",
+     "hint": "Dùng \"Bean\" is my mom's, for me.",
+     "sampleAnswer": "\"Bean\" is my mom's pet name for me."
+    },
+    {
+     "prompt": "Do you two have cute names for each other?",
+     "hint": "Dùng Do you two have, for each other?",
+     "sampleAnswer": "Do you two have pet names for each other?"
+    },
+    {
+     "prompt": "I don't like sweet nicknames at work.",
+     "hint": "Dùng I don't like, số nhiều, at work.",
+     "sampleAnswer": "I don't like pet names at work."
+    }
+   ],
+   "sampleSentences": [
+    "What's your pet name for him?",
+    "We don't really have pet names."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 911,
+  "phrase": "tight",
+  "level": "B",
+  "type": "other",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/taɪt/",
+   "ipaTokens": [
+    {
+     "word": "tight",
+     "ipa": "taɪt"
+    }
+   ],
+   "stressNote": "Nhấn vào tight. Âm t cuối ngắt gọn."
+  },
+  "meanings": [
+   {
+    "vi": "Chật, bó sát, khít chặt",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Eo hẹp, gấp gáp",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Thân thiết, gắn bó",
+    "register": "tiếng lóng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hai người vai kề vai, khoác tay nhau, không chen vào giữa được.",
+   "usagePatterns": [
+    {
+     "pattern": "be too tight",
+     "note": "Chật quá.",
+     "example": {
+      "en": "These shoes are too tight.",
+      "vi": "Đôi giày này chật quá.",
+      "grammar": {
+       "structure": "Hiện tại đơn, too + tính từ",
+       "points": [
+        "shoes: đôi giày",
+        "These: này"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a tight schedule/budget/deadline",
+     "note": "Lịch kín, tiền ít, hạn gấp.",
+     "example": {
+      "en": "We're on a tight budget this month.",
+      "vi": "Tháng này tụi tôi eo hẹp tiền bạc.",
+      "grammar": {
+       "structure": "Hiện tại đơn, on + danh từ",
+       "points": [
+        "budget: ngân sách",
+        "month: tháng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be tight (with + người)",
+     "note": "Rất thân.",
+     "example": {
+      "en": "I'm tight with my cousins.",
+      "vi": "Tôi rất thân với anh chị em họ.",
+      "grammar": {
+       "structure": "Hiện tại đơn, with + người",
+       "points": [
+        "cousins: anh chị em họ",
+        "with: với"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho quần áo, nắp hũ, ốc vít, cái ôm.",
+    "Money is tight nghĩa là đang túng.",
+    "Nghĩa này là tiếng lóng, nói với bạn bè."
+   ],
+   "commonMistakes": [
+    "Nói “hold tightly” trong câu nói thường. Người Mỹ hay nói hold tight."
+   ],
+   "contrasts": [
+    {
+     "phrase": "tights",
+     "difference": "Tights là quần tất."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "snug",
+     "nuance": "Ôm sát."
+    },
+    {
+     "phrase": "limited",
+     "nuance": "Hạn hẹp."
+    },
+    {
+     "phrase": "close",
+     "nuance": "Thân."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "loose",
+     "nuance": "Rộng, lỏng."
+    },
+    {
+     "phrase": "flexible",
+     "nuance": "Linh động."
+    },
+    {
+     "phrase": "distant",
+     "nuance": "Xa cách."
+    }
+   ],
+   "collocations": [
+    "a tight schedule",
+    "money is tight",
+    "too tight",
+    "a tight hug"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "tighter",
+    "tightest",
+    "tightly"
+   ],
+   "grammarNote": "So sánh: tighter, tightest."
+  },
+  "examples": [
+   {
+    "en": "My jeans are so tight that I can read the coins in my pocket.",
+    "vi": "Quần bò của tôi chật tới mức nhìn ra số trên đồng xu trong túi.",
+    "grammar": {
+     "structure": "so + tính từ + that",
+     "points": [
+      "jeans: quần bò",
+      "coins: đồng xu"
+     ]
+    }
+   },
+   {
+    "en": "Santa's schedule is tight, and so is the chimney.",
+    "vi": "Lịch của ông già Noel khít rịt, ống khói cũng vậy.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so + trợ động từ",
+     "points": [
+      "schedule: lịch",
+      "chimney: ống khói"
+     ]
+    }
+   },
+   {
+    "en": "The octopus gives tight hugs, and then more tight hugs.",
+    "vi": "Con bạch tuộc ôm rất chặt, rồi lại ôm rất chặt nữa.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "octopus: bạch tuộc",
+      "hugs: cái ôm"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Money is tight, so we're sharing one french fry.",
+    "vi": "Đang kẹt tiền nên tụi tôi chia nhau một cọng khoai chiên.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so + hiện tại tiếp diễn",
+     "points": [
+      "sharing: chia nhau",
+      "french fry: khoai tây chiên"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa and the mailman are tight. They wear the same perfume.",
+    "vi": "Ông và ông đưa thư thân lắm. Hai người xịt chung một loại nước hoa.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "mailman: người đưa thư",
+      "perfume: nước hoa"
+     ]
+    }
+   },
+   {
+    "en": "Is this jar lid too tight, or have I been weak since birth?",
+    "vi": "Nắp hũ này chặt quá hay từ lúc sinh ra tôi đã yếu?",
+    "grammar": {
+     "structure": "Câu hỏi với be và hiện tại hoàn thành",
+     "points": [
+      "jar: cái hũ",
+      "weak: yếu"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng thử đồ",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Is my suit too tight?",
+      "vi": "Bộ vest của anh có chật quá không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Can you sit down?",
+      "vi": "Anh ngồi xuống được không?"
+     },
+     {
+      "speaker": "A",
+      "en": "No.",
+      "vi": "Không."
+     },
+     {
+      "speaker": "B",
+      "en": "Can you say yes at the wedding?",
+      "vi": "Vậy ở đám cưới anh nói “đồng ý” được không?"
+     }
+    ],
+    "grammar": {
+     "structure": "Áo vest cưới",
+     "points": [
+      "suit: bộ vest",
+      "wedding: đám cưới"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "This shirt is really small on me.",
+     "hint": "Dùng This shirt is, on me.",
+     "sampleAnswer": "This shirt is too tight on me."
+    },
+    {
+     "prompt": "I have almost no free time this week.",
+     "hint": "Dùng My schedule is, this week.",
+     "sampleAnswer": "My schedule is tight this week."
+    },
+    {
+     "prompt": "We're very close friends.",
+     "hint": "Dùng We're really.",
+     "sampleAnswer": "We're really tight."
+    }
+   ],
+   "sampleSentences": [
+    "Money is a little tight right now.",
+    "This jacket feels tight in the shoulders."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 912,
+  "phrase": "all too much",
+  "level": "B",
+  "type": "collocation",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɔl tu mʌtʃ/",
+   "ipaTokens": [
+    {
+     "word": "all",
+     "ipa": "ɔl"
+    },
+    {
+     "word": "too",
+     "ipa": "tu"
+    },
+    {
+     "word": "much",
+     "ipa": "mʌtʃ"
+    }
+   ],
+   "stressNote": "Nhấn vào too và much."
+  },
+  "meanings": [
+   {
+    "vi": "Quá sức chịu đựng, quá tải",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cái ly đã đầy mà nước vẫn rót, tràn ra khắp bàn.",
+   "usagePatterns": [
+    {
+     "pattern": "be all too much (for + người)",
+     "note": "Quá sức ai.",
+     "example": {
+      "en": "The noise was all too much for him.",
+      "vi": "Tiếng ồn quá sức chịu đựng của anh ấy.",
+      "grammar": {
+       "structure": "Quá khứ đơn, for + người",
+       "points": [
+        "noise: tiếng ồn",
+        "him: anh ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "It's all too much.",
+     "note": "Than khi quá tải.",
+     "example": {
+      "en": "Work, kids, bills. It's all too much.",
+      "vi": "Việc, con, hoá đơn. Tôi chịu hết nổi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, liệt kê",
+       "points": [
+        "kids: con cái",
+        "bills: hoá đơn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nói về cảm xúc và áp lực dồn lại, không chỉ một chuyện.",
+    "All too + trạng từ còn có nghĩa là đáng tiếc: all too often."
+   ],
+   "commonMistakes": [
+    "Nói “all so much” với nghĩa này. Phải là too."
+   ],
+   "contrasts": [
+    {
+     "phrase": "too much",
+     "difference": "Too much nói về số lượng quá nhiều, all too much nói về cảm giác quá tải."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "overwhelming",
+     "nuance": "Quá tải."
+    },
+    {
+     "phrase": "more than I can take",
+     "nuance": "Hơn mức tôi chịu nổi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "manageable",
+     "nuance": "Trong khả năng lo được."
+    },
+    {
+     "phrase": "a breeze",
+     "nuance": "Dễ ợt."
+    }
+   ],
+   "collocations": [
+    "it's all too much",
+    "it was all too much for her",
+    "became all too much",
+    "when it all gets too much"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "it all gets too much",
+    "it all got too much"
+   ],
+   "grammarNote": "Cụm này đứng sau be, get, become."
+  },
+  "examples": [
+   {
+    "en": "Six cousins, one bathroom. It was all too much.",
+    "vi": "Sáu anh em họ, một phòng tắm. Quá sức chịu đựng.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "cousins: anh em họ",
+      "bathroom: phòng tắm"
+     ]
+    }
+   },
+   {
+    "en": "The glitter was all too much for the undertaker.",
+    "vi": "Kim tuyến nhiều vậy là quá sức với ông lo tang lễ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + người",
+     "points": [
+      "glitter: kim tuyến",
+      "undertaker: người lo tang lễ"
+     ]
+    }
+   },
+   {
+    "en": "When it all gets too much, my cat becomes a loaf.",
+    "vi": "Lúc nào quá tải là con mèo của tôi cuộn thành ổ bánh mì.",
+    "grammar": {
+     "structure": "Mệnh đề when, hiện tại đơn",
+     "points": [
+      "loaf: ổ bánh mì",
+      "becomes: trở thành"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Two weddings and a sneeze: it was all too much for the tuxedo.",
+    "vi": "Hai đám cưới với một cái hắt hơi: bộ vest chịu hết nổi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + danh từ",
+     "points": [
+      "sneeze: cái hắt hơi",
+      "tuxedo: bộ lễ phục"
+     ]
+    }
+   },
+   {
+    "en": "Choosing one cookie is all too much for Uncle Bob.",
+    "vi": "Chọn một cái bánh thôi là quá sức với chú Bob.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ",
+     "points": [
+      "choosing: chọn",
+      "cookie: bánh quy"
+     ]
+    }
+   },
+   {
+    "en": "Is the banjo all too much before breakfast?",
+    "vi": "Chơi đàn banjo trước bữa sáng có quá đáng không?",
+    "grammar": {
+     "structure": "Câu hỏi với be",
+     "points": [
+      "banjo: đàn banjo",
+      "breakfast: bữa sáng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The dress, the flowers, the guests. It's all too much.",
+      "vi": "Váy, hoa, khách. Tôi chịu hết nổi rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Let me help. What do you need?",
+      "vi": "Để tôi giúp. Bạn cần gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "Someone to be nice to my mother.",
+      "vi": "Một người chịu khó ngọt ngào với mẹ tôi."
+     },
+     {
+      "speaker": "B",
+      "en": "Give me the flowers.",
+      "vi": "Đưa hoa đây tôi lo cho."
+     }
+    ],
+    "grammar": {
+     "structure": "Chuẩn bị cưới",
+     "points": [
+      "planner: người tổ chức",
+      "flowers: hoa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She couldn't handle the pressure anymore.",
+     "hint": "Dùng The pressure was, for her.",
+     "sampleAnswer": "The pressure was all too much for her."
+    },
+    {
+     "prompt": "I'm overwhelmed. I need a break.",
+     "hint": "Dùng I need a break.",
+     "sampleAnswer": "It's all too much. I need a break."
+    },
+    {
+     "prompt": "After a while, the bad news became too hard to take.",
+     "hint": "Dùng After a while, the bad news became.",
+     "sampleAnswer": "After a while, the bad news became all too much."
+    }
+   ],
+   "sampleSentences": [
+    "Sometimes it's all too much.",
+    "Sorry, it was all too much for me."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 913,
+  "phrase": "make over",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/meɪk ˈoʊvɚ/",
+   "ipaTokens": [
+    {
+     "word": "make",
+     "ipa": "meɪk"
+    },
+    {
+     "word": "over",
+     "ipa": "ˈoʊvɚ"
+    }
+   ],
+   "stressNote": "Nhấn vào âm tiết đầu của over. Nối âm k sang over."
+  },
+  "meanings": [
+   {
+    "vi": "Thay đổi diện mạo, tân trang, lột xác",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Chuyển nhượng, sang tên tài sản",
+    "register": "trang trọng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đặt bút ký, cái tên trên giấy tờ nhà đổi sang người khác.",
+   "usagePatterns": [
+    {
+     "pattern": "make something over",
+     "note": "Sửa sang cho khác hẳn.",
+     "example": {
+      "en": "We made over the kitchen.",
+      "vi": "Tụi tôi tân trang lại nhà bếp.",
+      "grammar": {
+       "structure": "Quá khứ đơn của make",
+       "points": [
+        "kitchen: nhà bếp",
+        "We: tụi tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a makeover",
+     "note": "Một lần lột xác.",
+     "example": {
+      "en": "The salon gave her a makeover.",
+      "vi": "Tiệm làm đẹp giúp cô ấy lột xác.",
+      "grammar": {
+       "structure": "Quá khứ đơn, give + người + danh từ",
+       "points": [
+        "salon: tiệm làm đẹp",
+        "gave: đã cho"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "make something over to + người",
+     "note": "Sang tên cho ai.",
+     "example": {
+      "en": "He made the land over to his son.",
+      "vi": "Ông ấy sang tên miếng đất cho con trai.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + người",
+       "points": [
+        "land: đất",
+        "son: con trai"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Danh từ makeover viết liền và dùng nhiều hơn động từ.",
+    "Trang trọng, hay gặp trong giấy tờ."
+   ],
+   "commonMistakes": [
+    "Nói “make over to a new look”. Nói get a makeover hoặc make over the room."
+   ],
+   "contrasts": [
+    {
+     "phrase": "make up",
+     "difference": "Make up là làm lành, bịa ra, hoặc trang điểm."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "redo",
+     "nuance": "Làm lại."
+    },
+    {
+     "phrase": "sign over",
+     "nuance": "Ký sang tên."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "leave as is",
+     "nuance": "Để nguyên vậy."
+    },
+    {
+     "phrase": "keep in your name",
+     "nuance": "Giữ tên mình."
+    }
+   ],
+   "collocations": [
+    "make over the bedroom",
+    "get a makeover",
+    "a home makeover",
+    "make the house over to her"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "made over",
+    "makes over",
+    "making over",
+    "made the land over",
+    "a makeover",
+    "makeover",
+    "makeovers",
+    "made it over",
+    "make it over",
+    "make the house over",
+    "made the house over",
+    "make the shop over"
+   ],
+   "grammarNote": "Cụm động từ tách được. Make bất quy tắc: make, made, made."
+  },
+  "examples": [
+   {
+    "en": "They made over the barn, and now the cows want wine.",
+    "vi": "Họ tân trang chuồng bò, giờ mấy con bò đòi uống rượu vang.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "barn: chuồng, kho thóc",
+      "wine: rượu vang"
+     ]
+    }
+   },
+   {
+    "en": "Grandma made over my resume with glitter and three lies.",
+    "vi": "Bà tân trang hồ sơ xin việc của tôi bằng kim tuyến và ba câu nói dối.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + công cụ",
+     "points": [
+      "resume: hồ sơ xin việc",
+      "lies: lời nói dối"
+     ]
+    }
+   },
+   {
+    "en": "The frog got a makeover, but the princess still said no.",
+    "vi": "Con ếch đi làm đẹp mà công chúa vẫn nói không.",
+    "grammar": {
+     "structure": "Quá khứ đơn, but + mệnh đề",
+     "points": [
+      "frog: con ếch",
+      "princess: công chúa"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The pirate made his ship over to his parrot and retired.",
+    "vi": "Tên cướp biển sang tên con tàu cho con vẹt rồi về hưu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + người, vật",
+     "points": [
+      "ship: con tàu",
+      "retired: về hưu"
+     ]
+    }
+   },
+   {
+    "en": "My sister is making over the dog. He looks like a senator.",
+    "vi": "Chị tôi đang tút lại con chó. Nhìn nó như thượng nghị sĩ.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, look like + danh từ",
+     "points": [
+      "sister: chị gái",
+      "senator: thượng nghị sĩ"
+     ]
+    }
+   },
+   {
+    "en": "Can we make over the garage without moving the bear?",
+    "vi": "Mình tân trang ga ra mà không cần dời con gấu được không?",
+    "grammar": {
+     "structure": "Câu hỏi với can, without + V-ing",
+     "points": [
+      "garage: ga ra",
+      "bear: con gấu"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I made over the bedroom while you were gone.",
+      "vi": "Em tân trang phòng ngủ lúc anh đi vắng."
+     },
+     {
+      "speaker": "B",
+      "en": "It looks amazing. New paint?",
+      "vi": "Nhìn đẹp quá. Sơn mới hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "No, I just picked up your socks.",
+      "vi": "Không, em chỉ dọn mấy đôi vớ của anh thôi."
+     },
+     {
+      "speaker": "B",
+      "en": "There was a floor under there?",
+      "vi": "Dưới đó có sàn nhà hả?"
+     }
+    ],
+    "grammar": {
+     "structure": "Sửa phòng ngủ",
+     "points": [
+      "bedroom: phòng ngủ",
+      "paint: sơn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "We changed the whole look of our living room.",
+     "hint": "Dùng We, our living room, quá khứ.",
+     "sampleAnswer": "We made over our living room."
+    },
+    {
+     "prompt": "She changed her hair, clothes, and makeup.",
+     "hint": "Dùng She got a.",
+     "sampleAnswer": "She got a makeover."
+    },
+    {
+     "prompt": "He legally gave the shop to his niece.",
+     "hint": "Dùng He's going to, to his niece.",
+     "sampleAnswer": "He's going to make the shop over to his niece."
+    }
+   ],
+   "sampleSentences": [
+    "We're making over the bathroom this summer.",
+    "I need a makeover."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 914,
+  "phrase": "mold A into B",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/moʊld ˈɪntu/",
+   "ipaTokens": [
+    {
+     "word": "mold",
+     "ipa": "moʊld"
+    },
+    {
+     "word": "into",
+     "ipa": "ˈɪntu"
+    }
+   ],
+   "stressNote": "Nhấn vào mold."
+  },
+  "meanings": [
+   {
+    "vi": "Nhào nặn, rèn giũa ai thành hình mẫu",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đúc, nặn tạo hình vật liệu",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cục đất sét tròn vo dưới tay dần thành cái chén.",
+   "usagePatterns": [
+    {
+     "pattern": "mold someone into + hình mẫu",
+     "note": "Rèn ai thành người thế nào.",
+     "example": {
+      "en": "The coach molded them into a team.",
+      "vi": "Huấn luyện viên rèn họ thành một đội.",
+      "grammar": {
+       "structure": "Quá khứ đơn, into + danh từ",
+       "points": [
+        "coach: huấn luyện viên",
+        "team: đội"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "mold + đất sét, bột + into + hình dạng",
+     "note": "Nặn thành.",
+     "example": {
+      "en": "Mold the clay into a bowl.",
+      "vi": "Nặn đất sét thành cái tô.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, into + danh từ",
+       "points": [
+        "clay: đất sét",
+        "bowl: cái tô"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Có thể là khen công dạy dỗ, hoặc chê là ép người khác theo ý mình.",
+    "Mold còn là cái khuôn, và cũng là nấm mốc."
+   ],
+   "commonMistakes": [
+    "Nói “mold him to a leader”. Dùng into."
+   ],
+   "contrasts": [
+    {
+     "phrase": "moldy",
+     "difference": "Moldy là bị mốc."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "shape",
+     "nuance": "Tạo hình, rèn giũa."
+    },
+    {
+     "phrase": "turn into",
+     "nuance": "Biến thành."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "leave alone",
+     "nuance": "Để yên."
+    },
+    {
+     "phrase": "break apart",
+     "nuance": "Phá vỡ."
+    }
+   ],
+   "collocations": [
+    "mold young players into a team",
+    "mold dough into balls",
+    "molded her into a leader",
+    "mold clay into a cup"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "mold",
+    "molded",
+    "molding",
+    "molds"
+   ],
+   "grammarNote": "Mold theo quy tắc: molded."
+  },
+  "examples": [
+   {
+    "en": "Grandma molds meatballs into tiny presidents.",
+    "vi": "Bà nặn thịt viên thành mấy ông tổng thống tí hon.",
+    "grammar": {
+     "structure": "Hiện tại đơn, into + danh từ",
+     "points": [
+      "meatballs: thịt viên",
+      "presidents: tổng thống"
+     ]
+    }
+   },
+   {
+    "en": "The sergeant molded my lazy cousin into a slightly less lazy cousin.",
+    "vi": "Ông trung sĩ rèn thằng em họ lười của tôi thành thằng em họ bớt lười một chút.",
+    "grammar": {
+     "structure": "Quá khứ đơn, into + danh từ",
+     "points": [
+      "sergeant: trung sĩ",
+      "lazy: lười"
+     ]
+    }
+   },
+   {
+    "en": "She molded the butter into a swan, and he spread it on toast.",
+    "vi": "Cô ấy nặn bơ thành con thiên nga, còn anh ấy phết nó lên bánh mì.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "butter: bơ",
+      "swan: thiên nga"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "You can't mold a cat into an employee. We tried for a week.",
+    "vi": "Không ai rèn con mèo thành nhân viên được đâu. Tụi tôi thử cả tuần rồi.",
+    "grammar": {
+     "structure": "can't + động từ, quá khứ đơn",
+     "points": [
+      "employee: nhân viên",
+      "week: tuần"
+     ]
+    }
+   },
+   {
+    "en": "He's molding the snow into a boss so he can yell at it.",
+    "vi": "Anh ấy đang nặn tuyết thành ông sếp để la nó.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, so + mệnh đề chỉ mục đích",
+     "points": [
+      "snow: tuyết",
+      "yell at: la mắng"
+     ]
+    }
+   },
+   {
+    "en": "Could you mold this dough into something we can wear?",
+    "vi": "Bạn nặn cục bột này thành thứ gì mặc được không?",
+    "grammar": {
+     "structure": "Câu hỏi với could",
+     "points": [
+      "dough: bột nhào",
+      "wear: mặc"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Cô giáo và học sinh",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Mold your clay into a vase.",
+      "vi": "Các em nặn đất sét thành cái bình nha."
+     },
+     {
+      "speaker": "B",
+      "en": "Mine looks like a potato.",
+      "vi": "Của em nhìn như củ khoai."
+     },
+     {
+      "speaker": "A",
+      "en": "Art can be anything.",
+      "vi": "Nghệ thuật có thể là bất cứ thứ gì."
+     },
+     {
+      "speaker": "B",
+      "en": "Then it's a vase for one french fry.",
+      "vi": "Vậy đây là cái bình cắm một cọng khoai chiên."
+     }
+    ],
+    "grammar": {
+     "structure": "Lớp nặn đất sét",
+     "points": [
+      "clay: đất sét",
+      "vase: bình hoa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The school shaped her and made her a leader.",
+     "hint": "Dùng The school, her, a leader, quá khứ.",
+     "sampleAnswer": "The school molded her into a leader."
+    },
+    {
+     "prompt": "Shape the rice so it becomes small balls.",
+     "hint": "Dùng small balls sau into.",
+     "sampleAnswer": "Mold the rice into small balls."
+    },
+    {
+     "prompt": "Parents shouldn't force kids to become copies of themselves.",
+     "hint": "Dùng Parents shouldn't, kids, copies of themselves.",
+     "sampleAnswer": "Parents shouldn't mold kids into copies of themselves."
+    }
+   ],
+   "sampleSentences": [
+    "My teacher molded me into a writer.",
+    "Nobody can mold me into someone I'm not."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 915,
+  "phrase": "to stomp on / to stamp on",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tə stɑmp ɑn stæmp/",
+   "ipaTokens": [
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "stomp",
+     "ipa": "stɑmp"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    },
+    {
+     "word": "stamp",
+     "ipa": "stæmp"
+    }
+   ],
+   "stressNote": "Nhấn vào stomp, stamp. Hai từ khác nhau ở nguyên âm."
+  },
+  "meanings": [
+   {
+    "vi": "Giẫm đạp, dậm mạnh chân lên",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Dập tắt, chà đạp, chèn ép",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Chồi non vừa nhú lên thì bị một bàn chân đè xuống.",
+   "usagePatterns": [
+    {
+     "pattern": "stomp on + thứ gì",
+     "note": "Giẫm mạnh lên.",
+     "example": {
+      "en": "He stomped on the spider.",
+      "vi": "Anh ấy giẫm lên con nhện.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + danh từ",
+       "points": [
+        "spider: con nhện",
+        "He: anh ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "stomp on + ước mơ, quyền lợi",
+     "note": "Dập tắt, chà đạp.",
+     "example": {
+      "en": "Don't stomp on her dreams.",
+      "vi": "Đừng dập tắt ước mơ của cô ấy.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định",
+       "points": [
+        "dreams: ước mơ",
+        "her: của cô ấy"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Người Mỹ nói stomp on nhiều hơn, người Anh hay nói stamp on.",
+    "Nghĩa bóng nghe rất nặng tay."
+   ],
+   "commonMistakes": [
+    "Nói “stomp the bug” cũng gặp, nhưng stomp on the bug tự nhiên hơn."
+   ],
+   "contrasts": [
+    {
+     "phrase": "stamp",
+     "difference": "A stamp còn là con tem, con dấu."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "trample",
+     "nuance": "Giẫm nát."
+    },
+    {
+     "phrase": "crush",
+     "nuance": "Nghiền nát, dập tan."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "tiptoe around",
+     "nuance": "Đi nhón chân, tránh né."
+    },
+    {
+     "phrase": "support",
+     "nuance": "Ủng hộ."
+    }
+   ],
+   "collocations": [
+    "stomp on the floor",
+    "stomp on a bug",
+    "stomp on my foot",
+    "stomp on someone's dreams"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "stomp on",
+    "stomped on",
+    "stomping on",
+    "stomps on",
+    "stamp on",
+    "stamped on",
+    "stamping on"
+   ],
+   "grammarNote": "Stomp và stamp đều theo quy tắc, luôn đi với on khi có tân ngữ."
+  },
+  "examples": [
+   {
+    "en": "The toddler stomped on the cake and waved to the crowd.",
+    "vi": "Nhóc con giẫm lên cái bánh kem rồi vẫy tay chào đám đông.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "toddler: trẻ mới biết đi",
+      "crowd: đám đông"
+     ]
+    }
+   },
+   {
+    "en": "My upstairs neighbor stomps on grapes. The wine is awful.",
+    "vi": "Hàng xóm tầng trên giẫm nho làm rượu. Rượu dở kinh khủng.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "upstairs: tầng trên",
+      "grapes: nho"
+     ]
+    }
+   },
+   {
+    "en": "Dad stomped on the brake for a turtle, and it waved.",
+    "vi": "Bố đạp mạnh thắng vì một con rùa, và nó vẫy tay.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + nguyên nhân",
+     "points": [
+      "brake: cái thắng",
+      "turtle: con rùa"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The judge stomped on my dream of bringing a llama to court.",
+    "vi": "Quan toà dập tan giấc mơ dắt lạc đà không bướu ra toà của tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, of + V-ing",
+     "points": [
+      "judge: quan toà",
+      "court: toà án"
+     ]
+    }
+   },
+   {
+    "en": "Elephants are stomping on the dance floor, and the DJ loves it.",
+    "vi": "Đàn voi đang dậm chân trên sàn nhảy, và DJ mê lắm.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, hiện tại đơn",
+     "points": [
+      "elephants: con voi",
+      "floor: sàn"
+     ]
+    }
+   },
+   {
+    "en": "Why did you stomp on my sandcastle, Your Majesty?",
+    "vi": "Tâu bệ hạ, sao ngài giẫm lên lâu đài cát của tôi?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn với why",
+     "points": [
+      "sandcastle: lâu đài cát",
+      "majesty: bệ hạ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn khiêu vũ",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You stomped on my foot again.",
+      "vi": "Bạn lại giẫm lên chân tôi rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Sorry. The music is too fast.",
+      "vi": "Xin lỗi. Nhạc nhanh quá."
+     },
+     {
+      "speaker": "A",
+      "en": "There is no music yet.",
+      "vi": "Đã có nhạc đâu."
+     },
+     {
+      "speaker": "B",
+      "en": "Then I'm ahead of the beat.",
+      "vi": "Vậy là tôi đi trước nhịp rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Học nhảy",
+     "points": [
+      "foot: bàn chân",
+      "dance: khiêu vũ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She stepped hard on the empty can.",
+     "hint": "Dùng She, the empty can, quá khứ.",
+     "sampleAnswer": "She stomped on the empty can."
+    },
+    {
+     "prompt": "The new law hurts workers' rights.",
+     "hint": "Dùng The new law, workers' rights.",
+     "sampleAnswer": "The new law stomps on workers' rights."
+    },
+    {
+     "prompt": "The kids are hitting the floor with their feet.",
+     "hint": "Dùng The kids are, the floor.",
+     "sampleAnswer": "The kids are stomping on the floor."
+    }
+   ],
+   "sampleSentences": [
+    "Someone stomped on my foot at the concert.",
+    "Please don't stomp on the flowers."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 916,
+  "phrase": "pick someone's brain",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pɪk ˈsʌmwʌnz breɪn/",
+   "ipaTokens": [
+    {
+     "word": "pick",
+     "ipa": "pɪk"
+    },
+    {
+     "word": "someone's",
+     "ipa": "ˈsʌmwʌnz"
+    },
+    {
+     "word": "brain",
+     "ipa": "breɪn"
+    }
+   ],
+   "stressNote": "Nhấn vào pick và brain."
+  },
+  "meanings": [
+   {
+    "vi": "Hỏi ý kiến, xin lời khuyên ai đó",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ngồi cạnh người rành nghề, nhặt từng chút kinh nghiệm bỏ vào sổ.",
+   "usagePatterns": [
+    {
+     "pattern": "pick someone's brain over + bữa ăn",
+     "note": "Vừa ăn vừa hỏi chuyện.",
+     "example": {
+      "en": "I picked her brain over breakfast.",
+      "vi": "Tôi vừa ăn sáng vừa hỏi kinh nghiệm của cô ấy.",
+      "grammar": {
+       "structure": "Quá khứ đơn, over + bữa ăn",
+       "points": [
+        "breakfast: bữa sáng",
+        "her: của cô ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pick someone's brain for + thứ cần",
+     "note": "Hỏi để lấy ý tưởng.",
+     "example": {
+      "en": "We picked his brain for gift ideas.",
+      "vi": "Tụi tôi hỏi anh ấy để tìm ý tưởng quà.",
+      "grammar": {
+       "structure": "Quá khứ đơn, for + danh từ",
+       "points": [
+        "gift: món quà",
+        "ideas: ý tưởng"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Someone's đổi thành my, your, his, her hoặc tên người.",
+    "Hợp trong email công việc thân thiện: I'd love to pick your brain."
+   ],
+   "commonMistakes": [
+    "Nói “pick at my brain”. Không có at."
+   ],
+   "contrasts": [
+    {
+     "phrase": "pick someone up",
+     "difference": "Pick someone up là đón ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "get someone's advice",
+     "nuance": "Xin lời khuyên của ai."
+    },
+    {
+     "phrase": "consult",
+     "nuance": "Tham khảo ý kiến."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "ignore someone's advice",
+     "nuance": "Bỏ ngoài tai lời khuyên."
+    }
+   ],
+   "collocations": [
+    "pick a lawyer's brain",
+    "pick my dad's brain",
+    "picked her brain for ideas",
+    "let me pick your brain"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "picked her brain",
+    "picked his brain",
+    "pick my dad's brain",
+    "pick your brain",
+    "pick a lawyer's brain",
+    "picking his brain",
+    "picks my brain",
+    "pick her brain",
+    "picking her brain",
+    "picked Grandma's brain",
+    "picked my dentist's brain",
+    "picked my brain",
+    "pick their brains",
+    "pick his brain",
+    "pick the coach's brain"
+   ],
+   "grammarNote": "Nhiều người thì nói pick their brains."
+  },
+  "examples": [
+   {
+    "en": "I picked Grandma's brain and got a recipe, a rumor, and a nap.",
+    "vi": "Tôi hỏi chuyện bà và được một công thức, một tin đồn, một giấc ngủ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, liệt kê",
+     "points": [
+      "recipe: công thức nấu ăn",
+      "rumor: tin đồn"
+     ]
+    }
+   },
+   {
+    "en": "The scarecrow had a job interview. They tried to pick his brain.",
+    "vi": "Con bù nhìn đi phỏng vấn. Người ta định hỏi kiến thức của nó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, try to + động từ",
+     "points": [
+      "scarecrow: bù nhìn",
+      "interview: phỏng vấn"
+     ]
+    }
+   },
+   {
+    "en": "My son picks my brain about volcanoes at 5 a.m.",
+    "vi": "Năm giờ sáng con trai tôi đã hỏi tôi về núi lửa.",
+    "grammar": {
+     "structure": "Hiện tại đơn, about + danh từ",
+     "points": [
+      "son: con trai",
+      "volcanoes: núi lửa"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I picked my dentist's brain while his hands were in my mouth.",
+    "vi": "Tôi hỏi chuyện nha sĩ trong lúc tay ông còn ở trong miệng tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề while",
+     "points": [
+      "dentist: nha sĩ",
+      "mouth: miệng"
+     ]
+    }
+   },
+   {
+    "en": "We're picking her brain because she once met a talking horse.",
+    "vi": "Tụi tôi đang hỏi chuyện cô ấy vì cô từng gặp con ngựa biết nói.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, because + mệnh đề",
+     "points": [
+      "horse: con ngựa",
+      "talking: biết nói"
+     ]
+    }
+   },
+   {
+    "en": "Who picked my brain and left all the song lyrics?",
+    "vi": "Ai moi kiến thức của tôi mà chừa lại toàn lời bài hát vậy?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn với who",
+     "points": [
+      "lyrics: lời bài hát",
+      "left: chừa lại"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Let's pick my dad's brain about the engine.",
+      "vi": "Mình hỏi bố tôi về cái động cơ đi."
+     },
+     {
+      "speaker": "B",
+      "en": "Does he know cars?",
+      "vi": "Bác rành xe hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "No, but he knows a guy named Lou.",
+      "vi": "Không, mà bố biết một ông tên Lou."
+     },
+     {
+      "speaker": "B",
+      "en": "Everyone's dad knows a Lou.",
+      "vi": "Bố nhà ai cũng biết một ông Lou."
+     }
+    ],
+    "grammar": {
+     "structure": "Xe bị hư",
+     "points": [
+      "engine: động cơ",
+      "car: xe hơi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I want to ask the coach for some advice.",
+     "hint": "Dùng I want to.",
+     "sampleAnswer": "I want to pick the coach's brain."
+    },
+    {
+     "prompt": "She asked him many questions about investing.",
+     "hint": "Dùng She's, about investing, tiếp diễn.",
+     "sampleAnswer": "She's picking his brain about investing."
+    },
+    {
+     "prompt": "We should ask the neighbors what they know about schools.",
+     "hint": "Dùng We should, about schools, their.",
+     "sampleAnswer": "We should pick their brains about schools."
+    }
+   ],
+   "sampleSentences": [
+    "I'd love to pick your brain sometime.",
+    "I picked her brain for an hour."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 917,
+  "phrase": "ditch someone/something",
+  "level": "B",
+  "type": "slang",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/dɪtʃ ˈsʌmwʌn ˈsʌmθɪŋ/",
+   "ipaTokens": [
+    {
+     "word": "ditch",
+     "ipa": "dɪtʃ"
+    },
+    {
+     "word": "someone",
+     "ipa": "ˈsʌmwʌn"
+    },
+    {
+     "word": "something",
+     "ipa": "ˈsʌmθɪŋ"
+    }
+   ],
+   "stressNote": "Nhấn vào ditch."
+  },
+  "meanings": [
+   {
+    "vi": "Bỏ rơi, cho leo cây, đá ai đó",
+    "register": "tiếng lóng",
+    "note": null
+   },
+   {
+    "vi": "Vứt bỏ đồ đạc, hủy bỏ kế hoạch",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Trốn học, bùng làm",
+    "register": "tiếng lóng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cả lớp đi cửa trước, một đứa trèo rào ra cửa sau.",
+   "usagePatterns": [
+    {
+     "pattern": "ditch + người",
+     "note": "Bỏ mặc ai mà đi.",
+     "example": {
+      "en": "They ditched me at the mall.",
+      "vi": "Họ bỏ tôi lại ở trung tâm mua sắm.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "mall: trung tâm mua sắm",
+        "me: tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "ditch + đồ vật, kế hoạch",
+     "note": "Bỏ, không cần nữa.",
+     "example": {
+      "en": "Let's ditch the plan and stay home.",
+      "vi": "Bỏ kế hoạch đi, mình ở nhà.",
+      "grammar": {
+       "structure": "Let's + động từ",
+       "points": [
+        "plan: kế hoạch",
+        "stay home: ở nhà"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "ditch class/work",
+     "note": "Trốn học, trốn làm.",
+     "example": {
+      "en": "He ditched class to go surfing.",
+      "vi": "Cậu ấy trốn học đi lướt sóng.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+       "points": [
+        "class: giờ học",
+        "surfing: lướt sóng"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Cũng dùng khi chia tay: She ditched her boyfriend.",
+    "A ditch là cái mương.",
+    "Học sinh Mỹ hay nói Ditch Day, ngày cả khối rủ nhau nghỉ."
+   ],
+   "commonMistakes": [
+    "Nói “ditch out class”. Ditch đi thẳng với tân ngữ."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dish",
+     "difference": "Dish là cái dĩa, món ăn, đọc khác ditch."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "leave behind",
+     "nuance": "Bỏ lại."
+    },
+    {
+     "phrase": "get rid of",
+     "nuance": "Vứt bỏ."
+    },
+    {
+     "phrase": "skip",
+     "nuance": "Trốn, bỏ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "stick with",
+     "nuance": "Ở lại với, giữ."
+    },
+    {
+     "phrase": "keep",
+     "nuance": "Giữ lại."
+    },
+    {
+     "phrase": "attend",
+     "nuance": "Có mặt, tham dự."
+    }
+   ],
+   "collocations": [
+    "ditch school",
+    "ditched his friends",
+    "ditch the car",
+    "ditch the idea"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "ditch",
+    "ditched",
+    "ditches",
+    "ditching"
+   ],
+   "grammarNote": "Ditch theo quy tắc: ditched, ditches, ditching."
+  },
+  "examples": [
+   {
+    "en": "Cinderella ditched the prince over a shoe problem.",
+    "vi": "Lọ Lem bỏ hoàng tử lại vì một rắc rối về giày.",
+    "grammar": {
+     "structure": "Quá khứ đơn, over + nguyên nhân",
+     "points": [
+      "prince: hoàng tử",
+      "shoe: chiếc giày"
+     ]
+    }
+   },
+   {
+    "en": "My GPS ditched me next to a cornfield and said, \"Good luck.\"",
+    "vi": "Định vị bỏ tôi lại bên ruộng bắp và nói “chúc may mắn”.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "cornfield: ruộng bắp",
+      "luck: may mắn"
+     ]
+    }
+   },
+   {
+    "en": "The magician ditched his cape. It kept eating the doves.",
+    "vi": "Ông ảo thuật gia bỏ cái áo choàng. Nó cứ ăn mất bồ câu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, keep + V-ing",
+     "points": [
+      "cape: áo choàng",
+      "doves: bồ câu"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Our teacher ditched class, so we gave him detention.",
+    "vi": "Thầy giáo trốn dạy nên tụi tôi phạt thầy ở lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "teacher: giáo viên",
+      "detention: phạt ở lại"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa is ditching his flip phone for a louder flip phone.",
+    "vi": "Ông sắp bỏ cái điện thoại gập để đổi lấy cái điện thoại gập kêu to hơn.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, so sánh hơn",
+     "points": [
+      "flip phone: điện thoại gập",
+      "louder: to tiếng hơn"
+     ]
+    }
+   },
+   {
+    "en": "Should I ditch the ladder or just stay on the roof?",
+    "vi": "Tôi nên bỏ cái thang hay ở luôn trên mái nhà?",
+    "grammar": {
+     "structure": "Câu hỏi với should",
+     "points": [
+      "ladder: cái thang",
+      "roof: mái nhà"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn ở bữa tiệc",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "This party is boring. Let's ditch it.",
+      "vi": "Tiệc này chán quá. Mình chuồn đi."
+     },
+     {
+      "speaker": "B",
+      "en": "We can't.",
+      "vi": "Không được."
+     },
+     {
+      "speaker": "A",
+      "en": "Why not? Nobody will notice.",
+      "vi": "Sao không? Đâu ai để ý."
+     },
+     {
+      "speaker": "B",
+      "en": "It's my party. I'm the host.",
+      "vi": "Tiệc của tôi mà. Tôi là chủ nhà."
+     }
+    ],
+    "grammar": {
+     "structure": "Muốn về sớm",
+     "points": [
+      "party: bữa tiệc",
+      "host: chủ nhà"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "My friends left me alone at the concert.",
+     "hint": "Dùng My friends, at the concert, quá khứ.",
+     "sampleAnswer": "My friends ditched me at the concert."
+    },
+    {
+     "prompt": "We threw away the old couch.",
+     "hint": "Dùng We, the old couch, quá khứ.",
+     "sampleAnswer": "We ditched the old couch."
+    },
+    {
+     "prompt": "Did you skip school yesterday?",
+     "hint": "Dùng Did you, school yesterday?",
+     "sampleAnswer": "Did you ditch school yesterday?"
+    }
+   ],
+   "sampleSentences": [
+    "Don't ditch me tonight, okay?",
+    "I ditched work and went to the lake."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

@@ -1,0 +1,2074 @@
+[
+ {
+  "id": 926,
+  "phrase": "clean sheet",
+  "level": "B",
+  "type": "collocation",
+  "situations": [
+   "Thành công, thất bại, may rủi",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/klin ʃit/",
+   "ipaTokens": [
+    {
+     "word": "clean",
+     "ipa": "klin"
+    },
+    {
+     "word": "sheet",
+     "ipa": "ʃit"
+    }
+   ],
+   "stressNote": "Nhấn vào sheet. Đọc âm “i” kéo dài."
+  },
+  "meanings": [
+   {
+    "vi": "Giữ sạch lưới",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Khởi đầu mới mẻ, không tì vết",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Lật sang tờ giấy trắng, chuyện cũ coi như chưa viết.",
+   "usagePatterns": [
+    {
+     "pattern": "keep a clean sheet",
+     "note": "Không để thủng lưới.",
+     "example": {
+      "en": "The goalie kept a clean sheet.",
+      "vi": "Thủ môn giữ sạch lưới.",
+      "grammar": {
+       "structure": "Quá khứ đơn của keep",
+       "points": [
+        "goalie: thủ môn",
+        "kept: đã giữ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "start with a clean sheet",
+     "note": "Bắt đầu lại từ đầu.",
+     "example": {
+      "en": "We're starting the design with a clean sheet.",
+      "vi": "Tụi tôi thiết kế lại từ con số không.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn, with + danh từ",
+       "points": [
+        "design: thiết kế",
+        "starting: bắt đầu"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dân bóng đá Anh nói clean sheet. Người Mỹ hay nói shutout.",
+    "Nghĩa này người Mỹ hay nói clean slate hơn."
+   ],
+   "commonMistakes": [
+    "Nhầm với tấm ga giường sạch. Clean sheets số nhiều thường là ga giường."
+   ],
+   "contrasts": [
+    {
+     "phrase": "rap sheet",
+     "difference": "Rap sheet là hồ sơ tiền án."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "a shutout",
+     "nuance": "Trận không thủng lưới."
+    },
+    {
+     "phrase": "a clean slate",
+     "nuance": "Trang giấy trắng, làm lại từ đầu."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a big loss",
+     "nuance": "Trận thua đậm."
+    },
+    {
+     "phrase": "baggage",
+     "nuance": "Gánh nặng quá khứ."
+    }
+   ],
+   "collocations": [
+    "keep a clean sheet",
+    "his fifth clean sheet",
+    "a clean sheet approach",
+    "start with a clean sheet"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "clean sheets"
+   ],
+   "grammarNote": "Danh từ đếm được: a clean sheet, five clean sheets."
+  },
+  "examples": [
+   {
+    "en": "The goalie was a refrigerator. Of course it kept a clean sheet.",
+    "vi": "Thủ môn là cái tủ lạnh. Dĩ nhiên là sạch lưới rồi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "refrigerator: tủ lạnh",
+      "of course: dĩ nhiên"
+     ]
+    }
+   },
+   {
+    "en": "Ten games, ten clean sheets, and zero friends on the team.",
+    "vi": "Mười trận, mười lần sạch lưới, và không có ai trong đội chơi chung.",
+    "grammar": {
+     "structure": "Câu liệt kê không động từ",
+     "points": [
+      "games: trận đấu",
+      "zero: không"
+     ]
+    }
+   },
+   {
+    "en": "He moved to Alaska for a clean sheet and met his ex there.",
+    "vi": "Anh ấy dọn tới Alaska để làm lại từ đầu, rồi gặp người yêu cũ ở đó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + mục đích",
+     "points": [
+      "moved: dọn đi",
+      "there: ở đó"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma kept a clean sheet and knitted a hat during the match.",
+    "vi": "Bà vừa giữ sạch lưới vừa đan xong cái mũ trong trận đấu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, during + danh từ",
+     "points": [
+      "knitted: đã đan",
+      "match: trận đấu"
+     ]
+    }
+   },
+   {
+    "en": "The chef wants a clean sheet, so he fired the potatoes.",
+    "vi": "Ông bếp trưởng muốn làm lại từ đầu nên đuổi việc mấy củ khoai.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so + quá khứ đơn",
+     "points": [
+      "chef: bếp trưởng",
+      "fired: đuổi việc"
+     ]
+    }
+   },
+   {
+    "en": "Can a goalie with butter on his gloves keep a clean sheet?",
+    "vi": "Thủ môn mà găng dính bơ thì có giữ sạch lưới nổi không?",
+    "grammar": {
+     "structure": "Câu hỏi với can",
+     "points": [
+      "butter: bơ",
+      "gloves: găng tay"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai bố con",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I kept a clean sheet today, Dad!",
+      "vi": "Hôm nay con giữ sạch lưới đó bố!"
+     },
+     {
+      "speaker": "B",
+      "en": "That's great! How many shots did you stop?",
+      "vi": "Giỏi quá! Con cản được mấy cú sút?"
+     },
+     {
+      "speaker": "A",
+      "en": "None. They scored in the wrong goal.",
+      "vi": "Không cú nào. Họ sút vào nhầm khung thành."
+     },
+     {
+      "speaker": "B",
+      "en": "Don't tell your mother that part.",
+      "vi": "Đoạn đó đừng kể với mẹ con."
+     }
+    ],
+    "grammar": {
+     "structure": "Sau trận bóng",
+     "points": [
+      "goal: bàn thắng",
+      "score: ghi bàn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Our team didn't let in any goals.",
+     "hint": "Dùng Our team, quá khứ.",
+     "sampleAnswer": "Our team kept a clean sheet."
+    },
+    {
+     "prompt": "Let's forget the old plan and begin again.",
+     "hint": "Dùng Let's start with.",
+     "sampleAnswer": "Let's start with a clean sheet."
+    },
+    {
+     "prompt": "That's his third game this month without a goal against him.",
+     "hint": "Dùng That's his third, this month.",
+     "sampleAnswer": "That's his third clean sheet this month."
+    }
+   ],
+   "sampleSentences": [
+    "I want to start the new year with a clean sheet.",
+    "We need a clean sheet to win the group."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 927,
+  "phrase": "corporate material",
+  "level": "B",
+  "type": "collocation",
+  "situations": [
+   "Công việc & học tập",
+   "Nói về người khác"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈkɔrpərət məˈtɪriəl/",
+   "ipaTokens": [
+    {
+     "word": "corporate",
+     "ipa": "ˈkɔrpərət"
+    },
+    {
+     "word": "material",
+     "ipa": "məˈtɪriəl"
+    }
+   ],
+   "stressNote": "Nhấn âm đầu của corporate và âm thứ hai của material."
+  },
+  "meanings": [
+   {
+    "vi": "Người có tố chất, hợp môi trường công sở",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Tài liệu, ấn phẩm doanh nghiệp",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Chồng tờ gấp in logo công ty đặt ở quầy lễ tân.",
+   "usagePatterns": [
+    {
+     "pattern": "be (not) corporate material",
+     "note": "Hợp hay không hợp công sở.",
+     "example": {
+      "en": "I'm not corporate material.",
+      "vi": "Tôi không hợp với môi trường công sở.",
+      "grammar": {
+       "structure": "Hiện tại đơn phủ định",
+       "points": [
+        "not: không",
+        "I'm: tôi là"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "seem like corporate material",
+     "note": "Trông có vẻ hợp.",
+     "example": {
+      "en": "She seems like corporate material.",
+      "vi": "Cô ấy trông có vẻ hợp làm công ty lớn.",
+      "grammar": {
+       "structure": "Hiện tại đơn, seem like + danh từ",
+       "points": [
+        "seems: có vẻ",
+        "She: cô ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "corporate material(s)",
+     "note": "Tài liệu của công ty.",
+     "example": {
+      "en": "Put the logo on all corporate materials.",
+      "vi": "Đặt logo lên mọi tài liệu công ty.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, on + danh từ",
+       "points": [
+        "logo: biểu trưng",
+        "all: tất cả"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Khuôn chung: husband material, leadership material, star material.",
+    "Nghĩa này thường dùng số nhiều: corporate materials."
+   ],
+   "commonMistakes": [
+    "Nói “a corporate material” khi nói về người. Không dùng a."
+   ],
+   "contrasts": [
+    {
+     "phrase": "corporal",
+     "difference": "Corporal là hạ sĩ, đọc và viết gần giống corporate."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "cut out for office life",
+     "nuance": "Hợp đời sống văn phòng."
+    },
+    {
+     "phrase": "company brochures",
+     "nuance": "Tờ giới thiệu công ty."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a free spirit",
+     "nuance": "Người thích tự do."
+    },
+    {
+     "phrase": "personal notes",
+     "nuance": "Ghi chú riêng."
+    }
+   ],
+   "collocations": [
+    "not really corporate material",
+    "real corporate material",
+    "corporate materials",
+    "print corporate material"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "corporate materials"
+   ],
+   "grammarNote": "Nói về người thì không đếm được. Nói về tài liệu thì có thể thêm s."
+  },
+  "examples": [
+   {
+    "en": "My parrot is corporate material. It repeats whatever the boss says.",
+    "vi": "Con vẹt của tôi rất hợp công sở. Sếp nói gì nó lặp lại nấy.",
+    "grammar": {
+     "structure": "Hiện tại đơn, whatever + mệnh đề",
+     "points": [
+      "parrot: con vẹt",
+      "repeats: lặp lại"
+     ]
+    }
+   },
+   {
+    "en": "The pirate isn't corporate material. He keeps burying the reports.",
+    "vi": "Tên cướp biển không hợp công sở. Hắn cứ đem chôn báo cáo.",
+    "grammar": {
+     "structure": "Hiện tại đơn, keep + V-ing",
+     "points": [
+      "burying: chôn",
+      "reports: báo cáo"
+     ]
+    }
+   },
+   {
+    "en": "He wore a tie to the beach, so he's pure corporate material.",
+    "vi": "Anh ấy đeo cà vạt ra biển, đúng là sinh ra để làm công sở.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "tie: cà vạt",
+      "beach: bãi biển"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The corporate material says \"We are family.\" So did my landlord.",
+    "vi": "Tài liệu công ty ghi “Chúng ta là một gia đình”. Chủ nhà tôi cũng nói vậy.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so + trợ động từ",
+     "points": [
+      "family: gia đình",
+      "landlord: chủ nhà cho thuê"
+     ]
+    }
+   },
+   {
+    "en": "Our corporate materials feature a duck because the photographer was tired.",
+    "vi": "Tài liệu công ty có hình con vịt vì hôm đó thợ chụp ảnh mệt quá.",
+    "grammar": {
+     "structure": "Hiện tại đơn, because + mệnh đề",
+     "points": [
+      "duck: con vịt",
+      "photographer: thợ chụp ảnh"
+     ]
+    }
+   },
+   {
+    "en": "Is a man who sleeps under his desk corporate material?",
+    "vi": "Người ngủ dưới gầm bàn thì có hợp công sở không?",
+    "grammar": {
+     "structure": "Câu hỏi với be, mệnh đề quan hệ who",
+     "points": [
+      "desk: bàn làm việc",
+      "under: ở dưới"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "They said I'm not corporate material.",
+      "vi": "Họ nói tôi không hợp môi trường công sở."
+     },
+     {
+      "speaker": "B",
+      "en": "That's rude. What did you wear?",
+      "vi": "Bất lịch sự vậy. Bạn mặc gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "A suit.",
+      "vi": "Bộ vest."
+     },
+     {
+      "speaker": "B",
+      "en": "And on your feet? The slippers again?",
+      "vi": "Còn dưới chân? Lại đi dép trong nhà hả?"
+     }
+    ],
+    "grammar": {
+     "structure": "Sau buổi phỏng vấn",
+     "points": [
+      "interview: phỏng vấn",
+      "slippers: dép đi trong nhà"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She would do really well at a big company.",
+     "hint": "Dùng She's real.",
+     "sampleAnswer": "She's real corporate material."
+    },
+    {
+     "prompt": "I don't fit in at big companies.",
+     "hint": "Dùng I've never been.",
+     "sampleAnswer": "I've never been corporate material."
+    },
+    {
+     "prompt": "Please send me the company's brochures and slides.",
+     "hint": "Dùng Please send me the, số nhiều.",
+     "sampleAnswer": "Please send me the corporate materials."
+    }
+   ],
+   "sampleSentences": [
+    "Do I look like corporate material to you?",
+    "I quit because I'm just not corporate material."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 928,
+  "phrase": "to beat someone to it",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tə bit ˈsʌmwʌn ɪt/",
+   "ipaTokens": [
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "beat",
+     "ipa": "bit"
+    },
+    {
+     "word": "someone",
+     "ipa": "ˈsʌmwʌn"
+    },
+    {
+     "word": "it",
+     "ipa": "ɪt"
+    }
+   ],
+   "stressNote": "Nhấn vào beat. Âm cuối của beat nối sang người đứng sau."
+  },
+  "meanings": [
+   {
+    "vi": "Nhanh chân làm trước ai đó, hớt tay trên",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hai bàn tay cùng vươn tới miếng bánh cuối, một tay chạm trước.",
+   "usagePatterns": [
+    {
+     "pattern": "beat + người + to it",
+     "note": "Làm trước ai.",
+     "example": {
+      "en": "I wanted to pay, but she beat me to it.",
+      "vi": "Tôi định trả tiền mà cô ấy nhanh tay hơn.",
+      "grammar": {
+       "structure": "Quá khứ đơn, but + mệnh đề",
+       "points": [
+        "pay: trả tiền",
+        "wanted: đã muốn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "beat + người + to + thứ cụ thể",
+     "note": "Giành trước thứ gì.",
+     "example": {
+      "en": "He beat us to the best table.",
+      "vi": "Anh ấy giành trước cái bàn đẹp nhất.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + danh từ",
+       "points": [
+        "table: cái bàn",
+        "best: tốt nhất"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay nói You beat me to it! khi người kia vừa nói đúng điều mình định nói."
+   ],
+   "commonMistakes": [
+    "Nói “she beated me to it”. Quá khứ của beat vẫn là beat."
+   ],
+   "contrasts": [
+    {
+     "phrase": "beat it",
+     "difference": "Beat it là biến đi."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "get there first",
+     "nuance": "Tới trước."
+    },
+    {
+     "phrase": "steal the show",
+     "nuance": "Chiếm hết sự chú ý."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "miss the boat",
+     "nuance": "Lỡ cơ hội."
+    },
+    {
+     "phrase": "wait your turn",
+     "nuance": "Chờ tới lượt."
+    }
+   ],
+   "collocations": [
+    "you beat me to it",
+    "someone beat me to it",
+    "beat them to it",
+    "beat him to the punch"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "beat me to it",
+    "beat us to the",
+    "beat him to it",
+    "beat her to it",
+    "beat them to it",
+    "beat us to it",
+    "beat you to it",
+    "beats me to it",
+    "beat me to the",
+    "beat him to the",
+    "beat you to the",
+    "beats me to the",
+    "beat her to the",
+    "beat Santa to the",
+    "beating me to it",
+    "beaten me to it"
+   ],
+   "grammarNote": "Bất quy tắc: beat, beat, beaten."
+  },
+  "examples": [
+   {
+    "en": "I went to eat the last cookie, but a raccoon beat me to it.",
+    "vi": "Tôi định ăn cái bánh cuối mà con gấu mèo nhanh tay hơn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, but + mệnh đề",
+     "points": [
+      "raccoon: gấu mèo",
+      "cookie: bánh quy"
+     ]
+    }
+   },
+   {
+    "en": "She planned to dump him, but his mom beat her to it.",
+    "vi": "Cô ấy tính bỏ anh ta, nhưng mẹ anh ta ra tay trước.",
+    "grammar": {
+     "structure": "Quá khứ đơn, plan to + động từ",
+     "points": [
+      "dump: bỏ, đá",
+      "planned: đã định"
+     ]
+    }
+   },
+   {
+    "en": "The turtle beat him to the finish line and signed autographs.",
+    "vi": "Con rùa về đích trước anh ấy rồi ngồi ký tặng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + danh từ",
+     "points": [
+      "turtle: con rùa",
+      "autographs: chữ ký tặng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Every morning my dog beats me to the couch.",
+    "vi": "Sáng nào con chó cũng giành cái ghế dài trước tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, ngôi thứ ba",
+     "points": [
+      "couch: ghế dài",
+      "morning: buổi sáng"
+     ]
+    }
+   },
+   {
+    "en": "I'd mock my own cooking, but you beat me to it.",
+    "vi": "Tôi tính tự chê món mình nấu mà bạn chê trước mất rồi.",
+    "grammar": {
+     "structure": "would + động từ, quá khứ đơn",
+     "points": [
+      "mock: chê, chế giễu",
+      "cooking: món nấu"
+     ]
+    }
+   },
+   {
+    "en": "Who beat Santa to the chimney last night?",
+    "vi": "Đêm qua ai chui ống khói trước cả ông già Noel vậy?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn với who",
+     "points": [
+      "chimney: ống khói",
+      "last night: tối qua"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'm calling in sick tomorrow.",
+      "vi": "Mai tôi sẽ xin nghỉ bệnh."
+     },
+     {
+      "speaker": "B",
+      "en": "Too late. The boss beat you to it.",
+      "vi": "Muộn rồi. Sếp nhanh chân hơn bạn."
+     },
+     {
+      "speaker": "A",
+      "en": "So who's running the office?",
+      "vi": "Vậy ai trông văn phòng?"
+     },
+     {
+      "speaker": "B",
+      "en": "Congratulations, boss.",
+      "vi": "Chúc mừng sếp mới."
+     }
+    ],
+    "grammar": {
+     "structure": "Muốn nghỉ bệnh",
+     "points": [
+      "sick: bệnh",
+      "boss: sếp"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I was going to say that, but you said it first.",
+     "hint": "Dùng I was going to say that, but you.",
+     "sampleAnswer": "I was going to say that, but you beat me to it."
+    },
+    {
+     "prompt": "Buy the house now, or another person will buy it first.",
+     "hint": "Dùng Buy the house now, or someone will.",
+     "sampleAnswer": "Buy the house now, or someone will beat you to it."
+    },
+    {
+     "prompt": "We wanted that name, but another band used it first.",
+     "hint": "Dùng We wanted that name, but another band.",
+     "sampleAnswer": "We wanted that name, but another band beat us to it."
+    }
+   ],
+   "sampleSentences": [
+    "Ha, you beat me to it!",
+    "I was about to call, but he beat me to it."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 929,
+  "phrase": "dangle something in front of someone",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈdæŋɡəl ˈsʌmθɪŋ ɪn frʌnt əv ˈsʌmwʌn/",
+   "ipaTokens": [
+    {
+     "word": "dangle",
+     "ipa": "ˈdæŋɡəl"
+    },
+    {
+     "word": "something",
+     "ipa": "ˈsʌmθɪŋ"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    },
+    {
+     "word": "front",
+     "ipa": "frʌnt"
+    },
+    {
+     "word": "of",
+     "ipa": "əv"
+    },
+    {
+     "word": "someone",
+     "ipa": "ˈsʌmwʌn"
+    }
+   ],
+   "stressNote": "Nhấn vào dangle và front."
+  },
+  "meanings": [
+   {
+    "vi": "Đưa ra mồi nhử, hứa hẹn hấp dẫn để dụ dỗ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Cầm vật gì đung đưa trước mặt ai đó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Sợi dây lắc qua lắc lại, con mèo xoay đầu nhìn theo.",
+   "usagePatterns": [
+    {
+     "pattern": "dangle + phần thưởng + in front of + người",
+     "note": "Nhử ai.",
+     "example": {
+      "en": "They dangled a bonus in front of us.",
+      "vi": "Họ đem tiền thưởng ra nhử tụi tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, in front of + người",
+       "points": [
+        "bonus: tiền thưởng",
+        "us: tụi tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "dangle + vật + in front of + người, vật",
+     "note": "Đung đưa trước mặt.",
+     "example": {
+      "en": "He dangled the keys in front of the baby.",
+      "vi": "Anh ấy đung đưa chùm chìa khoá trước mặt em bé.",
+      "grammar": {
+       "structure": "Quá khứ đơn, in front of + danh từ",
+       "points": [
+        "keys: chìa khoá",
+        "baby: em bé"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hàm ý chê: hứa để dụ, chưa chắc sẽ cho.",
+    "Dangle một mình nghĩa là treo lủng lẳng: Her feet dangled."
+   ],
+   "commonMistakes": [
+    "Nói “dangle in front me”. Phải có of."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dandle",
+     "difference": "Dandle là nhún em bé trên đầu gối, từ hiếm gặp."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "tempt someone with",
+     "nuance": "Lấy cái gì dụ ai."
+    },
+    {
+     "phrase": "swing",
+     "nuance": "Đung đưa."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "deliver on a promise",
+     "nuance": "Giữ lời hứa."
+    },
+    {
+     "phrase": "hold still",
+     "nuance": "Giữ yên."
+    }
+   ],
+   "collocations": [
+    "dangle a promotion in front of him",
+    "dangle a carrot in front of someone",
+    "dangle money in front of people",
+    "dangle a toy in front of the cat"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "dangled a bonus in front of",
+    "dangled the keys in front of",
+    "dangle a promotion in front of",
+    "dangle a carrot in front of",
+    "dangle money in front of",
+    "dangle a toy in front of",
+    "dangled bacon in front of",
+    "dangles a raise in front of",
+    "dangled a watch in front of",
+    "dangling a free cruise in front of",
+    "dangle a sock in front of",
+    "dangled a nap in front of",
+    "dangle a job in front of",
+    "dangled a string in front of",
+    "dangle a discount in front of",
+    "dangling a raise in front of",
+    "dangling that cookie in front of",
+    "dangling a promotion in front of"
+   ],
+   "grammarNote": "Dangle theo quy tắc: dangled, dangling. Vật đứng ngay sau động từ."
+  },
+  "examples": [
+   {
+    "en": "She dangled bacon in front of the guard, and he opened the vault.",
+    "vi": "Cô ấy đung đưa miếng thịt xông khói trước mặt bảo vệ, thế là anh ta mở kho tiền.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "guard: bảo vệ",
+      "vault: kho tiền"
+     ]
+    }
+   },
+   {
+    "en": "My boss dangles a raise in front of me like a cat toy.",
+    "vi": "Sếp đem chuyện tăng lương ra nhử tôi như nhử mèo.",
+    "grammar": {
+     "structure": "Hiện tại đơn, like + danh từ",
+     "points": [
+      "raise: tăng lương",
+      "toy: đồ chơi"
+     ]
+    }
+   },
+   {
+    "en": "The wizard dangled a watch in front of the cow and got free milk.",
+    "vi": "Phù thuỷ đung đưa cái đồng hồ trước mặt con bò và được sữa miễn phí.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "wizard: phù thuỷ",
+      "milk: sữa"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "They keep dangling a free cruise in front of Grandma for her password.",
+    "vi": "Họ cứ đem chuyến du thuyền miễn phí ra nhử bà để lấy mật khẩu.",
+    "grammar": {
+     "structure": "keep + V-ing, for + mục đích",
+     "points": [
+      "cruise: chuyến du thuyền",
+      "password: mật khẩu"
+     ]
+    }
+   },
+   {
+    "en": "Never dangle a sock in front of a sleepy crocodile.",
+    "vi": "Đừng bao giờ đung đưa chiếc vớ trước mặt con cá sấu đang buồn ngủ.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh với never",
+     "points": [
+      "sleepy: buồn ngủ",
+      "crocodile: cá sấu"
+     ]
+    }
+   },
+   {
+    "en": "Who dangled a nap in front of the whole kindergarten?",
+    "vi": "Ai đem giấc ngủ trưa ra dụ cả trường mẫu giáo vậy?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn với who",
+     "points": [
+      "whole: toàn bộ",
+      "kindergarten: trường mẫu giáo"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Stop dangling that cookie in front of me.",
+      "vi": "Đừng đung đưa cái bánh đó trước mặt em nữa."
+     },
+     {
+      "speaker": "B",
+      "en": "I'm testing your diet.",
+      "vi": "Anh đang thử chế độ ăn kiêng của em mà."
+     },
+     {
+      "speaker": "A",
+      "en": "And how am I doing?",
+      "vi": "Rồi em làm sao?"
+     },
+     {
+      "speaker": "B",
+      "en": "You bit my finger, so not great.",
+      "vi": "Em cắn ngón tay anh rồi, nên là không ổn lắm."
+     }
+    ],
+    "grammar": {
+     "structure": "Ăn kiêng",
+     "points": [
+      "diet: ăn kiêng",
+      "cookie: bánh quy"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The company tempted her with a big job.",
+     "hint": "Dùng They tried to, a job, her.",
+     "sampleAnswer": "They tried to dangle a job in front of her."
+    },
+    {
+     "prompt": "I moved a string back and forth near the kitten.",
+     "hint": "Dùng I, a string, the kitten, quá khứ.",
+     "sampleAnswer": "I dangled a string in front of the kitten."
+    },
+    {
+     "prompt": "Stores tempt shoppers with discounts.",
+     "hint": "Dùng Stores love to, a discount, shoppers.",
+     "sampleAnswer": "Stores love to dangle a discount in front of shoppers."
+    }
+   ],
+   "sampleSentences": [
+    "Don't dangle a promotion in front of me.",
+    "He's been dangling a raise in front of us for months."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 930,
+  "phrase": "play up something",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pleɪ ʌp ˈsʌmθɪŋ/",
+   "ipaTokens": [
+    {
+     "word": "play",
+     "ipa": "pleɪ"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    },
+    {
+     "word": "something",
+     "ipa": "ˈsʌmθɪŋ"
+    }
+   ],
+   "stressNote": "Nhấn vào up. Play nối sang up."
+  },
+  "meanings": [
+   {
+    "vi": "Nhấn mạnh, làm nổi bật hoặc thổi phồng",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đèn sân khấu chỉ rọi vào một chi tiết, phần còn lại chìm trong tối.",
+   "usagePatterns": [
+    {
+     "pattern": "play up + điểm mạnh",
+     "note": "Làm nổi bật.",
+     "example": {
+      "en": "Play up your teamwork skills in the interview.",
+      "vi": "Đi phỏng vấn nhớ nhấn mạnh kỹ năng làm việc nhóm.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "teamwork: làm việc nhóm",
+        "skills: kỹ năng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "play + thứ gì + up",
+     "note": "Thổi phồng.",
+     "example": {
+      "en": "The news played the storm up.",
+      "vi": "Báo đài thổi phồng cơn bão.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "storm: cơn bão",
+        "news: tin tức"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Tuỳ ngữ cảnh mà là khéo léo hay là phóng đại."
+   ],
+   "commonMistakes": [
+    "Nói “play up about it”. Đi thẳng với tân ngữ."
+   ],
+   "contrasts": [
+    {
+     "phrase": "play up",
+     "difference": "Người Anh nói my back is playing up nghĩa là lưng đang giở chứng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "highlight",
+     "nuance": "Làm nổi bật."
+    },
+    {
+     "phrase": "hype up",
+     "nuance": "Thổi phồng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "play down",
+     "nuance": "Giảm nhẹ, nói bớt đi."
+    },
+    {
+     "phrase": "hide",
+     "nuance": "Che giấu."
+    }
+   ],
+   "collocations": [
+    "play up your strengths",
+    "play up the drama",
+    "play up her eyes",
+    "played up his role"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "play up",
+    "plays up",
+    "played up",
+    "playing up",
+    "play it up",
+    "played it up",
+    "playing it up",
+    "played the storm up",
+    "plays it up"
+   ],
+   "grammarNote": "Cụm tách được: play it up, không nói “play up it”."
+  },
+  "examples": [
+   {
+    "en": "The hotel plays up the ocean view, but it's a poster.",
+    "vi": "Khách sạn cứ khoe hướng biển, mà đó là tấm áp phích.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "ocean: biển",
+      "poster: áp phích"
+     ]
+    }
+   },
+   {
+    "en": "My cat plays up her limp whenever there's tuna.",
+    "vi": "Cứ có cá ngừ là con mèo lại giả bộ đi cà nhắc nặng hơn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề whenever",
+     "points": [
+      "limp: dáng đi cà nhắc",
+      "tuna: cá ngừ"
+     ]
+    }
+   },
+   {
+    "en": "He played up his cooking skills, and then he burned the salad.",
+    "vi": "Anh ấy khoe tài nấu ăn cho cố, rồi làm cháy món rau trộn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, and then + mệnh đề",
+     "points": [
+      "burned: làm cháy",
+      "salad: rau trộn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The dentist's ad plays up the free candy.",
+    "vi": "Quảng cáo của nha sĩ cứ nhấn mạnh vụ kẹo miễn phí.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "dentist: nha sĩ",
+      "candy: kẹo"
+     ]
+    }
+   },
+   {
+    "en": "Dad is playing up his cold so he can keep the remote.",
+    "vi": "Bố đang làm quá cơn cảm lạnh để được giữ cái điều khiển ti vi.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, so + mệnh đề chỉ mục đích",
+     "points": [
+      "cold: cảm lạnh",
+      "remote: điều khiển"
+     ]
+    }
+   },
+   {
+    "en": "Should I play up the fact that I once fed a giraffe?",
+    "vi": "Tôi có nên nhấn mạnh chuyện từng cho hươu cao cổ ăn không?",
+    "grammar": {
+     "structure": "Câu hỏi với should, the fact that",
+     "points": [
+      "giraffe: hươu cao cổ",
+      "fed: đã cho ăn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai chị em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Play up your boat in the profile.",
+      "vi": "Nhấn mạnh chiếc thuyền trong hồ sơ đi."
+     },
+     {
+      "speaker": "B",
+      "en": "It's a very small boat.",
+      "vi": "Thuyền nhỏ xíu à."
+     },
+     {
+      "speaker": "A",
+      "en": "How small?",
+      "vi": "Nhỏ cỡ nào?"
+     },
+     {
+      "speaker": "B",
+      "en": "It lives in the bathtub.",
+      "vi": "Nó ở trong bồn tắm."
+     }
+    ],
+    "grammar": {
+     "structure": "Viết hồ sơ hẹn hò",
+     "points": [
+      "profile: hồ sơ",
+      "boat: chiếc thuyền"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The article made the danger seem bigger than it was.",
+     "hint": "Dùng The article, the danger, quá khứ.",
+     "sampleAnswer": "The article played up the danger."
+    },
+    {
+     "prompt": "Emphasize your experience with kids.",
+     "hint": "Dùng câu mệnh lệnh, your experience with kids.",
+     "sampleAnswer": "Play up your experience with kids."
+    },
+    {
+     "prompt": "That color really highlights her green eyes.",
+     "hint": "Dùng That color, her green eyes.",
+     "sampleAnswer": "That color plays up her green eyes."
+    }
+   ],
+   "sampleSentences": [
+    "They're playing it up to sell tickets.",
+    "I always play up my best features."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 931,
+  "phrase": "dead on",
+  "level": "B",
+  "type": "slang",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/dɛd ɑn/",
+   "ipaTokens": [
+    {
+     "word": "dead",
+     "ipa": "dɛd"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào on. Cả hai từ đều đọc rõ."
+  },
+  "meanings": [
+   {
+    "vi": "Hoàn toàn chính xác, trúng phóc",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Mũi tên cắm ngay giữa hồng tâm, không lệch một li.",
+   "usagePatterns": [
+    {
+     "pattern": "be dead on",
+     "note": "Đúng y.",
+     "example": {
+      "en": "Your guess was dead on.",
+      "vi": "Bạn đoán trúng phóc.",
+      "grammar": {
+       "structure": "Quá khứ đơn của be",
+       "points": [
+        "guess: lời đoán",
+        "Your: của bạn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a dead-on + danh từ",
+     "note": "Giống y, chuẩn xác.",
+     "example": {
+      "en": "She does a dead-on impression of our boss.",
+      "vi": "Cô ấy nhái sếp giống y như thật.",
+      "grammar": {
+       "structure": "Hiện tại đơn, tính từ ghép trước danh từ",
+       "points": [
+        "impression: màn nhái",
+        "does: làm"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Đứng trước danh từ thì có gạch nối: a dead-on answer."
+   ],
+   "commonMistakes": [
+    "Hiểu là “chết trên cái gì”. Dead ở đây nghĩa là hoàn toàn."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dead on arrival",
+     "difference": "Dead on arrival là chết trước khi tới bệnh viện, hoặc thất bại ngay từ đầu."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "spot on",
+     "nuance": "Chuẩn không cần chỉnh."
+    },
+    {
+     "phrase": "right on the money",
+     "nuance": "Chính xác tuyệt đối."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "way off",
+     "nuance": "Sai bét."
+    },
+    {
+     "phrase": "close but no cigar",
+     "nuance": "Gần đúng mà chưa trúng."
+    }
+   ],
+   "collocations": [
+    "you're dead on",
+    "a dead-on impression",
+    "dead on target",
+    "her prediction was dead on"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "dead-on"
+   ],
+   "grammarNote": "Không đổi dạng. Sau be viết dead on, trước danh từ viết dead-on."
+  },
+  "examples": [
+   {
+    "en": "The fortune cookie was dead on. I did choke on a cookie.",
+    "vi": "Bánh may mắn nói trúng phóc. Đúng là tôi bị sặc bánh thật.",
+    "grammar": {
+     "structure": "Quá khứ đơn, did nhấn mạnh",
+     "points": [
+      "choke: sặc, nghẹn",
+      "cookie: bánh quy"
+     ]
+    }
+   },
+   {
+    "en": "The parrot does a dead-on impression of my crying.",
+    "vi": "Con vẹt nhái tiếng tôi khóc giống y chang.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "parrot: con vẹt",
+      "crying: tiếng khóc"
+     ]
+    }
+   },
+   {
+    "en": "Her aim is dead on, unless she's throwing trash.",
+    "vi": "Cô ấy ném phát nào trúng phát đó, trừ lúc ném rác.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề unless",
+     "points": [
+      "aim: khả năng nhắm",
+      "trash: rác"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The map was dead on, but someone had stolen the island.",
+    "vi": "Bản đồ chính xác tuyệt đối, có điều ai đó đã trộm mất hòn đảo.",
+    "grammar": {
+     "structure": "Quá khứ đơn, quá khứ hoàn thành",
+     "points": [
+      "map: bản đồ",
+      "island: hòn đảo"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa's knee is dead on about rain and wrong about elections.",
+    "vi": "Đầu gối của ông đoán mưa thì trúng phóc, đoán bầu cử thì trật lất.",
+    "grammar": {
+     "structure": "Hiện tại đơn, about + danh từ",
+     "points": [
+      "knee: đầu gối",
+      "elections: cuộc bầu cử"
+     ]
+    }
+   },
+   {
+    "en": "How is a broken clock dead on twice a day?",
+    "vi": "Sao cái đồng hồ hư mà mỗi ngày đúng y được hai lần?",
+    "grammar": {
+     "structure": "Câu hỏi với how",
+     "points": [
+      "clock: đồng hồ",
+      "broken: bị hư"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Guess my age.",
+      "vi": "Đoán tuổi tôi đi."
+     },
+     {
+      "speaker": "B",
+      "en": "Thirty-four.",
+      "vi": "Ba mươi bốn."
+     },
+     {
+      "speaker": "A",
+      "en": "Dead on! How did you know?",
+      "vi": "Trúng phóc! Sao bạn biết?"
+     },
+     {
+      "speaker": "B",
+      "en": "It's written on your birthday cake.",
+      "vi": "Ghi trên bánh sinh nhật của bạn kìa."
+     }
+    ],
+    "grammar": {
+     "structure": "Đoán tuổi",
+     "points": [
+      "age: tuổi",
+      "cake: bánh kem"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The weather report was exactly right today.",
+     "hint": "Dùng The weather report was, today.",
+     "sampleAnswer": "The weather report was dead on today."
+    },
+    {
+     "prompt": "You're completely right about him.",
+     "hint": "Dùng You're, about him.",
+     "sampleAnswer": "You're dead on about him."
+    },
+    {
+     "prompt": "He gave a perfectly accurate description of the thief.",
+     "hint": "Dùng He gave, description of the thief.",
+     "sampleAnswer": "He gave a dead-on description of the thief."
+    }
+   ],
+   "sampleSentences": [
+    "You're dead on about that.",
+    "My first guess was dead on."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 932,
+  "phrase": "slack off",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Nói về người khác"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/slæk ɔf/",
+   "ipaTokens": [
+    {
+     "word": "slack",
+     "ipa": "slæk"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào off. Âm k của slack nối sang off."
+  },
+  "meanings": [
+   {
+    "vi": "Lơ là, chểnh mảng, lười biếng",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Giảm bớt, chậm lại, dịu đi",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Sợi dây đang căng chùng dần xuống.",
+   "usagePatterns": [
+    {
+     "pattern": "slack off + at/on + việc",
+     "note": "Lơ là việc gì.",
+     "example": {
+      "en": "He's slacking off at work lately.",
+      "vi": "Dạo này anh ấy lơ là công việc.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn, at + nơi chốn",
+       "points": [
+        "lately: dạo này",
+        "work: công việc"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "something slacks off",
+     "note": "Cái gì đó giảm đi.",
+     "example": {
+      "en": "Business slacks off after the holidays.",
+      "vi": "Sau lễ việc buôn bán chậm lại.",
+      "grammar": {
+       "structure": "Hiện tại đơn, after + danh từ",
+       "points": [
+        "business: việc buôn bán",
+        "holidays: kỳ lễ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Người hay lười biếng gọi là a slacker.",
+    "Dùng cho mưa, khách hàng, nhu cầu, tốc độ."
+   ],
+   "commonMistakes": [
+    "Nói “slack off my homework”. Phải có on: slack off on my homework."
+   ],
+   "contrasts": [
+    {
+     "phrase": "cut someone some slack",
+     "difference": "Cut someone some slack là nới tay với ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "goof off",
+     "nuance": "Lười biếng, chơi bời."
+    },
+    {
+     "phrase": "let up",
+     "nuance": "Ngớt, dịu đi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "work hard",
+     "nuance": "Làm chăm chỉ."
+    },
+    {
+     "phrase": "pick up",
+     "nuance": "Tăng lên, khá lên."
+    }
+   ],
+   "collocations": [
+    "stop slacking off",
+    "slack off at work",
+    "slack off on homework",
+    "the rain slacked off"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "slacking off",
+    "slacked off",
+    "slacks off"
+   ],
+   "grammarNote": "Theo quy tắc: slacked off, slacking off. Không có tân ngữ trực tiếp."
+  },
+  "examples": [
+   {
+    "en": "The ants fired one worker for slacking off with a harmonica.",
+    "vi": "Đàn kiến đuổi việc một con thợ vì tội lười biếng ngồi thổi kèn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + V-ing",
+     "points": [
+      "ants: con kiến",
+      "harmonica: kèn harmonica"
+     ]
+    }
+   },
+   {
+    "en": "My goldfish slacks off all day and still gets dinner.",
+    "vi": "Con cá vàng lười nhác cả ngày mà vẫn được ăn tối.",
+    "grammar": {
+     "structure": "Hiện tại đơn, ngôi thứ ba",
+     "points": [
+      "goldfish: cá vàng",
+      "dinner: bữa tối"
+     ]
+    }
+   },
+   {
+    "en": "The rain slacked off just as I finished building the boat.",
+    "vi": "Tôi vừa đóng xong chiếc thuyền thì mưa ngớt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, just as + mệnh đề",
+     "points": [
+      "rain: mưa",
+      "boat: chiếc thuyền"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Slack off on the tuba tonight, please. The neighbors are packing.",
+    "vi": "Tối nay bớt thổi kèn tuba giùm. Hàng xóm đang dọn đồ đi rồi.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, hiện tại tiếp diễn",
+     "points": [
+      "tuba: kèn tuba",
+      "packing: đóng gói đồ"
+     ]
+    }
+   },
+   {
+    "en": "I slacked off in history class, so I still wave at statues.",
+    "vi": "Hồi đó tôi lơ là môn sử nên giờ vẫn vẫy tay chào mấy bức tượng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + hiện tại đơn",
+     "points": [
+      "history: lịch sử",
+      "statues: bức tượng"
+     ]
+    }
+   },
+   {
+    "en": "Who told Santa that he could slack off in November?",
+    "vi": "Ai bảo ông già Noel là tháng mười một được lười biếng vậy?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, could trong lời kể lại",
+     "points": [
+      "November: tháng mười một",
+      "told: đã bảo"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Quản lý và nhân viên",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Are you slacking off again?",
+      "vi": "Bạn lại lười biếng nữa hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "No, I'm working.",
+      "vi": "Đâu có, tôi đang làm mà."
+     },
+     {
+      "speaker": "A",
+      "en": "There's a farm on your screen.",
+      "vi": "Trên màn hình có cái nông trại kìa."
+     },
+     {
+      "speaker": "B",
+      "en": "And those cows won't milk themselves.",
+      "vi": "Thì mấy con bò đó đâu có tự vắt sữa được."
+     }
+    ],
+    "grammar": {
+     "structure": "Văn phòng buổi chiều",
+     "points": [
+      "screen: màn hình",
+      "game: trò chơi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Don't be lazy, or you'll fail the class.",
+     "hint": "Dùng Don't, or you'll fail the class.",
+     "sampleAnswer": "Don't slack off, or you'll fail the class."
+    },
+    {
+     "prompt": "Demand for heaters falls in spring.",
+     "hint": "Dùng Demand for heaters, in spring.",
+     "sampleAnswer": "Demand for heaters slacks off in spring."
+    },
+    {
+     "prompt": "I got lazy about my workouts this month.",
+     "hint": "Dùng I, on my workouts this month, quá khứ.",
+     "sampleAnswer": "I slacked off on my workouts this month."
+    }
+   ],
+   "sampleSentences": [
+    "I've been slacking off lately.",
+    "You can't slack off now. We're almost done."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 933,
+  "phrase": "sneak attack",
+  "level": "B",
+  "type": "collocation",
+  "situations": [
+   "Xin lỗi, cãi nhau, làm hoà",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/snik əˈtæk/",
+   "ipaTokens": [
+    {
+     "word": "sneak",
+     "ipa": "snik"
+    },
+    {
+     "word": "attack",
+     "ipa": "əˈtæk"
+    }
+   ],
+   "stressNote": "Nhấn vào sneak. Âm k nối sang attack."
+  },
+  "meanings": [
+   {
+    "vi": "Đòn đánh lén, tấn công bất ngờ",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Nhón chân từng bước sau lưng, rồi nhảy bổ ra.",
+   "usagePatterns": [
+    {
+     "pattern": "launch a sneak attack (on)",
+     "note": "Tung đòn bất ngờ.",
+     "example": {
+      "en": "The kids launched a sneak attack on Dad.",
+      "vi": "Bọn trẻ đánh úp bố.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + người",
+       "points": [
+        "launched: tung ra",
+        "kids: bọn trẻ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "in a sneak attack",
+     "note": "Trong một cú đánh lén.",
+     "example": {
+      "en": "The army lost ten ships in a sneak attack.",
+      "vi": "Quân đội mất mười con tàu trong một trận đánh úp.",
+      "grammar": {
+       "structure": "Quá khứ đơn, in + danh từ",
+       "points": [
+        "army: quân đội",
+        "ships: con tàu"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cả nghĩa thật và nói đùa: ném gối, cù lét, ném tuyết."
+   ],
+   "commonMistakes": [
+    "Nói “a sneaky attack” không sai, nhưng tên gọi quen là a sneak attack."
+   ],
+   "contrasts": [
+    {
+     "phrase": "sneak peek",
+     "difference": "Sneak peek là xem trước, hé lộ trước."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "an ambush",
+     "nuance": "Trận phục kích."
+    },
+    {
+     "phrase": "a surprise attack",
+     "nuance": "Cuộc tấn công bất ngờ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fair warning",
+     "nuance": "Lời báo trước đàng hoàng."
+    }
+   ],
+   "collocations": [
+    "launch a sneak attack",
+    "a snowball sneak attack",
+    "a sneak attack from behind",
+    "plan a sneak attack"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "sneak attacks"
+   ],
+   "grammarNote": "Danh từ đếm được: a sneak attack, sneak attacks."
+  },
+  "examples": [
+   {
+    "en": "The cat's sneak attack failed because she was wearing a bell.",
+    "vi": "Mèo đánh lén thất bại vì cổ đang đeo chuông.",
+    "grammar": {
+     "structure": "Quá khứ đơn, quá khứ tiếp diễn",
+     "points": [
+      "failed: thất bại",
+      "bell: cái chuông"
+     ]
+    }
+   },
+   {
+    "en": "Grandma's cheek kisses are basically sneak attacks.",
+    "vi": "Mấy cái hôn má của bà thật ra là đòn đánh úp.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "cheek: má",
+      "kisses: nụ hôn"
+     ]
+    }
+   },
+   {
+    "en": "The elephant planned a sneak attack in tap shoes.",
+    "vi": "Con voi lên kế hoạch đánh lén mà mang giày nhảy gõ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, in + trang phục",
+     "points": [
+      "elephant: con voi",
+      "planned: lên kế hoạch"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Monday is a sneak attack on people who enjoy Sunday.",
+    "vi": "Thứ hai là cú đánh lén vào những người đang tận hưởng chủ nhật.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề quan hệ who",
+     "points": [
+      "enjoy: tận hưởng",
+      "Sunday: chủ nhật"
+     ]
+    }
+   },
+   {
+    "en": "My stomach launched a sneak attack during the wedding vows.",
+    "vi": "Bụng tôi nổi loạn bất ngờ ngay lúc cô dâu chú rể đọc lời thề.",
+    "grammar": {
+     "structure": "Quá khứ đơn, during + danh từ",
+     "points": [
+      "stomach: cái bụng",
+      "vows: lời thề"
+     ]
+    }
+   },
+   {
+    "en": "Was that a sneak attack or a very fast hug?",
+    "vi": "Đó là đánh lén hay là một cái ôm rất nhanh?",
+    "grammar": {
+     "structure": "Câu hỏi với was",
+     "points": [
+      "hug: cái ôm",
+      "fast: nhanh"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'm planning a sneak attack on Dad.",
+      "vi": "Anh đang tính đánh úp bố."
+     },
+     {
+      "speaker": "B",
+      "en": "With one snowball?",
+      "vi": "Có một quả cầu tuyết thôi hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "He'll never see it coming.",
+      "vi": "Bố không bao giờ ngờ tới đâu."
+     },
+     {
+      "speaker": "B",
+      "en": "He's in that bush with forty.",
+      "vi": "Bố đang ở trong bụi cây kia với bốn mươi quả."
+     }
+    ],
+    "grammar": {
+     "structure": "Ném tuyết",
+     "points": [
+      "snowball: quả cầu tuyết",
+      "bush: bụi cây"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "They attacked at night without any warning.",
+     "hint": "Dùng It was, at night.",
+     "sampleAnswer": "It was a sneak attack at night."
+    },
+    {
+     "prompt": "My little brother likes to tickle me by surprise.",
+     "hint": "Dùng My little brother loves, số nhiều.",
+     "sampleAnswer": "My little brother loves sneak attacks."
+    },
+    {
+     "prompt": "The other team scored with a surprise play.",
+     "hint": "Dùng The other team scored on.",
+     "sampleAnswer": "The other team scored on a sneak attack."
+    }
+   ],
+   "sampleSentences": [
+    "That tickle was a sneak attack!",
+    "Watch out for sneak attacks."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

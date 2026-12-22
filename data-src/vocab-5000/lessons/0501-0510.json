@@ -1,0 +1,1585 @@
+[
+ {
+  "id": 501,
+  "word": "back",
+  "ipa": "ˈbæk",
+  "level": "A1",
+  "topics": [
+   "Từ nối & trạng từ",
+   "Sức khoẻ & cơ thể"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “bak”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "trở lại, quay lại",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đi được nửa đường quay đầu chạy về lấy ví quên",
+     "prompt": "A person turning around mid-sidewalk to run home"
+    },
+    "examples": [
+     {
+      "collocation": "come back",
+      "collocationVi": "quay lại, trở lại",
+      "en": "Come back soon!",
+      "vi": "Sớm quay lại nhé!",
+      "grammar": {
+       "structure": "Come back + trạng ngữ",
+       "points": [
+        "back đứng sau động từ",
+        "come back to + nơi"
+       ]
+      }
+     },
+     {
+      "collocation": "be right back",
+      "collocationVi": "quay lại ngay",
+      "en": "I'll be right back.",
+      "vi": "Tôi quay lại ngay.",
+      "grammar": {
+       "structure": "S + will be + right back",
+       "points": [
+        "right ở đây là ngay",
+        "câu nói khi rời đi một lát"
+       ]
+      }
+     },
+     {
+      "collocation": "call back",
+      "collocationVi": "gọi lại",
+      "en": "Can I call you back?",
+      "vi": "Tôi gọi lại cho bạn được không?",
+      "grammar": {
+       "structure": "call + người + back",
+       "points": [
+        "người đứng giữa call và back",
+        "text back là nhắn lại"
+       ]
+      }
+     },
+     {
+      "collocation": "give back",
+      "collocationVi": "trả lại",
+      "en": "Give me back my charger.",
+      "vi": "Trả lại tôi cục sạc.",
+      "grammar": {
+       "structure": "give + người + back + vật",
+       "points": [
+        "vật ngắn thì nói give it back",
+        "back là trở về chỗ cũ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Come back là quay lại chỗ người nói. Go back là quay lại chỗ khác. Return trang trọng hơn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "again",
+      "nuance": "lại, lần nữa",
+      "en": "See you again soon.",
+      "vi": "Sớm gặp lại bạn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi về rồi!",
+      "hint": "I'm",
+      "sampleAnswer": "I'm back!",
+      "alsoCorrect": [
+       "I am back!"
+      ]
+     },
+     {
+      "promptVi": "Anh ấy đặt cuốn sách trở lại kệ.",
+      "hint": "put, on the shelf, quá khứ",
+      "sampleAnswer": "He put the book back on the shelf.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Khi nào bạn về?",
+      "hint": "when, will you be",
+      "sampleAnswer": "When will you be back?",
+      "alsoCorrect": [
+       "When are you coming back?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lưng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người cúi nhấc thùng, tay ôm chỗ đau phía sau",
+     "prompt": "A person lifting a box and holding their sore lower back"
+    },
+    "examples": [
+     {
+      "collocation": "my back hurts",
+      "collocationVi": "đau lưng, lưng tôi đau",
+      "en": "My back hurts from gardening.",
+      "vi": "Tôi đau lưng vì làm vườn.",
+      "grammar": {
+       "structure": "sở hữu + back + hurts + from + danh từ",
+       "points": [
+        "hurts thêm s",
+        "from + nguyên nhân"
+       ]
+      }
+     },
+     {
+      "collocation": "behind my back",
+      "collocationVi": "sau lưng tôi, sau lưng",
+      "en": "They talk about me behind my back.",
+      "vi": "Họ nói xấu tôi sau lưng.",
+      "grammar": {
+       "structure": "V + behind + sở hữu + back",
+       "points": [
+        "nghĩa bóng: lén, không cho biết",
+        "my đổi theo người"
+       ]
+      }
+     },
+     {
+      "collocation": "on your back",
+      "collocationVi": "nằm ngửa",
+      "en": "Lie on your back and breathe.",
+      "vi": "Nằm ngửa ra và hít thở.",
+      "grammar": {
+       "structure": "Lie on + sở hữu + back",
+       "points": [
+        "nằm sấp là lie on your stomach",
+        "lie, không phải lay"
+       ]
+      }
+     },
+     {
+      "collocation": "scratch my back",
+      "collocationVi": "gãi lưng",
+      "en": "Can you scratch my back?",
+      "vi": "Gãi lưng cho tôi được không?",
+      "grammar": {
+       "structure": "Can you + scratch + my back?",
+       "points": [
+        "thành ngữ: You scratch my back, I'll scratch yours",
+        "có đi có lại"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Back còn là mặt sau, phía sau: the back of the bus, the back door."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "front",
+      "nuance": "phía trước",
+      "en": "Your shirt has a stain on the front.",
+      "vi": "Áo bạn có vết bẩn phía trước."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Lưng tôi đau quá.",
+      "hint": "killing me, tiếp diễn",
+      "sampleAnswer": "My back is killing me.",
+      "alsoCorrect": [
+       "My back's killing me."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy có hình xăm trên lưng.",
+      "hint": "a tattoo, her",
+      "sampleAnswer": "She has a tattoo on her back.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy quay lưng lại với tôi.",
+      "hint": "turn, on me, quá khứ",
+      "sampleAnswer": "He turned his back on me.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "backpack",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ba lô"
+   },
+   {
+    "word": "backyard",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sân sau"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "backs"
+  ]
+ },
+ {
+  "id": 502,
+  "word": "bad",
+  "ipa": "ˈbæd",
+  "level": "A1",
+  "topics": [
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “bad”. So sánh: worse, worst."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tệ, xấu, dở",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người ngửi hộp sữa hỏng, nhăn mặt",
+     "prompt": "A person grimacing after sniffing a spoiled milk carton"
+    },
+    "examples": [
+     {
+      "collocation": "a bad day",
+      "collocationVi": "một ngày tồi tệ, ngày tồi tệ",
+      "en": "I had a bad day.",
+      "vi": "Tôi đã có một ngày tồi tệ.",
+      "grammar": {
+       "structure": "S + had + a bad day",
+       "points": [
+        "bad đứng trước danh từ",
+        "trái lại là a good day"
+       ]
+      }
+     },
+     {
+      "collocation": "go bad",
+      "collocationVi": "bị hỏng, hỏng, bị ôi",
+      "en": "The milk went bad.",
+      "vi": "Sữa bị hỏng rồi.",
+      "grammar": {
+       "structure": "S + went bad",
+       "points": [
+        "go + bad dùng cho đồ ăn",
+        "went là quá khứ của go"
+       ]
+      }
+     },
+     {
+      "collocation": "feel bad",
+      "collocationVi": "thấy áy náy, thấy có lỗi",
+      "en": "I feel bad about yesterday.",
+      "vi": "Tôi thấy áy náy về chuyện hôm qua.",
+      "grammar": {
+       "structure": "S + feel bad + about + danh từ",
+       "points": [
+        "feel bad, không nói feel badly",
+        "about + chuyện gây áy náy"
+       ]
+      }
+     },
+     {
+      "collocation": "not bad",
+      "collocationVi": "không tệ, cũng khá",
+      "en": "\"How's the soup?\" \"Not bad!\"",
+      "vi": "\"Súp thế nào?\" \"Không tệ!\"",
+      "grammar": {
+       "structure": "Not bad",
+       "points": [
+        "thật ra là lời khen nhẹ",
+        "đứng một mình thành câu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Too bad! là Tiếc quá! hoặc Kệ bạn!, tùy giọng nói."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "awful",
+      "nuance": "tồi tệ",
+      "en": "The smell was awful.",
+      "vi": "Mùi kinh quá."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "good",
+      "nuance": "tốt",
+      "en": "Good idea!",
+      "vi": "Ý hay đấy!"
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi có tin xấu.",
+      "hint": "news",
+      "sampleAnswer": "I have bad news.",
+      "alsoCorrect": [
+       "I've got bad news."
+      ]
+     },
+     {
+      "promptVi": "Hút thuốc có hại cho bạn.",
+      "hint": "smoking, for you",
+      "sampleAnswer": "Smoking is bad for you.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thời tiết xấu quá.",
+      "hint": "the weather, so",
+      "sampleAnswer": "The weather is so bad.",
+      "alsoCorrect": [
+       "The weather was so bad."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "badly",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "tệ, nặng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 503,
+  "word": "side",
+  "ipa": "ˈsaɪd",
+  "level": "A2",
+  "topics": [
+   "Từ khái niệm chung",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “syd”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "mặt, cạnh, phía",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khối gỗ có các mặt sơn màu khác nhau",
+     "prompt": "A wooden block with each face painted a different color"
+    },
+    "examples": [
+     {
+      "collocation": "the other side",
+      "collocationVi": "phía bên kia, bên kia",
+      "en": "The gate is on the other side of the yard.",
+      "vi": "Cổng ở phía bên kia sân.",
+      "grammar": {
+       "structure": "S + be + on the other side of + danh từ",
+       "points": [
+        "đi với on",
+        "the other side có the"
+       ]
+      }
+     },
+     {
+      "collocation": "side by side",
+      "collocationVi": "cạnh nhau, bên nhau",
+      "en": "The two boys sat side by side.",
+      "vi": "Hai cậu bé ngồi cạnh nhau.",
+      "grammar": {
+       "structure": "S + V + side by side",
+       "points": [
+        "cụm cố định, không có mạo từ",
+        "sat là quá khứ của sit"
+       ]
+      }
+     },
+     {
+      "collocation": "both sides",
+      "collocationVi": "cả hai mặt, hai mặt",
+      "en": "Print on both sides of the paper.",
+      "vi": "In cả hai mặt giấy.",
+      "grammar": {
+       "structure": "V + on both sides of + danh từ",
+       "points": [
+        "sides số nhiều sau both",
+        "on + mặt"
+       ]
+      }
+     },
+     {
+      "collocation": "on the side",
+      "collocationVi": "làm thêm, ngoài giờ",
+      "en": "She sells jewelry on the side.",
+      "vi": "Cô ấy bán trang sức làm thêm ngoài giờ.",
+      "grammar": {
+       "structure": "S + V + on the side",
+       "points": [
+        "nghĩa: ngoài việc chính",
+        "trong nhà hàng nghĩa là để riêng: sauce on the side"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Trong thực đơn, a side là món ăn kèm: a side of fries."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "edge",
+      "nuance": "mép, rìa",
+      "en": "Don't stand near the edge.",
+      "vi": "Đừng đứng gần mép."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "middle",
+      "nuance": "giữa",
+      "en": "I sat in the middle.",
+      "vi": "Tôi ngồi ở giữa."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Hình vuông có bốn cạnh.",
+      "hint": "a square, have",
+      "sampleAnswer": "A square has four sides.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi ngủ nghiêng bên trái.",
+      "hint": "sleep, left, hiện tại đơn",
+      "sampleAnswer": "I sleep on my left side.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cửa bên hông đang mở.",
+      "hint": "the, door, open",
+      "sampleAnswer": "The side door is open.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khía cạnh, phe",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai đội kéo co hai đầu dây",
+     "prompt": "Two teams pulling at opposite ends of a rope"
+    },
+    "examples": [
+     {
+      "collocation": "on my side",
+      "collocationVi": "về phe tôi, đứng về phía tôi",
+      "en": "I thought you were on my side.",
+      "vi": "Tôi tưởng bạn đứng về phía tôi.",
+      "grammar": {
+       "structure": "S + be + on + sở hữu + side",
+       "points": [
+        "đi với on",
+        "ủng hộ ai"
+       ]
+      }
+     },
+     {
+      "collocation": "take sides",
+      "collocationVi": "bênh bên nào, theo phe nào",
+      "en": "I don't want to take sides.",
+      "vi": "Tôi không muốn bênh bên nào.",
+      "grammar": {
+       "structure": "S + take sides",
+       "points": [
+        "luôn số nhiều sides",
+        "take his side là bênh anh ấy"
+       ]
+      }
+     },
+     {
+      "collocation": "look on the bright side",
+      "collocationVi": "nhìn mặt tích cực, nhìn vào mặt tốt",
+      "en": "Look on the bright side. You have more free time.",
+      "vi": "Hãy nhìn mặt tích cực. Bạn có thêm thời gian rảnh.",
+      "grammar": {
+       "structure": "Look on the bright side",
+       "points": [
+        "câu an ủi",
+        "bright side là mặt sáng của vấn đề"
+       ]
+      }
+     },
+     {
+      "collocation": "both sides of the story",
+      "collocationVi": "cả hai phía câu chuyện, cả hai phía",
+      "en": "You need to hear both sides of the story.",
+      "vi": "Bạn cần nghe cả hai phía câu chuyện.",
+      "grammar": {
+       "structure": "hear + both sides of the story",
+       "points": [
+        "ý là nghe cả hai bên",
+        "sides số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Động từ: side with someone là bênh ai."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "aspect",
+      "nuance": "khía cạnh",
+      "en": "It's my favorite aspect of the job.",
+      "vi": "Đó là khía cạnh tôi thích nhất của công việc."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn theo phe nào?",
+      "hint": "whose, on",
+      "sampleAnswer": "Whose side are you on?",
+      "alsoCorrect": [
+       "Which side are you on?"
+      ]
+     },
+     {
+      "promptVi": "Anh ấy có một mặt hài hước.",
+      "hint": "have, funny",
+      "sampleAnswer": "He has a funny side.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mẹ luôn bênh em trai tôi.",
+      "hint": "Mom, take my brother's, always",
+      "sampleAnswer": "Mom always takes my brother's side.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "sidewalk",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vỉa hè"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "sides"
+  ]
+ },
+ {
+  "id": 504,
+  "word": "notice",
+  "ipa": "ˈnoʊtəs",
+  "level": "A2",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “NOH-tis”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "để ý, nhận ra",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người nhìn thấy sợi chỉ thừa trên áo bạn",
+     "prompt": "A person spotting a loose thread on a friend's sweater"
+    },
+    "examples": [
+     {
+      "collocation": "did you notice",
+      "collocationVi": "bạn có để ý không, bạn có để ý",
+      "en": "Did you notice her new glasses?",
+      "vi": "Bạn có để ý cặp kính mới của cô ấy không?",
+      "grammar": {
+       "structure": "Did you + notice + tân ngữ?",
+       "points": [
+        "notice đi thẳng với tân ngữ",
+        "did nên notice nguyên thể"
+       ]
+      }
+     },
+     {
+      "collocation": "notice that",
+      "collocationVi": "để ý thấy, nhận ra",
+      "en": "I noticed that the door was open.",
+      "vi": "Tôi để ý thấy cửa đang mở.",
+      "grammar": {
+       "structure": "S + noticed + that + S + V2",
+       "points": [
+        "that có thể bỏ",
+        "hai vế cùng ở quá khứ"
+       ]
+      }
+     },
+     {
+      "collocation": "notice a change",
+      "collocationVi": "nhận thấy thay đổi, nhận thấy sự thay đổi",
+      "en": "Have you noticed any changes?",
+      "vi": "Bạn có nhận thấy thay đổi nào không?",
+      "grammar": {
+       "structure": "Have you + noticed + any + danh từ?",
+       "points": [
+        "any trong câu hỏi",
+        "changes số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Notice là tình cờ để ý thấy. Realize là hiểu ra trong đầu."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "spot",
+      "nuance": "phát hiện, nhìn ra",
+      "en": "I spotted a typo.",
+      "vi": "Tôi phát hiện một lỗi gõ."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "miss",
+      "nuance": "bỏ sót",
+      "en": "I missed that detail.",
+      "vi": "Tôi bỏ sót chi tiết đó."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Không ai để ý cả.",
+      "hint": "nobody, quá khứ",
+      "sampleAnswer": "Nobody noticed.",
+      "alsoCorrect": [
+       "No one noticed."
+      ]
+     },
+     {
+      "promptVi": "Tôi không để ý giờ giấc.",
+      "hint": "the time, quá khứ",
+      "sampleAnswer": "I didn't notice the time.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn có thấy gì lạ không?",
+      "hint": "anything strange, quá khứ",
+      "sampleAnswer": "Did you notice anything strange?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự báo trước, thông báo",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tờ giấy dán trên cửa thang máy chung cư",
+     "prompt": "A printed sheet taped to an apartment elevator door"
+    },
+    "examples": [
+     {
+      "collocation": "two weeks' notice",
+      "collocationVi": "báo trước hai tuần",
+      "en": "I gave my boss two weeks' notice.",
+      "vi": "Tôi báo trước hai tuần cho sếp là sẽ nghỉ.",
+      "grammar": {
+       "structure": "S + gave + người + thời gian + notice",
+       "points": [
+        "cách xin nghỉ việc ở Mỹ",
+        "dấu phẩy trên đứng sau weeks"
+       ]
+      }
+     },
+     {
+      "collocation": "on such short notice",
+      "collocationVi": "báo gấp, báo sát giờ",
+      "en": "Thanks for coming on such short notice.",
+      "vi": "Cảm ơn đã đến dù được báo gấp.",
+      "grammar": {
+       "structure": "V + on such short notice",
+       "points": [
+        "người Mỹ dùng on short notice",
+        "such nhấn mạnh"
+       ]
+      }
+     },
+     {
+      "collocation": "until further notice",
+      "collocationVi": "cho đến khi có thông báo mới",
+      "en": "The pool is closed until further notice.",
+      "vi": "Hồ bơi đóng cửa cho đến khi có thông báo mới.",
+      "grammar": {
+       "structure": "S + be + closed + until further notice",
+       "points": [
+        "câu trên biển báo",
+        "không có mạo từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Notice ở nghĩa báo trước không đếm được. Tờ thông báo thì đếm được: a notice on the door."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "warning",
+      "nuance": "sự báo trước",
+      "en": "He quit without warning.",
+      "vi": "Anh ấy nghỉ việc không báo trước."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Có một tờ thông báo trên cửa.",
+      "hint": "there's, on the door",
+      "sampleAnswer": "There's a notice on the door.",
+      "alsoCorrect": [
+       "There is a notice on the door."
+      ]
+     },
+     {
+      "promptVi": "Chủ nhà cho chúng tôi báo trước ba mươi ngày.",
+      "hint": "the landlord, give, thirty days', quá khứ",
+      "sampleAnswer": "The landlord gave us thirty days' notice.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Giá có thể thay đổi mà không báo trước.",
+      "hint": "prices, may, without",
+      "sampleAnswer": "Prices may change without notice.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "noticeable",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "dễ nhận thấy"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "notices",
+   "noticed",
+   "noticing"
+  ]
+ },
+ {
+  "id": 505,
+  "word": "unemployment",
+  "ipa": "ənɪmˈplɔɪmənt",
+  "level": "B1",
+  "topics": [
+   "Chính trị & xã hội",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “un-em-PLOY-ment”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nạn thất nghiệp, trợ cấp thất nghiệp",
+    "register": "trung tính",
+    "image": {
+     "alt": "Biểu đồ đi lên cạnh dãy nhà máy đóng cửa",
+     "prompt": "A rising graph line beside a row of shuttered factories"
+    },
+    "examples": [
+     {
+      "collocation": "the unemployment rate",
+      "collocationVi": "tỷ lệ thất nghiệp",
+      "en": "The unemployment rate fell to four percent.",
+      "vi": "Tỷ lệ thất nghiệp giảm còn bốn phần trăm.",
+      "grammar": {
+       "structure": "The unemployment rate + V2 + to + số",
+       "points": [
+        "to + mức cuối",
+        "fell là quá khứ của fall"
+       ]
+      }
+     },
+     {
+      "collocation": "file for unemployment",
+      "collocationVi": "nộp đơn xin trợ cấp thất nghiệp, xin trợ cấp thất nghiệp",
+      "en": "She filed for unemployment after the layoff.",
+      "vi": "Cô ấy nộp đơn xin trợ cấp thất nghiệp sau đợt sa thải.",
+      "grammar": {
+       "structure": "S + filed for unemployment",
+       "points": [
+        "ở đây là tiền trợ cấp",
+        "file for là nộp đơn xin"
+       ]
+      }
+     },
+     {
+      "collocation": "be on unemployment",
+      "collocationVi": "sống bằng trợ cấp thất nghiệp, nhận trợ cấp thất nghiệp",
+      "en": "He was on unemployment all winter.",
+      "vi": "Anh ấy nhận trợ cấp thất nghiệp suốt mùa đông.",
+      "grammar": {
+       "structure": "S + be + on unemployment",
+       "points": [
+        "on nghĩa là đang nhận",
+        "all winter không có giới từ"
+       ]
+      }
+     },
+     {
+      "collocation": "high unemployment",
+      "collocationVi": "thất nghiệp cao, tỷ lệ thất nghiệp cao",
+      "en": "High unemployment hurts small towns most.",
+      "vi": "Tỷ lệ thất nghiệp cao gây hại nhất cho các thị trấn nhỏ.",
+      "grammar": {
+       "structure": "High unemployment + V",
+       "points": [
+        "không đếm được, không có a",
+        "hurts thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Unemployed là tính từ cho người. Unemployment là danh từ."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "employment",
+      "nuance": "việc làm",
+      "en": "Employment is up this quarter.",
+      "vi": "Việc làm tăng trong quý này."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Thất nghiệp đang tăng.",
+      "hint": "rise, tiếp diễn",
+      "sampleAnswer": "Unemployment is rising.",
+      "alsoCorrect": [
+       "Unemployment is going up."
+      ]
+     },
+     {
+      "promptVi": "Tôi đang nhận trợ cấp thất nghiệp.",
+      "hint": "collect, tiếp diễn",
+      "sampleAnswer": "I'm collecting unemployment.",
+      "alsoCorrect": [
+       "I am collecting unemployment."
+      ]
+     },
+     {
+      "promptVi": "Chính phủ muốn giảm thất nghiệp.",
+      "hint": "the government, reduce",
+      "sampleAnswer": "The government wants to reduce unemployment.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "unemployed",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thất nghiệp"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 506,
+  "word": "encourage",
+  "ipa": "ɛnˈkɝːɪdʒ",
+  "level": "B1",
+  "topics": [
+   "Cảm xúc & tính cách",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “en-KUR-ij”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "khuyến khích, động viên",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đứng bên đường đua vỗ tay cho người chạy đang mệt",
+     "prompt": "A spectator clapping for a tired runner at the roadside"
+    },
+    "examples": [
+     {
+      "collocation": "encourage someone to",
+      "collocationVi": "khuyến khích ai, khuyến khích",
+      "en": "My teacher encouraged me to write.",
+      "vi": "Cô giáo khuyến khích tôi viết.",
+      "grammar": {
+       "structure": "S + encouraged + người + to V",
+       "points": [
+        "encourage + người + to + động từ",
+        "không nói encourage me writing"
+       ]
+      }
+     },
+     {
+      "collocation": "encourage each other",
+      "collocationVi": "động viên nhau",
+      "en": "They encourage each other every day.",
+      "vi": "Họ động viên nhau mỗi ngày.",
+      "grammar": {
+       "structure": "S + encourage + each other",
+       "points": [
+        "each other là lẫn nhau",
+        "every day viết rời"
+       ]
+      }
+     },
+     {
+      "collocation": "encouraging words",
+      "collocationVi": "lời động viên",
+      "en": "Thanks for the encouraging words.",
+      "vi": "Cảm ơn vì những lời động viên.",
+      "grammar": {
+       "structure": "the encouraging + danh từ",
+       "points": [
+        "encouraging là tính từ",
+        "words số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "strongly encourage",
+      "collocationVi": "hết sức khuyến khích, rất khuyến khích",
+      "en": "We strongly encourage early booking.",
+      "vi": "Chúng tôi rất khuyến khích đặt chỗ sớm.",
+      "grammar": {
+       "structure": "S + strongly encourage + danh từ",
+       "points": [
+        "giọng trang trọng trong thông báo",
+        "strongly đứng trước động từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "En + courage (can đảm): tiếp thêm can đảm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "support",
+      "nuance": "ủng hộ",
+      "en": "His wife supported him through it.",
+      "vi": "Vợ anh ấy ủng hộ anh vượt qua chuyện đó."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "discourage",
+      "nuance": "làm nản lòng",
+      "en": "Don't let one loss discourage you.",
+      "vi": "Đừng để một lần thua làm bạn nản."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bố mẹ tôi luôn động viên tôi.",
+      "hint": "always, quá khứ",
+      "sampleAnswer": "My parents always encouraged me.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hãy khuyến khích con bạn đọc sách.",
+      "hint": "your kids, read",
+      "sampleAnswer": "Encourage your kids to read.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tin đó động viên cả đội.",
+      "hint": "the news, the team, quá khứ",
+      "sampleAnswer": "The news encouraged the team.",
+      "alsoCorrect": [
+       "The news encouraged the whole team."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "encouragement",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự động viên"
+   },
+   {
+    "word": "courage",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lòng can đảm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "encourages",
+   "encouraged",
+   "encouraging"
+  ]
+ },
+ {
+  "id": 507,
+  "word": "convincing",
+  "ipa": "kənˈvɪnsɪŋ",
+  "level": "B2",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “kun-VIN-sing”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có sức thuyết phục, làm người ta tin",
+    "register": "trung tính",
+    "image": {
+     "alt": "Diễn viên hóa trang thành cụ già giống thật đến kinh ngạc",
+     "prompt": "An actor in remarkably lifelike old-age makeup"
+    },
+    "examples": [
+     {
+      "collocation": "a convincing argument",
+      "collocationVi": "lý lẽ thuyết phục",
+      "en": "She made a convincing argument.",
+      "vi": "Cô ấy đưa ra lý lẽ thuyết phục.",
+      "grammar": {
+       "structure": "S + made + a convincing argument",
+       "points": [
+        "make an argument là đưa ra lý lẽ",
+        "convincing đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "not very convincing",
+      "collocationVi": "không thuyết phục lắm, nghe không thuyết phục lắm",
+      "en": "His excuse wasn't very convincing.",
+      "vi": "Lời bào chữa của anh ấy không thuyết phục lắm.",
+      "grammar": {
+       "structure": "S + be + not very convincing",
+       "points": [
+        "chê nhẹ nhàng",
+        "excuse là lý do bào chữa"
+       ]
+      }
+     },
+     {
+      "collocation": "a convincing win",
+      "collocationVi": "chiến thắng thuyết phục",
+      "en": "It was a convincing win for the visitors.",
+      "vi": "Đó là chiến thắng thuyết phục cho đội khách.",
+      "grammar": {
+       "structure": "It was + a convincing win",
+       "points": [
+        "nghĩa trong thể thao: thắng cách biệt",
+        "visitors là đội khách"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Lý lẽ thì convincing, người tin thì convinced."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "believable",
+      "nuance": "đáng tin",
+      "en": "The dialogue feels believable.",
+      "vi": "Lời thoại nghe đáng tin."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "unconvincing",
+      "nuance": "không thuyết phục",
+      "en": "The special effects were unconvincing.",
+      "vi": "Kỹ xảo không thuyết phục."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Câu chuyện của bạn nghe thuyết phục.",
+      "hint": "story, sound, hiện tại",
+      "sampleAnswer": "Your story sounds convincing.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó là một lời nói dối rất thuyết phục.",
+      "hint": "a very, lie, quá khứ",
+      "sampleAnswer": "It was a very convincing lie.",
+      "alsoCorrect": [
+       "That was a very convincing lie."
+      ]
+     },
+     {
+      "promptVi": "Không có bằng chứng thuyết phục nào.",
+      "hint": "there is no, evidence",
+      "sampleAnswer": "There is no convincing evidence.",
+      "alsoCorrect": [
+       "There's no convincing evidence."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "convince",
+    "partOfSpeech": "động từ",
+    "meaningVi": "thuyết phục"
+   },
+   {
+    "word": "convincingly",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách thuyết phục"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 508,
+  "word": "core",
+  "ipa": "ˈkɔr",
+  "level": "B2",
+  "topics": [
+   "Từ khái niệm chung",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “kor”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "trung tâm, phần quan trọng nhất",
+    "register": "trung tính",
+    "image": {
+     "alt": "Quả táo cắt đôi lộ phần giữa có hạt",
+     "prompt": "An apple cut in half showing its seeded center"
+    },
+    "examples": [
+     {
+      "collocation": "the core of",
+      "collocationVi": "cốt lõi của, phần cốt lõi",
+      "en": "Trust is at the core of our friendship.",
+      "vi": "Lòng tin là cốt lõi của tình bạn chúng tôi.",
+      "grammar": {
+       "structure": "S + be + at the core of + danh từ",
+       "points": [
+        "at the core of là cụm cố định",
+        "có the và of"
+       ]
+      }
+     },
+     {
+      "collocation": "core values",
+      "collocationVi": "giá trị cốt lõi",
+      "en": "Honesty is one of our core values.",
+      "vi": "Trung thực là một trong những giá trị cốt lõi của chúng tôi.",
+      "grammar": {
+       "structure": "one of + sở hữu + core values",
+       "points": [
+        "one of + danh từ số nhiều",
+        "core đứng trước values"
+       ]
+      }
+     },
+     {
+      "collocation": "apple core",
+      "collocationVi": "lõi táo",
+      "en": "Throw the apple core in the compost.",
+      "vi": "Ném lõi táo vào thùng ủ phân.",
+      "grammar": {
+       "structure": "V + the apple core + in + nơi",
+       "points": [
+        "nghĩa đen: phần giữa có hạt",
+        "apple đứng trước core"
+       ]
+      }
+     },
+     {
+      "collocation": "core muscles",
+      "collocationVi": "cơ trung tâm, cơ bụng và lưng",
+      "en": "Planks work your core muscles.",
+      "vi": "Tập plank giúp khỏe cơ trung tâm.",
+      "grammar": {
+       "structure": "S + work + sở hữu + core muscles",
+       "points": [
+        "work ở đây là tập cho khỏe",
+        "nói gọn: your core"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "To the core là đến tận xương tủy: The news shook me to the core."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "heart",
+      "nuance": "trung tâm, cốt lõi",
+      "en": "We live in the heart of the city.",
+      "vi": "Chúng tôi sống ở trung tâm thành phố."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "edge",
+      "nuance": "rìa",
+      "en": "He sat on the edge of the bed.",
+      "vi": "Anh ấy ngồi ở mép giường."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đây là cốt lõi của vấn đề.",
+      "hint": "this is, the problem",
+      "sampleAnswer": "This is the core of the problem.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Lõi Trái Đất cực nóng.",
+      "hint": "the Earth's, extremely hot",
+      "sampleAnswer": "The Earth's core is extremely hot.",
+      "alsoCorrect": [
+       "Earth's core is extremely hot."
+      ]
+     },
+     {
+      "promptVi": "Toán là một môn học cốt lõi.",
+      "hint": "math, a, subject",
+      "sampleAnswer": "Math is a core subject.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "cores"
+  ]
+ },
+ {
+  "id": 509,
+  "word": "agricultural",
+  "ipa": "ægrɪˈkʌltʃɝəl",
+  "level": "C1",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Thiên nhiên & thời tiết"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “ag-rih-KUL-chur-ul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "(thuộc) nông nghiệp",
+    "register": "trung tính",
+    "image": {
+     "alt": "Máy cày chạy giữa cánh đồng ngô, silo phía xa",
+     "prompt": "A tractor crossing a cornfield with silos in the distance"
+    },
+    "examples": [
+     {
+      "collocation": "agricultural land",
+      "collocationVi": "đất nông nghiệp",
+      "en": "They built homes on agricultural land.",
+      "vi": "Họ xây nhà trên đất nông nghiệp.",
+      "grammar": {
+       "structure": "S + V2 + on + agricultural land",
+       "points": [
+        "land không đếm được",
+        "agricultural đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "agricultural products",
+      "collocationVi": "nông sản, sản phẩm nông nghiệp",
+      "en": "The state exports agricultural products.",
+      "vi": "Tiểu bang xuất khẩu nông sản.",
+      "grammar": {
+       "structure": "S + exports + tân ngữ",
+       "points": [
+        "products số nhiều",
+        "exports thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "agricultural workers",
+      "collocationVi": "lao động nông nghiệp, công nhân nông trại",
+      "en": "Agricultural workers start before dawn.",
+      "vi": "Lao động nông nghiệp bắt đầu trước bình minh.",
+      "grammar": {
+       "structure": "Agricultural workers + V",
+       "points": [
+        "before dawn không có the",
+        "động từ số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Khi nói thường dùng farm: farm land, farm workers."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "farming",
+      "nuance": "thuộc nghề nông",
+      "en": "It's a small farming community.",
+      "vi": "Đó là một cộng đồng làm nông nhỏ."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "industrial",
+      "nuance": "thuộc công nghiệp",
+      "en": "This is an industrial area.",
+      "vi": "Đây là khu công nghiệp."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Iowa là một bang nông nghiệp.",
+      "hint": "state",
+      "sampleAnswer": "Iowa is an agricultural state.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ sản xuất máy móc nông nghiệp.",
+      "hint": "make, machinery, hiện tại",
+      "sampleAnswer": "They make agricultural machinery.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hạn hán làm hại sản lượng nông nghiệp.",
+      "hint": "the drought, hurt, output, quá khứ",
+      "sampleAnswer": "The drought hurt agricultural output.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "agriculture",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nông nghiệp"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 510,
+  "word": "aide",
+  "ipa": "ˈeɪd",
+  "level": "C1",
+  "topics": [
+   "Chính trị & xã hội",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “ayd”. Đọc y như aid."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "trợ lý, phụ tá",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người cầm tập hồ sơ đi sát sau một chính trị gia",
+     "prompt": "An assistant with folders walking just behind a politician"
+    },
+    "examples": [
+     {
+      "collocation": "a teacher's aide",
+      "collocationVi": "trợ giảng",
+      "en": "She works as a teacher's aide.",
+      "vi": "Cô ấy làm trợ giảng.",
+      "grammar": {
+       "structure": "S + work as + a teacher's aide",
+       "points": [
+        "teacher's có dấu phẩy trên",
+        "nghề cần có a"
+       ]
+      }
+     },
+     {
+      "collocation": "a home health aide",
+      "collocationVi": "người chăm sóc tại nhà",
+      "en": "A home health aide visits Grandma daily.",
+      "vi": "Người chăm sóc tại nhà đến với bà hằng ngày.",
+      "grammar": {
+       "structure": "A home health aide + V + hằng ngày",
+       "points": [
+        "giúp người già, người bệnh",
+        "daily đứng cuối câu"
+       ]
+      }
+     },
+     {
+      "collocation": "a presidential aide",
+      "collocationVi": "phụ tá tổng thống",
+      "en": "A presidential aide leaked the memo.",
+      "vi": "Một phụ tá tổng thống làm lộ bản ghi nhớ.",
+      "grammar": {
+       "structure": "A presidential aide + V2",
+       "points": [
+        "hay gặp trong tin chính trị",
+        "leak là tiết lộ ra ngoài"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Aide là người. Aid là sự giúp đỡ, viện trợ: financial aid. Đọc giống nhau."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "assistant",
+      "nuance": "trợ lý",
+      "en": "His assistant answers the emails.",
+      "vi": "Trợ lý của anh ấy trả lời email."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Các phụ tá của ông ấy từ chối bình luận.",
+      "hint": "his, refuse to comment, quá khứ",
+      "sampleAnswer": "His aides refused to comment.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Lớp có hai trợ giảng.",
+      "hint": "the class, have",
+      "sampleAnswer": "The class has two aides.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy từng là phụ tá của thượng nghị sĩ.",
+      "hint": "a former, to the senator, hiện tại",
+      "sampleAnswer": "He is a former aide to the senator.",
+      "alsoCorrect": [
+       "He's a former aide to the senator."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "aides"
+  ]
+ }
+]

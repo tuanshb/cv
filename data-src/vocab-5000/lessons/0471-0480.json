@@ -1,0 +1,1817 @@
+[
+ {
+  "id": 471,
+  "word": "at",
+  "ipa": "ˈæt",
+  "level": "A1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Trong câu đọc nhẹ thành “ut”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "giới từ",
+    "meaningVi": "ở, tại (vị trí, thời điểm)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đứng ở trạm xe buýt nhìn đồng hồ chỉ tám giờ",
+     "prompt": "A person at a bus stop checking a watch showing eight"
+    },
+    "examples": [
+     {
+      "collocation": "at the bus stop",
+      "collocationVi": "ở trạm xe buýt",
+      "en": "I'll meet you at the bus stop.",
+      "vi": "Tôi sẽ gặp bạn ở trạm xe buýt.",
+      "grammar": {
+       "structure": "S + V + at + địa điểm",
+       "points": [
+        "at + một điểm cụ thể",
+        "the bus stop có the"
+       ]
+      }
+     },
+     {
+      "collocation": "at eight",
+      "collocationVi": "lúc tám giờ",
+      "en": "Dinner is at eight.",
+      "vi": "Bữa tối lúc tám giờ.",
+      "grammar": {
+       "structure": "S + be + at + giờ",
+       "points": [
+        "at + giờ, on + ngày, in + tháng",
+        "không cần thêm o'clock"
+       ]
+      }
+     },
+     {
+      "collocation": "at home",
+      "collocationVi": "ở nhà",
+      "en": "I left my glasses at home.",
+      "vi": "Tôi để quên kính ở nhà.",
+      "grammar": {
+       "structure": "S + V2 + tân ngữ + at home",
+       "points": [
+        "at home không có the",
+        "at work, at school cũng vậy"
+       ]
+      }
+     },
+     {
+      "collocation": "at night",
+      "collocationVi": "ban đêm, buổi tối",
+      "en": "It gets cold at night.",
+      "vi": "Ban đêm trời trở lạnh.",
+      "grammar": {
+       "structure": "S + V + at night",
+       "points": [
+        "at night, nhưng in the morning",
+        "không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "At + điểm, in + không gian bao quanh: at the airport, in the car."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy đang ở chỗ làm.",
+      "hint": "work, she's",
+      "sampleAnswer": "She's at work.",
+      "alsoCorrect": [
+       "She is at work."
+      ]
+     },
+     {
+      "promptVi": "Cửa hàng mở cửa lúc chín giờ.",
+      "hint": "open, nine",
+      "sampleAnswer": "The store opens at nine.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy đang đứng ở cửa.",
+      "hint": "the door, tiếp diễn",
+      "sampleAnswer": "He's standing at the door.",
+      "alsoCorrect": [
+       "He is standing at the door."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "giới từ",
+    "meaningVi": "giỏi/dở về (good/bad at)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người tung hứng năm quả bóng, bạn đứng cạnh làm rơi hết",
+     "prompt": "A juggler with five balls beside a friend dropping theirs"
+    },
+    "examples": [
+     {
+      "collocation": "good at",
+      "collocationVi": "giỏi",
+      "en": "Are you good at math?",
+      "vi": "Bạn có giỏi toán không?",
+      "grammar": {
+       "structure": "Be + S + good at + danh từ?",
+       "points": [
+        "good at + môn hoặc V-ing",
+        "không nói good in math khi nói tài năng"
+       ]
+      }
+     },
+     {
+      "collocation": "bad at",
+      "collocationVi": "dở, kém",
+      "en": "I'm bad at remembering names.",
+      "vi": "Tôi nhớ tên người rất kém.",
+      "grammar": {
+       "structure": "S + be + bad at + V-ing",
+       "points": [
+        "sau at là V-ing",
+        "bad at nhẹ hơn terrible at"
+       ]
+      }
+     },
+     {
+      "collocation": "get better at",
+      "collocationVi": "giỏi lên, khá lên",
+      "en": "You're getting better at chess.",
+      "vi": "Bạn chơi cờ khá lên rồi đấy.",
+      "grammar": {
+       "structure": "S + be + getting better at + danh từ",
+       "points": [
+        "get better là tiến bộ",
+        "at + kỹ năng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Good at là giỏi. Good for là tốt cho: Walking is good for you."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy giỏi vẽ.",
+      "hint": "draw, good",
+      "sampleAnswer": "She's good at drawing.",
+      "alsoCorrect": [
+       "She is good at drawing."
+      ]
+     },
+     {
+      "promptVi": "Tôi hát rất tệ.",
+      "hint": "terrible, sing",
+      "sampleAnswer": "I'm terrible at singing.",
+      "alsoCorrect": [
+       "I am terrible at singing."
+      ]
+     },
+     {
+      "promptVi": "Bạn giỏi cái gì?",
+      "hint": "What, good",
+      "sampleAnswer": "What are you good at?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 472,
+  "word": "august",
+  "ipa": "ˈɑːgəst",
+  "level": "A1",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AW-gust”. Viết hoa chữ A."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tháng thứ 8 trong năm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bãi biển nắng chói, tờ lịch mùa hè bay trong gió",
+     "prompt": "A blazing sunny beach with a summer calendar page fluttering"
+    },
+    "examples": [
+     {
+      "collocation": "in August",
+      "collocationVi": "vào tháng Tám, tháng Tám",
+      "en": "School starts in August here.",
+      "vi": "Ở đây trường khai giảng vào tháng Tám.",
+      "grammar": {
+       "structure": "S + V + in + tháng",
+       "points": [
+        "in + tháng",
+        "tên tháng viết hoa"
+       ]
+      }
+     },
+     {
+      "collocation": "on August",
+      "collocationVi": "vào ngày, ngày",
+      "en": "My visa ends on August 9.",
+      "vi": "Thị thực của tôi hết hạn vào ngày 9 tháng Tám.",
+      "grammar": {
+       "structure": "S + V + on + August + ngày",
+       "points": [
+        "on + ngày cụ thể",
+        "đọc là August ninth"
+       ]
+      }
+     },
+     {
+      "collocation": "late August",
+      "collocationVi": "cuối tháng Tám",
+      "en": "We go camping in late August.",
+      "vi": "Chúng tôi đi cắm trại vào cuối tháng Tám.",
+      "grammar": {
+       "structure": "S + V + in late August",
+       "points": [
+        "early là đầu tháng, mid là giữa",
+        "go + V-ing chỉ hoạt động"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Tên lấy từ hoàng đế La Mã Augustus."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tháng Tám là tháng nóng nhất.",
+      "hint": "the hottest month",
+      "sampleAnswer": "August is the hottest month.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ cưới tháng Tám năm ngoái.",
+      "hint": "get married, last, quá khứ",
+      "sampleAnswer": "They got married last August.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Con gái tôi sinh vào tháng Tám.",
+      "hint": "daughter, born, quá khứ",
+      "sampleAnswer": "My daughter was born in August.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 473,
+  "word": "either",
+  "ipa": "ˈiːðɝ",
+  "level": "A2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Hai cách đọc: “EE-ther” hoặc “EYE-ther”. Mỹ hay dùng cách đầu."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "liên từ",
+    "meaningVi": "hoặc … hoặc (chọn một trong hai)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đứng giữa hai cánh cửa màu khác nhau",
+     "prompt": "A person standing between two differently colored doors"
+    },
+    "examples": [
+     {
+      "collocation": "either or",
+      "collocationVi": "hoặc hoặc, hoặc",
+      "en": "We can eat either Thai or Indian food.",
+      "vi": "Chúng ta có thể ăn món Thái hoặc món Ấn.",
+      "grammar": {
+       "structure": "either + A + or + B",
+       "points": [
+        "A và B cùng loại từ",
+        "chỉ chọn một trong hai"
+       ]
+      }
+     },
+     {
+      "collocation": "either you or",
+      "collocationVi": "hoặc bạn hoặc, hoặc là",
+      "en": "Either you call her or I will.",
+      "vi": "Hoặc là bạn gọi cô ấy, hoặc là tôi gọi.",
+      "grammar": {
+       "structure": "Either + S + V + or + S + V",
+       "points": [
+        "nối hai mệnh đề",
+        "will thay cho will call her"
+       ]
+      }
+     },
+     {
+      "collocation": "either way",
+      "collocationVi": "đằng nào thì, đằng nào cũng",
+      "en": "Either way, we'll be late.",
+      "vi": "Đằng nào thì chúng ta cũng muộn.",
+      "grammar": {
+       "structure": "Either way, + S + V",
+       "points": [
+        "nghĩa: chọn cái nào cũng thế",
+        "có dấu phẩy phía sau"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Either ... or là một trong hai. Neither ... nor là không cái nào."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "both",
+      "nuance": "cả hai",
+      "en": "I want both.",
+      "vi": "Tôi muốn cả hai."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Hoặc là đỏ hoặc là xanh lam.",
+      "hint": "It's, red, blue",
+      "sampleAnswer": "It's either red or blue.",
+      "alsoCorrect": [
+       "It is either red or blue."
+      ]
+     },
+     {
+      "promptVi": "Bạn có thể trả bằng tiền mặt hoặc thẻ.",
+      "hint": "can, pay with, cash, card",
+      "sampleAnswer": "You can pay with either cash or card.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hoặc anh ấy nói dối hoặc anh ấy quên.",
+      "hint": "lie, forget, quá khứ",
+      "sampleAnswer": "Either he lied or he forgot.",
+      "alsoCorrect": [
+       "He either lied or forgot."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "cũng không, cũng vậy (cuối câu phủ định)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai người cùng lắc đầu trước món ăn cay",
+     "prompt": "Two people both shaking their heads at a spicy dish"
+    },
+    "examples": [
+     {
+      "collocation": "I don't either",
+      "collocationVi": "tôi cũng không",
+      "en": "\"I don't like it.\" \"I don't either.\"",
+      "vi": "\"Tôi không thích nó.\" \"Tôi cũng không.\"",
+      "grammar": {
+       "structure": "S + trợ động từ phủ định + either",
+       "points": [
+        "either đứng cuối câu phủ định",
+        "nói gọn: Me neither"
+       ]
+      }
+     },
+     {
+      "collocation": "can't either",
+      "collocationVi": "cũng không thể, cũng không",
+      "en": "She can't swim, and I can't either.",
+      "vi": "Cô ấy không biết bơi, và tôi cũng không.",
+      "grammar": {
+       "structure": "S + can't, and + S + can't either",
+       "points": [
+        "lặp lại trợ động từ của câu trước",
+        "không dùng too trong câu phủ định"
+       ]
+      }
+     },
+     {
+      "collocation": "not that either",
+      "collocationVi": "cũng không, cũng chẳng",
+      "en": "It's not cheap, but it's not expensive either.",
+      "vi": "Nó không rẻ nhưng cũng chẳng đắt.",
+      "grammar": {
+       "structure": "S + be + not + tính từ + either",
+       "points": [
+        "vế thứ hai phủ định mới dùng either",
+        "but nối hai ý"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Câu khẳng định dùng too: I like it too. Câu phủ định dùng either: I don't like it either."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Anh ấy cũng không biết.",
+      "hint": "know, hiện tại",
+      "sampleAnswer": "He doesn't know either.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi cũng chưa từng đến đó.",
+      "hint": "never, be there, hiện tại hoàn thành",
+      "sampleAnswer": "I've never been there either.",
+      "alsoCorrect": [
+       "I have never been there either."
+      ]
+     },
+     {
+      "promptVi": "Họ cũng không đến.",
+      "hint": "come, quá khứ",
+      "sampleAnswer": "They didn't come either.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "từ hạn định",
+    "meaningVi": "một trong hai, cả hai (bên)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con đường có hàng cây hai bên",
+     "prompt": "A road lined with trees on each side"
+    },
+    "examples": [
+     {
+      "collocation": "on either side",
+      "collocationVi": "ở hai bên, hai bên",
+      "en": "There are shops on either side of the street.",
+      "vi": "Hai bên đường đều có cửa hàng.",
+      "grammar": {
+       "structure": "on either side of + danh từ",
+       "points": [
+        "side số ít sau either",
+        "ở đây nghĩa là cả hai bên"
+       ]
+      }
+     },
+     {
+      "collocation": "either one",
+      "collocationVi": "cái nào cũng được, cái nào cũng",
+      "en": "\"Tea or coffee?\" \"Either one is fine.\"",
+      "vi": "\"Trà hay cà phê?\" \"Cái nào cũng được.\"",
+      "grammar": {
+       "structure": "Either one + is + tính từ",
+       "points": [
+        "either one đi với động từ số ít",
+        "chỉ dùng khi có hai thứ"
+       ]
+      }
+     },
+     {
+      "collocation": "either of",
+      "collocationVi": "trong hai bạn ai, trong hai bạn",
+      "en": "Do either of you have a pen?",
+      "vi": "Trong hai bạn, ai có bút không?",
+      "grammar": {
+       "structure": "Do / Does + either of + you / them + V?",
+       "points": [
+        "either of + đại từ hoặc danh từ số nhiều",
+        "nói thường dùng do"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Either cho hai thứ, any cho ba thứ trở lên."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "neither",
+      "nuance": "không cái nào",
+      "en": "Neither one fits.",
+      "vi": "Không cái nào vừa."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Ngày nào trong hai ngày cũng được với tôi.",
+      "hint": "day, works for me",
+      "sampleAnswer": "Either day works for me.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không thích cái nào trong hai cái.",
+      "hint": "don't, of them",
+      "sampleAnswer": "I don't like either of them.",
+      "alsoCorrect": [
+       "I don't like either one."
+      ]
+     },
+     {
+      "promptVi": "Mẹ ngồi giữa, mỗi bên một đứa con.",
+      "hint": "Mom sat with a child on, side",
+      "sampleAnswer": "Mom sat with a child on either side.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 474,
+  "word": "matter",
+  "ipa": "ˈmætɝ",
+  "level": "A2",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “MAD-er”. Hai chữ t đọc nhẹ như d."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "chuyện, việc",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người cúi xuống hỏi thăm đứa trẻ đang ôm gối",
+     "prompt": "An adult crouching to talk with a child hugging their knees"
+    },
+    "examples": [
+     {
+      "collocation": "what's the matter",
+      "collocationVi": "có chuyện gì vậy, có chuyện gì",
+      "en": "What's the matter? You're so quiet.",
+      "vi": "Có chuyện gì vậy? Bạn im lặng quá.",
+      "grammar": {
+       "structure": "What's the matter (with + người)?",
+       "points": [
+        "luôn có the",
+        "hỏi thăm khi thấy ai không ổn"
+       ]
+      }
+     },
+     {
+      "collocation": "no matter what",
+      "collocationVi": "dù thế nào, dù có chuyện gì",
+      "en": "I'll support you no matter what.",
+      "vi": "Dù thế nào tôi cũng ủng hộ bạn.",
+      "grammar": {
+       "structure": "S + V + no matter what",
+       "points": [
+        "đứng cuối hoặc đầu câu",
+        "no matter how, no matter who cũng theo mẫu này"
+       ]
+      }
+     },
+     {
+      "collocation": "a matter of time",
+      "collocationVi": "chỉ là vấn đề thời gian, vấn đề thời gian",
+      "en": "It's only a matter of time.",
+      "vi": "Chỉ là vấn đề thời gian thôi.",
+      "grammar": {
+       "structure": "It's + only a matter of + danh từ",
+       "points": [
+        "of + danh từ",
+        "ý là chắc chắn sẽ xảy ra"
+       ]
+      }
+     },
+     {
+      "collocation": "as a matter of fact",
+      "collocationVi": "thật ra, thực ra",
+      "en": "As a matter of fact, I do know him.",
+      "vi": "Thật ra tôi có quen anh ấy.",
+      "grammar": {
+       "structure": "As a matter of fact, + S + V",
+       "points": [
+        "cụm cố định mở đầu câu",
+        "do trong I do know là để nhấn mạnh"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "What's the matter with you? nói gắt nghĩa là Bạn bị làm sao thế?"
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "issue",
+      "nuance": "vấn đề",
+      "en": "We discussed the issue twice.",
+      "vi": "Chúng tôi bàn vấn đề này hai lần."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đây là chuyện nghiêm trọng.",
+      "hint": "serious",
+      "sampleAnswer": "This is a serious matter.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Có chuyện gì với anh ấy vậy?",
+      "hint": "What's, with",
+      "sampleAnswer": "What's the matter with him?",
+      "alsoCorrect": [
+       "What is the matter with him?"
+      ]
+     },
+     {
+      "promptVi": "Sức khỏe của tôi là chuyện riêng tư.",
+      "hint": "health, private",
+      "sampleAnswer": "My health is a private matter.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "quan trọng, có ý nghĩa",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người trao cái ôm thay vì hộp quà to",
+     "prompt": "A person choosing a hug over a big gift box"
+    },
+    "examples": [
+     {
+      "collocation": "it doesn't matter",
+      "collocationVi": "không quan trọng, không sao",
+      "en": "It doesn't matter who started it.",
+      "vi": "Ai gây ra trước không quan trọng.",
+      "grammar": {
+       "structure": "It doesn't matter + who / what + S + V",
+       "points": [
+        "it là chủ ngữ giả",
+        "đứng một mình nghĩa là không sao"
+       ]
+      }
+     },
+     {
+      "collocation": "what matters is",
+      "collocationVi": "điều quan trọng là",
+      "en": "What matters is that you're safe.",
+      "vi": "Điều quan trọng là bạn an toàn.",
+      "grammar": {
+       "structure": "What matters is + that + S + V",
+       "points": [
+        "what matters làm chủ ngữ số ít",
+        "matters thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "matter to",
+      "collocationVi": "quan trọng với, có ý nghĩa với",
+      "en": "Your opinion matters to me.",
+      "vi": "Ý kiến của bạn quan trọng với tôi.",
+      "grammar": {
+       "structure": "S + matters to + người",
+       "points": [
+        "matter là động từ thường, không dùng is",
+        "to + người"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "It doesn't matter, không nói It isn't matter."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "count",
+      "nuance": "có giá trị",
+      "en": "Every vote counts.",
+      "vi": "Lá phiếu nào cũng có giá trị."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Kích cỡ có quan trọng không?",
+      "hint": "size",
+      "sampleAnswer": "Does size matter?",
+      "alsoCorrect": [
+       "Does the size matter?"
+      ]
+     },
+     {
+      "promptVi": "Những điều nhỏ nhặt cũng quan trọng.",
+      "hint": "little things, hiện tại",
+      "sampleAnswer": "Little things matter.",
+      "alsoCorrect": [
+       "The little things matter."
+      ]
+     },
+     {
+      "promptVi": "Điều đó không còn quan trọng nữa.",
+      "hint": "it, anymore",
+      "sampleAnswer": "It doesn't matter anymore.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "matters",
+   "mattered",
+   "mattering"
+  ]
+ },
+ {
+  "id": 475,
+  "word": "effective",
+  "ipa": "ɪˈfɛktɪv",
+  "level": "B1",
+  "topics": [
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ih-FEK-tiv”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hiệu quả, có tác dụng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Vết bẩn biến mất dưới miếng bọt biển",
+     "prompt": "A stain vanishing under a soapy sponge"
+    },
+    "examples": [
+     {
+      "collocation": "highly effective",
+      "collocationVi": "rất hiệu quả",
+      "en": "The new filter is highly effective.",
+      "vi": "Bộ lọc mới rất hiệu quả.",
+      "grammar": {
+       "structure": "S + be + highly effective",
+       "points": [
+        "highly hay đi với effective",
+        "mạnh hơn very"
+       ]
+      }
+     },
+     {
+      "collocation": "effective against",
+      "collocationVi": "có tác dụng với, hiệu quả với, có tác dụng",
+      "en": "This spray is effective against ants.",
+      "vi": "Loại xịt này có tác dụng với kiến.",
+      "grammar": {
+       "structure": "S + be + effective against + danh từ",
+       "points": [
+        "against + thứ cần chống",
+        "dùng cho thuốc, vắc xin"
+       ]
+      }
+     },
+     {
+      "collocation": "an effective way to",
+      "collocationVi": "cách hiệu quả để",
+      "en": "Flash cards are an effective way to learn words.",
+      "vi": "Thẻ học là cách hiệu quả để học từ.",
+      "grammar": {
+       "structure": "S + be + an effective way + to V",
+       "points": [
+        "an trước nguyên âm",
+        "way + to V"
+       ]
+      }
+     },
+     {
+      "collocation": "effective immediately",
+      "collocationVi": "có hiệu lực ngay, có hiệu lực ngay lập tức",
+      "en": "The new rule is effective immediately.",
+      "vi": "Quy định mới có hiệu lực ngay lập tức.",
+      "grammar": {
+       "structure": "S + is + effective + thời điểm",
+       "points": [
+        "nghĩa trong văn bản: bắt đầu áp dụng",
+        "hay gặp trong thông báo"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Effective là đạt kết quả. Efficient là không tốn thời gian, tiền của."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "useful",
+      "nuance": "hữu ích",
+      "en": "The map was useful.",
+      "vi": "Tấm bản đồ rất hữu ích."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "useless",
+      "nuance": "vô dụng",
+      "en": "This knife is useless.",
+      "vi": "Con dao này vô dụng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Quảng cáo rất hiệu quả.",
+      "hint": "the ad, very, quá khứ",
+      "sampleAnswer": "The ad was very effective.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thuốc này có hiệu quả không?",
+      "hint": "medicine",
+      "sampleAnswer": "Is this medicine effective?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy là một giáo viên dạy hiệu quả.",
+      "hint": "teacher",
+      "sampleAnswer": "She's an effective teacher.",
+      "alsoCorrect": [
+       "She is an effective teacher."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "effect",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tác dụng, ảnh hưởng"
+   },
+   {
+    "word": "effectively",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách hiệu quả"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 476,
+  "word": "effectively",
+  "ipa": "ɪˈfɛktɪvli",
+  "level": "B1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ih-FEK-tiv-lee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách hiệu quả",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nhóm bốn người chuyền thùng hàng thành dây",
+     "prompt": "Four people passing boxes along in a smooth line"
+    },
+    "examples": [
+     {
+      "collocation": "communicate effectively",
+      "collocationVi": "giao tiếp hiệu quả",
+      "en": "She communicates effectively with patients.",
+      "vi": "Cô ấy giao tiếp hiệu quả với bệnh nhân.",
+      "grammar": {
+       "structure": "S + communicates + effectively",
+       "points": [
+        "trạng từ đứng sau động từ",
+        "hay gặp trong hồ sơ xin việc"
+       ]
+      }
+     },
+     {
+      "collocation": "work effectively",
+      "collocationVi": "làm việc hiệu quả, hoạt động hiệu quả",
+      "en": "The team works effectively under pressure.",
+      "vi": "Nhóm làm việc hiệu quả dưới áp lực.",
+      "grammar": {
+       "structure": "S + works + effectively + trạng ngữ",
+       "points": [
+        "under pressure không có the",
+        "team số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "use effectively",
+      "collocationVi": "sử dụng thời gian hiệu quả, dùng hiệu quả",
+      "en": "Learn to use your time effectively.",
+      "vi": "Hãy học cách sử dụng thời gian hiệu quả.",
+      "grammar": {
+       "structure": "use + tân ngữ + effectively",
+       "points": [
+        "effectively đứng sau tân ngữ",
+        "learn to + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Effectively là đạt mục tiêu. Efficiently là nhanh, ít lãng phí."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "well",
+      "nuance": "tốt",
+      "en": "The plan worked well.",
+      "vi": "Kế hoạch chạy tốt."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ xử lý vấn đề một cách hiệu quả.",
+      "hint": "handle the problem, quá khứ",
+      "sampleAnswer": "They handled the problem effectively.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Làm sao để học hiệu quả hơn?",
+      "hint": "How can I, study, more",
+      "sampleAnswer": "How can I study more effectively?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thuốc giảm đau hiệu quả.",
+      "hint": "the drug, reduce pain, hiện tại đơn",
+      "sampleAnswer": "The drug effectively reduces pain.",
+      "alsoCorrect": [
+       "The drug reduces pain effectively."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "thực chất là, coi như",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Cánh cửa hàng khóa xích, biển vẫn sáng đèn",
+     "prompt": "A chained shop door under a sign still lit"
+    },
+    "examples": [
+     {
+      "collocation": "effectively over",
+      "collocationVi": "coi như kết thúc, coi như đã kết thúc",
+      "en": "With two minutes left, the game was effectively over.",
+      "vi": "Còn hai phút, trận đấu coi như kết thúc.",
+      "grammar": {
+       "structure": "S + be + effectively + tính từ",
+       "points": [
+        "đứng sau be, trước tính từ",
+        "nghĩa: không chính thức nhưng đúng vậy"
+       ]
+      }
+     },
+     {
+      "collocation": "effectively means",
+      "collocationVi": "thực chất nghĩa là, coi như là",
+      "en": "That effectively means no.",
+      "vi": "Điều đó thực chất nghĩa là không.",
+      "grammar": {
+       "structure": "S + effectively + V",
+       "points": [
+        "đứng trước động từ thường",
+        "means thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "effectively a",
+      "collocationVi": "thực chất là một, thực chất là",
+      "en": "The fee is effectively a tax.",
+      "vi": "Khoản phí thực chất là một loại thuế.",
+      "grammar": {
+       "structure": "S + is + effectively + a + danh từ",
+       "points": [
+        "đứng trước cụm danh từ",
+        "gần nghĩa basically"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Vị trí đổi nghĩa: works effectively (làm hiệu quả), effectively works (thực chất làm)."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "basically",
+      "nuance": "về cơ bản",
+      "en": "He's basically the owner.",
+      "vi": "Về cơ bản anh ấy là chủ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Con đường coi như đã đóng.",
+      "hint": "the road, closed, hiện tại",
+      "sampleAnswer": "The road is effectively closed.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy thực chất là sếp.",
+      "hint": "the boss",
+      "sampleAnswer": "She's effectively the boss.",
+      "alsoCorrect": [
+       "She is effectively the boss."
+      ]
+     },
+     {
+      "promptVi": "Điều đó coi như đã chấm dứt sự nghiệp của anh ấy.",
+      "hint": "that, end his career, quá khứ",
+      "sampleAnswer": "That effectively ended his career.",
+      "alsoCorrect": [
+       "It effectively ended his career."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "effective",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hiệu quả"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 477,
+  "word": "constant",
+  "ipa": "ˈkɑːnstənt",
+  "level": "B2",
+  "topics": [
+   "Thời gian & tần suất",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KON-stunt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "liên tục, không ngớt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Điện thoại rung liên hồi, thông báo chồng chất",
+     "prompt": "A phone buzzing with stacked notifications"
+    },
+    "examples": [
+     {
+      "collocation": "constant noise",
+      "collocationVi": "tiếng ồn liên tục, tiếng ồn không ngớt",
+      "en": "The constant noise keeps me awake.",
+      "vi": "Tiếng ồn không ngớt làm tôi mất ngủ.",
+      "grammar": {
+       "structure": "The constant + danh từ + V",
+       "points": [
+        "đứng trước danh từ",
+        "keep + người + awake là làm mất ngủ"
+       ]
+      }
+     },
+     {
+      "collocation": "constant pain",
+      "collocationVi": "đau liên tục, đau không ngớt",
+      "en": "He lives with constant pain.",
+      "vi": "Anh ấy sống với cơn đau không ngớt.",
+      "grammar": {
+       "structure": "S + V + with + constant pain",
+       "points": [
+        "pain không đếm được",
+        "live with là chịu sống chung"
+       ]
+      }
+     },
+     {
+      "collocation": "under constant pressure",
+      "collocationVi": "chịu áp lực liên tục, áp lực liên tục",
+      "en": "Nurses are under constant pressure.",
+      "vi": "Y tá chịu áp lực liên tục.",
+      "grammar": {
+       "structure": "S + be + under constant pressure",
+       "points": [
+        "pressure đi với under",
+        "không có mạo từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Constant là không dứt. Frequent là hay xảy ra nhưng có ngắt quãng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "nonstop",
+      "nuance": "không ngừng",
+      "en": "We had nonstop rain for a week.",
+      "vi": "Mưa không ngừng suốt một tuần."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "occasional",
+      "nuance": "thỉnh thoảng",
+      "en": "I enjoy an occasional cigar.",
+      "vi": "Thỉnh thoảng tôi hút một điếu xì gà."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Nó cần được chú ý liên tục.",
+      "hint": "it, need, attention",
+      "sampleAnswer": "It needs constant attention.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mưa không ngớt làm hỏng mùa màng.",
+      "hint": "the, rain, ruin the crops, quá khứ",
+      "sampleAnswer": "The constant rain ruined the crops.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi mệt mỏi vì những lời phàn nàn không ngớt.",
+      "hint": "tired of the, complaints",
+      "sampleAnswer": "I'm tired of the constant complaints.",
+      "alsoCorrect": [
+       "I am tired of the constant complaints."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "không đổi, cố định",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nhiệt kế trong tủ kính giữ nguyên một vạch",
+     "prompt": "A thermometer in a glass case holding steady at one mark"
+    },
+    "examples": [
+     {
+      "collocation": "a constant temperature",
+      "collocationVi": "nhiệt độ không đổi",
+      "en": "Keep the wine at a constant temperature.",
+      "vi": "Giữ rượu ở nhiệt độ không đổi.",
+      "grammar": {
+       "structure": "Keep + tân ngữ + at + a constant + danh từ",
+       "points": [
+        "at + nhiệt độ",
+        "constant đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "a constant speed",
+      "collocationVi": "tốc độ không đổi, tốc độ cố định",
+      "en": "The train moves at a constant speed.",
+      "vi": "Tàu chạy với tốc độ không đổi.",
+      "grammar": {
+       "structure": "S + V + at a constant speed",
+       "points": [
+        "speed đi với at",
+        "moves thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "remain constant",
+      "collocationVi": "giữ nguyên, không đổi",
+      "en": "Prices have remained constant since March.",
+      "vi": "Giá giữ nguyên từ tháng Ba.",
+      "grammar": {
+       "structure": "S + remain + constant",
+       "points": [
+        "remain + tính từ",
+        "since + mốc thời gian"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Danh từ: the one constant in my life là điều duy nhất không đổi trong đời tôi."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "steady",
+      "nuance": "đều đặn",
+      "en": "She has a steady income.",
+      "vi": "Cô ấy có thu nhập đều đặn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "changing",
+      "nuance": "hay thay đổi",
+      "en": "It's a changing market.",
+      "vi": "Đó là thị trường hay thay đổi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Áp suất phải không đổi.",
+      "hint": "the pressure, must stay",
+      "sampleAnswer": "The pressure must stay constant.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Trọng lượng của nó không đổi.",
+      "hint": "its weight, is",
+      "sampleAnswer": "Its weight is constant.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi giữ một nhịp độ không đổi.",
+      "hint": "keep, pace, quá khứ",
+      "sampleAnswer": "We kept a constant pace.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "constantly",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "liên tục"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 478,
+  "word": "constantly",
+  "ipa": "ˈkɑːnstəntli",
+  "level": "B2",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KON-stunt-lee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "liên tục, lúc nào cũng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người kiểm tra điện thoại khi ăn, khi đi bộ, khi nằm",
+     "prompt": "A person checking a phone while eating, walking and lying down"
+    },
+    "examples": [
+     {
+      "collocation": "constantly checking",
+      "collocationVi": "liên tục kiểm tra, lúc nào cũng kiểm tra, lúc nào cũng xem",
+      "en": "He's constantly checking his phone.",
+      "vi": "Anh ấy lúc nào cũng xem điện thoại.",
+      "grammar": {
+       "structure": "S + be + constantly + V-ing",
+       "points": [
+        "tiếp diễn + constantly tỏ ý khó chịu",
+        "đứng giữa be và V-ing"
+       ]
+      }
+     },
+     {
+      "collocation": "constantly changing",
+      "collocationVi": "liên tục thay đổi",
+      "en": "The schedule is constantly changing.",
+      "vi": "Lịch trình liên tục thay đổi.",
+      "grammar": {
+       "structure": "S + be + constantly changing",
+       "points": [
+        "đứng trước V-ing",
+        "schedule số ít nên dùng is"
+       ]
+      }
+     },
+     {
+      "collocation": "constantly tired",
+      "collocationVi": "lúc nào cũng mệt",
+      "en": "New parents are constantly tired.",
+      "vi": "Người mới làm bố mẹ lúc nào cũng mệt.",
+      "grammar": {
+       "structure": "S + be + constantly + tính từ",
+       "points": [
+        "đứng trước tính từ",
+        "nghĩa gần always"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Constantly là gần như không dứt. Always là luôn luôn, trung tính hơn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "nonstop",
+      "nuance": "không ngừng",
+      "en": "They talked nonstop.",
+      "vi": "Họ nói không ngừng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "rarely",
+      "nuance": "hiếm khi",
+      "en": "She rarely complains.",
+      "vi": "Cô ấy hiếm khi phàn nàn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bọn trẻ cãi nhau suốt.",
+      "hint": "the kids, fight, tiếp diễn",
+      "sampleAnswer": "The kids are constantly fighting.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi lúc nào cũng quên mật khẩu.",
+      "hint": "forget, passwords, tiếp diễn",
+      "sampleAnswer": "I'm constantly forgetting my passwords.",
+      "alsoCorrect": [
+       "I am constantly forgetting my passwords."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy lúc nào cũng bận.",
+      "hint": "busy",
+      "sampleAnswer": "She's constantly busy.",
+      "alsoCorrect": [
+       "She is constantly busy."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "constant",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "liên tục, không đổi"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 479,
+  "word": "adverse",
+  "ipa": "ædˈvɝːs",
+  "level": "C1",
+  "topics": [
+   "Thiên nhiên & thời tiết",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ad-VURS”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "bất lợi, có hại",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Thuyền buồm nghiêng ngả ngược gió lớn",
+     "prompt": "A sailboat leaning hard against strong headwinds"
+    },
+    "examples": [
+     {
+      "collocation": "adverse effects",
+      "collocationVi": "tác dụng phụ có hại, tác động có hại",
+      "en": "The drug has few adverse effects.",
+      "vi": "Thuốc có ít tác dụng phụ có hại.",
+      "grammar": {
+       "structure": "S + has + few + adverse effects",
+       "points": [
+        "few là rất ít",
+        "effects số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "adverse weather",
+      "collocationVi": "thời tiết xấu, thời tiết bất lợi",
+      "en": "Flights were delayed by adverse weather.",
+      "vi": "Các chuyến bay bị hoãn do thời tiết xấu.",
+      "grammar": {
+       "structure": "S + were + V3 + by + adverse weather",
+       "points": [
+        "weather không đếm được",
+        "by + nguyên nhân"
+       ]
+      }
+     },
+     {
+      "collocation": "an adverse reaction",
+      "collocationVi": "phản ứng có hại, phản ứng xấu",
+      "en": "She had an adverse reaction to the shot.",
+      "vi": "Cô ấy có phản ứng xấu với mũi tiêm.",
+      "grammar": {
+       "structure": "S + had + an adverse reaction to + danh từ",
+       "points": [
+        "reaction đi với to",
+        "an trước nguyên âm"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Adverse đi với sự việc: adverse effects. Averse là người ngại: I'm not averse to it."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "harmful",
+      "nuance": "có hại",
+      "en": "Too much sun is harmful.",
+      "vi": "Nắng quá nhiều có hại."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "favorable",
+      "nuance": "thuận lợi",
+      "en": "We had favorable winds.",
+      "vi": "Chúng tôi gặp gió thuận."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Có tác động có hại nào không?",
+      "hint": "Are there any, effects",
+      "sampleAnswer": "Are there any adverse effects?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ làm việc trong điều kiện bất lợi.",
+      "hint": "under, conditions, quá khứ",
+      "sampleAnswer": "They worked under adverse conditions.",
+      "alsoCorrect": [
+       "They worked in adverse conditions."
+      ]
+     },
+     {
+      "promptVi": "Căng thẳng có ảnh hưởng xấu đến giấc ngủ.",
+      "hint": "stress, an, effect on",
+      "sampleAnswer": "Stress has an adverse effect on sleep.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "adversity",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nghịch cảnh"
+   },
+   {
+    "word": "adversary",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "đối thủ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 480,
+  "word": "advocate",
+  "ipa": "ˈædvəkət",
+  "level": "C1",
+  "topics": [
+   "Chính trị & xã hội",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Động từ đọc “AD-vuh-kayt”. Danh từ đọc “AD-vuh-kut”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "ủng hộ, lên tiếng bảo vệ",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người đứng trước micro ở phiên họp thành phố, tay cầm giấy",
+     "prompt": "A speaker at a city hearing microphone holding notes"
+    },
+    "examples": [
+     {
+      "collocation": "advocate for",
+      "collocationVi": "lên tiếng bảo vệ, lên tiếng vì, vận động cho",
+      "en": "She advocates for disabled students.",
+      "vi": "Cô ấy lên tiếng bảo vệ học sinh khuyết tật.",
+      "grammar": {
+       "structure": "S + advocates for + danh từ",
+       "points": [
+        "người Mỹ hay dùng advocate for",
+        "for + người hoặc mục tiêu"
+       ]
+      }
+     },
+     {
+      "collocation": "advocate for yourself",
+      "collocationVi": "tự lên tiếng cho mình",
+      "en": "Learn to advocate for yourself at work.",
+      "vi": "Hãy học cách tự lên tiếng cho mình ở chỗ làm.",
+      "grammar": {
+       "structure": "S + advocate for + yourself",
+       "points": [
+        "yourself là chính bạn",
+        "ý là nói ra nhu cầu của mình"
+       ]
+      }
+     },
+     {
+      "collocation": "advocate change",
+      "collocationVi": "ủng hộ thay đổi",
+      "en": "The group advocates change in the school system.",
+      "vi": "Nhóm này ủng hộ thay đổi trong hệ thống trường học.",
+      "grammar": {
+       "structure": "S + advocates + tân ngữ",
+       "points": [
+        "cũng có thể không cần for",
+        "group số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Trang trọng. Thường ngày nói speak up for hoặc support."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "support",
+      "nuance": "ủng hộ",
+      "en": "Her parents support the idea.",
+      "vi": "Bố mẹ cô ấy ủng hộ ý tưởng đó."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "oppose",
+      "nuance": "phản đối",
+      "en": "They oppose the new road.",
+      "vi": "Họ phản đối con đường mới."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Ông ấy vận động vì không khí sạch.",
+      "hint": "clean air, hiện tại đơn",
+      "sampleAnswer": "He advocates for clean air.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi vận động cho mức lương tốt hơn.",
+      "hint": "better pay, quá khứ",
+      "sampleAnswer": "We advocated for better pay.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không ủng hộ bạo lực.",
+      "hint": "violence, don't",
+      "sampleAnswer": "I don't advocate violence.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người ủng hộ, người bênh vực",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đứng cạnh bệnh nhân lớn tuổi nói chuyện với bác sĩ",
+     "prompt": "A helper beside an elderly patient speaking with a doctor"
+    },
+    "examples": [
+     {
+      "collocation": "an advocate for",
+      "collocationVi": "người lên tiếng vì, người bảo vệ quyền lợi, người ủng hộ",
+      "en": "He's an advocate for the homeless.",
+      "vi": "Anh ấy là người lên tiếng vì người vô gia cư.",
+      "grammar": {
+       "structure": "S + be + an advocate for + danh từ",
+       "points": [
+        "an trước nguyên âm",
+        "the homeless là những người vô gia cư"
+       ]
+      }
+     },
+     {
+      "collocation": "a strong advocate",
+      "collocationVi": "người ủng hộ mạnh mẽ",
+      "en": "She's a strong advocate of early reading.",
+      "vi": "Bà ấy là người ủng hộ mạnh mẽ việc đọc sớm.",
+      "grammar": {
+       "structure": "S + be + a strong advocate of + danh từ",
+       "points": [
+        "of hoặc for đều được",
+        "strong đứng trước advocate"
+       ]
+      }
+     },
+     {
+      "collocation": "devil's advocate",
+      "collocationVi": "người cố tình nói ngược, nói ngược",
+      "en": "Let me play devil's advocate for a second.",
+      "vi": "Để tôi cố tình nói ngược một chút nhé.",
+      "grammar": {
+       "structure": "S + play + devil's advocate",
+       "points": [
+        "đi với play, không có mạo từ",
+        "phản biện để thử lập luận"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Patient advocate là người giúp bệnh nhân làm việc với bệnh viện."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "supporter",
+      "nuance": "người ủng hộ",
+      "en": "His supporters filled the hall.",
+      "vi": "Người ủng hộ ông ấy ngồi kín hội trường."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "opponent",
+      "nuance": "người phản đối",
+      "en": "She's an opponent of the plan.",
+      "vi": "Cô ấy là người phản đối kế hoạch."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Trẻ em cần người bênh vực.",
+      "hint": "children, need, số nhiều",
+      "sampleAnswer": "Children need advocates.",
+      "alsoCorrect": [
+       "Kids need advocates."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy là người bảo vệ quyền động vật.",
+      "hint": "animal rights, for",
+      "sampleAnswer": "She's an advocate for animal rights.",
+      "alsoCorrect": [
+       "She is an advocate for animal rights."
+      ]
+     },
+     {
+      "promptVi": "Bạn là người bênh vực tốt nhất của chính mình.",
+      "hint": "your own best",
+      "sampleAnswer": "You are your own best advocate.",
+      "alsoCorrect": [
+       "You're your own best advocate."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "advocacy",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự vận động, bênh vực"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "advocates",
+   "advocated",
+   "advocating"
+  ]
+ }
+]

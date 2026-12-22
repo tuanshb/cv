@@ -1,0 +1,1324 @@
+[
+ {
+  "id": 776,
+  "phrase": "bound to",
+  "level": "B",
+  "type": "collocation",
+  "situations": [
+   "Công việc & học tập",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/baʊnd tə/",
+   "ipaTokens": [
+    {
+     "word": "bound",
+     "ipa": "baʊnd"
+    },
+    {
+     "word": "to",
+     "ipa": "tə"
+    }
+   ],
+   "stressNote": "Nhấn vào bound. Âm d nối nhẹ sang to."
+  },
+  "meanings": [
+   {
+    "vi": "Chắc chắn sẽ xảy ra, khó tránh khỏi",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bị ràng buộc, có nghĩa vụ phải làm gì",
+    "register": "trang trọng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Lời thề đã nói ra trước mặt mọi người, rút lại không được nữa.",
+   "usagePatterns": [
+    {
+     "pattern": "bound to + động từ",
+     "note": "Khó tránh khỏi.",
+     "example": {
+      "en": "Accidents are bound to happen.",
+      "vi": "Tai nạn là chuyện khó tránh.",
+      "grammar": {
+       "structure": "Hiện tại đơn, bound to + động từ",
+       "points": [
+        "accidents: tai nạn",
+        "happen: xảy ra"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "bound to be + tính từ/danh từ",
+     "note": "Chắc chắn là.",
+     "example": {
+      "en": "The kids are bound to be hungry.",
+      "vi": "Tụi nhỏ chắc chắn đang đói.",
+      "grammar": {
+       "structure": "Hiện tại đơn, bound to be + tính từ",
+       "points": [
+        "kids: tụi nhỏ",
+        "hungry: đói"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "feel bound to + động từ",
+     "note": "Thấy mình phải làm.",
+     "example": {
+      "en": "I felt bound to tell the truth.",
+      "vi": "Tôi thấy mình phải nói sự thật.",
+      "grammar": {
+       "structure": "Quá khứ đơn, feel bound to + động từ",
+       "points": [
+        "truth: sự thật",
+        "felt: đã thấy"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Mạnh hơn likely to, gần bằng certain to.",
+    "Hay đi với legally, morally: legally bound to pay."
+   ],
+   "commonMistakes": [
+    "Nói “bound for happen”. Bound for đi với nơi chốn, bound to đi với động từ.",
+    "Lẫn với bounce. Bound đọc là một âm tiết, kết thúc bằng âm d."
+   ],
+   "contrasts": [
+    {
+     "phrase": "bounded by",
+     "difference": "Bounded by là được bao quanh bởi."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "sure to",
+     "nuance": "Chắc chắn sẽ."
+    },
+    {
+     "phrase": "obligated to",
+     "nuance": "Có nghĩa vụ phải."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "unlikely to",
+     "nuance": "Khó mà."
+    },
+    {
+     "phrase": "free to",
+     "nuance": "Tự do làm gì."
+    }
+   ],
+   "collocations": [
+    "bound to happen sooner or later",
+    "legally bound to",
+    "bound to be late",
+    "bound to cause trouble"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Bound là tính từ, không đổi theo thì. Be, feel đổi theo thì."
+  },
+  "examples": [
+   {
+    "en": "A frog that sings opera is bound to be famous.",
+    "vi": "Một con ếch hát opera thì kiểu gì cũng nổi tiếng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề that",
+     "points": [
+      "frog: con ếch",
+      "famous: nổi tiếng"
+     ]
+    }
+   },
+   {
+    "en": "He felt bound to salute every pigeon.",
+    "vi": "Anh ấy thấy mình có bổn phận chào từng con bồ câu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, feel bound to + động từ",
+     "points": [
+      "salute: chào kiểu nhà binh",
+      "pigeon: bồ câu"
+     ]
+    }
+   },
+   {
+    "en": "Free cheese is bound to attract my uncle.",
+    "vi": "Phô mai miễn phí thì chắc chắn dụ được chú tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "attract: thu hút",
+      "uncle: chú"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The judge is legally bound to listen, even to a duck.",
+    "vi": "Theo luật thẩm phán phải lắng nghe, kể cả nghe con vịt.",
+    "grammar": {
+     "structure": "Hiện tại đơn, legally + bound to",
+     "points": [
+      "judge: thẩm phán",
+      "duck: con vịt"
+     ]
+    }
+   },
+   {
+    "en": "Two drummers next door are bound to ruin my nap.",
+    "vi": "Hai tay trống nhà bên chắc chắn sẽ phá giấc ngủ của tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "drummers: tay trống",
+      "ruin: phá hỏng"
+     ]
+    }
+   },
+   {
+    "en": "Isn't a wizard bound to lose his hat sometimes?",
+    "vi": "Phù thuỷ thì thế nào chẳng có lúc làm mất nón?",
+    "grammar": {
+     "structure": "Câu hỏi phủ định với be",
+     "points": [
+      "wizard: phù thuỷ",
+      "hat: cái nón"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn cùng nhà",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Move your glass. The cat is watching it.",
+      "vi": "Dời cái ly đi. Con mèo đang nhìn kìa."
+     },
+     {
+      "speaker": "B",
+      "en": "Relax. She never touches it.",
+      "vi": "Yên tâm. Nó đâu bao giờ đụng."
+     },
+     {
+      "speaker": "A",
+      "en": "It's bound to fall.",
+      "vi": "Kiểu gì cũng rớt cho coi."
+     },
+     {
+      "speaker": "B",
+      "en": "Wow. She pushed you instead.",
+      "vi": "Trời. Nó đẩy bạn chứ không đẩy ly."
+     }
+    ],
+    "grammar": {
+     "structure": "Con mèo và cái ly",
+     "points": [
+      "glass: cái ly",
+      "cat: con mèo"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Problems will certainly come up.",
+     "hint": "Dùng Problems are, come up.",
+     "sampleAnswer": "Problems are bound to come up."
+    },
+    {
+     "prompt": "I thought it was my duty to help them.",
+     "hint": "Dùng I felt, help them.",
+     "sampleAnswer": "I felt bound to help them."
+    },
+    {
+     "prompt": "That joke will definitely upset someone.",
+     "hint": "Dùng That joke is, upset someone.",
+     "sampleAnswer": "That joke is bound to upset someone."
+    }
+   ],
+   "sampleSentences": [
+    "You're bound to like this one.",
+    "It was bound to happen sooner or later."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 777,
+  "phrase": "nerd vs. geek",
+  "level": "B",
+  "type": "other",
+  "situations": [
+   "Công việc & học tập",
+   "Nói về người khác"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/nɝd ˈvɜrsəs ɡik/",
+   "ipaTokens": [
+    {
+     "word": "nerd",
+     "ipa": "nɝd"
+    },
+    {
+     "word": "vs",
+     "ipa": "ˈvɜrsəs"
+    },
+    {
+     "word": "geek",
+     "ipa": "ɡik"
+    }
+   ],
+   "stressNote": "Nhấn vào nerd và geek."
+  },
+  "meanings": [
+   {
+    "vi": "Người mê học thuật, nghiên cứu chuyên sâu",
+    "register": "thân mật",
+    "note": "Nerd nghiêng về học hành, kiến thức."
+   },
+   {
+    "vi": "Tín đồ đam mê công nghệ, văn hóa đại chúng",
+    "register": "thân mật",
+    "note": "Geek nghiêng về sở thích, đồ công nghệ, truyện tranh."
+   }
+  ],
+  "explanation": {
+   "core": "Cùng một tối thứ Bảy. Nerd ngồi đọc sách toán cho vui, geek xếp hàng mua phiên bản giới hạn.",
+   "usagePatterns": [
+    {
+     "pattern": "a + lĩnh vực + nerd",
+     "note": "Mê kiến thức gì.",
+     "example": {
+      "en": "My sister is a history nerd.",
+      "vi": "Chị tôi mê lịch sử lắm.",
+      "grammar": {
+       "structure": "Hiện tại đơn, danh từ + nerd",
+       "points": [
+        "history: lịch sử",
+        "sister: chị"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a + sở thích + geek",
+     "note": "Mê thứ gì.",
+     "example": {
+      "en": "He's a huge comic book geek.",
+      "vi": "Anh ấy mê truyện tranh kinh khủng.",
+      "grammar": {
+       "structure": "Hiện tại đơn, danh từ + geek",
+       "points": [
+        "comic book: truyện tranh",
+        "huge: cực kỳ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "geek/nerd out on/over",
+     "note": "Say sưa với.",
+     "example": {
+      "en": "We geeked out over old cameras.",
+      "vi": "Tụi tôi say sưa nói về máy ảnh cũ.",
+      "grammar": {
+       "structure": "Quá khứ đơn, over + danh từ",
+       "points": [
+        "cameras: máy ảnh",
+        "old: cũ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ngày xưa là lời chê. Giờ nhiều người tự nhận với vẻ tự hào.",
+    "Ranh giới giữa hai từ khá mờ, mỗi người hiểu mỗi khác."
+   ],
+   "commonMistakes": [
+    "Gọi người lạ là nerd để khen. Với người chưa thân, từ này vẫn có thể bị hiểu là chê."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dork",
+     "difference": "Dork là người vụng về, ngố ngố, không liên quan tới kiến thức."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "bookworm",
+     "nuance": "Mọt sách."
+    },
+    {
+     "phrase": "enthusiast",
+     "nuance": "Người đam mê, nghe trang trọng hơn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "jock",
+     "nuance": "Dân thể thao ở trường."
+    },
+    {
+     "phrase": "a casual fan",
+     "nuance": "Người chỉ thích vừa vừa."
+    }
+   ],
+   "collocations": [
+    "a total nerd",
+    "a tech geek",
+    "a science nerd",
+    "geek out over something"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "nerd",
+    "nerds",
+    "nerdy",
+    "geek",
+    "geeks",
+    "geeked",
+    "geeky"
+   ],
+   "grammarNote": "Danh từ đếm được. Tính từ là nerdy, geeky."
+  },
+  "examples": [
+   {
+    "en": "The math nerd counted the stairs and thanked each one.",
+    "vi": "Dân mê toán đếm từng bậc thang rồi cảm ơn từng bậc.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "stairs: bậc thang",
+      "counted: đếm"
+     ]
+    }
+   },
+   {
+    "en": "A cheese geek cried at our picnic.",
+    "vi": "Một tín đồ phô mai đã khóc ở buổi dã ngoại của tụi tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "cheese: phô mai",
+      "picnic: buổi dã ngoại"
+     ]
+    }
+   },
+   {
+    "en": "Two nerds argued about commas until sunrise.",
+    "vi": "Hai người mê chữ nghĩa cãi nhau về dấu phẩy tới sáng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, until + danh từ",
+     "points": [
+      "commas: dấu phẩy",
+      "sunrise: bình minh"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I'm geeky enough to name my robot vacuum.",
+    "vi": "Tôi mê công nghệ tới mức đặt tên cho con rô bốt hút bụi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, tính từ + enough to",
+     "points": [
+      "robot: rô bốt",
+      "vacuum: máy hút bụi"
+     ]
+    }
+   },
+   {
+    "en": "Grandma is a weather nerd. She predicted soup.",
+    "vi": "Bà mê thời tiết lắm. Bà dự báo hôm nay có súp.",
+    "grammar": {
+     "structure": "Hiện tại đơn, quá khứ đơn",
+     "points": [
+      "weather: thời tiết",
+      "predicted: dự báo"
+     ]
+    }
+   },
+   {
+    "en": "Is a geek with a library card also a nerd?",
+    "vi": "Tín đồ công nghệ có thẻ thư viện thì có tính là mọt sách không?",
+    "grammar": {
+     "structure": "Câu hỏi với be",
+     "points": [
+      "library card: thẻ thư viện",
+      "also: cũng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You spent Saturday at a museum? Nerd.",
+      "vi": "Chị ở bảo tàng nguyên thứ Bảy hả? Mọt sách."
+     },
+     {
+      "speaker": "B",
+      "en": "You slept outside a store for a phone. Geek.",
+      "vi": "Em ngủ ngoài cửa tiệm để mua điện thoại. Tín đồ công nghệ."
+     },
+     {
+      "speaker": "A",
+      "en": "Fine. Was there a dinosaur?",
+      "vi": "Thôi được. Có khủng long không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes. And it has an app!",
+      "vi": "Có. Mà nó còn có ứng dụng nữa!"
+     }
+    ],
+    "grammar": {
+     "structure": "Thứ Bảy",
+     "points": [
+      "museum: bảo tàng",
+      "dinosaur: khủng long"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She loves studying science more than anything.",
+     "hint": "Dùng She's a science, chọn nerd hoặc geek.",
+     "sampleAnswer": "She's a science nerd."
+    },
+    {
+     "prompt": "He knows everything about gadgets and games.",
+     "hint": "Dùng He's a gaming, chọn nerd hoặc geek.",
+     "sampleAnswer": "He's a gaming geek."
+    },
+    {
+     "prompt": "We talked excitedly about space movies all night.",
+     "hint": "Dùng We, out over space movies all night, quá khứ.",
+     "sampleAnswer": "We geeked out over space movies all night."
+    }
+   ],
+   "sampleSentences": [
+    "I'm a bit of a grammar nerd.",
+    "My brother is a total tech geek."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 778,
+  "phrase": "it doesn't measure up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ý kiến, đồng ý / từ chối",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɪt ˈdʌzənt ˈmɛʒɚ ʌp/",
+   "ipaTokens": [
+    {
+     "word": "it",
+     "ipa": "ɪt"
+    },
+    {
+     "word": "doesn't",
+     "ipa": "ˈdʌzənt"
+    },
+    {
+     "word": "measure",
+     "ipa": "ˈmɛʒɚ"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào âm tiết đầu của measure và up."
+  },
+  "meanings": [
+   {
+    "vi": "Không đạt yêu cầu, không đủ tiêu chuẩn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Áp cây thước vào, vạch đỏ ở trên kia, còn nó mới tới lưng chừng.",
+   "usagePatterns": [
+    {
+     "pattern": "It doesn't measure up.",
+     "note": "Chưa đạt.",
+     "example": {
+      "en": "I tried the new recipe. It doesn't measure up.",
+      "vi": "Tôi thử công thức mới rồi. Chưa đạt.",
+      "grammar": {
+       "structure": "Quá khứ đơn, hiện tại đơn phủ định",
+       "points": [
+        "recipe: công thức nấu ăn",
+        "new: mới"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "It doesn't measure up to + chuẩn",
+     "note": "Không bằng cái gì.",
+     "example": {
+      "en": "It doesn't measure up to the first movie.",
+      "vi": "Phần này không bằng phim đầu.",
+      "grammar": {
+       "structure": "Hiện tại đơn phủ định, to + danh từ",
+       "points": [
+        "first: đầu tiên",
+        "movie: phim"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay so với kỳ vọng, tiêu chuẩn, bản cũ, người đi trước.",
+    "Nói về người thì khá nặng: He doesn't measure up."
+   ],
+   "commonMistakes": [
+    "Nói “measure up with”. Dùng measure up to."
+   ],
+   "contrasts": [
+    {
+     "phrase": "measure",
+     "difference": "Measure là đo. Measure up mới là đạt chuẩn."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "fall short",
+     "nuance": "Không đạt."
+    },
+    {
+     "phrase": "not be good enough",
+     "nuance": "Chưa đủ tốt."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "make the grade",
+     "nuance": "Đạt chuẩn."
+    },
+    {
+     "phrase": "exceed expectations",
+     "nuance": "Vượt mong đợi."
+    }
+   ],
+   "collocations": [
+    "it doesn't measure up to the original",
+    "it still doesn't measure up",
+    "sadly, it doesn't measure up",
+    "it doesn't measure up to the hype"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "doesn't measure up",
+    "don't measure up",
+    "didn't measure up",
+    "measure up",
+    "measures up",
+    "measured up"
+   ],
+   "grammarNote": "Động từ có quy tắc: measure, measured. Hay dùng ở phủ định."
+  },
+  "examples": [
+   {
+    "en": "I own a fake volcano. It doesn't measure up to a real one.",
+    "vi": "Tôi có cái núi lửa giả. Nó không bằng núi lửa thật.",
+    "grammar": {
+     "structure": "Hiện tại đơn phủ định",
+     "points": [
+      "fake: giả",
+      "volcano: núi lửa"
+     ]
+    }
+   },
+   {
+    "en": "My singing didn't measure up to the kettle.",
+    "vi": "Giọng hát của tôi không bằng cái ấm đun nước.",
+    "grammar": {
+     "structure": "Quá khứ đơn phủ định",
+     "points": [
+      "singing: việc hát",
+      "kettle: ấm đun nước"
+     ]
+    }
+   },
+   {
+    "en": "Most sandwiches don't measure up to Aunt Rosa's.",
+    "vi": "Đa số bánh mì không bì được với bánh của dì Rosa.",
+    "grammar": {
+     "structure": "Hiện tại đơn phủ định, sở hữu cách",
+     "points": [
+      "most: đa số",
+      "aunt: dì"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The hamster applied to be a guard dog, but he didn't measure up.",
+    "vi": "Con hamster xin làm chó giữ nhà, mà không đạt tiêu chuẩn.",
+    "grammar": {
+     "structure": "Quá khứ đơn phủ định",
+     "points": [
+      "applied: nộp đơn",
+      "guard dog: chó giữ nhà"
+     ]
+    }
+   },
+   {
+    "en": "As a boat, it doesn't measure up. As a bathtub, it's lovely.",
+    "vi": "Làm thuyền thì nó không đạt. Làm bồn tắm thì tuyệt.",
+    "grammar": {
+     "structure": "As + danh từ, hiện tại đơn",
+     "points": [
+      "bathtub: bồn tắm",
+      "boat: thuyền"
+     ]
+    }
+   },
+   {
+    "en": "Does my mustache measure up, or should I draw more?",
+    "vi": "Ria mép của tôi đạt chưa hay phải vẽ thêm?",
+    "grammar": {
+     "structure": "Câu hỏi với does và should",
+     "points": [
+      "mustache: ria mép",
+      "draw: vẽ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai giám khảo cuộc thi bánh",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "What do you think of pie number three?",
+      "vi": "Anh thấy bánh số ba sao?"
+     },
+     {
+      "speaker": "B",
+      "en": "It doesn't measure up. The crust is like wood.",
+      "vi": "Không đạt. Vỏ bánh cứng như gỗ."
+     },
+     {
+      "speaker": "A",
+      "en": "You're biting the table.",
+      "vi": "Anh đang cắn cái bàn đó."
+     },
+     {
+      "speaker": "B",
+      "en": "Then the table is out.",
+      "vi": "Vậy thì loại cái bàn."
+     }
+    ],
+    "grammar": {
+     "structure": "Chấm bánh",
+     "points": [
+      "pie: bánh nướng",
+      "crust: vỏ bánh"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "This hotel isn't as good as the last one.",
+     "hint": "Dùng This hotel, to the last one.",
+     "sampleAnswer": "This hotel doesn't measure up to the last one."
+    },
+    {
+     "prompt": "His work wasn't good enough.",
+     "hint": "Dùng His work, quá khứ.",
+     "sampleAnswer": "His work didn't measure up."
+    },
+    {
+     "prompt": "I like it, but it's not as good as yours.",
+     "hint": "Dùng I like it, but it, to yours.",
+     "sampleAnswer": "I like it, but it doesn't measure up to yours."
+    }
+   ],
+   "sampleSentences": [
+    "Sorry, it just doesn't measure up.",
+    "It doesn't measure up to our standards."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 779,
+  "phrase": "make a pitch (for something/somebody)",
+  "level": "B",
+  "type": "collocation",
+  "situations": [
+   "Công việc & học tập",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/meɪk ə pɪtʃ fɚ ˈsʌmθɪŋ ˈsʌmbədi/",
+   "ipaTokens": [
+    {
+     "word": "make",
+     "ipa": "meɪk"
+    },
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "pitch",
+     "ipa": "pɪtʃ"
+    },
+    {
+     "word": "for",
+     "ipa": "fɚ"
+    },
+    {
+     "word": "something",
+     "ipa": "ˈsʌmθɪŋ"
+    },
+    {
+     "word": "somebody",
+     "ipa": "ˈsʌmbədi"
+    }
+   ],
+   "stressNote": "Nhấn vào pitch. Phần trong ngoặc là chỗ thay từ."
+  },
+  "meanings": [
+   {
+    "vi": "Thuyết trình chào hàng, kêu gọi vốn",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Vận động, kêu gọi ủng hộ, quảng bá",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đứng lên giữa bữa cơm gia đình, gõ nhẹ vào ly, xin một lá phiếu cho chuyến đi biển.",
+   "usagePatterns": [
+    {
+     "pattern": "make a pitch to + người",
+     "note": "Chào hàng với ai.",
+     "example": {
+      "en": "We made a pitch to three investors.",
+      "vi": "Tụi tôi thuyết trình gọi vốn với ba nhà đầu tư.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + người",
+       "points": [
+        "investors: nhà đầu tư",
+        "made: đã làm"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "make a pitch for + điều muốn",
+     "note": "Vận động cho.",
+     "example": {
+      "en": "She made a pitch for longer weekends.",
+      "vi": "Cô ấy vận động cho cuối tuần dài hơn.",
+      "grammar": {
+       "structure": "Quá khứ đơn, for + danh từ",
+       "points": [
+        "longer: dài hơn",
+        "weekends: cuối tuần"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Bài chào hàng cực ngắn gọi là an elevator pitch.",
+    "Dùng cho cả chuyện nhỏ trong nhà lẫn vận động tranh cử."
+   ],
+   "commonMistakes": [
+    "Nói “do a pitch for”. Quen tai nhất là make a pitch. Trong giới khởi nghiệp còn nói give a pitch."
+   ],
+   "contrasts": [
+    {
+     "phrase": "pitch in",
+     "difference": "Pitch in là góp sức làm chung."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "sell an idea",
+     "nuance": "Thuyết phục người khác về ý tưởng."
+    },
+    {
+     "phrase": "campaign for",
+     "nuance": "Vận động cho."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "turn down an offer",
+     "nuance": "Từ chối lời đề nghị."
+    },
+    {
+     "phrase": "argue against",
+     "nuance": "Lập luận chống lại."
+    }
+   ],
+   "collocations": [
+    "make a pitch for more money",
+    "make a pitch to investors",
+    "make a strong pitch",
+    "make one last pitch"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "make a pitch",
+    "made a pitch",
+    "makes a pitch",
+    "making a pitch",
+    "made one last pitch",
+    "made a strong pitch",
+    "make a pitch for"
+   ],
+   "grammarNote": "Make bất quy tắc: make, made, made."
+  },
+  "examples": [
+   {
+    "en": "My son made a pitch for a pony with nine charts.",
+    "vi": "Con trai tôi thuyết phục cả nhà mua ngựa con bằng chín cái biểu đồ.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "pony: ngựa con",
+      "charts: biểu đồ"
+     ]
+    }
+   },
+   {
+    "en": "The dentist makes a pitch for floss at every party.",
+    "vi": "Bữa tiệc nào ông nha sĩ cũng quảng bá chỉ nha khoa.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "dentist: nha sĩ",
+      "floss: chỉ nha khoa"
+     ]
+    }
+   },
+   {
+    "en": "He made a pitch to the bank for a store that sells holes.",
+    "vi": "Anh ấy xin ngân hàng vốn mở tiệm bán lỗ thủng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề that",
+     "points": [
+      "holes: cái lỗ",
+      "bank: ngân hàng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma is making a pitch for bingo at weddings.",
+    "vi": "Bà đang vận động đưa trò lô tô vào đám cưới.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "bingo: trò lô tô",
+      "weddings: đám cưới"
+     ]
+    }
+   },
+   {
+    "en": "I made one last pitch for pizza, and democracy won.",
+    "vi": "Tôi vận động lần cuối cho món pizza, và dân chủ đã thắng.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "last: cuối cùng",
+      "democracy: dân chủ"
+     ]
+    }
+   },
+   {
+    "en": "Can a cat make a pitch for a second breakfast?",
+    "vi": "Mèo có được vận động xin bữa sáng thứ hai không?",
+    "grammar": {
+     "structure": "Câu hỏi với can",
+     "points": [
+      "second: thứ hai",
+      "breakfast: bữa sáng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai cha con",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Dad, I'd like to make a pitch for a bigger allowance.",
+      "vi": "Bố, con muốn thuyết phục bố tăng tiền tiêu vặt."
+     },
+     {
+      "speaker": "B",
+      "en": "You have slides?",
+      "vi": "Con có cả trang trình chiếu hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "Slide one is a picture of you smiling.",
+      "vi": "Trang một là hình bố đang cười."
+     },
+     {
+      "speaker": "B",
+      "en": "That's an old picture.",
+      "vi": "Hình đó cũ rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Xin tăng tiền tiêu vặt",
+     "points": [
+      "allowance: tiền tiêu vặt",
+      "slides: trang trình chiếu"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He tried to sell his idea to the boss.",
+     "hint": "Dùng He, for his idea to the boss, quá khứ.",
+     "sampleAnswer": "He made a pitch for his idea to the boss."
+    },
+    {
+     "prompt": "We're trying to get support for a new park.",
+     "hint": "Dùng We're, for a new park, tiếp diễn.",
+     "sampleAnswer": "We're making a pitch for a new park."
+    },
+    {
+     "prompt": "The company presented its product to investors.",
+     "hint": "Dùng The company, to investors, quá khứ.",
+     "sampleAnswer": "The company made a pitch to investors."
+    }
+   ],
+   "sampleSentences": [
+    "I'd like to make a pitch for pizza tonight.",
+    "She made a pitch for a pay raise."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 780,
+  "phrase": "writer's block",
+  "level": "B",
+  "type": "collocation",
+  "situations": [
+   "Công việc & học tập"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈraɪtɚz blɑk/",
+   "ipaTokens": [
+    {
+     "word": "writer's",
+     "ipa": "ˈraɪtɚz"
+    },
+    {
+     "word": "block",
+     "ipa": "blɑk"
+    }
+   ],
+   "stressNote": "Nhấn vào âm tiết đầu của writer's và block."
+  },
+  "meanings": [
+   {
+    "vi": "Chứng bí chữ, bí ý tưởng khi viết",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Con trỏ nhấp nháy trên trang trắng, ly cà phê thứ tư nguội ngắt, chưa có chữ nào.",
+   "usagePatterns": [
+    {
+     "pattern": "have writer's block",
+     "note": "Bị bí chữ.",
+     "example": {
+      "en": "I have writer's block again.",
+      "vi": "Tôi lại bí chữ rồi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, không có a",
+       "points": [
+        "again: lại",
+        "have: bị"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "get over/through writer's block",
+     "note": "Vượt qua lúc bí.",
+     "example": {
+      "en": "Walking helps me get over writer's block.",
+      "vi": "Đi bộ giúp tôi hết bí chữ.",
+      "grammar": {
+       "structure": "V-ing làm chủ ngữ, help + người + động từ",
+       "points": [
+        "walking: đi bộ",
+        "helps: giúp"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho cả viết nhạc, viết luận, viết thư, viết lời chúc.",
+    "Hoạ sĩ bí ý thì nói artist's block."
+   ],
+   "commonMistakes": [
+    "Thêm a: “I have a writer's block”. Cụm này không đếm được, không dùng a.",
+    "Quên dấu sở hữu. Viết đúng là writer's block."
+   ],
+   "contrasts": [
+    {
+     "phrase": "roadblock",
+     "difference": "Roadblock là chướng ngại vật trên đường."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "run out of ideas",
+     "nuance": "Cạn ý tưởng."
+    },
+    {
+     "phrase": "draw a blank",
+     "nuance": "Đầu óc trống rỗng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "be on a roll",
+     "nuance": "Đang vào đà."
+    },
+    {
+     "phrase": "feel inspired",
+     "nuance": "Thấy có cảm hứng."
+    }
+   ],
+   "collocations": [
+    "suffer from writer's block",
+    "a bad case of writer's block",
+    "beat writer's block",
+    "get over writer's block"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Danh từ không đếm được, không có a, không có số nhiều."
+  },
+  "examples": [
+   {
+    "en": "I had writer's block, so my novel is one very good word.",
+    "vi": "Tôi bị bí chữ, nên tiểu thuyết của tôi là một từ rất hay.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "novel: tiểu thuyết",
+      "word: từ"
+     ]
+    }
+   },
+   {
+    "en": "She cured her writer's block by locking the fridge.",
+    "vi": "Cô ấy chữa chứng bí chữ bằng cách khoá tủ lạnh.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + V-ing",
+     "points": [
+      "cured: chữa khỏi",
+      "fridge: tủ lạnh"
+     ]
+    }
+   },
+   {
+    "en": "Santa has writer's block, and the list just says \"socks.\"",
+    "vi": "Ông già Noel bí chữ, danh sách chỉ ghi “vớ”.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "list: danh sách",
+      "socks: vớ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Writer's block is worse when your cat types faster.",
+    "vi": "Bí chữ còn khổ hơn khi con mèo gõ phím lẹ hơn bạn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so sánh hơn",
+     "points": [
+      "types: gõ phím",
+      "faster: nhanh hơn"
+     ]
+    }
+   },
+   {
+    "en": "The birthday card stayed empty for a week from writer's block.",
+    "vi": "Tấm thiệp sinh nhật để trống cả tuần vì bí chữ.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "card: tấm thiệp",
+      "empty: trống"
+     ]
+    }
+   },
+   {
+    "en": "Can you get writer's block on a grocery list?",
+    "vi": "Viết danh sách đi chợ mà cũng bí chữ được hả?",
+    "grammar": {
+     "structure": "Câu hỏi với can",
+     "points": [
+      "grocery: đồ đi chợ",
+      "list: danh sách"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn ở thư viện",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How's the essay going?",
+      "vi": "Bài luận tới đâu rồi?"
+     },
+     {
+      "speaker": "B",
+      "en": "I've got writer's block. I only have a title.",
+      "vi": "Tôi bí chữ. Mới có mỗi cái tựa đề."
+     },
+     {
+      "speaker": "A",
+      "en": "What's the title?",
+      "vi": "Tựa đề gì?"
+     },
+     {
+      "speaker": "B",
+      "en": "\"Essay.\"",
+      "vi": "“Bài luận”."
+     }
+    ],
+    "grammar": {
+     "structure": "Viết luận",
+     "points": [
+      "essay: bài luận",
+      "title: tựa đề"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I can't think of anything to write.",
+     "hint": "Dùng I have.",
+     "sampleAnswer": "I have writer's block."
+    },
+    {
+     "prompt": "He couldn't write for months.",
+     "hint": "Dùng He had, for months.",
+     "sampleAnswer": "He had writer's block for months."
+    },
+    {
+     "prompt": "Music helps her when she can't write.",
+     "hint": "Dùng Music helps her get over.",
+     "sampleAnswer": "Music helps her get over writer's block."
+    }
+   ],
+   "sampleSentences": [
+    "I've had writer's block all week.",
+    "Coffee is my cure for writer's block."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

@@ -126,5 +126,6 @@ describe('kiểm tra dữ liệu', () => {
       '2101-2200.json',
     ])
     expect(buildCollection(src)).toEqual(buildCollection(src))
-  })
+    // Dựng toàn bộ dữ liệu hai lần, càng nhiều bài càng lâu
+  }, 30_000)
 })

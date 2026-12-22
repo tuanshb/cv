@@ -7,7 +7,6 @@ import { PhraseCard } from '../components/PhraseCard'
 import { SearchBox } from '../components/SearchBox'
 import { useLessonStack } from '../hooks/useLessonStack'
 import { useSetting } from '../hooks/useSetting'
-import { useStars } from '../hooks/useStars'
 import {
   applyFilters,
   facetCounts,
@@ -25,6 +24,8 @@ interface Props {
   meta: CollectionMeta
   entries: PhraseEntry[]
   showIpa: boolean
+  stars: ReadonlySet<number>
+  onToggleStar: (id: number) => void
 }
 
 const isPageSize = (v: unknown): v is number => (PAGE_SIZES as readonly unknown[]).includes(v)
@@ -45,13 +46,12 @@ function filterGuard(meta: CollectionMeta) {
   }
 }
 
-export function ListPage({ collectionId, meta, entries, showIpa }: Props) {
+export function ListPage({ collectionId, meta, entries, showIpa, stars, onToggleStar }: Props) {
   const [query, setQuery] = useState('')
   const [filters, setFilters] = useSetting(`filters:${collectionId}`, NO_FILTERS, filterGuard(meta))
   const [size, setSize] = useSetting('pageSize', DEFAULT_PAGE_SIZE, isPageSize)
   const [columns, setColumns] = useSetting<1 | 2>('columns', 2, isColumns)
   const [offset, setOffset] = useState(0)
-  const { stars, toggle, failed } = useStars(collectionId)
   const listTop = useRef<HTMLDivElement>(null)
 
   const deferredQuery = useDeferredValue(query)
@@ -93,11 +93,6 @@ export function ListPage({ collectionId, meta, entries, showIpa }: Props) {
         }}
       />
 
-      {failed && (
-        <p role="alert" className="mt-2 rounded-lg bg-[#fde8d7] px-3 py-2 text-sm text-[#8a4a0c]">
-          Trình duyệt đang chặn lưu dữ liệu, nên sao sẽ mất khi đóng trang.
-        </p>
-      )}
       {showIpa && lessonCount < entries.length && (
         <p className="mt-2 text-sm text-muted">
           Mới có IPA cho {formatNumber(lessonCount)} / {formatNumber(entries.length)} cụm. Các cụm khác
@@ -110,7 +105,7 @@ export function ListPage({ collectionId, meta, entries, showIpa }: Props) {
         className="mt-2 flex scroll-mt-[calc(4rem+env(safe-area-inset-top))] flex-wrap items-center justify-between gap-x-4 gap-y-2"
       >
         <p role="status" className="text-sm text-soft tabular-nums">
-          <strong className="text-navy">{formatNumber(results.length)}</strong> /{' '}
+          <strong className="text-heading">{formatNumber(results.length)}</strong> /{' '}
           {formatNumber(entries.length)} cụm phù hợp
         </p>
         <div className="flex items-center gap-3">
@@ -164,7 +159,7 @@ export function ListPage({ collectionId, meta, entries, showIpa }: Props) {
                 levelLabel={levelLabels.get(entry.level) ?? entry.level}
                 starred={stars.has(entry.id)}
                 showIpa={showIpa}
-                onToggleStar={toggle}
+                onToggleStar={onToggleStar}
                 onOpen={open}
               />
             ))}
@@ -179,7 +174,7 @@ export function ListPage({ collectionId, meta, entries, showIpa }: Props) {
           entries={entries}
           visits={visits}
           stars={stars}
-          onToggleStar={toggle}
+          onToggleStar={onToggleStar}
           onPush={push}
           onMove={move}
           onBack={back}

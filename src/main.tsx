@@ -1,7 +1,12 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { App } from './App'
+import { registerServiceWorker } from './lib/offline'
+import { startTheme } from './lib/theme'
 import './index.css'
+
+startTheme()
+registerServiceWorker()
 
 const root = document.getElementById('root')
 if (!root) throw new Error('Thiếu phần tử #root')

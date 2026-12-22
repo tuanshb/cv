@@ -14,7 +14,7 @@ interface Props {
 function Wordmark({ name }: { name: string }) {
   const cut = name.lastIndexOf(' ') + 1
   return (
-    <span className="truncate text-lg font-extrabold tracking-tight text-navy sm:text-xl">
+    <span className="truncate text-lg font-extrabold tracking-tight text-heading sm:text-xl">
       {name.slice(0, cut)}
       <span className="text-brand-red">{name.slice(cut)}</span>
     </span>
@@ -55,7 +55,9 @@ export function CollectionMenu({ collections, current, onSelect }: Props) {
           onClick={() => setOpen(!open)}
           className="flex h-11 max-w-full items-center gap-2 rounded-lg"
         >
-          <Flag />
+          <span className="max-sm:hidden">
+            <Flag />
+          </span>
           <Wordmark name={current?.name ?? 'Everyday American'} />
           <ChevronDown className="size-4 shrink-0 text-muted" aria-hidden="true" />
         </button>
@@ -78,11 +80,11 @@ export function CollectionMenu({ collections, current, onSelect }: Props) {
                   className={`flex w-full items-start gap-2 rounded-lg px-3 py-2.5 text-left ${active ? 'bg-tint' : ''}`}
                 >
                   <Check
-                    className={`mt-0.5 size-4 shrink-0 text-navy ${active ? '' : 'invisible'}`}
+                    className={`mt-0.5 size-4 shrink-0 text-heading ${active ? '' : 'invisible'}`}
                     aria-hidden="true"
                   />
                   <span>
-                    <span className={`block font-bold ${ready ? 'text-navy' : 'text-muted'}`}>
+                    <span className={`block font-bold ${ready ? 'text-heading' : 'text-muted'}`}>
                       {c.name}
                     </span>
                     <span className="block text-sm text-muted">

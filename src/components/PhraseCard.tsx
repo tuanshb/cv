@@ -36,7 +36,7 @@ export const PhraseCard = memo(function PhraseCard({
             </span>
           )}
         </div>
-        <h2 lang="en" className="mt-1 text-lg leading-snug font-bold break-words text-navy">
+        <h2 lang="en" className="mt-1 text-lg leading-snug font-bold break-words text-heading">
           {/* Vùng bấm của nút phủ cả thẻ; nút sao và loa nằm trên lớp này. */}
           <button
             type="button"

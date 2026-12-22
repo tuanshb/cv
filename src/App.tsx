@@ -1,9 +1,11 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Header } from './components/Header'
+import { SettingsDialog } from './components/SettingsDialog'
+import { useFlashcardRoute } from './hooks/useFlashcardRoute'
 import { useSetting } from './hooks/useSetting'
 import { loadCollection, loadCollections } from './lib/data'
 import type { CollectionInfo, CollectionMeta, PhraseEntry } from './lib/types'
-import { ListPage } from './pages/ListPage'
+import { Workspace } from './pages/Workspace'
 
 interface Loaded {
   collections: CollectionInfo[]
@@ -26,6 +28,8 @@ async function load(collectionId: string): Promise<Loaded> {
 export function App() {
   const [collectionId, setCollectionId] = useSetting('collection', 'everyday-american', isString)
   const [showIpa, setShowIpa] = useSetting('showIpa', false, isBoolean)
+  const [settings, setSettings] = useState(false)
+  const flashcards = useFlashcardRoute()
   const [data, setData] = useState<Loaded | null>(null)
   const [failed, setFailed] = useState(false)
   const [attempt, setAttempt] = useState(0)
@@ -57,14 +61,17 @@ export function App() {
         onSelect={setCollectionId}
         showIpa={showIpa}
         onToggleIpa={() => setShowIpa(!showIpa)}
+        onFlashcards={() => flashcards.enter(1)}
+        onSettings={() => setSettings(true)}
       />
       {data ? (
-        <ListPage
+        <Workspace
           key={data.current.id}
           collectionId={data.current.id}
           meta={data.meta}
           entries={data.entries}
           showIpa={showIpa}
+          flashcards={flashcards}
         />
       ) : (
         <main className="px-4 py-20 text-center text-muted">
@@ -84,6 +91,7 @@ export function App() {
           )}
         </main>
       )}
+      {settings && <SettingsDialog onClose={() => setSettings(false)} />}
     </div>
   )
 }

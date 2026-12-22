@@ -14,6 +14,65 @@
   --color-link: #1c5d94;
   --color-ipa: #14754c;
   --color-star: #d98a12;
+  --color-heading: #123a63;
+  --color-number: #d3102e;
+  --color-own: #c8102e;
+  --color-bubble: #dcebfa;
+  --color-answer: #eef7f1;
+  --color-hint: #fff8e8;
+  --color-hint-line: #e8c87a;
+  --color-chip: #eef5fc;
+  --color-chip-line: #a9cbe8;
+  --color-green-soft: #dff5ea;
+  --color-green-deep: #14714a;
+  --color-amber-soft: #fdf0d5;
+  --color-amber-deep: #8a5f0e;
+  --color-orange-soft: #fde8d7;
+  --color-orange-deep: #8f4d0c;
+  --color-violet-soft: #ece5fd;
+  --color-violet-deep: #6237c4;
+  --color-blue-soft: #e1eefb;
+}
+
+/* data-theme luôn được đặt bởi lib/theme.ts, kể cả khi theo cài đặt của máy. */
+:root {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-page: #0a1626;
+  --color-surface: #12263f;
+  --color-line: #2a4260;
+  --color-ink: #e4edf6;
+  --color-soft: #c2d1e0;
+  --color-muted: #9bb0c5;
+  --color-navy: #2a66a6;
+  --color-tint: #1b3453;
+  --color-brand-red: #ff7a6b;
+  --color-link: #8cc3f2;
+  --color-ipa: #5fd3a0;
+  --color-star: #f2b544;
+  --color-heading: #dbe9f7;
+  --color-own: #ff8b97;
+  --color-bubble: #1d4168;
+  --color-answer: #14392f;
+  --color-hint: #33290f;
+  --color-hint-line: #8a6d2a;
+  --color-chip: #193a5c;
+  --color-chip-line: #3a6793;
+  --color-green-soft: #143f30;
+  --color-green-deep: #7fe0b3;
+  --color-amber-soft: #43340f;
+  --color-amber-deep: #f3cd7c;
+  --color-orange-soft: #4a2c12;
+  --color-orange-deep: #f7b785;
+  --color-violet-soft: #33265c;
+  --color-violet-deep: #c9b5ff;
+  --color-blue-soft: #1a3d61;
+}
+/* Nút IPA đang bật có chữ trắng nên cần nền đậm hơn chữ IPA. */
+:root {
+  --ipa-on: #14754c;
 }
 
 @layer base {

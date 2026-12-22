@@ -33,7 +33,7 @@ export interface GrammarSource {
 }
 
 /** Số chủ điểm mỗi cấp chủ dự án đã chốt. */
-const EXPECTED: Record<string, number> = { A: 47, B: 33, C: 13 }
+const EXPECTED: Record<string, number> = { A1: 18, A2: 29, B1: 16, B2: 17, C1: 13 }
 /** Từ vựng gắn trong ví dụ không được khó hơn cấp của chủ điểm. */
 const VOCAB_LEVELS: Record<string, string[]> = {
   A: ['A1', 'A2'],
@@ -111,7 +111,7 @@ export function checkGrammarLesson(l: GrammarLessonSource, src: Pick<GrammarSour
       for (const w of x.words) {
         const found = src.vocab.get(w.toLowerCase())
         if (!found) err(`"${w}" không có trong Vocab 5000`)
-        else if (!VOCAB_LEVELS[topic.level]?.includes(found.level)) err(`"${w}" (${found.level}) quá khó cho cấp ${topic.level}`)
+        else if (!VOCAB_LEVELS[topic.level.charAt(0)]?.includes(found.level)) err(`"${w}" (${found.level}) quá khó cho cấp ${topic.level}`)
       }
     }
     count('mistakes', l.mistakes, 3, 5)

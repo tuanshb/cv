@@ -15,10 +15,10 @@ const files = buildGrammar(src)
 const entries = JSON.parse(files['index.json'] ?? '[]') as PhraseEntry[]
 
 describe('danh mục ngữ pháp', () => {
-  it('đủ 93 chủ điểm: A 47, B 33, C 13', () => {
+  it('đủ 93 chủ điểm: A1 18, A2 29, B1 16, B2 17, C1 13', () => {
     expect(checkGrammar(src)).toEqual([])
     expect(src.topics).toHaveLength(93)
-    expect(checkTopics({ ...src, topics: src.topics.slice(0, 92) }).join()).toContain('Cấp C: có 12')
+    expect(checkTopics({ ...src, topics: src.topics.slice(0, 92) }).join()).toContain('Cấp C1: có 12')
   })
   it('tìm được bằng tên tiếng Việt không dấu và tên tiếng Anh', () => {
     const items = toSearchable(entries)
@@ -94,7 +94,7 @@ describe('chấm AI và thống kê', () => {
     const stats = computeStats(entries, rows, 1)
     expect(stats.grammar.fill).toEqual({ tries: 4, ok: 4 })
     expect(stats.grammar.translate).toEqual({ tries: 2, ok: 1 })
-    expect(stats.levels.map((l) => [l.id, l.learned, l.total])).toEqual([['A', 0, 47], ['B', 1, 33], ['C', 0, 13]])
+    expect(stats.levels.map((l) => [l.id, l.learned, l.total])).toEqual([['A1', 0, 18], ['A2', 0, 29], ['B1', 1, 16], ['B2', 0, 17], ['C1', 0, 13]])
     expect(taskTypeAt(6)).toBe('rewrite')
   })
 })

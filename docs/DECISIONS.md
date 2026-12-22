@@ -99,3 +99,4 @@
 - **Flashcard ngữ pháp** có tên chủ điểm ở mặt trước, lý thuyết, ví dụ và lỗi thường gặp ở mặt sau. Chỉ gồm chủ điểm đã có bài.
 - **Từ dưới câu ví dụ mở thẳng bài của Vocab 5000**, bấm quay lại thì về đúng chỗ đang đọc. Từ không được khó hơn cấp của chủ điểm.
 - **Chưa làm:** gắn thẻ chủ điểm ngữ pháp vào câu ví dụ của Everyday American và Vocab 5000.
+- **Chủ điểm gắn nhãn A1 đến C1 như Vocab 5000**, theo yêu cầu của Hien, thay cho A, B, C trong đặc tả. Mức A tách thành A1 và A2, mức B thành B1 và B2, mức C thành C1; số thứ tự học giữ nguyên. Đặc tả không ghi mức chi tiết nên ranh giới do Claude xếp theo độ khó thường gặp trong khung CEFR.

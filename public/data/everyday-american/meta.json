@@ -1,0 +1,63 @@
+{
+  "version": "dab076b5575d",
+  "total": 2106,
+  "levels": [
+    {
+      "id": "A",
+      "label": "Cơ bản"
+    },
+    {
+      "id": "B",
+      "label": "Trung cấp"
+    },
+    {
+      "id": "C",
+      "label": "Nâng cao"
+    }
+  ],
+  "types": [
+    {
+      "id": "phrasal-verb",
+      "label": "Phrasal verb"
+    },
+    {
+      "id": "idiom",
+      "label": "Thành ngữ"
+    },
+    {
+      "id": "slang",
+      "label": "Tiếng lóng"
+    },
+    {
+      "id": "collocation",
+      "label": "Collocation"
+    },
+    {
+      "id": "other",
+      "label": "Khác"
+    }
+  ],
+  "situations": [
+    "Công việc & học tập",
+    "Cảm xúc & phản ứng",
+    "Chào hỏi & trò chuyện",
+    "Việc hằng ngày, nhà cửa, đồ vật",
+    "Cố gắng, kế hoạch, giải quyết",
+    "Nói về người khác",
+    "Ý kiến, đồng ý / từ chối",
+    "Thành công, thất bại, may rủi",
+    "Ăn uống, mua sắm, du lịch",
+    "Tình yêu, gia đình, bạn bè",
+    "Xin lỗi, cãi nhau, làm hoà",
+    "Đi chơi, hẹn hò, giải trí",
+    "Sức khoẻ, ngoại hình, ngủ nghỉ",
+    "Khen, chê, an ủi, khuyên",
+    "Tiền bạc",
+    "Thời gian, tốc độ, bận rộn",
+    "Luật lệ, lừa lọc, an toàn"
+  ],
+  "shardSize": 100,
+  "shards": {
+    "1001-1100.json": 1
+  }
+}

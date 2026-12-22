@@ -25,6 +25,7 @@ export function Header(props: Props) {
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-2 px-4 py-1.5">
         <CollectionMenu collections={collections} current={current} onSelect={onSelect} />
         <div className="flex shrink-0 gap-1.5">
+          {current?.kind !== 'grammar' && (
           <button
             type="button"
             aria-pressed={showIpa}
@@ -36,6 +37,7 @@ export function Header(props: Props) {
           >
             IPA
           </button>
+          )}
           <button
             type="button"
             aria-label="Flashcard"

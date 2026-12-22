@@ -1,9 +1,10 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { lessonTexts, packName, readPack, wordTexts } from '../src/lib/audio-pack'
+import { grammarTexts, lessonTexts, packName, readPack, wordTexts } from '../src/lib/audio-pack'
 import type { Lesson } from '../src/lib/types'
 import { buildCollection } from './lib/build'
 import { checkLinks, checkSource } from './lib/checks'
+import { buildGrammar, checkGrammar, readGrammar } from './lib/grammar'
 import { AUDIO_DIR, OUT_DIR, readCollection, readCollections } from './lib/source'
 import { buildWords, checkWords, readWords } from './lib/words'
 
@@ -55,6 +56,22 @@ function validateWords(id: string): void {
   console.log(`  ${src.lessons.length} bài học, ${Object.keys(src.images).length} / ${written} nghĩa đã có hình`)
 }
 
+function validateGrammar(id: string): void {
+  const src = readGrammar(id)
+  const sourceErrors = checkGrammar(src)
+  errors.push(...sourceErrors)
+  if (sourceErrors.length > 0) return
+  compareOutput(id, buildGrammar(src))
+  console.log(`${id}: ${src.topics.length} chủ điểm (${tally(src.topics, (t) => t.level)})`)
+  const names = new Map(src.topics.map((t) => [t.id, t.en]))
+  warnSilent(
+    id,
+    src.audio,
+    src.lessons.map((l) => ({ id: l.id, texts: grammarTexts(l, names.get(l.id) ?? '') })),
+  )
+  console.log(`  ${src.lessons.length} bài học`)
+}
+
 function validatePhrases(id: string): void {
   const src = readCollection(id)
   const sourceErrors = checkSource(src)
@@ -86,6 +103,7 @@ function validatePhrases(id: string): void {
 for (const { id, status, kind } of readCollections()) {
   if (status !== 'ready') continue
   if (kind === 'words') validateWords(id)
+  else if (kind === 'grammar') validateGrammar(id)
   else validatePhrases(id)
 }
 

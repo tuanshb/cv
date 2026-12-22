@@ -86,7 +86,16 @@
 - **Bộ có `"kind": "words"` trong `collections.json`** thì dùng bài học và thẻ ghi nhớ kiểu từ vựng. Mục giữ chỗ "Other" đã bỏ.
 - **Thẻ ghi nhớ từ vựng ôn theo lịch giãn cách** (3, 7, 15, 33 ngày, tối đa 180). Everyday American vẫn ôn theo nhớ và chưa nhớ.
 - **Luyện dịch chấm Đúng, Gần đúng hoặc Sai kèm câu sửa**, không cho điểm số.
-- **Hình là file riêng, không nằm trong gói tải sẵn.** Hình được lưu trên máy sau lần xem đầu, nên xem lại được khi mất mạng.
-- **Chưa có hình thì hiện khung ghi rõ**, không dùng hình tạm. Mỗi nghĩa đều có sẵn lời mô tả để tạo hình.
-- **Nút Che nghĩa và chọn 1, 2, 3 cột** nằm ở danh sách của cả hai bộ.
+- **Giai đoạn 1 không đưa hình vào phần nào**, theo quyết định của Hien; cách làm hình sẽ bàn ở giai đoạn sau. Phần hiện hình và lưu hình trên máy vẫn còn trong mã nguồn, và mỗi nghĩa đã có sẵn lời mô tả để tạo hình.
+- **Nhãn từ loại viết tắt** (n), (v), (adj) đứng sau từ ở trang bài học, theo yêu cầu của Hien. Từ có nhiều nghĩa thì ghi đủ các loại, ví dụ (n, v). Danh mục gốc không có từ loại, nên từ chưa có bài thì chưa có nhãn.
+- **Nút Che nghĩa và chọn 1, 2, 3 cột** nằm ở danh sách của Everyday American và Vocab 5000.
 - **Chỗ lưu trữ:** đủ bài cho cả hai bộ sẽ có khoảng 21.000 file âm thanh và hình, vượt giới hạn 20.000 file mỗi phiên bản của Cloudflare Workers gói miễn phí. Cần chuyển âm thanh và hình sang nơi khác, ví dụ Cloudflare R2, trước khi soạn nhiều.
+
+## Ngữ pháp
+
+- **93 chủ điểm là bộ thứ ba**, chuyển qua nhãn ở tiêu đề như hai bộ kia. Tên chủ điểm được rút gọn để vừa màn hình điện thoại; nội dung đầy đủ hiện ở dòng dưới.
+- **So với đáp án có sẵn trước, chỉ hỏi AI khi khác đáp án.** Câu điền chỗ trống không cần AI. Không có key vẫn luyện được: câu khác đáp án thì báo là chưa chắc và không ghi vào thống kê.
+- **Đã học một chủ điểm** nghĩa là làm đúng 8 trong 10 câu luyện, hoặc đã nhớ ở Flashcard.
+- **Flashcard ngữ pháp** có tên chủ điểm ở mặt trước, lý thuyết, ví dụ và lỗi thường gặp ở mặt sau. Chỉ gồm chủ điểm đã có bài.
+- **Từ dưới câu ví dụ mở thẳng bài của Vocab 5000**, bấm quay lại thì về đúng chỗ đang đọc. Từ không được khó hơn cấp của chủ điểm.
+- **Chưa làm:** gắn thẻ chủ điểm ngữ pháp vào câu ví dụ của Everyday American và Vocab 5000.

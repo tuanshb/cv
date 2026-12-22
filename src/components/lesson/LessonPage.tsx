@@ -6,8 +6,9 @@ import { warmUp } from '../../lib/speech'
 import { recordVisit } from '../../lib/study'
 import { formatNumber } from '../../lib/text'
 import type { CollectionMeta, PhraseEntry } from '../../lib/types'
+import { posLabel } from '../../lib/words'
 import { SpeakButton, StarButton } from '../IconButtons'
-import { LessonIdContext } from '../LessonIdContext'
+import { LessonRefContext } from '../LessonRefContext'
 import { LevelBadge } from '../LevelBadge'
 import { PhraseTitle } from '../PhraseTitle'
 import { WordIpa } from '../word/WordIpa'
@@ -15,7 +16,7 @@ import { MeaningRow } from './LessonBody'
 import { LessonContent, type AnyLesson } from './LessonContent'
 import { Pronunciation } from './Pronunciation'
 
-interface Props {
+export interface LessonPageProps {
   collectionId: string
   meta: CollectionMeta
   entry: PhraseEntry
@@ -28,6 +29,9 @@ interface Props {
   onToggleStar: () => void
   onStep: (step: 1 | -1) => void
   onFollow: (id: number) => void
+  /** Mở bài từ vựng của bộ từ đơn, từ câu ví dụ ngữ pháp. */
+  onWord?: (id: number) => void
+  titleOf: (id: number) => string
   onBack: () => void
   onClose: () => void
 }
@@ -36,12 +40,11 @@ const round = 'grid size-11 shrink-0 place-items-center rounded-full text-headin
 const step =
   'inline-flex h-11 items-center gap-1 rounded-full px-3 text-sm font-semibold text-heading disabled:opacity-40'
 
-export function LessonPage(props: Props) {
+export function LessonPage(props: LessonPageProps) {
   const { collectionId, meta, entry, from, active, position, total, starred } = props
-  const { onToggleStar, onStep, onFollow, onBack, onClose } = props
+  const { onToggleStar, onStep, onFollow, onWord, titleOf, onBack, onClose } = props
   const { state, retry } = useLesson<AnyLesson>(collectionId, meta, entry.id)
-  const { unit } = useCollectionKind()
-  const unitName = unit === 'từ' ? 'Từ' : 'Cụm'
+  const { grammar, unit, Unit } = useCollectionKind()
   const title = useRef<HTMLHeadingElement>(null)
 
   // Đưa con trỏ đọc vào tên bài mới; không cuộn vì trang mới luôn bắt đầu ở đầu.
@@ -50,10 +53,10 @@ export function LessonPage(props: Props) {
   useEffect(() => {
     recordVisit(collectionId, entry.id)
     // Tải trước giọng đọc để bấm loa là nghe được ngay.
-    warmUp(entry.id)
+    warmUp({ collection: collectionId, id: entry.id })
   }, [collectionId, entry.id])
 
-  const { ipa } = entry
+  const { ipa, en } = entry
   const pronunciation = (
     <Pronunciation
       collectionId={collectionId}
@@ -62,10 +65,11 @@ export function LessonPage(props: Props) {
       ipa={ipa === undefined ? entry.ipaTokens : [{ word: entry.phrase, ipa }]}
     />
   )
+  const pos = state.kind === 'ready' && 'senses' in state.lesson ? posLabel(state.lesson.senses) : ''
   const levelLabel = meta.levels.find((l) => l.id === entry.level)?.label ?? entry.level
 
   return (
-    <LessonIdContext value={entry.id}>
+    <LessonRefContext value={{ collection: collectionId, id: entry.id }}>
       {/* Bài ở tầng dưới chỉ ẩn đi chứ không gỡ, nên vị trí cuộn và chữ đang nhập còn nguyên. */}
       <article
         inert={!active}
@@ -98,13 +102,19 @@ export function LessonPage(props: Props) {
             <h2
               ref={title}
               tabIndex={-1}
-              lang="en"
+              lang={en ? undefined : 'en'}
               className="min-w-0 text-[1.7rem] leading-tight font-extrabold break-words text-heading outline-none"
             >
               <PhraseTitle phrase={entry.phrase} ipa={entry.ipaTokens} />
+              {pos && <span className="ml-2 text-lg font-semibold whitespace-nowrap text-muted">{pos}</span>}
             </h2>
-            <SpeakButton text={entry.phrase} className="border border-line" />
+            <SpeakButton text={en ?? entry.phrase} className="border border-line" />
           </div>
+          {en && (
+            <p lang="en" className="text-muted">
+              {en}
+            </p>
+          )}
           {ipa !== undefined && <WordIpa ipa={ipa} practice={pronunciation} />}
 
           {state.kind === 'ready' && (
@@ -112,6 +122,9 @@ export function LessonPage(props: Props) {
               collectionId={collectionId}
               lesson={state.lesson}
               onFollow={onFollow}
+              onWord={onWord}
+              titleOf={titleOf}
+              topic={en}
               practice={{ pronunciation }}
             />
           )}
@@ -130,9 +143,11 @@ export function LessonPage(props: Props) {
                 ))}
               </ol>
               <p className="mt-4 text-[15px] text-muted">
-                {unitName} này chưa có bài học đầy đủ. Hiện có nghĩa ngắn và phát âm.
+                {grammar
+                  ? 'Chủ điểm này chưa có bài học.'
+                  : `${Unit} này chưa có bài học đầy đủ. Hiện có nghĩa ngắn và phát âm.`}
               </p>
-              {ipa === undefined && pronunciation}
+              {ipa === undefined && !grammar && pronunciation}
             </>
           )}
           {state.kind === 'error' && (
@@ -155,17 +170,17 @@ export function LessonPage(props: Props) {
         >
           <button type="button" disabled={position <= 0} onClick={() => onStep(-1)} className={step}>
             <ChevronLeft className="size-4" aria-hidden="true" />
-            {unitName} trước
+            {Unit} trước
           </button>
           <span className="text-sm text-muted tabular-nums">
             {formatNumber(position + 1)} / {formatNumber(total)}
           </span>
           <button type="button" disabled={position >= total - 1} onClick={() => onStep(1)} className={step}>
-            {unitName} sau
+            {Unit} sau
             <ChevronRight className="size-4" aria-hidden="true" />
           </button>
         </nav>
       </article>
-    </LessonIdContext>
+    </LessonRefContext>
   )
 }

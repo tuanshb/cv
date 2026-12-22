@@ -7,30 +7,36 @@ import type { Gender } from './voices'
 
 type Pack = Map<string, Uint8Array<ArrayBuffer>>
 
-let library: { collection: string; audio: Record<string, string> } = { collection: '', audio: {} }
+/** Bài mà một câu thuộc về; mỗi bộ có gói giọng đọc riêng. */
+export interface LessonRef {
+  collection: string
+  id: number
+}
+
+const libraries = new Map<string, Record<string, string>>()
 const packs = new Map<string, Promise<Pack>>()
 const opened = new Map<string, Pack>()
 
-/** Báo bộ từ vựng đang mở có những gói giọng đọc sẵn nào. */
+/** Báo một bộ có những gói giọng đọc sẵn nào. */
 export function setLibrary(collection: string, audio: Record<string, string>): void {
-  library = { collection, audio }
+  libraries.set(collection, audio)
 }
 
-function packUrl(lessonId: number, gender: Gender): string | null {
-  const name = packName(lessonId, gender)
-  const version = library.audio[name]
-  return version ? `${import.meta.env.BASE_URL}audio/${library.collection}/${name}?v=${version}` : null
+function packUrl({ collection, id }: LessonRef, gender: Gender): string | null {
+  const name = packName(id, gender)
+  const version = libraries.get(collection)?.[name]
+  return version ? `${import.meta.env.BASE_URL}audio/${collection}/${name}?v=${version}` : null
 }
 
 /** Câu đã tải sẵn trong bộ nhớ thì trả về ngay, để phát được trong chính cú chạm. */
-export function readyClip(text: string, lessonId: number, gender: Gender) {
-  const url = packUrl(lessonId, gender)
+export function readyClip(text: string, lesson: LessonRef, gender: Gender) {
+  const url = packUrl(lesson, gender)
   return url === null ? undefined : opened.get(url)?.get(text)
 }
 
 /** Tải gói giọng đọc của một bài; null khi bài chưa có gói. */
-export function loadPack(lessonId: number, gender: Gender): Promise<Pack> | null {
-  const url = packUrl(lessonId, gender)
+export function loadPack(lesson: LessonRef, gender: Gender): Promise<Pack> | null {
+  const url = packUrl(lesson, gender)
   if (url === null) return null
   let pack = packs.get(url)
   if (!pack) {

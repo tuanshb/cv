@@ -1,0 +1,187 @@
+import { createHash } from 'node:crypto'
+import { existsSync, readdirSync } from 'node:fs'
+import { join } from 'node:path'
+import { TASK_COUNTS, taskTypeAt, TASKS } from '../../src/lib/grammar'
+import type {
+  CollectionMeta,
+  GrammarLesson,
+  GrammarLessonSource,
+  LabeledId,
+  PhraseEntry,
+  VocabLink,
+} from '../../src/lib/types'
+import { readAudio, readJson, SHARD_SIZE, shardName, SRC_DIR } from './source'
+import type { SeedWord } from './words'
+
+export interface Topic {
+  id: number
+  title: string
+  en: string
+  level: string
+  groups: string[]
+  /** Toàn bộ nội dung chủ điểm phải dạy. */
+  scope: string
+}
+
+export interface GrammarSource {
+  topics: Topic[]
+  taxonomy: { levels: LabeledId[]; groups: string[] }
+  lessons: GrammarLessonSource[]
+  audio: Record<string, string>
+  /** Từ của Vocab 5000, để gắn vào câu ví dụ. */
+  vocab: ReadonlyMap<string, VocabLink>
+}
+
+/** Số chủ điểm mỗi cấp chủ dự án đã chốt. */
+const EXPECTED: Record<string, number> = { A: 47, B: 33, C: 13 }
+/** Từ vựng gắn trong ví dụ không được khó hơn cấp của chủ điểm. */
+const VOCAB_LEVELS: Record<string, string[]> = {
+  A: ['A1', 'A2'],
+  B: ['A1', 'A2', 'B1', 'B2'],
+  C: ['A1', 'A2', 'B1', 'B2', 'C1'],
+}
+
+export function readGrammar(id: string): GrammarSource {
+  const dir = join(SRC_DIR, id)
+  const lessonDir = join(dir, 'lessons')
+  const files = existsSync(lessonDir) ? readdirSync(lessonDir).filter((f) => f.endsWith('.json')) : []
+  const words = readJson<SeedWord[]>(join(SRC_DIR, 'vocab-5000/words.json'))
+  return {
+    topics: readJson(join(dir, 'topics.json')),
+    taxonomy: readJson(join(dir, 'taxonomy.json')),
+    lessons: files.flatMap((f) => readJson<GrammarLessonSource[]>(join(lessonDir, f))),
+    audio: readAudio(id),
+    vocab: new Map(
+      words.map((w) => [w.word.toLowerCase(), { word: w.word, level: w.level, targetId: w.id }]),
+    ),
+  }
+}
+
+const filled = (v: unknown): v is string => typeof v === 'string' && v.trim() !== ''
+
+export function checkTopics({ topics, taxonomy }: Pick<GrammarSource, 'topics' | 'taxonomy'>): string[] {
+  const errors: string[] = []
+  const groups = new Set(taxonomy.groups)
+  topics.forEach((t, i) => {
+    if (t.id !== i + 1) errors.push(`Chủ điểm #${t.id}: id phải liên tục từ 1, ở vị trí này cần ${i + 1}`)
+    if (![t.title, t.en, t.scope].every(filled)) errors.push(`Chủ điểm #${t.id}: thiếu tên`)
+    if (t.groups.length === 0 || !t.groups.every((g) => groups.has(g)))
+      errors.push(`Chủ điểm #${t.id}: thiếu nhóm hoặc nhóm lạ`)
+  })
+  for (const name of ['title', 'en'] as const)
+    if (new Set(topics.map((t) => t[name])).size !== topics.length) errors.push(`Có ${name} trùng nhau`)
+  for (const [level, wanted] of Object.entries(EXPECTED)) {
+    const n = topics.filter((t) => t.level === level).length
+    if (n !== wanted) errors.push(`Cấp ${level}: có ${n} chủ điểm, cần ${wanted}`)
+  }
+  return errors
+}
+
+export function checkGrammarLesson(l: GrammarLessonSource, src: Pick<GrammarSource, 'topics' | 'vocab'>): string[] {
+  const topic = src.topics.find((t) => t.id === l.id)
+  if (!topic) return [`Bài #${l.id}: không có trong danh mục`]
+  const errors: string[] = []
+  const err = (message: string) => errors.push(`Bài #${l.id}: ${message}`)
+  const count = (name: string, list: unknown[], min: number, max: number) => {
+    if (list.length < min || list.length > max) err(`${name} có ${list.length} mục, cần ${min}-${max}`)
+  }
+  try {
+    if (!filled(l.goal) || !filled(l.tip)) err('thiếu mục tiêu hoặc mẹo nhớ')
+    for (const id of [...l.before, ...l.next])
+      if (id === l.id || !src.topics.some((t) => t.id === id)) err(`liên kết tới chủ điểm lạ #${id}`)
+    count('sections', l.sections, 2, 4)
+    for (const s of l.sections) {
+      if (!filled(s.title)) err('phần lý thuyết thiếu tên')
+      count(`phần "${s.title}"`, s.blocks, 1, 12)
+      for (const b of s.blocks) {
+        if (b.kind === 'table') {
+          if (b.rows.length === 0 || b.rows.some((r) => r.length !== b.head.length))
+            err(`phần "${s.title}": bảng thiếu ô`)
+        } else if (b.kind === 'example' ? !filled(b.en) || !filled(b.vi) : !filled(b.text))
+          err(`phần "${s.title}": có mục để trống`)
+        const marks = JSON.stringify(b).match(/\*\*/g)?.length ?? 0
+        if (marks % 2 !== 0) err(`phần "${s.title}": dấu in đậm không đủ cặp`)
+      }
+    }
+    if (!l.sections.some((s) => s.blocks.some((b) => b.kind === 'formula'))) err('thiếu công thức')
+    count('examples', l.examples, 6, 8)
+    for (const x of l.examples) {
+      if (![x.en, x.vi, x.grammar.structure].every(filled)) err(`ví dụ thiếu nội dung (${x.en})`)
+      count(`giải thích của "${x.en}"`, x.grammar.points, 1, 4)
+      for (const w of x.words) {
+        const found = src.vocab.get(w.toLowerCase())
+        if (!found) err(`"${w}" không có trong Vocab 5000`)
+        else if (!VOCAB_LEVELS[topic.level]?.includes(found.level)) err(`"${w}" (${found.level}) quá khó cho cấp ${topic.level}`)
+      }
+    }
+    count('mistakes', l.mistakes, 3, 5)
+    if (!l.mistakes.every((m) => filled(m.wrong) && filled(m.right) && filled(m.why))) err('lỗi thường gặp thiếu nội dung')
+    if (l.practice.length !== TASKS) err(`có ${l.practice.length} câu luyện, cần ${TASKS}`)
+    l.practice.forEach((p, i) => {
+      if (p.type !== taskTypeAt(i))
+        err(`câu ${i + 1} phải là ${taskTypeAt(i)} (${Object.values(TASK_COUNTS).join(', ')} câu mỗi loại)`)
+      if (![p.prompt, p.hint, p.note, ...p.answers].every(filled) || p.answers.length === 0)
+        err(`câu ${i + 1} thiếu nội dung`)
+      if ((p.type === 'fill') !== /_{3,}/.test(p.prompt)) err(`câu ${i + 1}: chỗ trống không khớp loại câu`)
+    })
+    if (!['high', 'medium', 'low'].includes(l.quality.confidence)) err('quality.confidence lạ')
+  } catch (e) {
+    err(`thiếu trường bắt buộc (${e instanceof Error ? e.message : String(e)})`)
+  }
+  return errors
+}
+
+export function checkGrammar(src: GrammarSource): string[] {
+  const errors = checkTopics(src)
+  const seen = new Set<number>()
+  for (const l of src.lessons) {
+    if (seen.has(l.id)) errors.push(`Bài #${l.id}: có hai bản trong lessons/`)
+    seen.add(l.id)
+    errors.push(...checkGrammarLesson(l, src))
+  }
+  return errors
+}
+
+const rows = (items: unknown[]) => `[\n${items.map((i) => JSON.stringify(i)).join(',\n')}\n]\n`
+
+export function buildGrammar(src: GrammarSource): Record<string, string> {
+  const files: Record<string, string> = {}
+  const written = new Set(src.lessons.map((l) => l.id))
+  files['index.json'] = rows(
+    src.topics.map(
+      (t): PhraseEntry => ({
+        id: t.id,
+        phrase: t.title,
+        en: t.en,
+        level: t.level,
+        type: '',
+        situations: t.groups,
+        meanings: t.scope === t.title ? [] : [t.scope],
+        alias_ids: [],
+        ...(written.has(t.id) && { hasLesson: true }),
+      }),
+    ),
+  )
+  const shards = new Map<string, GrammarLesson[]>()
+  for (const l of src.lessons.toSorted((a, b) => a.id - b.id)) {
+    const vocab = l.examples.map((x) => x.words.flatMap((w) => src.vocab.get(w.toLowerCase()) ?? []))
+    const name = shardName(l.id)
+    shards.set(name, [...(shards.get(name) ?? []), { ...l, vocab }])
+  }
+  for (const [name, lessons] of shards) files[`lessons/${name}`] = rows(lessons)
+
+  const hash = createHash('sha256')
+  for (const name of Object.keys(files).sort()) hash.update(name).update(files[name] ?? '')
+  const meta: CollectionMeta = {
+    version: hash.digest('hex').slice(0, 12),
+    total: src.topics.length,
+    levels: src.taxonomy.levels,
+    types: [],
+    situations: src.taxonomy.groups,
+    shardSize: SHARD_SIZE,
+    shards: Object.fromEntries([...shards].map(([name, l]) => [name, l.length])),
+    audio: src.audio,
+  }
+  files['meta.json'] = `${JSON.stringify(meta, null, 2)}\n`
+  return files
+}

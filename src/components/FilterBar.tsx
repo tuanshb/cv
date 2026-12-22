@@ -60,8 +60,8 @@ interface Props {
 
 export function FilterBar({ meta, filters, counts, onChange }: Props) {
   const [expanded, setExpanded] = useState(false)
-  const { words } = useCollectionKind()
-  const topic = words ? 'chủ đề' : 'tình huống'
+  const { words, grammar } = useCollectionKind()
+  const topic = grammar ? 'nhóm' : words ? 'chủ đề' : 'tình huống'
   const set = (patch: Partial<Filters>) => onChange({ ...filters, ...patch })
   const situations = meta.situations.filter(
     (s, i) => expanded || i < COLLAPSED_SITUATIONS || s === filters.situation,
@@ -110,7 +110,7 @@ export function FilterBar({ meta, filters, counts, onChange }: Props) {
           ))}
         </PillRow>
       )}
-      <PillRow label={words ? 'Chủ đề' : 'Tình huống'} wrap={expanded}>
+      <PillRow label={`Lọc theo ${topic}`} wrap={expanded}>
         <Pill
           active={!filters.situation}
           count={counts.situation.all}

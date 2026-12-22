@@ -21,7 +21,7 @@ export function toSearchable(entries: PhraseEntry[]): SearchableEntry[] {
   return entries.map((entry) => ({
     entry,
     // Xuống dòng ngăn các phần để không khớp vắt từ cụm sang nghĩa.
-    haystack: [entry.phrase, ...entry.meanings].map(fold).join('\n'),
+    haystack: [entry.phrase, entry.en ?? '', ...entry.meanings].map(fold).join('\n'),
   }))
 }
 

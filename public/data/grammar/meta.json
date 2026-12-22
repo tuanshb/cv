@@ -1,0 +1,69 @@
+{
+  "version": "8ba149dc77bd",
+  "total": 93,
+  "levels": [
+    {
+      "id": "A",
+      "label": "Nền tảng"
+    },
+    {
+      "id": "B",
+      "label": "Trung cấp"
+    },
+    {
+      "id": "C",
+      "label": "Nâng cao"
+    }
+  ],
+  "types": [],
+  "situations": [
+    "Cấu trúc câu",
+    "Đại từ",
+    "Danh từ",
+    "Mạo từ",
+    "Từ hạn định",
+    "Thì",
+    "Giới từ",
+    "Trạng từ",
+    "Liên từ",
+    "Modal verbs",
+    "So sánh",
+    "Tính từ",
+    "Hòa hợp S–V",
+    "To V và V-ing",
+    "Bị động",
+    "Điều kiện",
+    "Mệnh đề",
+    "Cấu tạo từ",
+    "Câu tường thuật",
+    "Nhấn mạnh",
+    "Đảo ngữ",
+    "Giả định"
+  ],
+  "shardSize": 100,
+  "shards": {
+    "0001-0100.json": 10
+  },
+  "audio": {
+    "0001-f.bin": "3a017184",
+    "0001-m.bin": "7d3ad8e9",
+    "0002-f.bin": "1ef2ba24",
+    "0002-m.bin": "8c0535df",
+    "0003-f.bin": "4abe0f4d",
+    "0003-m.bin": "d63cabc5",
+    "0004-f.bin": "e880002c",
+    "0004-m.bin": "966460e2",
+    "0005-f.bin": "a447cd13",
+    "0005-m.bin": "5b795f2e",
+    "0006-f.bin": "a0d1dd3e",
+    "0006-m.bin": "e97a90b6",
+    "0007-f.bin": "253e7462",
+    "0007-m.bin": "3faf9fe3",
+    "0008-f.bin": "d7e2dc21",
+    "0008-m.bin": "4cbd85a6",
+    "0009-f.bin": "e79624ae",
+    "0009-m.bin": "2fac8514",
+    "0066-f.bin": "7e17edae",
+    "0066-m.bin": "4f741e0a"
+  }
+}

@@ -1,10 +1,13 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import type { Library } from '../lib/data'
 
 export interface Visit {
   key: number
   id: number
   /** Danh sách để chuyển cụm trước/sau, chụp lại lúc mở bài. */
   ids: number[]
+  /** Chỉ có khi bài thuộc bộ khác với bộ đang mở. */
+  library?: Library
 }
 
 const depthOf = (state: unknown): number => {
@@ -36,9 +39,9 @@ export function useLessonStack() {
   }, [])
 
   const push = useCallback(
-    (id: number, ids: number[]) => {
+    (id: number, ids: number[], library?: Library) => {
       if (leaving.current) return
-      setVisits([...visits, { key: nextKey.current++, id, ids }])
+      setVisits([...visits, { key: nextKey.current++, id, ids, library }])
       history.pushState({ lessonDepth: visits.length + 1 }, '')
     },
     [visits],

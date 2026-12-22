@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { AiError } from './ai/types'
-import { geminiClip, loadPack, readyClip } from './clips'
+import { geminiClip, loadPack, readyClip, type LessonRef } from './clips'
 import { createPlayer } from './player'
 import { createSpeaker, type SpeechStatus } from './speaker'
 import { settingStore } from './store'
@@ -105,12 +105,12 @@ function speakOnDevice(text: string) {
 }
 
 /** Tải trước gói giọng đọc của bài đang mở. */
-export function warmUp(lessonId: number): void {
-  if (sourceStore.get() === 'ready') void loadPack(lessonId, genderStore.get())?.catch(() => undefined)
+export function warmUp(lesson: LessonRef): void {
+  if (sourceStore.get() === 'ready') void loadPack(lesson, genderStore.get())?.catch(() => undefined)
 }
 
-/** Đọc một câu. `lessonId` cho biết tìm giọng đọc sẵn ở bài nào. */
-export async function speak(text: string, lessonId: number | null = null): Promise<void> {
+/** Đọc một câu. `lesson` cho biết tìm giọng đọc sẵn ở bài nào. */
+export async function speak(text: string, lesson: LessonRef | null = null): Promise<void> {
   const mine = ++turn
   const rate = rateStore.get()
   const gender = genderStore.get()
@@ -125,14 +125,14 @@ export async function speak(text: string, lessonId: number | null = null): Promi
   }
 
   // Các nhánh dưới đây phải gọi phát ngay trong cú chạm khi có thể, nếu không iPhone sẽ chặn.
-  if (source === 'ready' && lessonId !== null) {
-    const clip = readyClip(text, lessonId, gender)
+  if (source === 'ready' && lesson !== null) {
+    const clip = readyClip(text, lesson, gender)
     if (clip) {
       if (speechSynthesisBusy()) speaker?.stop()
       if (await player.play(clip, 'audio/mpeg', rate)) return
     }
   }
-  const pack = source !== 'device' && lessonId !== null ? loadPack(lessonId, gender) : null
+  const pack = source !== 'device' && lesson !== null ? loadPack(lesson, gender) : null
   if (source === 'device' || (source === 'ready' && !pack)) {
     speakOnDevice(text)
     return

@@ -1,3 +1,4 @@
+import { setLibrary } from './clips'
 import type { CollectionInfo, CollectionMeta, PhraseEntry } from './types'
 
 async function getJson<T>(path: string): Promise<T> {
@@ -14,6 +15,31 @@ export async function loadCollection(id: string) {
     getJson<PhraseEntry[]>(`${id}/index.json`),
   ])
   return { meta, entries }
+}
+
+/** Một bộ đã tải xong danh mục. */
+export interface Library {
+  info: CollectionInfo
+  meta: CollectionMeta
+  entries: PhraseEntry[]
+}
+
+const libraries = new Map<string, Promise<Library>>()
+
+/** Tải bộ khác với bộ đang mở, để xem một bài mà không rời bài hiện tại. */
+export function loadLibrary(id: string): Promise<Library> {
+  let library = libraries.get(id)
+  if (!library) {
+    library = Promise.all([loadCollections(), loadCollection(id)]).then(([collections, loaded]) => {
+      const info = collections.find((c) => c.id === id)
+      if (!info) throw new Error(`Không có bộ ${id}`)
+      setLibrary(id, loaded.meta.audio)
+      return { info, ...loaded }
+    })
+    libraries.set(id, library)
+    library.catch(() => libraries.delete(id))
+  }
+  return library
 }
 
 const shards = new Map<string, Promise<{ id: number }[]>>()

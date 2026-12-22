@@ -5,7 +5,7 @@ import vietnamese from 'dictionary-vi'
 import nspell from 'nspell'
 import { tokenize } from '../../src/lib/forms'
 import { fold } from '../../src/lib/text'
-import type { Example, LessonSource, WordLessonSource } from '../../src/lib/types'
+import type { Example, GrammarLessonSource, LessonSource, WordLessonSource } from '../../src/lib/types'
 
 /** Kiểm tra chất lượng nội dung bằng máy. Tiêu chí đầy đủ ở docs/QUALITY.md. */
 export interface Finding {
@@ -470,5 +470,5 @@ export function findRepeats(lessons: { id: number; sentences: Sentence[] }[]): F
 }
 
 /** Mã nội dung: sửa bất kỳ chữ nào thì bài phải được rà lại. */
-export const reviewCode = (l: LessonSource | WordLessonSource) =>
+export const reviewCode = (l: LessonSource | WordLessonSource | GrammarLessonSource) =>
   createHash('sha256').update(JSON.stringify(l)).digest('hex').slice(0, 10)

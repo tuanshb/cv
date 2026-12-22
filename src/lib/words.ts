@@ -1,5 +1,27 @@
 import type { WordLessonSource, WordSense } from './types'
 
+/** Từ loại ghi trong bài học và chữ viết tắt tiếng Anh quen dùng trong từ điển. */
+export const PARTS_OF_SPEECH: Record<string, string> = {
+  'danh từ': 'n',
+  'động từ': 'v',
+  'tính từ': 'adj',
+  'trạng từ': 'adv',
+  'đại từ': 'pron',
+  'giới từ': 'prep',
+  'liên từ': 'conj',
+  'từ hạn định': 'det',
+  'thán từ': 'interj',
+  'số từ': 'num',
+  'động từ khuyết thiếu': 'modal v',
+  'trợ động từ': 'aux v',
+}
+
+/** Các từ loại của một từ, theo thứ tự nghĩa: "(n, v)". */
+export function posLabel(senses: Pick<WordSense, 'partOfSpeech'>[]): string {
+  const short = senses.flatMap((s) => PARTS_OF_SPEECH[s.partOfSpeech] ?? [])
+  return short.length > 0 ? `(${[...new Set(short)].join(', ')})` : ''
+}
+
 const VOWEL = /[aeiou]/
 
 /** Các dạng biến đổi có quy tắc của một từ: số nhiều, chia động từ, so sánh. */

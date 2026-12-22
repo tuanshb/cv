@@ -1,5 +1,5 @@
 import type { LessonLink, LessonSource } from '../../src/lib/types'
-import { matchForms, tokenize, variantForm } from './forms'
+import { matchForms, tokenize, variantForm } from '../../src/lib/forms'
 import type { LinkOverrides, SeedPhrase } from './source'
 
 export type FormTable = Map<string, number>

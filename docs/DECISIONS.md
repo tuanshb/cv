@@ -10,5 +10,13 @@
 - **`links[].phrase` là chữ đúng như xuất hiện trong câu** (ví dụ `Watch out`), để giao diện gắn liên kết đúng chỗ mà không phải so khớp lại.
 - **Danh sách chặn liên kết** (`link-overrides.json`). Danh mục có những mục trùng từ thường ngày như `minute`, `content`, `my foot`; gắn liên kết máy móc sẽ sai nghĩa. Tên cụm cắt gọn mà chỉ còn một từ cũng không được tự gắn.
 - **Văn xuôi tiếng Việt trong bài** chỉ nhận liên kết cho cụm từ hai từ trở lên.
-- **Header chỉ hiện nút đã hoạt động** (chọn bộ, IPA). Cài đặt, API, Flashcard, Cá nhân, chế độ tối và mũi tên mở bài sẽ xuất hiện ở giai đoạn tương ứng.
+- **Header chỉ hiện nút đã hoạt động** (chọn bộ, IPA). Cài đặt, API, Flashcard, Cá nhân và chế độ tối sẽ xuất hiện ở giai đoạn tương ứng.
 - **Trang HTML cũ của repo** chuyển vào `legacy-site/`.
+
+## Giai đoạn 2
+
+- **Cụm chưa có bài học vẫn mở được**, hiện nghĩa ngắn, nút nghe và ghi rõ là chưa có bài. Nhờ vậy mọi liên kết chéo đều có đích.
+- **Bài ở tầng dưới được giữ nguyên trên trang, chỉ ẩn đi**, thay vì lưu rồi khôi phục vị trí cuộn. Vị trí đọc, panel ngữ pháp và chữ đang nhập vì thế luôn còn nguyên.
+- **Ngăn xếp bài gắn với lịch sử trình duyệt**, nên thao tác quay lại của điện thoại lùi đúng từng bài. Đóng bài hoặc bấm Esc thì về thẳng danh sách.
+- **Phần luyện tập đã có đề, gợi ý, đáp án và ô nhập.** Nút chấm AI, ghi âm và lưu lịch sử thuộc giai đoạn 4. Chữ đang nhập mất khi đóng bài hoặc chuyển cụm trước/sau.
+- **Dạng biến đổi ghi trong `forms.variants` của một bài** được dùng để liên kết từ mọi bài khác tới bài đó.

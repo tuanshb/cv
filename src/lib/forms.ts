@@ -1,4 +1,4 @@
-import { fold } from '../../src/lib/text'
+import { fold } from './text'
 
 const PLACEHOLDER = /^(~+|someone|somebody|something|someone's|somebody's|one's)$/
 const OPTIONAL_WORDS = new Set([

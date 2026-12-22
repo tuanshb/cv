@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { buildCollection } from '../scripts/lib/build'
 import { checkLesson, checkLinks, checkPhrases } from '../scripts/lib/checks'
-import { matchForms, variantForm } from '../scripts/lib/forms'
+import { matchForms, variantForm } from '../src/lib/forms'
 import { buildFormTable, computeLinks } from '../scripts/lib/links'
 import { readCollection, shardName } from '../scripts/lib/source'
 import type { LessonSource } from '../src/lib/types'
@@ -73,7 +73,12 @@ describe('liên kết chéo', () => {
     expect(linksIn('Go hang. Out you go.').some(([, id]) => id === 1)).toBe(false)
   })
   it('không đoán dạng chia động từ hay dạng tách', () => {
-    expect(linksIn('He hung out here and ran them over.').some(([, id]) => id === 1)).toBe(false)
+    const bare = buildFormTable(src.phrases, [], src.overrides)
+    const at = (t: typeof table) =>
+      computeLinks(withExample('He hung out here.'), t).filter((l) => l.where === 'examples[0].en')
+    expect(at(bare)).toEqual([])
+    // Có biến thể ghi tường minh trong bài #1 thì mới khớp.
+    expect(at(table)).toEqual([{ phrase: 'hung out', targetId: 1, where: 'examples[0].en' }])
   })
   it('cụm đã gộp trỏ về id chính', () => {
     expect(linksIn('It came out of the blue.')).toContainEqual(['out of the blue', 633])

@@ -1,5 +1,5 @@
 {
-  "version": "dab076b5575d",
+  "version": "963fb39f6ddb",
   "total": 2106,
   "levels": [
     {
@@ -58,6 +58,7 @@
   ],
   "shardSize": 100,
   "shards": {
+    "0001-0100.json": 10,
     "1001-1100.json": 1
   }
 }

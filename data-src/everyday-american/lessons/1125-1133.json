@@ -1,0 +1,2369 @@
+[
+ {
+  "id": 1125,
+  "phrase": "no pun intended",
+  "level": "B",
+  "type": "other",
+  "situations": [
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/noʊ pʌn ɪnˈtɛndəd/",
+   "ipaTokens": [
+    {
+     "word": "no",
+     "ipa": "noʊ"
+    },
+    {
+     "word": "pun",
+     "ipa": "pʌn"
+    },
+    {
+     "word": "intended",
+     "ipa": "ɪnˈtɛndəd"
+    }
+   ],
+   "stressNote": "Nhấn vào pun và âm giữa của intended."
+  },
+  "meanings": [
+   {
+    "vi": "Không có ý chơi chữ đâu",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Lỡ nói một câu hai nghĩa, cười trừ rồi giơ tay thanh minh.",
+   "usagePatterns": [
+    {
+     "pattern": "câu nói + , no pun intended",
+     "note": "Không cố ý chơi chữ.",
+     "example": {
+      "en": "The bakery makes good dough, no pun intended.",
+      "vi": "Tiệm bánh đó kiếm khá lắm, không cố ý chơi chữ đâu.",
+      "grammar": {
+       "structure": "Hiện tại đơn, cụm cuối câu",
+       "points": [
+        "dough: bột nhào, tiền",
+        "makes: làm ra"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pun intended",
+     "note": "Cố ý chơi chữ.",
+     "example": {
+      "en": "The corn farmer is all ears, pun intended.",
+      "vi": "Bác nông dân trồng ngô đang dỏng tai nghe, cố ý chơi chữ đó.",
+      "grammar": {
+       "structure": "Hiện tại đơn, cụm cuối câu",
+       "points": [
+        "corn: ngô",
+        "ears: tai, bắp ngô"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nhiều người nói câu này để khoe câu chơi chữ của mình."
+   ],
+   "commonMistakes": [
+    "Nói “no pun intend”. Phải là intended."
+   ],
+   "contrasts": [
+    {
+     "phrase": "no offense",
+     "difference": "No offense là không có ý xúc phạm."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "I didn't mean it as a joke",
+     "nuance": "Tôi không định nói đùa."
+    },
+    {
+     "phrase": "excuse the pun",
+     "nuance": "Xin lỗi vì chơi chữ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "pun intended",
+     "nuance": "Cố ý chơi chữ đó."
+    }
+   ],
+   "collocations": [
+    "no pun intended",
+    "sorry, no pun intended",
+    "pun definitely intended"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "no pun intended",
+    "pun intended",
+    "pun definitely intended",
+    "pun fully intended"
+   ],
+   "grammarNote": "Cụm cố định, thường đứng cuối câu sau dấu phẩy."
+  },
+  "examples": [
+   {
+    "en": "The elevator business has its ups and downs, no pun intended.",
+    "vi": "Nghề thang máy có lúc lên lúc xuống, không cố ý chơi chữ đâu.",
+    "grammar": {
+     "structure": "Hiện tại đơn, cụm cuối câu",
+     "points": [
+      "elevator: thang máy",
+      "business: công việc kinh doanh"
+     ]
+    }
+   },
+   {
+    "en": "My knife skills are not sharp, no pun intended.",
+    "vi": "Tài xài dao của tôi không bén lắm, không cố ý chơi chữ đâu.",
+    "grammar": {
+     "structure": "Hiện tại đơn phủ định",
+     "points": [
+      "knife: con dao",
+      "sharp: sắc, bén"
+     ]
+    }
+   },
+   {
+    "en": "The scarecrow was outstanding in his field, pun fully intended.",
+    "vi": "Con bù nhìn đứng nổi bật giữa ruộng, tôi cố ý chơi chữ đó.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "scarecrow: bù nhìn",
+      "field: cánh đồng, lĩnh vực"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Our clock store is having a hard time, no pun intended.",
+    "vi": "Tiệm đồng hồ của tụi tôi đang gặp thời khó, không cố ý chơi chữ đâu.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "clock: đồng hồ",
+      "store: cửa hàng"
+     ]
+    }
+   },
+   {
+    "en": "The skeleton had no guts to sing, no pun intended.",
+    "vi": "Bộ xương không có gan để hát, không cố ý chơi chữ đâu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ đứng sau danh từ",
+     "points": [
+      "skeleton: bộ xương",
+      "guts: ruột, lòng can đảm"
+     ]
+    }
+   },
+   {
+    "en": "\"Is the bee joke unbearable?\" \"It stings, no pun intended.\"",
+    "vi": "“Câu đùa về ong khó chịu lắm hả?” “Nhói lắm, không cố ý chơi chữ đâu.”",
+    "grammar": {
+     "structure": "Câu hỏi với be, hiện tại đơn",
+     "points": [
+      "bee: con ong",
+      "stings: chích, nhói"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp ở tiệm giày",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How's the shoe store job?",
+      "vi": "Việc ở tiệm giày sao rồi?"
+     },
+     {
+      "speaker": "B",
+      "en": "It's a step up, no pun intended.",
+      "vi": "Lên được một bước, không cố ý chơi chữ đâu."
+     },
+     {
+      "speaker": "A",
+      "en": "That was a good one.",
+      "vi": "Câu đó hay đó."
+     },
+     {
+      "speaker": "B",
+      "en": "I practiced it for a week.",
+      "vi": "Tôi tập cả tuần rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Công việc mới",
+     "points": [
+      "shoes: đôi giày",
+      "feet: bàn chân"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The pool job was a dive. I'm not joking on purpose.",
+     "hint": "Dùng The pool job was a dive.",
+     "sampleAnswer": "The pool job was a dive, no pun intended."
+    },
+    {
+     "prompt": "My electric bill was shocking. I didn't mean the joke.",
+     "hint": "Dùng My electric bill was shocking.",
+     "sampleAnswer": "My electric bill was shocking, no pun intended."
+    },
+    {
+     "prompt": "The bread story is getting old, and yes, that's a joke.",
+     "hint": "Dùng The bread story is getting stale.",
+     "sampleAnswer": "The bread story is getting stale, pun intended."
+    }
+   ],
+   "sampleSentences": [
+    "That movie about time was too long, no pun intended.",
+    "I'm a big fan of your fan, no pun intended."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1126,
+  "phrase": "air quotes",
+  "level": "B",
+  "type": "other",
+  "situations": [
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɛr kwoʊts/",
+   "ipaTokens": [
+    {
+     "word": "air",
+     "ipa": "ɛr"
+    },
+    {
+     "word": "quotes",
+     "ipa": "kwoʊts"
+    }
+   ],
+   "stressNote": "Nhấn vào air."
+  },
+  "meanings": [
+   {
+    "vi": "Cử chỉ dấu ngoặc kép bằng tay",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hai bàn tay giơ lên ngang tai, bốn ngón gập xuống hai lần.",
+   "usagePatterns": [
+    {
+     "pattern": "use/do air quotes",
+     "note": "Làm dấu ngoặc kép.",
+     "example": {
+      "en": "She used air quotes around \"friend.\"",
+      "vi": "Cô ấy làm dấu ngoặc kép ở chữ “bạn”.",
+      "grammar": {
+       "structure": "Quá khứ đơn, around + danh từ",
+       "points": [
+        "friend: bạn",
+        "around: quanh"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "say sth with/in air quotes",
+     "note": "Nói kèm dấu ngoặc kép.",
+     "example": {
+      "en": "He said \"work\" in air quotes.",
+      "vi": "Anh ấy nói chữ “làm việc” kèm dấu ngoặc kép.",
+      "grammar": {
+       "structure": "Quá khứ đơn, in + danh từ",
+       "points": [
+        "work: làm việc",
+        "said: đã nói"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ngụ ý mỉa mai hoặc nghi ngờ từ vừa nói."
+   ],
+   "commonMistakes": [
+    "Nói “hand quotes”. Người Mỹ gọi là air quotes."
+   ],
+   "contrasts": [
+    {
+     "phrase": "quote, unquote",
+     "difference": "Quote, unquote là nói thành lời, không cần giơ tay."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "finger quotes",
+     "nuance": "Dấu ngoặc bằng ngón tay."
+    },
+    {
+     "phrase": "scare quotes",
+     "nuance": "Dấu ngoặc kép mỉa mai, khi viết."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "say it straight",
+     "nuance": "Nói thẳng, không mỉa."
+    },
+    {
+     "phrase": "take it literally",
+     "nuance": "Hiểu theo nghĩa đen."
+    }
+   ],
+   "collocations": [
+    "use air quotes",
+    "do air quotes",
+    "with air quotes",
+    "in air quotes"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "air quotes",
+    "air quote"
+   ],
+   "grammarNote": "Luôn số nhiều khi là danh từ. Air quote cũng làm động từ được."
+  },
+  "examples": [
+   {
+    "en": "My surgeon used air quotes when he said \"doctor.\"",
+    "vi": "Bác sĩ mổ của tôi làm dấu ngoặc kép khi nói chữ “bác sĩ”.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề when",
+     "points": [
+      "surgeon: bác sĩ mổ",
+      "doctor: bác sĩ"
+     ]
+    }
+   },
+   {
+    "en": "The lobster loves air quotes, but everyone hides.",
+    "vi": "Con tôm hùm mê làm dấu ngoặc kép, mà ai cũng trốn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "lobster: tôm hùm",
+      "hides: trốn"
+     ]
+    }
+   },
+   {
+    "en": "Dad put air quotes around \"salad.\" It was bacon.",
+    "vi": "Bố làm dấu ngoặc kép quanh chữ “rau trộn”. Đó là thịt xông khói.",
+    "grammar": {
+     "structure": "Quá khứ đơn, around + danh từ",
+     "points": [
+      "salad: rau trộn",
+      "bacon: thịt xông khói"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Never do air quotes while carrying a baby or a cake.",
+    "vi": "Đừng bao giờ làm dấu ngoặc kép khi đang bế em bé hay bưng bánh.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh với never, while + V-ing",
+     "points": [
+      "carrying: bế, bưng",
+      "cake: bánh kem"
+     ]
+    }
+   },
+   {
+    "en": "The dinosaur tried air quotes and pulled a muscle.",
+    "vi": "Con khủng long thử làm dấu ngoặc kép rồi bị căng cơ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "tried: đã thử",
+      "muscle: cơ bắp"
+     ]
+    }
+   },
+   {
+    "en": "Why did the priest use air quotes at our \"wedding\"?",
+    "vi": "Sao ông mục sư làm dấu ngoặc kép ở “đám cưới” của mình?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn với why",
+     "points": [
+      "priest: linh mục, mục sư",
+      "wedding: đám cưới"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai chị em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Tom is just my \"friend.\"",
+      "vi": "Tom chỉ là “bạn” em thôi."
+     },
+     {
+      "speaker": "B",
+      "en": "Why the air quotes?",
+      "vi": "Sao em làm dấu ngoặc kép?"
+     },
+     {
+      "speaker": "A",
+      "en": "What air quotes?",
+      "vi": "Dấu ngoặc kép nào?"
+     },
+     {
+      "speaker": "B",
+      "en": "Your hands moved, and I saw a ring.",
+      "vi": "Tay em vừa nhúc nhích, và chị thấy chiếc nhẫn."
+     }
+    ],
+    "grammar": {
+     "structure": "Bạn của em gái",
+     "points": [
+      "friend: bạn",
+      "ring: chiếc nhẫn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He made quote marks with his fingers when he said \"sick.\"",
+     "hint": "Dùng He, when he said \"sick,\" quá khứ.",
+     "sampleAnswer": "He used air quotes when he said \"sick.\""
+    },
+    {
+     "prompt": "Stop making that sarcastic finger sign.",
+     "hint": "Dùng Stop doing the.",
+     "sampleAnswer": "Stop doing the air quotes."
+    },
+    {
+     "prompt": "She said \"diet\" with a sarcastic hand sign.",
+     "hint": "Dùng She said \"diet,\" with.",
+     "sampleAnswer": "She said \"diet\" with air quotes."
+    }
+   ],
+   "sampleSentences": [
+    "He always uses air quotes when he's being sarcastic.",
+    "I don't like the way you said that with air quotes."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1127,
+  "phrase": "along the lines of",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/əˈlɔŋ ðə laɪnz əv/",
+   "ipaTokens": [
+    {
+     "word": "along",
+     "ipa": "əˈlɔŋ"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "lines",
+     "ipa": "laɪnz"
+    },
+    {
+     "word": "of",
+     "ipa": "əv"
+    }
+   ],
+   "stressNote": "Nhấn vào lines."
+  },
+  "meanings": [
+   {
+    "vi": "Đại loại như, tương tự như",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Không nhớ nguyên văn, chỉ vẽ lại được nét chính.",
+   "usagePatterns": [
+    {
+     "pattern": "something along the lines of + danh từ/câu",
+     "note": "Đại loại như.",
+     "example": {
+      "en": "I want something along the lines of this one.",
+      "vi": "Tôi muốn cái nào đại loại như cái này.",
+      "grammar": {
+       "structure": "Hiện tại đơn, of + danh từ",
+       "points": [
+        "something: thứ gì đó",
+        "want: muốn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "say sth along the lines of",
+     "note": "Nói đại khái là.",
+     "example": {
+      "en": "He said something along the lines of \"maybe.\"",
+      "vi": "Anh ấy nói gì đó đại khái là “có thể”.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "maybe: có thể",
+        "said: đã nói"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng khi không nhớ chính xác, hoặc đưa ví dụ gần đúng."
+   ],
+   "commonMistakes": [
+    "Nói “along the line of”. Phải là lines, số nhiều."
+   ],
+   "contrasts": [
+    {
+     "phrase": "along the way",
+     "difference": "Along the way là dọc đường, trong lúc làm."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "something like",
+     "nuance": "Kiểu như."
+    },
+    {
+     "phrase": "similar to",
+     "nuance": "Giống với."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "exactly",
+     "nuance": "Chính xác."
+    },
+    {
+     "phrase": "nothing like",
+     "nuance": "Chẳng giống chút nào."
+    }
+   ],
+   "collocations": [
+    "something along the lines of",
+    "along the lines of",
+    "along those lines",
+    "along the same lines"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "along the lines of",
+    "along those lines",
+    "along the same lines",
+    "along these lines"
+   ],
+   "grammarNote": "Cụm cố định. Không có of thì nói something along those lines."
+  },
+  "examples": [
+   {
+    "en": "Grandma said something along the lines of \"run.\"",
+    "vi": "Bà nói gì đó đại loại như “chạy đi”.",
+    "grammar": {
+     "structure": "Quá khứ đơn, of + lời nói trực tiếp",
+     "points": [
+      "run: chạy",
+      "grandma: bà"
+     ]
+    }
+   },
+   {
+    "en": "I ordered something along the lines of soup, and got a bath.",
+    "vi": "Tôi gọi món đại loại như súp, và được một bồn nước tắm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "soup: món súp",
+      "bath: bồn tắm"
+     ]
+    }
+   },
+   {
+    "en": "My tattoo was supposed to be something along the lines of a lion.",
+    "vi": "Hình xăm của tôi đáng lẽ phải đại loại giống con sư tử.",
+    "grammar": {
+     "structure": "Was supposed to be, of + danh từ",
+     "points": [
+      "tattoo: hình xăm",
+      "lion: sư tử"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The wizard yelled something along the lines of \"oops.\"",
+    "vi": "Phù thuỷ hét lên gì đó đại loại như “chết cha”.",
+    "grammar": {
+     "structure": "Quá khứ đơn, of + lời nói trực tiếp",
+     "points": [
+      "wizard: phù thuỷ",
+      "yelled: đã hét"
+     ]
+    }
+   },
+   {
+    "en": "Dad builds chairs, tables, and traps, things along those lines.",
+    "vi": "Bố đóng ghế, đóng bàn, làm bẫy, mấy thứ đại loại vậy.",
+    "grammar": {
+     "structure": "Hiện tại đơn, liệt kê",
+     "points": [
+      "chairs: cái ghế",
+      "traps: cái bẫy"
+     ]
+    }
+   },
+   {
+    "en": "Is your plan something along the lines of panic?",
+    "vi": "Kế hoạch của bạn đại loại là hoảng loạn hả?",
+    "grammar": {
+     "structure": "Câu hỏi với be",
+     "points": [
+      "plan: kế hoạch",
+      "panic: sự hoảng loạn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "What did my mom say?",
+      "vi": "Mẹ em nói gì vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Something along the lines of \"see you soon.\"",
+      "vi": "Đại loại như “hẹn gặp sớm”."
+     },
+     {
+      "speaker": "A",
+      "en": "How soon?",
+      "vi": "Sớm là bao giờ?"
+     },
+     {
+      "speaker": "B",
+      "en": "She's in the kitchen with a suitcase.",
+      "vi": "Mẹ đang ở trong bếp với cái va li."
+     }
+    ],
+    "grammar": {
+     "structure": "Lời nhắn của mẹ",
+     "points": [
+      "mom: mẹ",
+      "suitcase: va li"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I'm looking for a gift similar to this.",
+     "hint": "Dùng I'm looking for a gift, this.",
+     "sampleAnswer": "I'm looking for a gift along the lines of this."
+    },
+    {
+     "prompt": "She said something like \"I quit.\"",
+     "hint": "Dùng She said something, \"I quit.\"",
+     "sampleAnswer": "She said something along the lines of \"I quit.\""
+    },
+    {
+     "prompt": "We're thinking about a trip to the beach or something similar.",
+     "hint": "Dùng We're thinking about a beach trip or something, those.",
+     "sampleAnswer": "We're thinking about a beach trip or something along those lines."
+    }
+   ],
+   "sampleSentences": [
+    "Yeah, something along those lines.",
+    "It was something along the lines of \"good luck.\""
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1128,
+  "phrase": "cover a lot of ground",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈkʌvɚ ə lɑt əv ɡraʊnd/",
+   "ipaTokens": [
+    {
+     "word": "cover",
+     "ipa": "ˈkʌvɚ"
+    },
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "lot",
+     "ipa": "lɑt"
+    },
+    {
+     "word": "of",
+     "ipa": "əv"
+    },
+    {
+     "word": "ground",
+     "ipa": "ɡraʊnd"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của cover, lot và ground."
+  },
+  "meanings": [
+   {
+    "vi": "Bao quát, giải quyết nhiều vấn đề",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đi được một quãng đường dài",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bản đồ mở ra, vạch bút đỏ kéo qua ba tỉnh.",
+   "usagePatterns": [
+    {
+     "pattern": "cover a lot of ground",
+     "note": "Bàn được nhiều.",
+     "example": {
+      "en": "We covered a lot of ground today.",
+      "vi": "Hôm nay mình bàn được nhiều chuyện.",
+      "grammar": {
+       "structure": "Quá khứ đơn, trạng từ thời gian",
+       "points": [
+        "today: hôm nay",
+        "we: chúng ta"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "cover a lot of ground (in/on + ...)",
+     "note": "Đi được xa.",
+     "example": {
+      "en": "You can cover a lot of ground by bike.",
+      "vi": "Đi xe đạp thì đi được xa lắm.",
+      "grammar": {
+       "structure": "Can + động từ, by + phương tiện",
+       "points": [
+        "bike: xe đạp",
+        "can: có thể"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho cuộc họp, bài giảng, cuốn sách.",
+    "Hay nói khi đi du lịch, đi bộ, tìm kiếm."
+   ],
+   "commonMistakes": [
+    "Nói “cover many grounds”. Ground ở đây không thêm s."
+   ],
+   "contrasts": [
+    {
+     "phrase": "cover for",
+     "difference": "Cover for someone là làm thay, hoặc che giấu giùm ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "get a lot done",
+     "nuance": "Làm được nhiều việc."
+    },
+    {
+     "phrase": "travel far",
+     "nuance": "Đi xa."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "get nowhere",
+     "nuance": "Chẳng đi tới đâu."
+    },
+    {
+     "phrase": "stay in one place",
+     "nuance": "Ở yên một chỗ."
+    }
+   ],
+   "collocations": [
+    "cover a lot of ground",
+    "covered a lot of ground today",
+    "covers a lot of ground",
+    "so much ground to cover"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "covered a lot of ground",
+    "covers a lot of ground",
+    "covering a lot of ground",
+    "ground to cover"
+   ],
+   "grammarNote": "Cover theo quy tắc: covered, covering. A lot of đổi được thành so much, more."
+  },
+  "examples": [
+   {
+    "en": "The toddler covers a lot of ground for someone without pants.",
+    "vi": "Em bé đi được xa ghê, dù không mặc quần.",
+    "grammar": {
+     "structure": "Hiện tại đơn, without + danh từ",
+     "points": [
+      "toddler: em bé",
+      "pants: cái quần"
+     ]
+    }
+   },
+   {
+    "en": "Our divorce meeting covered a lot of ground, mostly the toaster.",
+    "vi": "Buổi họp ly hôn bàn được nhiều chuyện, chủ yếu là cái máy nướng bánh.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "divorce: ly hôn",
+      "toaster: máy nướng bánh"
+     ]
+    }
+   },
+   {
+    "en": "Butter covers a lot of ground if the toast is brave.",
+    "vi": "Bơ phết được cả một vùng rộng, nếu lát bánh mì đủ gan.",
+    "grammar": {
+     "structure": "Hiện tại đơn, if + mệnh đề",
+     "points": [
+      "butter: bơ",
+      "brave: gan dạ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The snail covered a lot of ground this year. He met the mailbox.",
+    "vi": "Năm nay con ốc sên đi được xa lắm. Nó tới được hộp thư.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ thời gian",
+     "points": [
+      "snail: ốc sên",
+      "mailbox: hộp thư"
+     ]
+    }
+   },
+   {
+    "en": "Grandma's phone calls cover a lot of ground, including my feet.",
+    "vi": "Cuộc gọi của bà bao quát đủ chuyện, gồm cả bàn chân tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, including + danh từ",
+     "points": [
+      "calls: cuộc gọi",
+      "feet: bàn chân"
+     ]
+    }
+   },
+   {
+    "en": "Can a penguin on a skateboard cover a lot of ground?",
+    "vi": "Chim cánh cụt đi ván trượt có đi được xa không?",
+    "grammar": {
+     "structure": "Câu hỏi với can",
+     "points": [
+      "penguin: chim cánh cụt",
+      "skateboard: ván trượt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "We covered a lot of ground this morning.",
+      "vi": "Sáng nay mình bàn được nhiều ghê."
+     },
+     {
+      "speaker": "B",
+      "en": "Really? What did we decide?",
+      "vi": "Thật hả? Mình quyết định gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "Tacos for lunch.",
+      "vi": "Bữa trưa ăn taco."
+     },
+     {
+      "speaker": "B",
+      "en": "That was a three-hour meeting!",
+      "vi": "Cuộc họp ba tiếng đó!"
+     }
+    ],
+    "grammar": {
+     "structure": "Sau cuộc họp",
+     "points": [
+      "list: danh sách",
+      "lunch: bữa trưa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The teacher explained many topics in one class.",
+     "hint": "Dùng The teacher, in one class, quá khứ.",
+     "sampleAnswer": "The teacher covered a lot of ground in one class."
+    },
+    {
+     "prompt": "They walked very far before sunset.",
+     "hint": "Dùng They, before sunset, quá khứ.",
+     "sampleAnswer": "They covered a lot of ground before sunset."
+    },
+    {
+     "prompt": "This book talks about so many subjects.",
+     "hint": "Dùng This book.",
+     "sampleAnswer": "This book covers a lot of ground."
+    }
+   ],
+   "sampleSentences": [
+    "We have a lot of ground to cover today.",
+    "Great meeting! We covered a lot of ground."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1129,
+  "phrase": "up to speed",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ʌp tə spid/",
+   "ipaTokens": [
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    },
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "speed",
+     "ipa": "spid"
+    }
+   ],
+   "stressNote": "Nhấn vào speed."
+  },
+  "meanings": [
+   {
+    "vi": "Nắm bắt kịp thông tin, tình hình",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bắt kịp tiến độ, đạt hiệu suất chuẩn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Kim đồng hồ nhích dần rồi đứng vững ở đúng vạch.",
+   "usagePatterns": [
+    {
+     "pattern": "bring/get + người + up to speed (on + điều gì)",
+     "note": "Cập nhật cho ai.",
+     "example": {
+      "en": "Let me bring you up to speed.",
+      "vi": "Để tôi cập nhật tình hình cho bạn.",
+      "grammar": {
+       "structure": "Let me + động từ",
+       "points": [
+        "bring: đưa",
+        "you: bạn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be up to speed",
+     "note": "Đã nắm tình hình.",
+     "example": {
+      "en": "Is everyone up to speed?",
+      "vi": "Mọi người nắm hết tình hình chưa?",
+      "grammar": {
+       "structure": "Câu hỏi với be",
+       "points": [
+        "everyone: mọi người",
+        "is: là"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "get up to speed",
+     "note": "Đạt tốc độ chuẩn.",
+     "example": {
+      "en": "New workers need time to get up to speed.",
+      "vi": "Nhân viên mới cần thời gian để bắt nhịp.",
+      "grammar": {
+       "structure": "Hiện tại đơn, to + động từ chỉ mục đích",
+       "points": [
+        "workers: người lao động",
+        "time: thời gian"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay nghe ở công ty, khi có người mới hoặc vắng họp.",
+    "Dùng cho máy móc, mạng, kỹ năng."
+   ],
+   "commonMistakes": [
+    "Nói “up to the speed”. Không có the."
+   ],
+   "contrasts": [
+    {
+     "phrase": "speed up",
+     "difference": "Speed up là tăng tốc."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "in the loop",
+     "nuance": "Được cập nhật thông tin."
+    },
+    {
+     "phrase": "fully trained",
+     "nuance": "Đã thạo việc."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "out of the loop",
+     "nuance": "Không nắm tin gì."
+    },
+    {
+     "phrase": "lagging behind",
+     "nuance": "Tụt lại phía sau."
+    }
+   ],
+   "collocations": [
+    "get up to speed",
+    "bring me up to speed",
+    "up to speed on the project",
+    "not up to speed yet"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "up to speed"
+   ],
+   "grammarNote": "Đi với be, get, bring. Người đứng giữa: bring me up to speed."
+  },
+  "examples": [
+   {
+    "en": "The cat brought me up to speed on the war with the vacuum.",
+    "vi": "Con mèo cập nhật cho tôi tình hình cuộc chiến với máy hút bụi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, on + danh từ",
+     "points": [
+      "war: chiến tranh",
+      "vacuum: máy hút bụi"
+     ]
+    }
+   },
+   {
+    "en": "Rip slept for twenty years and got up to speed in one podcast.",
+    "vi": "Rip ngủ hai mươi năm rồi bắt kịp thời sự trong một tập podcast.",
+    "grammar": {
+     "structure": "Quá khứ đơn, in + danh từ",
+     "points": [
+      "slept: đã ngủ",
+      "twenty: hai mươi"
+     ]
+    }
+   },
+   {
+    "en": "My oven takes an hour to get up to speed, like Uncle Bob.",
+    "vi": "Lò nướng nhà tôi mất cả tiếng mới nóng máy, y như chú Bob.",
+    "grammar": {
+     "structure": "Hiện tại đơn, take + thời gian + to",
+     "points": [
+      "oven: lò nướng",
+      "hour: tiếng đồng hồ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Bring the new ghost up to speed. We don't haunt on Mondays.",
+    "vi": "Phổ biến cho con ma mới đi. Thứ hai tụi mình không ám.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, hiện tại đơn phủ định",
+     "points": [
+      "ghost: con ma",
+      "haunt: ám"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa is up to speed on the latest dances from the last century.",
+    "vi": "Ông nắm rất rõ các điệu nhảy mới nhất của thế kỷ trước.",
+    "grammar": {
+     "structure": "Hiện tại đơn, on + danh từ",
+     "points": [
+      "dances: điệu nhảy",
+      "century: thế kỷ"
+     ]
+    }
+   },
+   {
+    "en": "Who will bring the turkey up to speed about Thursday?",
+    "vi": "Ai sẽ báo cho con gà tây biết chuyện thứ năm đây?",
+    "grammar": {
+     "structure": "Câu hỏi với will",
+     "points": [
+      "turkey: gà tây",
+      "Thursday: thứ năm"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Welcome! Let me get you up to speed.",
+      "vi": "Chào bạn mới! Để tôi cập nhật tình hình cho bạn."
+     },
+     {
+      "speaker": "B",
+      "en": "I'm ready.",
+      "vi": "Tôi sẵn sàng rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "Never touch the printer.",
+      "vi": "Đừng bao giờ đụng vào máy in."
+     },
+     {
+      "speaker": "B",
+      "en": "Is that the whole training?",
+      "vi": "Đào tạo có vậy thôi hả?"
+     }
+    ],
+    "grammar": {
+     "structure": "Ngày đầu đi làm",
+     "points": [
+      "boss: sếp",
+      "printer: máy in"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Please tell her everything she needs to know about the case.",
+     "hint": "Dùng Please bring her, on the case.",
+     "sampleAnswer": "Please bring her up to speed on the case."
+    },
+    {
+     "prompt": "I was away, so I don't know the latest news.",
+     "hint": "Dùng I was away, so I'm not.",
+     "sampleAnswer": "I was away, so I'm not up to speed."
+    },
+    {
+     "prompt": "It took him a month to work at normal pace.",
+     "hint": "Dùng It took him a month to get.",
+     "sampleAnswer": "It took him a month to get up to speed."
+    }
+   ],
+   "sampleSentences": [
+    "Can someone bring me up to speed?",
+    "I'm still getting up to speed at my new job."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1130,
+  "phrase": "act up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ækt ʌp/",
+   "ipaTokens": [
+    {
+     "word": "act",
+     "ipa": "ækt"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Quậy phá, không nghe lời",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Máy móc giở chứng, chập chờn",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bệnh tái phát, đau nhức trở lại",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Trời trở lạnh, bàn tay tự động xoa đầu gối.",
+   "usagePatterns": [
+    {
+     "pattern": "act up",
+     "note": "Quậy.",
+     "example": {
+      "en": "The kids act up when they're tired.",
+      "vi": "Tụi nhỏ mệt là quậy.",
+      "grammar": {
+       "structure": "Hiện tại đơn, mệnh đề when",
+       "points": [
+        "tired: mệt",
+        "kids: bọn trẻ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "máy móc + act up",
+     "note": "Trục trặc.",
+     "example": {
+      "en": "My phone is acting up again.",
+      "vi": "Điện thoại tôi lại giở chứng rồi.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn",
+       "points": [
+        "phone: điện thoại",
+        "again: lại"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "bộ phận/bệnh + act up",
+     "note": "Tái phát.",
+     "example": {
+      "en": "My back acts up in winter.",
+      "vi": "Mùa đông là lưng tôi đau trở lại.",
+      "grammar": {
+       "structure": "Hiện tại đơn, in + mùa",
+       "points": [
+        "back: lưng",
+        "winter: mùa đông"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay nói về trẻ con, học trò, thú cưng.",
+    "Chưa hư hẳn, chỉ là lúc được lúc không.",
+    "Dùng cho bệnh cũ: allergies, asthma, knee."
+   ],
+   "commonMistakes": [
+    "Nói “act up me”. Act up không có tân ngữ."
+   ],
+   "contrasts": [
+    {
+     "phrase": "act out",
+     "difference": "Act out là trút cảm xúc bằng hành vi xấu, hoặc diễn lại."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "misbehave",
+     "nuance": "Hư, không ngoan."
+    },
+    {
+     "phrase": "malfunction",
+     "nuance": "Trục trặc."
+    },
+    {
+     "phrase": "flare up",
+     "nuance": "Tái phát."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "behave",
+     "nuance": "Ngoan ngoãn."
+    },
+    {
+     "phrase": "run smoothly",
+     "nuance": "Chạy êm."
+    },
+    {
+     "phrase": "calm down",
+     "nuance": "Dịu xuống."
+    }
+   ],
+   "collocations": [
+    "kids acting up",
+    "my car is acting up",
+    "my knee is acting up",
+    "allergies act up"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "act up",
+    "acted up",
+    "acting up",
+    "acts up"
+   ],
+   "grammarNote": "Act theo quy tắc: acted, acting. Hay dùng ở thì tiếp diễn."
+  },
+  "examples": [
+   {
+    "en": "The choir acted up, so the priest turned on the hose.",
+    "vi": "Dàn hợp xướng quậy quá, nên ông mục sư mở vòi nước.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "choir: dàn hợp xướng",
+      "hose: vòi nước"
+     ]
+    }
+   },
+   {
+    "en": "My GPS is acting up. It says I should apologize to my mother.",
+    "vi": "Máy chỉ đường giở chứng. Nó nói tôi nên xin lỗi mẹ.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, should + động từ",
+     "points": [
+      "apologize: xin lỗi",
+      "mother: mẹ"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa's knee acts up before rain, taxes, and visitors.",
+    "vi": "Đầu gối của ông cứ trở chứng trước khi mưa, đóng thuế và có khách.",
+    "grammar": {
+     "structure": "Hiện tại đơn, before + danh từ",
+     "points": [
+      "knee: đầu gối",
+      "visitors: khách"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The fridge acted up all night, and now the milk has opinions.",
+    "vi": "Tủ lạnh trục trặc cả đêm, và giờ hộp sữa có chính kiến.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "fridge: tủ lạnh",
+      "milk: sữa"
+     ]
+    }
+   },
+   {
+    "en": "The lion acts up whenever the clown tells jokes.",
+    "vi": "Con sư tử cứ quậy mỗi khi chú hề kể chuyện cười.",
+    "grammar": {
+     "structure": "Hiện tại đơn, whenever + mệnh đề",
+     "points": [
+      "lion: sư tử",
+      "jokes: chuyện cười"
+     ]
+    }
+   },
+   {
+    "en": "Is the robot acting up, or is it finally happy?",
+    "vi": "Con robot bị trục trặc, hay cuối cùng nó cũng vui?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn",
+     "points": [
+      "robot: người máy",
+      "happy: vui"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The washer is acting up again.",
+      "vi": "Máy giặt lại giở chứng rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "What's wrong with it?",
+      "vi": "Nó bị sao vậy?"
+     },
+     {
+      "speaker": "A",
+      "en": "It's making music.",
+      "vi": "Nó phát ra nhạc."
+     },
+     {
+      "speaker": "B",
+      "en": "Oh, that's my trumpet.",
+      "vi": "À, đó là cây kèn của anh."
+     }
+    ],
+    "grammar": {
+     "structure": "Máy giặt kêu",
+     "points": [
+      "washer: máy giặt",
+      "coins: đồng xu"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The students misbehaved while the teacher was out.",
+     "hint": "Dùng The students, while the teacher was out, quá khứ.",
+     "sampleAnswer": "The students acted up while the teacher was out."
+    },
+    {
+     "prompt": "My car has been having problems lately.",
+     "hint": "Dùng My car has been, lately.",
+     "sampleAnswer": "My car has been acting up lately."
+    },
+    {
+     "prompt": "His old injury hurts again in cold weather.",
+     "hint": "Dùng His old injury, in cold weather.",
+     "sampleAnswer": "His old injury acts up in cold weather."
+    }
+   ],
+   "sampleSentences": [
+    "My allergies are acting up.",
+    "Stop acting up, or we're going home."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1131,
+  "phrase": "around the corner",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/əˈraʊnd ðə ˈkɔrnɚ/",
+   "ipaTokens": [
+    {
+     "word": "around",
+     "ipa": "əˈraʊnd"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "corner",
+     "ipa": "ˈkɔrnɚ"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của corner."
+  },
+  "meanings": [
+   {
+    "vi": "Sắp xảy ra, cận kề",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ngay góc đường, ở rất gần",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đi tới cột đèn, quẹo một cái là thấy bảng hiệu.",
+   "usagePatterns": [
+    {
+     "pattern": "sự kiện + be (just/right) around the corner",
+     "note": "Sắp tới.",
+     "example": {
+      "en": "Summer is just around the corner.",
+      "vi": "Mùa hè sắp tới rồi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, just nhấn mạnh",
+       "points": [
+        "summer: mùa hè",
+        "just: chỉ, ngay"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be (right) around the corner",
+     "note": "Ngay gần đây.",
+     "example": {
+      "en": "The bank is right around the corner.",
+      "vi": "Ngân hàng ở ngay góc đường thôi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, right nhấn mạnh",
+       "points": [
+        "bank: ngân hàng",
+        "right: ngay"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho ngày lễ, kỳ thi, mùa, sinh nhật.",
+    "Không nhất thiết đúng góc đường, chỉ là rất gần."
+   ],
+   "commonMistakes": [
+    "Nói “in the corner” để nói rất gần. In the corner là trong góc phòng."
+   ],
+   "contrasts": [
+    {
+     "phrase": "cut corners",
+     "difference": "Cut corners là làm ẩu, đi tắt cho nhanh."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "coming soon",
+     "nuance": "Sắp tới."
+    },
+    {
+     "phrase": "close by",
+     "nuance": "Gần đây."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a long way off",
+     "nuance": "Còn lâu lắm."
+    },
+    {
+     "phrase": "far away",
+     "nuance": "Xa."
+    }
+   ],
+   "collocations": [
+    "just around the corner",
+    "right around the corner",
+    "spring is around the corner",
+    "the store around the corner"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "around the corner"
+   ],
+   "grammarNote": "Cụm cố định. Thêm just hoặc right để nhấn mạnh."
+  },
+  "examples": [
+   {
+    "en": "My birthday is around the corner, and so is my ex. Hide me.",
+    "vi": "Sinh nhật tôi sắp tới, mà người yêu cũ cũng đang ở góc đường. Giấu tôi đi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so + is + chủ ngữ",
+     "points": [
+      "birthday: sinh nhật",
+      "hide: giấu"
+     ]
+    }
+   },
+   {
+    "en": "The end of the world is around the corner, next to the bakery.",
+    "vi": "Tận thế ở ngay góc đường, cạnh tiệm bánh.",
+    "grammar": {
+     "structure": "Hiện tại đơn, next to + danh từ",
+     "points": [
+      "world: thế giới",
+      "bakery: tiệm bánh"
+     ]
+    }
+   },
+   {
+    "en": "There's a dragon around the corner selling insurance.",
+    "vi": "Có con rồng ngay góc đường đang bán bảo hiểm.",
+    "grammar": {
+     "structure": "There's + danh từ + V-ing",
+     "points": [
+      "dragon: con rồng",
+      "insurance: bảo hiểm"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Winter was around the corner, so the squirrel hired an accountant.",
+    "vi": "Mùa đông sắp tới, nên con sóc thuê một kế toán.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "squirrel: con sóc",
+      "accountant: kế toán"
+     ]
+    }
+   },
+   {
+    "en": "Love is around the corner, said the fortune cookie to the fork.",
+    "vi": "Tình yêu đang ở rất gần, bánh quy may mắn nói với cái nĩa.",
+    "grammar": {
+     "structure": "Hiện tại đơn, lời nói trực tiếp",
+     "points": [
+      "love: tình yêu",
+      "fork: cái nĩa"
+     ]
+    }
+   },
+   {
+    "en": "Is that a taco stand around the corner, or a mirage?",
+    "vi": "Đó là xe bán taco ở góc đường, hay là ảo ảnh?",
+    "grammar": {
+     "structure": "Câu hỏi với be",
+     "points": [
+      "stand: quầy hàng",
+      "mirage: ảo ảnh"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn đi bộ",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Are we there yet?",
+      "vi": "Tới chưa vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "The restaurant is right around the corner.",
+      "vi": "Nhà hàng ở ngay góc đường thôi."
+     },
+     {
+      "speaker": "A",
+      "en": "You said that three miles ago.",
+      "vi": "Ba dặm trước bạn cũng nói vậy."
+     },
+     {
+      "speaker": "B",
+      "en": "It's a very big corner.",
+      "vi": "Góc đường này to lắm."
+     }
+    ],
+    "grammar": {
+     "structure": "Tìm quán ăn",
+     "points": [
+      "restaurant: nhà hàng",
+      "miles: dặm"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The exams will start very soon.",
+     "hint": "Dùng The exams are just.",
+     "sampleAnswer": "The exams are just around the corner."
+    },
+    {
+     "prompt": "There's a pharmacy very close to here.",
+     "hint": "Dùng There's a pharmacy right.",
+     "sampleAnswer": "There's a pharmacy right around the corner."
+    },
+    {
+     "prompt": "Christmas is coming very soon.",
+     "hint": "Dùng Christmas is.",
+     "sampleAnswer": "Christmas is around the corner."
+    }
+   ],
+   "sampleSentences": [
+    "I live right around the corner.",
+    "The holidays are just around the corner."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1132,
+  "phrase": "\"A\" is a household name",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Nói về người khác"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/eɪ ɪz ə ˈhaʊsˌhoʊld neɪm/",
+   "ipaTokens": [
+    {
+     "word": "a",
+     "ipa": "eɪ"
+    },
+    {
+     "word": "is",
+     "ipa": "ɪz"
+    },
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "household",
+     "ipa": "ˈhaʊsˌhoʊld"
+    },
+    {
+     "word": "name",
+     "ipa": "neɪm"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của household."
+  },
+  "meanings": [
+   {
+    "vi": "Là cái tên quen thuộc, ai cũng biết",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hỏi bà ngoại hay đứa cháu, ai nghe tên cũng gật đầu.",
+   "usagePatterns": [
+    {
+     "pattern": "be a household name",
+     "note": "Ai cũng biết tên.",
+     "example": {
+      "en": "That singer is a household name.",
+      "vi": "Ca sĩ đó ai cũng biết tên.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "singer: ca sĩ",
+        "that: đó"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "become a household name",
+     "note": "Trở nên nổi tiếng.",
+     "example": {
+      "en": "The brand became a household name in the nineties.",
+      "vi": "Nhãn hiệu đó nổi tiếng khắp nơi vào thập niên chín mươi.",
+      "grammar": {
+       "structure": "Quá khứ đơn của become, in + thời gian",
+       "points": [
+        "brand: nhãn hiệu",
+        "became: đã trở thành"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho người, nhãn hiệu, sản phẩm. “A” trong tựa bài là chỗ để thay tên vào."
+   ],
+   "commonMistakes": [
+    "Nói “a house name”. Phải là household name."
+   ],
+   "contrasts": [
+    {
+     "phrase": "maiden name",
+     "difference": "Maiden name là họ của phụ nữ trước khi lấy chồng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "famous everywhere",
+     "nuance": "Nổi tiếng khắp nơi."
+    },
+    {
+     "phrase": "well-known",
+     "nuance": "Nhiều người biết."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a nobody",
+     "nuance": "Người vô danh."
+    },
+    {
+     "phrase": "unknown",
+     "nuance": "Không ai biết."
+    }
+   ],
+   "collocations": [
+    "become a household name",
+    "is a household name",
+    "made her a household name",
+    "not yet a household name"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "a household name",
+    "household name",
+    "household names"
+   ],
+   "grammarNote": "Danh từ đếm được: a household name, household names."
+  },
+  "examples": [
+   {
+    "en": "My cat is a household name. We say it whenever something breaks.",
+    "vi": "Con mèo nhà tôi là cái tên ai trong nhà cũng biết. Cứ có gì bể là tụi tôi gọi tên nó.",
+    "grammar": {
+     "structure": "Hiện tại đơn, whenever + mệnh đề",
+     "points": [
+      "cat: con mèo",
+      "breaks: bể, vỡ"
+     ]
+    }
+   },
+   {
+    "en": "Dracula became a household name without one selfie.",
+    "vi": "Ma cà rồng Dracula nổi tiếng khắp nơi mà không cần tấm tự chụp nào.",
+    "grammar": {
+     "structure": "Quá khứ đơn, without + danh từ",
+     "points": [
+      "became: trở thành",
+      "selfie: ảnh tự chụp"
+     ]
+    }
+   },
+   {
+    "en": "Uncle Ted wants to be a household name in more than one household.",
+    "vi": "Chú Ted muốn nổi tiếng ở nhiều hơn một căn nhà.",
+    "grammar": {
+     "structure": "Hiện tại đơn, want to + động từ",
+     "points": [
+      "wants: muốn",
+      "uncle: chú"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The inventor of the spoon should be a household name.",
+    "vi": "Người phát minh ra cái muỗng đáng lẽ ai cũng phải biết tên.",
+    "grammar": {
+     "structure": "Should be + danh từ",
+     "points": [
+      "inventor: nhà phát minh",
+      "spoon: cái muỗng"
+     ]
+    }
+   },
+   {
+    "en": "One pie fight made Grandma a household name.",
+    "vi": "Một trận ném bánh đã làm bà nổi tiếng khắp nơi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, make + tân ngữ + danh từ",
+     "points": [
+      "pie: bánh nướng",
+      "fight: trận đánh"
+     ]
+    }
+   },
+   {
+    "en": "Is Gary the snail a household name, or just at our house?",
+    "vi": "Ốc sên Gary nổi tiếng thật, hay chỉ ở nhà mình thôi?",
+    "grammar": {
+     "structure": "Câu hỏi với be",
+     "points": [
+      "snail: ốc sên",
+      "house: căn nhà"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Soon I'll be a household name!",
+      "vi": "Sắp tới ai cũng biết tên tôi cho coi!"
+     },
+     {
+      "speaker": "B",
+      "en": "Did you get the movie role?",
+      "vi": "Bạn được nhận vai trong phim hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "No, I changed my name to \"Fridge.\"",
+      "vi": "Không, tôi đổi tên thành “Tủ Lạnh”."
+     },
+     {
+      "speaker": "B",
+      "en": "That's genius.",
+      "vi": "Thiên tài thật."
+     }
+    ],
+    "grammar": {
+     "structure": "Nghề diễn viên",
+     "points": [
+      "actor: diễn viên",
+      "mother: mẹ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Everybody in the country knows that actor.",
+     "hint": "Dùng That actor is.",
+     "sampleAnswer": "That actor is a household name."
+    },
+    {
+     "prompt": "The show made her famous everywhere.",
+     "hint": "Dùng The show made her.",
+     "sampleAnswer": "The show made her a household name."
+    },
+    {
+     "prompt": "Few people know this company yet.",
+     "hint": "Dùng This company isn't, yet.",
+     "sampleAnswer": "This company isn't a household name yet."
+    }
+   ],
+   "sampleSentences": [
+    "She's a household name in Japan.",
+    "He went from nobody to household name in a year."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1133,
+  "phrase": "buff",
+  "level": "B",
+  "type": "slang",
+  "situations": [
+   "Đi chơi, hẹn hò, giải trí",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/bʌf/",
+   "ipaTokens": [
+    {
+     "word": "buff",
+     "ipa": "bʌf"
+    }
+   ],
+   "stressNote": "Nhấn vào buff."
+  },
+  "meanings": [
+   {
+    "vi": "Cơ bắp, vạm vỡ",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Người đam mê, sành sỏi một lĩnh vực",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đánh bóng, làm mờ vết xước",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Miếng khăn mềm xoay tròn, vết trầy mờ dần thành ánh sáng.",
+   "usagePatterns": [
+    {
+     "pattern": "be/get buff",
+     "note": "Vạm vỡ.",
+     "example": {
+      "en": "He got really buff this summer.",
+      "vi": "Hè này anh ấy lên cơ bắp dữ lắm.",
+      "grammar": {
+       "structure": "Quá khứ đơn của get, trạng từ thời gian",
+       "points": [
+        "summer: mùa hè",
+        "really: thật sự"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a + lĩnh vực + buff",
+     "note": "Người mê, rành về.",
+     "example": {
+      "en": "My grandpa is a history buff.",
+      "vi": "Ông tôi rất mê và rành lịch sử.",
+      "grammar": {
+       "structure": "Hiện tại đơn, danh từ ghép",
+       "points": [
+        "history: lịch sử",
+        "grandpa: ông"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "buff + bề mặt / buff out + vết xước",
+     "note": "Đánh bóng.",
+     "example": {
+      "en": "He buffed out the scratch on my car.",
+      "vi": "Anh ấy đánh bóng cho mất vết xước trên xe tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "scratch: vết xước",
+        "car: xe hơi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Khen thân hình tập gym, nam nữ đều dùng được.",
+    "Hay gặp: movie buff, history buff, wine buff.",
+    "Dùng cho xe, giày, sàn nhà, móng tay."
+   ],
+   "commonMistakes": [
+    "Nói “a buff of movies”. Phải là a movie buff."
+   ],
+   "contrasts": [
+    {
+     "phrase": "in the buff",
+     "difference": "In the buff là khoả thân."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "ripped",
+     "nuance": "Cuồn cuộn cơ bắp."
+    },
+    {
+     "phrase": "enthusiast",
+     "nuance": "Người đam mê."
+    },
+    {
+     "phrase": "polish",
+     "nuance": "Đánh bóng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "scrawny",
+     "nuance": "Gầy nhom."
+    },
+    {
+     "phrase": "casual fan",
+     "nuance": "Người chỉ thích sơ sơ."
+    },
+    {
+     "phrase": "scratch",
+     "nuance": "Làm trầy."
+    }
+   ],
+   "collocations": [
+    "get buff",
+    "movie buff",
+    "history buff",
+    "buff out a scratch"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "buff",
+    "buffs",
+    "buffed",
+    "buffing"
+   ],
+   "grammarNote": "Nghĩa một là tính từ, nghĩa hai là danh từ, nghĩa ba là động từ theo quy tắc."
+  },
+  "examples": [
+   {
+    "en": "The squirrel got so buff that the tree filed a complaint.",
+    "vi": "Con sóc vạm vỡ tới nỗi cái cây nộp đơn khiếu nại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + that",
+     "points": [
+      "squirrel: con sóc",
+      "tree: cái cây"
+     ]
+    }
+   },
+   {
+    "en": "My aunt is a volcano buff with no eyebrows.",
+    "vi": "Dì tôi là người mê núi lửa, không còn lông mày.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "volcano: núi lửa",
+      "eyebrows: lông mày"
+     ]
+    }
+   },
+   {
+    "en": "Dad buffed the car until it became a mirror with wheels.",
+    "vi": "Bố đánh bóng chiếc xe tới khi nó thành cái gương có bánh.",
+    "grammar": {
+     "structure": "Quá khứ đơn, until + mệnh đề",
+     "points": [
+      "mirror: cái gương",
+      "wheels: bánh xe"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The cheese buff cried when we opened the spray can.",
+    "vi": "Người sành phô mai khóc khi tụi tôi mở hộp phô mai xịt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề when",
+     "points": [
+      "cheese: phô mai",
+      "can: lon, hộp"
+     ]
+    }
+   },
+   {
+    "en": "Grandma is buff from carrying secrets and groceries.",
+    "vi": "Bà vạm vỡ nhờ mang bí mật và xách đồ đi chợ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, from + V-ing",
+     "points": [
+      "secrets: bí mật",
+      "groceries: đồ đi chợ"
+     ]
+    }
+   },
+   {
+    "en": "Can you buff the scratches out of my reputation?",
+    "vi": "Bạn đánh bóng cho mất vết trầy trên danh tiếng của tôi được không?",
+    "grammar": {
+     "structure": "Câu hỏi với can",
+     "points": [
+      "scratches: vết trầy",
+      "reputation: danh tiếng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn ở phòng tập",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Wow, you look buff!",
+      "vi": "Ôi, nhìn bạn cơ bắp quá!"
+     },
+     {
+      "speaker": "B",
+      "en": "Thanks, I worked hard for this.",
+      "vi": "Cảm ơn, tôi tập dữ lắm đó."
+     },
+     {
+      "speaker": "A",
+      "en": "Why is your arm falling off?",
+      "vi": "Sao cánh tay bạn rớt ra vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "That's a sock. Give it back.",
+      "vi": "Đó là chiếc vớ. Trả đây."
+     }
+    ],
+    "grammar": {
+     "structure": "Khoe cơ bắp",
+     "points": [
+      "arm: cánh tay",
+      "sleeve: tay áo"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He has big muscles now.",
+     "hint": "Dùng He's really, now.",
+     "sampleAnswer": "He's really buff now."
+    },
+    {
+     "prompt": "She knows everything about old films.",
+     "hint": "Dùng She's a movie.",
+     "sampleAnswer": "She's a movie buff."
+    },
+    {
+     "prompt": "Polish the floor until it shines.",
+     "hint": "Dùng, the floor until it shines.",
+     "sampleAnswer": "Buff the floor until it shines."
+    }
+   ],
+   "sampleSentences": [
+    "Are you a movie buff, too?",
+    "Don't worry, that scratch will buff right out."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

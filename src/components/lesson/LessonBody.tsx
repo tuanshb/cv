@@ -2,31 +2,8 @@ import { useState, type ReactNode } from 'react'
 import type { Lesson } from '../../lib/types'
 import { LinkedText, TermChip } from './LinkedText'
 import { Practice } from './Practice'
+import { Section } from './Section'
 import { Dialogue, ExampleBox } from './Sentences'
-
-const TONES = {
-  yellow: 'bg-amber-soft text-amber-deep',
-  blue: 'bg-blue-soft text-link',
-  green: 'bg-green-soft text-green-deep',
-  orange: 'bg-orange-soft text-orange-deep',
-}
-
-function Section({
-  title,
-  tone,
-  children,
-}: {
-  title: string
-  tone: keyof typeof TONES
-  children: ReactNode
-}) {
-  return (
-    <section className="mt-7">
-      <h3 className={`inline-block rounded-lg px-2.5 py-1 text-sm font-bold ${TONES[tone]}`}>{title}</h3>
-      {children}
-    </section>
-  )
-}
 
 /** Hàng số nền đỏ cho các nghĩa chính. */
 export function MeaningRow({ no, children }: { no: number; children: ReactNode }) {
@@ -198,11 +175,7 @@ export function LessonBody({ lesson, collectionId }: { lesson: Lesson; collectio
         </Section>
       )}
 
-      {collectionId !== undefined && (
-        <Section title="Luyện tập" tone="green">
-          <Practice collectionId={collectionId} lesson={lesson} />
-        </Section>
-      )}
+      {collectionId !== undefined && <Practice collectionId={collectionId} lesson={lesson} />}
     </div>
   )
 }

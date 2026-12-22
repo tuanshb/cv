@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { parseGrade, parsePronunciation, pronunciationLabel } from '../src/lib/ai/grade'
+import { batchPrompt, parseBatch, parseGrade, parsePronunciation, pronunciationLabel } from '../src/lib/ai/grade'
 import { toAiError } from '../src/lib/ai/providers'
 import { runWithKeys } from '../src/lib/ai/runner'
 import { AiError, type AiErrorKind, type ApiKey } from '../src/lib/ai/types'
@@ -110,6 +110,29 @@ describe('hợp đồng JSON chấm bài', () => {
       '{"verdict":"correct","score":null}',
     ])
       expect(() => parseGrade(bad)).toThrow(AiError)
+  })
+  const result = (number: unknown, score: unknown) => ({ number, verdict: 'correct', score })
+  const batch = (...results: unknown[]) => JSON.stringify({ results })
+  it('chấm gộp: xếp kết quả theo số bài, không theo thứ tự trả lời', () => {
+    const grades = parseBatch(batch(result(3, 30), result(1, 10), result('2', 20)), 3)
+    expect(grades.map((g) => g?.score)).toEqual([10, 20, 30])
+  })
+  it('chấm gộp: bài bị sót, hỏng hoặc sai số không làm mất bài khác', () => {
+    const grades = parseBatch(batch(null, result(2, 20), result(2, 99), result(1, null), result(9, 90)), 3)
+    expect(grades.map((g) => g?.score)).toEqual([undefined, 20, undefined])
+    expect(grades).toHaveLength(3)
+  })
+  it('chấm gộp: không đọc được bài nào thì báo lỗi để thử key khác', () => {
+    for (const bad of ['{}', batch(), batch(result(5, 50))]) expect(() => parseBatch(bad, 2)).toThrow(AiError)
+  })
+  it('chấm gộp: cụm chỉ nêu một lần, mỗi bài có số riêng', () => {
+    const task = { phrase: 'run over', meanings: ['cán qua'], sample: null }
+    const prompt = batchPrompt([
+      { ...task, prompt: 'P1', answer: 'A1' },
+      { ...task, prompt: null, answer: 'A2' },
+    ])
+    expect(prompt.match(/Target phrase/g)).toHaveLength(1)
+    expect(prompt).toMatch(/Exercise 1\n.*P1\n.*"A1"\n\nExercise 2\n.*\n.*"A2"$/)
   })
   it('chấm phát âm', () => {
     const p = parsePronunciation(

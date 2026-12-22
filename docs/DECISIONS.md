@@ -56,6 +56,7 @@
 - **Mật khẩu bảo vệ key**: ô đặt mật khẩu luôn hiện sẵn nhưng không bắt buộc. Mật khẩu chỉ giữ trong bộ nhớ, nên mở lại ứng dụng phải nhập lại. Quên thì phải xoá key và nhập key mới.
 - **Bản ghi âm được đổi sang WAV 16 kHz** trước khi gửi, vì định dạng ghi âm của Safari không nằm trong danh sách Gemini hỗ trợ. Bản ghi không được lưu lại.
 - **Phát âm: từ 80 là Đạt, từ 60 là Khá**, dưới đó là Cần luyện. Đặc tả chưa cho ngưỡng.
+- **Nút Chấm tất cả** gộp mọi câu đã viết vào một lần gọi, để đỡ tốn lượt miễn phí. Câu đã chấm mà chưa sửa thì không gửi lại; muốn chấm lại thì bấm Chấm điểm ở câu đó. AI bỏ sót câu nào thì chỉ câu đó báo lỗi.
 
 ## Giai đoạn 5: trang cá nhân
 

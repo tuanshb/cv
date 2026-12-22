@@ -1,0 +1,7 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  // Tên phải trùng với Worker đã tạo trên Cloudflare.
+  "name": "cv",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" }
+}

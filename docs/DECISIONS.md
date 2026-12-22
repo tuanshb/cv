@@ -38,3 +38,5 @@
 - **Giọng đã chọn không đọc được thì thử lại một lần bằng giọng mặc định của máy**, rồi mới báo lỗi.
 - **Nút loa luôn hiện.** Trình duyệt không hỗ trợ thì bấm vào sẽ báo cách mở bằng Safari hoặc Chrome, thay vì ẩn nút.
 - **Công tắc im lặng của iPhone** có thể tắt tiếng mà máy vẫn báo đã đọc, nên không phát hiện được; Cài đặt có ghi chú nhắc.
+- **Danh sách giọng của máy trong Cài đặt**, ngoài lựa chọn Nam/Nữ của đặc tả, vì chất lượng giọng khác nhau nhiều. Ẩn các giọng hiệu ứng của Apple, xếp giọng máy kiểu cũ xuống cuối. Giọng đã chọn bị gỡ khỏi máy thì quay về tự động.
+- **Có `wrangler.jsonc`** để Cloudflare biết phải đưa `dist` lên. Thiếu file này, lệnh `wrangler versions upload` dùng cho bản xem thử của nhánh báo lỗi. `name` phải trùng tên Worker trên Cloudflare.

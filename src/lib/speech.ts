@@ -13,6 +13,8 @@ export const genderStore = settingStore<Gender>(
   'female',
   (v): v is Gender => v === 'female' || v === 'male',
 )
+/** voiceURI của giọng người học tự chọn; chuỗi rỗng là tự động chọn theo nam/nữ. */
+export const voiceStore = settingStore<string>('voiceUri', '', (v): v is string => typeof v === 'string')
 export const rateStore = settingStore<number>(
   'voiceRate',
   1,
@@ -79,6 +81,10 @@ export function speak(text: string): void {
   } catch {
     // Chỉ là phần cải thiện thêm.
   }
-  const picked = pickVoice(speechSynthesis.getVoices(), genderStore.get())
-  speaker.speak({ text, rate: rateStore.get(), voice: picked?.voice ?? null })
+  const available = speechSynthesis.getVoices()
+  const voice =
+    available.find((v) => v.voiceURI === voiceStore.get()) ??
+    pickVoice(available, genderStore.get())?.voice ??
+    null
+  speaker.speak({ text, rate: rateStore.get(), voice })
 }

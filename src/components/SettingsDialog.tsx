@@ -8,11 +8,12 @@ import {
   speak,
   useSpeechState,
   useVoices,
+  voiceStore,
 } from '../lib/speech'
 import type { SpeechStatus } from '../lib/speaker'
 import { useStore } from '../lib/store'
 import { themeStore, useTheme, type Theme } from '../lib/theme'
-import { pickVoice, type Gender } from '../lib/voices'
+import { accentOf, englishVoices, pickVoice, type Gender } from '../lib/voices'
 import { Modal } from './Modal'
 import { NO_SOUND_TIP, UNSUPPORTED } from './SpeechNotice'
 
@@ -68,6 +69,49 @@ function voiceNote(gender: Gender, picked: ReturnType<typeof pickVoice>): string
   return `Không nhận ra giọng ${wanted} tiếng Anh Mỹ trên máy này, nên đang dùng giọng ${picked.voice.name}.`
 }
 
+const SAMPLE = 'Our meeting ran over by twenty minutes.'
+
+function VoiceList({ voices }: { voices: readonly SpeechSynthesisVoice[] }) {
+  const name = useId()
+  const chosen = useStore(voiceStore)
+  const list = englishVoices(voices)
+  if (list.length === 0) return null
+  const known = list.some((v) => v.voiceURI === chosen)
+  const rows = [
+    { uri: '', title: 'Tự động', detail: 'theo lựa chọn Nam/Nữ ở trên' },
+    ...list.map((v) => ({ uri: v.voiceURI, title: v.name, detail: accentOf(v.lang) })),
+  ]
+  return (
+    <fieldset className="mt-5">
+      <legend className="font-bold text-heading">Chọn giọng cụ thể</legend>
+      <p className="mt-1 text-sm text-muted">Máy này có {list.length} giọng. Chạm vào một giọng để nghe thử.</p>
+      <div className="mt-2 max-h-64 overflow-y-auto rounded-xl border border-line">
+        {rows.map((row) => (
+          <label
+            key={row.uri}
+            className="flex min-h-12 cursor-pointer items-center gap-3 border-b border-line px-4 py-2 last:border-b-0 has-checked:bg-tint has-focus-visible:outline-2 has-focus-visible:-outline-offset-2 has-focus-visible:outline-link"
+          >
+            <input
+              type="radio"
+              name={name}
+              checked={known ? row.uri === chosen : row.uri === ''}
+              onChange={() => {
+                voiceStore.set(row.uri)
+                speak(SAMPLE)
+              }}
+              className="size-4 shrink-0 accent-navy"
+            />
+            <span className="min-w-0">
+              <span className="block font-semibold break-words text-heading">{row.title}</span>
+              <span className="block text-sm text-muted">{row.detail}</span>
+            </span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
+  )
+}
+
 const STATUS: Partial<Record<SpeechStatus, string>> = {
   waiting: 'Đang gọi giọng đọc…',
   speaking: 'Máy báo đang đọc.',
@@ -80,6 +124,8 @@ export function SettingsDialog({ onClose }: { onClose: () => void }) {
   const speed = useStore(rateStore)
   const theme = useTheme()
   const voices = useVoices()
+  const chosen = useStore(voiceStore)
+  const own = voices.find((v) => v.voiceURI === chosen)
   const status = STATUS[useSpeechState().status]
 
   return (
@@ -102,13 +148,25 @@ export function SettingsDialog({ onClose }: { onClose: () => void }) {
         </div>
         {canSpeak ? (
           <>
-            <Choice label="Giọng đọc" options={GENDERS} value={gender} onChange={genderStore.set}>
-              <p className="mt-2 text-sm text-muted">{voiceNote(gender, pickVoice(voices, gender))}</p>
+            <Choice
+              label="Giọng đọc"
+              options={GENDERS}
+              value={gender}
+              onChange={(next) => {
+                genderStore.set(next)
+                // Chọn Nam/Nữ nghĩa là muốn quay lại chế độ tự động.
+                voiceStore.set('')
+              }}
+            >
+              <p className="mt-2 text-sm text-muted">
+                {own ? `Đang dùng giọng ${own.name} bạn đã chọn.` : voiceNote(gender, pickVoice(voices, gender))}
+              </p>
             </Choice>
+            <VoiceList voices={voices} />
             <Choice label="Tốc độ đọc" options={RATES} value={speed} onChange={rateStore.set} />
             <button
               type="button"
-              onClick={() => speak('Our meeting ran over by twenty minutes.')}
+              onClick={() => speak(SAMPLE)}
               className="mt-4 inline-flex h-11 items-center gap-2 rounded-full border border-line px-5 text-sm font-semibold text-heading"
             >
               <Volume2 className="size-5" aria-hidden="true" />

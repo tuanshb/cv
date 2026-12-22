@@ -1,7 +1,7 @@
 const STYLE: Record<string, string> = {
-  A: 'bg-[#dff5ea] text-[#14714a]',
-  B: 'bg-[#fdf0d5] text-[#8a5f0e]',
-  C: 'bg-[#ece5fd] text-[#6237c4]',
+  A: 'bg-green-soft text-green-deep',
+  B: 'bg-amber-soft text-amber-deep',
+  C: 'bg-violet-soft text-violet-deep',
 }
 
 export function LevelBadge({ level, label, full }: { level: string; label: string; full?: boolean }) {

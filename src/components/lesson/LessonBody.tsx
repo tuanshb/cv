@@ -5,10 +5,10 @@ import { Practice } from './Practice'
 import { Dialogue, ExampleBox } from './Sentences'
 
 const TONES = {
-  yellow: 'bg-[#fdf0d5] text-[#8a5f0e]',
-  blue: 'bg-[#e1eefb] text-[#1c5d94]',
-  green: 'bg-[#dff5ea] text-[#14714a]',
-  orange: 'bg-[#fde8d7] text-[#8f4d0c]',
+  yellow: 'bg-amber-soft text-amber-deep',
+  blue: 'bg-blue-soft text-link',
+  green: 'bg-green-soft text-green-deep',
+  orange: 'bg-orange-soft text-orange-deep',
 }
 
 function Section({ title, tone, children }: { title: string; tone: keyof typeof TONES; children: ReactNode }) {
@@ -24,7 +24,7 @@ function Section({ title, tone, children }: { title: string; tone: keyof typeof 
 export function MeaningRow({ no, children }: { no: number; children: ReactNode }) {
   return (
     <li className="mt-2 flex items-start gap-3 rounded-xl border border-line bg-page px-3 py-2.5">
-      <span className="grid size-6.5 shrink-0 place-items-center rounded-full bg-[#d3102e] text-xs font-bold text-white">
+      <span className="grid size-6.5 shrink-0 place-items-center rounded-full bg-number text-xs font-bold text-white">
         {no}
       </span>
       <div className="min-w-0 flex-1">{children}</div>
@@ -36,7 +36,7 @@ function Terms({ label, items, base }: { label: string; items: { phrase: string;
   if (items.length === 0) return null
   return (
     <div className="mt-4">
-      <h4 className="font-bold text-navy">{label}</h4>
+      <h4 className="font-bold text-heading">{label}</h4>
       <ul className="mt-1.5 space-y-2.5">
         {items.map((t, i) => (
           <li key={t.phrase}>
@@ -51,7 +51,7 @@ function Terms({ label, items, base }: { label: string; items: { phrase: string;
   )
 }
 
-export function LessonBody({ lesson }: { lesson: Lesson }) {
+export function LessonBody({ lesson, practice = true }: { lesson: Lesson; practice?: boolean }) {
   const [more, setMore] = useState(false)
   const { explanation: e, related, forms, pronunciation } = lesson
   const withNote = (list: { phrase: string; nuance: string }[]) =>
@@ -64,7 +64,7 @@ export function LessonBody({ lesson }: { lesson: Lesson }) {
         {pronunciation.stressNote && <p>{pronunciation.stressNote}</p>}
         {forms.variants.length > 0 && (
           <p>
-            <strong className="text-navy">Dạng:</strong> {forms.variants.join(' · ')}
+            <strong className="text-heading">Dạng:</strong> {forms.variants.join(' · ')}
           </p>
         )}
         {forms.grammarNote && <p>{forms.grammarNote}</p>}
@@ -87,7 +87,7 @@ export function LessonBody({ lesson }: { lesson: Lesson }) {
         </p>
         {e.origin && (
           <p className="mt-2">
-            <strong className="text-navy">Nguồn gốc:</strong>{' '}
+            <strong className="text-heading">Nguồn gốc:</strong>{' '}
             <LinkedText text={e.origin} where="explanation.origin" />
           </p>
         )}
@@ -97,7 +97,7 @@ export function LessonBody({ lesson }: { lesson: Lesson }) {
         {e.usagePatterns.map((u, i) => (
           <div key={u.pattern} className="mt-3">
             <p>
-              <strong className="text-navy">
+              <strong className="text-heading">
                 {i + 1}. {u.pattern}
               </strong>
             </p>
@@ -121,7 +121,7 @@ export function LessonBody({ lesson }: { lesson: Lesson }) {
           type="button"
           aria-expanded={more}
           onClick={() => setMore(!more)}
-          className="mt-3 h-10 rounded-full border border-line bg-surface px-4 text-sm font-semibold text-navy"
+          className="mt-3 h-10 rounded-full border border-line bg-surface px-4 text-sm font-semibold text-heading"
         >
           {more ? 'Thu gọn ví dụ' : 'Xem thêm ví dụ 3 câu'}
         </button>
@@ -147,7 +147,7 @@ export function LessonBody({ lesson }: { lesson: Lesson }) {
         )}
         {e.commonMistakes.length > 0 && (
           <>
-            <h4 className="mt-4 font-bold text-navy">Lỗi thường gặp</h4>
+            <h4 className="mt-4 font-bold text-heading">Lỗi thường gặp</h4>
             <ul className="mt-1.5 list-disc space-y-1.5 pl-5">
               {e.commonMistakes.map((t, i) => (
                 <li key={t}>
@@ -170,7 +170,7 @@ export function LessonBody({ lesson }: { lesson: Lesson }) {
           <Terms label="Trái nghĩa" base="related.antonyms" items={withNote(related.antonyms)} />
           {related.collocations.length > 0 && (
             <div className="mt-4">
-              <h4 className="font-bold text-navy">Hay đi kèm</h4>
+              <h4 className="font-bold text-heading">Hay đi kèm</h4>
               <div className="mt-1.5 flex flex-wrap gap-2">
                 {related.collocations.map((c, i) => (
                   <TermChip key={c} phrase={c} where={`related.collocations[${i}]`} />
@@ -181,9 +181,11 @@ export function LessonBody({ lesson }: { lesson: Lesson }) {
         </Section>
       )}
 
-      <Section title="Luyện tập" tone="green">
-        <Practice lesson={lesson} />
-      </Section>
+      {practice && (
+        <Section title="Luyện tập" tone="green">
+          <Practice lesson={lesson} />
+        </Section>
+      )}
     </div>
   )
 }

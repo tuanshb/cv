@@ -1,6 +1,7 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef } from 'react'
+import { useCallback, useEffect, useMemo } from 'react'
 import type { Visit } from '../../hooks/useLessonStack'
 import type { CollectionMeta, PhraseEntry } from '../../lib/types'
+import { Modal } from '../Modal'
 import { LessonPage } from './LessonPage'
 
 interface Props {
@@ -19,25 +20,12 @@ interface Props {
 export function LessonDialog(props: Props) {
   const { collectionId, meta, entries, visits, stars } = props
   const { onToggleStar, onPush, onMove, onBack, onClose } = props
-  const dialog = useRef<HTMLDialogElement>(null)
   const byId = useMemo(() => {
     const map = new Map(entries.map((e) => [e.id, e]))
     for (const e of entries) for (const a of e.alias_ids) map.set(a, e)
     return map
   }, [entries])
   const top = visits.at(-1)
-
-  // showModal tự giữ tiêu điểm trong hộp thoại và trả về thẻ đã bấm khi đóng.
-  // Phải là layout effect: close() cần chạy trước khi hộp thoại bị gỡ khỏi trang.
-  useLayoutEffect(() => {
-    const el = dialog.current
-    el?.showModal()
-    document.documentElement.style.overflow = 'hidden'
-    return () => {
-      document.documentElement.style.overflow = ''
-      el?.close()
-    }
-  }, [])
 
   const step = useCallback(
     (delta: 1 | -1) => {
@@ -69,17 +57,10 @@ export function LessonDialog(props: Props) {
   }, [step])
 
   return (
-    <dialog
-      ref={dialog}
-      aria-label="Bài học"
-      onCancel={(e) => {
-        e.preventDefault()
-        onClose()
-      }}
-      onClick={(e) => {
-        if (e.target === e.currentTarget) onClose()
-      }}
-      className="fixed inset-0 m-0 h-dvh max-h-none w-full max-w-none overflow-hidden bg-surface text-ink backdrop:bg-navy/45 md:m-auto md:h-[min(92dvh,60rem)] md:max-w-2xl md:rounded-2xl md:shadow-2xl"
+    <Modal
+      label="Bài học"
+      onDismiss={onClose}
+      className="fixed inset-0 m-0 h-dvh max-h-none w-full max-w-none overflow-hidden md:m-auto md:h-[min(92dvh,60rem)] md:max-w-2xl md:rounded-2xl md:shadow-2xl"
     >
       {visits.map((v, i) => {
         const entry = byId.get(v.id)
@@ -104,6 +85,6 @@ export function LessonDialog(props: Props) {
           />
         )
       })}
-    </dialog>
+    </Modal>
   )
 }

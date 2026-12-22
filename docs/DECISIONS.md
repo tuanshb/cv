@@ -20,3 +20,14 @@
 - **Ngăn xếp bài gắn với lịch sử trình duyệt**, nên thao tác quay lại của điện thoại lùi đúng từng bài. Đóng bài hoặc bấm Esc thì về thẳng danh sách.
 - **Phần luyện tập đã có đề, gợi ý, đáp án và ô nhập.** Nút chấm AI, ghi âm và lưu lịch sử thuộc giai đoạn 4. Chữ đang nhập mất khi đóng bài hoặc chuyển cụm trước/sau.
 - **Dạng biến đổi ghi trong `forms.variants` của một bài** được dùng để liên kết từ mọi bài khác tới bài đó.
+
+## Giai đoạn 3
+
+- **Flashcard ưu tiên thẻ chưa nhớ**, theo số thứ tự. Bộ đã nhớ hết thì cho ôn lại từ đầu, vì đặc tả chưa nói trường hợp này.
+- **Phải lật thẻ rồi mới chấm được** bằng phím 1, 2, để tránh bấm nhầm.
+- **Vuốt phải là đã nhớ, vuốt trái là chưa nhớ**, chỉ với cảm ứng và sau khi lật thẻ.
+- **Mặt sau Flashcard không có liên kết chéo và phần luyện tập**, để không rời lượt học giữa chừng.
+- **Mỗi lần chấm ghi một dòng vào nhật ký `events`** trong IndexedDB, làm nguồn cho trang thống kê ở giai đoạn 5. Hoàn tác xoá đúng dòng đó.
+- **Giới tính giọng đọc nhận theo tên giọng**, vì trình duyệt không cung cấp thông tin này. Máy không có giọng phù hợp thì Cài đặt ghi rõ đang dùng giọng nào.
+- **Màu nền mặc định theo cài đặt của máy.** Trên màn hình hẹp, nút đổi màu chỉ nằm trong Cài đặt.
+- **Service worker tự viết** (`sw/`), không dùng thư viện, vì chỉ cần lưu sẵn vỏ ứng dụng và lưu dần shard bài học.

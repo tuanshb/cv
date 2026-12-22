@@ -1,7 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { db } from '../lib/db'
-
-const starKey = (collection: string, id: number) => `${collection}:${id}`
+import { askToPersist, db, rowKey } from '../lib/db'
 
 /** Sao của một bộ. Giao diện đổi ngay, IndexedDB ghi theo sau. */
 export function useStars(collection: string) {
@@ -32,7 +30,8 @@ export function useStars(collection: string) {
       if (on) next.add(phraseId)
       else next.delete(phraseId)
       setStars(next)
-      const key = starKey(collection, phraseId)
+      const key = rowKey(collection, phraseId)
+      askToPersist()
       const write = on
         ? db.stars.put({ key, collection, phraseId, starredAt: Date.now() })
         : db.stars.delete(key)

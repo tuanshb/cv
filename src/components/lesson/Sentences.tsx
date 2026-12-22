@@ -8,7 +8,7 @@ function GrammarPanel({ id, grammar }: { id: string; grammar: Grammar }) {
   return (
     <div
       id={id}
-      className="mt-2 rounded-lg border border-l-4 border-[#e8c87a] bg-[#fff8e8] px-3 py-2 text-sm leading-relaxed"
+      className="mt-2 rounded-lg border border-l-4 border-hint-line bg-hint px-3 py-2 text-sm leading-relaxed"
     >
       <p className="font-bold">{grammar.structure}</p>
       <ul className="mt-1 list-disc space-y-0.5 pl-5">
@@ -29,7 +29,7 @@ function BulbButton({ open, panel, onClick }: { open: boolean; panel: string; on
       aria-label="Giải thích ngữ pháp"
       title="Giải thích ngữ pháp"
       onClick={onClick}
-      className={`grid size-11 shrink-0 place-items-center rounded-full text-[#8a5f0e] ${open ? 'bg-[#fdf0d5]' : ''}`}
+      className={`grid size-11 shrink-0 place-items-center rounded-full text-amber-deep ${open ? 'bg-amber-soft' : ''}`}
     >
       <Lightbulb className="size-5" aria-hidden="true" />
     </button>
@@ -68,7 +68,7 @@ export function Dialogue({ dialogue, index }: { dialogue: Lesson['dialogues'][nu
     <div className="mt-4">
       <div className="flex items-center justify-between gap-2">
         <p className="text-[15px] text-soft">
-          <strong className="text-navy">Hội thoại:</strong> {dialogue.context}
+          <strong className="text-heading">Hội thoại:</strong> {dialogue.context}
         </p>
         <BulbButton open={open} panel={panel} onClick={() => setOpen(!open)} />
       </div>
@@ -79,7 +79,7 @@ export function Dialogue({ dialogue, index }: { dialogue: Lesson['dialogues'][nu
           <div
             key={i}
             className={`mt-2 flex w-fit max-w-[90%] items-start rounded-2xl py-1.5 pr-1 pl-3.5 ${
-              left ? 'rounded-bl-sm bg-tint' : 'ml-auto rounded-br-sm bg-[#dcebfa]'
+              left ? 'rounded-bl-sm bg-tint' : 'ml-auto rounded-br-sm bg-bubble'
             }`}
           >
             <div className="min-w-0 py-1">

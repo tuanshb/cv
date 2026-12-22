@@ -10,7 +10,7 @@ interface Props {
 }
 
 const button =
-  'grid size-11 place-items-center rounded-full border border-line bg-surface text-navy disabled:opacity-40'
+  'grid size-11 place-items-center rounded-full border border-line bg-surface text-heading disabled:opacity-40'
 
 export function Pagination({ info, total, size, onPage }: Props) {
   if (info.pageCount <= 1) return null

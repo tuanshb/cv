@@ -1,14 +1,51 @@
-export const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window
+import { useSyncExternalStore } from 'react'
+import { settingStore } from './store'
+import { pickVoice, type Gender } from './voices'
 
-// Trình duyệt nạp danh sách giọng bất đồng bộ; gọi sớm để có sẵn khi bấm loa.
-if (canSpeak) speechSynthesis.getVoices()
+export const RATES = [
+  { value: 0.75, label: 'Chậm' },
+  { value: 1, label: 'Bình thường' },
+] as const
+
+export const genderStore = settingStore<Gender>(
+  'voiceGender',
+  'female',
+  (v): v is Gender => v === 'female' || v === 'male',
+)
+export const rateStore = settingStore<number>(
+  'voiceRate',
+  1,
+  (v): v is number => RATES.some((r) => r.value === v),
+)
+
+export const canSpeak = 'speechSynthesis' in window
+
+// Danh sách giọng được nạp bất đồng bộ, nên giữ bản mới nhất và báo khi thay đổi.
+let voices: SpeechSynthesisVoice[] = canSpeak ? speechSynthesis.getVoices() : []
+
+function subscribeVoices(listener: () => void) {
+  if (!canSpeak) return () => undefined
+  const update = () => {
+    voices = speechSynthesis.getVoices()
+    listener()
+  }
+  // Safari cũ không có addEventListener trên speechSynthesis.
+  speechSynthesis.addEventListener?.('voiceschanged', update)
+  return () => speechSynthesis.removeEventListener?.('voiceschanged', update)
+}
+
+export const useVoices = () => useSyncExternalStore(subscribeVoices, () => voices)
+
+// Giữ tham chiếu: Chrome có thể dọn câu đang đọc và ngắt tiếng giữa chừng.
+let current: SpeechSynthesisUtterance | null = null
 
 export function speak(text: string): void {
   if (!canSpeak) return
-  speechSynthesis.cancel()
-  const utterance = new SpeechSynthesisUtterance(text)
-  utterance.lang = 'en-US'
-  const voice = speechSynthesis.getVoices().find((v) => v.lang.replace('_', '-') === 'en-US')
-  if (voice) utterance.voice = voice
-  speechSynthesis.speak(utterance)
+  if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel()
+  current = new SpeechSynthesisUtterance(text)
+  current.lang = 'en-US'
+  current.rate = rateStore.get()
+  const picked = pickVoice(speechSynthesis.getVoices(), genderStore.get())
+  if (picked) current.voice = picked.voice
+  speechSynthesis.speak(current)
 }

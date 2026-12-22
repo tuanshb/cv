@@ -13,4 +13,4 @@ export const LessonContext = createContext<LessonContextValue>({
   onFollow: () => undefined,
 })
 
-export const useLesson = () => useContext(LessonContext)
+export const useLessonContext = () => useContext(LessonContext)

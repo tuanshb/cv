@@ -1,6 +1,6 @@
 import { ArrowUpRight } from 'lucide-react'
 import { segment } from '../../lib/segments'
-import { useLesson } from './context'
+import { useLessonContext } from './context'
 
 interface Props {
   text: string
@@ -11,7 +11,7 @@ interface Props {
 }
 
 export function LinkedText({ text, where, highlight }: Props) {
-  const { links, own, onFollow } = useLesson()
+  const { links, own, onFollow } = useLessonContext()
   const here = links.filter((l) => l.where === where)
   return segment(text, here, highlight ? own : []).map((s, i) => {
     const { targetId } = s
@@ -30,7 +30,7 @@ export function LinkedText({ text, where, highlight }: Props) {
       )
     if (s.own)
       return (
-        <strong key={i} className="font-bold text-[#c8102e]">
+        <strong key={i} className="font-bold text-own">
           {s.text}
         </strong>
       )
@@ -40,7 +40,7 @@ export function LinkedText({ text, where, highlight }: Props) {
 
 /** Cụm liên quan: chip bấm được nếu cụm (hoặc phần chính của nó) có trong danh mục. */
 export function TermChip({ phrase, where }: { phrase: string; where: string }) {
-  const { links, onFollow } = useLesson()
+  const { links, onFollow } = useLessonContext()
   const link = links.find((l) => l.where === where)
   const chip = 'inline-flex min-h-9 items-center gap-1 rounded-full border px-3 py-1 text-sm'
   if (!link)
@@ -54,7 +54,7 @@ export function TermChip({ phrase, where }: { phrase: string; where: string }) {
       type="button"
       lang="en"
       onClick={() => onFollow(link.targetId)}
-      className={`${chip} border-[#a9cbe8] bg-[#eef5fc] text-left font-semibold text-link`}
+      className={`${chip} border-chip-line bg-chip text-left font-semibold text-link`}
     >
       {phrase}
       <ArrowUpRight className="size-3.5 shrink-0" aria-hidden="true" />

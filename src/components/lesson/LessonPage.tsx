@@ -1,9 +1,9 @@
 import { ArrowLeft, ChevronLeft, ChevronRight, X } from 'lucide-react'
-import { useEffect, useMemo, useRef, useState } from 'react'
-import { loadLesson } from '../../lib/data'
+import { useEffect, useMemo, useRef } from 'react'
+import { useLesson } from '../../hooks/useLesson'
 import { ownForms } from '../../lib/segments'
 import { formatNumber } from '../../lib/text'
-import type { CollectionMeta, Lesson, PhraseEntry } from '../../lib/types'
+import type { CollectionMeta, PhraseEntry } from '../../lib/types'
 import { SpeakButton, StarButton } from '../IconButtons'
 import { LevelBadge } from '../LevelBadge'
 import { PhraseTitle } from '../PhraseTitle'
@@ -27,32 +27,15 @@ interface Props {
   onClose: () => void
 }
 
-type State = { kind: 'loading' | 'error' | 'missing' } | { kind: 'ready'; lesson: Lesson }
-
-const round = 'grid size-11 shrink-0 place-items-center rounded-full text-navy'
+const round = 'grid size-11 shrink-0 place-items-center rounded-full text-heading'
 const step =
-  'inline-flex h-11 items-center gap-1 rounded-full px-3 text-sm font-semibold text-navy disabled:opacity-40'
+  'inline-flex h-11 items-center gap-1 rounded-full px-3 text-sm font-semibold text-heading disabled:opacity-40'
 
 export function LessonPage(props: Props) {
   const { collectionId, meta, entry, from, active, position, total, starred } = props
   const { onToggleStar, onStep, onFollow, onBack, onClose } = props
-  const [state, setState] = useState<State>({ kind: 'loading' })
-  const [attempt, setAttempt] = useState(0)
+  const { state, retry } = useLesson(collectionId, meta, entry.id)
   const title = useRef<HTMLHeadingElement>(null)
-
-  useEffect(() => {
-    let live = true
-    loadLesson(collectionId, meta, entry.id)
-      .then((lesson) => {
-        if (live) setState(lesson ? { kind: 'ready', lesson } : { kind: 'missing' })
-      })
-      .catch(() => {
-        if (live) setState({ kind: 'error' })
-      })
-    return () => {
-      live = false
-    }
-  }, [collectionId, meta, entry.id, attempt])
 
   // Đưa con trỏ đọc vào tên bài mới; không cuộn vì trang mới luôn bắt đầu ở đầu.
   useEffect(() => title.current?.focus({ preventScroll: true }), [])
@@ -102,7 +85,7 @@ export function LessonPage(props: Props) {
             ref={title}
             tabIndex={-1}
             lang="en"
-            className="min-w-0 text-[1.7rem] leading-tight font-extrabold break-words text-navy outline-none"
+            className="min-w-0 text-[1.7rem] leading-tight font-extrabold break-words text-heading outline-none"
           >
             <PhraseTitle phrase={entry.phrase} ipa={entry.ipaTokens} />
           </h2>
@@ -138,10 +121,7 @@ export function LessonPage(props: Props) {
             <p className="text-muted">Không tải được bài học. Hãy kiểm tra kết nối mạng.</p>
             <button
               type="button"
-              onClick={() => {
-                setState({ kind: 'loading' })
-                setAttempt((n) => n + 1)
-              }}
+              onClick={retry}
               className="mt-4 h-11 rounded-full bg-navy px-6 font-semibold text-white"
             >
               Thử lại

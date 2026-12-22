@@ -2,7 +2,7 @@
 
 Ứng dụng web cá nhân để học 2.106 cụm từ giao tiếp Mỹ. Chạy hoàn toàn trên trình duyệt: không đăng nhập, không máy chủ, dữ liệu học lưu trên thiết bị.
 
-Có danh sách và tìm kiếm, bài học, Flashcard, luyện tập và luyện phát âm có AI chấm, thống kê, sao lưu, chế độ tối và học offline. Đã biên soạn 514 bài học trên 2.106 cụm.
+Có danh sách và tìm kiếm, bài học, Flashcard, luyện tập và luyện phát âm có AI chấm, thống kê, sao lưu, chế độ tối và học offline. Đã biên soạn 664 bài học trên 2.106 cụm.
 
 ## Chạy trên máy
 

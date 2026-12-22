@@ -47,6 +47,7 @@ SPOKEN = [
     (r"\band live on\b", "and liv on"),
     (r"(?i)\buse (?=this|the |a |your |my |up|it up|them |water)", "yooze "),
     (r"(?i)\buses\b", "yoozes"),
+    (r"\bday wind down\b", "day wined down"),
     (r"20/20", "twenty twenty"),
     (r"\bRSVPed\b", "R S V peed"),
     (r"\bRSVPs\b", "R S V peas"),

@@ -1,0 +1,1911 @@
+[
+ {
+  "id": 411,
+  "word": "apartment",
+  "ipa": "əˈpɑːrtmənt",
+  "level": "A1",
+  "topics": [
+   "Nhà cửa & sinh hoạt"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-PART-ment”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "căn hộ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tòa nhà nhiều ban công, một cửa sổ sáng đèn có người tưới cây",
+     "prompt": "An apartment building with one lit window where someone waters plants"
+    },
+    "examples": [
+     {
+      "collocation": "a one-bedroom apartment",
+      "collocationVi": "căn hộ một phòng ngủ",
+      "en": "We rent a one-bedroom apartment.",
+      "vi": "Chúng tôi thuê căn hộ một phòng ngủ.",
+      "grammar": {
+       "structure": "S + rent + a + số + bedroom + apartment",
+       "points": [
+        "one-bedroom có gạch nối, bedroom số ít",
+        "rent là thuê"
+       ]
+      }
+     },
+     {
+      "collocation": "an apartment building",
+      "collocationVi": "tòa nhà chung cư, chung cư",
+      "en": "There are six apartment buildings on this block.",
+      "vi": "Có sáu tòa nhà chung cư ở dãy phố này.",
+      "grammar": {
+       "structure": "There are + số + apartment buildings",
+       "points": [
+        "apartment giữ số ít",
+        "số nhiều rơi vào building"
+       ]
+      }
+     },
+     {
+      "collocation": "move into an apartment",
+      "collocationVi": "dọn vào căn hộ, dọn vào",
+      "en": "They're moving into their new apartment on Friday.",
+      "vi": "Thứ Sáu họ dọn vào căn hộ mới.",
+      "grammar": {
+       "structure": "S + be + moving into + danh từ",
+       "points": [
+        "move into + nơi ở mới",
+        "hiện tại tiếp diễn chỉ kế hoạch"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Người Mỹ nói apartment, người Anh nói flat. Condo là căn hộ mua đứt."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "house",
+      "nuance": "nhà riêng",
+      "en": "They sold their house.",
+      "vi": "Họ bán ngôi nhà của mình."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Căn hộ của tôi ở tầng ba.",
+      "hint": "on the third floor",
+      "sampleAnswer": "My apartment is on the third floor.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy đang tìm một căn hộ.",
+      "hint": "look for, tiếp diễn",
+      "sampleAnswer": "She's looking for an apartment.",
+      "alsoCorrect": [
+       "She is looking for an apartment."
+      ]
+     },
+     {
+      "promptVi": "Căn hộ này có máy giặt không?",
+      "hint": "have, a washer",
+      "sampleAnswer": "Does this apartment have a washer?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "apartments"
+  ]
+ },
+ {
+  "id": 412,
+  "word": "apple",
+  "ipa": "ˈæpəl",
+  "level": "A1",
+  "topics": [
+   "Ăn uống & nấu nướng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AP-ul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "quả táo",
+    "register": "trung tính",
+    "image": {
+     "alt": "Quả táo đỏ bị cắn một miếng trên bàn giáo viên",
+     "prompt": "A red apple with one bite taken on a teacher's desk"
+    },
+    "examples": [
+     {
+      "collocation": "eat an apple",
+      "collocationVi": "ăn một quả táo, ăn táo",
+      "en": "He eats an apple on the train.",
+      "vi": "Anh ấy ăn một quả táo trên tàu.",
+      "grammar": {
+       "structure": "S + eats + an apple",
+       "points": [
+        "an vì apple bắt đầu bằng nguyên âm",
+        "eats thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "apple pie",
+      "collocationVi": "bánh táo",
+      "en": "Grandpa makes amazing apple pie.",
+      "vi": "Ông làm bánh táo ngon tuyệt.",
+      "grammar": {
+       "structure": "S + makes + (tính từ) + apple pie",
+       "points": [
+        "nói chung thì không đếm được",
+        "apple đứng trước pie"
+       ]
+      }
+     },
+     {
+      "collocation": "apple juice",
+      "collocationVi": "nước táo",
+      "en": "Two apple juices, please.",
+      "vi": "Cho hai ly nước táo.",
+      "grammar": {
+       "structure": "Số + apple juices, please",
+       "points": [
+        "gọi đồ uống thì đếm được",
+        "please ở cuối"
+       ]
+      }
+     },
+     {
+      "collocation": "go apple picking",
+      "collocationVi": "đi hái táo",
+      "en": "Let's go apple picking this fall.",
+      "vi": "Mùa thu này mình đi hái táo đi.",
+      "grammar": {
+       "structure": "Let's + go + apple picking",
+       "points": [
+        "go + V-ing chỉ hoạt động vui chơi",
+        "this fall không có in"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "The apple of my eye là người mình cưng nhất. An apple a day keeps the doctor away: mỗi ngày một quả táo, khỏi gặp bác sĩ."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Những quả táo này rất ngọt.",
+      "hint": "these, sweet",
+      "sampleAnswer": "These apples are very sweet.",
+      "alsoCorrect": [
+       "These apples are really sweet."
+      ]
+     },
+     {
+      "promptVi": "Tôi cần sáu quả táo làm bánh.",
+      "hint": "for the pie",
+      "sampleAnswer": "I need six apples for the pie.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn muốn một quả táo không?",
+      "hint": "want, an",
+      "sampleAnswer": "Do you want an apple?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "apples"
+  ]
+ },
+ {
+  "id": 413,
+  "word": "while",
+  "ipa": "ˈwaɪl",
+  "level": "A2",
+  "topics": [
+   "Từ nối & trạng từ",
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “wyl”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "liên từ",
+    "meaningVi": "trong lúc",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đọc sách trong khi máy giặt quay",
+     "prompt": "A person reading a book while a washing machine spins"
+    },
+    "examples": [
+     {
+      "collocation": "while I was",
+      "collocationVi": "trong lúc tôi, trong khi tôi",
+      "en": "The phone rang while I was in the shower.",
+      "vi": "Điện thoại reo trong lúc tôi đang tắm.",
+      "grammar": {
+       "structure": "S + V2 + while + S + was",
+       "points": [
+        "việc ngắn chen vào việc dài",
+        "in the shower là đang tắm"
+       ]
+      }
+     },
+     {
+      "collocation": "while you're",
+      "collocationVi": "trong lúc bạn, tiện lúc bạn",
+      "en": "While you're up, can you get me some water?",
+      "vi": "Tiện lúc bạn đang đứng, lấy giúp tôi ít nước nhé?",
+      "grammar": {
+       "structure": "While + S + be + ..., + câu nhờ",
+       "points": [
+        "while đứng đầu thì có dấu phẩy",
+        "câu nhờ rất tự nhiên"
+       ]
+      }
+     },
+     {
+      "collocation": "while driving",
+      "collocationVi": "khi đang lái xe, trong lúc lái xe",
+      "en": "Don't text while driving.",
+      "vi": "Đừng nhắn tin khi đang lái xe.",
+      "grammar": {
+       "structure": "V + while + V-ing",
+       "points": [
+        "bỏ chủ ngữ khi hai vế cùng người",
+        "while + V-ing"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "While + mệnh đề, during + danh từ: while I slept, during the night."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "as",
+      "nuance": "khi, trong lúc",
+      "en": "She waved as the bus left.",
+      "vi": "Cô ấy vẫy tay khi xe buýt rời đi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi nấu ăn trong lúc anh ấy dọn bàn.",
+      "hint": "cook, set the table, hiện tại đơn",
+      "sampleAnswer": "I cook while he sets the table.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đừng nói chuyện trong lúc nhai.",
+      "hint": "talk, chew",
+      "sampleAnswer": "Don't talk while chewing.",
+      "alsoCorrect": [
+       "Don't talk while you're chewing."
+      ]
+     },
+     {
+      "promptVi": "Có ai gọi trong lúc tôi vắng mặt không?",
+      "hint": "anyone, call, out, quá khứ",
+      "sampleAnswer": "Did anyone call while I was out?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khoảng thời gian ngắn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người ngồi ghế công viên nhìn đồng hồ, bóng nắng ngả dài",
+     "prompt": "A person on a park bench glancing at a watch as shadows grow long"
+    },
+    "examples": [
+     {
+      "collocation": "for a while",
+      "collocationVi": "một lúc, một thời gian",
+      "en": "Let's sit here for a while.",
+      "vi": "Mình ngồi đây một lúc đi.",
+      "grammar": {
+       "structure": "V + for a while",
+       "points": [
+        "for a while luôn có a",
+        "đứng cuối câu"
+       ]
+      }
+     },
+     {
+      "collocation": "in a while",
+      "collocationVi": "lâu rồi, đã lâu",
+      "en": "I haven't seen her in a while.",
+      "vi": "Lâu rồi tôi không gặp cô ấy.",
+      "grammar": {
+       "structure": "S + haven't + V3 + in a while",
+       "points": [
+        "đi với hiện tại hoàn thành phủ định",
+        "see you in a while thì là lát nữa gặp"
+       ]
+      }
+     },
+     {
+      "collocation": "take a while",
+      "collocationVi": "mất một lúc, mất khá lâu",
+      "en": "This might take a while.",
+      "vi": "Việc này có thể mất khá lâu.",
+      "grammar": {
+       "structure": "S + might take + a while",
+       "points": [
+        "take + thời gian",
+        "might là có thể, chưa chắc"
+       ]
+      }
+     },
+     {
+      "collocation": "once in a while",
+      "collocationVi": "thỉnh thoảng, lâu lâu",
+      "en": "We eat out once in a while.",
+      "vi": "Thỉnh thoảng chúng tôi đi ăn ngoài.",
+      "grammar": {
+       "structure": "S + V + once in a while",
+       "points": [
+        "cụm cố định",
+        "nghĩa gần sometimes"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "For a while (ba từ) và awhile (một từ) nghĩa như nhau: stay awhile."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi đợi một lúc.",
+      "hint": "wait, quá khứ",
+      "sampleAnswer": "I waited for a while.",
+      "alsoCorrect": [
+       "I waited a while."
+      ]
+     },
+     {
+      "promptVi": "Lâu rồi nhỉ!",
+      "hint": "It's been",
+      "sampleAnswer": "It's been a while!",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy đi ra ngoài cách đây một lúc.",
+      "hint": "leave, ago, quá khứ",
+      "sampleAnswer": "She left a while ago.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 414,
+  "word": "top",
+  "ipa": "ˈtɑːp",
+  "level": "A2",
+  "topics": [
+   "Từ khái niệm chung",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “tahp”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "phần trên, đỉnh",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đứng trên đỉnh cầu thang dài nhìn xuống",
+     "prompt": "A person at the top of a long staircase looking down"
+    },
+    "examples": [
+     {
+      "collocation": "at the top of",
+      "collocationVi": "ở đầu, ở trên cùng, trên đỉnh",
+      "en": "Write your name at the top of the page.",
+      "vi": "Viết tên bạn ở đầu trang.",
+      "grammar": {
+       "structure": "V + at the top of + danh từ",
+       "points": [
+        "at + the top of",
+        "trái lại là at the bottom of"
+       ]
+      }
+     },
+     {
+      "collocation": "on top of",
+      "collocationVi": "trên nóc, ở trên, trên đỉnh",
+      "en": "The keys are on top of the fridge.",
+      "vi": "Chìa khóa ở trên nóc tủ lạnh.",
+      "grammar": {
+       "structure": "S + be + on top of + danh từ",
+       "points": [
+        "on top of không có the",
+        "nghĩa là nằm ngay bên trên"
+       ]
+      }
+     },
+     {
+      "collocation": "reach the top",
+      "collocationVi": "lên tới đỉnh, tới đỉnh",
+      "en": "We reached the top before noon.",
+      "vi": "Chúng tôi lên tới đỉnh trước trưa.",
+      "grammar": {
+       "structure": "S + reached + the top",
+       "points": [
+        "reach không cần giới từ",
+        "dùng cho núi và cả sự nghiệp"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Top còn là áo mặc phần thân trên: a tank top, áo ba lỗ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "peak",
+      "nuance": "đỉnh núi",
+      "en": "Snow covered the peak.",
+      "vi": "Tuyết phủ kín đỉnh núi."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "bottom",
+      "nuance": "đáy, phần dưới",
+      "en": "It's at the bottom of my bag.",
+      "vi": "Nó ở dưới đáy túi tôi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Từ trên đỉnh tôi thấy cả thành phố.",
+      "hint": "from the, can see, the whole city",
+      "sampleAnswer": "From the top, I can see the whole city.",
+      "alsoCorrect": [
+       "I can see the whole city from the top."
+      ]
+     },
+     {
+      "promptVi": "Đặt cái hộp lên trên tủ sách.",
+      "hint": "put, the bookcase",
+      "sampleAnswer": "Put the box on top of the bookcase.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bánh có kem ở trên.",
+      "hint": "the cake, cream, on",
+      "sampleAnswer": "The cake has cream on top.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hàng đầu, giỏi nhất",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bục trao giải, người đứng ở bậc cao nhất giơ cúp",
+     "prompt": "A winner lifting a trophy from the highest step of a podium"
+    },
+    "examples": [
+     {
+      "collocation": "top student",
+      "collocationVi": "học sinh giỏi nhất, học sinh đứng đầu",
+      "en": "She was the top student in her class.",
+      "vi": "Cô ấy là học sinh đứng đầu lớp.",
+      "grammar": {
+       "structure": "S + was + the top + danh từ + in + nhóm",
+       "points": [
+        "the vì chỉ một người",
+        "in + lớp, trường"
+       ]
+      }
+     },
+     {
+      "collocation": "top speed",
+      "collocationVi": "tốc độ tối đa",
+      "en": "The car has a top speed of 150 miles an hour.",
+      "vi": "Xe có tốc độ tối đa 150 dặm một giờ.",
+      "grammar": {
+       "structure": "S + has + a top speed of + con số",
+       "points": [
+        "top ở đây là cao nhất",
+        "an hour nghĩa là mỗi giờ"
+       ]
+      }
+     },
+     {
+      "collocation": "top priority",
+      "collocationVi": "ưu tiên hàng đầu",
+      "en": "Safety is our top priority.",
+      "vi": "An toàn là ưu tiên hàng đầu của chúng tôi.",
+      "grammar": {
+       "structure": "S + is + sở hữu + top priority",
+       "points": [
+        "câu hay gặp ở công ty, hãng bay",
+        "top đứng trước danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Top ten là mười thứ đứng đầu: the top ten songs."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "leading",
+      "nuance": "dẫn đầu",
+      "en": "He works for a leading brand.",
+      "vi": "Anh ấy làm cho một nhãn hàng dẫn đầu."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đây là lựa chọn hàng đầu của tôi.",
+      "hint": "choice",
+      "sampleAnswer": "This is my top choice.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ thuê những đầu bếp giỏi nhất.",
+      "hint": "hire, chefs, quá khứ",
+      "sampleAnswer": "They hired top chefs.",
+      "alsoCorrect": [
+       "They hired the top chefs."
+      ]
+     },
+     {
+      "promptVi": "Mười đội hàng đầu được đi tiếp.",
+      "hint": "the, ten teams, move on",
+      "sampleAnswer": "The top ten teams move on.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thêm vào đó",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chồng việc trên bàn, thêm một tập giấy rơi xuống trên cùng",
+     "prompt": "One more folder landing on an already tall stack of work"
+    },
+    "examples": [
+     {
+      "collocation": "on top of that",
+      "collocationVi": "thêm vào đó, đã thế lại còn",
+      "en": "I was late, and on top of that, it was raining.",
+      "vi": "Tôi bị muộn, đã thế lại còn mưa.",
+      "grammar": {
+       "structure": "S + V, and on top of that, + S + V",
+       "points": [
+        "thêm chuyện, thường là chuyện xấu",
+        "có dấu phẩy phía sau"
+       ]
+      }
+     },
+     {
+      "collocation": "on top of everything",
+      "collocationVi": "đã vậy, đã thế",
+      "en": "On top of everything, my car died.",
+      "vi": "Đã thế xe tôi còn chết máy.",
+      "grammar": {
+       "structure": "On top of everything, + S + V2",
+       "points": [
+        "giọng than thở",
+        "everything thay cho mọi chuyện trước đó"
+       ]
+      }
+     },
+     {
+      "collocation": "on top of my job",
+      "collocationVi": "ngoài công việc, bên cạnh công việc",
+      "en": "On top of his job, he takes night classes.",
+      "vi": "Ngoài công việc, anh ấy còn học lớp tối.",
+      "grammar": {
+       "structure": "On top of + danh từ, + S + V",
+       "points": [
+        "nghĩa là cộng thêm vào",
+        "takes thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "On top of the desk: nằm trên bàn. On top of that: thêm vào đó."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "plus",
+      "nuance": "với lại",
+      "en": "It's cheap. Plus, it's close to home.",
+      "vi": "Chỗ đó rẻ. Với lại còn gần nhà."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Thêm vào đó, thang máy lại hỏng.",
+      "hint": "that, the elevator, broken, quá khứ",
+      "sampleAnswer": "On top of that, the elevator was broken.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ tính thêm phí ngoài giá vé.",
+      "hint": "charge a fee, the ticket price",
+      "sampleAnswer": "They charge a fee on top of the ticket price.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đã vậy tôi còn quên ví.",
+      "hint": "everything, forget, wallet, quá khứ",
+      "sampleAnswer": "On top of everything, I forgot my wallet.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "tops"
+  ]
+ },
+ {
+  "id": 415,
+  "word": "despite",
+  "ipa": "dɪˈspaɪt",
+  "level": "B1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “dih-SPYT”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "giới từ",
+    "meaningVi": "mặc dù, dù",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người chạy bộ dưới mưa to, vẫn cười",
+     "prompt": "A runner smiling in pouring rain"
+    },
+    "examples": [
+     {
+      "collocation": "despite the",
+      "collocationVi": "dù, mặc dù",
+      "en": "We had fun despite the rain.",
+      "vi": "Chúng tôi vẫn vui dù trời mưa.",
+      "grammar": {
+       "structure": "S + V + despite + danh từ",
+       "points": [
+        "despite + danh từ, không phải mệnh đề",
+        "không thêm of"
+       ]
+      }
+     },
+     {
+      "collocation": "despite being",
+      "collocationVi": "dù đang, dù",
+      "en": "Despite being tired, he kept working.",
+      "vi": "Dù mệt, anh ấy vẫn làm tiếp.",
+      "grammar": {
+       "structure": "Despite + V-ing, + S + V2",
+       "points": [
+        "despite + V-ing khi cùng chủ ngữ",
+        "keep + V-ing là tiếp tục"
+       ]
+      }
+     },
+     {
+      "collocation": "despite the fact that",
+      "collocationVi": "mặc dù, cho dù",
+      "en": "She stayed despite the fact that she was scared.",
+      "vi": "Cô ấy ở lại mặc dù sợ.",
+      "grammar": {
+       "structure": "S + V + despite the fact that + S + V",
+       "points": [
+        "muốn dùng mệnh đề thì thêm the fact that",
+        "dài hơn although"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Despite + danh từ, although + mệnh đề. Không nói despite of. In spite of thì có of."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "in spite of",
+      "nuance": "bất chấp",
+      "en": "They married in spite of her parents.",
+      "vi": "Họ cưới bất chấp bố mẹ cô ấy."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "because of",
+      "nuance": "vì",
+      "en": "The game was canceled because of snow.",
+      "vi": "Trận đấu bị hủy vì tuyết."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Dù lạnh, họ vẫn bơi.",
+      "hint": "the cold, swim, quá khứ",
+      "sampleAnswer": "Despite the cold, they swam.",
+      "alsoCorrect": [
+       "They swam despite the cold."
+      ]
+     },
+     {
+      "promptVi": "Dù tuổi cao, bà ấy vẫn lái xe.",
+      "hint": "her age, still, drive",
+      "sampleAnswer": "Despite her age, she still drives.",
+      "alsoCorrect": [
+       "She still drives despite her age."
+      ]
+     },
+     {
+      "promptVi": "Dù giàu, ông ấy không hạnh phúc.",
+      "hint": "being rich",
+      "sampleAnswer": "Despite being rich, he isn't happy.",
+      "alsoCorrect": [
+       "Despite being rich, he's not happy."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 416,
+  "word": "determine",
+  "ipa": "dəˈtɝːmən",
+  "level": "B1",
+  "topics": [
+   "Khoa học & con số",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “dih-TUR-min”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "xác định, tìm ra",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Điều tra viên đo vết bánh xe trên đường",
+     "prompt": "An investigator measuring tire marks on a road"
+    },
+    "examples": [
+     {
+      "collocation": "determine the cause",
+      "collocationVi": "xác định nguyên nhân",
+      "en": "Firefighters are trying to determine the cause.",
+      "vi": "Lính cứu hỏa đang cố xác định nguyên nhân.",
+      "grammar": {
+       "structure": "S + try to + determine + tân ngữ",
+       "points": [
+        "the cause có the",
+        "cụm hay gặp trong tin tức"
+       ]
+      }
+     },
+     {
+      "collocation": "determine whether",
+      "collocationVi": "xác định xem có, xác định xem",
+      "en": "Tests will determine whether it's safe.",
+      "vi": "Các xét nghiệm sẽ xác định xem nó có an toàn không.",
+      "grammar": {
+       "structure": "S + will determine + whether + S + V",
+       "points": [
+        "whether nghĩa là có hay không",
+        "sau whether là trật tự câu thường"
+       ]
+      }
+     },
+     {
+      "collocation": "determine how",
+      "collocationVi": "xác định bằng cách nào, xác định",
+      "en": "We need to determine how much to order.",
+      "vi": "Chúng ta cần xác định nên đặt bao nhiêu.",
+      "grammar": {
+       "structure": "S + need to + determine + how much + to V",
+       "points": [
+        "how much + to V",
+        "thường ngày nói figure out"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Trang trọng. Nói chuyện thì dùng find out hoặc figure out."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "figure out",
+      "nuance": "tìm ra, thường ngày",
+      "en": "I can't figure out this map.",
+      "vi": "Tôi không hiểu nổi cái bản đồ này."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cảnh sát chưa xác định được giờ xảy ra.",
+      "hint": "the police, time, hiện tại hoàn thành",
+      "sampleAnswer": "The police haven't determined the time.",
+      "alsoCorrect": [
+       "The police have not determined the time."
+      ]
+     },
+     {
+      "promptVi": "Bác sĩ xác định rằng chân anh ấy bị gãy.",
+      "hint": "the doctor, that, his leg, broken, quá khứ",
+      "sampleAnswer": "The doctor determined that his leg was broken.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng ta phải xác định ai đúng.",
+      "hint": "must, who is right",
+      "sampleAnswer": "We must determine who is right.",
+      "alsoCorrect": [
+       "We must determine who's right."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "quyết định, định đoạt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đồng xu xoay trên không, hai đội trưởng ngước nhìn",
+     "prompt": "A coin spinning in the air as two captains look up"
+    },
+    "examples": [
+     {
+      "collocation": "determine the winner",
+      "collocationVi": "quyết định người thắng",
+      "en": "The last question will determine the winner.",
+      "vi": "Câu hỏi cuối sẽ quyết định người thắng.",
+      "grammar": {
+       "structure": "S + will determine + the winner",
+       "points": [
+        "chủ ngữ là sự việc",
+        "winner có the"
+       ]
+      }
+     },
+     {
+      "collocation": "determine your future",
+      "collocationVi": "định đoạt tương lai, quyết định tương lai",
+      "en": "One test doesn't determine your future.",
+      "vi": "Một bài kiểm tra không quyết định tương lai của bạn.",
+      "grammar": {
+       "structure": "S + doesn't determine + tân ngữ",
+       "points": [
+        "phủ định với doesn't",
+        "hay dùng để động viên"
+       ]
+      }
+     },
+     {
+      "collocation": "be determined by",
+      "collocationVi": "được quyết định bởi, do quyết định, phụ thuộc vào",
+      "en": "The price is determined by the weight.",
+      "vi": "Giá phụ thuộc vào cân nặng.",
+      "grammar": {
+       "structure": "S + is determined by + danh từ",
+       "points": [
+        "câu bị động",
+        "by + yếu tố quyết định"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Người quyết định thì dùng decide: I decided to go, không nói I determined to go."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "decide",
+      "nuance": "quyết định",
+      "en": "The judges decide the score.",
+      "vi": "Ban giám khảo quyết định điểm số."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Gen quyết định màu mắt.",
+      "hint": "genes, eye color",
+      "sampleAnswer": "Genes determine eye color.",
+      "alsoCorrect": [
+       "Genes determine your eye color."
+      ]
+     },
+     {
+      "promptVi": "Thời tiết sẽ quyết định kế hoạch của chúng ta.",
+      "hint": "the weather, plans",
+      "sampleAnswer": "The weather will determine our plans.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thứ tự do tuổi quyết định.",
+      "hint": "the order, by age, bị động",
+      "sampleAnswer": "The order is determined by age.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "determined",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "quyết tâm"
+   },
+   {
+    "word": "determination",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự quyết tâm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "determines",
+   "determined",
+   "determining"
+  ]
+ },
+ {
+  "id": 417,
+  "word": "commission",
+  "ipa": "kəˈmɪʃən",
+  "level": "B2",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Chính trị & xã hội",
+   "Mua sắm & tiền bạc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “kuh-MISH-un”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tiền hoa hồng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người bán xe nhận phong bì tiền bên chiếc xe vừa bán",
+     "prompt": "A car salesperson receiving an envelope beside a sold car"
+    },
+    "examples": [
+     {
+      "collocation": "earn a commission",
+      "collocationVi": "hưởng hoa hồng, được hoa hồng",
+      "en": "She earns a commission on every sale.",
+      "vi": "Cô ấy hưởng hoa hồng trên mỗi món bán được.",
+      "grammar": {
+       "structure": "S + earns + a commission + on + danh từ",
+       "points": [
+        "commission đi với on",
+        "every + danh từ số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "work on commission",
+      "collocationVi": "làm hưởng hoa hồng, ăn hoa hồng",
+      "en": "Do you work on commission?",
+      "vi": "Bạn làm ăn hoa hồng à?",
+      "grammar": {
+       "structure": "S + work on commission",
+       "points": [
+        "cụm cố định, không có the",
+        "lương phụ thuộc doanh số"
+       ]
+      }
+     },
+     {
+      "collocation": "a five percent commission",
+      "collocationVi": "hoa hồng năm phần trăm",
+      "en": "The agent takes a five percent commission.",
+      "vi": "Người môi giới lấy hoa hồng năm phần trăm.",
+      "grammar": {
+       "structure": "S + takes + a + số + percent commission",
+       "points": [
+        "percent không thêm s",
+        "takes là lấy phần"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Commission là hoa hồng cho người bán. Bonus là tiền thưởng. Tip là tiền boa."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "cut",
+      "nuance": "phần chia, thường ngày",
+      "en": "The website takes a cut.",
+      "vi": "Trang web lấy một phần."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Hoa hồng là bao nhiêu?",
+      "hint": "How much, the",
+      "sampleAnswer": "How much is the commission?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tháng trước anh ấy kiếm hai nghìn đô tiền hoa hồng.",
+      "hint": "make, in, last month, quá khứ",
+      "sampleAnswer": "He made two thousand dollars in commission last month.",
+      "alsoCorrect": [
+       "Last month he made two thousand dollars in commission."
+      ]
+     },
+     {
+      "promptVi": "Không có hoa hồng cho hàng giảm giá.",
+      "hint": "there's no, on sale items",
+      "sampleAnswer": "There's no commission on sale items.",
+      "alsoCorrect": [
+       "There is no commission on sale items."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ủy ban, hội đồng",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Nhóm người ngồi bàn dài có bảng tên, trước mặt là micro",
+     "prompt": "A panel seated at a long table with name plates and microphones"
+    },
+    "examples": [
+     {
+      "collocation": "a special commission",
+      "collocationVi": "ủy ban đặc biệt",
+      "en": "The mayor set up a special commission.",
+      "vi": "Thị trưởng lập một ủy ban đặc biệt.",
+      "grammar": {
+       "structure": "S + set up + a special commission",
+       "points": [
+        "set up là lập ra",
+        "quá khứ set không đổi"
+       ]
+      }
+     },
+     {
+      "collocation": "the commission found",
+      "collocationVi": "ủy ban không phát hiện, ủy ban kết luận",
+      "en": "The commission found no evidence of fraud.",
+      "vi": "Ủy ban không phát hiện bằng chứng gian lận nào.",
+      "grammar": {
+       "structure": "The commission + found + tân ngữ",
+       "points": [
+        "found ở đây là kết luận sau điều tra",
+        "evidence không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "a member of the commission",
+      "collocationVi": "thành viên ủy ban",
+      "en": "He's a former member of the commission.",
+      "vi": "Ông ấy là cựu thành viên ủy ban.",
+      "grammar": {
+       "structure": "S + be + a member of + the commission",
+       "points": [
+        "of + tổ chức",
+        "former là trước đây"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Commission thường do chính phủ lập ra, có quyền điều tra. Committee có ở mọi tổ chức."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "committee",
+      "nuance": "ủy ban, ban",
+      "en": "The school committee votes today.",
+      "vi": "Hôm nay ban đại diện trường bỏ phiếu."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Ủy ban họp mỗi tháng một lần.",
+      "hint": "meet, once a month",
+      "sampleAnswer": "The commission meets once a month.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bà ấy lãnh đạo ủy ban thành phố.",
+      "hint": "lead, city",
+      "sampleAnswer": "She leads the city commission.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Báo cáo của ủy ban dài chín mươi trang.",
+      "hint": "the, 's report, ninety pages long",
+      "sampleAnswer": "The commission's report is ninety pages long.",
+      "alsoCorrect": [
+       "The commission's report was ninety pages long."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "hỏng, không dùng được",
+    "register": "trung tính",
+    "image": {
+     "alt": "Thang máy dán băng vàng và tờ giấy báo hỏng",
+     "prompt": "An elevator taped off with a handwritten notice"
+    },
+    "examples": [
+     {
+      "collocation": "out of commission",
+      "collocationVi": "hỏng, không dùng được",
+      "en": "The washing machine is out of commission again.",
+      "vi": "Máy giặt lại hỏng rồi.",
+      "grammar": {
+       "structure": "S + be + out of commission",
+       "points": [
+        "thành ngữ cố định, không có the",
+        "dùng cho máy móc, tàu xe"
+       ]
+      }
+     },
+     {
+      "collocation": "put out of commission",
+      "collocationVi": "làm cho nằm một chỗ, phải nghỉ",
+      "en": "A bad back put him out of commission for a week.",
+      "vi": "Đau lưng khiến anh ấy phải nghỉ một tuần.",
+      "grammar": {
+       "structure": "S + put + người + out of commission",
+       "points": [
+        "dùng vui cho người ốm",
+        "put quá khứ không đổi"
+       ]
+      }
+     },
+     {
+      "collocation": "back in commission",
+      "collocationVi": "hoạt động trở lại, chạy lại được",
+      "en": "The ferry is back in commission.",
+      "vi": "Phà đã hoạt động trở lại.",
+      "grammar": {
+       "structure": "S + be + back in commission",
+       "points": [
+        "trái nghĩa với out of commission",
+        "back là trở lại"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Out of order hay dán trên máy công cộng. Out of commission dùng rộng hơn, cả cho người."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "broken",
+      "nuance": "hỏng",
+      "en": "The printer is broken.",
+      "vi": "Máy in hỏng rồi."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "working",
+      "nuance": "chạy tốt",
+      "en": "Is the heater working?",
+      "vi": "Máy sưởi có chạy không?"
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Xe tôi hỏng rồi.",
+      "hint": "car, out of",
+      "sampleAnswer": "My car is out of commission.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Con tàu không dùng được từ năm 2010.",
+      "hint": "the ship, since, hiện tại hoàn thành",
+      "sampleAnswer": "The ship has been out of commission since 2010.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tay phải tôi tạm thời không dùng được.",
+      "hint": "right hand, for now",
+      "sampleAnswer": "My right hand is out of commission for now.",
+      "alsoCorrect": [
+       "For now, my right hand is out of commission."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "commissions"
+  ]
+ },
+ {
+  "id": 418,
+  "word": "commitment",
+  "ipa": "kəˈmɪtmənt",
+  "level": "B2",
+  "topics": [
+   "Từ khái niệm chung",
+   "Gia đình & quan hệ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “kuh-MIT-ment”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lời cam kết, sự cam kết",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai bàn tay móc ngón út với nhau",
+     "prompt": "Two hands making a pinky promise"
+    },
+    "examples": [
+     {
+      "collocation": "make a commitment",
+      "collocationVi": "cam kết, đưa ra cam kết",
+      "en": "He made a commitment to quit smoking.",
+      "vi": "Anh ấy cam kết bỏ thuốc.",
+      "grammar": {
+       "structure": "S + made + a commitment + to V",
+       "points": [
+        "đi với make",
+        "to + động từ hoặc to + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "a commitment to",
+      "collocationVi": "cam kết mạnh mẽ về, cam kết",
+      "en": "The company has a strong commitment to quality.",
+      "vi": "Công ty có cam kết mạnh mẽ về chất lượng.",
+      "grammar": {
+       "structure": "S + has + a commitment to + danh từ",
+       "points": [
+        "commitment đi với to",
+        "strong đứng trước commitment"
+       ]
+      }
+     },
+     {
+      "collocation": "honor a commitment",
+      "collocationVi": "giữ đúng cam kết, giữ cam kết",
+      "en": "They always honor their commitments.",
+      "vi": "Họ luôn giữ đúng cam kết.",
+      "grammar": {
+       "structure": "S + honor + sở hữu + commitments",
+       "points": [
+        "honor ở đây là giữ lời",
+        "honor là cách viết Mỹ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Commitment viết một chữ t ở giữa, committed viết hai chữ t."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "promise",
+      "nuance": "lời hứa",
+      "en": "You broke your promise.",
+      "vi": "Bạn đã nuốt lời hứa."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đó là một cam kết lớn.",
+      "hint": "big",
+      "sampleAnswer": "That's a big commitment.",
+      "alsoCorrect": [
+       "It's a big commitment."
+      ]
+     },
+     {
+      "promptVi": "Chúng tôi cần một cam kết rõ ràng từ bạn.",
+      "hint": "clear, from",
+      "sampleAnswer": "We need a clear commitment from you.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy đã cam kết với đội của mình.",
+      "hint": "make, to her team, quá khứ",
+      "sampleAnswer": "She made a commitment to her team.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự gắn bó, ràng buộc",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đứng giữa nhiều sợi dây nối tới lịch, gia đình, bàn làm việc",
+     "prompt": "A person with strings tied to a calendar, family photo and desk"
+    },
+    "examples": [
+     {
+      "collocation": "afraid of commitment",
+      "collocationVi": "sợ ràng buộc",
+      "en": "He's afraid of commitment.",
+      "vi": "Anh ấy sợ ràng buộc.",
+      "grammar": {
+       "structure": "S + be + afraid of + commitment",
+       "points": [
+        "nói chung trong tình cảm nên không có a",
+        "afraid of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "family commitments",
+      "collocationVi": "việc gia đình, bận việc gia đình",
+      "en": "I can't travel now because of family commitments.",
+      "vi": "Giờ tôi không đi xa được vì bận việc gia đình.",
+      "grammar": {
+       "structure": "because of + family commitments",
+       "points": [
+        "số nhiều: các việc phải lo",
+        "because of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "no commitment",
+      "collocationVi": "không ràng buộc",
+      "en": "Try it for a month, no commitment.",
+      "vi": "Dùng thử một tháng, không ràng buộc.",
+      "grammar": {
+       "structure": "V..., no commitment",
+       "points": [
+        "câu quảng cáo quen thuộc",
+        "no + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "a time commitment",
+      "collocationVi": "việc tốn thời gian, tốn thời gian",
+      "en": "Owning a dog is a big time commitment.",
+      "vi": "Nuôi chó là việc rất tốn thời gian.",
+      "grammar": {
+       "structure": "V-ing + is + a time commitment",
+       "points": [
+        "V-ing làm chủ ngữ",
+        "big đứng trước time commitment"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Commitment là việc mình nhận lấy. Obligation là việc buộc phải làm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "obligation",
+      "nuance": "nghĩa vụ",
+      "en": "You have no obligation to buy.",
+      "vi": "Bạn không có nghĩa vụ phải mua."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tối nay tôi có việc khác phải lo rồi.",
+      "hint": "another, tonight",
+      "sampleAnswer": "I have another commitment tonight.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hôn nhân là sự gắn bó cả đời.",
+      "hint": "marriage, a lifelong",
+      "sampleAnswer": "Marriage is a lifelong commitment.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy có quá nhiều việc ràng buộc.",
+      "hint": "too many",
+      "sampleAnswer": "She has too many commitments.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "commit",
+    "partOfSpeech": "động từ",
+    "meaningVi": "cam kết"
+   },
+   {
+    "word": "committed",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tận tâm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "commitments"
+  ]
+ },
+ {
+  "id": 419,
+  "word": "activist",
+  "ipa": "ˈæktɪvɪst",
+  "level": "C1",
+  "topics": [
+   "Chính trị & xã hội"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AK-tuh-vist”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nhà hoạt động, người vận động",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người cầm loa đứng trên bậc thềm, đám đông giơ biển",
+     "prompt": "A person with a megaphone on steps before a crowd holding signs"
+    },
+    "examples": [
+     {
+      "collocation": "a climate activist",
+      "collocationVi": "nhà hoạt động khí hậu",
+      "en": "The climate activist spoke to our class.",
+      "vi": "Nhà hoạt động khí hậu nói chuyện với lớp chúng tôi.",
+      "grammar": {
+       "structure": "The + lĩnh vực + activist + V2",
+       "points": [
+        "lĩnh vực đứng trước activist",
+        "spoke là quá khứ của speak"
+       ]
+      }
+     },
+     {
+      "collocation": "animal rights activist",
+      "collocationVi": "người vận động vì quyền động vật",
+      "en": "Animal rights activists shut down the circus.",
+      "vi": "Những người vận động vì quyền động vật khiến rạp xiếc đóng cửa.",
+      "grammar": {
+       "structure": "S + shut down + tân ngữ",
+       "points": [
+        "animal rights đứng trước activist",
+        "shut quá khứ không đổi"
+       ]
+      }
+     },
+     {
+      "collocation": "a longtime activist",
+      "collocationVi": "nhà hoạt động lâu năm",
+      "en": "She's a longtime activist for women's rights.",
+      "vi": "Bà ấy là nhà hoạt động lâu năm vì quyền phụ nữ.",
+      "grammar": {
+       "structure": "S + be + a longtime activist + for + danh từ",
+       "points": [
+        "for + mục tiêu đấu tranh",
+        "longtime viết liền"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Activist đấu tranh bằng hành động công khai. Volunteer là tình nguyện viên."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "campaigner",
+      "nuance": "người vận động",
+      "en": "He's a tireless campaigner for peace.",
+      "vi": "Ông ấy là người vận động không mệt mỏi vì hòa bình."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Hai nhà hoạt động bị bắt.",
+      "hint": "arrest, bị động quá khứ",
+      "sampleAnswer": "Two activists were arrested.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mẹ cô ấy là một nhà hoạt động nổi tiếng.",
+      "hint": "famous, quá khứ",
+      "sampleAnswer": "Her mother was a famous activist.",
+      "alsoCorrect": [
+       "Her mom was a famous activist."
+      ]
+     },
+     {
+      "promptVi": "Các nhà hoạt động chặn con đường.",
+      "hint": "block the road, quá khứ",
+      "sampleAnswer": "The activists blocked the road.",
+      "alsoCorrect": [
+       "Activists blocked the road."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "activism",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "hoạt động đấu tranh xã hội"
+   },
+   {
+    "word": "active",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tích cực, năng động"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "activists"
+  ]
+ },
+ {
+  "id": 420,
+  "word": "acute",
+  "ipa": "əˈkjuːt",
+  "level": "C1",
+  "topics": [
+   "Sức khoẻ & cơ thể",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-KYOOT”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "trầm trọng, gay gắt",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Kệ bệnh viện trống trơn, y tá đứng nhìn",
+     "prompt": "A nurse staring at empty hospital supply shelves"
+    },
+    "examples": [
+     {
+      "collocation": "an acute shortage",
+      "collocationVi": "sự thiếu hụt trầm trọng, thiếu trầm trọng",
+      "en": "The county has an acute shortage of nurses.",
+      "vi": "Hạt này thiếu trầm trọng y tá.",
+      "grammar": {
+       "structure": "S + has + an acute shortage of + danh từ",
+       "points": [
+        "an vì acute bắt đầu bằng nguyên âm",
+        "shortage đi với of"
+       ]
+      }
+     },
+     {
+      "collocation": "acute need",
+      "collocationVi": "nhu cầu cấp bách, cấp bách",
+      "en": "There is an acute need for housing.",
+      "vi": "Có nhu cầu cấp bách về nhà ở.",
+      "grammar": {
+       "structure": "There is + an acute need for + danh từ",
+       "points": [
+        "need đi với for",
+        "housing không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "an acute sense of",
+      "collocationVi": "cảm giác sâu sắc về, sâu sắc",
+      "en": "She felt an acute sense of loss.",
+      "vi": "Cô ấy cảm thấy sự mất mát sâu sắc.",
+      "grammar": {
+       "structure": "S + felt + an acute sense of + danh từ",
+       "points": [
+        "sense of + cảm giác",
+        "acute nhấn mức độ mạnh"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Từ trang trọng, hay gặp trên báo. Nói thường dùng severe hoặc serious."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "severe",
+      "nuance": "nghiêm trọng",
+      "en": "We had severe storms last week.",
+      "vi": "Tuần trước có bão nghiêm trọng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "mild",
+      "nuance": "nhẹ",
+      "en": "It's only a mild problem.",
+      "vi": "Đó chỉ là vấn đề nhẹ."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Vấn đề trầm trọng nhất ở nông thôn.",
+      "hint": "the problem, most, in rural areas",
+      "sampleAnswer": "The problem is most acute in rural areas.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ đối mặt với tình trạng thiếu nước trầm trọng.",
+      "hint": "face, water shortage, hiện tại",
+      "sampleAnswer": "They face an acute water shortage.",
+      "alsoCorrect": [
+       "They're facing an acute water shortage."
+      ]
+     },
+     {
+      "promptVi": "Áp lực ngày càng gay gắt.",
+      "hint": "the pressure, become more, tiếp diễn",
+      "sampleAnswer": "The pressure is becoming more acute.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "cấp tính, dữ dội",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người ôm bụng trên ghế phòng cấp cứu",
+     "prompt": "A person clutching their stomach on an emergency room chair"
+    },
+    "examples": [
+     {
+      "collocation": "acute pain",
+      "collocationVi": "cơn đau dữ dội, đau dữ dội",
+      "en": "He woke up with acute pain in his side.",
+      "vi": "Anh ấy tỉnh dậy vì đau dữ dội bên hông.",
+      "grammar": {
+       "structure": "S + woke up + with + acute pain + in + bộ phận",
+       "points": [
+        "pain ở đây không đếm được",
+        "in + bộ phận cơ thể"
+       ]
+      }
+     },
+     {
+      "collocation": "acute illness",
+      "collocationVi": "bệnh cấp tính",
+      "en": "The flu is an acute illness.",
+      "vi": "Cúm là một bệnh cấp tính.",
+      "grammar": {
+       "structure": "S + is + an acute illness",
+       "points": [
+        "bệnh đến nhanh, kéo dài ngắn",
+        "the flu có the"
+       ]
+      }
+     },
+     {
+      "collocation": "acute stress",
+      "collocationVi": "căng thẳng cấp tính, căng thẳng dữ dội",
+      "en": "Acute stress can raise your blood pressure.",
+      "vi": "Căng thẳng cấp tính có thể làm tăng huyết áp.",
+      "grammar": {
+       "structure": "Acute stress + can + V",
+       "points": [
+        "stress không đếm được",
+        "raise cần tân ngữ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Acute là đến nhanh, dữ dội. Chronic là mạn tính, kéo dài. Acute angle là góc nhọn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "intense",
+      "nuance": "dữ dội",
+      "en": "The itching was intense.",
+      "vi": "Cơn ngứa rất dữ dội."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "chronic",
+      "nuance": "mạn tính",
+      "en": "She has chronic back pain.",
+      "vi": "Cô ấy bị đau lưng mạn tính."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cơn đau dữ dội nhưng ngắn.",
+      "hint": "the pain, short, quá khứ",
+      "sampleAnswer": "The pain was acute but short.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đây có phải viêm ruột thừa cấp không?",
+      "hint": "this, appendicitis",
+      "sampleAnswer": "Is this acute appendicitis?",
+      "alsoCorrect": [
+       "Is it acute appendicitis?"
+      ]
+     },
+     {
+      "promptVi": "Bệnh viện điều trị các ca cấp tính trước.",
+      "hint": "the hospital, treat, cases, first",
+      "sampleAnswer": "The hospital treats acute cases first.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "acutely",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách sâu sắc"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

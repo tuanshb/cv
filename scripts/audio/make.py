@@ -39,11 +39,14 @@ SPOKEN = [
     (r"(?i)\bclose (?=down|the |your |her |his |my |it)", "cloze "),
     (r"\bAm I close\?", "Am I cloce?"),
     (r"(?i)\bexcuse me\b", "excuze me"),
-    (r"\buse (?=this|the |your |my )", "yooze "),
+    (r"(?i)\buse (?=this|the |your |my )", "yooze "),
     (r"\bused to\b", "yoost to"),
     (r"\brecord the\b", "recoard the"),
     (r"\bresume\b", "rezoomay"),
-    (r"\bread (?=his theory|his texts|it, but|the book and passed)", "red "),
+    (r"\bread (?=his theory|his texts|it, but|the book and passed|it three times|the letter twice|chapter one)", "red "),
+    (r"\blives in the moment", "livs in the moment"),
+    (r"\bthe dog lives\b", "the dog livs"),
+    (r"^number \+ ", ""),
 ]
 
 

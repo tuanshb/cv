@@ -155,6 +155,7 @@ const WEAK: Record<string, string> = {
   and: 'ən ənd',
   your: 'jər',
   here: 'hɪr',
+  't-shirt': 'tiʃɜrt', // từ điển CMU ghi nhầm âm sh thành s
   you: 'jə',
   can: 'kən',
   at: 'ət',

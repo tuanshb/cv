@@ -1,0 +1,2286 @@
+[
+ {
+  "id": 81,
+  "goal": "Ghép điều kiện và kết quả ở hai thời điểm khác nhau.",
+  "before": [
+   66,
+   72
+  ],
+  "next": [
+   82
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**If + S + had + V3, S + would + V (now)**"
+     },
+     {
+      "kind": "formula",
+      "text": "**If + S + V2 / were, S + would have + V3**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Kiểu",
+       "Vế if",
+       "Vế chính"
+      ],
+      "rows": [
+       [
+        "quá khứ dẫn tới hiện tại",
+        "had + V3",
+        "would + V"
+       ],
+       [
+        "hiện tại dẫn tới quá khứ",
+        "V2 / were",
+        "would have + V3"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Điều kiện ở quá khứ, kết quả ở hiện tại.**"
+     },
+     {
+      "kind": "example",
+      "en": "If I **had taken** that job, I **would live** in Seattle **now**.",
+      "vi": "Nếu hồi đó nhận công việc ấy thì giờ tôi đang sống ở Seattle."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Điều kiện luôn đúng ở hiện tại, kết quả ở quá khứ.**"
+     },
+     {
+      "kind": "example",
+      "en": "If he **weren't** so shy, he **would have asked** her out.",
+      "vi": "Nếu không nhút nhát như vậy thì anh ấy đã rủ cô ấy đi chơi rồi."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Tách hai vế ra và hỏi: việc này xảy ra **khi nào**. Mỗi vế chia theo thời điểm của chính nó."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Sự thật",
+       "Câu giả định"
+      ],
+      "rows": [
+       [
+        "I didn't sleep. I'm tired now.",
+        "If I **had slept**, I **wouldn't be** tired now."
+       ],
+       [
+        "I don't have a car. I didn't go.",
+        "If I **had** a car, I **would have gone**."
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Có thể thay would bằng **could, might**: If you had saved more, you **could buy** a house now."
+     },
+     {
+      "kind": "note",
+      "text": "Từ **now, today, still** ở vế chính là dấu hiệu kết quả thuộc về hiện tại."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "If you had listened to me, we wouldn't be lost now.",
+    "vi": "Nếu bạn nghe tôi thì giờ chúng ta đâu có bị lạc.",
+    "grammar": {
+     "structure": "If + S + had + V3, S + wouldn't + V",
+     "points": [
+      "việc không nghe là quá khứ, việc bị lạc là hiện tại"
+     ]
+    },
+    "words": [
+     "listen",
+     "lose"
+    ]
+   },
+   {
+    "en": "If she spoke Spanish, she would have gotten the job.",
+    "vi": "Nếu cô ấy biết tiếng Tây Ban Nha thì đã được nhận vào làm.",
+    "grammar": {
+     "structure": "If + S + V2, S + would have + V3",
+     "points": [
+      "không biết tiếng là sự thật hiện tại, việc xin việc đã qua"
+     ]
+    },
+    "words": [
+     "speak",
+     "job"
+    ]
+   },
+   {
+    "en": "I would be rich today if I had kept those stamps.",
+    "vi": "Giờ tôi đã giàu nếu còn giữ mấy con tem đó.",
+    "grammar": {
+     "structure": "S + would + V + if + S + had + V3",
+     "points": [
+      "today cho biết kết quả ở hiện tại"
+     ]
+    },
+    "words": [
+     "rich",
+     "today",
+     "keep"
+    ]
+   },
+   {
+    "en": "If he hadn't quit school, he could be a doctor by now.",
+    "vi": "Nếu không bỏ học thì giờ này anh ấy có thể đã là bác sĩ.",
+    "grammar": {
+     "structure": "If + S + hadn't + V3, S + could + V",
+     "points": [
+      "could nói về khả năng"
+     ]
+    },
+    "words": [
+     "quit",
+     "doctor"
+    ]
+   },
+   {
+    "en": "If I weren't afraid of flying, I would have gone with them.",
+    "vi": "Nếu không sợ đi máy bay thì tôi đã đi với họ.",
+    "grammar": {
+     "structure": "If + S + weren't, S + would have + V3",
+     "points": [
+      "nỗi sợ vẫn còn nên dùng weren't"
+     ]
+    },
+    "words": [
+     "afraid"
+    ]
+   },
+   {
+    "en": "We would still have power if the storm hadn't hit.",
+    "vi": "Nếu cơn bão không ập tới thì giờ vẫn còn điện.",
+    "grammar": {
+     "structure": "S + would still + V + if + S + hadn't + V3",
+     "points": [
+      "still cho biết kết quả kéo tới hiện tại"
+     ]
+    },
+    "words": [
+     "power",
+     "storm",
+     "hit"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "If I had studied medicine, I would have been a doctor now.",
+    "right": "If I had studied medicine, I would be a doctor now.",
+    "why": "Có **now** nên vế chính là **would + V**."
+   },
+   {
+    "wrong": "If I am taller, I would have made the team.",
+    "right": "If I were taller, I would have made the team.",
+    "why": "Điều không thật ở hiện tại dùng **were**."
+   },
+   {
+    "wrong": "If you didn't eat so much last night, you wouldn't feel sick now.",
+    "right": "If you hadn't eaten so much last night, you wouldn't feel sick now.",
+    "why": "Có **last night** nên vế if là **had + V3**."
+   }
+  ],
+  "tip": "Đừng học thuộc loại câu. Hỏi từng vế xảy ra **khi nào**, rồi chia vế đó.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "If we had left on time, we ___ be home by now.",
+    "hint": "Kết quả ở hiện tại",
+    "answers": [
+     "would",
+     "could",
+     "might"
+    ],
+    "note": "Có **by now** nên dùng **would + V**."
+   },
+   {
+    "type": "fill",
+    "prompt": "If she ___ so stubborn, she would have apologized yesterday. (be, phủ định)",
+    "hint": "Tính cách luôn đúng",
+    "answers": [
+     "weren't",
+     "were not",
+     "wasn't"
+    ],
+    "note": "Tính cách ở hiện tại nên dùng **weren't**."
+   },
+   {
+    "type": "fill",
+    "prompt": "If they hadn't ___ the old bridge, this road would be useless today. (repair)",
+    "hint": "Có hadn't đứng trước",
+    "answers": [
+     "repaired"
+    ],
+    "note": "Sau hadn't dùng **V3**."
+   },
+   {
+    "type": "fill",
+    "prompt": "If I knew his number, I would have ___ him last night. (call)",
+    "hint": "Có would have đứng trước",
+    "answers": [
+     "called"
+    ],
+    "note": "Kết quả thuộc về last night nên là **would have + V3**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "He didn't bring a jacket, so he is cold now. (If he had...)",
+    "hint": "Quá khứ dẫn tới hiện tại",
+    "answers": [
+     "If he had brought a jacket, he wouldn't be cold now."
+    ],
+    "note": "Vế if quá khứ, vế chính **wouldn't be**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I don't like horror movies, so I didn't go with you. (If I...)",
+    "hint": "Hiện tại dẫn tới quá khứ",
+    "answers": [
+     "If I liked horror movies, I would have gone with you."
+    ],
+    "note": "Sở thích ở hiện tại dùng **liked**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "She missed her flight, so she isn't here. (If she hadn't...)",
+    "hint": "Kết quả ở hiện tại",
+    "answers": [
+     "If she hadn't missed her flight, she would be here.",
+     "If she hadn't missed her flight, she would be here now."
+    ],
+    "note": "Vế chính ở hiện tại nên là **would be**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Nếu tôi không mua chiếc xe đó, giờ tôi đã có tiền.",
+    "hint": "buy, have money",
+    "answers": [
+     "If I hadn't bought that car, I would have money now.",
+     "If I hadn't bought that car, I would have some money now.",
+     "I would have money now if I hadn't bought that car."
+    ],
+    "note": "Mua xe là quá khứ, có tiền là hiện tại."
+   },
+   {
+    "type": "translate",
+    "prompt": "Nếu tôi là bạn, tôi đã nói với cô ấy sự thật rồi.",
+    "hint": "were, tell",
+    "answers": [
+     "If I were you, I would have told her the truth.",
+     "If I was you, I would have told her the truth."
+    ],
+    "note": "**If I were you** luôn ở hiện tại."
+   },
+   {
+    "type": "translate",
+    "prompt": "Nếu anh ấy lái xe cẩn thận hơn, anh ấy đã không nằm viện bây giờ.",
+    "hint": "drive, in the hospital",
+    "answers": [
+     "If he had driven more carefully, he wouldn't be in the hospital now.",
+     "If he had been driving more carefully, he wouldn't be in the hospital now.",
+     "He wouldn't be in the hospital now if he had driven more carefully."
+    ],
+    "note": "Lái xe là quá khứ, nằm viện là hiện tại."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 82,
+  "goal": "Bỏ if và đảo ngữ trong câu điều kiện trang trọng.",
+  "before": [
+   41,
+   66,
+   72,
+   81
+  ],
+  "next": [
+   86
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**Had / Were / Should + S + ..., S + would / will ...**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Loại",
+       "Có if",
+       "Đảo ngữ"
+      ],
+      "rows": [
+       [
+        "loại 1",
+        "If you **should need** help, ...",
+        "**Should you need** help, ..."
+       ],
+       [
+        "loại 2",
+        "If I **were** you, ...",
+        "**Were I** you, ..."
+       ],
+       [
+        "loại 3",
+        "If I **had known**, ...",
+        "**Had I known**, ..."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Had + S + V3**: điều không xảy ra trong quá khứ. Đây là kiểu hay gặp nhất."
+     },
+     {
+      "kind": "example",
+      "en": "**Had we known** about the storm, we would have stayed home.",
+      "vi": "Nếu biết có bão, chúng tôi đã ở nhà."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Should + S + V**: lỡ như, trong thư từ và thông báo."
+     },
+     {
+      "kind": "example",
+      "en": "**Should you have** any questions, please call us.",
+      "vi": "Nếu có thắc mắc gì, xin gọi cho chúng tôi."
+     },
+     {
+      "kind": "text",
+      "text": "**3. Were + S**: điều không thật ở hiện tại hoặc khó xảy ra."
+     },
+     {
+      "kind": "example",
+      "en": "**Were she** still alive, she would be proud of you.",
+      "vi": "Nếu còn sống, bà ấy sẽ tự hào về bạn."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Phủ định thì **not đứng sau chủ ngữ**, không rút gọn."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Sai",
+       "Đúng"
+      ],
+      "rows": [
+       [
+        "Hadn't you helped, ...",
+        "**Had you not** helped, ..."
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "**Were + S + to + V** nói một giả định khó xảy ra: Were the plan to fail, we would lose everything."
+     },
+     {
+      "kind": "text",
+      "text": "Vài cách nói điều kiện không cần if: **without**, **otherwise**, **but for**."
+     },
+     {
+      "kind": "example",
+      "en": "**Without** your help, I would have failed.",
+      "vi": "Không có bạn giúp thì tôi đã trượt."
+     },
+     {
+      "kind": "note",
+      "text": "Đảo ngữ nghe trang trọng, hợp với văn viết. Nói chuyện hằng ngày cứ dùng **if**."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "Had I seen the sign, I would have stopped.",
+    "vi": "Nếu nhìn thấy biển báo thì tôi đã dừng lại.",
+    "grammar": {
+     "structure": "Had + S + V3, S + would have + V3",
+     "points": [
+      "bỏ if rồi đưa had lên trước I"
+     ]
+    },
+    "words": [
+     "see",
+     "sign",
+     "stop"
+    ]
+   },
+   {
+    "en": "Should the alarm go off, leave the building at once.",
+    "vi": "Nếu chuông báo động kêu, hãy rời tòa nhà ngay.",
+    "grammar": {
+     "structure": "Should + S + V, V",
+     "points": [
+      "go ở dạng nguyên mẫu vì đứng sau should"
+     ]
+    },
+    "words": [
+     "alarm",
+     "leave",
+     "building"
+    ]
+   },
+   {
+    "en": "Were I in charge, things would be different.",
+    "vi": "Nếu tôi phụ trách thì mọi thứ đã khác.",
+    "grammar": {
+     "structure": "Were + S + ..., S + would + V",
+     "points": [
+      "điều không thật ở hiện tại"
+     ]
+    },
+    "words": [
+     "charge",
+     "thing",
+     "different"
+    ]
+   },
+   {
+    "en": "Had it not been for the seat belt, he would have died.",
+    "vi": "Nếu không nhờ dây an toàn thì anh ấy đã chết.",
+    "grammar": {
+     "structure": "Had it not been for + N, S + would have + V3",
+     "points": [
+      "had it not been for nghĩa là nếu không nhờ có"
+     ]
+    },
+    "words": [
+     "seat",
+     "belt",
+     "die"
+    ]
+   },
+   {
+    "en": "Should anyone ask, tell them I'm in a meeting.",
+    "vi": "Nếu có ai hỏi, bảo họ tôi đang họp.",
+    "grammar": {
+     "structure": "Should + S + V, V",
+     "points": [
+      "anyone là chủ ngữ của ask"
+     ]
+    },
+    "words": [
+     "anyone",
+     "ask",
+     "meeting"
+    ]
+   },
+   {
+    "en": "Were the company to close, hundreds would lose their jobs.",
+    "vi": "Nếu công ty đóng cửa thì hàng trăm người sẽ mất việc.",
+    "grammar": {
+     "structure": "Were + S + to + V, S + would + V",
+     "points": [
+      "were to nhấn mạnh khả năng thấp"
+     ]
+    },
+    "words": [
+     "company",
+     "close",
+     "lose",
+     "job"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Had I knew, I would have told you.",
+    "right": "Had I known, I would have told you.",
+    "why": "Sau had là **V3**: known."
+   },
+   {
+    "wrong": "Hadn't she called, I would have forgotten.",
+    "right": "Had she not called, I would have forgotten.",
+    "why": "Khi đảo, **not** đứng sau chủ ngữ."
+   },
+   {
+    "wrong": "If had I more time, I would travel.",
+    "right": "If I had more time, I would travel.",
+    "why": "Đã có **if** thì không đảo."
+   }
+  ],
+  "tip": "Bỏ **if** thì kéo **had, were, should** lên thế chỗ.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "___ I known you were sick, I would have brought soup.",
+    "hint": "Loại 3 bỏ if",
+    "answers": [
+     "Had"
+    ],
+    "note": "Có known là V3 nên đảo **Had**."
+   },
+   {
+    "type": "fill",
+    "prompt": "___ you change your mind, let me know.",
+    "hint": "Lỡ như, loại 1 bỏ if",
+    "answers": [
+     "Should"
+    ],
+    "note": "Có động từ nguyên mẫu change nên đảo **Should**."
+   },
+   {
+    "type": "fill",
+    "prompt": "___ he here, he would know what to do.",
+    "hint": "Không thật ở hiện tại",
+    "answers": [
+     "Were"
+    ],
+    "note": "Loại 2 bỏ if thì đảo **Were**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Had they ___ warned us, we would have been trapped.",
+    "hint": "Từ phủ định đứng sau chủ ngữ",
+    "answers": [
+     "not"
+    ],
+    "note": "Phủ định đặt **not** sau chủ ngữ."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "If she had asked me, I would have said yes. (Had...)",
+    "hint": "Bỏ if, đảo had",
+    "answers": [
+     "Had she asked me, I would have said yes."
+    ],
+    "note": "Đưa **had** lên trước she."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "If you should need a ride, call me. (Should...)",
+    "hint": "Bỏ if, đảo should",
+    "answers": [
+     "Should you need a ride, call me."
+    ],
+    "note": "Đưa **should** lên trước you."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "If I were taller, I could reach it. (Were...)",
+    "hint": "Bỏ if, đảo were",
+    "answers": [
+     "Were I taller, I could reach it."
+    ],
+    "note": "Đưa **were** lên trước I."
+   },
+   {
+    "type": "translate",
+    "prompt": "Nếu có vấn đề gì, xin liên hệ với tôi. (Should...)",
+    "hint": "there, contact",
+    "answers": [
+     "Should there be any problems, please contact me.",
+     "Should you have any problems, please contact me.",
+     "Should there be a problem, please contact me.",
+     "Should any problems arise, please contact me."
+    ],
+    "note": "**Should there be** thay cho if there are."
+   },
+   {
+    "type": "translate",
+    "prompt": "Nếu chúng tôi đi sớm hơn, chúng tôi đã không bị kẹt xe. (Had...)",
+    "hint": "leave earlier, get stuck in traffic",
+    "answers": [
+     "Had we left earlier, we wouldn't have gotten stuck in traffic.",
+     "Had we left earlier, we wouldn't have been stuck in traffic.",
+     "Had we left earlier, we would not have gotten stuck in traffic."
+    ],
+    "note": "Đảo thành **Had we left**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Nếu tôi là bạn, tôi sẽ nhận lời đề nghị đó. (Were...)",
+    "hint": "accept the offer",
+    "answers": [
+     "Were I you, I would accept the offer.",
+     "Were I you, I would accept that offer.",
+     "Were I you, I would take the offer.",
+     "Were I you, I would take that offer."
+    ],
+    "note": "Đảo thành **Were I you**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 83,
+  "goal": "Dùng động từ nguyên mẫu sau suggest that, insist that, recommend that.",
+  "before": [
+   68,
+   80
+  ],
+  "next": [
+   84
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**S + suggest / recommend / insist / demand + (that) + S + V nguyên mẫu**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Dạng",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "Khẳng định",
+        "I suggest that he **see** a doctor."
+       ],
+       [
+        "Phủ định",
+        "I suggest that he **not go** alone."
+       ],
+       [
+        "Bị động",
+        "They demanded that the rule **be changed**."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Dùng khi khuyên, đòi hỏi, đề nghị ai làm gì.** Động từ giữ nguyên mẫu với mọi ngôi, mọi thì."
+     },
+     {
+      "kind": "example",
+      "en": "The lawyer **recommended that** she **sign** it.",
+      "vi": "Luật sư khuyên cô ấy ký."
+     },
+     {
+      "kind": "example",
+      "en": "He **insists that** everyone **arrive** early.",
+      "vi": "Ông ấy khăng khăng đòi mọi người tới sớm."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Các động từ hay gặp**: suggest, recommend, insist, demand, request, ask, propose, urge, order, advise."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Khi nói thường, có thể tránh cấu trúc này."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Trang trọng",
+       "Thường ngày"
+      ],
+      "rows": [
+       [
+        "I suggest that he **leave**.",
+        "I think he **should leave**."
+       ],
+       [
+        "She asked that we **be** quiet.",
+        "She asked us **to be** quiet."
+       ],
+       [
+        "They recommend that you **book** early.",
+        "They recommend **booking** early."
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "**suggest** và **insist** có thêm nghĩa khác. Khi chỉ nêu một sự thật thì chia động từ bình thường."
+     },
+     {
+      "kind": "example",
+      "en": "The results **suggest that** he **is** right.",
+      "vi": "Kết quả cho thấy anh ấy đúng."
+     },
+     {
+      "kind": "note",
+      "text": "Người Anh hay thêm should: I suggest that he should see a doctor. Người Mỹ thường **bỏ should**."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "I suggest that he get some rest.",
+    "vi": "Tôi đề nghị anh ấy nghỉ ngơi một chút.",
+    "grammar": {
+     "structure": "S + suggest + that + S + V",
+     "points": [
+      "get không có s dù chủ ngữ là he"
+     ]
+    },
+    "words": [
+     "suggest",
+     "rest"
+    ]
+   },
+   {
+    "en": "My doctor recommended that I walk more.",
+    "vi": "Bác sĩ khuyên tôi đi bộ nhiều hơn.",
+    "grammar": {
+     "structure": "S + recommended + that + S + V",
+     "points": [
+      "walk giữ nguyên mẫu dù recommended ở quá khứ"
+     ]
+    },
+    "words": [
+     "recommend",
+     "walk"
+    ]
+   },
+   {
+    "en": "She insisted that he pay the bill.",
+    "vi": "Cô ấy khăng khăng đòi anh ấy trả tiền.",
+    "grammar": {
+     "structure": "S + insisted + that + S + V",
+     "points": [
+      "đòi người khác làm nên dùng nguyên mẫu"
+     ]
+    },
+    "words": [
+     "insist",
+     "pay",
+     "bill"
+    ]
+   },
+   {
+    "en": "The workers are demanding that their pay be raised.",
+    "vi": "Công nhân đang đòi tăng lương.",
+    "grammar": {
+     "structure": "S + demand + that + S + be + V3",
+     "points": [
+      "bị động nên dùng be raised"
+     ]
+    },
+    "words": [
+     "worker",
+     "demand",
+     "raise"
+    ]
+   },
+   {
+    "en": "They asked that no one take pictures.",
+    "vi": "Họ yêu cầu không ai chụp ảnh.",
+    "grammar": {
+     "structure": "S + asked + that + S + V",
+     "points": [
+      "chủ ngữ no one mang nghĩa phủ định nên không cần not"
+     ]
+    },
+    "words": [
+     "picture"
+    ]
+   },
+   {
+    "en": "The school asks that students not park here.",
+    "vi": "Trường yêu cầu học sinh không đậu xe ở đây.",
+    "grammar": {
+     "structure": "S + asks + that + S + not + V",
+     "points": [
+      "not đứng ngay trước động từ, không cần do"
+     ]
+    },
+    "words": [
+     "school",
+     "student",
+     "park"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I recommend that she tries the soup.",
+    "right": "I recommend that she try the soup.",
+    "why": "Sau recommend that dùng **nguyên mẫu**, không thêm s."
+   },
+   {
+    "wrong": "He demanded that we didn't leave.",
+    "right": "He demanded that we not leave.",
+    "why": "Phủ định là **not + V**, không dùng do, did."
+   },
+   {
+    "wrong": "They insisted that the door was locked at night. (đòi khóa cửa)",
+    "right": "They insisted that the door be locked at night.",
+    "why": "Đòi hỏi ở dạng bị động dùng **be + V3**."
+   }
+  ],
+  "tip": "Có ý **khuyên hay đòi** thì sau that là nguyên mẫu: he **go**, she **be**, they **not wait**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "The coach suggested that Tom ___ more water. (drink)",
+    "hint": "Nguyên mẫu với mọi ngôi",
+    "answers": [
+     "drink"
+    ],
+    "note": "Sau suggest that dùng **nguyên mẫu**."
+   },
+   {
+    "type": "fill",
+    "prompt": "The judge ordered that the money ___ returned.",
+    "hint": "Bị động",
+    "answers": [
+     "be"
+    ],
+    "note": "Bị động là **be + V3**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I insist that he ___ alone at night. (drive, phủ định)",
+    "hint": "not + V",
+    "answers": [
+     "not drive"
+    ],
+    "note": "Phủ định là **not + V**."
+   },
+   {
+    "type": "fill",
+    "prompt": "The evidence suggests that he ___ innocent. (be)",
+    "hint": "Nêu sự thật, không phải lời khuyên",
+    "answers": [
+     "is",
+     "was"
+    ],
+    "note": "suggest nghĩa là cho thấy nên chia bình thường."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "\"You should apply for the job,\" she told him. (She suggested that...)",
+    "hint": "that + S + V",
+    "answers": [
+     "She suggested that he apply for the job.",
+     "She suggested he apply for the job."
+    ],
+    "note": "apply giữ **nguyên mẫu**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "They asked us to be on time. (They asked that...)",
+    "hint": "Động từ be nguyên mẫu",
+    "answers": [
+     "They asked that we be on time."
+    ],
+    "note": "Dùng **be** với mọi ngôi."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "\"Don't sell the house,\" I told her. I was firm. (I insisted that...)",
+    "hint": "not + V",
+    "answers": [
+     "I insisted that she not sell the house."
+    ],
+    "note": "Phủ định là **not sell**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi đề nghị cô ấy nói chuyện với giáo viên.",
+    "hint": "suggest that, talk to",
+    "answers": [
+     "I suggest that she talk to the teacher.",
+     "I suggest she talk to the teacher.",
+     "I suggested that she talk to the teacher.",
+     "I suggest that she talk to her teacher.",
+     "I suggested that she talk to her teacher."
+    ],
+    "note": "talk **không thêm s**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Họ khuyên chúng tôi đặt chỗ sớm.",
+    "hint": "recommend that, book",
+    "answers": [
+     "They recommended that we book early.",
+     "They recommend that we book early.",
+     "They recommended we book early.",
+     "They recommend we book early.",
+     "They recommended booking early."
+    ],
+    "note": "Sau that dùng **book** nguyên mẫu."
+   },
+   {
+    "type": "translate",
+    "prompt": "Ông ấy yêu cầu tên mình được gỡ khỏi danh sách.",
+    "hint": "ask that, remove, list",
+    "answers": [
+     "He asked that his name be removed from the list.",
+     "He requested that his name be removed from the list.",
+     "He demanded that his name be removed from the list."
+    ],
+    "note": "Bị động dùng **be removed**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 84,
+  "goal": "Dùng động từ nguyên mẫu sau It is important that, It is essential that.",
+  "before": [
+   69,
+   83
+  ],
+  "next": [
+   85
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**It + be + important / essential / vital + that + S + V nguyên mẫu**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Dạng",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "Khẳng định",
+        "It is important that he **be** there."
+       ],
+       [
+        "Phủ định",
+        "It is vital that they **not know**."
+       ],
+       [
+        "Bị động",
+        "It is essential that the form **be signed**."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Các tính từ nói điều cần thiết**: important, essential, vital, necessary, crucial, best, urgent."
+     },
+     {
+      "kind": "example",
+      "en": "It is **essential that** every child **learn** to swim.",
+      "vi": "Trẻ em nào cũng cần phải học bơi."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Danh từ cùng ý** cũng dùng như vậy: suggestion, recommendation, demand, requirement."
+     },
+     {
+      "kind": "example",
+      "en": "My **suggestion** is **that** he **start** over.",
+      "vi": "Đề nghị của tôi là anh ấy làm lại từ đầu."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Khi nói thường, dùng **for + người + to V** cho nhẹ."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Trang trọng",
+       "Thường ngày"
+      ],
+      "rows": [
+       [
+        "It is important that she **eat** well.",
+        "It is important **for her to eat** well."
+       ],
+       [
+        "It is best that we **wait**.",
+        "It is best **for us to wait**."
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Ở quá khứ chỉ đổi be thành was, động từ sau that vẫn nguyên mẫu: It **was** vital that he **know**."
+     },
+     {
+      "kind": "text",
+      "text": "Dạng bị động của suggest: **It has been suggested that + S + V**."
+     },
+     {
+      "kind": "example",
+      "en": "**It has been suggested that** the park **close** at nine.",
+      "vi": "Có đề nghị là công viên nên đóng cửa lúc chín giờ."
+     },
+     {
+      "kind": "note",
+      "text": "Tính từ chỉ nêu nhận xét như true, clear, obvious thì chia bình thường: It is true that he **is** late."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "It is important that you be honest with me.",
+    "vi": "Điều quan trọng là bạn phải thành thật với tôi.",
+    "grammar": {
+     "structure": "It is important that + S + be",
+     "points": [
+      "dùng be thay cho are"
+     ]
+    },
+    "words": [
+     "important",
+     "honest"
+    ]
+   },
+   {
+    "en": "It is essential that nobody touch the wires.",
+    "vi": "Tuyệt đối không ai được chạm vào dây điện.",
+    "grammar": {
+     "structure": "It is essential that + S + V",
+     "points": [
+      "touch không thêm es dù chủ ngữ là nobody"
+     ]
+    },
+    "words": [
+     "essential",
+     "nobody",
+     "touch",
+     "wire"
+    ]
+   },
+   {
+    "en": "It was vital that the letter arrive on time.",
+    "vi": "Lá thư nhất định phải tới đúng hạn.",
+    "grammar": {
+     "structure": "It was vital that + S + V",
+     "points": [
+      "was ở quá khứ nhưng arrive vẫn nguyên mẫu"
+     ]
+    },
+    "words": [
+     "vital",
+     "letter",
+     "arrive"
+    ]
+   },
+   {
+    "en": "It is best that he not know about this yet.",
+    "vi": "Tốt nhất là anh ấy khoan biết chuyện này.",
+    "grammar": {
+     "structure": "It is best that + S + not + V",
+     "points": [
+      "phủ định chỉ cần not trước động từ"
+     ]
+    },
+    "words": [
+     "know"
+    ]
+   },
+   {
+    "en": "It is necessary that all bags be checked.",
+    "vi": "Tất cả túi xách đều cần được kiểm tra.",
+    "grammar": {
+     "structure": "It is necessary that + S + be + V3",
+     "points": [
+      "túi được kiểm tra nên dùng bị động"
+     ]
+    },
+    "words": [
+     "necessary",
+     "bag",
+     "check"
+    ]
+   },
+   {
+    "en": "Her only demand was that he apologize in public.",
+    "vi": "Đòi hỏi duy nhất của cô ấy là anh ấy phải xin lỗi công khai.",
+    "grammar": {
+     "structure": "N + was + that + S + V",
+     "points": [
+      "demand là danh từ nhưng vẫn theo mẫu này"
+     ]
+    },
+    "words": [
+     "demand",
+     "apologize",
+     "public"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "It is important that she is on time. (yêu cầu)",
+    "right": "It is important that she be on time.",
+    "why": "Nêu yêu cầu thì dùng **be**."
+   },
+   {
+    "wrong": "It is vital that he doesn't tell anyone.",
+    "right": "It is vital that he not tell anyone.",
+    "why": "Phủ định là **not + V**."
+   },
+   {
+    "wrong": "It is necessary that the report is finished today. (yêu cầu)",
+    "right": "It is necessary that the report be finished today.",
+    "why": "Bị động dùng **be + V3**."
+   }
+  ],
+  "tip": "Tính từ nói **cần phải** thì sau that là nguyên mẫu. Tính từ nói **đúng, rõ** thì chia bình thường.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "It is essential that the patient ___ calm. (stay)",
+    "hint": "Nguyên mẫu với mọi ngôi",
+    "answers": [
+     "stay"
+    ],
+    "note": "Sau essential that dùng **nguyên mẫu**."
+   },
+   {
+    "type": "fill",
+    "prompt": "It is crucial that these pills ___ kept away from children.",
+    "hint": "Bị động",
+    "answers": [
+     "be"
+    ],
+    "note": "Bị động là **be + V3**."
+   },
+   {
+    "type": "fill",
+    "prompt": "It is obvious that she ___ the answer. (know)",
+    "hint": "Tính từ nêu nhận xét",
+    "answers": [
+     "knows"
+    ],
+    "note": "**obvious** không đòi hỏi nên chia bình thường."
+   },
+   {
+    "type": "fill",
+    "prompt": "It was important that we ___ any mistakes. (make, phủ định)",
+    "hint": "not + V",
+    "answers": [
+     "not make"
+    ],
+    "note": "Phủ định là **not make**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "He needs to see this. It is urgent. (It is urgent that...)",
+    "hint": "Nguyên mẫu",
+    "answers": [
+     "It is urgent that he see this."
+    ],
+    "note": "see **không thêm s**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "It is best for her to stay home. (It is best that...)",
+    "hint": "that + S + V",
+    "answers": [
+     "It is best that she stay home."
+    ],
+    "note": "**for her to stay** đổi thành she stay."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The doors must be locked. It is vital. (It is vital that...)",
+    "hint": "Bị động",
+    "answers": [
+     "It is vital that the doors be locked."
+    ],
+    "note": "Bị động dùng **be locked**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Điều quan trọng là anh ấy phải uống thuốc mỗi ngày.",
+    "hint": "important that, take, medicine",
+    "answers": [
+     "It is important that he take his medicine every day.",
+     "It is important that he take the medicine every day.",
+     "It is important that he take medicine every day.",
+     "It is important for him to take his medicine every day."
+    ],
+    "note": "take **không thêm s**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Điều cần thiết là mọi người phải có mặt.",
+    "hint": "essential that, present",
+    "answers": [
+     "It is essential that everyone be present.",
+     "It is necessary that everyone be present.",
+     "It is essential that everyone be there.",
+     "It is essential for everyone to be present."
+    ],
+    "note": "Dùng **be** nguyên mẫu."
+   },
+   {
+    "type": "translate",
+    "prompt": "Đề nghị của tôi là chúng ta đợi tới ngày mai.",
+    "hint": "suggestion, wait",
+    "answers": [
+     "My suggestion is that we wait until tomorrow.",
+     "My suggestion is to wait until tomorrow.",
+     "I suggest that we wait until tomorrow."
+    ],
+    "note": "Sau **suggestion is that** dùng nguyên mẫu."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 85,
+  "goal": "Nói đã tới lúc làm gì, và muốn người khác làm gì.",
+  "before": [
+   66,
+   70,
+   78
+  ],
+  "next": [
+   91
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**It's (about / high) time + S + V2**"
+     },
+     {
+      "kind": "formula",
+      "text": "**S + would rather + S khác + V2 / had V3**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Cấu trúc",
+       "Thời điểm",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "It's time + S + V2",
+        "bây giờ",
+        "It's time we **left**."
+       ],
+       [
+        "would rather + S + V2",
+        "hiện tại, tương lai",
+        "I'd rather you **stayed**."
+       ],
+       [
+        "would rather + S + had + V3",
+        "quá khứ",
+        "I'd rather you **hadn't told** him."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Động từ ở quá khứ nhưng nghĩa là bây giờ.** Ý là đáng lẽ phải làm rồi."
+     },
+     {
+      "kind": "example",
+      "en": "**It's about time** you **got** a haircut.",
+      "vi": "Cũng tới lúc bạn phải cắt tóc rồi đấy."
+     },
+     {
+      "kind": "text",
+      "text": "**2. would rather + người khác**: muốn người đó làm gì."
+     },
+     {
+      "kind": "example",
+      "en": "**I'd rather** you **didn't smoke** in here.",
+      "vi": "Tôi mong bạn đừng hút thuốc trong này."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Phân biệt với cách dùng to V và động từ nguyên mẫu."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Khung",
+       "Ý nghĩa"
+      ],
+      "rows": [
+       [
+        "It's time **to go**.",
+        "tới giờ đi, nói trung tính"
+       ],
+       [
+        "It's time we **went**.",
+        "đáng lẽ phải đi rồi"
+       ],
+       [
+        "I'd rather **stay**.",
+        "tôi muốn tự mình ở lại"
+       ],
+       [
+        "I'd rather **you stayed**.",
+        "tôi muốn bạn ở lại"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "**Would you mind if I + V2** cũng dùng quá khứ để nghe lịch sự."
+     },
+     {
+      "kind": "example",
+      "en": "**Would you mind if** I **opened** the window?",
+      "vi": "Tôi mở cửa sổ được không?"
+     },
+     {
+      "kind": "note",
+      "text": "Người Mỹ hay nói **It's about time**. **It's high time** nghe cổ và mạnh hơn."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "It's time we bought a new refrigerator.",
+    "vi": "Tới lúc chúng ta mua tủ lạnh mới rồi.",
+    "grammar": {
+     "structure": "It's time + S + V2",
+     "points": [
+      "bought ở quá khứ nhưng nói về bây giờ"
+     ]
+    },
+    "words": [
+     "time",
+     "buy",
+     "refrigerator"
+    ]
+   },
+   {
+    "en": "It's about time he found a job.",
+    "vi": "Cũng tới lúc anh ta phải kiếm việc rồi.",
+    "grammar": {
+     "structure": "It's about time + S + V2",
+     "points": [
+      "có ý trách là quá trễ"
+     ]
+    },
+    "words": [
+     "time",
+     "find",
+     "job"
+    ]
+   },
+   {
+    "en": "I'd rather you didn't tell my parents.",
+    "vi": "Tôi mong bạn đừng nói với bố mẹ tôi.",
+    "grammar": {
+     "structure": "S + 'd rather + S + didn't + V",
+     "points": [
+      "một cách nhờ đừng làm rất lịch sự"
+     ]
+    },
+    "words": [
+     "tell",
+     "parent"
+    ]
+   },
+   {
+    "en": "She'd rather we met at her office.",
+    "vi": "Cô ấy muốn chúng ta gặp ở văn phòng của cô ấy.",
+    "grammar": {
+     "structure": "S + 'd rather + S + V2",
+     "points": [
+      "hai chủ ngữ khác nhau nên dùng met"
+     ]
+    },
+    "words": [
+     "meet",
+     "office"
+    ]
+   },
+   {
+    "en": "I'd rather you had asked me first.",
+    "vi": "Giá mà bạn hỏi tôi trước.",
+    "grammar": {
+     "structure": "S + 'd rather + S + had + V3",
+     "points": [
+      "tiếc việc đã qua"
+     ]
+    },
+    "words": [
+     "ask"
+    ]
+   },
+   {
+    "en": "Would you mind if I sat here?",
+    "vi": "Tôi ngồi đây được không?",
+    "grammar": {
+     "structure": "Would you mind if + S + V2?",
+     "points": [
+      "trả lời đồng ý bằng No, go ahead"
+     ]
+    },
+    "words": [
+     "mind",
+     "sit"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "It's time you go to bed.",
+    "right": "It's time you went to bed.",
+    "why": "Sau **It's time + S** dùng quá khứ đơn."
+   },
+   {
+    "wrong": "I'd rather you to come tomorrow.",
+    "right": "I'd rather you came tomorrow.",
+    "why": "Có người khác làm thì dùng **S + V2**, không dùng to V."
+   },
+   {
+    "wrong": "I'd rather he didn't said that.",
+    "right": "I'd rather he hadn't said that.",
+    "why": "Việc đã qua dùng **hadn't + V3**."
+   }
+  ],
+  "tip": "Hai cấu trúc này nói **bây giờ** bằng thì **quá khứ**, vì điều đó vẫn chưa thành sự thật.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "It's time the kids ___ in bed. (be)",
+    "hint": "Lùi về quá khứ",
+    "answers": [
+     "were"
+    ],
+    "note": "Sau It's time + S dùng quá khứ: **were**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I'd rather you ___ the dishes now, not later. (do)",
+    "hint": "Muốn người khác làm",
+    "answers": [
+     "did"
+    ],
+    "note": "Muốn người khác làm dùng **quá khứ đơn**."
+   },
+   {
+    "type": "fill",
+    "prompt": "It's getting late. It's time ___ home. (go)",
+    "hint": "Không có chủ ngữ",
+    "answers": [
+     "to go"
+    ],
+    "note": "Không có chủ ngữ thì dùng **to V**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I'd rather you ___ told me the ending. I haven't seen it yet.",
+    "hint": "Tiếc việc đã qua",
+    "answers": [
+     "hadn't"
+    ],
+    "note": "Việc đã qua dùng **hadn't + V3**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "You should clean your room. It's messy. (It's about time...)",
+    "hint": "S + V2",
+    "answers": [
+     "It's about time you cleaned your room."
+    ],
+    "note": "Có chủ ngữ you nên dùng **cleaned**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Please don't park here. (I'd rather you...)",
+    "hint": "didn't + V",
+    "answers": [
+     "I'd rather you didn't park here."
+    ],
+    "note": "Nhờ đừng làm dùng **didn't + V**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "May I turn off the TV? (Would you mind if I...)",
+    "hint": "V2",
+    "answers": [
+     "Would you mind if I turned off the TV?"
+    ],
+    "note": "Sau **Would you mind if I** dùng quá khứ đơn."
+   },
+   {
+    "type": "translate",
+    "prompt": "Đã tới lúc chúng ta nói sự thật.",
+    "hint": "it's time, tell",
+    "answers": [
+     "It's time we told the truth.",
+     "It's about time we told the truth.",
+     "It's time to tell the truth.",
+     "It's time for us to tell the truth."
+    ],
+    "note": "Có chủ ngữ we nên dùng **told**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi muốn bạn đến vào Chủ nhật hơn.",
+    "hint": "would rather, on Sunday",
+    "answers": [
+     "I'd rather you came on Sunday."
+    ],
+    "note": "Muốn người khác làm dùng **you came**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi mong bạn đừng dùng điện thoại của tôi.",
+    "hint": "would rather, use",
+    "answers": [
+     "I'd rather you didn't use my phone."
+    ],
+    "note": "Nhờ đừng làm dùng **didn't use**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 86,
+  "goal": "Đưa never, seldom, not only, not until lên đầu câu để nhấn mạnh.",
+  "before": [
+   13,
+   56,
+   82
+  ],
+  "next": [
+   87
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**Từ phủ định + trợ động từ + S + động từ chính**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Câu thường",
+       "Câu đảo"
+      ],
+      "rows": [
+       [
+        "I have **never** seen it.",
+        "**Never have I** seen it."
+       ],
+       [
+        "She **rarely** complains.",
+        "**Rarely does she** complain."
+       ],
+       [
+        "He **not only** sings, ...",
+        "**Not only does he** sing, ..."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Never, rarely, seldom, little** đứng đầu câu."
+     },
+     {
+      "kind": "example",
+      "en": "**Never have I** felt so proud.",
+      "vi": "Chưa bao giờ tôi thấy tự hào đến thế."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Not only ... but also**: không những mà còn. Chỉ đảo ở vế đầu."
+     },
+     {
+      "kind": "example",
+      "en": "**Not only did he** forget, but he **also** lied about it.",
+      "vi": "Anh ấy không những quên mà còn nói dối về chuyện đó."
+     },
+     {
+      "kind": "text",
+      "text": "**3. Not until + thời gian / mệnh đề**: mãi tới khi. Đảo ở **vế chính**."
+     },
+     {
+      "kind": "example",
+      "en": "**Not until** I got home **did I** notice the hole.",
+      "vi": "Mãi tới khi về nhà tôi mới để ý thấy lỗ thủng."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**Vừa mới ... thì đã** có hai mẫu."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Khung",
+       "Đi với"
+      ],
+      "rows": [
+       [
+        "**No sooner** + had + S + V3",
+        "**than**"
+       ],
+       [
+        "**Hardly / Scarcely** + had + S + V3",
+        "**when**"
+       ]
+      ]
+     },
+     {
+      "kind": "example",
+      "en": "**No sooner had we** sat down **than** the lights went out.",
+      "vi": "Chúng tôi vừa ngồi xuống thì đèn tắt."
+     },
+     {
+      "kind": "text",
+      "text": "Cụm có no cũng gây đảo: **at no time, under no circumstances, in no way**."
+     },
+     {
+      "kind": "example",
+      "en": "**Under no circumstances should you** open this door.",
+      "vi": "Dù trong hoàn cảnh nào cũng không được mở cánh cửa này."
+     },
+     {
+      "kind": "note",
+      "text": "Không có trợ động từ thì thêm **do, does, did**, giống như đặt câu hỏi."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "Never have I been so embarrassed.",
+    "vi": "Chưa bao giờ tôi xấu hổ đến vậy.",
+    "grammar": {
+     "structure": "Never + have + S + V3",
+     "points": [
+      "have đưa lên trước I"
+     ]
+    },
+    "words": [
+     "never",
+     "embarrassed"
+    ]
+   },
+   {
+    "en": "Rarely does it snow in this part of Texas.",
+    "vi": "Vùng này của Texas hiếm khi có tuyết.",
+    "grammar": {
+     "structure": "Rarely + does + S + V",
+     "points": [
+      "thêm does nên snow bỏ s"
+     ]
+    },
+    "words": [
+     "rarely",
+     "snow",
+     "part"
+    ]
+   },
+   {
+    "en": "Not only is she smart, but she is also funny.",
+    "vi": "Cô ấy không những thông minh mà còn vui tính.",
+    "grammar": {
+     "structure": "Not only + is + S + adj, but + S + be + also + adj",
+     "points": [
+      "câu có be thì đưa thẳng be lên"
+     ]
+    },
+    "words": [
+     "smart",
+     "funny"
+    ]
+   },
+   {
+    "en": "Not until midnight did the noise stop.",
+    "vi": "Mãi tới nửa đêm tiếng ồn mới dứt.",
+    "grammar": {
+     "structure": "Not until + thời gian + did + S + V",
+     "points": [
+      "stop ở nguyên mẫu vì đã có did"
+     ]
+    },
+    "words": [
+     "midnight",
+     "noise",
+     "stop"
+    ]
+   },
+   {
+    "en": "Little did he know that we were watching.",
+    "vi": "Anh ta đâu có ngờ là chúng tôi đang theo dõi.",
+    "grammar": {
+     "structure": "Little + did + S + know + that + S + V",
+     "points": [
+      "little did he know nghĩa là không hề hay biết"
+     ]
+    },
+    "words": [
+     "little",
+     "know",
+     "watch"
+    ]
+   },
+   {
+    "en": "Hardly had the game started when it began to rain.",
+    "vi": "Trận đấu vừa bắt đầu thì trời đổ mưa.",
+    "grammar": {
+     "structure": "Hardly + had + S + V3 + when + S + V2",
+     "points": [
+      "hardly đi với when, không đi với than"
+     ]
+    },
+    "words": [
+     "hardly",
+     "game",
+     "begin"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Never I have seen such a mess.",
+    "right": "Never have I seen such a mess.",
+    "why": "Đảo **have** lên trước chủ ngữ."
+   },
+   {
+    "wrong": "Not only he sings, but he also writes songs.",
+    "right": "Not only does he sing, but he also writes songs.",
+    "why": "Không có trợ động từ thì thêm **does**."
+   },
+   {
+    "wrong": "No sooner had I left when it started snowing.",
+    "right": "No sooner had I left than it started snowing.",
+    "why": "**No sooner** đi với **than**."
+   },
+   {
+    "wrong": "Not until did I read the letter I understood.",
+    "right": "Not until I read the letter did I understand.",
+    "why": "Đảo ở **vế chính**, không đảo ngay sau until."
+   }
+  ],
+  "tip": "Từ phủ định lên đầu thì phần sau xếp **như câu hỏi**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "Seldom ___ he eat breakfast.",
+    "hint": "Hiện tại đơn, ngôi thứ ba",
+    "answers": [
+     "does"
+    ],
+    "note": "Thiếu trợ động từ thì thêm **does**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Not only ___ they lose the game, but they also lost their best player.",
+    "hint": "Quá khứ đơn",
+    "answers": [
+     "did"
+    ],
+    "note": "Quá khứ đơn thì thêm **did**."
+   },
+   {
+    "type": "fill",
+    "prompt": "No sooner had the baby fallen asleep ___ the phone rang.",
+    "hint": "Đi với no sooner",
+    "answers": [
+     "than"
+    ],
+    "note": "**No sooner ... than**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Not until 1920 ___ American women given the right to vote.",
+    "hint": "Bị động ở quá khứ",
+    "answers": [
+     "were"
+    ],
+    "note": "Bị động thì đưa **were** lên trước chủ ngữ."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I have never tasted anything like this. (Never...)",
+    "hint": "Đảo have",
+    "answers": [
+     "Never have I tasted anything like this."
+    ],
+    "note": "Đưa **have** lên trước I."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "We didn't learn the truth until he died. (Not until...)",
+    "hint": "Đảo ở vế chính",
+    "answers": [
+     "Not until he died did we learn the truth."
+    ],
+    "note": "Vế chính đảo thành **did we learn**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "She rarely talks about her past. (Rarely...)",
+    "hint": "Thêm does",
+    "answers": [
+     "Rarely does she talk about her past."
+    ],
+    "note": "Thêm **does**, talk bỏ s."
+   },
+   {
+    "type": "translate",
+    "prompt": "Chưa bao giờ tôi thấy một bãi biển đẹp như vậy. (Never...)",
+    "hint": "see, such a beautiful beach",
+    "answers": [
+     "Never have I seen such a beautiful beach.",
+     "Never before have I seen such a beautiful beach.",
+     "Never have I seen a beach so beautiful."
+    ],
+    "note": "Đảo thành **Never have I seen**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Anh ấy không những nấu ăn mà còn rửa bát. (Not only...)",
+    "hint": "cook, wash the dishes",
+    "answers": [
+     "Not only does he cook, but he also washes the dishes.",
+     "Not only did he cook, but he also washed the dishes.",
+     "Not only does he cook, but he also does the dishes.",
+     "Not only did he cook, but he also did the dishes."
+    ],
+    "note": "Thêm **does** hoặc did sau Not only."
+   },
+   {
+    "type": "translate",
+    "prompt": "Mãi đến khi trời tối chúng tôi mới dừng lại. (Not until...)",
+    "hint": "get dark, stop",
+    "answers": [
+     "Not until it got dark did we stop.",
+     "Not until dark did we stop.",
+     "Not until it was dark did we stop."
+    ],
+    "note": "Vế chính đảo thành **did we stop**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 87,
+  "goal": "Đảo ngữ sau only và sau so, such ở đầu câu.",
+  "before": [
+   43,
+   86
+  ],
+  "next": [
+   88,
+   89
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**Only + trạng ngữ + trợ động từ + S + V**"
+     },
+     {
+      "kind": "formula",
+      "text": "**So + adj + be + S + that ... / Such + be + N + that ...**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Câu thường",
+       "Câu đảo"
+      ],
+      "rows": [
+       [
+        "I understood **only then**.",
+        "**Only then did I** understand."
+       ],
+       [
+        "The noise was **so loud** that ...",
+        "**So loud was the noise** that ..."
+       ],
+       [
+        "Her anger was **such** that ...",
+        "**Such was her anger** that ..."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Only + lúc nào, cách nào**: chỉ khi đó, chỉ bằng cách đó."
+     },
+     {
+      "kind": "example",
+      "en": "**Only then did I** realize my mistake.",
+      "vi": "Chỉ lúc đó tôi mới nhận ra lỗi của mình."
+     },
+     {
+      "kind": "example",
+      "en": "**Only by** working together **can we** win.",
+      "vi": "Chỉ bằng cách làm việc cùng nhau chúng ta mới thắng được."
+     },
+     {
+      "kind": "text",
+      "text": "**2. So + tính từ / trạng từ** đứng đầu để nhấn mạnh mức độ."
+     },
+     {
+      "kind": "example",
+      "en": "**So strong was the wind** that trees fell.",
+      "vi": "Gió mạnh tới mức cây đổ."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**Only when, only if, only after + mệnh đề**: giữ nguyên mệnh đề đó, đảo ở **vế chính**."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Khung",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "Only when + S + V, đảo",
+        "Only when he left **did she** cry."
+       ],
+       [
+        "Only after + S + V, đảo",
+        "Only after I paid **did they** let me in."
+       ],
+       [
+        "Only if + S + V, đảo",
+        "Only if you ask **will he** help."
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "**Such + be + danh từ + that** nghe rất trang trọng, hay gặp trong sách báo."
+     },
+     {
+      "kind": "example",
+      "en": "**Such was his fame** that he couldn't walk down the street.",
+      "vi": "Anh ấy nổi tiếng tới mức không thể đi bộ ngoài phố."
+     },
+     {
+      "kind": "note",
+      "text": "**Only** bổ nghĩa cho **chủ ngữ** thì không đảo: Only Tom knows the answer."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "Only in Alaska have I seen the northern lights.",
+    "vi": "Chỉ ở Alaska tôi mới từng thấy cực quang.",
+    "grammar": {
+     "structure": "Only + nơi chốn + have + S + V3",
+     "points": [
+      "only đi với nơi chốn nên phải đảo"
+     ]
+    },
+    "words": [
+     "only",
+     "northern",
+     "light"
+    ]
+   },
+   {
+    "en": "Only after the test did I find the mistake.",
+    "vi": "Chỉ sau bài kiểm tra tôi mới tìm ra lỗi.",
+    "grammar": {
+     "structure": "Only after + N + did + S + V",
+     "points": [
+      "did đứng trước I nên find ở nguyên mẫu"
+     ]
+    },
+    "words": [
+     "test",
+     "find",
+     "mistake"
+    ]
+   },
+   {
+    "en": "So tired was she that she slept in her coat.",
+    "vi": "Cô ấy mệt tới mức mặc nguyên áo khoác mà ngủ.",
+    "grammar": {
+     "structure": "So + adj + was + S + that + S + V2",
+     "points": [
+      "tính từ và was cùng lên trước chủ ngữ"
+     ]
+    },
+    "words": [
+     "tired",
+     "sleep",
+     "coat"
+    ]
+   },
+   {
+    "en": "Only if everyone agrees will the plan work.",
+    "vi": "Chỉ khi mọi người đồng ý thì kế hoạch mới thành công.",
+    "grammar": {
+     "structure": "Only if + S + V + will + S + V",
+     "points": [
+      "không đảo sau if, chỉ đảo ở vế chính"
+     ]
+    },
+    "words": [
+     "everyone",
+     "agree",
+     "plan"
+    ]
+   },
+   {
+    "en": "Such was the demand that tickets sold out in minutes.",
+    "vi": "Nhu cầu lớn tới mức vé bán hết trong vài phút.",
+    "grammar": {
+     "structure": "Such + was + N + that + S + V2",
+     "points": [
+      "such thay cho cả ý lớn tới mức đó"
+     ]
+    },
+    "words": [
+     "demand",
+     "ticket",
+     "minute"
+    ]
+   },
+   {
+    "en": "So quickly did he speak that nobody understood.",
+    "vi": "Anh ấy nói nhanh tới mức chẳng ai hiểu.",
+    "grammar": {
+     "structure": "So + adv + did + S + V + that + S + V2",
+     "points": [
+      "so đi với trạng từ thì cần thêm did"
+     ]
+    },
+    "words": [
+     "quickly",
+     "speak",
+     "understand"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Only then I understood the joke.",
+    "right": "Only then did I understand the joke.",
+    "why": "**Only then** đứng đầu thì phải đảo."
+   },
+   {
+    "wrong": "Only when did she call I felt better.",
+    "right": "Only when she called did I feel better.",
+    "why": "Đảo ở **vế chính**, không đảo sau when."
+   },
+   {
+    "wrong": "So beautiful the song was that I cried.",
+    "right": "So beautiful was the song that I cried.",
+    "why": "Đưa **was** lên trước chủ ngữ."
+   }
+  ],
+  "tip": "**Only + khi nào, ở đâu, cách nào** thì đảo. **Only + ai** thì không đảo.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "Only by practicing every day ___ you improve.",
+    "hint": "Có thể",
+    "answers": [
+     "can",
+     "will"
+    ],
+    "note": "Đảo **can** lên trước you."
+   },
+   {
+    "type": "fill",
+    "prompt": "So hot ___ the sand that we couldn't stand on it.",
+    "hint": "Quá khứ, danh từ không đếm được",
+    "answers": [
+     "was"
+    ],
+    "note": "Sau **So + adj** là be rồi tới chủ ngữ."
+   },
+   {
+    "type": "fill",
+    "prompt": "Only after he left ___ we talk about it.",
+    "hint": "Quá khứ đơn",
+    "answers": [
+     "did"
+    ],
+    "note": "Vế chính cần thêm **did**."
+   },
+   {
+    "type": "fill",
+    "prompt": "___ was the force of the crash that the car split in two.",
+    "hint": "Đi với be + danh từ + that",
+    "answers": [
+     "Such"
+    ],
+    "note": "Trước **be + danh từ + that** dùng **Such**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I felt safe only when the plane landed. (Only when...)",
+    "hint": "Đảo ở vế chính",
+    "answers": [
+     "Only when the plane landed did I feel safe."
+    ],
+    "note": "Vế chính đảo thành **did I feel**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The movie was so boring that half the audience left. (So boring...)",
+    "hint": "So + adj + be + S",
+    "answers": [
+     "So boring was the movie that half the audience left."
+    ],
+    "note": "Đưa **was** lên trước the movie."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "You can enter only with a ticket. (Only with...)",
+    "hint": "Đảo can",
+    "answers": [
+     "Only with a ticket can you enter."
+    ],
+    "note": "Đưa **can** lên trước you."
+   },
+   {
+    "type": "translate",
+    "prompt": "Chỉ lúc đó tôi mới hiểu anh ấy. (Only then...)",
+    "hint": "understand",
+    "answers": [
+     "Only then did I understand him."
+    ],
+    "note": "Đảo thành **did I understand**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Chỉ khi trời mưa sân mới xanh. (Only when...)",
+    "hint": "rain, the yard, green",
+    "answers": [
+     "Only when it rains is the yard green.",
+     "Only when it rains does the yard turn green.",
+     "Only when it rains does the yard get green."
+    ],
+    "note": "Đảo ở vế chính."
+   },
+   {
+    "type": "translate",
+    "prompt": "Trời lạnh tới mức hồ đóng băng. (So cold...)",
+    "hint": "the lake, freeze",
+    "answers": [
+     "So cold was it that the lake froze.",
+     "So cold was the weather that the lake froze."
+    ],
+    "note": "Đảo **was** lên trước chủ ngữ."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

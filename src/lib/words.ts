@@ -1,5 +1,27 @@
 import type { WordLessonSource, WordSense } from './types'
 
+/** Từ loại ghi trong bài học và chữ viết tắt tiếng Anh quen dùng trong từ điển. */
+export const PARTS_OF_SPEECH: Record<string, string> = {
+  'danh từ': 'n',
+  'động từ': 'v',
+  'tính từ': 'adj',
+  'trạng từ': 'adv',
+  'đại từ': 'pron',
+  'giới từ': 'prep',
+  'liên từ': 'conj',
+  'từ hạn định': 'det',
+  'thán từ': 'interj',
+  'số từ': 'num',
+  'động từ khuyết thiếu': 'modal v',
+  'trợ động từ': 'aux v',
+}
+
+/** Các từ loại của một từ, theo thứ tự nghĩa: "(n, v)". */
+export function posLabel(senses: Pick<WordSense, 'partOfSpeech'>[]): string {
+  const short = senses.flatMap((s) => PARTS_OF_SPEECH[s.partOfSpeech] ?? [])
+  return short.length > 0 ? `(${[...new Set(short)].join(', ')})` : ''
+}
+
 const VOWEL = /[aeiou]/
 
 /** Các dạng biến đổi có quy tắc của một từ: số nhiều, chia động từ, so sánh. */
@@ -17,11 +39,18 @@ function inflect(word: string): string[] {
 
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]")
 
+type Inflected = Pick<WordLessonSource, 'word' | 'forms'>
+
+/** Mọi dạng của một từ, viết thường. */
+export const wordForms = ({ word, forms = [] }: Inflected): string[] => [
+  ...new Set([...inflect(word.replace(/™/g, '').toLowerCase()), ...forms]),
+]
+
 /** Mẫu tìm từ đích trong câu tiếng Anh, kể cả khi từ đã biến đổi. */
-export function targetPattern(lesson: Pick<WordLessonSource, 'word' | 'forms'>): RegExp {
-  const word = lesson.word.replace(/™/g, '').toLowerCase()
-  const forms = [...inflect(word), ...(lesson.forms ?? [])]
-  const any = [...new Set(forms)].sort((a, b) => b.length - a.length).map(escape)
+export function targetPattern(lesson: Inflected): RegExp {
+  const any = wordForms(lesson)
+    .sort((a, b) => b.length - a.length)
+    .map(escape)
   return new RegExp(`(?<![\\p{L}\\p{N}])(?:${any.join('|')})(?![\\p{L}\\p{N}])`, 'giu')
 }
 

@@ -89,7 +89,7 @@ export function LessonBody({ lesson, collectionId, pronunciationPractice }: Prop
           <p className="text-[15px] text-soft">
             <LinkedText text={u.note} where={`explanation.usagePatterns[${i}].note`} />
           </p>
-          <ExampleBox example={u.example} where={`explanation.usagePatterns[${i}].example.en`} />
+          <ExampleBox example={u.example} where={`explanation.usagePatterns[${i}].example`} />
         </div>
       ))}
     </>
@@ -97,11 +97,11 @@ export function LessonBody({ lesson, collectionId, pronunciationPractice }: Prop
   const examples = (
     <>
       {lesson.examples.map((x, i) => (
-        <ExampleBox key={x.en} example={x} where={`examples[${i}].en`} />
+        <ExampleBox key={x.en} example={x} where={`examples[${i}]`} />
       ))}
       {more &&
         lesson.extraExamples.map((x, i) => (
-          <ExampleBox key={x.en} example={x} where={`extraExamples[${i}].en`} />
+          <ExampleBox key={x.en} example={x} where={`extraExamples[${i}]`} />
         ))}
       <button
         type="button"

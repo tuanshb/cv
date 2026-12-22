@@ -3,8 +3,8 @@ export interface CollectionInfo {
   name: string
   description: string
   status: 'ready' | 'coming-soon'
-  /** Bộ từ đơn học theo từng nghĩa; bỏ trống là bộ cụm từ. */
-  kind?: 'words'
+  /** Bộ từ đơn học theo từng nghĩa, hoặc bộ chủ điểm ngữ pháp; bỏ trống là bộ cụm từ. */
+  kind?: 'words' | 'grammar'
   total?: number
 }
 
@@ -27,6 +27,8 @@ export interface PhraseEntry {
   /** Bộ từ đơn có sẵn IPA cho mọi từ, nên đánh dấu riêng từ đã có bài học. */
   ipa?: string
   hasLesson?: true
+  /** Tên tiếng Anh, khi `phrase` là tên tiếng Việt của một chủ điểm ngữ pháp. */
+  en?: string
 }
 
 export interface LabeledId {
@@ -67,6 +69,8 @@ export interface LessonLink {
   /** Đoạn chữ đúng như xuất hiện tại `where`, để giao diện gắn liên kết đúng chỗ. */
   phrase: string
   targetId: number
+  /** Bộ chứa bài đích. Bỏ trống là cùng bộ với bài này. */
+  collection?: string
   /** Đường dẫn trường trong bài, ví dụ `extraExamples[2].en`. */
   where: string
 }
@@ -162,5 +166,43 @@ export interface WordLessonSource {
 }
 
 export interface WordLesson extends WordLessonSource {
+  links: LessonLink[]
+}
+
+/** Trong mọi đoạn chữ của bài ngữ pháp, `**chữ**` là in đậm. */
+export type TheoryBlock =
+  | { kind: 'formula' | 'text' | 'note'; text: string }
+  | { kind: 'table'; head: string[]; rows: string[][] }
+  | { kind: 'example'; en: string; vi: string }
+
+export type GrammarTaskType = 'fill' | 'rewrite' | 'translate'
+
+export interface GrammarTask {
+  type: GrammarTaskType
+  /** Câu có chỗ trống `___`, câu cần viết lại, hoặc câu tiếng Việt. */
+  prompt: string
+  hint: string
+  /** Đáp án đúng, câu đầu là đáp án gợi ý. */
+  answers: string[]
+  note: string
+}
+
+/** Bài học của một chủ điểm ngữ pháp. */
+export interface GrammarLessonSource {
+  id: number
+  goal: string
+  /** Chủ điểm nên học trước và học tiếp theo. */
+  before: number[]
+  next: number[]
+  sections: { title: string; blocks: TheoryBlock[] }[]
+  /** `words` là từ có trong Vocab 5000, để kiểm tra câu không khó hơn cấp của chủ điểm. */
+  examples: (Example & { words: string[] })[]
+  mistakes: { wrong: string; right: string; why: string }[]
+  tip: string
+  practice: GrammarTask[]
+  quality: { confidence: 'high' | 'medium' | 'low'; flags: string[] }
+}
+
+export interface GrammarLesson extends GrammarLessonSource {
   links: LessonLink[]
 }

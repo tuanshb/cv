@@ -5,7 +5,7 @@ import vietnamese from 'dictionary-vi'
 import nspell from 'nspell'
 import { tokenize } from '../../src/lib/forms'
 import { fold } from '../../src/lib/text'
-import type { Example, LessonSource, WordLessonSource } from '../../src/lib/types'
+import type { Example, GrammarLessonSource, LessonSource, WordLessonSource } from '../../src/lib/types'
 
 /** Kiểm tra chất lượng nội dung bằng máy. Tiêu chí đầy đủ ở docs/QUALITY.md. */
 export interface Finding {
@@ -280,7 +280,7 @@ export function misspelledVietnamese(text: string): string[] {
   // Bỏ phiên âm giữa hai gạch chéo và câu sai được trích làm ví dụ cho lỗi hay mắc.
   const prose = text.replace(/\/[^/\s]+\/|“[^”]*”/g, ' ')
   return (prose.match(/[\p{L}]+(?:['’-][\p{L}]+)*/gu) ?? []).filter((w) => {
-    if (/^V-(ing|ed|pp)$/.test(w)) return false
+    if (/^(V|adj)-(ing|ed|pp)$/.test(w)) return false
     if (/^\p{Lu}/u.test(w) && /^[A-Za-z]+$/.test(w)) return false
     if (viWords.has(toneless(w)) || vi.correct(w)) return false
     return /[^A-Za-z'’-]/.test(w) || w.split('-').some((x) => !en.correct(x.replace(/’/g, "'")))
@@ -479,5 +479,5 @@ export function findRepeats(lessons: { id: number; sentences: Sentence[] }[]): F
 }
 
 /** Mã nội dung: sửa bất kỳ chữ nào thì bài phải được rà lại. */
-export const reviewCode = (l: LessonSource | WordLessonSource) =>
+export const reviewCode = (l: LessonSource | WordLessonSource | GrammarLessonSource) =>
   createHash('sha256').update(JSON.stringify(l)).digest('hex').slice(0, 10)

@@ -25,7 +25,7 @@ export interface CardRow {
   firstAt?: number
 }
 
-export type StudyKind = 'flashcard' | 'rewrite' | 'sentence' | 'translate' | 'pronunciation'
+export type StudyKind = 'flashcard' | 'rewrite' | 'sentence' | 'translate' | 'grammar' | 'pronunciation'
 
 /** Nhật ký học, chỉ thêm vào, làm nguồn cho lịch sử điểm và trang thống kê. */
 export interface StudyEvent {
@@ -36,7 +36,7 @@ export interface StudyEvent {
   /** Flashcard: đã nhớ. Luyện câu: đúng. Phát âm: đạt chuẩn. */
   ok: boolean
   at: number
-  /** Thứ tự bài nhỏ ở phần viết lại câu và dịch câu. */
+  /** Thứ tự bài nhỏ ở phần viết lại câu, dịch câu và luyện ngữ pháp. */
   item?: number
   score?: number
   /** Câu trả lời đã được chấm, để xem lại. */

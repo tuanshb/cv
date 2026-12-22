@@ -1,0 +1,2797 @@
+[
+ {
+  "id": 26,
+  "goal": "Nối hai ý bằng when, because, although và các cặp both ... and, either ... or.",
+  "before": [
+   16
+  ],
+  "next": [
+   45,
+   50
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**Câu chính + when / because / although / if + câu phụ**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Liên từ",
+       "Dùng để nói",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "**when**",
+        "thời gian",
+        "khi"
+       ],
+       [
+        "**before, after**",
+        "trước, sau",
+        "trước khi, sau khi"
+       ],
+       [
+        "**until**",
+        "mốc kết thúc",
+        "cho đến khi"
+       ],
+       [
+        "**because**",
+        "lý do",
+        "vì"
+       ],
+       [
+        "**although, though**",
+        "điều trái ngược",
+        "mặc dù"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Câu phụ có đủ chủ ngữ và động từ.** Đứng đầu câu thì có dấu phẩy, đứng sau thì không."
+     },
+     {
+      "kind": "example",
+      "en": "**When** I got home, everyone was asleep.",
+      "vi": "Khi tôi về nhà, mọi người đã ngủ."
+     },
+     {
+      "kind": "example",
+      "en": "I stayed home **because** I had a cold.",
+      "vi": "Tôi ở nhà vì bị cảm."
+     },
+     {
+      "kind": "text",
+      "text": "**2. although** nối hai ý trái nhau."
+     },
+     {
+      "kind": "example",
+      "en": "**Although** he is rich, he lives simply.",
+      "vi": "Mặc dù giàu, anh ấy sống giản dị."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**Liên từ đi theo cặp** nối hai từ cùng loại."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Cặp",
+       "Nghĩa",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "**both ... and**",
+        "cả hai",
+        "both fast and cheap"
+       ],
+       [
+        "**either ... or**",
+        "hoặc cái này hoặc cái kia",
+        "either today or tomorrow"
+       ],
+       [
+        "**neither ... nor**",
+        "không cái nào cả",
+        "neither hot nor cold"
+       ],
+       [
+        "**not only ... but also**",
+        "không những mà còn",
+        "not only smart but also kind"
+       ]
+      ]
+     },
+     {
+      "kind": "example",
+      "en": "She speaks **both** English **and** Korean.",
+      "vi": "Cô ấy nói được cả tiếng Anh lẫn tiếng Hàn."
+     },
+     {
+      "kind": "text",
+      "text": "Sau **because of** là danh từ, không phải một câu: because of the rain."
+     },
+     {
+      "kind": "note",
+      "text": "Nói về tương lai, sau **when, before, after, until** dùng hiện tại đơn: I will call you when I **get** there."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "I was late because my car broke down.",
+    "vi": "Tôi đến muộn vì xe bị hỏng.",
+    "grammar": {
+     "structure": "S + V + because + S + V",
+     "points": [
+      "vế sau because là lý do",
+      "không có dấu phẩy trước because"
+     ]
+    },
+    "words": [
+     "late",
+     "car"
+    ]
+   },
+   {
+    "en": "Wash your hands before you eat.",
+    "vi": "Rửa tay trước khi ăn nhé.",
+    "grammar": {
+     "structure": "V + O + before + S + V",
+     "points": [
+      "before nối hai việc theo thứ tự thời gian"
+     ]
+    },
+    "words": [
+     "wash",
+     "hand",
+     "eat"
+    ]
+   },
+   {
+    "en": "Although it was cold, we went swimming.",
+    "vi": "Mặc dù trời lạnh, chúng tôi vẫn đi bơi.",
+    "grammar": {
+     "structure": "Although + S + V, S + V",
+     "points": [
+      "đã có although thì không dùng but"
+     ]
+    },
+    "words": [
+     "cold",
+     "swim"
+    ]
+   },
+   {
+    "en": "Wait here until I come back.",
+    "vi": "Đợi ở đây cho tới khi tôi quay lại.",
+    "grammar": {
+     "structure": "V + until + S + V",
+     "points": [
+      "sau until dùng hiện tại đơn dù nói về tương lai"
+     ]
+    },
+    "words": [
+     "wait",
+     "come"
+    ]
+   },
+   {
+    "en": "You can either walk or take a taxi.",
+    "vi": "Bạn có thể đi bộ hoặc đi taxi.",
+    "grammar": {
+     "structure": "S + can + either + V + or + V",
+     "points": [
+      "hai phần sau either và or cùng loại, đều là động từ"
+     ]
+    },
+    "words": [
+     "walk",
+     "taxi"
+    ]
+   },
+   {
+    "en": "Neither the food nor the service was good.",
+    "vi": "Cả đồ ăn lẫn phục vụ đều không tốt.",
+    "grammar": {
+     "structure": "Neither + A + nor + B + V",
+     "points": [
+      "neither ... nor đã mang nghĩa phủ định nên động từ ở dạng khẳng định"
+     ]
+    },
+    "words": [
+     "food",
+     "service",
+     "good"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Although he was tired, but he went to work.",
+    "right": "Although he was tired, he went to work.",
+    "why": "Không dùng **although** và **but** trong cùng một câu."
+   },
+   {
+    "wrong": "We stayed inside because the rain.",
+    "right": "We stayed inside because of the rain.",
+    "why": "Trước danh từ dùng **because of**."
+   },
+   {
+    "wrong": "I will call you when I will arrive.",
+    "right": "I will call you when I arrive.",
+    "why": "Sau **when** nói về tương lai thì dùng hiện tại đơn."
+   },
+   {
+    "wrong": "She is both smart or funny.",
+    "right": "She is both smart and funny.",
+    "why": "**both** đi với **and**."
+   }
+  ],
+  "tip": "Nhớ theo cặp: **both and, either or, neither nor**. Tiếng Anh nói \"mặc dù\" thì thôi \"nhưng\".",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "He didn't go to school ___ he was sick.",
+    "hint": "Vế sau là lý do",
+    "answers": [
+     "because",
+     "since",
+     "as"
+    ],
+    "note": "Vế sau nêu lý do nên dùng **because**."
+   },
+   {
+    "type": "fill",
+    "prompt": "___ the hotel was small, it was very clean.",
+    "hint": "Hai ý trái nhau",
+    "answers": [
+     "Although",
+     "Though",
+     "While"
+    ],
+    "note": "Nhỏ nhưng sạch là hai ý trái nhau nên dùng **Although**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Brush your teeth ___ you go to bed.",
+    "hint": "Việc nào làm trước?",
+    "answers": [
+     "before"
+    ],
+    "note": "Đánh răng rồi mới đi ngủ nên dùng **before**."
+   },
+   {
+    "type": "fill",
+    "prompt": "You can have either soup ___ salad, but not both.",
+    "hint": "Cặp với either",
+    "answers": [
+     "or"
+    ],
+    "note": "**either** đi với **or**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "It was late, but they kept talking. (Although...)",
+    "hint": "Bỏ but",
+    "answers": [
+     "Although it was late, they kept talking."
+    ],
+    "note": "Dùng **although** thì bỏ but."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Mia likes tennis. Mia likes golf, too. (Mia likes both...)",
+    "hint": "both ... and",
+    "answers": [
+     "Mia likes both tennis and golf."
+    ],
+    "note": "Gộp hai thứ bằng **both ... and**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "First I finish work. Then I go to the gym. (I go to the gym after...)",
+    "hint": "after + S + V",
+    "answers": [
+     "I go to the gym after I finish work.",
+     "I go to the gym after work."
+    ],
+    "note": "Việc xảy ra trước đứng sau **after**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi thích cô ấy vì cô ấy tốt bụng.",
+    "hint": "because, kind",
+    "answers": [
+     "I like her because she is kind.",
+     "I like her because she is nice."
+    ],
+    "note": "Lý do đứng sau **because**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Khi tôi còn nhỏ, tôi sống ở Nha Trang.",
+    "hint": "when, child",
+    "answers": [
+     "When I was a child, I lived in Nha Trang.",
+     "When I was young, I lived in Nha Trang.",
+     "I lived in Nha Trang when I was a child.",
+     "I lived in Nha Trang when I was young.",
+     "When I was little, I lived in Nha Trang."
+    ],
+    "note": "Câu phụ đứng đầu thì có dấu phẩy."
+   },
+   {
+    "type": "translate",
+    "prompt": "Mặc dù mệt, anh ấy vẫn nấu bữa tối.",
+    "hint": "although, tired",
+    "answers": [
+     "Although he was tired, he cooked dinner.",
+     "Although he was tired, he made dinner.",
+     "Though he was tired, he cooked dinner.",
+     "He cooked dinner although he was tired."
+    ],
+    "note": "Có **although** thì không thêm but."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 27,
+  "goal": "Đặt tính từ, trạng từ đúng chỗ và xếp nhiều tính từ theo thứ tự.",
+  "before": [
+   1,
+   13
+  ],
+  "next": [
+   28,
+   29,
+   52
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**tính từ + danh từ. động từ + trạng từ**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Loại từ",
+       "Bổ nghĩa cho",
+       "Vị trí"
+      ],
+      "rows": [
+       [
+        "Tính từ",
+        "danh từ",
+        "trước danh từ: a **quiet** street"
+       ],
+       [
+        "Tính từ",
+        "chủ ngữ",
+        "sau be, look, feel: She looks **happy**."
+       ],
+       [
+        "Trạng từ",
+        "động từ",
+        "sau động từ hoặc tân ngữ: He drives **slowly**."
+       ],
+       [
+        "Trạng từ",
+        "tính từ",
+        "trước tính từ: **really** tired"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Tạo trạng từ chỉ cách thức**: tính từ + **ly**."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Tính từ",
+       "Trạng từ",
+       "Ghi chú"
+      ],
+      "rows": [
+       [
+        "slow",
+        "**slowly**",
+        "thêm ly"
+       ],
+       [
+        "easy",
+        "**easily**",
+        "y đổi thành i"
+       ],
+       [
+        "good",
+        "**well**",
+        "dạng riêng"
+       ],
+       [
+        "fast, hard, late",
+        "**fast, hard, late**",
+        "không đổi"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "**2. Trạng từ cách thức đứng sau tân ngữ**, không chen giữa động từ và tân ngữ."
+     },
+     {
+      "kind": "example",
+      "en": "She closed the door **quietly**.",
+      "vi": "Cô ấy đóng cửa nhẹ nhàng."
+     },
+     {
+      "kind": "text",
+      "text": "**3. Trật tự khi có nhiều tính từ.**"
+     },
+     {
+      "kind": "formula",
+      "text": "**ý kiến + kích thước + tuổi + màu + nguồn gốc + chất liệu + danh từ**"
+     },
+     {
+      "kind": "example",
+      "en": "They have a **beautiful old wooden** table.",
+      "vi": "Họ có một cái bàn gỗ cũ rất đẹp."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Sau **look, feel, smell, taste, sound** dùng **tính từ**, không dùng trạng từ."
+     },
+     {
+      "kind": "example",
+      "en": "This soup tastes **good**.",
+      "vi": "Món súp này ngon."
+     },
+     {
+      "kind": "text",
+      "text": "Cẩn thận với cặp dễ nhầm: **hard** là chăm chỉ, **hardly** là hầu như không. **late** là trễ, **lately** là dạo gần đây."
+     },
+     {
+      "kind": "example",
+      "en": "I can **hardly** see the road.",
+      "vi": "Tôi hầu như không nhìn thấy đường."
+     },
+     {
+      "kind": "note",
+      "text": "Có tính từ tận cùng **ly**: friendly, lovely, lonely. Chúng không phải trạng từ."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "He speaks English very well.",
+    "vi": "Anh ấy nói tiếng Anh rất giỏi.",
+    "grammar": {
+     "structure": "S + V + O + trạng từ",
+     "points": [
+      "well là trạng từ của good",
+      "đứng sau tân ngữ English"
+     ]
+    },
+    "words": [
+     "speak",
+     "well"
+    ]
+   },
+   {
+    "en": "We stayed in a small white house.",
+    "vi": "Chúng tôi ở trong một căn nhà nhỏ màu trắng.",
+    "grammar": {
+     "structure": "a + kích thước + màu + danh từ",
+     "points": [
+      "kích thước đứng trước màu sắc"
+     ]
+    },
+    "words": [
+     "stay",
+     "small",
+     "white",
+     "house"
+    ]
+   },
+   {
+    "en": "Your hair looks great today.",
+    "vi": "Hôm nay tóc bạn đẹp quá.",
+    "grammar": {
+     "structure": "S + look + tính từ",
+     "points": [
+      "sau look dùng tính từ, không dùng trạng từ"
+     ]
+    },
+    "words": [
+     "hair",
+     "great"
+    ]
+   },
+   {
+    "en": "The students work hard before exams.",
+    "vi": "Học sinh học chăm chỉ trước kỳ thi.",
+    "grammar": {
+     "structure": "S + V + hard",
+     "points": [
+      "hard vừa là tính từ vừa là trạng từ, không thêm ly"
+     ]
+    },
+    "words": [
+     "student",
+     "hard",
+     "exam"
+    ]
+   },
+   {
+    "en": "She bought a cute little Italian dog.",
+    "vi": "Cô ấy mua một chú chó Ý nhỏ xinh.",
+    "grammar": {
+     "structure": "a + ý kiến + kích thước + nguồn gốc + danh từ",
+     "points": [
+      "ý kiến cute luôn đứng đầu",
+      "nguồn gốc đứng gần danh từ"
+     ]
+    },
+    "words": [
+     "buy",
+     "little",
+     "dog"
+    ]
+   },
+   {
+    "en": "Please read the question carefully.",
+    "vi": "Hãy đọc kỹ câu hỏi.",
+    "grammar": {
+     "structure": "V + O + trạng từ",
+     "points": [
+      "careful thêm ly thành carefully"
+     ]
+    },
+    "words": [
+     "read",
+     "question"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He drives careful.",
+    "right": "He drives carefully.",
+    "why": "Bổ nghĩa cho động từ thì dùng trạng từ **carefully**."
+   },
+   {
+    "wrong": "She sings good.",
+    "right": "She sings well.",
+    "why": "Trạng từ của good là **well**."
+   },
+   {
+    "wrong": "I have a red big car.",
+    "right": "I have a big red car.",
+    "why": "Kích thước đứng **trước** màu sắc."
+   },
+   {
+    "wrong": "You look beautifully.",
+    "right": "You look beautiful.",
+    "why": "Sau **look** dùng tính từ."
+   }
+  ],
+  "tip": "Hỏi \"cái đó **thế nào**?\" thì dùng tính từ. Hỏi \"làm việc đó **ra sao**?\" thì dùng trạng từ.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "The old man walks very ___. (slow)",
+    "hint": "Bổ nghĩa cho động từ walks",
+    "answers": [
+     "slowly"
+    ],
+    "note": "Bổ nghĩa cho động từ nên thêm **ly**."
+   },
+   {
+    "type": "fill",
+    "prompt": "This cake smells ___! (good, well)",
+    "hint": "Sau smell",
+    "answers": [
+     "good"
+    ],
+    "note": "Sau **smell** dùng tính từ good."
+   },
+   {
+    "type": "fill",
+    "prompt": "He got up ___ and missed his flight. (late, lately)",
+    "hint": "Trễ",
+    "answers": [
+     "late"
+    ],
+    "note": "**late** là trễ; lately nghĩa là dạo gần đây."
+   },
+   {
+    "type": "fill",
+    "prompt": "The kids are playing ___ in the yard. (happy)",
+    "hint": "Tận cùng y",
+    "answers": [
+     "happily"
+    ],
+    "note": "happy đổi y thành i rồi thêm ly."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "My uncle is a safe driver. (My uncle drives...)",
+    "hint": "Đổi tính từ thành trạng từ",
+    "answers": [
+     "My uncle drives safely."
+    ],
+    "note": "Bổ nghĩa cho drives nên dùng **safely**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "She is a fast runner. (She runs...)",
+    "hint": "fast không đổi",
+    "answers": [
+     "She runs fast."
+    ],
+    "note": "**fast** giữ nguyên khi làm trạng từ."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The bag is black. It is new. It is leather. (It is a new...)",
+    "hint": "tuổi, màu, chất liệu",
+    "answers": [
+     "It is a new black leather bag."
+    ],
+    "note": "Thứ tự là tuổi, màu rồi tới chất liệu."
+   },
+   {
+    "type": "translate",
+    "prompt": "Cô ấy chơi piano rất hay.",
+    "hint": "play the piano, well",
+    "answers": [
+     "She plays the piano very well.",
+     "She plays piano very well.",
+     "She plays the piano really well."
+    ],
+    "note": "Trạng từ của good là **well**, đứng sau tân ngữ."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi có một con mèo đen lớn.",
+    "hint": "big, black",
+    "answers": [
+     "I have a big black cat.",
+     "I have a large black cat."
+    ],
+    "note": "Kích thước đứng trước màu."
+   },
+   {
+    "type": "translate",
+    "prompt": "Anh ấy trông mệt mỏi.",
+    "hint": "look, tired",
+    "answers": [
+     "He looks tired."
+    ],
+    "note": "Sau **look** dùng tính từ."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 28,
+  "goal": "Phân biệt bored với boring và các cặp tính từ giống vậy.",
+  "before": [
+   27
+  ],
+  "next": [
+   46,
+   67
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**người + be + adj-ed. vật, việc + be + adj-ing**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Đuôi -ed: cảm thấy",
+       "Đuôi -ing: gây ra cảm giác",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "**bored**",
+        "**boring**",
+        "chán"
+       ],
+       [
+        "**interested**",
+        "**interesting**",
+        "thú vị"
+       ],
+       [
+        "**excited**",
+        "**exciting**",
+        "hào hứng"
+       ],
+       [
+        "**tired**",
+        "**tiring**",
+        "mệt"
+       ],
+       [
+        "**surprised**",
+        "**surprising**",
+        "ngạc nhiên"
+       ],
+       [
+        "**confused**",
+        "**confusing**",
+        "bối rối, khó hiểu"
+       ],
+       [
+        "**scared**",
+        "**scary**",
+        "sợ (dạng riêng)"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Đuôi -ed nói người đó cảm thấy thế nào.**"
+     },
+     {
+      "kind": "example",
+      "en": "I'm **bored**. Let's do something.",
+      "vi": "Tôi chán quá. Làm gì đi."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Đuôi -ing nói vật, việc hoặc người gây ra cảm giác đó.**"
+     },
+     {
+      "kind": "example",
+      "en": "The meeting was really **boring**.",
+      "vi": "Cuộc họp chán thật sự."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Người cũng có thể đi với -ing, khi người đó làm **người khác** có cảm giác ấy."
+     },
+     {
+      "kind": "example",
+      "en": "My history teacher is very **interesting**.",
+      "vi": "Thầy dạy sử của tôi rất thú vị."
+     },
+     {
+      "kind": "text",
+      "text": "Mỗi tính từ -ed thường đi với một giới từ riêng."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Cụm",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "interested **in**",
+        "quan tâm tới"
+       ],
+       [
+        "excited **about**",
+        "háo hức về"
+       ],
+       [
+        "bored **with**",
+        "chán với"
+       ],
+       [
+        "surprised **at**, surprised **by**",
+        "ngạc nhiên vì"
+       ],
+       [
+        "scared **of**",
+        "sợ"
+       ]
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "**I am boring** nghĩa là tôi là người nhạt nhẽo. Muốn nói tôi đang chán thì phải là **I am bored**."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "We are excited about the trip.",
+    "vi": "Chúng tôi háo hức về chuyến đi.",
+    "grammar": {
+     "structure": "S + be + adj-ed + about + danh từ",
+     "points": [
+      "người có cảm xúc nên dùng -ed",
+      "excited đi với about"
+     ]
+    },
+    "words": [
+     "excited",
+     "trip"
+    ]
+   },
+   {
+    "en": "That was an exciting game!",
+    "vi": "Trận đấu đó hấp dẫn thật!",
+    "grammar": {
+     "structure": "That + was + an + adj-ing + danh từ",
+     "points": [
+      "trận đấu tạo ra cảm giác nên dùng -ing"
+     ]
+    },
+    "words": [
+     "exciting",
+     "game"
+    ]
+   },
+   {
+    "en": "The instructions were confusing.",
+    "vi": "Bản hướng dẫn khó hiểu quá.",
+    "grammar": {
+     "structure": "S (vật) + be + adj-ing",
+     "points": [
+      "tờ hướng dẫn làm người đọc bối rối"
+     ]
+    },
+    "words": [
+     "instruction"
+    ]
+   },
+   {
+    "en": "She was surprised by the news.",
+    "vi": "Cô ấy ngạc nhiên vì tin đó.",
+    "grammar": {
+     "structure": "S (người) + be + adj-ed + by + danh từ",
+     "points": [
+      "cô ấy là người có cảm xúc"
+     ]
+    },
+    "words": [
+     "surprised",
+     "news"
+    ]
+   },
+   {
+    "en": "Are you interested in art?",
+    "vi": "Bạn có quan tâm tới nghệ thuật không?",
+    "grammar": {
+     "structure": "Be + S + interested in + danh từ?",
+     "points": [
+      "interested luôn đi với in"
+     ]
+    },
+    "words": [
+     "interested",
+     "art"
+    ]
+   },
+   {
+    "en": "Driving all day is tiring.",
+    "vi": "Lái xe cả ngày rất mệt.",
+    "grammar": {
+     "structure": "V-ing + be + adj-ing",
+     "points": [
+      "việc lái xe gây mệt nên dùng tiring"
+     ]
+    },
+    "words": [
+     "drive",
+     "day"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I am boring at home.",
+    "right": "I am bored at home.",
+    "why": "Nói cảm giác của mình thì dùng **bored**."
+   },
+   {
+    "wrong": "The movie was very interested.",
+    "right": "The movie was very interesting.",
+    "why": "Bộ phim gây ra cảm giác nên dùng **interesting**."
+   },
+   {
+    "wrong": "She is interested on music.",
+    "right": "She is interested in music.",
+    "why": "**interested** đi với **in**."
+   },
+   {
+    "wrong": "I'm so exciting about my birthday!",
+    "right": "I'm so excited about my birthday!",
+    "why": "Người đang háo hức thì dùng **excited**."
+   }
+  ],
+  "tip": "**-ed** là \"tôi thấy\", **-ing** là \"nó làm tôi thấy\".",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "The kids are ___. They need a new game. (bore)",
+    "hint": "Cảm giác của bọn trẻ",
+    "answers": [
+     "bored"
+    ],
+    "note": "Bọn trẻ cảm thấy chán nên dùng **bored**."
+   },
+   {
+    "type": "fill",
+    "prompt": "What an ___ idea! Tell me more. (interest)",
+    "hint": "Ý tưởng gây ra cảm giác",
+    "answers": [
+     "interesting"
+    ],
+    "note": "Ý tưởng tạo hứng thú nên dùng **interesting**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I was ___ to see him there. (surprise)",
+    "hint": "Cảm giác của tôi",
+    "answers": [
+     "surprised"
+    ],
+    "note": "Người ngạc nhiên thì dùng **surprised**."
+   },
+   {
+    "type": "fill",
+    "prompt": "He is interested ___ old cars.",
+    "hint": "Giới từ đi với interested",
+    "answers": [
+     "in"
+    ],
+    "note": "**interested** đi với **in**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The long walk made us tired. (The long walk was...)",
+    "hint": "Vật gây ra cảm giác",
+    "answers": [
+     "The long walk was tiring."
+    ],
+    "note": "Chuyến đi bộ gây mệt nên dùng **tiring**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The rules confused me. (I was...)",
+    "hint": "Cảm giác của người",
+    "answers": [
+     "I was confused by the rules.",
+     "I was confused about the rules.",
+     "I was confused."
+    ],
+    "note": "Người bối rối thì dùng **confused**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The ending was surprising to everyone. (Everyone was...)",
+    "hint": "Cảm giác của mọi người",
+    "answers": [
+     "Everyone was surprised by the ending.",
+     "Everyone was surprised at the ending.",
+     "Everyone was surprised."
+    ],
+    "note": "Người ngạc nhiên thì dùng **surprised**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Cuốn sách này chán quá.",
+    "hint": "boring",
+    "answers": [
+     "This book is so boring.",
+     "This book is very boring.",
+     "This book is boring.",
+     "This book is really boring.",
+     "This book is too boring."
+    ],
+    "note": "Cuốn sách gây chán nên dùng **boring**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi sợ chó.",
+    "hint": "scared of",
+    "answers": [
+     "I am scared of dogs.",
+     "I am afraid of dogs."
+    ],
+    "note": "**scared** đi với **of**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Bạn có mệt không?",
+    "hint": "tired",
+    "answers": [
+     "Are you tired?"
+    ],
+    "note": "Hỏi cảm giác của người thì dùng **tired**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 29,
+  "goal": "So sánh cách làm việc và nói hai thứ bằng nhau, giống nhau.",
+  "before": [
+   19,
+   20,
+   27
+  ],
+  "next": [
+   53
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**V + trạng từ so sánh + than. as + adj / adv + as**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Trạng từ",
+       "So sánh hơn",
+       "So sánh nhất"
+      ],
+      "rows": [
+       [
+        "fast, hard, late, early",
+        "**faster, harder, later, earlier**",
+        "**the fastest, the hardest**"
+       ],
+       [
+        "carefully, slowly",
+        "**more carefully**",
+        "**the most carefully**"
+       ],
+       [
+        "well",
+        "**better**",
+        "**the best**"
+       ],
+       [
+        "badly",
+        "**worse**",
+        "**the worst**"
+       ],
+       [
+        "far",
+        "**farther**",
+        "**the farthest**"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. So sánh hai người làm cùng một việc.**"
+     },
+     {
+      "kind": "example",
+      "en": "She types **faster than** I do.",
+      "vi": "Cô ấy gõ phím nhanh hơn tôi."
+     },
+     {
+      "kind": "text",
+      "text": "**2. as ... as nghĩa là bằng nhau.** Ở giữa là dạng gốc, không thêm er."
+     },
+     {
+      "kind": "example",
+      "en": "Tom is **as tall as** his dad.",
+      "vi": "Tom cao bằng bố."
+     },
+     {
+      "kind": "text",
+      "text": "**3. not as ... as nghĩa là không bằng.**"
+     },
+     {
+      "kind": "example",
+      "en": "This test is **not as hard as** the last one.",
+      "vi": "Bài kiểm tra này không khó bằng bài trước."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Nói giống và khác nhau bằng ba cụm này. Chú ý giới từ."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Cụm",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "**the same as**",
+        "giống hệt"
+       ],
+       [
+        "**similar to**",
+        "tương tự"
+       ],
+       [
+        "**different from**",
+        "khác với"
+       ]
+      ]
+     },
+     {
+      "kind": "example",
+      "en": "Your phone is **the same as** mine.",
+      "vi": "Điện thoại bạn giống điện thoại tôi."
+     },
+     {
+      "kind": "text",
+      "text": "Nói về số lượng: **as many as** đi với đếm được, **as much as** đi với không đếm được."
+     },
+     {
+      "kind": "note",
+      "text": "**as soon as possible** nghĩa là càng sớm càng tốt. Đây là cụm rất hay gặp trong thư công việc."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "He works harder than anyone else.",
+    "vi": "Anh ấy làm việc chăm hơn bất kỳ ai.",
+    "grammar": {
+     "structure": "S + V + adv-er + than + O",
+     "points": [
+      "hard làm trạng từ nên thêm er thành harder"
+     ]
+    },
+    "words": [
+     "work",
+     "hard",
+     "anyone"
+    ]
+   },
+   {
+    "en": "Please speak more slowly.",
+    "vi": "Làm ơn nói chậm hơn.",
+    "grammar": {
+     "structure": "V + more + adv",
+     "points": [
+      "slowly tận cùng ly nên dùng more"
+     ]
+    },
+    "words": [
+     "speak"
+    ]
+   },
+   {
+    "en": "My sister cooks better than me.",
+    "vi": "Chị tôi nấu ăn ngon hơn tôi.",
+    "grammar": {
+     "structure": "S + V + better + than + O",
+     "points": [
+      "better là so sánh hơn của well"
+     ]
+    },
+    "words": [
+     "sister",
+     "cook",
+     "well"
+    ]
+   },
+   {
+    "en": "My room is as big as yours.",
+    "vi": "Phòng tôi to bằng phòng bạn.",
+    "grammar": {
+     "structure": "S + be + as + adj + as + O",
+     "points": [
+      "giữa hai chữ as là big, không phải bigger"
+     ]
+    },
+    "words": [
+     "room",
+     "big"
+    ]
+   },
+   {
+    "en": "The movie wasn't as good as the book.",
+    "vi": "Phim không hay bằng sách.",
+    "grammar": {
+     "structure": "S + be + not + as + adj + as + O",
+     "points": [
+      "nghĩa giống câu the book was better"
+     ]
+    },
+    "words": [
+     "movie",
+     "good",
+     "book"
+    ]
+   },
+   {
+    "en": "Your answer is different from mine.",
+    "vi": "Câu trả lời của bạn khác của tôi.",
+    "grammar": {
+     "structure": "S + be + different from + O",
+     "points": [
+      "different đi với from"
+     ]
+    },
+    "words": [
+     "answer",
+     "different"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She runs more fast than me.",
+    "right": "She runs faster than me.",
+    "why": "**fast** ngắn nên thêm er."
+   },
+   {
+    "wrong": "He is as taller as his brother.",
+    "right": "He is as tall as his brother.",
+    "why": "Giữa **as ... as** dùng dạng gốc."
+   },
+   {
+    "wrong": "My bag is same as yours.",
+    "right": "My bag is the same as yours.",
+    "why": "Cụm đầy đủ là **the same as**."
+   },
+   {
+    "wrong": "You drive more careful than him.",
+    "right": "You drive more carefully than him.",
+    "why": "Bổ nghĩa cho động từ nên dùng trạng từ **carefully**."
+   }
+  ],
+  "tip": "Hơn thì **than**, bằng thì **as ... as**, giống thì **the same as**, khác thì **different from**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "I got here ___ than you. (early)",
+    "hint": "early tận cùng y",
+    "answers": [
+     "earlier"
+    ],
+    "note": "early đổi thành **earlier**, không dùng more."
+   },
+   {
+    "type": "fill",
+    "prompt": "He plays chess ___ than his teacher. (well)",
+    "hint": "Dạng đặc biệt của well",
+    "answers": [
+     "better"
+    ],
+    "note": "well đổi thành **better**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Her eyes are as blue ___ the sky.",
+    "hint": "Hoàn thành cặp so sánh bằng",
+    "answers": [
+     "as"
+    ],
+    "note": "Cặp so sánh bằng là **as ... as**."
+   },
+   {
+    "type": "fill",
+    "prompt": "This song is similar ___ an old one I know.",
+    "hint": "Giới từ đi với similar",
+    "answers": [
+     "to"
+    ],
+    "note": "**similar** đi với **to**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Leo is 5 feet tall. Max is 5 feet tall. (Leo is as...)",
+    "hint": "as + adj + as",
+    "answers": [
+     "Leo is as tall as Max."
+    ],
+    "note": "Bằng nhau thì dùng **as tall as**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The train is faster than the bus. (The bus isn't...)",
+    "hint": "not as + adj + as",
+    "answers": [
+     "The bus isn't as fast as the train."
+    ],
+    "note": "Không bằng thì dùng **not as ... as**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Ann is a better dancer than Sue. (Ann dances...)",
+    "hint": "Đổi sang động từ + trạng từ",
+    "answers": [
+     "Ann dances better than Sue.",
+     "Ann dances better than Sue does."
+    ],
+    "note": "Trạng từ của better dancer vẫn là **better**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tiếng Anh của tôi không tốt bằng của bạn.",
+    "hint": "as good as, yours",
+    "answers": [
+     "My English isn't as good as yours."
+    ],
+    "note": "Không bằng thì dùng **not as good as**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Anh ấy lái xe cẩn thận hơn tôi.",
+    "hint": "carefully",
+    "answers": [
+     "He drives more carefully than me.",
+     "He drives more carefully than I do."
+    ],
+    "note": "Trạng từ tận cùng ly đi với **more**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Hai chiếc áo này giống nhau.",
+    "hint": "shirt, the same",
+    "answers": [
+     "These two shirts are the same.",
+     "The two shirts are the same.",
+     "These shirts are the same."
+    ],
+    "note": "**the same** luôn có the."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 30,
+  "goal": "Cho lời khuyên, nói điều bắt buộc, điều được phép và điều có thể xảy ra.",
+  "before": [
+   17
+  ],
+  "next": [
+   54,
+   62,
+   75
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**S + modal + V nguyên mẫu**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Ý nghĩa",
+       "Từ dùng",
+       "Mức độ"
+      ],
+      "rows": [
+       [
+        "lời khuyên",
+        "**should, ought to**",
+        "nên"
+       ],
+       [
+        "cảnh báo",
+        "**had better**",
+        "nên, nếu không sẽ gặp rắc rối"
+       ],
+       [
+        "bắt buộc",
+        "**must, have to**",
+        "phải"
+       ],
+       [
+        "không cần",
+        "**don't have to**",
+        "không cần, không bắt buộc"
+       ],
+       [
+        "cấm",
+        "**must not, can't**",
+        "không được"
+       ],
+       [
+        "có thể xảy ra",
+        "**may, might, could**",
+        "có lẽ"
+       ],
+       [
+        "cho phép",
+        "**can, may, be allowed to**",
+        "được phép"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. should: lời khuyên.**"
+     },
+     {
+      "kind": "example",
+      "en": "You **should see** a doctor.",
+      "vi": "Bạn nên đi khám."
+     },
+     {
+      "kind": "text",
+      "text": "**2. have to: phải làm**, do luật lệ hoặc hoàn cảnh. Khi nói chuyện, người Mỹ dùng have to nhiều hơn must. have to chia theo chủ ngữ."
+     },
+     {
+      "kind": "example",
+      "en": "She **has to work** on Saturday.",
+      "vi": "Thứ Bảy cô ấy phải đi làm."
+     },
+     {
+      "kind": "text",
+      "text": "**3. may, might: có thể xảy ra** nhưng chưa chắc."
+     },
+     {
+      "kind": "example",
+      "en": "It **might snow** tonight.",
+      "vi": "Tối nay trời có thể có tuyết."
+     },
+     {
+      "kind": "text",
+      "text": "**4. be allowed to: được phép** theo quy định."
+     },
+     {
+      "kind": "example",
+      "en": "We **aren't allowed to** eat in here.",
+      "vi": "Chúng tôi không được phép ăn ở trong này."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**mustn't** và **don't have to** khác hẳn nhau."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Câu",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "You **must not** tell her.",
+        "Bạn không được nói với cô ấy."
+       ],
+       [
+        "You **don't have to** tell her.",
+        "Bạn không cần nói với cô ấy, nói cũng được."
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Quá khứ của must và have to đều là **had to**."
+     },
+     {
+      "kind": "example",
+      "en": "I **had to** wait for an hour.",
+      "vi": "Tôi phải đợi một tiếng."
+     },
+     {
+      "kind": "note",
+      "text": "**had better** luôn dùng had, dù nói về hiện tại: You'd better hurry. Phủ định là **had better not**."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "You shouldn't drink so much coffee.",
+    "vi": "Bạn không nên uống nhiều cà phê như vậy.",
+    "grammar": {
+     "structure": "S + shouldn't + V + O",
+     "points": [
+      "shouldn't là lời khuyên đừng làm"
+     ]
+    },
+    "words": [
+     "drink",
+     "coffee"
+    ]
+   },
+   {
+    "en": "Do I have to wear a tie?",
+    "vi": "Tôi có phải đeo cà vạt không?",
+    "grammar": {
+     "structure": "Do + S + have to + V?",
+     "points": [
+      "have to dùng do để hỏi, giống động từ thường"
+     ]
+    },
+    "words": [
+     "wear",
+     "tie"
+    ]
+   },
+   {
+    "en": "You must stop at a red light.",
+    "vi": "Bạn phải dừng khi đèn đỏ.",
+    "grammar": {
+     "structure": "S + must + V",
+     "points": [
+      "luật lệ nên dùng must",
+      "sau must không có to"
+     ]
+    },
+    "words": [
+     "stop",
+     "red",
+     "light"
+    ]
+   },
+   {
+    "en": "He may be at the gym.",
+    "vi": "Có lẽ anh ấy đang ở phòng tập.",
+    "grammar": {
+     "structure": "S + may + be + nơi chốn",
+     "points": [
+      "người nói đoán, chưa chắc chắn",
+      "may be viết hai chữ khi là động từ"
+     ]
+    },
+    "words": [
+     "gym"
+    ]
+   },
+   {
+    "en": "We'd better leave now, or we'll miss the bus.",
+    "vi": "Mình nên đi ngay, không là lỡ xe buýt.",
+    "grammar": {
+     "structure": "S + 'd better + V",
+     "points": [
+      "nêu hậu quả xấu nếu không làm"
+     ]
+    },
+    "words": [
+     "leave",
+     "miss",
+     "bus"
+    ]
+   },
+   {
+    "en": "You don't have to pay. It's free.",
+    "vi": "Bạn không cần trả tiền. Miễn phí mà.",
+    "grammar": {
+     "structure": "S + don't have to + V",
+     "points": [
+      "không bắt buộc, khác với must not là cấm"
+     ]
+    },
+    "words": [
+     "pay",
+     "free"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "You should to eat more fruit.",
+    "right": "You should eat more fruit.",
+    "why": "Sau **should** không có to."
+   },
+   {
+    "wrong": "He have to go now.",
+    "right": "He has to go now.",
+    "why": "**have to** chia theo chủ ngữ he thành has to."
+   },
+   {
+    "wrong": "Maybe it rain tomorrow.",
+    "right": "It might rain tomorrow.",
+    "why": "Nói chuyện có thể xảy ra thì dùng **might + V**."
+   },
+   {
+    "wrong": "You don't have to smoke here. It's a hospital.",
+    "right": "You must not smoke here. It's a hospital.",
+    "why": "Cấm thì dùng **must not**, không dùng don't have to."
+   }
+  ],
+  "tip": "**Must not** là cấm. **Don't have to** là khỏi cần.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "You look tired. You ___ get some rest.",
+    "hint": "Lời khuyên",
+    "answers": [
+     "should",
+     "ought to",
+     "need to",
+     "must"
+    ],
+    "note": "Khuyên ai đó thì dùng **should**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Tomorrow is a holiday, so I ___ get up early.",
+    "hint": "Không cần, viết dạng phủ định của have to",
+    "answers": [
+     "don't have to",
+     "don't need to",
+     "won't have to"
+    ],
+    "note": "Không cần thì dùng **don't have to**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Kids ___ swim here alone. It's dangerous.",
+    "hint": "Cấm",
+    "answers": [
+     "must not",
+     "can't",
+     "shouldn't"
+    ],
+    "note": "Cấm thì dùng **must not** hoặc can't."
+   },
+   {
+    "type": "fill",
+    "prompt": "I'm not sure, but she ___ be at work.",
+    "hint": "Có lẽ",
+    "answers": [
+     "might",
+     "may",
+     "could"
+    ],
+    "note": "Chưa chắc chắn thì dùng **might**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "It's a good idea to call him. (You should...)",
+    "hint": "Lời khuyên",
+    "answers": [
+     "You should call him."
+    ],
+    "note": "Lời khuyên dùng **should + V**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Perhaps we will move to Denver. (We might...)",
+    "hint": "Có thể xảy ra",
+    "answers": [
+     "We might move to Denver."
+    ],
+    "note": "Perhaps we will nghĩa là **might**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Parking here is not permitted. (You aren't...)",
+    "hint": "be allowed to",
+    "answers": [
+     "You aren't allowed to park here."
+    ],
+    "note": "Không được phép là **not allowed to**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi phải về nhà bây giờ.",
+    "hint": "have to",
+    "answers": [
+     "I have to go home now.",
+     "I must go home now.",
+     "I need to go home now.",
+     "I've got to go home now."
+    ],
+    "note": "Bắt buộc do hoàn cảnh nên dùng **have to**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Bạn nên học chăm hơn.",
+    "hint": "study, hard",
+    "answers": [
+     "You should study harder.",
+     "You ought to study harder."
+    ],
+    "note": "Lời khuyên dùng **should + V**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi có được chụp ảnh ở đây không?",
+    "hint": "allowed, take pictures",
+    "answers": [
+     "Am I allowed to take pictures here?",
+     "Can I take pictures here?",
+     "May I take pictures here?",
+     "Can I take photos here?",
+     "Am I allowed to take photos here?"
+    ],
+    "note": "Hỏi xin phép dùng **can, may** hoặc be allowed to."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 31,
+  "goal": "Chọn đúng I work hay I am working, và biết những động từ không dùng ở tiếp diễn.",
+  "before": [
+   9,
+   10
+  ],
+  "next": [
+   32,
+   35
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**thường xuyên: S + V(s). lúc này: S + be + V-ing**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Hiện tại đơn",
+       "Hiện tại tiếp diễn"
+      ],
+      "rows": [
+       [
+        "thói quen: I **drive** to work.",
+        "đang làm: I **am driving** now."
+       ],
+       [
+        "lâu dài: She **lives** in Ohio.",
+        "tạm thời: She **is living** with a friend."
+       ],
+       [
+        "always, usually, every day",
+        "now, right now, this week"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. So sánh thói quen và lúc này.**"
+     },
+     {
+      "kind": "example",
+      "en": "He usually **wears** a suit, but today he **is wearing** jeans.",
+      "vi": "Anh ấy thường mặc vest nhưng hôm nay mặc quần jean."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Động từ trạng thái chỉ dùng hiện tại đơn.**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Nhóm",
+       "Động từ"
+      ],
+      "rows": [
+       [
+        "suy nghĩ",
+        "know, believe, understand, remember"
+       ],
+       [
+        "cảm xúc",
+        "like, love, hate, want, need"
+       ],
+       [
+        "sở hữu",
+        "have, own, belong"
+       ],
+       [
+        "giác quan",
+        "see, hear, smell, taste"
+       ]
+      ]
+     },
+     {
+      "kind": "example",
+      "en": "I **don't understand** this word.",
+      "vi": "Tôi không hiểu từ này."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Một số động từ có hai nghĩa: nghĩa trạng thái và nghĩa hành động."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Trạng thái",
+       "Hành động"
+      ],
+      "rows": [
+       [
+        "I **think** he is right. (cho rằng)",
+        "I'**m thinking** about dinner. (đang nghĩ)"
+       ],
+       [
+        "She **has** two cats. (có)",
+        "She **is having** lunch. (đang ăn)"
+       ],
+       [
+        "It **looks** old. (trông có vẻ)",
+        "He **is looking** at us. (đang nhìn)"
+       ],
+       [
+        "The soup **tastes** great. (có vị)",
+        "I'**m tasting** the soup. (đang nếm)"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "**Liên động từ** như be, seem, look, become, feel nối chủ ngữ với tính từ."
+     },
+     {
+      "kind": "example",
+      "en": "You **seem** worried.",
+      "vi": "Trông bạn có vẻ lo lắng."
+     },
+     {
+      "kind": "note",
+      "text": "Với cảm giác cơ thể, hai cách đều đúng: How **do** you **feel**? và How **are** you **feeling**?"
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "I usually walk, but I'm taking the bus today.",
+    "vi": "Tôi thường đi bộ nhưng hôm nay đi xe buýt.",
+    "grammar": {
+     "structure": "S + usually + V, but + S + be + V-ing",
+     "points": [
+      "usually là thói quen",
+      "today là việc khác thường, chỉ hôm nay"
+     ]
+    },
+    "words": [
+     "walk",
+     "bus",
+     "today"
+    ]
+   },
+   {
+    "en": "Do you know that woman?",
+    "vi": "Bạn có biết người phụ nữ đó không?",
+    "grammar": {
+     "structure": "Do + S + know + O?",
+     "points": [
+      "know chỉ trạng thái nên không dùng tiếp diễn"
+     ]
+    },
+    "words": [
+     "know",
+     "woman"
+    ]
+   },
+   {
+    "en": "What are you thinking about?",
+    "vi": "Bạn đang nghĩ gì vậy?",
+    "grammar": {
+     "structure": "What + are + S + thinking about?",
+     "points": [
+      "think ở đây là hành động đang diễn ra trong đầu"
+     ]
+    },
+    "words": [
+     "think"
+    ]
+   },
+   {
+    "en": "This milk smells bad.",
+    "vi": "Sữa này có mùi khó chịu.",
+    "grammar": {
+     "structure": "S + smell + tính từ",
+     "points": [
+      "smell là giác quan nên dùng hiện tại đơn",
+      "sau smell là tính từ bad"
+     ]
+    },
+    "words": [
+     "milk",
+     "smell",
+     "bad"
+    ]
+   },
+   {
+    "en": "Sales are growing this year.",
+    "vi": "Năm nay doanh số đang tăng.",
+    "grammar": {
+     "structure": "S + are + V-ing + thời gian",
+     "points": [
+      "việc đang thay đổi trong giai đoạn này"
+     ]
+    },
+    "words": [
+     "grow",
+     "year"
+    ]
+   },
+   {
+    "en": "My daughter hates carrots.",
+    "vi": "Con gái tôi ghét cà rốt.",
+    "grammar": {
+     "structure": "S + V-s + O",
+     "points": [
+      "hate chỉ cảm xúc nên không dùng tiếp diễn"
+     ]
+    },
+    "words": [
+     "daughter",
+     "hate",
+     "carrot"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I am knowing the answer.",
+    "right": "I know the answer.",
+    "why": "**know** không dùng ở tiếp diễn."
+   },
+   {
+    "wrong": "She is work in a hotel.",
+    "right": "She works in a hotel.",
+    "why": "Việc làm lâu dài thì dùng **hiện tại đơn**."
+   },
+   {
+    "wrong": "Look! The bus comes.",
+    "right": "Look! The bus is coming.",
+    "why": "**Look!** báo việc đang diễn ra nên dùng tiếp diễn."
+   },
+   {
+    "wrong": "This book is belonging to me.",
+    "right": "This book belongs to me.",
+    "why": "**belong** chỉ sở hữu nên dùng hiện tại đơn."
+   }
+  ],
+  "tip": "Thấy **every, usually** thì đơn. Thấy **now, look, listen** thì tiếp diễn. Thấy **know, want, like** thì luôn đơn.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "Listen! Someone ___. (sing)",
+    "hint": "Việc đang nghe thấy",
+    "answers": [
+     "is singing"
+    ],
+    "note": "**Listen!** cho biết việc đang diễn ra."
+   },
+   {
+    "type": "fill",
+    "prompt": "We ___ our grandparents every summer. (visit)",
+    "hint": "Thói quen",
+    "answers": [
+     "visit"
+    ],
+    "note": "every summer là thói quen nên dùng **hiện tại đơn**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I ___ your help right now. (need)",
+    "hint": "need là động từ trạng thái",
+    "answers": [
+     "need"
+    ],
+    "note": "Dù có right now, **need** vẫn không dùng tiếp diễn."
+   },
+   {
+    "type": "fill",
+    "prompt": "She can't talk. She ___ lunch. (have)",
+    "hint": "have nghĩa là ăn, đang diễn ra",
+    "answers": [
+     "is having"
+    ],
+    "note": "have nghĩa là ăn thì dùng tiếp diễn được: **is having**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I am a nurse at City Hospital. (I work...)",
+    "hint": "Việc làm lâu dài",
+    "answers": [
+     "I work at City Hospital.",
+     "I work at City Hospital as a nurse.",
+     "I work as a nurse at City Hospital."
+    ],
+    "note": "Công việc lâu dài dùng **hiện tại đơn**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "He is the owner of this boat. (This boat...)",
+    "hint": "belong to",
+    "answers": [
+     "This boat belongs to him."
+    ],
+    "note": "**belong** dùng hiện tại đơn và thêm s."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "She reads every night. (Right now she...)",
+    "hint": "Việc đang diễn ra",
+    "answers": [
+     "Right now she is reading."
+    ],
+    "note": "right now đi với **hiện tại tiếp diễn**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi nghĩ bạn đúng.",
+    "hint": "think, right",
+    "answers": [
+     "I think you are right.",
+     "I think that you are right.",
+     "I think you are correct."
+    ],
+    "note": "think nghĩa là cho rằng nên dùng **hiện tại đơn**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tuần này anh ấy làm việc ở nhà.",
+    "hint": "this week, from home",
+    "answers": [
+     "He is working from home this week.",
+     "He is working at home this week.",
+     "This week he is working from home.",
+     "This week he is working at home."
+    ],
+    "note": "Việc tạm thời trong tuần này nên dùng **tiếp diễn**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Bạn muốn gì?",
+    "hint": "what, want",
+    "answers": [
+     "What do you want?"
+    ],
+    "note": "**want** không dùng tiếp diễn."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 32,
+  "goal": "Chọn đúng will, be going to hoặc hiện tại tiếp diễn khi nói về tương lai.",
+  "before": [
+   10,
+   31
+  ],
+  "next": [
+   41,
+   76
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**S + will + V. S + be going to + V**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Cách nói",
+       "Dùng khi",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "**will**",
+        "quyết định ngay lúc nói, lời hứa, dự đoán",
+        "I'**ll help** you."
+       ],
+       [
+        "**be going to**",
+        "dự định có từ trước, dự đoán có dấu hiệu",
+        "I'm **going to paint** it."
+       ],
+       [
+        "**be + V-ing**",
+        "đã hẹn, đã đặt chỗ",
+        "I'm **seeing** him at 5."
+       ],
+       [
+        "**hiện tại đơn**",
+        "lịch cố định",
+        "The bus **leaves** at 9."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. will: vừa mới quyết định.**"
+     },
+     {
+      "kind": "example",
+      "en": "The phone is ringing. I**'ll get** it.",
+      "vi": "Điện thoại reo kìa. Để tôi nghe cho."
+     },
+     {
+      "kind": "text",
+      "text": "**2. be going to: đã định từ trước.**"
+     },
+     {
+      "kind": "example",
+      "en": "We **are going to buy** a house next year.",
+      "vi": "Năm sau chúng tôi định mua nhà."
+     },
+     {
+      "kind": "text",
+      "text": "**3. be going to: thấy dấu hiệu trước mắt.**"
+     },
+     {
+      "kind": "example",
+      "en": "Look at those clouds. It **is going to rain**.",
+      "vi": "Nhìn mây kìa. Trời sắp mưa rồi."
+     },
+     {
+      "kind": "text",
+      "text": "**4. will với I think, probably, I promise.**"
+     },
+     {
+      "kind": "example",
+      "en": "I think he **will win**.",
+      "vi": "Tôi nghĩ anh ấy sẽ thắng."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Phủ định của will là **won't**. won't còn có nghĩa là không chịu."
+     },
+     {
+      "kind": "example",
+      "en": "The car **won't start**.",
+      "vi": "Xe không chịu nổ máy."
+     },
+     {
+      "kind": "text",
+      "text": "Khi nói nhanh, going to đọc thành **gonna**. Chỉ dùng khi nói, không viết trong bài thi hay thư từ."
+     },
+     {
+      "kind": "note",
+      "text": "Tiếng Việt dùng \"sẽ\" cho mọi trường hợp. Tiếng Anh phải hỏi: vừa quyết định, đã định trước hay đã hẹn?"
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'm going to study medicine.",
+    "vi": "Tôi định học ngành y.",
+    "grammar": {
+     "structure": "S + be + going to + V",
+     "points": [
+      "dự định đã có từ trước nên dùng going to"
+     ]
+    },
+    "words": [
+     "study",
+     "medicine"
+    ]
+   },
+   {
+    "en": "Don't worry. I won't tell anyone.",
+    "vi": "Đừng lo. Tôi sẽ không nói với ai đâu.",
+    "grammar": {
+     "structure": "S + won't + V + O",
+     "points": [
+      "lời hứa nên dùng will",
+      "won't là will not"
+     ]
+    },
+    "words": [
+     "worry",
+     "tell",
+     "anyone"
+    ]
+   },
+   {
+    "en": "Are you coming to the party on Saturday?",
+    "vi": "Thứ Bảy bạn có tới bữa tiệc không?",
+    "grammar": {
+     "structure": "Be + S + V-ing + thời gian?",
+     "points": [
+      "hỏi về kế hoạch đã sắp xếp"
+     ]
+    },
+    "words": [
+     "come",
+     "party",
+     "Saturday"
+    ]
+   },
+   {
+    "en": "The plane lands at noon.",
+    "vi": "Máy bay hạ cánh lúc 12 giờ trưa.",
+    "grammar": {
+     "structure": "S + V-s + at + giờ",
+     "points": [
+      "giờ bay cố định nên dùng hiện tại đơn"
+     ]
+    },
+    "words": [
+     "plane",
+     "land"
+    ]
+   },
+   {
+    "en": "Be careful! You're going to fall!",
+    "vi": "Cẩn thận! Bạn sắp ngã đấy!",
+    "grammar": {
+     "structure": "S + be + going to + V",
+     "points": [
+      "thấy dấu hiệu ngay trước mắt"
+     ]
+    },
+    "words": [
+     "careful",
+     "fall"
+    ]
+   },
+   {
+    "en": "It will probably be sunny tomorrow.",
+    "vi": "Ngày mai có lẽ trời nắng.",
+    "grammar": {
+     "structure": "S + will + probably + V",
+     "points": [
+      "probably đứng sau will",
+      "dự đoán chung nên dùng will"
+     ]
+    },
+    "words": [
+     "sunny",
+     "tomorrow"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I will to call you.",
+    "right": "I will call you.",
+    "why": "Sau **will** không có to."
+   },
+   {
+    "wrong": "She going to have a baby.",
+    "right": "She is going to have a baby.",
+    "why": "Phải có **is** trước going to."
+   },
+   {
+    "wrong": "Tomorrow I go to the doctor at 3:00.",
+    "right": "Tomorrow I'm going to the doctor at 3:00.",
+    "why": "Lịch hẹn của cá nhân thì dùng **hiện tại tiếp diễn**."
+   },
+   {
+    "wrong": "He wills be here soon.",
+    "right": "He will be here soon.",
+    "why": "**will** không thêm s."
+   }
+  ],
+  "tip": "Mới nghĩ ra: **will**. Định rồi: **going to**. Hẹn rồi: **V-ing**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "It's hot in here. I ___ open a window.",
+    "hint": "Quyết định ngay lúc nói",
+    "answers": [
+     "will"
+    ],
+    "note": "Vừa mới quyết định thì dùng **will**."
+   },
+   {
+    "type": "fill",
+    "prompt": "We ___ going to get married in June.",
+    "hint": "Thiếu động từ be",
+    "answers": [
+     "are"
+    ],
+    "note": "Cụm đầy đủ là **be going to**, chủ ngữ we dùng are."
+   },
+   {
+    "type": "fill",
+    "prompt": "I promise I ___ be late again.",
+    "hint": "Lời hứa, phủ định",
+    "answers": [
+     "won't"
+    ],
+    "note": "Hứa không làm gì thì dùng **won't**."
+   },
+   {
+    "type": "fill",
+    "prompt": "What time ___ the show start tonight?",
+    "hint": "Lịch cố định",
+    "answers": [
+     "does",
+     "will"
+    ],
+    "note": "Lịch cố định dùng **hiện tại đơn**, cũng có thể dùng will."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I plan to sell my bike. (I am going...)",
+    "hint": "Dự định",
+    "answers": [
+     "I am going to sell my bike."
+    ],
+    "note": "plan to nghĩa là **be going to**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Our dinner with Kim is at 7:00 tonight. (We are having...)",
+    "hint": "Việc đã hẹn",
+    "answers": [
+     "We are having dinner with Kim at 7:00 tonight.",
+     "We are having dinner with Kim tonight.",
+     "We are having dinner with Kim tonight at 7:00.",
+     "We are having dinner with Kim at 7 tonight."
+    ],
+    "note": "Đã hẹn thì dùng **hiện tại tiếp diễn**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I'm sure you will pass. (You are going...)",
+    "hint": "be going to",
+    "answers": [
+     "You are going to pass."
+    ],
+    "note": "Dự đoán cũng dùng được **be going to**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi sẽ giúp bạn. (vừa quyết định)",
+    "hint": "will",
+    "answers": [
+     "I will help you.",
+     "Let me help you."
+    ],
+    "note": "Vừa quyết định nên dùng **will**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Cô ấy định học tiếng Nhật.",
+    "hint": "going to, Japanese",
+    "answers": [
+     "She is going to learn Japanese.",
+     "She is going to study Japanese.",
+     "She plans to learn Japanese.",
+     "She plans to study Japanese."
+    ],
+    "note": "Dự định có trước nên dùng **be going to**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tối nay bạn làm gì?",
+    "hint": "kế hoạch, V-ing",
+    "answers": [
+     "What are you doing tonight?",
+     "What are you going to do tonight?"
+    ],
+    "note": "Hỏi kế hoạch thì dùng **hiện tại tiếp diễn**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 33,
+  "goal": "Kể việc đang diễn ra ở một thời điểm trong quá khứ.",
+  "before": [
+   10,
+   21
+  ],
+  "next": [
+   55,
+   57
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**S + was / were + V-ing**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Dạng",
+       "I, he, she, it",
+       "you, we, they"
+      ],
+      "rows": [
+       [
+        "Khẳng định",
+        "I **was sleeping**.",
+        "They **were sleeping**."
+       ],
+       [
+        "Phủ định",
+        "I **wasn't sleeping**.",
+        "They **weren't sleeping**."
+       ],
+       [
+        "Câu hỏi",
+        "**Was** he **sleeping**?",
+        "**Were** they **sleeping**?"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Việc đang diễn ra tại một giờ cụ thể trong quá khứ.**"
+     },
+     {
+      "kind": "example",
+      "en": "At 9:00 last night, I **was doing** laundry.",
+      "vi": "Chín giờ tối qua tôi đang giặt đồ."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Việc đang làm thì việc khác xen vào.** Việc dài dùng was/were + V-ing, việc xen vào dùng quá khứ đơn."
+     },
+     {
+      "kind": "example",
+      "en": "I **was cooking** when you **called**.",
+      "vi": "Tôi đang nấu ăn thì bạn gọi."
+     },
+     {
+      "kind": "text",
+      "text": "**3. Hai việc cùng diễn ra song song**, thường đi với while."
+     },
+     {
+      "kind": "example",
+      "en": "While I **was working**, the kids **were playing** outside.",
+      "vi": "Trong lúc tôi làm việc, bọn trẻ chơi ngoài sân."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Tả khung cảnh khi mở đầu một câu chuyện."
+     },
+     {
+      "kind": "example",
+      "en": "The sun **was shining**, and the birds **were singing**.",
+      "vi": "Mặt trời tỏa nắng và chim đang hót."
+     },
+     {
+      "kind": "text",
+      "text": "**when** thường đi với quá khứ đơn, **while** thường đi với quá khứ tiếp diễn."
+     },
+     {
+      "kind": "note",
+      "text": "Động từ trạng thái vẫn không dùng tiếp diễn: I **knew** him then, không nói I was knowing him."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "What were you doing at midnight?",
+    "vi": "Lúc nửa đêm bạn đang làm gì?",
+    "grammar": {
+     "structure": "What + were + S + V-ing + thời gian?",
+     "points": [
+      "hỏi việc đang diễn ra lúc nửa đêm"
+     ]
+    },
+    "words": [
+     "midnight"
+    ]
+   },
+   {
+    "en": "She was taking a shower when I arrived.",
+    "vi": "Lúc tôi tới cô ấy đang tắm.",
+    "grammar": {
+     "structure": "S + was + V-ing + when + S + V-ed",
+     "points": [
+      "việc dài là tắm, việc xen vào là tôi tới"
+     ]
+    },
+    "words": [
+     "shower",
+     "arrive"
+    ]
+   },
+   {
+    "en": "They weren't listening to the teacher.",
+    "vi": "Bọn trẻ không nghe cô giáo giảng.",
+    "grammar": {
+     "structure": "S + weren't + V-ing + O",
+     "points": [
+      "they đi với were, thêm not thành weren't"
+     ]
+    },
+    "words": [
+     "listen",
+     "teacher"
+    ]
+   },
+   {
+    "en": "It was raining this morning.",
+    "vi": "Sáng nay trời mưa.",
+    "grammar": {
+     "structure": "It + was + V-ing + thời gian",
+     "points": [
+      "tả cảnh đang diễn ra trong một khoảng thời gian"
+     ]
+    },
+    "words": [
+     "rain",
+     "morning"
+    ]
+   },
+   {
+    "en": "He hurt his back while he was moving a table.",
+    "vi": "Anh ấy bị đau lưng trong lúc khiêng bàn.",
+    "grammar": {
+     "structure": "S + V2 + while + S + was + V-ing",
+     "points": [
+      "sau while là việc đang diễn ra"
+     ]
+    },
+    "words": [
+     "hurt",
+     "back",
+     "table"
+    ]
+   },
+   {
+    "en": "Were you sleeping when I texted you?",
+    "vi": "Lúc tôi nhắn tin bạn đang ngủ à?",
+    "grammar": {
+     "structure": "Were + S + V-ing + when + S + V-ed?",
+     "points": [
+      "đưa were lên trước you để hỏi"
+     ]
+    },
+    "words": [
+     "sleep"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I was walk home at that time.",
+    "right": "I was walking home at that time.",
+    "why": "Sau **was** động từ phải thêm **ing**."
+   },
+   {
+    "wrong": "They was watching TV.",
+    "right": "They were watching TV.",
+    "why": "**they** đi với were."
+   },
+   {
+    "wrong": "When she called, I slept.",
+    "right": "When she called, I was sleeping.",
+    "why": "Việc đang diễn ra lúc cô ấy gọi nên dùng **was sleeping**."
+   },
+   {
+    "wrong": "I was wanting a new bike.",
+    "right": "I wanted a new bike.",
+    "why": "**want** không dùng tiếp diễn."
+   }
+  ],
+  "tip": "Việc **dài** dùng was/were + V-ing. Việc **ngắn, xen ngang** dùng quá khứ đơn.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "We ___ having dinner at seven last night.",
+    "hint": "Chủ ngữ we",
+    "answers": [
+     "were"
+    ],
+    "note": "we đi với **were**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I saw an accident while I ___ to work. (drive)",
+    "hint": "Việc đang diễn ra",
+    "answers": [
+     "was driving"
+    ],
+    "note": "Sau while là việc đang diễn ra nên dùng **was driving**."
+   },
+   {
+    "type": "fill",
+    "prompt": "She was reading when the lights ___ out. (go)",
+    "hint": "Việc xen ngang",
+    "answers": [
+     "went"
+    ],
+    "note": "Việc xen ngang dùng **quá khứ đơn**."
+   },
+   {
+    "type": "fill",
+    "prompt": "___ it snowing when you left?",
+    "hint": "Câu hỏi, chủ ngữ it",
+    "answers": [
+     "Was"
+    ],
+    "note": "it đi với **was**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I started my homework at 7:00 and finished at 9:00. (At 8:00 I was...)",
+    "hint": "Việc đang làm lúc 8 giờ",
+    "answers": [
+     "At 8:00 I was doing my homework."
+    ],
+    "note": "Lúc 8 giờ việc vẫn đang diễn ra nên dùng **was doing**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "In the middle of our game, it started to rain. (We were playing when...)",
+    "hint": "when + quá khứ đơn",
+    "answers": [
+     "We were playing when it started to rain.",
+     "We were playing when it started raining."
+    ],
+    "note": "Mưa là việc xen vào nên dùng **quá khứ đơn**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "He wasn't working at that time. (Was...)",
+    "hint": "Đổi sang câu hỏi",
+    "answers": [
+     "Was he working at that time?"
+    ],
+    "note": "Đưa **was** lên trước chủ ngữ."
+   },
+   {
+    "type": "translate",
+    "prompt": "Lúc đó tôi đang ăn trưa.",
+    "hint": "have lunch, then",
+    "answers": [
+     "I was having lunch then.",
+     "I was having lunch at that time.",
+     "I was eating lunch then.",
+     "I was eating lunch at that time.",
+     "At that time I was having lunch."
+    ],
+    "note": "Việc đang diễn ra ở một lúc trong quá khứ."
+   },
+   {
+    "type": "translate",
+    "prompt": "Khi tôi về đến nhà, bố tôi đang xem TV.",
+    "hint": "when, get home",
+    "answers": [
+     "When I got home, my dad was watching TV.",
+     "When I got home, my father was watching TV.",
+     "My dad was watching TV when I got home.",
+     "My father was watching TV when I got home.",
+     "When I came home, my dad was watching TV.",
+     "When I came home, my father was watching TV."
+    ],
+    "note": "Việc dài dùng **was watching**, việc xen vào dùng got."
+   },
+   {
+    "type": "translate",
+    "prompt": "Họ không ngủ. (lúc 10 giờ tối qua)",
+    "hint": "sleep, at 10",
+    "answers": [
+     "They weren't sleeping at 10 last night.",
+     "They weren't sleeping at ten last night.",
+     "They weren't sleeping.",
+     "They weren't sleeping at 10:00 last night.",
+     "They weren't sleeping at 10 o'clock last night."
+    ],
+    "note": "they đi với **weren't**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

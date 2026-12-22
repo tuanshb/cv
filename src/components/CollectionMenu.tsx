@@ -17,8 +17,8 @@ function Wordmark({ name }: { name: string }) {
   return (
     <span className="min-w-0 text-left text-sm leading-tight font-extrabold tracking-tight text-heading sm:truncate sm:text-xl">
       {name.slice(0, cut)}
-      {/* Điện thoại xếp hai dòng để đủ chỗ cho các nút. */}
-      <span className="text-brand-red max-sm:block">{name.slice(cut)}</span>
+      {/* Điện thoại xếp tên dài thành hai dòng để đủ chỗ cho các nút. */}
+      <span className={`text-brand-red ${name.length > 8 ? 'max-sm:block' : ''}`}>{name.slice(cut)}</span>
     </span>
   )
 }
@@ -53,7 +53,7 @@ export function CollectionMenu({ collections, current, onSelect }: Props) {
           ref={trigger}
           type="button"
           aria-expanded={open}
-          aria-label={`${current?.name ?? 'Everyday American'}, chọn bộ từ vựng`}
+          aria-label={`${current?.name ?? 'Everyday American'}, chọn phần học`}
           onClick={() => setOpen(!open)}
           className="flex h-11 max-w-full items-center gap-1 rounded-lg sm:gap-2"
         >

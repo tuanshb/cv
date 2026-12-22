@@ -2,7 +2,7 @@ import { Star, Volume2 } from 'lucide-react'
 import { useContext } from 'react'
 import { speak } from '../lib/speech'
 import { speakable } from '../lib/text'
-import { LessonIdContext } from './LessonIdContext'
+import { LessonRefContext } from './LessonRefContext'
 
 const base = 'grid size-11 shrink-0 place-items-center rounded-full'
 
@@ -14,12 +14,12 @@ interface SpeakProps {
 }
 
 export function SpeakButton({ text, label, className = '' }: SpeakProps) {
-  const lessonId = useContext(LessonIdContext)
+  const lesson = useContext(LessonRefContext)
   return (
     <button
       type="button"
       aria-label={label ?? `Nghe ${text}`}
-      onClick={() => void speak(speakable(text), lessonId)}
+      onClick={() => void speak(speakable(text), lesson)}
       className={`${base} text-link ${className}`}
     >
       <Volume2 className="size-5" aria-hidden="true" />

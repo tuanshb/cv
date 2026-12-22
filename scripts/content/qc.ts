@@ -7,7 +7,10 @@
 // Số bài hiểu là của bộ everyday-american; bộ khác thì ghi thêm tên: npm run qc -- vocab-5000 1-10
 import { existsSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import type { Example, LessonSource, WordLessonSource } from '../../src/lib/types'
+import { fullAnswer } from '../../src/lib/grammar'
+import type { Example, GrammarLessonSource, LessonSource, WordLessonSource } from '../../src/lib/types'
+import { readGrammar } from '../lib/grammar'
+import { checkGrammarQuality, grammarSentences } from '../lib/grammar-quality'
 import { checkQuality, checkRepeats, englishSentences, findRepeats, reviewCode, type Finding, type Sentence } from '../lib/quality'
 import { readCollection, readCollections, readJson, SRC_DIR } from '../lib/source'
 import { checkWordQuality, wordSentences } from '../lib/word-quality'
@@ -66,7 +69,29 @@ function wordSheet(l: WordLessonSource): string {
   ].join('\n')
 }
 
-/** Những việc khác nhau giữa bộ cụm từ và bộ từ đơn, còn cách chạy thì chung. */
+function grammarSheet(l: GrammarLessonSource): string {
+  return [
+    `\n#${l.id} ${l.goal} (trước: ${l.before.join(', ')}; sau: ${l.next.join(', ')})`,
+    ...l.sections.flatMap((s) => [
+      `PHẦN ${s.title}`,
+      ...s.blocks.flatMap((b) => {
+        if (b.kind === 'table') return [b.head, ...b.rows].map((r) => `| ${r.join(' | ')}`)
+        return b.kind === 'example' ? [`VD ${b.en} = ${b.vi}`] : [`${b.kind}: ${b.text}`]
+      }),
+    ]),
+    ...l.examples.map(
+      (x) => `VD ${x.en} = ${x.vi} [${x.grammar.structure}: ${x.grammar.points.join('; ')}] {${x.words.join(', ')}}`,
+    ),
+    ...l.mistakes.map((m) => `SAI ${m.wrong} ĐÚNG ${m.right}: ${m.why}`),
+    `MẸO ${l.tip}`,
+    ...l.practice.map(
+      (p) =>
+        `ĐỀ ${p.type} ${p.prompt} (${p.hint}) => ${p.type === 'fill' ? `${p.answers.join(' / ')} => ${fullAnswer(p)}` : p.answers.join(' / ')} [${p.note}]`,
+    ),
+  ].join('\n')
+}
+
+/** Những việc khác nhau giữa các loại bộ, còn cách chạy thì chung. */
 interface Kit<L> {
   lessons: L[]
   sheet: (l: L) => string
@@ -76,7 +101,7 @@ interface Kit<L> {
 }
 
 let failed = false
-function review<L extends LessonSource | WordLessonSource>(id: string, kit: Kit<L>): void {
+function review<L extends LessonSource | WordLessonSource | GrammarLessonSource>(id: string, kit: Kit<L>): void {
   const lessons = kit.lessons.sort((a, b) => a.id - b.id)
   const chosen = lessons.filter(wanted)
   const path = join(SRC_DIR, id, 'reviews.json')
@@ -121,7 +146,17 @@ for (const { id, status, kind } of readCollections()) {
       check: checkWordQuality,
       repeats: (all) => findRepeats(all.map((l) => ({ id: l.id, sentences: wordSentences(l) }))),
     })
-  else
+  else if (kind === 'grammar') {
+    const { lessons, topics } = readGrammar(id)
+    const levels = new Map(topics.map((t) => [t.id, t.level]))
+    review(id, {
+      lessons,
+      sheet: grammarSheet,
+      english: grammarSentences,
+      check: (l) => checkGrammarQuality(levels.get(l.id) ?? 'A', l),
+      repeats: (all) => findRepeats(all.map((l) => ({ id: l.id, sentences: grammarSentences(l) }))),
+    })
+  } else
     review(id, {
       lessons: readCollection(id).lessons,
       sheet,

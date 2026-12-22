@@ -2,7 +2,8 @@ import { describe, expect, it } from 'vitest'
 import { buildCollection } from '../scripts/lib/build'
 import { checkLesson, checkLinks, checkPhrases } from '../scripts/lib/checks'
 import { matchForms, variantForm } from '../src/lib/forms'
-import { buildFormTable, computeLinks } from '../scripts/lib/links'
+import { lessonForms } from '../scripts/lib/foreign'
+import { buildFormTable, computeLinks, findLinks, type Field } from '../scripts/lib/links'
 import { readCollection, shardName } from '../scripts/lib/source'
 import type { LessonSource } from '../src/lib/types'
 
@@ -23,6 +24,43 @@ const linksIn = (en: string) =>
     .filter((l) => l.where === 'examples[0].en')
     .map((l) => [l.phrase, l.targetId])
 const idOf = (phrase: string) => src.phrases.find((p) => p.phrase === phrase)?.id
+
+describe('liên kết sang bộ khác', () => {
+  const foreign = [
+    { collection: 'vocab-5000', table: new Map([['mess', 5], ['car', 6]]) },
+    { collection: 'grammar', table: new Map([['qua khu don', 21], ['used to', 34]]) },
+  ]
+  const find = (field: Omit<Field, 'where'>, own: string[] = []) =>
+    findLinks([{ where: 'x', ...field }], { table, foreign, own: new Set(own), ownId: 1 }).map((l) => [
+      l.phrase,
+      l.collection ?? 'cùng bộ',
+      l.targetId,
+    ])
+  it('từ trong câu mở bài của bộ khác, kể cả tên chủ điểm ngữ pháp', () => {
+    expect(find({ text: 'He used to mess about, then sit in the car.' })).toEqual([
+      ['used to', 'grammar', 34],
+      ['mess', 'vocab-5000', 5],
+      ['car', 'vocab-5000', 6],
+    ])
+  })
+  it('chữ của chính bài đang học không mang liên kết', () => {
+    expect(find({ text: 'What a mess!' }, ['mess'])).toEqual([])
+  })
+  it('văn xuôi tiếng Việt bỏ qua từ đơn, lời giải thích ngữ pháp chỉ nhận tên chủ điểm', () => {
+    expect(find({ text: 'Từ mess ở quá khứ đơn.', kind: 'prose' })).toEqual([['quá khứ đơn', 'grammar', 21]])
+    expect(find({ text: 'Quá khứ đơn, mess, cut down', kind: 'grammar' })).toEqual([['Quá khứ đơn', 'grammar', 21]])
+  })
+  it('cụm liên quan chỉ sang bộ khác khi trùng cả tên', () => {
+    expect(find({ text: 'a big mess', kind: 'term' })).toEqual([])
+    expect(find({ text: 'mess', kind: 'term' })).toEqual([['mess', 'vocab-5000', 5]])
+  })
+  it('chỉ mục đã có bài học mới nhận liên kết', () => {
+    const written = new Set(src.lessons.map((l) => l.id))
+    expect([...lessonForms({ id: 'everyday-american' }).values()].every((id) => written.has(id))).toBe(true)
+    expect(lessonForms({ id: 'vocab-5000', kind: 'words' }).get('messed')).toBe(5)
+    expect(lessonForms({ id: 'grammar', kind: 'grammar' }).get('used to')).toBe(34)
+  })
+})
 
 describe('dạng khớp của tên cụm', () => {
   it.each([
@@ -115,7 +153,10 @@ describe('kiểm tra dữ liệu', () => {
       { phrase: 'Watch out', targetId: 602, where: 'extraExamples[2].en' },
       { phrase: 'nowhere', targetId: 5, where: 'examples[0].en' },
     ]
-    expect(checkLinks({ ...sample, links }, new Set(src.phrases.map((p) => p.id)))).toHaveLength(2)
+    const catalogs = new Map([['everyday-american', new Set(src.phrases.map((p) => p.id))]])
+    expect(checkLinks({ ...sample, links }, 'everyday-american', catalogs)).toHaveLength(2)
+    const foreign = { phrase: 'Watch out', targetId: 2097, collection: 'grammar', where: 'extraExamples[2].en' }
+    expect(checkLinks({ ...sample, links: [foreign] }, 'everyday-american', catalogs).join()).toContain('không tồn tại')
   })
   it('chia shard theo khoảng id và cho kết quả ổn định', () => {
     expect([1, 100, 101, 1073, 2109].map(shardName)).toEqual([

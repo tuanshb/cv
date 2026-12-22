@@ -9,6 +9,8 @@ import type {
   WordLesson,
   WordLessonSource,
 } from '../../src/lib/types'
+import { PARTS_OF_SPEECH, wordForms } from '../../src/lib/words'
+import { findLinks, grammarFields, type Field, type ForeignForms } from './links'
 import { readAudio, readJson, ROOT, SHARD_SIZE, shardName, SRC_DIR } from './source'
 
 export const IMAGE_DIR = join(ROOT, 'public/images')
@@ -126,6 +128,7 @@ export function checkWordLesson(l: WordLessonSource, seed: SeedWord | undefined)
       const at = `nghĩa ${i + 1}`
       if (s.senseNo !== i + 1) err(`${at}: senseNo phải là ${i + 1}`)
       if (![s.partOfSpeech, s.meaningVi, s.register].every(filled)) err(`${at}: thiếu loại từ, nghĩa hoặc sắc thái`)
+      if (!(s.partOfSpeech in PARTS_OF_SPEECH)) err(`${at}: loại từ lạ "${s.partOfSpeech}"`)
       if (!filled(s.image.alt) || !filled(s.image.prompt)) err(`${at}: thiếu mô tả hình`)
       count(`${at}: examples`, s.examples, 3, 5)
       for (const x of s.examples) {
@@ -184,9 +187,43 @@ export function wordLinks(l: WordLessonSource, byName: ReadonlyMap<string, numbe
   })
 }
 
+/** Chữ trong bài từ vựng có thể mở bài của bộ khác. */
+function foreignFields(l: WordLessonSource): Field[] {
+  return [
+    ...l.senses.flatMap((s, i): Field[] => {
+      const at = `senses[${i}]`
+      const related = (name: 'synonyms' | 'antonyms') =>
+        s[name].flatMap((x, j): Field[] => [
+          { where: `${at}.${name}[${j}].phrase`, text: x.phrase, kind: 'term' },
+          { where: `${at}.${name}[${j}].en`, text: x.en },
+        ])
+      return [
+        ...s.examples.flatMap((x, j): Field[] => [
+          { where: `${at}.examples[${j}].collocation`, text: x.collocation },
+          { where: `${at}.examples[${j}].en`, text: x.en },
+          ...grammarFields(`${at}.examples[${j}].grammar`, x.grammar),
+        ]),
+        ...s.extraExplanation.map((x, j): Field => ({ where: `${at}.extraExplanation[${j}].body`, text: x.body, kind: 'prose' })),
+        ...related('synonyms'),
+        ...related('antonyms'),
+        ...s.practice.map((p, j): Field => ({ where: `${at}.practice[${j}].sampleAnswer`, text: p.sampleAnswer })),
+      ]
+    }),
+    ...l.wordFamily.map((w, i): Field => ({ where: `wordFamily[${i}].word`, text: w.word, kind: 'term' })),
+  ]
+}
+
+/** Từ cùng bộ ở phần từ liên quan, và mọi chữ trong bài đã có bài học ở bộ khác. */
+function allLinks(l: WordLessonSource, byName: ReadonlyMap<string, number>, foreign: ForeignForms[]): LessonLink[] {
+  const inside = wordLinks(l, byName)
+  const taken = new Set(inside.map((x) => x.where))
+  const outside = findLinks(foreignFields(l), { foreign, own: new Set(wordForms(l)), ownId: l.id })
+  return [...inside, ...outside.filter((x) => !taken.has(x.where))]
+}
+
 const rows = (items: unknown[]) => `[\n${items.map((i) => JSON.stringify(i)).join(',\n')}\n]\n`
 
-export function buildWords(src: WordSource): Record<string, string> {
+export function buildWords(src: WordSource, foreign: ForeignForms[] = []): Record<string, string> {
   const files: Record<string, string> = {}
   const written = new Set(src.lessons.map((l) => l.id))
   files['index.json'] = rows(
@@ -213,7 +250,7 @@ export function buildWords(src: WordSource): Record<string, string> {
       return { ...s, image: { ...(version && { src: `${name}?v=${version}` }), ...s.image } }
     })
     const name = shardName(l.id)
-    shards.set(name, [...(shards.get(name) ?? []), { ...l, senses, links: wordLinks(l, byName) }])
+    shards.set(name, [...(shards.get(name) ?? []), { ...l, senses, links: allLinks(l, byName, foreign) }])
   }
   for (const [name, lessons] of shards) files[`lessons/${name}`] = rows(lessons)
 

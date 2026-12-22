@@ -1,9 +1,10 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { useCards } from '../../hooks/useCards'
 import { useCollectionKind } from '../../hooks/useCollectionKind'
 import { useSetting } from '../../hooks/useSetting'
 import { useStudyTimer } from '../../hooks/useStudyTimer'
 import type { FlashcardLevel } from '../../hooks/useFlashcardRoute'
+import { hasLesson } from '../../lib/filter'
 import { isFace, type Deck, type Face } from '../../lib/flashcards'
 import { nextInterval } from '../../lib/srs'
 import type { CollectionMeta, PhraseEntry } from '../../lib/types'
@@ -24,9 +25,11 @@ interface Props {
 }
 
 export function Flashcards(props: Props) {
-  const { collectionId, meta, entries, stars, level, startStarred, onStudy, onBack } = props
-  const { words } = useCollectionKind()
+  const { collectionId, meta, entries: all, stars, level, startStarred, onStudy, onBack } = props
+  const { words, grammar } = useCollectionKind()
   const { cards, remembered, record, undo, reset, failed } = useCards(collectionId, words)
+  // Chủ điểm chưa có bài thì mặt sau không có gì để ôn.
+  const entries = useMemo(() => (grammar ? all.filter(hasLesson) : all), [all, grammar])
   const [chosenFace, setFace] = useSetting<Face>('cardFace', 'word', isFace)
   const face = words ? chosenFace : 'word'
   const [deck, setDeck] = useState<Deck>({ level: null, starred: startStarred, situation: null })
@@ -49,7 +52,7 @@ export function Flashcards(props: Props) {
           meta={meta}
           entries={entries}
           ids={ids}
-          deckLabel={`${levelLabel} · ${deck.situation ?? (words ? 'Mọi chủ đề' : 'Mọi tình huống')}`}
+          deckLabel={`${levelLabel} · ${deck.situation ?? (grammar ? 'Mọi nhóm' : words ? 'Mọi chủ đề' : 'Mọi tình huống')}`}
           face={face}
           nextDays={(id) => (words ? nextInterval(cards.get(id)) : null)}
           onRecord={record}

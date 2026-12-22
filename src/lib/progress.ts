@@ -1,5 +1,6 @@
 import type { CardRow, DayRow, StarRow, StudyEvent, StudyKind, VisitRow } from './db'
-import type { PhraseEntry } from './types'
+import { TASKS_TO_LEARN, taskTypeAt } from './grammar'
+import type { GrammarTaskType, PhraseEntry } from './types'
 
 /** Số bài nhỏ của phần viết lại câu trong mỗi bài học. */
 export const REWRITES = 3
@@ -36,9 +37,16 @@ export function streakOf(days: ReadonlySet<string>, today: string): number {
 /** Câu được chấm từ "đúng một phần" trở lên thì coi là đã làm được. */
 export const DONE_SCORE = 50
 
+/** Số câu khác nhau phải làm được để tính là xong một điểm luyện tập. */
+const NEEDED: Partial<Record<StudyKind, number>> = {
+  rewrite: REWRITES,
+  translate: TRANSLATIONS,
+  grammar: TASKS_TO_LEARN,
+}
+
 /**
  * Đã học: đã nhớ ở Flashcard, hoặc làm xong ít nhất một điểm luyện tập
- * (đủ ba câu viết lại, một câu tự đặt, hoặc đủ ba câu dịch của một nghĩa). Chỉ mở bài xem thì không tính.
+ * (đủ ba câu viết lại, một câu tự đặt, đủ ba câu dịch của một nghĩa, hoặc 8 trong 10 câu ngữ pháp). Chỉ mở bài xem thì không tính.
  */
 export function learnedPhrases(cards: CardRow[], events: StudyEvent[]): Set<number> {
   const learned = new Set(cards.filter((c) => c.remembered).map((c) => c.phraseId))
@@ -46,13 +54,14 @@ export function learnedPhrases(cards: CardRow[], events: StudyEvent[]): Set<numb
   for (const e of events) {
     if (!e.ok && (e.score ?? 0) < DONE_SCORE) continue
     if (e.kind === 'sentence') learned.add(e.phraseId)
-    if ((e.kind !== 'rewrite' && e.kind !== 'translate') || e.item === undefined) continue
+    const needed = NEEDED[e.kind]
+    if (needed === undefined || e.item === undefined) continue
     const part = e.kind === 'translate' ? Math.floor(e.item / TRANSLATIONS) : 0
     const key = `${e.phraseId}:${e.kind}:${part}`
     const items = done.get(key) ?? new Set()
     items.add(e.item)
     done.set(key, items)
-    if (items.size >= (e.kind === 'translate' ? TRANSLATIONS : REWRITES)) learned.add(e.phraseId)
+    if (items.size >= needed) learned.add(e.phraseId)
   }
   return learned
 }
@@ -67,6 +76,8 @@ export interface Stats {
   total: number
   practice: Rate
   byKind: Record<StudyKind, Rate>
+  /** Luyện ngữ pháp, tách theo loại câu. */
+  grammar: Record<GrammarTaskType, Rate>
   streak: number
   levels: { id: string; learned: number; total: number }[]
   situations: { name: string; count: number }[]
@@ -88,10 +99,10 @@ export function computeStats(entries: PhraseEntry[], rows: ProgressRows, now: nu
   const { cards, events } = rows
   const learned = learnedPhrases(cards, events)
   const known = entries.filter((e) => learned.has(e.id))
-  const rate = (...kinds: StudyKind[]): Rate => {
-    const list = events.filter((e) => kinds.includes(e.kind))
-    return { tries: list.length, ok: list.filter((e) => e.ok).length }
-  }
+  const count = (list: StudyEvent[]): Rate => ({ tries: list.length, ok: list.filter((e) => e.ok).length })
+  const rate = (...kinds: StudyKind[]): Rate => count(events.filter((e) => kinds.includes(e.kind)))
+  const tasks = (type: GrammarTaskType) =>
+    count(events.filter((e) => e.kind === 'grammar' && taskTypeAt(e.item ?? 0) === type))
 
   const byDay = new Map<string, { events: number; seconds: number }>()
   const dayRow = (day: string) => {
@@ -112,14 +123,16 @@ export function computeStats(entries: PhraseEntry[], rows: ProgressRows, now: nu
   return {
     learned: known.length,
     total: entries.length,
-    practice: rate('rewrite', 'sentence', 'translate'),
+    practice: rate('rewrite', 'sentence', 'translate', 'grammar'),
     byKind: {
       rewrite: rate('rewrite'),
       sentence: rate('sentence'),
       translate: rate('translate'),
+      grammar: rate('grammar'),
       pronunciation: rate('pronunciation'),
       flashcard: { tries: rate('flashcard').tries, ok: cards.filter((c) => c.remembered).length },
     },
+    grammar: { fill: tasks('fill'), rewrite: tasks('rewrite'), translate: tasks('translate') },
     streak: streakOf(studied, dayOf(now)),
     levels: [...new Set(entries.map((e) => e.level))].sort().map((id) => ({
       id,

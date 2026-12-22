@@ -1,0 +1,2842 @@
+[
+ {
+  "id": 18,
+  "goal": "Gọi món, mời và nói mong muốn lịch sự bằng would like.",
+  "before": [
+   14,
+   17
+  ],
+  "next": [
+   32,
+   37
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**S + would like + danh từ / to V**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Dạng",
+       "Cấu trúc",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "Khẳng định",
+        "S + would like + N",
+        "I **would like** a salad."
+       ],
+       [
+        "Khẳng định",
+        "S + would like + to V",
+        "I **would like to pay**."
+       ],
+       [
+        "Câu hỏi",
+        "Would + S + like ...?",
+        "**Would** you **like** a seat?"
+       ],
+       [
+        "Hỏi với từ hỏi",
+        "Wh- + would + S + like?",
+        "What **would** you **like**?"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Khi nói thường viết tắt **'d like**: I'd like, she'd like, we'd like. Mọi ngôi đều dùng would, không thêm s."
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Gọi món, mua hàng.** Nghe lịch sự hơn I want."
+     },
+     {
+      "kind": "example",
+      "en": "**I'd like** a large coffee, please.",
+      "vi": "Cho tôi một cà phê lớn."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Mời người khác** một món đồ hoặc một việc."
+     },
+     {
+      "kind": "example",
+      "en": "**Would you like** some cake?",
+      "vi": "Bạn ăn bánh nhé?"
+     },
+     {
+      "kind": "text",
+      "text": "**3. Nói điều mình muốn làm.**"
+     },
+     {
+      "kind": "example",
+      "en": "**I'd like to speak** to the manager.",
+      "vi": "Tôi muốn nói chuyện với quản lý."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Muốn **người khác** làm gì thì đặt người đó ở giữa."
+     },
+     {
+      "kind": "formula",
+      "text": "**S + would like + người + to V**"
+     },
+     {
+      "kind": "example",
+      "en": "We **would like you to join** us.",
+      "vi": "Chúng tôi muốn bạn tham gia cùng."
+     },
+     {
+      "kind": "text",
+      "text": "Nhận lời mời thì nói Yes, please hoặc I'd love to. Từ chối thì nói No, thank you hoặc I'd love to, but kèm lý do."
+     },
+     {
+      "kind": "note",
+      "text": "Phân biệt: **I like** coffee là sở thích nói chung. **I'd like** a coffee là đang muốn một ly ngay lúc này."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'd like two tickets, please.",
+    "vi": "Cho tôi hai vé.",
+    "grammar": {
+     "structure": "S + 'd like + danh từ",
+     "points": [
+      "'d là viết tắt của would",
+      "please làm câu mềm hơn"
+     ]
+    },
+    "words": [
+     "ticket"
+    ]
+   },
+   {
+    "en": "Would you like to dance?",
+    "vi": "Bạn nhảy cùng tôi nhé?",
+    "grammar": {
+     "structure": "Would you like + to V?",
+     "points": [
+      "lời mời làm việc gì nên dùng to V"
+     ]
+    },
+    "words": [
+     "dance"
+    ]
+   },
+   {
+    "en": "She'd like to become a pilot.",
+    "vi": "Cô ấy muốn trở thành phi công.",
+    "grammar": {
+     "structure": "S + 'd like + to V",
+     "points": [
+      "nói ước muốn trong tương lai",
+      "would không đổi theo she"
+     ]
+    },
+    "words": [
+     "become",
+     "pilot"
+    ]
+   },
+   {
+    "en": "What would you like for dinner?",
+    "vi": "Bạn muốn ăn tối món gì?",
+    "grammar": {
+     "structure": "What + would + S + like + for + bữa ăn?",
+     "points": [
+      "would đứng trước chủ ngữ you"
+     ]
+    },
+    "words": [
+     "dinner"
+    ]
+   },
+   {
+    "en": "They'd like a room with a view.",
+    "vi": "Họ muốn một phòng có cảnh đẹp.",
+    "grammar": {
+     "structure": "S + 'd like + a + danh từ + with + danh từ",
+     "points": [
+      "câu hay dùng khi đặt phòng khách sạn"
+     ]
+    },
+    "words": [
+     "room",
+     "view"
+    ]
+   },
+   {
+    "en": "I'd like you to meet my wife.",
+    "vi": "Tôi muốn bạn gặp vợ tôi.",
+    "grammar": {
+     "structure": "S + 'd like + người + to V",
+     "points": [
+      "người làm việc đó là you nên đặt sau like"
+     ]
+    },
+    "words": [
+     "meet",
+     "wife"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I would like drink some water.",
+    "right": "I would like to drink some water.",
+    "why": "Trước động từ phải có **to**."
+   },
+   {
+    "wrong": "Do you like a cup of tea now?",
+    "right": "Would you like a cup of tea now?",
+    "why": "Mời thì dùng **would you like**. Do you like hỏi sở thích."
+   },
+   {
+    "wrong": "He would likes a sandwich.",
+    "right": "He would like a sandwich.",
+    "why": "Sau **would** là động từ nguyên mẫu, không thêm s."
+   },
+   {
+    "wrong": "I'd like that you help me.",
+    "right": "I'd like you to help me.",
+    "why": "Dùng **người + to V**, không dùng that."
+   }
+  ],
+  "tip": "**Like** là thích quanh năm, **would like** là muốn lúc này.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "I'd like ___ a table for four. (book)",
+    "hint": "Sau would like là to V",
+    "answers": [
+     "to book"
+    ],
+    "note": "Sau **would like** dùng to + động từ."
+   },
+   {
+    "type": "fill",
+    "prompt": "___ you like some more bread?",
+    "hint": "Lời mời",
+    "answers": [
+     "Would"
+    ],
+    "note": "Lời mời dùng **Would you like**."
+   },
+   {
+    "type": "fill",
+    "prompt": "My son would like ___ new bike.",
+    "hint": "Một chiếc xe bất kỳ",
+    "answers": [
+     "a"
+    ],
+    "note": "Sau would like là danh từ số ít nên cần **a**."
+   },
+   {
+    "type": "fill",
+    "prompt": "We'd like you ___ early. (come)",
+    "hint": "Muốn người khác làm gì",
+    "answers": [
+     "to come"
+    ],
+    "note": "Dùng **would like + người + to V**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I want to see the menu. (I'd like...)",
+    "hint": "Nói lịch sự hơn",
+    "answers": [
+     "I'd like to see the menu."
+    ],
+    "note": "**I'd like to** lịch sự hơn I want to."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Do you want a drink? (Would...)",
+    "hint": "Lời mời lịch sự",
+    "answers": [
+     "Would you like a drink?"
+    ],
+    "note": "Đổi do you want thành **would you like**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Please sit here with us. (Would you like...)",
+    "hint": "Lời mời làm việc gì",
+    "answers": [
+     "Would you like to sit here with us?"
+    ],
+    "note": "Mời làm việc gì thì dùng **would you like to V**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Bạn có muốn đi mua sắm không?",
+    "hint": "go shopping",
+    "answers": [
+     "Would you like to go shopping?",
+     "Do you want to go shopping?"
+    ],
+    "note": "Lời mời nên dùng **Would you like to**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Cho tôi một ly nước cam.",
+    "hint": "orange juice, please",
+    "answers": [
+     "I'd like a glass of orange juice, please.",
+     "I'd like a glass of orange juice.",
+     "I'd like an orange juice, please.",
+     "I'd like some orange juice, please."
+    ],
+    "note": "Gọi món dùng **I'd like**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Cô ấy muốn học tiếng Pháp.",
+    "hint": "would like, French",
+    "answers": [
+     "She would like to learn French.",
+     "She would like to study French.",
+     "She wants to learn French.",
+     "She wants to study French."
+    ],
+    "note": "Nói mong muốn dùng **would like to V**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 19,
+  "goal": "So sánh hai người, hai vật bằng tính từ so sánh hơn.",
+  "before": [
+   1
+  ],
+  "next": [
+   20,
+   29,
+   53
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**S + be + adj-er / more + adj + than + ...**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Tính từ",
+       "Cách đổi",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "một âm tiết",
+        "thêm **er**",
+        "tall, **taller**"
+       ],
+       [
+        "tận cùng e",
+        "thêm **r**",
+        "nice, **nicer**"
+       ],
+       [
+        "một nguyên âm + một phụ âm",
+        "gấp đôi phụ âm, thêm **er**",
+        "big, **bigger**"
+       ],
+       [
+        "tận cùng y",
+        "bỏ y, thêm **ier**",
+        "easy, **easier**"
+       ],
+       [
+        "từ hai âm tiết trở lên",
+        "**more** + tính từ",
+        "**more** expensive"
+       ],
+       [
+        "đặc biệt",
+        "học thuộc",
+        "good, **better**; bad, **worse**; far, **farther**"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. So sánh hai đối tượng** với than."
+     },
+     {
+      "kind": "example",
+      "en": "Your bag is **heavier than** mine.",
+      "vi": "Túi của bạn nặng hơn túi của tôi."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Bỏ than** khi người nghe đã biết so với cái gì."
+     },
+     {
+      "kind": "example",
+      "en": "I need a **bigger** size.",
+      "vi": "Tôi cần cỡ lớn hơn."
+     },
+     {
+      "kind": "text",
+      "text": "**3. less + tính từ** nghĩa là ít hơn, kém hơn."
+     },
+     {
+      "kind": "example",
+      "en": "This road is **less busy than** the highway.",
+      "vi": "Đường này ít xe hơn đường cao tốc."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Muốn nói hơn **nhiều** thì thêm **much** hoặc **a lot**. Hơn **một chút** thì thêm **a little**. Không dùng very."
+     },
+     {
+      "kind": "example",
+      "en": "Today is **much colder** than yesterday.",
+      "vi": "Hôm nay lạnh hơn hôm qua nhiều."
+     },
+     {
+      "kind": "text",
+      "text": "Sau than, người Mỹ khi nói thường dùng **me, him, her**: He is taller than me. Khi viết trang trọng dùng He is taller than I am."
+     },
+     {
+      "kind": "note",
+      "text": "**fun** đi với more: more fun. **quiet, simple** có hai âm tiết nhưng vẫn thêm er: quieter, simpler."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "My sister is younger than me.",
+    "vi": "Em gái tôi nhỏ tuổi hơn tôi.",
+    "grammar": {
+     "structure": "S + be + adj-er + than + O",
+     "points": [
+      "young có một âm tiết nên thêm er",
+      "sau than dùng me khi nói chuyện"
+     ]
+    },
+    "words": [
+     "sister",
+     "young"
+    ]
+   },
+   {
+    "en": "Trains are faster than buses.",
+    "vi": "Tàu hỏa nhanh hơn xe buýt.",
+    "grammar": {
+     "structure": "S + be + adj-er + than + danh từ",
+     "points": [
+      "so sánh hai loại phương tiện nên đều dùng số nhiều"
+     ]
+    },
+    "words": [
+     "train",
+     "fast",
+     "bus"
+    ]
+   },
+   {
+    "en": "This sofa is more comfortable than the old one.",
+    "vi": "Ghế sofa này êm hơn cái cũ.",
+    "grammar": {
+     "structure": "S + be + more + adj + than + danh từ",
+     "points": [
+      "comfortable dài nên dùng more",
+      "one thay cho sofa"
+     ]
+    },
+    "words": [
+     "comfortable",
+     "old"
+    ]
+   },
+   {
+    "en": "My grades are better this year.",
+    "vi": "Năm nay điểm của tôi khá hơn.",
+    "grammar": {
+     "structure": "S + be + better + thời gian",
+     "points": [
+      "better là so sánh hơn của good",
+      "không cần than vì đã rõ là so với trước"
+     ]
+    },
+    "words": [
+     "good",
+     "year"
+    ]
+   },
+   {
+    "en": "The city is noisier than the village.",
+    "vi": "Thành phố ồn hơn làng quê.",
+    "grammar": {
+     "structure": "S + be + adj-er + than + danh từ",
+     "points": [
+      "noisy tận cùng y nên đổi thành noisier"
+     ]
+    },
+    "words": [
+     "city",
+     "village"
+    ]
+   },
+   {
+    "en": "Her new phone was a lot cheaper than mine.",
+    "vi": "Điện thoại mới của cô ấy rẻ hơn của tôi nhiều.",
+    "grammar": {
+     "structure": "S + be + a lot + adj-er + than",
+     "points": [
+      "a lot nhấn mạnh mức chênh lệch lớn"
+     ]
+    },
+    "words": [
+     "phone",
+     "cheap"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He is more tall than his father.",
+    "right": "He is taller than his father.",
+    "why": "**tall** ngắn nên thêm er, không dùng more."
+   },
+   {
+    "wrong": "This one is more better.",
+    "right": "This one is better.",
+    "why": "**better** đã là so sánh hơn, không thêm more."
+   },
+   {
+    "wrong": "My car is older that yours.",
+    "right": "My car is older than yours.",
+    "why": "Từ dùng để so sánh là **than**, không phải that."
+   },
+   {
+    "wrong": "Math is difficulter than art.",
+    "right": "Math is more difficult than art.",
+    "why": "Từ dài thì dùng **more**."
+   }
+  ],
+  "tip": "Từ **ngắn thêm er**, từ **dài thêm more**, không bao giờ dùng cả hai.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "Russia is ___ than Canada. (large)",
+    "hint": "large tận cùng e",
+    "answers": [
+     "larger"
+    ],
+    "note": "Tận cùng e thì chỉ thêm **r**."
+   },
+   {
+    "type": "fill",
+    "prompt": "The second test was ___ than the first. (easy)",
+    "hint": "easy tận cùng y",
+    "answers": [
+     "easier"
+    ],
+    "note": "Đổi y thành i rồi thêm **er**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Gold is ___ than silver. (expensive)",
+    "hint": "Tính từ dài",
+    "answers": [
+     "more expensive"
+    ],
+    "note": "Tính từ dài dùng **more**."
+   },
+   {
+    "type": "fill",
+    "prompt": "The weather today is ___ than yesterday. I'm staying in. (bad)",
+    "hint": "Dạng đặc biệt của bad",
+    "answers": [
+     "worse"
+    ],
+    "note": "bad đổi thành **worse**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I am 20. My brother is 25. (My brother is...)",
+    "hint": "Dùng old",
+    "answers": [
+     "My brother is older than me.",
+     "My brother is older than I am.",
+     "My brother is older."
+    ],
+    "note": "**old** thêm er thành older."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The red dress is $50. The blue dress is $30. (The blue dress is...)",
+    "hint": "Dùng cheap",
+    "answers": [
+     "The blue dress is cheaper than the red dress.",
+     "The blue dress is cheaper than the red one.",
+     "The blue dress is cheaper."
+    ],
+    "note": "**cheap** thêm er rồi tới than."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The book is more interesting than the movie. (The movie is less...)",
+    "hint": "less + tính từ + than",
+    "answers": [
+     "The movie is less interesting than the book."
+    ],
+    "note": "**less** là ngược của more."
+   },
+   {
+    "type": "translate",
+    "prompt": "Nhà bạn lớn hơn nhà tôi.",
+    "hint": "big, mine",
+    "answers": [
+     "Your house is bigger than mine.",
+     "Your house is bigger than my house.",
+     "Your house is larger than mine.",
+     "Your house is larger than my house."
+    ],
+    "note": "big gấp đôi g rồi thêm er thành **bigger**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tiếng Anh dễ hơn toán.",
+    "hint": "English, math",
+    "answers": [
+     "English is easier than math."
+    ],
+    "note": "easy đổi thành **easier**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Anh ấy bận hơn tôi nhiều.",
+    "hint": "much, busy",
+    "answers": [
+     "He is much busier than me.",
+     "He is much busier than I am.",
+     "He is a lot busier than me.",
+     "He is a lot busier than I am."
+    ],
+    "note": "Hơn nhiều thì thêm **much** trước busier."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 20,
+  "goal": "Nói ai hoặc cái gì đứng đầu trong một nhóm từ ba trở lên.",
+  "before": [
+   19
+  ],
+  "next": [
+   29,
+   53
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**S + be + the + adj-est / the most + adj + in / of ...**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Tính từ",
+       "So sánh hơn",
+       "So sánh nhất"
+      ],
+      "rows": [
+       [
+        "tall",
+        "taller",
+        "**the tallest**"
+       ],
+       [
+        "big",
+        "bigger",
+        "**the biggest**"
+       ],
+       [
+        "happy",
+        "happier",
+        "**the happiest**"
+       ],
+       [
+        "beautiful",
+        "more beautiful",
+        "**the most beautiful**"
+       ],
+       [
+        "good",
+        "better",
+        "**the best**"
+       ],
+       [
+        "bad",
+        "worse",
+        "**the worst**"
+       ],
+       [
+        "far",
+        "farther",
+        "**the farthest**"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Luôn có the** trước so sánh nhất."
+     },
+     {
+      "kind": "example",
+      "en": "She is **the smartest** student here.",
+      "vi": "Cô ấy là học sinh thông minh nhất ở đây."
+     },
+     {
+      "kind": "text",
+      "text": "**2. in + nơi chốn, nhóm. of + số lượng, khoảng thời gian.**"
+     },
+     {
+      "kind": "example",
+      "en": "It is the tallest building **in** the city.",
+      "vi": "Đó là tòa nhà cao nhất thành phố."
+     },
+     {
+      "kind": "example",
+      "en": "February is the shortest month **of** the year.",
+      "vi": "Tháng Hai là tháng ngắn nhất trong năm."
+     },
+     {
+      "kind": "text",
+      "text": "**3. the least + tính từ** là ít nhất, kém nhất."
+     },
+     {
+      "kind": "example",
+      "en": "I chose **the least expensive** hotel.",
+      "vi": "Tôi chọn khách sạn ít tốn tiền nhất."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**one of the + so sánh nhất + danh từ số nhiều**: một trong những."
+     },
+     {
+      "kind": "example",
+      "en": "Tokyo is **one of the busiest cities** in the world.",
+      "vi": "Tokyo là một trong những thành phố nhộn nhịp nhất thế giới."
+     },
+     {
+      "kind": "text",
+      "text": "Đã có tính từ sở hữu thì **bỏ the**: my best friend, his oldest son."
+     },
+     {
+      "kind": "note",
+      "text": "So sánh **hai** thứ dùng er hoặc more. Từ **ba** thứ trở lên mới dùng est hoặc most."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "This is the oldest church in town.",
+    "vi": "Đây là nhà thờ cổ nhất thị trấn.",
+    "grammar": {
+     "structure": "S + be + the + adj-est + danh từ + in + nơi chốn",
+     "points": [
+      "old thêm est",
+      "in đi với nơi chốn"
+     ]
+    },
+    "words": [
+     "old",
+     "church",
+     "town"
+    ]
+   },
+   {
+    "en": "What is the best way to learn a language?",
+    "vi": "Cách tốt nhất để học một ngôn ngữ là gì?",
+    "grammar": {
+     "structure": "What + be + the best + danh từ + to V?",
+     "points": [
+      "best là so sánh nhất của good"
+     ]
+    },
+    "words": [
+     "good",
+     "way",
+     "language"
+    ]
+   },
+   {
+    "en": "August is the hottest month here.",
+    "vi": "Ở đây tháng Tám nóng nhất.",
+    "grammar": {
+     "structure": "S + be + the + adj-est + danh từ",
+     "points": [
+      "hot gấp đôi t thành hottest"
+     ]
+    },
+    "words": [
+     "hot",
+     "month"
+    ]
+   },
+   {
+    "en": "He bought the most expensive watch in the store.",
+    "vi": "Anh ấy mua chiếc đồng hồ đắt nhất cửa hàng.",
+    "grammar": {
+     "structure": "S + V2 + the most + adj + danh từ",
+     "points": [
+      "expensive dài nên dùng the most"
+     ]
+    },
+    "words": [
+     "expensive",
+     "watch",
+     "store"
+    ]
+   },
+   {
+    "en": "That was the worst meal of the trip.",
+    "vi": "Đó là bữa ăn tệ nhất chuyến đi.",
+    "grammar": {
+     "structure": "S + be + the worst + danh từ + of + danh từ",
+     "points": [
+      "worst là so sánh nhất của bad",
+      "of đi với khoảng thời gian như chuyến đi"
+     ]
+    },
+    "words": [
+     "bad",
+     "meal",
+     "trip"
+    ]
+   },
+   {
+    "en": "My oldest son is in college.",
+    "vi": "Con trai lớn nhất của tôi đang học đại học.",
+    "grammar": {
+     "structure": "tính từ sở hữu + adj-est + danh từ",
+     "points": [
+      "có my thì không dùng the"
+     ]
+    },
+    "words": [
+     "son",
+     "college"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She is tallest girl in my class.",
+    "right": "She is the tallest girl in my class.",
+    "why": "So sánh nhất phải có **the**."
+   },
+   {
+    "wrong": "He is the most fast runner.",
+    "right": "He is the fastest runner.",
+    "why": "**fast** ngắn nên thêm est."
+   },
+   {
+    "wrong": "It is one of the best movie this year.",
+    "right": "It is one of the best movies this year.",
+    "why": "Sau **one of the** là danh từ số nhiều."
+   },
+   {
+    "wrong": "This is the most cheapest phone.",
+    "right": "This is the cheapest phone.",
+    "why": "Không dùng **most** và est cùng lúc."
+   }
+  ],
+  "tip": "Nhớ bộ ba: **the** đứng đầu, **est / most** ở giữa, **in / of** ở cuối.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "Mount Everest is ___ mountain in the world. (high)",
+    "hint": "Cần the và est",
+    "answers": [
+     "the highest"
+    ],
+    "note": "Cao nhất thế giới nên dùng **the highest**."
+   },
+   {
+    "type": "fill",
+    "prompt": "This is ___ question on the test. (difficult)",
+    "hint": "Tính từ dài",
+    "answers": [
+     "the most difficult"
+    ],
+    "note": "Tính từ dài dùng **the most**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Lisa is the ___ singer in our school. (good)",
+    "hint": "Dạng đặc biệt",
+    "answers": [
+     "best"
+    ],
+    "note": "good đổi thành **best**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Who is the youngest ___ your family?",
+    "hint": "Đi với một nhóm người",
+    "answers": [
+     "in"
+    ],
+    "note": "Nhóm như gia đình, lớp, đội đi với **in**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "No room in the hotel is bigger than this one. (This is...)",
+    "hint": "Dùng the + est",
+    "answers": [
+     "This is the biggest room in the hotel."
+    ],
+    "note": "Không phòng nào lớn hơn nghĩa là **the biggest**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "No day was happier than my wedding day. (My wedding day...)",
+    "hint": "Dùng the + happy + day",
+    "answers": [
+     "My wedding day was the happiest day.",
+     "My wedding day was the happiest."
+    ],
+    "note": "happy đổi thành **happiest**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Ben is 15, Sam is 12, and Joe is 10. (Joe is...)",
+    "hint": "Dùng young",
+    "answers": [
+     "Joe is the youngest.",
+     "Joe is the youngest of the three."
+    ],
+    "note": "Có ba người nên dùng so sánh nhất **the youngest**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Bố tôi là người cao nhất trong nhà.",
+    "hint": "tall, family",
+    "answers": [
+     "My dad is the tallest in my family.",
+     "My father is the tallest in my family.",
+     "My dad is the tallest in the family.",
+     "My father is the tallest in the family.",
+     "My dad is the tallest person in my family.",
+     "My father is the tallest person in my family."
+    ],
+    "note": "Một nhóm người thì dùng **the tallest in**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Đây là ngày tồi tệ nhất đời tôi.",
+    "hint": "worst, of my life",
+    "answers": [
+     "This is the worst day of my life."
+    ],
+    "note": "bad đổi thành **worst**, đi với of my life."
+   },
+   {
+    "type": "translate",
+    "prompt": "Môn học nào dễ nhất?",
+    "hint": "which subject",
+    "answers": [
+     "Which subject is the easiest?",
+     "What is the easiest subject?",
+     "Which is the easiest subject?",
+     "What subject is the easiest?"
+    ],
+    "note": "easy đổi thành **the easiest**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 21,
+  "goal": "Kể lại việc đã xảy ra và kết thúc trong quá khứ.",
+  "before": [
+   9,
+   12
+  ],
+  "next": [
+   33,
+   35,
+   66
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**S + V-ed / V2. S + didn't + V. Did + S + V?**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Dạng",
+       "Động từ thường",
+       "Động từ be"
+      ],
+      "rows": [
+       [
+        "Khẳng định",
+        "I **worked**. She **went**.",
+        "I **was**. They **were**."
+       ],
+       [
+        "Phủ định",
+        "I **didn't work**.",
+        "She **wasn't**. We **weren't**."
+       ],
+       [
+        "Câu hỏi",
+        "**Did** you **work**?",
+        "**Was** she? **Were** they?"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Cách thêm **ed**:"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Động từ",
+       "Cách đổi",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "đa số các từ",
+        "thêm **ed**",
+        "play, **played**"
+       ],
+       [
+        "tận cùng e",
+        "thêm **d**",
+        "live, **lived**"
+       ],
+       [
+        "phụ âm + y",
+        "bỏ y, thêm **ied**",
+        "study, **studied**"
+       ],
+       [
+        "một âm tiết, một nguyên âm + một phụ âm",
+        "gấp đôi phụ âm cuối",
+        "stop, **stopped**"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Việc đã xong ở một thời điểm trong quá khứ.** Hay đi với yesterday, last week, ago, in 2020."
+     },
+     {
+      "kind": "example",
+      "en": "We **moved** here two years **ago**.",
+      "vi": "Chúng tôi chuyển đến đây hai năm trước."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Một chuỗi việc nối tiếp nhau.**"
+     },
+     {
+      "kind": "example",
+      "en": "He **got** up, **took** a shower, and **left**.",
+      "vi": "Anh ấy dậy, đi tắm rồi ra khỏi nhà."
+     },
+     {
+      "kind": "text",
+      "text": "**3. Trạng thái trong quá khứ** với was, were."
+     },
+     {
+      "kind": "example",
+      "en": "I **was** very shy as a child.",
+      "vi": "Hồi nhỏ tôi rất nhút nhát."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Nhiều động từ hay dùng có dạng riêng, phải học thuộc."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Nguyên mẫu",
+       "Quá khứ",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "go",
+        "**went**",
+        "đi"
+       ],
+       [
+        "have",
+        "**had**",
+        "có"
+       ],
+       [
+        "see",
+        "**saw**",
+        "thấy"
+       ],
+       [
+        "buy",
+        "**bought**",
+        "mua"
+       ],
+       [
+        "take",
+        "**took**",
+        "lấy, đi (xe)"
+       ],
+       [
+        "eat",
+        "**ate**",
+        "ăn"
+       ],
+       [
+        "put",
+        "**put**",
+        "đặt (không đổi)"
+       ]
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "Đuôi ed đọc ba cách: /t/ sau âm vô thanh (worked), /ɪd/ sau t và d (wanted, needed), /d/ trong các trường hợp còn lại (played)."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "I watched a great movie last night.",
+    "vi": "Tối qua tôi xem một bộ phim rất hay.",
+    "grammar": {
+     "structure": "S + V-ed + O + thời gian",
+     "points": [
+      "last night cho biết việc đã xong"
+     ]
+    },
+    "words": [
+     "watch",
+     "movie",
+     "night"
+    ]
+   },
+   {
+    "en": "She didn't answer my email.",
+    "vi": "Cô ấy không trả lời email của tôi.",
+    "grammar": {
+     "structure": "S + didn't + V + O",
+     "points": [
+      "sau didn't động từ trở về nguyên mẫu"
+     ]
+    },
+    "words": [
+     "answer",
+     "email"
+    ]
+   },
+   {
+    "en": "Did you have fun at the beach?",
+    "vi": "Bạn đi biển có vui không?",
+    "grammar": {
+     "structure": "Did + S + V + O?",
+     "points": [
+      "had trở về have vì đã có did"
+     ]
+    },
+    "words": [
+     "fun",
+     "beach"
+    ]
+   },
+   {
+    "en": "My parents were teachers.",
+    "vi": "Bố mẹ tôi từng là giáo viên.",
+    "grammar": {
+     "structure": "S + were + danh từ",
+     "points": [
+      "parents số nhiều nên dùng were",
+      "câu cho biết bây giờ có thể không còn nữa"
+     ]
+    },
+    "words": [
+     "parent",
+     "teacher"
+    ]
+   },
+   {
+    "en": "He broke his arm in March.",
+    "vi": "Anh ấy bị gãy tay hồi tháng Ba.",
+    "grammar": {
+     "structure": "S + V2 + O + thời gian",
+     "points": [
+      "broke là quá khứ của break"
+     ]
+    },
+    "words": [
+     "break",
+     "arm",
+     "March"
+    ]
+   },
+   {
+    "en": "When did the class finish?",
+    "vi": "Lớp học kết thúc lúc nào?",
+    "grammar": {
+     "structure": "When + did + S + V?",
+     "points": [
+      "did đứng trước chủ ngữ, finish không thêm ed"
+     ]
+    },
+    "words": [
+     "class",
+     "finish"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I didn't went to school.",
+    "right": "I didn't go to school.",
+    "why": "Sau **didn't** là động từ nguyên mẫu."
+   },
+   {
+    "wrong": "Did you saw my glasses?",
+    "right": "Did you see my glasses?",
+    "why": "Đã có **did** thì saw trở về see."
+   },
+   {
+    "wrong": "Yesterday I go to the bank.",
+    "right": "Yesterday I went to the bank.",
+    "why": "Tiếng Việt thêm \"hôm qua\" là đủ, tiếng Anh phải đổi động từ thành **went**."
+   },
+   {
+    "wrong": "We was at home all day.",
+    "right": "We were at home all day.",
+    "why": "**we, you, they** đi với were."
+   }
+  ],
+  "tip": "Đã có **did** thì động từ chính \"trở về như cũ\": did go, didn't go.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "They ___ the farm two years ago. (sell)",
+    "hint": "Động từ bất quy tắc",
+    "answers": [
+     "sold"
+    ],
+    "note": "Quá khứ của sell là **sold**."
+   },
+   {
+    "type": "fill",
+    "prompt": "It ___ cold yesterday, so I wore a sweater.",
+    "hint": "Động từ be, chủ ngữ it",
+    "answers": [
+     "was"
+    ],
+    "note": "it đi với **was** trong quá khứ."
+   },
+   {
+    "type": "fill",
+    "prompt": "What time ___ you go to bed last night?",
+    "hint": "Câu hỏi quá khứ",
+    "answers": [
+     "did"
+    ],
+    "note": "Câu hỏi quá khứ với động từ thường dùng **did**."
+   },
+   {
+    "type": "fill",
+    "prompt": "The baby ___ all night. (cry)",
+    "hint": "cry tận cùng phụ âm + y",
+    "answers": [
+     "cried"
+    ],
+    "note": "Đổi y thành i rồi thêm **ed**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I make breakfast every day. (Yesterday I...)",
+    "hint": "Đổi sang quá khứ",
+    "answers": [
+     "Yesterday I made breakfast."
+    ],
+    "note": "Quá khứ của make là **made**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "She called me on Sunday. (She didn't...)",
+    "hint": "Đổi sang phủ định",
+    "answers": [
+     "She didn't call me on Sunday."
+    ],
+    "note": "Sau didn't, called trở về **call**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "He bought a new laptop. (What did...)",
+    "hint": "Hỏi về vật đã mua",
+    "answers": [
+     "What did he buy?"
+    ],
+    "note": "Hỏi bằng **What did**, bought trở về buy."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi gặp cô ấy ba ngày trước.",
+    "hint": "meet, ago",
+    "answers": [
+     "I met her three days ago.",
+     "I saw her three days ago.",
+     "Three days ago I met her.",
+     "I met her 3 days ago."
+    ],
+    "note": "**ago** đi với quá khứ đơn."
+   },
+   {
+    "type": "translate",
+    "prompt": "Chúng tôi không ngủ ngon. (đêm qua)",
+    "hint": "sleep well",
+    "answers": [
+     "We didn't sleep well last night.",
+     "We didn't sleep well.",
+     "Last night we didn't sleep well."
+    ],
+    "note": "Phủ định quá khứ dùng **didn't + V**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Hôm qua bạn ở đâu?",
+    "hint": "where, be",
+    "answers": [
+     "Where were you yesterday?"
+    ],
+    "note": "Hỏi về nơi chốn dùng be; you đi với **were**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 22,
+  "goal": "Phân biệt danh từ đếm được với không đếm được và biết cách đo đếm.",
+  "before": [
+   4,
+   8
+  ],
+  "next": [
+   25,
+   36
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**số lượng + đơn vị + of + danh từ không đếm được**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Loại",
+       "Đặc điểm",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "Đếm được",
+        "có số nhiều, đi với a, an, số từ",
+        "a chair, two chairs"
+       ],
+       [
+        "Không đếm được",
+        "không có số nhiều, không đi với a, an",
+        "water, rice, money, advice"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Danh từ không đếm được luôn đi với động từ **số ít**."
+     },
+     {
+      "kind": "example",
+      "en": "The information **is** correct.",
+      "vi": "Thông tin đó đúng."
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Các nhóm không đếm được hay gặp.**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Nhóm",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "chất lỏng, chất bột",
+        "water, milk, sugar, flour"
+       ],
+       [
+        "thức ăn tính theo khối",
+        "bread, rice, meat, cheese"
+       ],
+       [
+        "ý niệm",
+        "love, advice, information, news"
+       ],
+       [
+        "nhóm đồ vật",
+        "furniture, luggage, homework, money"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "**2. Muốn đếm thì thêm đơn vị.** Số nhiều nằm ở đơn vị, không nằm ở danh từ."
+     },
+     {
+      "kind": "example",
+      "en": "I bought **two bottles of** milk.",
+      "vi": "Tôi mua hai chai sữa."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Đơn vị",
+       "Đi với"
+      ],
+      "rows": [
+       [
+        "a piece of",
+        "paper, cake, advice, furniture"
+       ],
+       [
+        "a cup of, a glass of",
+        "tea, water"
+       ],
+       [
+        "a slice of",
+        "bread, pizza, cheese"
+       ],
+       [
+        "a loaf of",
+        "bread"
+       ],
+       [
+        "a pound of",
+        "meat, butter"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Có từ mang hai nghĩa, một nghĩa đếm được và một nghĩa không."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Không đếm được",
+       "Đếm được"
+      ],
+      "rows": [
+       [
+        "I have no **time**. (thời gian)",
+        "I called three **times**. (lần)"
+       ],
+       [
+        "I like **chicken**. (thịt gà)",
+        "They have ten **chickens**. (con gà)"
+       ],
+       [
+        "Her **hair** is long. (tóc)",
+        "There is a **hair** in my soup. (một sợi)"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Ở quán, người Mỹ nói **two coffees** thay cho two cups of coffee."
+     },
+     {
+      "kind": "note",
+      "text": "**news** có s nhưng là số ít: The news **is** good."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can I have a glass of water?",
+    "vi": "Cho tôi xin một ly nước.",
+    "grammar": {
+     "structure": "Can I have + a + đơn vị + of + danh từ?",
+     "points": [
+      "water không đếm được nên đếm theo ly"
+     ]
+    },
+    "words": [
+     "glass",
+     "water"
+    ]
+   },
+   {
+    "en": "She gave me some good advice.",
+    "vi": "Cô ấy cho tôi vài lời khuyên hay.",
+    "grammar": {
+     "structure": "S + V2 + O + some + danh từ",
+     "points": [
+      "advice không có số nhiều nên dùng some"
+     ]
+    },
+    "words": [
+     "give",
+     "advice"
+    ]
+   },
+   {
+    "en": "We don't have much furniture.",
+    "vi": "Chúng tôi không có nhiều đồ đạc.",
+    "grammar": {
+     "structure": "S + don't have + much + danh từ",
+     "points": [
+      "furniture không đếm được nên dùng much, không dùng many"
+     ]
+    },
+    "words": [
+     "furniture"
+    ]
+   },
+   {
+    "en": "He ate three slices of pizza.",
+    "vi": "Anh ấy ăn ba miếng pizza.",
+    "grammar": {
+     "structure": "S + V2 + số từ + đơn vị số nhiều + of + danh từ",
+     "points": [
+      "s nằm ở slices, không nằm ở pizza"
+     ]
+    },
+    "words": [
+     "eat",
+     "pizza"
+    ]
+   },
+   {
+    "en": "My homework is not finished yet.",
+    "vi": "Bài tập của tôi vẫn chưa xong.",
+    "grammar": {
+     "structure": "S + be + not + tính từ + yet",
+     "points": [
+      "homework luôn là số ít nên dùng is"
+     ]
+    },
+    "words": [
+     "homework"
+    ]
+   },
+   {
+    "en": "I need a piece of paper.",
+    "vi": "Tôi cần một tờ giấy.",
+    "grammar": {
+     "structure": "S + V + a piece of + danh từ",
+     "points": [
+      "paper nghĩa là giấy thì không đếm được"
+     ]
+    },
+    "words": [
+     "need",
+     "piece",
+     "paper"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I have two luggages.",
+    "right": "I have two pieces of luggage.",
+    "why": "**luggage** không có số nhiều, đếm bằng pieces of."
+   },
+   {
+    "wrong": "Can you give me an advice?",
+    "right": "Can you give me some advice?",
+    "why": "**advice** không đi với a, an."
+   },
+   {
+    "wrong": "The news are bad.",
+    "right": "The news is bad.",
+    "why": "**news** là số ít."
+   },
+   {
+    "wrong": "I drink two waters cups a day.",
+    "right": "I drink two cups of water a day.",
+    "why": "Thứ tự là **số + đơn vị + of + danh từ**."
+   }
+  ],
+  "tip": "Thử đếm \"một, hai, ba\" với chính từ đó. Nghe vô lý như \"hai gạo\" thì từ đó **không đếm được**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "I drank a ___ of tea after lunch.",
+    "hint": "Đồ uống nóng đựng trong gì?",
+    "answers": [
+     "cup"
+    ],
+    "note": "Đồ uống nóng đếm bằng **cup**."
+   },
+   {
+    "type": "fill",
+    "prompt": "All the money ___ in the bag.",
+    "hint": "money không đếm được, câu ở hiện tại",
+    "answers": [
+     "is"
+    ],
+    "note": "money là số ít nên dùng **is**."
+   },
+   {
+    "type": "fill",
+    "prompt": "How ___ rice do we need?",
+    "hint": "rice không đếm được",
+    "answers": [
+     "much"
+    ],
+    "note": "Danh từ không đếm được đi với **much**."
+   },
+   {
+    "type": "fill",
+    "prompt": "She ate two ___ of toast for breakfast.",
+    "hint": "Lát bánh mì, số nhiều",
+    "answers": [
+     "slices",
+     "pieces"
+    ],
+    "note": "Số nhiều nằm ở đơn vị: **slices** of toast."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I need bread. (I need two loaves...)",
+    "hint": "loaves of",
+    "answers": [
+     "I need two loaves of bread."
+    ],
+    "note": "Đếm bánh mì cả ổ dùng **loaf**, số nhiều là loaves."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "He told me many facts about the city. (He gave me a lot of information...)",
+    "hint": "Giữ about the city ở cuối",
+    "answers": [
+     "He gave me a lot of information about the city."
+    ],
+    "note": "**information** không thêm s."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "There are some chairs and tables in the room. (There is some...)",
+    "hint": "Dùng furniture",
+    "answers": [
+     "There is some furniture in the room."
+    ],
+    "note": "**furniture** không đếm được nên dùng there is."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi có nhiều bài tập về nhà.",
+    "hint": "a lot of",
+    "answers": [
+     "I have a lot of homework.",
+     "I have lots of homework."
+    ],
+    "note": "**homework** không thêm s."
+   },
+   {
+    "type": "translate",
+    "prompt": "Mua giúp tôi hai chai nước nhé.",
+    "hint": "bottle, please",
+    "answers": [
+     "Please buy me two bottles of water.",
+     "Please buy two bottles of water for me.",
+     "Can you buy me two bottles of water?",
+     "Could you buy me two bottles of water?"
+    ],
+    "note": "Đếm nước bằng **bottles of**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tóc anh ấy ngắn.",
+    "hint": "hair, short",
+    "answers": [
+     "His hair is short.",
+     "He has short hair."
+    ],
+    "note": "**hair** nghĩa là mái tóc thì không đếm được, dùng is."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 23,
+  "goal": "Nói về cả nhóm, từng người, một trong hai và những cái còn lại.",
+  "before": [
+   6,
+   8
+  ],
+  "next": [
+   24,
+   36
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**all / both + số nhiều. every / each / another + số ít**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Từ",
+       "Nghĩa",
+       "Đi với"
+      ],
+      "rows": [
+       [
+        "**all**",
+        "tất cả",
+        "all students, all my money"
+       ],
+       [
+        "**every**",
+        "mọi, mỗi",
+        "every student"
+       ],
+       [
+        "**each**",
+        "từng người, từng cái",
+        "each student"
+       ],
+       [
+        "**both**",
+        "cả hai",
+        "both hands"
+       ],
+       [
+        "**either**",
+        "một trong hai, cái nào cũng được",
+        "either day"
+       ],
+       [
+        "**neither**",
+        "không cái nào trong hai",
+        "neither answer"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. every và each đi với danh từ số ít** và động từ số ít."
+     },
+     {
+      "kind": "example",
+      "en": "**Every** child **needs** love.",
+      "vi": "Đứa trẻ nào cũng cần tình thương."
+     },
+     {
+      "kind": "text",
+      "text": "**2. all và both đi với số nhiều.**"
+     },
+     {
+      "kind": "example",
+      "en": "**Both** restaurants **are** good.",
+      "vi": "Cả hai nhà hàng đều ngon."
+     },
+     {
+      "kind": "text",
+      "text": "**3. another, other, the other.**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Từ",
+       "Nghĩa",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "**another** + số ít",
+        "một cái khác, thêm một cái nữa",
+        "another cup"
+       ],
+       [
+        "**other** + số nhiều",
+        "những cái khác",
+        "other people"
+       ],
+       [
+        "**the other**",
+        "cái còn lại trong hai",
+        "the other shoe"
+       ]
+      ]
+     },
+     {
+      "kind": "example",
+      "en": "I have two dogs. One is black, and **the other** is white.",
+      "vi": "Tôi có hai con chó. Một con đen, con còn lại trắng."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**one, ones** thay cho danh từ đã nhắc để khỏi lặp lại."
+     },
+     {
+      "kind": "example",
+      "en": "I like the red shirt, not the blue **one**.",
+      "vi": "Tôi thích áo đỏ, không thích áo xanh."
+     },
+     {
+      "kind": "text",
+      "text": "Trước the, my, these thì thêm **of**: both of my sisters, each of the rooms. Với all có thể bỏ of: all my friends."
+     },
+     {
+      "kind": "note",
+      "text": "**every day** (hai chữ) là mỗi ngày. **everyday** (một chữ) là tính từ, nghĩa là hằng ngày, thông thường."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "All my friends live in this area.",
+    "vi": "Tất cả bạn bè tôi sống ở khu này.",
+    "grammar": {
+     "structure": "All + my + danh từ số nhiều + V",
+     "points": [
+      "all đứng trước my",
+      "động từ chia số nhiều"
+     ]
+    },
+    "words": [
+     "friend",
+     "live",
+     "area"
+    ]
+   },
+   {
+    "en": "Every seat on the plane was full.",
+    "vi": "Ghế nào trên máy bay cũng kín.",
+    "grammar": {
+     "structure": "Every + danh từ số ít + V số ít",
+     "points": [
+      "dù nghĩa là tất cả, every vẫn đi với số ít"
+     ]
+    },
+    "words": [
+     "seat",
+     "plane",
+     "full"
+    ]
+   },
+   {
+    "en": "Can I have another piece of cake?",
+    "vi": "Cho tôi thêm một miếng bánh nữa nhé?",
+    "grammar": {
+     "structure": "Can I have + another + danh từ số ít?",
+     "points": [
+      "another nghĩa là thêm một cái nữa",
+      "another viết liền một chữ"
+     ]
+    },
+    "words": [
+     "piece",
+     "cake"
+    ]
+   },
+   {
+    "en": "Both of my brothers play soccer.",
+    "vi": "Cả hai anh em trai của tôi đều chơi bóng đá.",
+    "grammar": {
+     "structure": "Both of + my + danh từ số nhiều + V",
+     "points": [
+      "trước my cần of"
+     ]
+    },
+    "words": [
+     "brother",
+     "play",
+     "soccer"
+    ]
+   },
+   {
+    "en": "These shoes are too small. Do you have bigger ones?",
+    "vi": "Đôi này nhỏ quá. Có đôi nào lớn hơn không?",
+    "grammar": {
+     "structure": "adj + ones",
+     "points": [
+      "ones thay cho shoes, danh từ số nhiều"
+     ]
+    },
+    "words": [
+     "shoe",
+     "small",
+     "big"
+    ]
+   },
+   {
+    "en": "We can meet on either Monday or Friday.",
+    "vi": "Mình gặp thứ Hai hay thứ Sáu đều được.",
+    "grammar": {
+     "structure": "either + A + or + B",
+     "points": [
+      "either đưa ra hai lựa chọn, chọn một"
+     ]
+    },
+    "words": [
+     "meet",
+     "Monday",
+     "Friday"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Every students have a book.",
+    "right": "Every student has a book.",
+    "why": "Sau **every** là danh từ số ít và động từ số ít."
+   },
+   {
+    "wrong": "I want other cup of coffee.",
+    "right": "I want another cup of coffee.",
+    "why": "Thêm một cái nữa là **another**."
+   },
+   {
+    "wrong": "Both my parent is doctors.",
+    "right": "Both my parents are doctors.",
+    "why": "**both** đi với danh từ và động từ số nhiều."
+   },
+   {
+    "wrong": "I have two cats. One is big, another is small.",
+    "right": "I have two cats. One is big, and the other is small.",
+    "why": "Chỉ có hai thì cái còn lại là **the other**."
+   }
+  ],
+  "tip": "**every, each, another** đi với một. **all, both, other** đi với nhiều.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "___ room in this house has a window.",
+    "hint": "Mọi phòng, danh từ số ít",
+    "answers": [
+     "Every",
+     "Each"
+    ],
+    "note": "room số ít và has số ít nên dùng **Every** hoặc Each."
+   },
+   {
+    "type": "fill",
+    "prompt": "He hurt ___ his knees when he fell.",
+    "hint": "Hai đầu gối",
+    "answers": [
+     "both"
+    ],
+    "note": "Người có hai đầu gối nên dùng **both**."
+   },
+   {
+    "type": "fill",
+    "prompt": "This pen doesn't work. Do you have ___ one?",
+    "hint": "Một cái khác bất kỳ",
+    "answers": [
+     "another"
+    ],
+    "note": "Một cái khác bất kỳ là **another**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I like these cookies, but not the chocolate ___.",
+    "hint": "Thay cho cookies",
+    "answers": [
+     "ones"
+    ],
+    "note": "Thay danh từ số nhiều bằng **ones**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Tom is a doctor. His wife is a doctor. (Both Tom...)",
+    "hint": "Both A and B are",
+    "answers": [
+     "Both Tom and his wife are doctors."
+    ],
+    "note": "**both ... and** đi với động từ số nhiều."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "All the students passed. (Every student...)",
+    "hint": "Đổi sang số ít",
+    "answers": [
+     "Every student passed."
+    ],
+    "note": "Sau **every** là student số ít."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "My answer wasn't right, and your answer wasn't right. (Neither answer...)",
+    "hint": "neither + số ít + was",
+    "answers": [
+     "Neither answer was right."
+    ],
+    "note": "**neither** đã mang nghĩa phủ định nên không dùng not."
+   },
+   {
+    "type": "translate",
+    "prompt": "Mỗi học sinh có một cái bàn.",
+    "hint": "each",
+    "answers": [
+     "Each student has a desk.",
+     "Every student has a desk.",
+     "Each student has one desk.",
+     "Every student has one desk."
+    ],
+    "note": "**each** đi với động từ số ít has."
+   },
+   {
+    "type": "translate",
+    "prompt": "Những người khác đang đợi bên ngoài.",
+    "hint": "other people",
+    "answers": [
+     "Other people are waiting outside.",
+     "The other people are waiting outside.",
+     "The others are waiting outside.",
+     "Others are waiting outside."
+    ],
+    "note": "**other** đi với danh từ số nhiều."
+   },
+   {
+    "type": "translate",
+    "prompt": "Cả hai câu trả lời đều đúng.",
+    "hint": "both, correct",
+    "answers": [
+     "Both answers are correct.",
+     "Both answers are right.",
+     "Both of the answers are correct.",
+     "Both of the answers are right."
+    ],
+    "note": "**both** đi với answers số nhiều."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 24,
+  "goal": "Dùng đúng mine, myself, somebody và những từ cùng nhóm.",
+  "before": [
+   2,
+   3
+  ],
+  "next": [
+   36,
+   49
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**mine = my + danh từ. S + V + myself**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Chủ ngữ",
+       "Sở hữu",
+       "Phản thân"
+      ],
+      "rows": [
+       [
+        "I",
+        "**mine**",
+        "**myself**"
+       ],
+       [
+        "you",
+        "**yours**",
+        "**yourself, yourselves**"
+       ],
+       [
+        "he",
+        "**his**",
+        "**himself**"
+       ],
+       [
+        "she",
+        "**hers**",
+        "**herself**"
+       ],
+       [
+        "it",
+        "không dùng",
+        "**itself**"
+       ],
+       [
+        "we",
+        "**ours**",
+        "**ourselves**"
+       ],
+       [
+        "they",
+        "**theirs**",
+        "**themselves**"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. mine, yours, hers đứng một mình**, thay cho cả cụm danh từ. Không có danh từ theo sau."
+     },
+     {
+      "kind": "example",
+      "en": "This coat is not **mine**.",
+      "vi": "Áo khoác này không phải của tôi."
+     },
+     {
+      "kind": "text",
+      "text": "**2. myself, himself** khi người làm và người nhận là một."
+     },
+     {
+      "kind": "example",
+      "en": "She cut **herself** with a knife.",
+      "vi": "Cô ấy bị dao cắt vào tay."
+     },
+     {
+      "kind": "text",
+      "text": "**3. Đại từ bất định** nói về người, vật không rõ là ai, là gì."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Loại câu",
+       "Người",
+       "Vật"
+      ],
+      "rows": [
+       [
+        "khẳng định",
+        "somebody, someone",
+        "something"
+       ],
+       [
+        "câu hỏi, phủ định",
+        "anybody, anyone",
+        "anything"
+       ],
+       [
+        "nghĩa phủ định",
+        "nobody, no one",
+        "nothing"
+       ],
+       [
+        "tất cả",
+        "everybody, everyone",
+        "everything"
+       ]
+      ]
+     },
+     {
+      "kind": "example",
+      "en": "**Nobody** knows his real name.",
+      "vi": "Không ai biết tên thật của anh ấy."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**by + myself** nghĩa là một mình, không ai giúp."
+     },
+     {
+      "kind": "example",
+      "en": "He lives **by himself**.",
+      "vi": "Anh ấy sống một mình."
+     },
+     {
+      "kind": "text",
+      "text": "Tính từ đứng **sau** đại từ bất định."
+     },
+     {
+      "kind": "example",
+      "en": "I want to eat **something sweet**.",
+      "vi": "Tôi muốn ăn gì đó ngọt."
+     },
+     {
+      "kind": "note",
+      "text": "Đại từ bất định luôn đi với động từ **số ít**: Everybody **is** here. Someone **has** my keys."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "Is this pen yours or hers?",
+    "vi": "Cây bút này của bạn hay của cô ấy?",
+    "grammar": {
+     "structure": "Is + this + danh từ + yours + or + hers?",
+     "points": [
+      "yours thay cho your pen",
+      "hers không có dấu nháy"
+     ]
+    },
+    "words": [
+     "pen"
+    ]
+   },
+   {
+    "en": "The kids made this cake themselves.",
+    "vi": "Bọn trẻ tự làm cái bánh này.",
+    "grammar": {
+     "structure": "S + V2 + O + themselves",
+     "points": [
+      "themselves nhấn mạnh là tự làm, không ai giúp"
+     ]
+    },
+    "words": [
+     "kid",
+     "make",
+     "cake"
+    ]
+   },
+   {
+    "en": "Someone left a message for you.",
+    "vi": "Có ai đó để lại lời nhắn cho bạn.",
+    "grammar": {
+     "structure": "Someone + V2 + O + for + O",
+     "points": [
+      "không biết là ai nên dùng someone"
+     ]
+    },
+    "words": [
+     "someone",
+     "leave",
+     "message"
+    ]
+   },
+   {
+    "en": "I didn't buy anything at the mall.",
+    "vi": "Tôi không mua gì ở trung tâm mua sắm cả.",
+    "grammar": {
+     "structure": "S + didn't + V + anything",
+     "points": [
+      "câu phủ định nên dùng anything, không dùng nothing"
+     ]
+    },
+    "words": [
+     "buy",
+     "anything"
+    ]
+   },
+   {
+    "en": "Be careful! Don't burn yourself.",
+    "vi": "Cẩn thận! Đừng để bị bỏng.",
+    "grammar": {
+     "structure": "Don't + V + yourself",
+     "points": [
+      "người nghe là một người nên dùng yourself",
+      "nhiều người thì dùng yourselves"
+     ]
+    },
+    "words": [
+     "careful",
+     "burn"
+    ]
+   },
+   {
+    "en": "Everyone in my office speaks English.",
+    "vi": "Mọi người trong văn phòng tôi đều nói tiếng Anh.",
+    "grammar": {
+     "structure": "Everyone + V-s + O",
+     "points": [
+      "everyone tính là số ít nên động từ thêm s"
+     ]
+    },
+    "words": [
+     "everyone",
+     "office",
+     "speak"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "This is mine book.",
+    "right": "This is my book.",
+    "why": "Trước danh từ dùng **my**. mine đứng một mình."
+   },
+   {
+    "wrong": "I don't know nobody here.",
+    "right": "I don't know anybody here.",
+    "why": "Đã có **don't** thì dùng anybody, không phủ định hai lần."
+   },
+   {
+    "wrong": "Everybody are happy.",
+    "right": "Everybody is happy.",
+    "why": "**everybody** đi với động từ số ít."
+   },
+   {
+    "wrong": "He washed hisself.",
+    "right": "He washed himself.",
+    "why": "Dạng đúng là **himself**."
+   }
+  ],
+  "tip": "Có danh từ phía sau thì dùng **my, your**. Không có thì dùng **mine, yours**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "That's not my umbrella. ___ is blue. (I)",
+    "hint": "Thay cho my umbrella",
+    "answers": [
+     "Mine"
+    ],
+    "note": "Đứng một mình thay cho my umbrella nên dùng **mine**."
+   },
+   {
+    "type": "fill",
+    "prompt": "He looked at ___ in the mirror.",
+    "hint": "Tự nhìn mình",
+    "answers": [
+     "himself"
+    ],
+    "note": "Người nhìn và người được nhìn là một nên dùng **himself**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Is there ___ in the kitchen? I hear a noise.",
+    "hint": "Người, trong câu hỏi",
+    "answers": [
+     "anyone",
+     "anybody",
+     "someone",
+     "somebody"
+    ],
+    "note": "Hỏi về người thì dùng **anyone** hoặc anybody."
+   },
+   {
+    "type": "fill",
+    "prompt": "I'm so bored. There's ___ to do here.",
+    "hint": "Không có việc gì cả",
+    "answers": [
+     "nothing"
+    ],
+    "note": "Động từ khẳng định, nghĩa phủ định nên dùng **nothing**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "This house belongs to them. (This house is...)",
+    "hint": "Dùng đại từ sở hữu",
+    "answers": [
+     "This house is theirs."
+    ],
+    "note": "của họ, đứng một mình là **theirs**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "She lives alone. (She lives by...)",
+    "hint": "alone bằng by + phản thân",
+    "answers": [
+     "She lives by herself."
+    ],
+    "note": "alone đồng nghĩa với **by herself**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "There was nobody at home. (There wasn't...)",
+    "hint": "not + any",
+    "answers": [
+     "There wasn't anybody at home.",
+     "There wasn't anyone at home."
+    ],
+    "note": "Có not thì nobody đổi thành **anybody**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Có điều gì đó không ổn.",
+    "hint": "something, wrong",
+    "answers": [
+     "Something is wrong.",
+     "There is something wrong."
+    ],
+    "note": "**something** đi với is, tính từ đứng sau."
+   },
+   {
+    "type": "translate",
+    "prompt": "Chúng tôi tự sơn căn nhà. (đã xong)",
+    "hint": "paint, ourselves",
+    "answers": [
+     "We painted the house ourselves.",
+     "We painted our house ourselves.",
+     "We painted the house by ourselves."
+    ],
+    "note": "Tự làm thì thêm **ourselves**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Xe của anh ấy đỏ, còn xe của tôi trắng.",
+    "hint": "his car, mine",
+    "answers": [
+     "His car is red, and mine is white.",
+     "His car is red, but mine is white.",
+     "His car is red and my car is white."
+    ],
+    "note": "**mine** thay cho my car để khỏi lặp."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 25,
+  "goal": "Biết khi nào dùng the và khi nào không dùng mạo từ nào.",
+  "before": [
+   5,
+   22
+  ],
+  "next": [
+   48
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**the + danh từ đã xác định. Không mạo từ + điều nói chung**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Dùng the",
+       "Không dùng mạo từ"
+      ],
+      "rows": [
+       [
+        "đã nhắc hoặc đã rõ: **the** key",
+        "nói chung: I like **music**."
+       ],
+       [
+        "chỉ có một: **the** sun, **the** world",
+        "tên người, thành phố: **Boston**"
+       ],
+       [
+        "so sánh nhất: **the** best",
+        "bữa ăn: have **lunch**"
+       ],
+       [
+        "sông, biển: **the** Pacific",
+        "môn học, môn thể thao: play **tennis**"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Nói chung thì không dùng the.** Nói về cái cụ thể thì dùng the."
+     },
+     {
+      "kind": "example",
+      "en": "**Dogs** are friendly.",
+      "vi": "Chó là loài thân thiện."
+     },
+     {
+      "kind": "example",
+      "en": "**The dogs** next door are noisy.",
+      "vi": "Mấy con chó nhà bên ồn ào."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Tên nước thường không có the**, trừ tên có States, Kingdom hoặc ở số nhiều."
+     },
+     {
+      "kind": "example",
+      "en": "She moved from Vietnam to **the United States**.",
+      "vi": "Cô ấy chuyển từ Việt Nam sang Mỹ."
+     },
+     {
+      "kind": "text",
+      "text": "**3. Nhạc cụ đi với the**, còn môn thể thao thì không."
+     },
+     {
+      "kind": "example",
+      "en": "He plays **the guitar** and **basketball**.",
+      "vi": "Anh ấy chơi ghi ta và bóng rổ."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Một số nơi không có the khi nói về **mục đích chính** của nơi đó."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Không có the",
+       "Có the"
+      ],
+      "rows": [
+       [
+        "go to **school** (đi học)",
+        "go to **the school** (tới tòa nhà trường)"
+       ],
+       [
+        "in **bed** (đang ngủ, nằm nghỉ)",
+        "on **the bed** (trên cái giường đó)"
+       ],
+       [
+        "in **prison** (ở tù)",
+        "visit **the prison** (tới thăm nhà tù)"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Người Mỹ nói **in the hospital** cho cả bệnh nhân và người tới thăm."
+     },
+     {
+      "kind": "note",
+      "text": "Các cụm nên thuộc: **the** morning, **the** movies, **the** radio, nhưng **watch TV**, **at** night, **by** bus."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "The sky is very clear tonight.",
+    "vi": "Tối nay bầu trời rất quang.",
+    "grammar": {
+     "structure": "The + vật duy nhất + be + tính từ",
+     "points": [
+      "bầu trời chỉ có một nên dùng the"
+     ]
+    },
+    "words": [
+     "sky",
+     "clear",
+     "tonight"
+    ]
+   },
+   {
+    "en": "I have breakfast at six.",
+    "vi": "Tôi ăn sáng lúc sáu giờ.",
+    "grammar": {
+     "structure": "S + have + bữa ăn + at + giờ",
+     "points": [
+      "tên bữa ăn không đi với the"
+     ]
+    },
+    "words": [
+     "breakfast"
+    ]
+   },
+   {
+    "en": "My favorite subject is history.",
+    "vi": "Môn học tôi thích nhất là lịch sử.",
+    "grammar": {
+     "structure": "S + be + môn học",
+     "points": [
+      "tên môn học không có mạo từ"
+     ]
+    },
+    "words": [
+     "favorite",
+     "subject",
+     "history"
+    ]
+   },
+   {
+    "en": "The coffee at this cafe is terrible.",
+    "vi": "Cà phê ở quán này dở tệ.",
+    "grammar": {
+     "structure": "The + danh từ + at + nơi chốn + be + tính từ",
+     "points": [
+      "chỉ rõ cà phê của quán này nên dùng the",
+      "nói cà phê nói chung thì không có the"
+     ]
+    },
+    "words": [
+     "coffee",
+     "cafe",
+     "terrible"
+    ]
+   },
+   {
+    "en": "Children need sleep.",
+    "vi": "Trẻ con cần ngủ.",
+    "grammar": {
+     "structure": "S + V + O",
+     "points": [
+      "nói chung về mọi đứa trẻ nên không có the"
+     ]
+    },
+    "words": [
+     "child",
+     "need",
+     "sleep"
+    ]
+   },
+   {
+    "en": "We drove across the desert.",
+    "vi": "Chúng tôi lái xe băng qua sa mạc.",
+    "grammar": {
+     "structure": "S + V2 + across + the + danh từ",
+     "points": [
+      "người nghe hiểu là sa mạc nào nên dùng the"
+     ]
+    },
+    "words": [
+     "drive",
+     "desert"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "The life is short.",
+    "right": "Life is short.",
+    "why": "Nói chung về cuộc đời thì không dùng **the**."
+   },
+   {
+    "wrong": "I had the lunch with Amy.",
+    "right": "I had lunch with Amy.",
+    "why": "Bữa ăn không đi với **the**."
+   },
+   {
+    "wrong": "He lives in United States.",
+    "right": "He lives in the United States.",
+    "why": "Tên nước có States phải có **the**."
+   },
+   {
+    "wrong": "She goes to the work by the bus.",
+    "right": "She goes to work by bus.",
+    "why": "**go to work** và **by bus** là cụm cố định, không có the."
+   }
+  ],
+  "tip": "Hỏi \"cái nào?\". Trả lời được thì dùng **the**. Nếu là \"nói chung thôi\" thì **bỏ mạo từ**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "___ moon goes around the earth.",
+    "hint": "Chỉ có một",
+    "answers": [
+     "The"
+    ],
+    "note": "Mặt trăng chỉ có một nên dùng **the**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Can you play ___ piano?",
+    "hint": "Nhạc cụ",
+    "answers": [
+     "the"
+    ],
+    "note": "Nhạc cụ đi với **the**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Please turn off ___ TV. Nobody is watching it.",
+    "hint": "Cả hai đều biết cái nào",
+    "answers": [
+     "the"
+    ],
+    "note": "Đang nói cái TV ở ngay đó nên dùng **the**."
+   },
+   {
+    "type": "fill",
+    "prompt": "We need ___ new car. This one is too old.",
+    "hint": "Một chiếc bất kỳ, chưa xác định",
+    "answers": [
+     "a"
+    ],
+    "note": "Chưa biết là xe nào nên dùng **a**, không dùng the."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "She is a fan of all kinds of music. (She loves...)",
+    "hint": "Nói chung về âm nhạc",
+    "answers": [
+     "She loves music.",
+     "She loves all kinds of music."
+    ],
+    "note": "Nói chung thì **music** không có the."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "We went by car to the beach. (We drove...)",
+    "hint": "Giữ the trước beach",
+    "answers": [
+     "We drove to the beach."
+    ],
+    "note": "**the beach** là cụm quen dùng với the."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "It is a school day, but he is sleeping. (He is in...)",
+    "hint": "in + bed",
+    "answers": [
+     "He is in bed.",
+     "He is in bed, but it is a school day."
+    ],
+    "note": "Đang nằm nghỉ, ngủ thì nói **in bed**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi không ăn thịt bò.",
+    "hint": "beef",
+    "answers": [
+     "I don't eat beef."
+    ],
+    "note": "Nói chung về một loại thức ăn thì không dùng **the**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Mặt trời mọc ở phía đông.",
+    "hint": "rise, east",
+    "answers": [
+     "The sun rises in the east."
+    ],
+    "note": "Mặt trời chỉ có một và các hướng cũng đi với **the**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tiền trên bàn là của tôi.",
+    "hint": "the money, mine",
+    "answers": [
+     "The money on the table is mine.",
+     "The money on the desk is mine."
+    ],
+    "note": "Chỉ rõ tiền ở trên bàn nên dùng **the**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

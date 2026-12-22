@@ -2,14 +2,15 @@ import { ImageOff } from 'lucide-react'
 import { useState } from 'react'
 import type { SenseImage, WordSense } from '../../lib/types'
 
-/** Hình của nghĩa, hoặc ô giữ chỗ gọn khi chưa có hình hay không tải được. */
+/** Hình của nghĩa. Chưa có hình thì không hiện gì. */
 function Picture({ collectionId, image }: { collectionId: string; image: SenseImage }) {
   const [failed, setFailed] = useState(false)
-  if (!image.src || failed)
+  if (!image.src) return null
+  if (failed)
     return (
       <div className="flex min-h-14 items-center justify-center gap-2 rounded-xl border border-dashed border-line px-3 text-sm text-muted sm:min-h-32 sm:w-44 sm:flex-col">
         <ImageOff className="size-5" aria-hidden="true" />
-        {failed ? 'Không tải được hình' : 'Chưa có hình'}
+        Không tải được hình
       </div>
     )
   return (

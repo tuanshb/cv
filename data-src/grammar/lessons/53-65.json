@@ -1,0 +1,2846 @@
+[
+ {
+  "id": 53,
+  "goal": "Nói càng ... càng ..., ngày càng ..., gấp mấy lần và chỉnh mức độ so sánh.",
+  "before": [
+   19,
+   20,
+   29
+  ],
+  "next": [
+   79
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**The + so sánh hơn + S + V, the + so sánh hơn + S + V**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Kiểu so sánh",
+       "Khung",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "càng ... càng",
+        "the er, the er",
+        "**The older** I get, **the happier** I am."
+       ],
+       [
+        "ngày càng",
+        "er **and** er; **more and more** + adj",
+        "It is getting **colder and colder**."
+       ],
+       [
+        "gấp mấy lần",
+        "số lần + **as** + adj + **as**",
+        "This is **twice as big as** that."
+       ],
+       [
+        "chỉnh mức độ",
+        "much, far, a little, slightly + so sánh hơn",
+        "It is **far better**."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. The more ..., the more ...** Hai vế đều bắt đầu bằng the. Động từ không đảo."
+     },
+     {
+      "kind": "example",
+      "en": "**The more** you practice, **the better** you play.",
+      "vi": "Càng luyện nhiều, bạn chơi càng hay."
+     },
+     {
+      "kind": "text",
+      "text": "**2. ngày càng**: từ ngắn thì lặp lại hai lần có er, từ dài thì dùng more and more."
+     },
+     {
+      "kind": "example",
+      "en": "Houses are getting **more and more expensive**.",
+      "vi": "Nhà ngày càng đắt."
+     },
+     {
+      "kind": "text",
+      "text": "**3. gấp mấy lần**: twice, three times, half đứng trước as."
+     },
+     {
+      "kind": "example",
+      "en": "Gas costs **three times as much as** it did in 1990.",
+      "vi": "Giá xăng gấp ba lần năm 1990."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**much, far, a lot, even, a little, slightly** đi với so sánh hơn. **by far** đi với so sánh nhất."
+     },
+     {
+      "kind": "example",
+      "en": "She is **by far the best** player on the team.",
+      "vi": "Cô ấy giỏi hơn hẳn mọi người trong đội."
+     },
+     {
+      "kind": "text",
+      "text": "**even** nghĩa là thậm chí còn: Today is even hotter than yesterday."
+     },
+     {
+      "kind": "text",
+      "text": "Vế có danh từ thì danh từ đứng ngay sau more, fewer, less."
+     },
+     {
+      "kind": "example",
+      "en": "**The more money** he makes, **the less time** he has.",
+      "vi": "Càng kiếm nhiều tiền, anh ấy càng ít thời gian."
+     },
+     {
+      "kind": "note",
+      "text": "Cụm rút gọn hay nghe: **The sooner, the better** (càng sớm càng tốt), **The more, the merrier** (càng đông càng vui)."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "The harder you work, the more you learn.",
+    "vi": "Càng làm chăm, bạn càng học được nhiều.",
+    "grammar": {
+     "structure": "The + adv-er + S + V, the + more + S + V",
+     "points": [
+      "mỗi vế vẫn đủ chủ ngữ và động từ",
+      "hai vế ngăn bằng dấu phẩy"
+     ]
+    },
+    "words": [
+     "hard",
+     "work",
+     "learn"
+    ]
+   },
+   {
+    "en": "My son is getting taller and taller.",
+    "vi": "Con trai tôi ngày càng cao.",
+    "grammar": {
+     "structure": "S + be + getting + adj-er + and + adj-er",
+     "points": [
+      "tall ngắn nên lặp lại taller"
+     ]
+    },
+    "words": [
+     "son",
+     "tall"
+    ]
+   },
+   {
+    "en": "Their house is twice as large as ours.",
+    "vi": "Nhà họ lớn gấp đôi nhà chúng tôi.",
+    "grammar": {
+     "structure": "S + be + twice + as + adj + as + O",
+     "points": [
+      "giữa hai chữ as là dạng gốc large"
+     ]
+    },
+    "words": [
+     "house",
+     "twice",
+     "large"
+    ]
+   },
+   {
+    "en": "The second half was even more exciting.",
+    "vi": "Hiệp hai còn hấp dẫn hơn nữa.",
+    "grammar": {
+     "structure": "S + be + even + more + adj",
+     "points": [
+      "even nhấn mạnh mức hơn thêm một bậc"
+     ]
+    },
+    "words": [
+     "half",
+     "even",
+     "exciting"
+    ]
+   },
+   {
+    "en": "More and more people are working from home.",
+    "vi": "Ngày càng nhiều người làm việc ở nhà.",
+    "grammar": {
+     "structure": "More and more + danh từ + V",
+     "points": [
+      "more and more đứng trước danh từ được"
+     ]
+    },
+    "words": [
+     "people",
+     "work",
+     "home"
+    ]
+   },
+   {
+    "en": "The longer we waited, the angrier he got.",
+    "vi": "Càng đợi lâu, anh ấy càng tức.",
+    "grammar": {
+     "structure": "The + adv-er + S + V-ed, the + adj-er + S + V2",
+     "points": [
+      "angry đổi thành angrier",
+      "got nghĩa là trở nên"
+     ]
+    },
+    "words": [
+     "long",
+     "wait",
+     "angry"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "The more you read, you know more.",
+    "right": "The more you read, the more you know.",
+    "why": "Vế sau cũng phải bắt đầu bằng **the more**."
+   },
+   {
+    "wrong": "It is getting more and more cold.",
+    "right": "It is getting colder and colder.",
+    "why": "**cold** ngắn nên lặp lại colder."
+   },
+   {
+    "wrong": "She is very taller than me.",
+    "right": "She is much taller than me.",
+    "why": "Trước so sánh hơn dùng **much**, không dùng very."
+   },
+   {
+    "wrong": "This box is three times as heavier as that one.",
+    "right": "This box is three times as heavy as that one.",
+    "why": "Giữa **as ... as** là dạng gốc."
+   }
+  ],
+  "tip": "**The ... er, the ... er**: hai chữ the, hai so sánh hơn, một dấu phẩy.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "The earlier we leave, the ___ we will arrive. (soon)",
+    "hint": "So sánh hơn của soon",
+    "answers": [
+     "sooner"
+    ],
+    "note": "Vế sau cũng dùng so sánh hơn: **the sooner**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Life is getting ___ and more stressful.",
+    "hint": "Tính từ dài, ngày càng",
+    "answers": [
+     "more"
+    ],
+    "note": "Tính từ dài dùng **more and more**."
+   },
+   {
+    "type": "fill",
+    "prompt": "This rope is three ___ as long as that one.",
+    "hint": "Gấp ba lần",
+    "answers": [
+     "times"
+    ],
+    "note": "Gấp mấy lần dùng **times** sau số."
+   },
+   {
+    "type": "fill",
+    "prompt": "She is by ___ the smartest person I know.",
+    "hint": "Nhấn mạnh so sánh nhất",
+    "answers": [
+     "far"
+    ],
+    "note": "Cụm nhấn mạnh so sánh nhất là **by far**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "If you eat less sugar, you will feel better. (The less sugar...)",
+    "hint": "the less ..., the better ...",
+    "answers": [
+     "The less sugar you eat, the better you will feel.",
+     "The less sugar you eat, the better you feel."
+    ],
+    "note": "Danh từ sugar đứng ngay sau **less**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "My salary is $2,000. Her salary is $4,000. (Her salary is twice...)",
+    "hint": "twice as + adj + as",
+    "answers": [
+     "Her salary is twice as high as mine.",
+     "Her salary is twice as big as mine.",
+     "Her salary is twice as much as mine.",
+     "Her salary is twice as high as my salary."
+    ],
+    "note": "Gấp đôi là **twice as ... as**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The noise became louder every minute. (The noise got...)",
+    "hint": "louder and louder",
+    "answers": [
+     "The noise got louder and louder.",
+     "The noise got louder and louder every minute."
+    ],
+    "note": "Ngày càng to thì lặp lại **louder and louder**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Càng nhiều càng tốt.",
+    "hint": "the more",
+    "answers": [
+     "The more, the better."
+    ],
+    "note": "Cụm rút gọn, bỏ chủ ngữ và động từ."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tiếng Anh của bạn ngày càng tốt hơn.",
+    "hint": "get, better and better",
+    "answers": [
+     "Your English is getting better and better.",
+     "Your English keeps getting better and better."
+    ],
+    "note": "Ngày càng tốt là **better and better**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Càng già, ông ấy càng im lặng.",
+    "hint": "old, quiet",
+    "answers": [
+     "The older he gets, the quieter he becomes.",
+     "The older he gets, the quieter he is.",
+     "The older he gets, the quieter he gets.",
+     "The older he got, the quieter he became."
+    ],
+    "note": "Hai vế đều có **the** + so sánh hơn."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 59,
+  "goal": "Chia động từ đúng với each, neither, none, either ... or và danh từ tập hợp.",
+  "before": [
+   23,
+   36,
+   49
+  ],
+  "next": [
+   69
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**either A or B, neither A nor B: động từ theo B**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Chủ ngữ",
+       "Động từ",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "each of, every one of",
+        "số ít",
+        "**Each of** the boys **has** a key."
+       ],
+       [
+        "either of, neither of",
+        "số ít (chuẩn viết)",
+        "**Neither of** them **is** ready."
+       ],
+       [
+        "none of + không đếm được",
+        "số ít",
+        "**None of** the food **was** left."
+       ],
+       [
+        "none of + số nhiều",
+        "số nhiều hoặc số ít",
+        "**None of** my friends **are** here."
+       ],
+       [
+        "A **as well as** B",
+        "theo A",
+        "The boss, **as well as** his staff, **was** late."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. either ... or, neither ... nor, not only ... but also**: chia theo danh từ gần động từ nhất."
+     },
+     {
+      "kind": "example",
+      "en": "Either the kids or **their father is** lying.",
+      "vi": "Hoặc bọn trẻ hoặc bố chúng đang nói dối."
+     },
+     {
+      "kind": "text",
+      "text": "**2. all of, some of, most of, half of, phần trăm**: nhìn danh từ sau of."
+     },
+     {
+      "kind": "example",
+      "en": "Most of the **water is** clean.",
+      "vi": "Phần lớn nước là sạch."
+     },
+     {
+      "kind": "example",
+      "en": "Most of the **students are** from Asia.",
+      "vi": "Phần lớn sinh viên đến từ châu Á."
+     },
+     {
+      "kind": "text",
+      "text": "**3. along with, together with, as well as** không làm chủ ngữ thành số nhiều."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**Danh từ tập hợp** như team, family, staff, government: người Mỹ dùng số ít."
+     },
+     {
+      "kind": "example",
+      "en": "The **team is** playing well this season.",
+      "vi": "Mùa này đội chơi tốt."
+     },
+     {
+      "kind": "text",
+      "text": "**a number of** đi với số nhiều, **the number of** đi với số ít."
+     },
+     {
+      "kind": "text",
+      "text": "**There is / are** chia theo danh từ đứng ngay sau nó."
+     },
+     {
+      "kind": "example",
+      "en": "There **is a lamp** and two books on the shelf.",
+      "vi": "Trên kệ có một cái đèn và hai quyển sách."
+     },
+     {
+      "kind": "text",
+      "text": "**one of the + số nhiều + who** thì động từ sau who theo danh từ số nhiều: He is one of the people who **work** here."
+     },
+     {
+      "kind": "note",
+      "text": "Khi nói chuyện, nhiều người Mỹ dùng số nhiều với **neither of**: Neither of them are ready. Trong bài thi và văn viết, hãy dùng số ít."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "Each of the rooms has its own bathroom.",
+    "vi": "Mỗi phòng đều có phòng tắm riêng.",
+    "grammar": {
+     "structure": "Each of + danh từ số nhiều + has",
+     "points": [
+      "chủ ngữ là each nên dùng has, không theo rooms"
+     ]
+    },
+    "words": [
+     "room",
+     "bathroom"
+    ]
+   },
+   {
+    "en": "Neither my parents nor my sister likes fish.",
+    "vi": "Cả bố mẹ lẫn chị tôi đều không thích cá.",
+    "grammar": {
+     "structure": "Neither + A + nor + B + V theo B",
+     "points": [
+      "sister gần động từ nhất và là số ít nên likes có s"
+     ]
+    },
+    "words": [
+     "parent",
+     "sister",
+     "fish"
+    ]
+   },
+   {
+    "en": "Half of the money was stolen.",
+    "vi": "Một nửa số tiền bị lấy trộm.",
+    "grammar": {
+     "structure": "Half of + danh từ + V",
+     "points": [
+      "sau of là money không đếm được nên dùng was"
+     ]
+    },
+    "words": [
+     "half",
+     "money",
+     "steal"
+    ]
+   },
+   {
+    "en": "The singer, along with her band, is on tour.",
+    "vi": "Cô ca sĩ cùng ban nhạc đang đi lưu diễn.",
+    "grammar": {
+     "structure": "S + along with + danh từ + V theo S",
+     "points": [
+      "chủ ngữ chính là singer nên dùng is"
+     ]
+    },
+    "words": [
+     "singer",
+     "band",
+     "tour"
+    ]
+   },
+   {
+    "en": "None of the information was useful.",
+    "vi": "Không có thông tin nào có ích.",
+    "grammar": {
+     "structure": "None of + danh từ không đếm được + V số ít",
+     "points": [
+      "information không đếm được nên dùng was"
+     ]
+    },
+    "words": [
+     "none",
+     "information",
+     "useful"
+    ]
+   },
+   {
+    "en": "Not only the students but also the teacher was surprised.",
+    "vi": "Không chỉ học sinh mà cả giáo viên cũng ngạc nhiên.",
+    "grammar": {
+     "structure": "Not only + A + but also + B + V theo B",
+     "points": [
+      "teacher gần động từ nhất nên dùng was"
+     ]
+    },
+    "words": [
+     "student",
+     "teacher",
+     "surprised"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Each of the players have a number.",
+    "right": "Each of the players has a number.",
+    "why": "**each of** đi với số ít."
+   },
+   {
+    "wrong": "Either my brothers or my dad are driving.",
+    "right": "Either my brothers or my dad is driving.",
+    "why": "Động từ theo **my dad**, gần nhất và là số ít."
+   },
+   {
+    "wrong": "The manager, as well as two workers, were hurt.",
+    "right": "The manager, as well as two workers, was hurt.",
+    "why": "**as well as** không đổi số của chủ ngữ manager."
+   },
+   {
+    "wrong": "Two thirds of the cake are gone.",
+    "right": "Two thirds of the cake is gone.",
+    "why": "Sau of là **the cake**, số ít."
+   }
+  ],
+  "tip": "**or, nor** nhìn danh từ **gần nhất**. **of** với phân số nhìn danh từ **sau of**. **each** luôn một.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "Neither the driver nor the passengers ___ hurt yesterday. (be)",
+    "hint": "Danh từ gần động từ là passengers",
+    "answers": [
+     "were"
+    ],
+    "note": "Động từ theo **passengers**, số nhiều, quá khứ."
+   },
+   {
+    "type": "fill",
+    "prompt": "Some of the furniture ___ very old, so we want to sell it. (be)",
+    "hint": "furniture không đếm được, hiện tại",
+    "answers": [
+     "is"
+    ],
+    "note": "furniture không đếm được nên dùng **is**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Every one of these answers ___ wrong. (be, hiện tại)",
+    "hint": "every one là số ít",
+    "answers": [
+     "is"
+    ],
+    "note": "**every one of** đi với số ít."
+   },
+   {
+    "type": "fill",
+    "prompt": "Most of my coworkers ___ to work by train. (go)",
+    "hint": "coworkers là số nhiều",
+    "answers": [
+     "go"
+    ],
+    "note": "Sau of là coworkers số nhiều nên **go** không thêm es."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The coach is angry. The players are angry, too. (The coach, as well as the players...)",
+    "hint": "Động từ theo the coach",
+    "answers": [
+     "The coach, as well as the players, is angry."
+    ],
+    "note": "Chủ ngữ chính là **the coach** nên dùng is."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "My aunt doesn't smoke. My uncles don't smoke. (Neither my aunt nor my uncles...)",
+    "hint": "Động từ theo uncles",
+    "answers": [
+     "Neither my aunt nor my uncles smoke."
+    ],
+    "note": "Động từ theo **uncles** số nhiều nên không thêm s."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "All the boys have lockers. (Each of the boys...)",
+    "hint": "Đổi sang số ít",
+    "answers": [
+     "Each of the boys has a locker."
+    ],
+    "note": "**each of** đi với has."
+   },
+   {
+    "type": "translate",
+    "prompt": "Không ai trong hai người họ biết sự thật.",
+    "hint": "neither of them, the truth",
+    "answers": [
+     "Neither of them knows the truth.",
+     "Neither of them know the truth.",
+     "Neither of them knew the truth."
+    ],
+    "note": "Văn viết dùng số ít: **knows**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Phần lớn thức ăn đã nguội.",
+    "hint": "most of, cold",
+    "answers": [
+     "Most of the food is cold.",
+     "Most of the food was cold.",
+     "Most of the food has gone cold."
+    ],
+    "note": "food không đếm được nên dùng **is**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Hoặc bạn hoặc anh ấy phải ở lại.",
+    "hint": "either ... or, have to",
+    "answers": [
+     "Either you or he has to stay.",
+     "Either you or he must stay.",
+     "Either you or he needs to stay."
+    ],
+    "note": "Động từ theo **he** nên dùng has to."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 60,
+  "goal": "Phân biệt stop doing với stop to do và các động từ đổi nghĩa tương tự.",
+  "before": [
+   37,
+   58
+  ],
+  "next": [
+   61
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**V + V-ing: việc đã, đang có. V + to V: việc sẽ làm, mục đích**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Động từ",
+       "+ V-ing",
+       "+ to V"
+      ],
+      "rows": [
+       [
+        "**stop**",
+        "ngừng hẳn việc đó",
+        "dừng lại để làm việc khác"
+       ],
+       [
+        "**remember**",
+        "nhớ là đã làm",
+        "nhớ phải làm"
+       ],
+       [
+        "**forget**",
+        "quên là đã làm",
+        "quên không làm"
+       ],
+       [
+        "**try**",
+        "thử xem sao",
+        "cố gắng"
+       ],
+       [
+        "**regret**",
+        "hối tiếc đã làm",
+        "tiếc phải báo tin"
+       ],
+       [
+        "**mean**",
+        "có nghĩa là, kéo theo",
+        "có ý định"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. stop.**"
+     },
+     {
+      "kind": "example",
+      "en": "He **stopped smoking** last year.",
+      "vi": "Anh ấy bỏ thuốc năm ngoái."
+     },
+     {
+      "kind": "example",
+      "en": "We **stopped to get** gas.",
+      "vi": "Chúng tôi dừng lại để đổ xăng."
+     },
+     {
+      "kind": "text",
+      "text": "**2. remember, forget.**"
+     },
+     {
+      "kind": "example",
+      "en": "I **remember locking** the car.",
+      "vi": "Tôi nhớ là đã khóa xe."
+     },
+     {
+      "kind": "example",
+      "en": "**Remember to lock** the car.",
+      "vi": "Nhớ khóa xe nhé."
+     },
+     {
+      "kind": "text",
+      "text": "**3. try.**"
+     },
+     {
+      "kind": "example",
+      "en": "**Try restarting** the computer.",
+      "vi": "Thử khởi động lại máy xem."
+     },
+     {
+      "kind": "example",
+      "en": "I **tried to open** the jar, but I couldn't.",
+      "vi": "Tôi cố mở cái lọ nhưng không được."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Các cụm luôn đi với **V-ing**."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Cụm",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "**look forward to** + V-ing",
+        "mong chờ"
+       ],
+       [
+        "**can't help** + V-ing",
+        "không nhịn được"
+       ],
+       [
+        "**be worth** + V-ing",
+        "đáng để"
+       ],
+       [
+        "**have trouble** + V-ing",
+        "gặp khó khăn khi"
+       ],
+       [
+        "**spend time** + V-ing",
+        "dành thời gian"
+       ],
+       [
+        "**feel like** + V-ing",
+        "muốn, có hứng"
+       ]
+      ]
+     },
+     {
+      "kind": "example",
+      "en": "I **don't feel like cooking** tonight.",
+      "vi": "Tối nay tôi không muốn nấu ăn."
+     },
+     {
+      "kind": "note",
+      "text": "Trong **look forward to**, chữ to là giới từ: I look forward to **hearing** from you."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "Please stop making that noise.",
+    "vi": "Làm ơn đừng gây tiếng ồn đó nữa.",
+    "grammar": {
+     "structure": "stop + V-ing",
+     "points": [
+      "ngừng hẳn việc đang làm nên dùng V-ing"
+     ]
+    },
+    "words": [
+     "stop",
+     "noise"
+    ]
+   },
+   {
+    "en": "She stopped to talk to a neighbor.",
+    "vi": "Cô ấy dừng lại để nói chuyện với hàng xóm.",
+    "grammar": {
+     "structure": "S + stopped + to V",
+     "points": [
+      "to talk là mục đích của việc dừng lại"
+     ]
+    },
+    "words": [
+     "stop",
+     "talk",
+     "neighbor"
+    ]
+   },
+   {
+    "en": "Don't forget to feed the cat.",
+    "vi": "Đừng quên cho mèo ăn.",
+    "grammar": {
+     "structure": "Don't forget + to V",
+     "points": [
+      "nhắc việc cần làm nên dùng to V"
+     ]
+    },
+    "words": [
+     "forget",
+     "feed",
+     "cat"
+    ]
+   },
+   {
+    "en": "I'll never forget meeting you.",
+    "vi": "Tôi sẽ không bao giờ quên lần gặp bạn.",
+    "grammar": {
+     "structure": "S + will never forget + V-ing",
+     "points": [
+      "việc gặp đã xảy ra rồi"
+     ]
+    },
+    "words": [
+     "never",
+     "forget",
+     "meet"
+    ]
+   },
+   {
+    "en": "That museum is worth visiting.",
+    "vi": "Bảo tàng đó đáng để tham quan.",
+    "grammar": {
+     "structure": "S + be + worth + V-ing",
+     "points": [
+      "sau worth luôn là V-ing"
+     ]
+    },
+    "words": [
+     "museum",
+     "worth",
+     "visit"
+    ]
+   },
+   {
+    "en": "We had trouble finding the hotel.",
+    "vi": "Chúng tôi vất vả mới tìm ra khách sạn.",
+    "grammar": {
+     "structure": "S + had trouble + V-ing",
+     "points": [
+      "không có giới từ giữa trouble và V-ing"
+     ]
+    },
+    "words": [
+     "trouble",
+     "find",
+     "hotel"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "We look forward to meet her.",
+    "right": "We look forward to meeting her.",
+    "why": "**to** ở đây là giới từ nên dùng V-ing."
+   },
+   {
+    "wrong": "He stopped to smoke in 2010. (bỏ thuốc)",
+    "right": "He stopped smoking in 2010.",
+    "why": "Bỏ hẳn thì dùng **stop + V-ing**."
+   },
+   {
+    "wrong": "Remember calling Mom tomorrow.",
+    "right": "Remember to call Mom tomorrow.",
+    "why": "Việc chưa làm thì dùng **to V**."
+   },
+   {
+    "wrong": "I can't help to laugh.",
+    "right": "I can't help laughing.",
+    "why": "**can't help** đi với V-ing."
+   }
+  ],
+  "tip": "**V-ing nhìn lại** việc đã có. **to V nhìn tới** việc sẽ làm.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "I'm sure I paid. I remember ___ you the cash. (give)",
+    "hint": "Việc đã làm",
+    "answers": [
+     "giving"
+    ],
+    "note": "Nhớ là đã làm nên dùng **V-ing**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Did you remember ___ some milk? (buy)",
+    "hint": "Việc cần làm",
+    "answers": [
+     "to buy"
+    ],
+    "note": "Nhớ phải làm nên dùng **to V**."
+   },
+   {
+    "type": "fill",
+    "prompt": "If the door is stuck, try ___ it harder. (push)",
+    "hint": "Thử một cách",
+    "answers": [
+     "pushing",
+     "to push"
+    ],
+    "note": "Thử một cách xem sao thì dùng **V-ing**."
+   },
+   {
+    "type": "fill",
+    "prompt": "He spends hours ___ video games. (play)",
+    "hint": "Sau spend + thời gian",
+    "answers": [
+     "playing"
+    ],
+    "note": "**spend time** đi với V-ing."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "She doesn't eat meat now, but she did before. (She stopped...)",
+    "hint": "Ngừng hẳn",
+    "answers": [
+     "She stopped eating meat."
+    ],
+    "note": "Ngừng hẳn việc ăn thịt dùng **stop + V-ing**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I wanted to rest, so I stopped the car. (I stopped...)",
+    "hint": "Mục đích của việc dừng",
+    "answers": [
+     "I stopped to rest.",
+     "I stopped the car to rest."
+    ],
+    "note": "Dừng để làm việc khác dùng **stop + to V**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "It is a good idea to read this book. (This book is worth...)",
+    "hint": "worth + V-ing",
+    "answers": [
+     "This book is worth reading."
+    ],
+    "note": "Sau **worth** dùng V-ing."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi quên gửi email rồi.",
+    "hint": "send the email",
+    "answers": [
+     "I forgot to send the email."
+    ],
+    "note": "Quên không làm nên dùng **forget + to V**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi rất mong gặp bạn.",
+    "hint": "look forward to",
+    "answers": [
+     "I am looking forward to seeing you.",
+     "I look forward to seeing you.",
+     "I am looking forward to meeting you.",
+     "I look forward to meeting you.",
+     "I am really looking forward to seeing you."
+    ],
+    "note": "**look forward to** đi với V-ing."
+   },
+   {
+    "type": "translate",
+    "prompt": "Anh ấy cố ngủ nhưng không được.",
+    "hint": "try",
+    "answers": [
+     "He tried to sleep, but he couldn't.",
+     "He tried to sleep but couldn't."
+    ],
+    "note": "Cố gắng dùng **try + to V**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 61,
+  "goal": "Nói bảo ai làm gì, làm ai thấy thế nào, thấy ai đang làm gì.",
+  "before": [
+   37,
+   60
+  ],
+  "next": [
+   63,
+   74,
+   80
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**V + O + to V / V + O + adj / V + O + V-ing / V + O + V**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Khung",
+       "Động từ hay gặp",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "O + **to V**",
+        "want, ask, tell, allow, expect, help",
+        "She **asked me to wait**."
+       ],
+       [
+        "O + **V nguyên mẫu**",
+        "make, let, have, help",
+        "He **made me laugh**."
+       ],
+       [
+        "O + **tính từ**",
+        "make, keep, find, leave",
+        "It **makes me sad**."
+       ],
+       [
+        "O + **V-ing**",
+        "see, hear, catch, find, keep, leave",
+        "I **saw him running**."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Bảo, nhờ, cho phép ai làm gì: O + to V.** Phủ định thì đặt not trước to."
+     },
+     {
+      "kind": "example",
+      "en": "The doctor **told him not to drink**.",
+      "vi": "Bác sĩ dặn anh ấy đừng uống rượu."
+     },
+     {
+      "kind": "text",
+      "text": "**2. make, let, have đi với động từ trần**, không có to."
+     },
+     {
+      "kind": "example",
+      "en": "My parents **let me stay** up late.",
+      "vi": "Bố mẹ cho tôi thức khuya."
+     },
+     {
+      "kind": "text",
+      "text": "**3. O + tính từ, không dùng trạng từ.**"
+     },
+     {
+      "kind": "example",
+      "en": "Please **keep the door open**.",
+      "vi": "Làm ơn để cửa mở."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Với động từ giác quan **see, hear, watch, feel**:"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Khung",
+       "Nghĩa",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "O + **V-ing**",
+        "thấy việc đang diễn ra",
+        "I saw her **crossing** the street. (đang đi nửa chừng)"
+       ],
+       [
+        "O + **V**",
+        "thấy trọn vẹn từ đầu tới cuối",
+        "I saw her **cross** the street. (đi hết sang bên kia)"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "**catch** + O + V-ing: bắt quả tang. **leave** + O + V-ing: để mặc."
+     },
+     {
+      "kind": "example",
+      "en": "I **caught him reading** my diary.",
+      "vi": "Tôi bắt gặp cậu ấy đang đọc nhật ký của tôi."
+     },
+     {
+      "kind": "note",
+      "text": "**help** dùng được cả hai cách: help me **carry** và help me **to carry**. Người Mỹ thường bỏ to."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "I want you to be honest with me.",
+    "vi": "Tôi muốn bạn thành thật với tôi.",
+    "grammar": {
+     "structure": "S + want + O + to V",
+     "points": [
+      "không nói want that you"
+     ]
+    },
+    "words": [
+     "want",
+     "honest"
+    ]
+   },
+   {
+    "en": "This song always makes me happy.",
+    "vi": "Bài hát này lúc nào cũng làm tôi vui.",
+    "grammar": {
+     "structure": "S + make + O + adj",
+     "points": [
+      "sau me là tính từ happy, không phải happily"
+     ]
+    },
+    "words": [
+     "song",
+     "happy"
+    ]
+   },
+   {
+    "en": "Her boss made her work on Christmas.",
+    "vi": "Sếp bắt cô ấy làm việc vào Giáng Sinh.",
+    "grammar": {
+     "structure": "S + made + O + V",
+     "points": [
+      "make đi với động từ trần, không có to"
+     ]
+    },
+    "words": [
+     "boss",
+     "work"
+    ]
+   },
+   {
+    "en": "I heard someone knocking at midnight.",
+    "vi": "Nửa đêm tôi nghe thấy ai đó gõ cửa.",
+    "grammar": {
+     "structure": "S + hear + O + V-ing",
+     "points": [
+      "việc gõ cửa đang diễn ra lúc nghe thấy"
+     ]
+    },
+    "words": [
+     "hear",
+     "someone",
+     "midnight"
+    ]
+   },
+   {
+    "en": "We found the exam surprisingly easy.",
+    "vi": "Chúng tôi thấy bài thi dễ bất ngờ.",
+    "grammar": {
+     "structure": "S + find + O + adj",
+     "points": [
+      "find ở đây nghĩa là nhận thấy"
+     ]
+    },
+    "words": [
+     "find",
+     "exam",
+     "easy"
+    ]
+   },
+   {
+    "en": "Don't leave the engine running.",
+    "vi": "Đừng để máy nổ như vậy.",
+    "grammar": {
+     "structure": "Don't leave + O + V-ing",
+     "points": [
+      "leave ở đây là để mặc cho việc tiếp tục"
+     ]
+    },
+    "words": [
+     "leave",
+     "engine",
+     "run"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She wants that I help her.",
+    "right": "She wants me to help her.",
+    "why": "**want** đi với O + to V."
+   },
+   {
+    "wrong": "He made me to cry.",
+    "right": "He made me cry.",
+    "why": "Sau **make + O** không có to."
+   },
+   {
+    "wrong": "The news made us sadly.",
+    "right": "The news made us sad.",
+    "why": "Sau **make + O** dùng tính từ."
+   },
+   {
+    "wrong": "They don't allow us smoke here.",
+    "right": "They don't allow us to smoke here.",
+    "why": "**allow** đi với O + to V."
+   }
+  ],
+  "tip": "**make, let, have**: không to. **want, ask, tell, allow**: có to.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "My teacher encouraged me ___ for the job. (apply)",
+    "hint": "Khung của encourage",
+    "answers": [
+     "to apply"
+    ],
+    "note": "**encourage** đi với O + to V."
+   },
+   {
+    "type": "fill",
+    "prompt": "Let me ___ you something. (show)",
+    "hint": "Sau let + O",
+    "answers": [
+     "show"
+    ],
+    "note": "Sau **let + O** là động từ trần."
+   },
+   {
+    "type": "fill",
+    "prompt": "The police caught him ___ a car. (steal)",
+    "hint": "Khung của catch",
+    "answers": [
+     "stealing"
+    ],
+    "note": "**catch** đi với O + V-ing."
+   },
+   {
+    "type": "fill",
+    "prompt": "This blanket will keep you ___. (warm, warmly)",
+    "hint": "Sau keep + O",
+    "answers": [
+     "warm"
+    ],
+    "note": "Sau **keep + O** dùng tính từ."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "\"Please turn down the music,\" she said to us. (She asked us...)",
+    "hint": "ask + O + to V",
+    "answers": [
+     "She asked us to turn down the music.",
+     "She asked us to turn the music down."
+    ],
+    "note": "**ask** đi với O + to V."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I had to clean my room because of my mom. (My mom made...)",
+    "hint": "make + O + V",
+    "answers": [
+     "My mom made me clean my room."
+    ],
+    "note": "Sau **make + O** không có to."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "He was sleeping at his desk. I found him. (I found him...)",
+    "hint": "find + O + V-ing",
+    "answers": [
+     "I found him sleeping at his desk."
+    ],
+    "note": "Bắt gặp ai đang làm gì dùng **find + O + V-ing**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi muốn bạn nghe tôi nói.",
+    "hint": "want, listen to",
+    "answers": [
+     "I want you to listen to me."
+    ],
+    "note": "**want** đi với O + to V."
+   },
+   {
+    "type": "translate",
+    "prompt": "Đừng làm tôi cười.",
+    "hint": "make, laugh",
+    "answers": [
+     "Don't make me laugh."
+    ],
+    "note": "Sau **make + O** là động từ trần."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi thấy anh ấy đang đợi xe buýt.",
+    "hint": "see, wait for",
+    "answers": [
+     "I saw him waiting for the bus.",
+     "I saw him waiting for a bus."
+    ],
+    "note": "Thấy việc đang diễn ra dùng **V-ing**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 62,
+  "goal": "Dùng bị động với thì hoàn thành, tương lai, tiếp diễn và động từ khuyết thiếu.",
+  "before": [
+   30,
+   35,
+   38,
+   54
+  ],
+  "next": [
+   63,
+   74
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**dạng của be + V3**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Thì",
+       "Phần be",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "hiện tại tiếp diễn",
+        "am / is / are **being**",
+        "The car **is being fixed**."
+       ],
+       [
+        "quá khứ tiếp diễn",
+        "was / were **being**",
+        "It **was being fixed**."
+       ],
+       [
+        "hiện tại hoàn thành",
+        "have / has **been**",
+        "It **has been fixed**."
+       ],
+       [
+        "tương lai",
+        "will **be**",
+        "It **will be fixed**."
+       ],
+       [
+        "be going to",
+        "is going to **be**",
+        "It **is going to be fixed**."
+       ],
+       [
+        "can, must, should",
+        "can / must / should **be**",
+        "It **can be fixed**."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Việc đang được làm ngay lúc này.**"
+     },
+     {
+      "kind": "example",
+      "en": "Our kitchen **is being painted**.",
+      "vi": "Bếp nhà tôi đang được sơn."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Việc đã được làm xong, kết quả còn tới giờ.**"
+     },
+     {
+      "kind": "example",
+      "en": "Your order **has been shipped**.",
+      "vi": "Đơn hàng của bạn đã được gửi đi."
+     },
+     {
+      "kind": "text",
+      "text": "**3. Quy định, khả năng, lời khuyên** với modal."
+     },
+     {
+      "kind": "example",
+      "en": "Phones **must be turned** off.",
+      "vi": "Phải tắt điện thoại."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**Cách đổi chủ động sang bị động**, ba bước: đưa tân ngữ lên đầu, giữ nguyên thì ở be, đổi động từ chính sang V3."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Chủ động",
+       "Bị động"
+      ],
+      "rows": [
+       [
+        "They **are building** a school.",
+        "A school **is being built**."
+       ],
+       [
+        "Someone **has taken** my seat.",
+        "My seat **has been taken**."
+       ],
+       [
+        "We **can solve** it.",
+        "It **can be solved**."
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Người Mỹ khi nói hay dùng **get** thay cho be, nhất là khi có việc không may: He **got fired**."
+     },
+     {
+      "kind": "note",
+      "text": "Đừng lẫn **been** với **being**: has **been** là đã xong, is **being** là đang làm."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "The meeting has been canceled.",
+    "vi": "Cuộc họp đã bị hủy.",
+    "grammar": {
+     "structure": "S + has been + V3",
+     "points": [
+      "kết quả còn ảnh hưởng tới bây giờ"
+     ]
+    },
+    "words": [
+     "meeting",
+     "cancel"
+    ]
+   },
+   {
+    "en": "A new airport is being built near here.",
+    "vi": "Một sân bay mới đang được xây gần đây.",
+    "grammar": {
+     "structure": "S + is being + V3",
+     "points": [
+      "việc xây đang diễn ra",
+      "built là V3 của build"
+     ]
+    },
+    "words": [
+     "airport",
+     "build"
+    ]
+   },
+   {
+    "en": "The winner will be announced on Friday.",
+    "vi": "Người thắng sẽ được công bố vào thứ Sáu.",
+    "grammar": {
+     "structure": "S + will be + V3 + thời gian",
+     "points": [
+      "sau will luôn là be"
+     ]
+    },
+    "words": [
+     "winner",
+     "announce"
+    ]
+   },
+   {
+    "en": "This medicine should be taken with food.",
+    "vi": "Thuốc này nên uống trong khi ăn.",
+    "grammar": {
+     "structure": "S + should be + V3",
+     "points": [
+      "hướng dẫn nên dùng should",
+      "taken là V3 của take"
+     ]
+    },
+    "words": [
+     "medicine",
+     "take",
+     "food"
+    ]
+   },
+   {
+    "en": "Can this shirt be washed in hot water?",
+    "vi": "Áo này giặt nước nóng được không?",
+    "grammar": {
+     "structure": "Can + S + be + V3?",
+     "points": [
+      "can đứng đầu câu, be vẫn đứng trước V3"
+     ]
+    },
+    "words": [
+     "shirt",
+     "wash",
+     "hot"
+    ]
+   },
+   {
+    "en": "The suspect was being watched by the police.",
+    "vi": "Nghi phạm khi đó đang bị cảnh sát theo dõi.",
+    "grammar": {
+     "structure": "S + was being + V3 + by + O",
+     "points": [
+      "việc đang diễn ra trong quá khứ"
+     ]
+    },
+    "words": [
+     "watch",
+     "police"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "The house is building now.",
+    "right": "The house is being built now.",
+    "why": "Ngôi nhà không tự xây nên cần bị động **is being built**."
+   },
+   {
+    "wrong": "My bike has stolen.",
+    "right": "My bike has been stolen.",
+    "why": "Thiếu **been**. Xe bị lấy trộm nên dùng bị động."
+   },
+   {
+    "wrong": "It must done today.",
+    "right": "It must be done today.",
+    "why": "Sau **must** phải có be."
+   },
+   {
+    "wrong": "The letters will been sent.",
+    "right": "The letters will be sent.",
+    "why": "Sau **will** là be, không phải been."
+   }
+  ],
+  "tip": "Nhìn thì của câu, đặt **be** vào đúng thì đó, rồi thêm **V3**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "The roads are ___ cleaned right now.",
+    "hint": "Đang được làm",
+    "answers": [
+     "being"
+    ],
+    "note": "Đang được làm thì dùng **are being + V3**."
+   },
+   {
+    "type": "fill",
+    "prompt": "All the tickets have ___ sold.",
+    "hint": "Đã xong",
+    "answers": [
+     "been"
+    ],
+    "note": "Đã xong thì dùng **have been + V3**."
+   },
+   {
+    "type": "fill",
+    "prompt": "The problem can easily ___ fixed.",
+    "hint": "Sau can",
+    "answers": [
+     "be"
+    ],
+    "note": "Sau can dùng **be + V3**."
+   },
+   {
+    "type": "fill",
+    "prompt": "The bill must be ___ by Friday. (pay)",
+    "hint": "V3 của pay",
+    "answers": [
+     "paid"
+    ],
+    "note": "V3 của pay là **paid**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Someone has eaten my sandwich. (My sandwich...)",
+    "hint": "has been + V3",
+    "answers": [
+     "My sandwich has been eaten."
+    ],
+    "note": "Hiện tại hoàn thành bị động là **has been + V3**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "They will open the new bridge in May. (The new bridge...)",
+    "hint": "will be + V3",
+    "answers": [
+     "The new bridge will be opened in May."
+    ],
+    "note": "Sau will là **be + V3**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The nurse is helping the patient. (The patient...)",
+    "hint": "is being + V3",
+    "answers": [
+     "The patient is being helped by the nurse.",
+     "The patient is being helped."
+    ],
+    "note": "Hiện tại tiếp diễn bị động là **is being + V3**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Xe tôi đang được sửa.",
+    "hint": "fix",
+    "answers": [
+     "My car is being fixed.",
+     "My car is being repaired."
+    ],
+    "note": "Đang được làm nên dùng **is being + V3**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Việc này phải được làm hôm nay.",
+    "hint": "must",
+    "answers": [
+     "This must be done today.",
+     "This has to be done today.",
+     "This work must be done today.",
+     "This job must be done today."
+    ],
+    "note": "Sau must dùng **be + V3**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Email đã được gửi rồi.",
+    "hint": "already được",
+    "answers": [
+     "The email has been sent.",
+     "The email has already been sent.",
+     "The email was sent.",
+     "The email was already sent."
+    ],
+    "note": "Việc đã xong dùng **has been sent**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 63,
+  "goal": "Nói việc mình nhờ hoặc thuê người khác làm cho.",
+  "before": [
+   38,
+   61,
+   62
+  ],
+  "next": [
+   74
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**S + have / get + vật + V3**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Cách nói",
+       "Khung",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "nhờ, thuê làm",
+        "have + vật + V3",
+        "I **had my car washed**."
+       ],
+       [
+        "nhờ, thuê làm (thân mật)",
+        "get + vật + V3",
+        "I **got my car washed**."
+       ],
+       [
+        "nêu người làm",
+        "have + người + V",
+        "I **had him wash** my car."
+       ],
+       [
+        "nêu người làm",
+        "get + người + **to V**",
+        "I **got him to wash** my car."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Trả tiền hoặc nhờ người khác làm.** So sánh hai câu sau."
+     },
+     {
+      "kind": "example",
+      "en": "I **cut** my hair.",
+      "vi": "Tôi tự cắt tóc."
+     },
+     {
+      "kind": "example",
+      "en": "I **had** my hair **cut**.",
+      "vi": "Tôi đi cắt tóc (thợ cắt)."
+     },
+     {
+      "kind": "text",
+      "text": "**2. have chia theo thì** và dùng do, does, did để hỏi và phủ định."
+     },
+     {
+      "kind": "example",
+      "en": "**Did** you **have** the locks **changed**?",
+      "vi": "Bạn đã nhờ thay khóa chưa?"
+     },
+     {
+      "kind": "example",
+      "en": "We **are having** the roof **fixed**.",
+      "vi": "Chúng tôi đang thuê người sửa mái nhà."
+     },
+     {
+      "kind": "text",
+      "text": "**3. Gặp chuyện không may** do người khác gây ra."
+     },
+     {
+      "kind": "example",
+      "en": "She **had** her passport **stolen**.",
+      "vi": "Cô ấy bị lấy trộm hộ chiếu."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**have** nghe trung tính hơn, **get** nghe thân mật và đôi khi ngụ ý phải cố mới xong."
+     },
+     {
+      "kind": "example",
+      "en": "I finally **got** the TV **to work**.",
+      "vi": "Cuối cùng tôi cũng làm cho cái TV chạy được."
+     },
+     {
+      "kind": "text",
+      "text": "Khi đã nêu **người làm** thì chọn đúng dạng động từ: have + người + V trần, get + người + to V, make + người + V trần (bắt buộc)."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Động từ",
+       "Sắc thái"
+      ],
+      "rows": [
+       [
+        "**have** someone do",
+        "giao việc, nhờ"
+       ],
+       [
+        "**get** someone to do",
+        "thuyết phục được ai làm"
+       ],
+       [
+        "**make** someone do",
+        "ép ai làm"
+       ]
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "Tiếng Việt nói \"tôi cắt tóc rồi\", dễ dịch sai thành I cut my hair. Đi tiệm thì phải nói **I got a haircut** hoặc **I had my hair cut**."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "I need to have my eyes checked.",
+    "vi": "Tôi cần đi khám mắt.",
+    "grammar": {
+     "structure": "S + need to + have + vật + V3",
+     "points": [
+      "bác sĩ khám chứ tôi không tự khám"
+     ]
+    },
+    "words": [
+     "need",
+     "eye",
+     "check"
+    ]
+   },
+   {
+    "en": "We got our house painted last summer.",
+    "vi": "Hè năm ngoái chúng tôi thuê sơn nhà.",
+    "grammar": {
+     "structure": "S + got + vật + V3 + thời gian",
+     "points": [
+      "get thân mật hơn have",
+      "painted là V3"
+     ]
+    },
+    "words": [
+     "house",
+     "paint",
+     "summer"
+    ]
+   },
+   {
+    "en": "Where do you get your hair done?",
+    "vi": "Bạn làm tóc ở đâu?",
+    "grammar": {
+     "structure": "Where + do + S + get + vật + V3?",
+     "points": [
+      "dùng do để hỏi vì get là động từ thường"
+     ]
+    },
+    "words": [
+     "hair"
+    ]
+   },
+   {
+    "en": "She had the package delivered to her office.",
+    "vi": "Cô ấy nhờ giao gói hàng tới văn phòng.",
+    "grammar": {
+     "structure": "S + had + vật + V3 + nơi chốn",
+     "points": [
+      "người giao hàng là người khác nên không cần nêu"
+     ]
+    },
+    "words": [
+     "package",
+     "deliver",
+     "office"
+    ]
+   },
+   {
+    "en": "I'll have my assistant call you.",
+    "vi": "Tôi sẽ bảo trợ lý gọi cho bạn.",
+    "grammar": {
+     "structure": "S + will have + người + V",
+     "points": [
+      "nêu người làm nên dùng động từ trần call"
+     ]
+    },
+    "words": [
+     "assistant",
+     "call"
+    ]
+   },
+   {
+    "en": "He got his brother to lend him the money.",
+    "vi": "Anh ấy thuyết phục được anh trai cho mượn tiền.",
+    "grammar": {
+     "structure": "S + got + người + to V",
+     "points": [
+      "get đi với người thì cần to"
+     ]
+    },
+    "words": [
+     "brother",
+     "lend",
+     "money"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I had cut my hair yesterday. (thợ cắt)",
+    "right": "I had my hair cut yesterday.",
+    "why": "Vật đứng **giữa** have và V3."
+   },
+   {
+    "wrong": "She had her car repair.",
+    "right": "She had her car repaired.",
+    "why": "Sau vật dùng **V3**: repaired."
+   },
+   {
+    "wrong": "I got him fix the sink.",
+    "right": "I got him to fix the sink.",
+    "why": "**get + người** đi với to V."
+   },
+   {
+    "wrong": "Have you your suit cleaned?",
+    "right": "Did you have your suit cleaned?",
+    "why": "Câu hỏi dùng **do, does, did**."
+   }
+  ],
+  "tip": "Sau **vật** là V3 (được làm). Sau **người** là V hoặc to V (làm).",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "I'm going to have my teeth ___ tomorrow. (clean)",
+    "hint": "Sau vật là V3",
+    "answers": [
+     "cleaned"
+    ],
+    "note": "teeth được làm sạch nên dùng **V3**."
+   },
+   {
+    "type": "fill",
+    "prompt": "How often do you ___ your car serviced?",
+    "hint": "Một trong hai động từ nhờ làm",
+    "answers": [
+     "have",
+     "get"
+    ],
+    "note": "Nhờ người khác làm dùng **have** hoặc get."
+   },
+   {
+    "type": "fill",
+    "prompt": "The coach had us ___ ten laps. (run)",
+    "hint": "Sau have + người",
+    "answers": [
+     "run"
+    ],
+    "note": "Sau **have + người** là động từ trần."
+   },
+   {
+    "type": "fill",
+    "prompt": "I couldn't get the baby ___ the medicine. (take)",
+    "hint": "Sau get + người",
+    "answers": [
+     "to take"
+    ],
+    "note": "Sau **get + người** là to V."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "A mechanic checked my brakes. (I had...)",
+    "hint": "have + vật + V3",
+    "answers": [
+     "I had my brakes checked.",
+     "I had my brakes checked by a mechanic."
+    ],
+    "note": "Người khác làm nên dùng **had my brakes checked**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Someone is going to install a new door for us. (We are going to have...)",
+    "hint": "have + vật + V3",
+    "answers": [
+     "We are going to have a new door installed."
+    ],
+    "note": "Vật **a new door** đứng giữa have và V3."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Someone broke his nose in a fight. (He had...)",
+    "hint": "Chuyện không may",
+    "answers": [
+     "He had his nose broken in a fight.",
+     "He had his nose broken."
+    ],
+    "note": "Bị người khác gây ra cũng dùng **have + vật + V3**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi cần đi sửa điện thoại.",
+    "hint": "get, fix",
+    "answers": [
+     "I need to get my phone fixed.",
+     "I need to have my phone fixed.",
+     "I need to get my phone repaired.",
+     "I need to have my phone repaired."
+    ],
+    "note": "Nhờ thợ sửa nên dùng **get my phone fixed**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Hôm qua cô ấy đi cắt tóc.",
+    "hint": "have, hair",
+    "answers": [
+     "She had her hair cut yesterday.",
+     "She got her hair cut yesterday.",
+     "She got a haircut yesterday.",
+     "She had a haircut yesterday."
+    ],
+    "note": "Thợ cắt nên dùng **had her hair cut**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi sẽ nhờ con trai tôi giúp bạn.",
+    "hint": "have, son",
+    "answers": [
+     "I will have my son help you.",
+     "I will get my son to help you.",
+     "I will ask my son to help you."
+    ],
+    "note": "**have + người** đi với động từ trần."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 64,
+  "goal": "Nhớ đúng giới từ đi với tính từ, danh từ và động từ hay gặp.",
+  "before": [
+   28,
+   39,
+   48
+  ],
+  "next": [
+   71
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**adj / N / V + giới từ + danh từ / V-ing**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Tính từ + giới từ",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "good **at**, bad **at**",
+        "giỏi, kém về"
+       ],
+       [
+        "afraid **of**, proud **of**, tired **of**",
+        "sợ, tự hào, chán ngấy"
+       ],
+       [
+        "worried **about**, excited **about**",
+        "lo, háo hức về"
+       ],
+       [
+        "famous **for**, responsible **for**",
+        "nổi tiếng vì, chịu trách nhiệm"
+       ],
+       [
+        "married **to**, similar **to**",
+        "kết hôn với, giống với"
+       ],
+       [
+        "interested **in**",
+        "quan tâm tới"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Động từ + giới từ.**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Động từ",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "depend **on**, rely **on**",
+        "phụ thuộc, dựa vào"
+       ],
+       [
+        "wait **for**, look **for**, ask **for**",
+        "đợi, tìm, xin"
+       ],
+       [
+        "listen **to**, belong **to**, talk **to**",
+        "nghe, thuộc về, nói với"
+       ],
+       [
+        "think **about**, dream **about**",
+        "nghĩ về, mơ về"
+       ],
+       [
+        "believe **in**, succeed **in**",
+        "tin vào, thành công"
+       ],
+       [
+        "agree **with**, deal **with**",
+        "đồng ý với, giải quyết"
+       ]
+      ]
+     },
+     {
+      "kind": "example",
+      "en": "It **depends on** the weather.",
+      "vi": "Còn tùy vào thời tiết."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Danh từ + giới từ.**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Danh từ",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "a reason **for**, a need **for**",
+        "lý do, nhu cầu"
+       ],
+       [
+        "a solution **to**, an answer **to**",
+        "giải pháp, câu trả lời"
+       ],
+       [
+        "an increase **in**, a change **in**",
+        "sự tăng, thay đổi về"
+       ],
+       [
+        "advice **on**, a book **on**",
+        "lời khuyên, sách về"
+       ]
+      ]
+     },
+     {
+      "kind": "example",
+      "en": "What is the **reason for** the delay?",
+      "vi": "Lý do trễ là gì?"
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Một số động từ có **hai phần**: thank someone **for**, blame someone **for**, prevent someone **from**, spend money **on**."
+     },
+     {
+      "kind": "example",
+      "en": "The noise **prevented** me **from** sleeping.",
+      "vi": "Tiếng ồn làm tôi không ngủ được."
+     },
+     {
+      "kind": "text",
+      "text": "Có động từ tiếng Việt cần giới từ mà tiếng Anh thì **không**: marry him, discuss it, enter the room, call me, answer the question."
+     },
+     {
+      "kind": "example",
+      "en": "We **discussed the plan** for an hour.",
+      "vi": "Chúng tôi bàn về kế hoạch cả tiếng."
+     },
+     {
+      "kind": "note",
+      "text": "Đổi giới từ có thể đổi nghĩa: look **at** (nhìn), look **for** (tìm), look **after** (chăm sóc), look **like** (trông giống)."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "She is really good at drawing.",
+    "vi": "Cô ấy vẽ rất giỏi.",
+    "grammar": {
+     "structure": "S + be + good at + V-ing",
+     "points": [
+      "good đi với at",
+      "sau giới từ là V-ing"
+     ]
+    },
+    "words": [
+     "good",
+     "draw"
+    ]
+   },
+   {
+    "en": "Are you waiting for someone?",
+    "vi": "Bạn đang đợi ai à?",
+    "grammar": {
+     "structure": "Be + S + waiting for + O?",
+     "points": [
+      "wait luôn cần for trước người hoặc vật"
+     ]
+    },
+    "words": [
+     "wait",
+     "someone"
+    ]
+   },
+   {
+    "en": "I'm tired of eating the same thing every day.",
+    "vi": "Tôi chán ăn mãi một món rồi.",
+    "grammar": {
+     "structure": "S + be + tired of + V-ing",
+     "points": [
+      "tired of nghĩa là chán ngấy, khác tired là mệt"
+     ]
+    },
+    "words": [
+     "tired",
+     "eat",
+     "same"
+    ]
+   },
+   {
+    "en": "There is no easy solution to this problem.",
+    "vi": "Không có giải pháp dễ dàng cho vấn đề này.",
+    "grammar": {
+     "structure": "There is no + adj + danh từ + to + O",
+     "points": [
+      "solution đi với to, không đi với for hay of"
+     ]
+    },
+    "words": [
+     "easy",
+     "solution",
+     "problem"
+    ]
+   },
+   {
+    "en": "He is married to a famous actress.",
+    "vi": "Anh ấy kết hôn với một nữ diễn viên nổi tiếng.",
+    "grammar": {
+     "structure": "S + be + married to + O",
+     "points": [
+      "married đi với to, không đi với with"
+     ]
+    },
+    "words": [
+     "married",
+     "famous"
+    ]
+   },
+   {
+    "en": "Thank you for your help with the project.",
+    "vi": "Cảm ơn bạn đã giúp về dự án.",
+    "grammar": {
+     "structure": "Thank you for + danh từ + with + danh từ",
+     "points": [
+      "thank đi với for",
+      "help đi với with"
+     ]
+    },
+    "words": [
+     "thank",
+     "help",
+     "project"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I am listening music.",
+    "right": "I am listening to music.",
+    "why": "**listen** cần to trước tân ngữ."
+   },
+   {
+    "wrong": "She married with a doctor.",
+    "right": "She married a doctor.",
+    "why": "Động từ **marry** không đi với with."
+   },
+   {
+    "wrong": "We discussed about the problem.",
+    "right": "We discussed the problem.",
+    "why": "**discuss** không đi với about."
+   },
+   {
+    "wrong": "It depends of you.",
+    "right": "It depends on you.",
+    "why": "**depend** đi với **on**."
+   }
+  ],
+  "tip": "Học cả cụm: đừng học \"good\", hãy học \"**good at**\".",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "Everyone is worried ___ the exam.",
+    "hint": "Lo về",
+    "answers": [
+     "about"
+    ],
+    "note": "**worried** đi với about."
+   },
+   {
+    "type": "fill",
+    "prompt": "Paris is famous ___ its food.",
+    "hint": "Nổi tiếng vì",
+    "answers": [
+     "for"
+    ],
+    "note": "**famous** đi với for."
+   },
+   {
+    "type": "fill",
+    "prompt": "I don't agree ___ you on this.",
+    "hint": "Đồng ý với người",
+    "answers": [
+     "with"
+    ],
+    "note": "Đồng ý với người thì dùng **agree with**."
+   },
+   {
+    "type": "fill",
+    "prompt": "How much do you spend ___ clothes?",
+    "hint": "Giới từ đi với spend",
+    "answers": [
+     "on"
+    ],
+    "note": "**spend money** đi với on."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "My dad can't cook well. (My dad is bad...)",
+    "hint": "bad at + V-ing",
+    "answers": [
+     "My dad is bad at cooking."
+    ],
+    "note": "**bad** đi với at, sau đó là V-ing."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "This jacket is Kelly's. (This jacket belongs...)",
+    "hint": "belong to",
+    "answers": [
+     "This jacket belongs to Kelly."
+    ],
+    "note": "**belong** đi với to."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Prices increased sharply. (There was a sharp increase...)",
+    "hint": "increase in",
+    "answers": [
+     "There was a sharp increase in prices."
+    ],
+    "note": "Danh từ **increase** đi với in."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi tự hào về bạn.",
+    "hint": "proud",
+    "answers": [
+     "I am proud of you.",
+     "I am so proud of you.",
+     "I am very proud of you."
+    ],
+    "note": "**proud** đi với of."
+   },
+   {
+    "type": "translate",
+    "prompt": "Bạn tin vào may mắn không?",
+    "hint": "believe, luck",
+    "answers": [
+     "Do you believe in luck?"
+    ],
+    "note": "Tin vào điều gì dùng **believe in**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Ai chịu trách nhiệm về lỗi này?",
+    "hint": "responsible, mistake",
+    "answers": [
+     "Who is responsible for this mistake?",
+     "Who is responsible for this error?",
+     "Who is responsible for the mistake?"
+    ],
+    "note": "**responsible** đi với for."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 65,
+  "goal": "Hỏi lịch sự bằng câu hỏi gián tiếp, dùng đuôi đặc biệt và viết cấu trúc song song.",
+  "before": [
+   14,
+   40,
+   42
+  ],
+  "next": [
+   68,
+   73
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**Could you tell me + từ hỏi / if + S + V?**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Câu hỏi trực tiếp",
+       "Câu hỏi gián tiếp"
+      ],
+      "rows": [
+       [
+        "Where **is the bank**?",
+        "Do you know where **the bank is**?"
+       ],
+       [
+        "What time **does it open**?",
+        "Could you tell me what time **it opens**?"
+       ],
+       [
+        "**Did she** call?",
+        "Do you know **if she** called?"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Trong câu gián tiếp, chủ ngữ đứng trước động từ và không có do, does, did."
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Mở đầu câu hỏi lịch sự**: Do you know, Can you tell me, I wonder, I'd like to know."
+     },
+     {
+      "kind": "example",
+      "en": "**I wonder** why he **left** so suddenly.",
+      "vi": "Không hiểu sao anh ấy bỏ đi đột ngột vậy."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Câu hỏi Yes/No thì dùng if hoặc whether.**"
+     },
+     {
+      "kind": "example",
+      "en": "Do you know **if** the store **is** open?",
+      "vi": "Bạn có biết cửa hàng còn mở không?"
+     },
+     {
+      "kind": "text",
+      "text": "**3. Câu hỏi đuôi đặc biệt.**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Câu trước",
+       "Đuôi"
+      ],
+      "rows": [
+       [
+        "I **am** late,",
+        "**aren't I**?"
+       ],
+       [
+        "**Let's** go,",
+        "**shall we**?"
+       ],
+       [
+        "Open the door,",
+        "**will you**? / **would you**?"
+       ],
+       [
+        "**Nobody** called,",
+        "**did they**?"
+       ],
+       [
+        "**Everyone** is here,",
+        "**aren't they**?"
+       ],
+       [
+        "**There is** a problem,",
+        "**isn't there**?"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Câu có **never, hardly, rarely, nothing** mang nghĩa phủ định nên đuôi ở dạng khẳng định."
+     },
+     {
+      "kind": "example",
+      "en": "He **never** calls, **does he**?",
+      "vi": "Anh ấy chẳng bao giờ gọi nhỉ?"
+     },
+     {
+      "kind": "text",
+      "text": "**I think + câu** thì đuôi theo câu phía sau: I think **she is** right, **isn't she**?"
+     },
+     {
+      "kind": "text",
+      "text": "**Cấu trúc song song**: các phần nối bằng and, or, but phải cùng dạng."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Không song song",
+       "Song song"
+      ],
+      "rows": [
+       [
+        "I like **swimming** and **to run**.",
+        "I like **swimming** and **running**."
+       ],
+       [
+        "She is **kind**, **smart**, and **has humor**.",
+        "She is **kind**, **smart**, and **funny**."
+       ]
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "Câu bắt đầu bằng **I wonder** hoặc **I'd like to know** kết thúc bằng dấu chấm, không phải dấu hỏi."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "Could you tell me where the restroom is?",
+    "vi": "Cho tôi hỏi nhà vệ sinh ở đâu ạ?",
+    "grammar": {
+     "structure": "Could you tell me + where + S + be?",
+     "points": [
+      "is đứng sau chủ ngữ the restroom, không đảo"
+     ]
+    },
+    "words": [
+     "tell"
+    ]
+   },
+   {
+    "en": "I don't know what she wants.",
+    "vi": "Tôi không biết cô ấy muốn gì.",
+    "grammar": {
+     "structure": "S + don't know + what + S + V-s",
+     "points": [
+      "bỏ does nên wants phải thêm s"
+     ]
+    },
+    "words": [
+     "know",
+     "want"
+    ]
+   },
+   {
+    "en": "Do you know whether he speaks English?",
+    "vi": "Bạn có biết anh ấy nói tiếng Anh không?",
+    "grammar": {
+     "structure": "Do you know + whether + S + V-s?",
+     "points": [
+      "whether nghĩa là có hay không, thay cho if được"
+     ]
+    },
+    "words": [
+     "whether",
+     "speak"
+    ]
+   },
+   {
+    "en": "Let's take a walk, shall we?",
+    "vi": "Mình đi dạo nhé?",
+    "grammar": {
+     "structure": "Let's + V, shall we?",
+     "points": [
+      "let's luôn đi với đuôi shall we"
+     ]
+    },
+    "words": [
+     "walk"
+    ]
+   },
+   {
+    "en": "She spends her weekends hiking, reading, and cooking.",
+    "vi": "Cuối tuần cô ấy đi bộ đường dài, đọc sách và nấu ăn.",
+    "grammar": {
+     "structure": "S + V + V-ing, V-ing, and V-ing",
+     "points": [
+      "ba phần nối bằng and cùng là V-ing"
+     ]
+    },
+    "words": [
+     "spend",
+     "weekend",
+     "read",
+     "cook"
+    ]
+   },
+   {
+    "en": "You've hardly eaten anything, have you?",
+    "vi": "Bạn hầu như chưa ăn gì phải không?",
+    "grammar": {
+     "structure": "S + have + hardly + V3, have + S?",
+     "points": [
+      "hardly mang nghĩa phủ định nên đuôi khẳng định"
+     ]
+    },
+    "words": [
+     "hardly",
+     "eat",
+     "anything"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Can you tell me where is the station?",
+    "right": "Can you tell me where the station is?",
+    "why": "Câu gián tiếp không đảo **is** lên trước."
+   },
+   {
+    "wrong": "Do you know what time does it start?",
+    "right": "Do you know what time it starts?",
+    "why": "Bỏ **does** và chia starts."
+   },
+   {
+    "wrong": "I'm right, amn't I?",
+    "right": "I'm right, aren't I?",
+    "why": "Đuôi của I am là **aren't I**."
+   },
+   {
+    "wrong": "He enjoys fishing and to camp.",
+    "right": "He enjoys fishing and camping.",
+    "why": "Hai phần nối bằng **and** phải cùng dạng."
+   }
+  ],
+  "tip": "Hỏi thẳng thì **đảo**, hỏi vòng thì **không đảo**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "Do you know how much this ___? (cost)",
+    "hint": "Không có does",
+    "answers": [
+     "costs"
+    ],
+    "note": "Câu gián tiếp bỏ does nên động từ thêm **s**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I'm not sure ___ she will come.",
+    "hint": "Có hay không",
+    "answers": [
+     "if",
+     "whether"
+    ],
+    "note": "Câu hỏi có hay không dùng **if** hoặc whether."
+   },
+   {
+    "type": "fill",
+    "prompt": "Nothing happened, ___ it?",
+    "hint": "nothing mang nghĩa phủ định",
+    "answers": [
+     "did"
+    ],
+    "note": "**Nothing** phủ định nên đuôi khẳng định: did it."
+   },
+   {
+    "type": "fill",
+    "prompt": "There are some eggs left, aren't ___?",
+    "hint": "Lặp lại từ đầu câu",
+    "answers": [
+     "there"
+    ],
+    "note": "Câu có there are thì đuôi dùng **there**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "What does this sign mean? (Do you know...)",
+    "hint": "Bỏ does",
+    "answers": [
+     "Do you know what this sign means?"
+    ],
+    "note": "Bỏ **does**, động từ thành means."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Is Mr. Hall in his office? (Could you tell me if...)",
+    "hint": "if + S + V",
+    "answers": [
+     "Could you tell me if Mr. Hall is in his office?"
+    ],
+    "note": "Câu Yes/No dùng **if**, không đảo."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "He likes to paint. He also likes taking photos. (He likes painting...)",
+    "hint": "Hai phần cùng dạng V-ing",
+    "answers": [
+     "He likes painting and taking photos."
+    ],
+    "note": "Hai phần cùng dạng **V-ing** để song song."
+   },
+   {
+    "type": "translate",
+    "prompt": "Bạn có biết mấy giờ rồi không?",
+    "hint": "what time",
+    "answers": [
+     "Do you know what time it is?"
+    ],
+    "note": "Không đảo: **it is** đứng cuối."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi tự hỏi anh ấy sống ở đâu.",
+    "hint": "wonder, live",
+    "answers": [
+     "I wonder where he lives.",
+     "I am wondering where he lives."
+    ],
+    "note": "Không có does nên **lives** thêm s."
+   },
+   {
+    "type": "translate",
+    "prompt": "Mọi người đều thích món đó phải không?",
+    "hint": "everyone, like, it",
+    "answers": [
+     "Everyone liked it, didn't they?",
+     "Everyone likes it, don't they?",
+     "Everybody liked it, didn't they?",
+     "Everybody likes it, don't they?"
+    ],
+    "note": "**Everyone** đi với đuôi they."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

@@ -2,7 +2,7 @@
 
 Ứng dụng web cá nhân để học 2.106 cụm từ giao tiếp Mỹ. Chạy hoàn toàn trên trình duyệt: không đăng nhập, không máy chủ, dữ liệu học lưu trên thiết bị.
 
-Có danh sách và tìm kiếm, bài học, Flashcard, luyện tập và luyện phát âm có AI chấm, thống kê, sao lưu, chế độ tối và học offline. Đã biên soạn 11 bài học trên 2.106 cụm.
+Có danh sách và tìm kiếm, bài học, Flashcard, luyện tập và luyện phát âm có AI chấm, thống kê, sao lưu, chế độ tối và học offline. Đã biên soạn 71 bài học trên 2.106 cụm.
 
 ## Chạy trên máy
 
@@ -24,6 +24,10 @@ npm test
 - `data-src/everyday-american/link-overrides.json`: chặn hoặc thêm dạng chữ khi liên kết chéo bắt nhầm hoặc bỏ sót.
 
 Thêm một bộ từ vựng: tạo thư mục mới trong `data-src/` với `phrases.json` và `taxonomy.json`, thêm một dòng vào `data-src/collections.json`, rồi chạy `npm run data`.
+
+## Bài học
+
+Cách soạn và kiểm soát chất lượng bài học ở [docs/QUALITY.md](docs/QUALITY.md).
 
 ## Giọng đọc
 

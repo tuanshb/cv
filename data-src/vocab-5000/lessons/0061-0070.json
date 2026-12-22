@@ -1,0 +1,2415 @@
+[
+ {
+  "id": 61,
+  "word": "run",
+  "ipa": "ˈrʌn",
+  "level": "A1",
+  "topics": [
+   "Động từ thông dụng",
+   "Thể thao & sở thích"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Quá khứ là ran /ræn/, phân từ hai lại là run."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "chạy, chạy bộ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người chạy bộ dọc bờ sông lúc bình minh",
+     "prompt": "A runner jogging along a river path at sunrise"
+    },
+    "examples": [
+     {
+      "collocation": "go running",
+      "collocationVi": "đi chạy bộ, chạy bộ",
+      "en": "I go running before work.",
+      "vi": "Tôi chạy bộ trước khi đi làm.",
+      "grammar": {
+       "structure": "S + go + V-ing + before + danh từ",
+       "points": [
+        "go + V-ing dùng cho môn vận động",
+        "running nhân đôi chữ n"
+       ]
+      }
+     },
+     {
+      "collocation": "run after",
+      "collocationVi": "chạy theo, đuổi theo",
+      "en": "The dog ran after the mail truck.",
+      "vi": "Con chó đuổi theo xe đưa thư.",
+      "grammar": {
+       "structure": "S + ran after + danh từ",
+       "points": [
+        "ran là quá khứ của run",
+        "after ở đây nghĩa là theo sau"
+       ]
+      }
+     },
+     {
+      "collocation": "run a race",
+      "collocationVi": "chạy đua, chạy thi",
+      "en": "She ran her first race at sixty.",
+      "vi": "Bà ấy chạy thi lần đầu ở tuổi sáu mươi.",
+      "grammar": {
+       "structure": "S + ran + tân ngữ + at + tuổi",
+       "points": [
+        "race là danh từ, nghĩa là cuộc đua",
+        "at + tuổi"
+       ]
+      }
+     },
+     {
+      "collocation": "run upstairs",
+      "collocationVi": "chạy lên lầu",
+      "en": "Run upstairs and get my phone.",
+      "vi": "Chạy lên lầu lấy điện thoại cho tôi.",
+      "grammar": {
+       "structure": "V + upstairs + and + V",
+       "points": [
+        "upstairs không cần giới từ to",
+        "hai động từ cùng ở dạng nguyên thể"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Run còn nghĩa là điều hành: run a business, run a store."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "jog",
+      "nuance": "chạy chậm để tập",
+      "en": "He jogs around the lake.",
+      "vi": "Anh ấy chạy chậm quanh hồ."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "walk",
+      "nuance": "đi bộ",
+      "en": "We walked home in the snow.",
+      "vi": "Chúng tôi đi bộ về nhà trong tuyết."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đừng chạy trong nhà!",
+      "hint": "in the house",
+      "sampleAnswer": "Don't run in the house!",
+      "alsoCorrect": [
+       "No running in the house!"
+      ]
+     },
+     {
+      "promptVi": "Anh ấy chạy năm dặm mỗi sáng.",
+      "hint": "miles, hiện tại đơn",
+      "sampleAnswer": "He runs five miles every morning.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bọn trẻ chạy ra cửa.",
+      "hint": "to the door, quá khứ",
+      "sampleAnswer": "The kids ran to the door.",
+      "alsoCorrect": [
+       "The children ran to the door."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "hết, cạn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Kim xăng chỉ vạch trống trên bảng đồng hồ xe",
+     "prompt": "A car dashboard fuel gauge pointing to empty with a worried driver"
+    },
+    "examples": [
+     {
+      "collocation": "run out of",
+      "collocationVi": "hết",
+      "en": "We ran out of milk again.",
+      "vi": "Nhà mình lại hết sữa rồi.",
+      "grammar": {
+       "structure": "S + ran out of + danh từ",
+       "points": [
+        "chủ ngữ là người, of + thứ bị hết",
+        "again đứng cuối câu"
+       ]
+      }
+     },
+     {
+      "collocation": "time is running out",
+      "collocationVi": "sắp hết giờ, sắp hết",
+      "en": "Hurry! Time is running out.",
+      "vi": "Nhanh lên! Sắp hết giờ rồi.",
+      "grammar": {
+       "structure": "S + is running out",
+       "points": [
+        "chủ ngữ là thứ bị cạn thì không có of",
+        "tiếp diễn chỉ việc đang tới gần"
+       ]
+      }
+     },
+     {
+      "collocation": "run low on",
+      "collocationVi": "sắp hết, còn ít",
+      "en": "The printer is running low on paper.",
+      "vi": "Máy in sắp hết giấy.",
+      "grammar": {
+       "structure": "S + be + running low on + danh từ",
+       "points": [
+        "run low là còn ít, chưa hết hẳn",
+        "paper không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "I ran out of gas là đã hết. I'm running low on gas là sắp hết."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "use up",
+      "nuance": "dùng cạn",
+      "en": "Who used up all the hot water?",
+      "vi": "Ai dùng hết nước nóng rồi?"
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi hết tiền rồi.",
+      "hint": "run out of, quá khứ đơn",
+      "sampleAnswer": "I ran out of money.",
+      "alsoCorrect": [
+       "I've run out of money."
+      ]
+     },
+     {
+      "promptVi": "Điện thoại của tôi sắp hết pin.",
+      "hint": "low on battery",
+      "sampleAnswer": "My phone is running low on battery.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đừng để hết nước.",
+      "hint": "mệnh lệnh phủ định, water",
+      "sampleAnswer": "Don't run out of water.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tình cờ gặp, đụng",
+    "register": "thân mật",
+    "image": {
+     "alt": "Hai người bạn bất ngờ gặp nhau ở lối đi siêu thị",
+     "prompt": "Two friends surprised to meet each other in a supermarket aisle with their carts"
+    },
+    "examples": [
+     {
+      "collocation": "run into someone",
+      "collocationVi": "tình cờ gặp, gặp tình cờ",
+      "en": "I ran into my old boss at the airport.",
+      "vi": "Tôi tình cờ gặp sếp cũ ở sân bay.",
+      "grammar": {
+       "structure": "S + ran into + người + at + nơi",
+       "points": [
+        "run into + người nghĩa là gặp mà không hẹn",
+        "airport đi với at"
+       ]
+      }
+     },
+     {
+      "collocation": "run into a problem",
+      "collocationVi": "gặp trục trặc, gặp vấn đề, trục trặc",
+      "en": "We ran into a small problem with the tickets.",
+      "vi": "Chúng tôi gặp chút trục trặc với vé.",
+      "grammar": {
+       "structure": "S + ran into + a + danh từ + with + danh từ",
+       "points": [
+        "into + problem nghĩa là gặp phải",
+        "with nêu thứ có vấn đề"
+       ]
+      }
+     },
+     {
+      "collocation": "run into something",
+      "collocationVi": "đâm vào, đụng vào",
+      "en": "He ran into a tree on his bike.",
+      "vi": "Anh ấy đạp xe đâm vào gốc cây.",
+      "grammar": {
+       "structure": "S + ran into + vật",
+       "points": [
+        "với vật thì hiểu theo nghĩa đen là đụng",
+        "on his bike nghĩa là đang đi xe đạp"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Meet là gặp có hẹn hoặc gặp lần đầu. Run into là gặp bất ngờ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "bump into",
+      "nuance": "tình cờ gặp, đụng phải",
+      "en": "I bumped into Anna at the market.",
+      "vi": "Tôi tình cờ gặp Anna ở chợ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đoán xem tôi tình cờ gặp ai hôm nay!",
+      "hint": "Guess who",
+      "sampleAnswer": "Guess who I ran into today!",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy gặp cô giáo cũ ở công viên.",
+      "hint": "her old teacher",
+      "sampleAnswer": "She ran into her old teacher at the park.",
+      "alsoCorrect": [
+       "She ran into her old teacher in the park."
+      ]
+     },
+     {
+      "promptVi": "Chiếc xe tải đâm vào bức tường.",
+      "hint": "the truck, the wall",
+      "sampleAnswer": "The truck ran into the wall.",
+      "alsoCorrect": [
+       "The truck ran into a wall."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "runner",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người chạy bộ"
+   },
+   {
+    "word": "running",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "môn chạy bộ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "ran"
+  ]
+ },
+ {
+  "id": 62,
+  "word": "believe",
+  "ipa": "bɪˈliːv",
+  "level": "A1",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “bih-LEEV”. Kết thúc bằng /v/, khác với belief /f/."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tin, tin là đúng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một cô bé tròn mắt nghe ông kể chuyện con cá khổng lồ",
+     "prompt": "A wide-eyed girl listening to her grandfather describing a giant fish with arms spread wide"
+    },
+    "examples": [
+     {
+      "collocation": "believe someone",
+      "collocationVi": "tin ai, tin",
+      "en": "Nobody believed the boy.",
+      "vi": "Không ai tin cậu bé.",
+      "grammar": {
+       "structure": "Nobody + V2 + tân ngữ",
+       "points": [
+        "believe + người là tin lời họ nói",
+        "nobody đã mang nghĩa phủ định"
+       ]
+      }
+     },
+     {
+      "collocation": "can't believe",
+      "collocationVi": "không tin được, không thể tin",
+      "en": "I can't believe it's already December.",
+      "vi": "Không tin được là đã tháng Mười Hai rồi.",
+      "grammar": {
+       "structure": "S + can't believe + (that) + S + V",
+       "points": [
+        "hay dùng khi ngạc nhiên",
+        "that thường được bỏ"
+       ]
+      }
+     },
+     {
+      "collocation": "believe it or not",
+      "collocationVi": "tin hay không tùy bạn",
+      "en": "Believe it or not, he's ninety.",
+      "vi": "Tin hay không tùy bạn, ông ấy chín mươi tuổi rồi.",
+      "grammar": {
+       "structure": "Believe it or not, S + V",
+       "points": [
+        "cụm cố định đứng đầu câu",
+        "sau cụm có dấu phẩy"
+       ]
+      }
+     },
+     {
+      "collocation": "I believe so",
+      "collocationVi": "tôi nghĩ là vậy, tôi nghĩ là",
+      "en": "Is the bank open? I believe so.",
+      "vi": "Ngân hàng có mở không? Tôi nghĩ là có.",
+      "grammar": {
+       "structure": "S + believe + so",
+       "points": [
+        "so thay cho cả câu trước",
+        "lịch sự và chắc hơn I guess so"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Believe không dùng ở thì tiếp diễn: nói I believe you, không nói I'm believing you."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "think",
+      "nuance": "nghĩ là",
+      "en": "I think she's from Texas.",
+      "vi": "Tôi nghĩ cô ấy người Texas."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "doubt",
+      "nuance": "nghi ngờ",
+      "en": "I doubt it will snow.",
+      "vi": "Tôi không nghĩ là trời sẽ có tuyết."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn có tin tôi không?",
+      "hint": "câu hỏi",
+      "sampleAnswer": "Do you believe me?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không tin câu chuyện của anh ta.",
+      "hint": "his story",
+      "sampleAnswer": "I don't believe his story.",
+      "alsoCorrect": [
+       "I didn't believe his story."
+      ]
+     },
+     {
+      "promptVi": "Cảnh sát tin rằng chiếc xe bị đánh cắp.",
+      "hint": "the police, stolen",
+      "sampleAnswer": "The police believe the car was stolen.",
+      "alsoCorrect": [
+       "The police believe that the car was stolen."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tin vào, tin tưởng ở",
+    "register": "trung tính",
+    "image": {
+     "alt": "Huấn luyện viên đặt tay lên vai vận động viên trẻ trước giờ thi",
+     "prompt": "A coach with a hand on a young athlete's shoulder before a competition"
+    },
+    "examples": [
+     {
+      "collocation": "believe in yourself",
+      "collocationVi": "tin vào chính mình",
+      "en": "Believe in yourself and keep practicing.",
+      "vi": "Hãy tin vào chính mình và cứ luyện tập.",
+      "grammar": {
+       "structure": "V + in + yourself + and + V",
+       "points": [
+        "believe in là tin tưởng vào khả năng",
+        "keep + V-ing"
+       ]
+      }
+     },
+     {
+      "collocation": "believe in ghosts",
+      "collocationVi": "tin có ma, có ma",
+      "en": "Do you believe in ghosts?",
+      "vi": "Bạn có tin là có ma không?",
+      "grammar": {
+       "structure": "Do + S + believe in + danh từ?",
+       "points": [
+        "believe in còn là tin điều gì có thật",
+        "ghosts số nhiều vì nói chung"
+       ]
+      }
+     },
+     {
+      "collocation": "believe in doing",
+      "collocationVi": "tin vào việc, tin rằng nên",
+      "en": "My parents believe in saving money.",
+      "vi": "Bố mẹ tôi tin rằng nên tiết kiệm tiền.",
+      "grammar": {
+       "structure": "S + believe in + V-ing",
+       "points": [
+        "sau giới từ in dùng V-ing",
+        "ý là cho rằng làm vậy là tốt"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "I believe you là tin lời bạn vừa nói. I believe in you là tin bạn sẽ làm được."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "trust",
+      "nuance": "tin cậy",
+      "en": "You can trust Sam with the keys.",
+      "vi": "Bạn cứ yên tâm giao chìa khóa cho Sam."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chúng tôi tin ở bạn.",
+      "hint": "believe in",
+      "sampleAnswer": "We believe in you.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Con trai tôi vẫn tin có ông già Noel.",
+      "hint": "still, Santa",
+      "sampleAnswer": "My son still believes in Santa.",
+      "alsoCorrect": [
+       "My son still believes in Santa Claus."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy tin vào sự làm việc chăm chỉ.",
+      "hint": "hard work",
+      "sampleAnswer": "She believes in hard work.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "belief",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "niềm tin"
+   },
+   {
+    "word": "believable",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "đáng tin"
+   },
+   {
+    "word": "unbelievable",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "không thể tin nổi"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 63,
+  "word": "manage",
+  "ipa": "ˈmænədʒ",
+  "level": "A2",
+  "topics": [
+   "Động từ thông dụng",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “MAN-ij”. Hai âm sau đọc rất nhẹ."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "xoay được, làm được dù khó",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người ôm chồng hộp cao mà vẫn mở được cửa bằng khuỷu tay",
+     "prompt": "A person balancing a tall stack of boxes while opening a door with an elbow"
+    },
+    "examples": [
+     {
+      "collocation": "manage to",
+      "collocationVi": "xoay được, cuối cùng cũng, cuối cùng",
+      "en": "She managed to open the jar.",
+      "vi": "Cuối cùng cô ấy cũng mở được cái lọ.",
+      "grammar": {
+       "structure": "S + managed + to V",
+       "points": [
+        "sau manage dùng to V",
+        "ý là khó nhưng làm được"
+       ]
+      }
+     },
+     {
+      "collocation": "can manage",
+      "collocationVi": "tự lo được, tự xoay được",
+      "en": "It's heavy, but I can manage.",
+      "vi": "Nặng thật nhưng tôi tự lo được.",
+      "grammar": {
+       "structure": "S + V, but + S + can manage",
+       "points": [
+        "manage không cần tân ngữ",
+        "câu từ chối giúp đỡ lịch sự"
+       ]
+      }
+     },
+     {
+      "collocation": "manage without",
+      "collocationVi": "xoay xở mà không có, xoay xở",
+      "en": "How did you manage without a car?",
+      "vi": "Không có xe thì bạn xoay xở thế nào?",
+      "grammar": {
+       "structure": "How did + S + manage without + danh từ?",
+       "points": [
+        "without + danh từ hoặc V-ing",
+        "did đã là quá khứ nên manage giữ nguyên"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "I managed to finish cho thấy việc đó khó. I finished chỉ nói là đã xong."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "get by",
+      "nuance": "xoay xở sống được",
+      "en": "They get by on one salary.",
+      "vi": "Họ sống được bằng một suất lương."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "fail",
+      "nuance": "không làm được",
+      "en": "He failed to reach the top.",
+      "vi": "Anh ấy không lên được tới đỉnh."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi đã kịp bắt chuyến tàu cuối.",
+      "hint": "manage to, the last train",
+      "sampleAnswer": "I managed to catch the last train.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn có xoay được không?",
+      "hint": "can, câu hỏi",
+      "sampleAnswer": "Can you manage?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bằng cách nào đó, họ đã tìm được chúng tôi.",
+      "hint": "somehow, find",
+      "sampleAnswer": "Somehow, they managed to find us.",
+      "alsoCorrect": [
+       "They somehow managed to find us."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "quản lý, điều hành, kiểm soát",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chủ quán cà phê vừa xem lịch làm việc vừa hướng dẫn nhân viên",
+     "prompt": "A cafe owner checking a staff schedule while guiding two employees"
+    },
+    "examples": [
+     {
+      "collocation": "manage a team",
+      "collocationVi": "quản lý một nhóm",
+      "en": "He manages a team of ten people.",
+      "vi": "Anh ấy quản lý một nhóm mười người.",
+      "grammar": {
+       "structure": "S + manages + a team of + số + danh từ",
+       "points": [
+        "a team of nêu số người",
+        "manages thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "manage your time",
+      "collocationVi": "quản lý thời gian",
+      "en": "This app helps students manage their time.",
+      "vi": "Ứng dụng này giúp học sinh quản lý thời gian.",
+      "grammar": {
+       "structure": "S + helps + người + V + tân ngữ",
+       "points": [
+        "help + người + động từ nguyên thể",
+        "their thay cho students"
+       ]
+      }
+     },
+     {
+      "collocation": "manage stress",
+      "collocationVi": "kiểm soát căng thẳng",
+      "en": "Yoga is a good way to manage stress.",
+      "vi": "Yoga là cách tốt để kiểm soát căng thẳng.",
+      "grammar": {
+       "structure": "S + be + a + tính từ + way + to V",
+       "points": [
+        "a way to + V là cách để làm gì",
+        "stress không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Chỗ trọ, cửa hàng, tiền bạc, bệnh mãn tính đều đi được với manage: manage a hotel, manage diabetes."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "run",
+      "nuance": "điều hành, thân mật hơn",
+      "en": "My aunt runs a flower shop.",
+      "vi": "Dì tôi điều hành một tiệm hoa."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Ai quản lý cửa hàng này?",
+      "hint": "Who",
+      "sampleAnswer": "Who manages this store?",
+      "alsoCorrect": [
+       "Who manages this shop?"
+      ]
+     },
+     {
+      "promptVi": "Tôi cần học cách quản lý tiền.",
+      "hint": "learn to, my money",
+      "sampleAnswer": "I need to learn to manage my money.",
+      "alsoCorrect": [
+       "I need to learn how to manage my money."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy quản lý ba nhà hàng.",
+      "hint": "hiện tại đơn",
+      "sampleAnswer": "She manages three restaurants.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "manager",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người quản lý"
+   },
+   {
+    "word": "management",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự quản lý, ban quản lý"
+   },
+   {
+    "word": "manageable",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "trong tầm kiểm soát"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 64,
+  "word": "manager",
+  "ipa": "ˈmænədʒɝ",
+  "level": "A2",
+  "topics": [
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “MAN-ih-jer”. Đừng nhấn âm hai."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người quản lý, sếp",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người quản lý cửa hàng đeo bảng tên, cầm bộ đàm đứng ở quầy",
+     "prompt": "A friendly store manager with a blank name tag standing at the service counter"
+    },
+    "examples": [
+     {
+      "collocation": "speak to the manager",
+      "collocationVi": "gặp quản lý",
+      "en": "I'd like to speak to the manager.",
+      "vi": "Tôi muốn gặp quản lý.",
+      "grammar": {
+       "structure": "I'd like + to V + tân ngữ",
+       "points": [
+        "I'd like lịch sự hơn I want",
+        "the manager vì mỗi nơi có một người"
+       ]
+      }
+     },
+     {
+      "collocation": "store manager",
+      "collocationVi": "quản lý cửa hàng",
+      "en": "The store manager gave us a refund.",
+      "vi": "Quản lý cửa hàng hoàn tiền cho chúng tôi.",
+      "grammar": {
+       "structure": "S + gave + người + tân ngữ",
+       "points": [
+        "danh từ store đứng trước bổ nghĩa cho manager",
+        "gave là quá khứ của give"
+       ]
+      }
+     },
+     {
+      "collocation": "ask your manager",
+      "collocationVi": "hỏi sếp, hỏi quản lý",
+      "en": "Ask your manager about vacation days.",
+      "vi": "Hãy hỏi sếp bạn về ngày nghỉ phép.",
+      "grammar": {
+       "structure": "Ask + người + about + danh từ",
+       "points": [
+        "ask đi thẳng với người, không có to",
+        "vacation days là ngày phép"
+       ]
+      }
+     },
+     {
+      "collocation": "become a manager",
+      "collocationVi": "lên làm quản lý",
+      "en": "She became a manager at twenty-five.",
+      "vi": "Cô ấy lên làm quản lý năm hai mươi lăm tuổi.",
+      "grammar": {
+       "structure": "S + became + a + nghề nghiệp + at + tuổi",
+       "points": [
+        "nghề nghiệp số ít cần a",
+        "twenty-five có gạch nối"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Boss là cách gọi thân mật cho người trên mình. Manager là chức danh ghi trên giấy tờ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "boss",
+      "nuance": "sếp",
+      "en": "My boss brings donuts on Fridays.",
+      "vi": "Thứ Sáu nào sếp tôi cũng mang bánh vòng."
+     },
+     {
+      "phrase": "supervisor",
+      "nuance": "người giám sát",
+      "en": "Tell your supervisor if you feel sick.",
+      "vi": "Báo người giám sát nếu bạn thấy không khỏe."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "employee",
+      "nuance": "nhân viên",
+      "en": "The company has fifty employees.",
+      "vi": "Công ty có năm mươi nhân viên."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Quản lý của tôi rất tốt bụng.",
+      "hint": "kind",
+      "sampleAnswer": "My manager is very kind.",
+      "alsoCorrect": [
+       "My manager is really kind."
+      ]
+     },
+     {
+      "promptVi": "Quản lý có ở đây không?",
+      "hint": "here",
+      "sampleAnswer": "Is the manager here?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy là quản lý khách sạn.",
+      "hint": "hotel",
+      "sampleAnswer": "He is a hotel manager.",
+      "alsoCorrect": [
+       "He's a hotel manager."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "manage",
+    "partOfSpeech": "động từ",
+    "meaningVi": "quản lý"
+   },
+   {
+    "word": "management",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự quản lý"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 65,
+  "word": "seriously",
+  "ipa": "ˈsɪriːəsli",
+  "level": "B1",
+  "topics": [
+   "Từ nối & trạng từ",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “SEER-ee-us-lee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách nghiêm túc, không đùa",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một học sinh chăm chú ghi chép trong khi bạn bên cạnh đùa giỡn",
+     "prompt": "A focused student taking notes while a classmate next to them jokes around"
+    },
+    "examples": [
+     {
+      "collocation": "take seriously",
+      "collocationVi": "coi trọng, xem trọng",
+      "en": "She takes her job seriously.",
+      "vi": "Cô ấy rất coi trọng công việc.",
+      "grammar": {
+       "structure": "S + takes + tân ngữ + seriously",
+       "points": [
+        "seriously đứng sau tân ngữ",
+        "takes thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "think seriously about",
+      "collocationVi": "suy nghĩ nghiêm túc về, nghiêm túc",
+      "en": "We're thinking seriously about moving.",
+      "vi": "Chúng tôi đang nghiêm túc nghĩ tới chuyện chuyển nhà.",
+      "grammar": {
+       "structure": "S + be + thinking + seriously + about + V-ing",
+       "points": [
+        "sau about dùng V-ing",
+        "tiếp diễn cho việc đang cân nhắc"
+       ]
+      }
+     },
+     {
+      "collocation": "Seriously?",
+      "collocationVi": "thật hả",
+      "en": "You got the job? Seriously?",
+      "vi": "Bạn được nhận rồi hả? Thật hả?",
+      "grammar": {
+       "structure": "Seriously?",
+       "points": [
+        "hỏi lại khi khó tin",
+        "lên giọng ở cuối"
+       ]
+      }
+     },
+     {
+      "collocation": "but seriously",
+      "collocationVi": "nhưng nói nghiêm túc, nói nghiêm túc",
+      "en": "But seriously, you should see a doctor.",
+      "vi": "Nhưng nói nghiêm túc nhé, bạn nên đi khám.",
+      "grammar": {
+       "structure": "But seriously, S + should + V",
+       "points": [
+        "dùng sau khi đùa xong để nói chuyện thật",
+        "see a doctor là đi khám"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Take it seriously là coi trọng. Don't take it personally là đừng tự ái."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "jokingly",
+      "nuance": "đùa, nói đùa",
+      "en": "He jokingly asked for a million dollars.",
+      "vi": "Anh ấy nói đùa xin một triệu đô."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đừng coi lời anh ấy là thật.",
+      "hint": "take him",
+      "sampleAnswer": "Don't take him seriously.",
+      "alsoCorrect": [
+       "Don't take him too seriously."
+      ]
+     },
+     {
+      "promptVi": "Nói nghiêm túc nhé, đừng làm vậy.",
+      "hint": "don't do that",
+      "sampleAnswer": "Seriously, don't do that.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ coi trọng chuyện an toàn.",
+      "hint": "safety",
+      "sampleAnswer": "They take safety seriously.",
+      "alsoCorrect": [
+       "They take safety very seriously."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "nặng, nghiêm trọng; thật sự (nhấn mạnh)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Xe cứu thương dừng cạnh chiếc xe đạp méo mó, nhân viên y tế băng chân cho người bị thương",
+     "prompt": "A paramedic bandaging a cyclist's leg next to a bent bicycle and an ambulance"
+    },
+    "examples": [
+     {
+      "collocation": "seriously hurt",
+      "collocationVi": "bị thương nặng",
+      "en": "Luckily, no one was seriously hurt.",
+      "vi": "May mà không ai bị thương nặng.",
+      "grammar": {
+       "structure": "Luckily, S + was + seriously + V3",
+       "points": [
+        "seriously đứng trước hurt, injured, ill",
+        "no one đi với động từ số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "seriously ill",
+      "collocationVi": "bệnh nặng, ốm nặng",
+      "en": "Her father is seriously ill.",
+      "vi": "Bố cô ấy đang bệnh nặng.",
+      "grammar": {
+       "structure": "S + be + seriously + tính từ",
+       "points": [
+        "nói về bệnh dùng ill hoặc sick",
+        "không nói heavily ill"
+       ]
+      }
+     },
+     {
+      "collocation": "seriously good",
+      "collocationVi": "ngon thật sự, thật sự",
+      "en": "This pizza is seriously good.",
+      "vi": "Pizza này ngon thật sự.",
+      "grammar": {
+       "structure": "S + be + seriously + tính từ",
+       "points": [
+        "cách nhấn mạnh thân mật, giống really",
+        "đứng ngay trước tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Tiếng Việt nói \"bệnh nặng\" nhưng tiếng Anh dùng seriously ill, không dùng heavy."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "badly",
+      "nuance": "nặng, tệ",
+      "en": "The car was badly damaged.",
+      "vi": "Chiếc xe bị hư nặng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "slightly",
+      "nuance": "nhẹ, hơi",
+      "en": "He was slightly injured.",
+      "vi": "Anh ấy bị thương nhẹ."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Hai người bị thương nặng.",
+      "hint": "injure, bị động",
+      "sampleAnswer": "Two people were seriously injured.",
+      "alsoCorrect": [
+       "Two people were seriously hurt."
+      ]
+     },
+     {
+      "promptVi": "Bộ phim đó thật sự rất dài.",
+      "hint": "seriously + long",
+      "sampleAnswer": "That movie was seriously long.",
+      "alsoCorrect": [
+       "That movie is seriously long."
+      ]
+     },
+     {
+      "promptVi": "Tôi thật sự cần ngủ.",
+      "hint": "need some sleep",
+      "sampleAnswer": "I seriously need some sleep.",
+      "alsoCorrect": [
+       "I seriously need to sleep."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "serious",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nghiêm túc, nghiêm trọng"
+   },
+   {
+    "word": "seriousness",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự nghiêm trọng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 66,
+  "word": "obvious",
+  "ipa": "ˈɑːbviːəs",
+  "level": "B1",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AHB-vee-us”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "rõ ràng, hiển nhiên",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một chú voi đứng sau cây nhỏ tưởng mình đã trốn kín",
+     "prompt": "An elephant trying to hide behind a very thin tree"
+    },
+    "examples": [
+     {
+      "collocation": "it's obvious that",
+      "collocationVi": "rõ ràng là",
+      "en": "It's obvious that he likes you.",
+      "vi": "Rõ ràng là anh ấy thích bạn.",
+      "grammar": {
+       "structure": "It's obvious + that + S + V",
+       "points": [
+        "it là chủ ngữ giả",
+        "sau that là câu đầy đủ"
+       ]
+      }
+     },
+     {
+      "collocation": "an obvious mistake",
+      "collocationVi": "lỗi rõ ràng, lỗi hiển nhiên",
+      "en": "There was an obvious mistake on the bill.",
+      "vi": "Có một lỗi rõ ràng trên hóa đơn.",
+      "grammar": {
+       "structure": "There was + an + tính từ + danh từ",
+       "points": [
+        "an vì obvious bắt đầu bằng nguyên âm",
+        "on the bill là trên hóa đơn"
+       ]
+      }
+     },
+     {
+      "collocation": "the obvious choice",
+      "collocationVi": "lựa chọn hiển nhiên",
+      "en": "With her experience, she was the obvious choice.",
+      "vi": "Với kinh nghiệm như vậy, cô ấy là lựa chọn hiển nhiên.",
+      "grammar": {
+       "structure": "With + danh từ, S + was + the + tính từ + danh từ",
+       "points": [
+        "the vì ai cũng thấy chỉ có một lựa chọn",
+        "experience không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "for obvious reasons",
+      "collocationVi": "vì lý do ai cũng hiểu",
+      "en": "For obvious reasons, we canceled the picnic.",
+      "vi": "Vì lý do ai cũng hiểu, chúng tôi hủy buổi dã ngoại.",
+      "grammar": {
+       "structure": "For + tính từ + reasons, S + V2",
+       "points": [
+        "dùng khi không cần giải thích",
+        "canceled kiểu Mỹ viết một chữ l"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "State the obvious là nói điều ai cũng biết rồi."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "clear",
+      "nuance": "rõ ràng",
+      "en": "The answer is clear.",
+      "vi": "Câu trả lời rất rõ ràng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "hidden",
+      "nuance": "ẩn, khó thấy",
+      "en": "Watch out for hidden costs.",
+      "vi": "Coi chừng các chi phí ẩn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Câu trả lời quá rõ ràng.",
+      "hint": "so",
+      "sampleAnswer": "The answer is so obvious.",
+      "alsoCorrect": [
+       "The answer is too obvious."
+      ]
+     },
+     {
+      "promptVi": "Có hiển nhiên đến vậy không?",
+      "hint": "that",
+      "sampleAnswer": "Is it that obvious?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Rõ ràng là cô ấy không vui.",
+      "hint": "It was, unhappy",
+      "sampleAnswer": "It was obvious that she was unhappy.",
+      "alsoCorrect": [
+       "It was obvious she was unhappy."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "obviously",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "rõ ràng là"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 67,
+  "word": "concern",
+  "ipa": "kənˈsɝːn",
+  "level": "B2",
+  "topics": [
+   "Từ khái niệm chung",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “kun-SURN”. Chữ c thứ hai đọc /s/."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "mối lo, sự lo ngại",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người dân giơ tay phát biểu trong cuộc họp khu phố",
+     "prompt": "A resident standing with a raised hand speaking at a neighborhood meeting"
+    },
+    "examples": [
+     {
+      "collocation": "raise a concern",
+      "collocationVi": "nêu lo ngại, nêu mối lo",
+      "en": "Several parents raised concerns about safety.",
+      "vi": "Vài phụ huynh nêu lo ngại về sự an toàn.",
+      "grammar": {
+       "structure": "S + raised + concerns + about + danh từ",
+       "points": [
+        "concern đi với about",
+        "raise ở đây nghĩa là nêu ra"
+       ]
+      }
+     },
+     {
+      "collocation": "my main concern",
+      "collocationVi": "điều tôi lo nhất",
+      "en": "My main concern is the cost.",
+      "vi": "Điều tôi lo nhất là chi phí.",
+      "grammar": {
+       "structure": "My main + danh từ + is + danh từ",
+       "points": [
+        "main đứng trước danh từ",
+        "động từ số ít vì concern số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "a growing concern",
+      "collocationVi": "mối lo ngày càng lớn",
+      "en": "Air pollution is a growing concern in big cities.",
+      "vi": "Ô nhiễm không khí là mối lo ngày càng lớn ở các thành phố lớn.",
+      "grammar": {
+       "structure": "S + is + a growing + danh từ",
+       "points": [
+        "growing đứng trước danh từ như tính từ",
+        "pollution không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "no cause for concern",
+      "collocationVi": "không có gì phải lo",
+      "en": "The doctor said there was no cause for concern.",
+      "vi": "Bác sĩ nói không có gì phải lo.",
+      "grammar": {
+       "structure": "S + said + there was + no + danh từ",
+       "points": [
+        "cụm hay gặp trong tin tức, y tế",
+        "said kéo theo was"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Trong công việc, I have some concerns lịch sự hơn nhiều so với I don't like it."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "worry",
+      "nuance": "nỗi lo, thường ngày hơn",
+      "en": "Money is their biggest worry.",
+      "vi": "Tiền là nỗi lo lớn nhất của họ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cảm ơn bạn đã quan tâm.",
+      "hint": "thanks for",
+      "sampleAnswer": "Thanks for your concern.",
+      "alsoCorrect": [
+       "Thank you for your concern."
+      ]
+     },
+     {
+      "promptVi": "Tôi hiểu những lo ngại của bạn.",
+      "hint": "understand",
+      "sampleAnswer": "I understand your concerns.",
+      "alsoCorrect": [
+       "I understand your concern."
+      ]
+     },
+     {
+      "promptVi": "Lo ngại lớn nhất của chúng tôi là thời tiết.",
+      "hint": "biggest, the weather",
+      "sampleAnswer": "Our biggest concern is the weather.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm lo lắng",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Một bác sĩ cau mày nhìn kết quả xét nghiệm",
+     "prompt": "A doctor frowning at a test result on a clipboard in a clinic"
+    },
+    "examples": [
+     {
+      "collocation": "what concerns me",
+      "collocationVi": "điều làm tôi lo, điều tôi lo",
+      "en": "What concerns me is the lack of sleep.",
+      "vi": "Điều làm tôi lo là việc thiếu ngủ.",
+      "grammar": {
+       "structure": "What concerns me + is + danh từ",
+       "points": [
+        "what ở đây nghĩa là điều mà",
+        "lack of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "it concerns me that",
+      "collocationVi": "tôi lo là",
+      "en": "It concerns me that he never answers.",
+      "vi": "Tôi lo là anh ấy chẳng bao giờ trả lời.",
+      "grammar": {
+       "structure": "It concerns + người + that + S + V",
+       "points": [
+        "it là chủ ngữ giả",
+        "never đứng trước động từ thường"
+       ]
+      }
+     },
+     {
+      "collocation": "concern someone",
+      "collocationVi": "làm ai lo, làm lo, lo",
+      "en": "The test results concerned her doctor.",
+      "vi": "Kết quả xét nghiệm làm bác sĩ của cô ấy lo.",
+      "grammar": {
+       "structure": "S + concerned + người",
+       "points": [
+        "chủ ngữ là điều gây lo",
+        "người lo làm tân ngữ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nói về cảm giác của mình thì I'm concerned thông dụng hơn: I'm concerned about you."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "bother",
+      "nuance": "làm bận tâm",
+      "en": "Does the noise bother you?",
+      "vi": "Tiếng ồn có làm bạn khó chịu không?"
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "reassure",
+      "nuance": "trấn an",
+      "en": "The nurse reassured the patient.",
+      "vi": "Y tá trấn an bệnh nhân."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Sự im lặng của anh ấy làm tôi lo.",
+      "hint": "silence",
+      "sampleAnswer": "His silence concerns me.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Điều gì làm bạn lo nhất?",
+      "hint": "What, most",
+      "sampleAnswer": "What concerns you most?",
+      "alsoCorrect": [
+       "What concerns you the most?"
+      ]
+     },
+     {
+      "promptVi": "Tin đó làm nhiều người lo lắng.",
+      "hint": "the news, quá khứ",
+      "sampleAnswer": "The news concerned many people.",
+      "alsoCorrect": [
+       "The news concerned a lot of people."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "động từ",
+    "meaningVi": "liên quan đến",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Phong bì có dấu mật được đưa cho đúng một người trong phòng họp",
+     "prompt": "An envelope being handed to one person in a meeting room while others look away"
+    },
+    "examples": [
+     {
+      "collocation": "to whom it may concern",
+      "collocationVi": "kính gửi người có liên quan, kính gửi",
+      "en": "The letter began, \"To whom it may concern.\"",
+      "vi": "Lá thư mở đầu bằng câu \"Kính gửi người có liên quan\".",
+      "grammar": {
+       "structure": "S + began + câu trích",
+       "points": [
+        "lời chào thư trang trọng khi không biết tên người nhận",
+        "whom là dạng tân ngữ của who"
+       ]
+      }
+     },
+     {
+      "collocation": "this doesn't concern you",
+      "collocationVi": "việc này không liên quan đến bạn, không liên quan",
+      "en": "Please leave. This doesn't concern you.",
+      "vi": "Xin ra ngoài. Việc này không liên quan đến bạn.",
+      "grammar": {
+       "structure": "This + doesn't + concern + người",
+       "points": [
+        "concern đi thẳng với người, không có to",
+        "câu này nghe khá gắt"
+       ]
+      }
+     },
+     {
+      "collocation": "as far as I'm concerned",
+      "collocationVi": "theo tôi thì, theo ý tôi",
+      "en": "As far as I'm concerned, the matter is closed.",
+      "vi": "Theo tôi thì chuyện này coi như xong.",
+      "grammar": {
+       "structure": "As far as + S + be + concerned, S + V",
+       "points": [
+        "cụm cố định để nêu ý riêng",
+        "có thể thay I'm bằng người khác"
+       ]
+      }
+     },
+     {
+      "collocation": "where money is concerned",
+      "collocationVi": "khi nói đến chuyện, khi nói đến",
+      "en": "He's very careful where money is concerned.",
+      "vi": "Anh ấy rất cẩn thận khi nói đến chuyện tiền bạc.",
+      "grammar": {
+       "structure": "S + V + where + danh từ + is concerned",
+       "points": [
+        "cụm này đặt cuối hoặc đầu câu",
+        "money đi với is"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Concerned about là lo về. Concerned with là liên quan đến: The book is concerned with history."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "involve",
+      "nuance": "liên quan tới, bao gồm",
+      "en": "The accident involved three cars.",
+      "vi": "Vụ tai nạn liên quan tới ba chiếc xe."
+     },
+     {
+      "phrase": "affect",
+      "nuance": "ảnh hưởng đến",
+      "en": "The strike affects all travelers.",
+      "vi": "Cuộc đình công ảnh hưởng đến mọi hành khách."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Email này liên quan đến đơn hàng của bạn.",
+      "hint": "email, order",
+      "sampleAnswer": "This email concerns your order.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Quyết định đó liên quan đến tất cả chúng ta.",
+      "hint": "decision, all of us",
+      "sampleAnswer": "The decision concerns all of us.",
+      "alsoCorrect": [
+       "That decision concerns all of us."
+      ]
+     },
+     {
+      "promptVi": "Chuyện đó không liên quan đến tôi.",
+      "hint": "doesn't",
+      "sampleAnswer": "That doesn't concern me.",
+      "alsoCorrect": [
+       "It doesn't concern me."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "concerned",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "lo lắng, quan tâm"
+   },
+   {
+    "word": "concerning",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "đáng lo"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 68,
+  "word": "concerned",
+  "ipa": "kənˈsɝːnd",
+  "level": "B2",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “kun-SURND”. Đuôi -ed chỉ đọc /d/, không thêm âm tiết."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "lo lắng, lo ngại",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người mẹ nhìn nhiệt kế bên giường con đang sốt",
+     "prompt": "A mother looking at a thermometer beside her sick child's bed"
+    },
+    "examples": [
+     {
+      "collocation": "concerned about",
+      "collocationVi": "lo cho, lo về",
+      "en": "We're concerned about your health.",
+      "vi": "Chúng tôi lo cho sức khỏe của bạn.",
+      "grammar": {
+       "structure": "S + be + concerned about + danh từ",
+       "points": [
+        "concerned đi với about khi nói về nỗi lo",
+        "nghe trang trọng hơn worried"
+       ]
+      }
+     },
+     {
+      "collocation": "concerned that",
+      "collocationVi": "lo rằng, lo là",
+      "en": "Doctors are concerned that the virus will spread.",
+      "vi": "Các bác sĩ lo rằng vi rút sẽ lây lan.",
+      "grammar": {
+       "structure": "S + be + concerned + that + S + V",
+       "points": [
+        "sau that là câu đầy đủ",
+        "will nói về tương lai"
+       ]
+      }
+     },
+     {
+      "collocation": "a concerned neighbor",
+      "collocationVi": "hàng xóm lo lắng, người hàng xóm lo lắng",
+      "en": "A concerned neighbor called the police.",
+      "vi": "Một người hàng xóm lo lắng đã gọi cảnh sát.",
+      "grammar": {
+       "structure": "A + tính từ + danh từ + V2",
+       "points": [
+        "concerned đứng trước danh từ nghĩa là đang lo",
+        "the police luôn có the"
+       ]
+      }
+     },
+     {
+      "collocation": "deeply concerned",
+      "collocationVi": "vô cùng lo ngại, rất lo ngại",
+      "en": "Teachers are deeply concerned about the budget cuts.",
+      "vi": "Giáo viên vô cùng lo ngại về việc cắt giảm ngân sách.",
+      "grammar": {
+       "structure": "S + be + deeply + concerned about + danh từ",
+       "points": [
+        "deeply mạnh và trang trọng hơn very",
+        "cuts ở đây là danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Worried thiên về cảm xúc. Concerned bình tĩnh hơn, hợp khi viết thư hoặc nói ở chỗ làm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "worried",
+      "nuance": "lo lắng, thường ngày",
+      "en": "You look worried. What's wrong?",
+      "vi": "Trông bạn lo lắng. Có chuyện gì vậy?"
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "unconcerned",
+      "nuance": "không bận tâm",
+      "en": "He seemed unconcerned about the test.",
+      "vi": "Anh ấy có vẻ không bận tâm về bài thi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi hơi lo cho bạn.",
+      "hint": "a little",
+      "sampleAnswer": "I'm a little concerned about you.",
+      "alsoCorrect": [
+       "I'm a bit concerned about you."
+      ]
+     },
+     {
+      "promptVi": "Họ lo rằng giá sẽ tăng.",
+      "hint": "prices, go up",
+      "sampleAnswer": "They are concerned that prices will go up.",
+      "alsoCorrect": [
+       "They're concerned that prices will go up."
+      ]
+     },
+     {
+      "promptVi": "Bạn có lo về tiếng ồn không?",
+      "hint": "the noise",
+      "sampleAnswer": "Are you concerned about the noise?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "quan tâm đến, chú trọng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đầu bếp cẩn thận sắp từng lá rau trang trí lên đĩa",
+     "prompt": "A chef carefully arranging tiny garnishes on a plate with tweezers"
+    },
+    "examples": [
+     {
+      "collocation": "more concerned with",
+      "collocationVi": "chú trọng đến, quan tâm đến",
+      "en": "He's more concerned with speed than quality.",
+      "vi": "Anh ta chú trọng đến tốc độ hơn chất lượng.",
+      "grammar": {
+       "structure": "S + be + more + concerned with + danh từ + than + danh từ",
+       "points": [
+        "nghĩa này đi với with",
+        "than so sánh hai thứ"
+       ]
+      }
+     },
+     {
+      "collocation": "concerned with doing",
+      "collocationVi": "quan tâm đến việc",
+      "en": "They're mostly concerned with making money.",
+      "vi": "Họ chủ yếu quan tâm đến việc kiếm tiền.",
+      "grammar": {
+       "structure": "S + be + concerned with + V-ing",
+       "points": [
+        "sau with dùng V-ing",
+        "mostly đứng trước concerned"
+       ]
+      }
+     },
+     {
+      "collocation": "too concerned with",
+      "collocationVi": "quá để ý đến, quá để ý",
+      "en": "Don't be too concerned with small details.",
+      "vi": "Đừng quá để ý đến chi tiết nhỏ.",
+      "grammar": {
+       "structure": "Don't be + too + concerned with + danh từ",
+       "points": [
+        "too nghĩa là quá mức",
+        "mệnh lệnh phủ định với tính từ dùng don't be"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "About là lo lắng, with là để tâm. Đổi giới từ thì đổi nghĩa."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "focused",
+      "nuance": "tập trung",
+      "en": "The team is focused on winning.",
+      "vi": "Cả đội tập trung vào việc giành chiến thắng."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Công ty chú trọng đến an toàn.",
+      "hint": "concerned with, safety",
+      "sampleAnswer": "The company is concerned with safety.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy quá để ý đến vẻ ngoài.",
+      "hint": "too, her looks",
+      "sampleAnswer": "She's too concerned with her looks.",
+      "alsoCorrect": [
+       "She is too concerned with how she looks."
+      ]
+     },
+     {
+      "promptVi": "Khóa học chủ yếu nói về lịch sử hiện đại.",
+      "hint": "mainly, modern history",
+      "sampleAnswer": "The course is mainly concerned with modern history.",
+      "alsoCorrect": [
+       "The course is mostly concerned with modern history."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "concern",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "mối lo"
+   },
+   {
+    "word": "unconcerned",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "không bận tâm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 69,
+  "word": "loop",
+  "ipa": "ˈluːp",
+  "level": "C1",
+  "topics": [
+   "Công nghệ & internet",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Nguyên âm /uː/ dài, tròn môi."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vòng lặp, vòng tròn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đường mòn vòng quanh hồ nhìn từ trên cao",
+     "prompt": "Aerial view of a circular walking trail around a small lake"
+    },
+    "examples": [
+     {
+      "collocation": "on a loop",
+      "collocationVi": "lặp đi lặp lại",
+      "en": "The store plays the same song on a loop.",
+      "vi": "Cửa hàng mở đi mở lại một bài hát, lặp đi lặp lại.",
+      "grammar": {
+       "structure": "S + plays + tân ngữ + on a loop",
+       "points": [
+        "on a loop đứng cuối câu",
+        "the same luôn có the"
+       ]
+      }
+     },
+     {
+      "collocation": "a three-mile loop",
+      "collocationVi": "đường vòng ba dặm, đường vòng",
+      "en": "The trail is a three-mile loop around the lake.",
+      "vi": "Đường mòn là một đường vòng ba dặm quanh hồ.",
+      "grammar": {
+       "structure": "S + be + a + cụm số đếm + danh từ",
+       "points": [
+        "three-mile không thêm s khi đứng trước danh từ",
+        "around nghĩa là quanh"
+       ]
+      }
+     },
+     {
+      "collocation": "make a loop",
+      "collocationVi": "thắt một vòng, làm một vòng",
+      "en": "Make a loop with the rope and pull it tight.",
+      "vi": "Thắt một vòng bằng sợi dây rồi kéo chặt.",
+      "grammar": {
+       "structure": "V + a loop + with + danh từ + and + V",
+       "points": [
+        "with nêu vật liệu",
+        "pull it tight: tight tả kết quả"
+       ]
+      }
+     },
+     {
+      "collocation": "stuck in a loop",
+      "collocationVi": "mắc kẹt trong vòng lặp, kẹt trong vòng lặp",
+      "en": "The program is stuck in a loop and won't stop.",
+      "vi": "Chương trình bị kẹt trong vòng lặp và không chịu dừng.",
+      "grammar": {
+       "structure": "S + be + stuck in + a loop + and + won't + V",
+       "points": [
+        "won't ở đây nghĩa là không chịu",
+        "stuck đi với in"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Loop cũng là động từ: The road loops around the park."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "circle",
+      "nuance": "vòng tròn",
+      "en": "The kids sat in a circle.",
+      "vi": "Bọn trẻ ngồi thành vòng tròn."
+     },
+     {
+      "phrase": "cycle",
+      "nuance": "chu kỳ",
+      "en": "Sleep has several cycles.",
+      "vi": "Giấc ngủ có vài chu kỳ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Video phát lặp đi lặp lại.",
+      "hint": "play, on a loop",
+      "sampleAnswer": "The video plays on a loop.",
+      "alsoCorrect": [
+       "The video is playing on a loop."
+      ]
+     },
+     {
+      "promptVi": "Chúng tôi đi bộ một vòng quanh công viên.",
+      "hint": "walk a loop, quá khứ",
+      "sampleAnswer": "We walked a loop around the park.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mã này có một vòng lặp.",
+      "hint": "code",
+      "sampleAnswer": "This code has a loop.",
+      "alsoCorrect": [
+       "There is a loop in this code."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "được / không được báo tin (in/out of the loop)",
+    "register": "thân mật",
+    "image": {
+     "alt": "Một người ngơ ngác giữa nhóm đồng nghiệp đang bàn chuyện",
+     "prompt": "A confused office worker standing outside a group of coworkers sharing news"
+    },
+    "examples": [
+     {
+      "collocation": "keep someone in the loop",
+      "collocationVi": "báo tin cho ai thường xuyên, báo tin",
+      "en": "Please keep me in the loop on this project.",
+      "vi": "Có gì về dự án này cứ báo tin cho tôi nhé.",
+      "grammar": {
+       "structure": "Please keep + người + in the loop + on + danh từ",
+       "points": [
+        "loop ở đây luôn có the",
+        "on hoặc about nêu chủ đề"
+       ]
+      }
+     },
+     {
+      "collocation": "out of the loop",
+      "collocationVi": "không hay biết gì, không được báo",
+      "en": "I was on vacation, so I'm out of the loop.",
+      "vi": "Tôi vừa đi nghỉ nên không hay biết gì.",
+      "grammar": {
+       "structure": "S + be + out of the loop",
+       "points": [
+        "out of trái với in",
+        "so nối lý do với kết quả"
+       ]
+      }
+     },
+     {
+      "collocation": "loop someone in",
+      "collocationVi": "thêm ai vào cuộc trao đổi, thêm ai vào, thêm",
+      "en": "I'll loop in our designer on this email.",
+      "vi": "Tôi sẽ thêm nhà thiết kế của chúng tôi vào email này.",
+      "grammar": {
+       "structure": "S + will + loop in + người + on + danh từ",
+       "points": [
+        "loop ở đây là động từ, rất quen trong công sở",
+        "người dài thì đứng sau in"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Rất hay gặp trong email công việc ở Mỹ: Looping in Sarah nghĩa là tôi thêm Sarah vào thư."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "keep posted",
+      "nuance": "báo tin đều đặn",
+      "en": "Keep me posted on the baby!",
+      "vi": "Có tin gì về em bé thì báo tôi nhé!"
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "in the dark",
+      "nuance": "mù tịt, không được cho biết",
+      "en": "They kept us in the dark about the layoffs.",
+      "vi": "Họ giấu chúng tôi chuyện cắt giảm nhân sự."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Không ai báo tin cho tôi cả.",
+      "hint": "keep, quá khứ, nobody",
+      "sampleAnswer": "Nobody kept me in the loop.",
+      "alsoCorrect": [
+       "No one kept me in the loop."
+      ]
+     },
+     {
+      "promptVi": "Bạn đã biết chuyện chưa, hay chưa được báo?",
+      "hint": "Did you hear, or are you",
+      "sampleAnswer": "Did you hear, or are you out of the loop?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi sẽ báo tin cho sếp thường xuyên.",
+      "hint": "the boss",
+      "sampleAnswer": "I'll keep the boss in the loop.",
+      "alsoCorrect": [
+       "I will keep the boss in the loop."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 70,
+  "word": "gut",
+  "ipa": "ˈgʌt",
+  "level": "C1",
+  "topics": [
+   "Sức khoẻ & cơ thể",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, vần với cut. Nguyên âm /ʌ/ ngắn."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bụng, ruột",
+    "register": "thân mật",
+    "image": {
+     "alt": "Bát sữa chua, trái cây và rau xanh bên hình vẽ dạ dày mỉm cười",
+     "prompt": "A bowl of yogurt, fruit and vegetables next to a smiling cartoon stomach"
+    },
+    "examples": [
+     {
+      "collocation": "gut health",
+      "collocationVi": "sức khỏe đường ruột",
+      "en": "Yogurt is good for gut health.",
+      "vi": "Sữa chua tốt cho sức khỏe đường ruột.",
+      "grammar": {
+       "structure": "S + be + good for + danh từ",
+       "points": [
+        "gut đứng trước danh từ khác để bổ nghĩa",
+        "yogurt không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "a pain in the gut",
+      "collocationVi": "cơn đau bụng, đau bụng, đau nhói trong bụng",
+      "en": "He felt a sharp pain in his gut.",
+      "vi": "Anh ấy thấy đau nhói trong bụng.",
+      "grammar": {
+       "structure": "S + felt + a + tính từ + pain + in + danh từ",
+       "points": [
+        "sharp pain là đau nhói",
+        "bộ phận cơ thể đi với his, her"
+       ]
+      }
+     },
+     {
+      "collocation": "a beer gut",
+      "collocationVi": "bụng bia",
+      "en": "My uncle is trying to lose his beer gut.",
+      "vi": "Chú tôi đang cố giảm bụng bia.",
+      "grammar": {
+       "structure": "S + be + trying + to V + tân ngữ",
+       "points": [
+        "beer gut là bụng to vì uống bia, hơi suồng sã",
+        "lose ở đây nghĩa là giảm"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Nói với bác sĩ hoặc nói lịch sự thì dùng stomach. Gut thân mật, trừ khi nói về hệ tiêu hóa."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "stomach",
+      "nuance": "dạ dày, bụng",
+      "en": "My stomach hurts.",
+      "vi": "Tôi đau bụng."
+     },
+     {
+      "phrase": "belly",
+      "nuance": "bụng, thân mật",
+      "en": "The cat has a white belly.",
+      "vi": "Con mèo có cái bụng trắng."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chất xơ tốt cho đường ruột.",
+      "hint": "fiber, your gut",
+      "sampleAnswer": "Fiber is good for your gut.",
+      "alsoCorrect": [
+       "Fiber is good for the gut."
+      ]
+     },
+     {
+      "promptVi": "Quả bóng đập trúng bụng tôi.",
+      "hint": "hit, in the gut",
+      "sampleAnswer": "The ball hit me in the gut.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Vi khuẩn sống trong ruột của bạn.",
+      "hint": "bacteria",
+      "sampleAnswer": "Bacteria live in your gut.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "linh cảm, trực giác",
+    "register": "thân mật",
+    "image": {
+     "alt": "Một người đứng trước hai con đường, tay đặt lên bụng, mắt nhắm",
+     "prompt": "A person at a fork in the road with eyes closed and one hand on the stomach"
+    },
+    "examples": [
+     {
+      "collocation": "trust your gut",
+      "collocationVi": "tin vào trực giác",
+      "en": "Trust your gut and say no.",
+      "vi": "Hãy tin vào trực giác và nói không.",
+      "grammar": {
+       "structure": "V + tân ngữ + and + V",
+       "points": [
+        "gut ở nghĩa này luôn số ít",
+        "trust đi thẳng với tân ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "a gut feeling",
+      "collocationVi": "linh cảm",
+      "en": "I have a gut feeling that he's lying.",
+      "vi": "Tôi có linh cảm là anh ta nói dối.",
+      "grammar": {
+       "structure": "S + have + a gut feeling + that + S + V",
+       "points": [
+        "that nêu nội dung linh cảm",
+        "lying là V-ing của lie"
+       ]
+      }
+     },
+     {
+      "collocation": "my gut tells me",
+      "collocationVi": "trực giác mách tôi, trực giác mách",
+      "en": "My gut tells me this is a bad deal.",
+      "vi": "Trực giác mách tôi đây là vụ mua bán không hay.",
+      "grammar": {
+       "structure": "My gut + tells + người + (that) + S + V",
+       "points": [
+        "tell cần người nghe đứng ngay sau",
+        "that được bỏ"
+       ]
+      }
+     },
+     {
+      "collocation": "gut reaction",
+      "collocationVi": "phản ứng đầu tiên theo bản năng, phản ứng đầu tiên",
+      "en": "My gut reaction was to walk away.",
+      "vi": "Phản ứng đầu tiên của tôi là bỏ đi.",
+      "grammar": {
+       "structure": "S + was + to V",
+       "points": [
+        "gut reaction là phản ứng chưa kịp nghĩ",
+        "to V đứng sau was"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Go with your gut nghĩa là cứ theo linh cảm mà chọn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "instinct",
+      "nuance": "bản năng, trực giác",
+      "en": "Her instinct was right.",
+      "vi": "Trực giác của cô ấy đã đúng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "logic",
+      "nuance": "lý lẽ, lập luận",
+      "en": "Use logic, not emotion.",
+      "vi": "Hãy dùng lý lẽ, đừng dùng cảm xúc."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Trực giác của tôi đã đúng.",
+      "hint": "my gut, right",
+      "sampleAnswer": "My gut was right.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy đã nghe theo trực giác.",
+      "hint": "follow, quá khứ",
+      "sampleAnswer": "She followed her gut.",
+      "alsoCorrect": [
+       "She trusted her gut."
+      ]
+     },
+     {
+      "promptVi": "Trực giác mách bạn điều gì?",
+      "hint": "What, tell",
+      "sampleAnswer": "What does your gut tell you?",
+      "alsoCorrect": [
+       "What is your gut telling you?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "gan, can đảm",
+    "register": "thân mật",
+    "image": {
+     "alt": "Một cô bé đứng trên ván nhảy cao, hít sâu chuẩn bị nhảy",
+     "prompt": "A small girl on a high diving board taking a deep breath before jumping"
+    },
+    "examples": [
+     {
+      "collocation": "have the guts to",
+      "collocationVi": "dám, có gan",
+      "en": "He didn't have the guts to ask her out.",
+      "vi": "Anh ấy không có gan rủ cô ấy đi chơi.",
+      "grammar": {
+       "structure": "S + didn't have + the guts + to V",
+       "points": [
+        "nghĩa này luôn ở số nhiều guts và có the",
+        "ask out là rủ đi hẹn hò"
+       ]
+      }
+     },
+     {
+      "collocation": "it takes guts",
+      "collocationVi": "phải can đảm, cần can đảm",
+      "en": "It takes guts to quit a safe job.",
+      "vi": "Phải can đảm lắm mới dám bỏ một công việc ổn định.",
+      "grammar": {
+       "structure": "It takes guts + to V",
+       "points": [
+        "it takes + danh từ + to V là cần có gì để làm",
+        "không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "hate someone's guts",
+      "collocationVi": "ghét cay ghét đắng, ghét nhau cay đắng",
+      "en": "Those two hate each other's guts.",
+      "vi": "Hai người đó ghét nhau cay đắng.",
+      "grammar": {
+       "structure": "S + hate + sở hữu + guts",
+       "points": [
+        "cách nói rất mạnh, thân mật",
+        "each other's có 's"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Guts thân mật. Khi viết trang trọng, dùng courage."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "courage",
+      "nuance": "lòng can đảm",
+      "en": "It took courage to tell the truth.",
+      "vi": "Phải can đảm lắm mới nói ra sự thật."
+     },
+     {
+      "phrase": "nerve",
+      "nuance": "gan, sự cả gan",
+      "en": "She lost her nerve at the last minute.",
+      "vi": "Đến phút chót cô ấy mất hết can đảm."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy có gan nói ra.",
+      "hint": "speak up, quá khứ",
+      "sampleAnswer": "She had the guts to speak up.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn có gan nhảy không?",
+      "hint": "jump",
+      "sampleAnswer": "Do you have the guts to jump?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Việc đó cần rất nhiều can đảm.",
+      "hint": "that, a lot of, quá khứ",
+      "sampleAnswer": "That took a lot of guts.",
+      "alsoCorrect": [
+       "It took a lot of guts."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "gutsy",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "gan dạ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "guts"
+  ]
+ }
+]

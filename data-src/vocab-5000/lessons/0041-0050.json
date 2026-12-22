@@ -1,0 +1,2145 @@
+[
+ {
+  "id": 41,
+  "word": "keep",
+  "ipa": "ˈkiːp",
+  "level": "A1",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Nguyên âm /iː/ kéo dài, đừng đọc thành \"kip\"."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "cứ, tiếp tục",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một chú rùa kiên trì bò lên dốc",
+     "prompt": "A small determined turtle slowly walking up a hill path with a finish flag at the top"
+    },
+    "examples": [
+     {
+      "collocation": "keep doing",
+      "collocationVi": "cứ làm, cứ",
+      "en": "Keep walking until you see a bridge.",
+      "vi": "Cứ đi tiếp cho tới khi thấy cây cầu.",
+      "grammar": {
+       "structure": "Keep + V-ing + until + S + V",
+       "points": [
+        "sau keep dùng V-ing, không dùng to V",
+        "see ở hiện tại đơn sau until"
+       ]
+      }
+     },
+     {
+      "collocation": "keep trying",
+      "collocationVi": "cố gắng tiếp",
+      "en": "Don't stop now. Keep trying!",
+      "vi": "Đừng dừng bây giờ. Cố gắng tiếp đi!",
+      "grammar": {
+       "structure": "Keep + V-ing!",
+       "points": [
+        "câu động viên rất hay gặp",
+        "trying giữ nguyên chữ y"
+       ]
+      }
+     },
+     {
+      "collocation": "keep interrupting",
+      "collocationVi": "cứ ngắt lời",
+      "en": "He keeps interrupting me.",
+      "vi": "Anh ấy cứ ngắt lời tôi.",
+      "grammar": {
+       "structure": "S + keeps + V-ing + tân ngữ",
+       "points": [
+        "keep + V-ing còn tả việc lặp lại gây khó chịu",
+        "keeps thêm s vì chủ ngữ là he"
+       ]
+      }
+     },
+     {
+      "collocation": "keep quiet",
+      "collocationVi": "giữ im lặng, im lặng",
+      "en": "Please keep quiet in the library.",
+      "vi": "Xin giữ im lặng trong thư viện.",
+      "grammar": {
+       "structure": "Please + keep + tính từ",
+       "points": [
+        "keep + tính từ nghĩa là giữ ở trạng thái đó",
+        "quiet khác quite"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Keep going nghĩa là đi tiếp hoặc cố lên. Keep it up là câu khen: cứ thế phát huy."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "continue",
+      "nuance": "tiếp tục, trang trọng hơn",
+      "en": "The rain continued all afternoon.",
+      "vi": "Mưa tiếp tục cả buổi chiều."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "quit",
+      "nuance": "thôi, bỏ",
+      "en": "I quit smoking in May.",
+      "vi": "Tôi bỏ thuốc hồi tháng Năm."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi cứ quên tên cô ấy.",
+      "hint": "keep + V-ing",
+      "sampleAnswer": "I keep forgetting her name.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cứ nói đi, tôi đang nghe.",
+      "hint": "keep talking",
+      "sampleAnswer": "Keep talking, I'm listening.",
+      "alsoCorrect": [
+       "Keep talking. I am listening."
+      ]
+     },
+     {
+      "promptVi": "Con chó cứ sủa suốt đêm.",
+      "hint": "bark, quá khứ",
+      "sampleAnswer": "The dog kept barking all night.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "giữ lại, để, cất",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một cô bé cất vỏ sò vào chiếc hộp nhỏ bên giường",
+     "prompt": "A little girl placing seashells into a small wooden treasure box beside her bed"
+    },
+    "examples": [
+     {
+      "collocation": "keep the change",
+      "collocationVi": "khỏi thối lại, giữ tiền thừa",
+      "en": "Here's twenty dollars. Keep the change.",
+      "vi": "Đây là hai mươi đô. Khỏi thối lại nhé.",
+      "grammar": {
+       "structure": "V + tân ngữ",
+       "points": [
+        "câu nói với tài xế, người phục vụ",
+        "change ở đây là tiền lẻ thừa"
+       ]
+      }
+     },
+     {
+      "collocation": "keep a secret",
+      "collocationVi": "giữ bí mật",
+      "en": "Can you keep a secret?",
+      "vi": "Bạn giữ bí mật được không?",
+      "grammar": {
+       "structure": "Can + S + V + tân ngữ?",
+       "points": [
+        "can hỏi về khả năng",
+        "a secret là danh từ đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "keep something in",
+      "collocationVi": "để ở, cất ở, để",
+      "en": "We keep the milk in the fridge.",
+      "vi": "Chúng tôi để sữa trong tủ lạnh.",
+      "grammar": {
+       "structure": "S + keep + tân ngữ + in + nơi chốn",
+       "points": [
+        "hiện tại đơn cho thói quen",
+        "keep nói về chỗ để thường xuyên"
+       ]
+      }
+     },
+     {
+      "collocation": "keep a promise",
+      "collocationVi": "giữ lời hứa",
+      "en": "She always keeps her promises.",
+      "vi": "Cô ấy luôn giữ lời hứa.",
+      "grammar": {
+       "structure": "S + always + keeps + tân ngữ",
+       "points": [
+        "always đứng trước động từ thường",
+        "promises số nhiều vì nói chung"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Keep là giữ lâu dài hoặc giữ luôn. Hold là cầm trong tay một lúc: Hold this for me."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "save",
+      "nuance": "để dành, giữ lại dùng sau",
+      "en": "Save some cake for your brother.",
+      "vi": "Để dành ít bánh cho em con nhé."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "throw away",
+      "nuance": "vứt đi",
+      "en": "Don't throw away the box.",
+      "vi": "Đừng vứt cái hộp đi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn có thể giữ cây bút này.",
+      "hint": "can, this pen",
+      "sampleAnswer": "You can keep this pen.",
+      "alsoCorrect": [
+       "You can keep the pen."
+      ]
+     },
+     {
+      "promptVi": "Tôi để chìa khóa trong cái bát này.",
+      "hint": "keys, bowl",
+      "sampleAnswer": "I keep my keys in this bowl.",
+      "alsoCorrect": [
+       "I keep the keys in this bowl."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy giữ mọi lá thư của cô ấy.",
+      "hint": "quá khứ, every letter",
+      "sampleAnswer": "He kept every letter from her.",
+      "alsoCorrect": [
+       "He kept all of her letters."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "keeper",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người trông giữ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "kept"
+  ]
+ },
+ {
+  "id": 42,
+  "word": "live",
+  "ipa": "ˈlaɪv",
+  "level": "A1",
+  "topics": [
+   "Thành phố & nơi chốn",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Động từ đọc /lɪv/. Tính từ và trạng từ (trực tiếp) đọc /laɪv/, vần với five."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "sống, sinh sống, ở",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một gia đình đứng vẫy tay trước ngôi nhà nhỏ có vườn",
+     "prompt": "A family waving in front of a cozy small house with a garden and a mailbox"
+    },
+    "examples": [
+     {
+      "collocation": "live in",
+      "collocationVi": "sống ở",
+      "en": "My sister lives in Boston.",
+      "vi": "Chị tôi sống ở Boston.",
+      "grammar": {
+       "structure": "S + lives + in + nơi chốn",
+       "points": [
+        "thành phố, nước đi với in",
+        "lives đọc là /lɪvz/"
+       ]
+      }
+     },
+     {
+      "collocation": "live with",
+      "collocationVi": "sống với, sống cùng",
+      "en": "He still lives with his parents.",
+      "vi": "Anh ấy vẫn sống cùng bố mẹ.",
+      "grammar": {
+       "structure": "S + still + lives + with + người",
+       "points": [
+        "still đứng trước động từ thường",
+        "with + người cùng ở"
+       ]
+      }
+     },
+     {
+      "collocation": "live alone",
+      "collocationVi": "sống một mình",
+      "en": "My grandfather lives alone now.",
+      "vi": "Giờ ông tôi sống một mình.",
+      "grammar": {
+       "structure": "S + lives + alone",
+       "points": [
+        "alone đứng sau động từ, không cần giới từ",
+        "hiện tại đơn cho tình trạng lâu dài"
+       ]
+      }
+     },
+     {
+      "collocation": "live to be",
+      "collocationVi": "sống tới",
+      "en": "She lived to be a hundred.",
+      "vi": "Bà ấy sống tới một trăm tuổi.",
+      "grammar": {
+       "structure": "S + lived + to be + số tuổi",
+       "points": [
+        "a hundred là một trăm",
+        "không cần thêm years old"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Ở tạm vài ngày thì dùng stay: I'm staying at a hotel. Live là ở lâu dài."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "stay",
+      "nuance": "ở tạm",
+      "en": "We stayed with friends in Miami.",
+      "vi": "Chúng tôi ở nhờ nhà bạn tại Miami."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "die",
+      "nuance": "chết",
+      "en": "The plant died in the cold.",
+      "vi": "Cái cây chết vì lạnh."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn sống ở đâu?",
+      "hint": "câu hỏi, hiện tại đơn",
+      "sampleAnswer": "Where do you live?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi sống ở đây mười năm rồi.",
+      "hint": "hiện tại hoàn thành, for",
+      "sampleAnswer": "We have lived here for ten years.",
+      "alsoCorrect": [
+       "We've been living here for ten years."
+      ]
+     },
+     {
+      "promptVi": "Họ sống gần trường.",
+      "hint": "near",
+      "sampleAnswer": "They live near the school.",
+      "alsoCorrect": [
+       "They live close to the school."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "trực tiếp, sống (tại chỗ)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ban nhạc chơi trên sân khấu nhỏ, khán giả ngồi gần",
+     "prompt": "A small band performing on a stage in a cozy cafe with an audience clapping close by"
+    },
+    "examples": [
+     {
+      "collocation": "live music",
+      "collocationVi": "nhạc sống",
+      "en": "This bar has live music on Fridays.",
+      "vi": "Quán bar này có nhạc sống vào thứ Sáu.",
+      "grammar": {
+       "structure": "S + has + live + danh từ + on + ngày",
+       "points": [
+        "live ở đây đọc là /laɪv/",
+        "Fridays có s nghĩa là thứ Sáu hằng tuần"
+       ]
+      }
+     },
+     {
+      "collocation": "live show",
+      "collocationVi": "chương trình trực tiếp",
+      "en": "It's a live show, so mistakes happen.",
+      "vi": "Đây là chương trình trực tiếp nên có sai sót.",
+      "grammar": {
+       "structure": "S + V, so + S + V",
+       "points": [
+        "live đứng trước danh từ",
+        "so nối nguyên nhân với kết quả"
+       ]
+      }
+     },
+     {
+      "collocation": "watch it live",
+      "collocationVi": "xem trực tiếp, trực tiếp",
+      "en": "We watched the game live on TV.",
+      "vi": "Chúng tôi xem trận đấu trực tiếp trên tivi.",
+      "grammar": {
+       "structure": "S + V2 + tân ngữ + live",
+       "points": [
+        "live đứng sau tân ngữ như trạng từ",
+        "on TV không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Còn sống thì sau be dùng alive: The fish is still alive. Trước danh từ dùng live: a live fish."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "recorded",
+      "nuance": "đã thu sẵn",
+      "en": "The show was recorded last week.",
+      "vi": "Chương trình được thu từ tuần trước."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi thích nhạc sống.",
+      "hint": "hiện tại đơn",
+      "sampleAnswer": "I love live music.",
+      "alsoCorrect": [
+       "I like live music."
+      ]
+     },
+     {
+      "promptVi": "Chương trình có phát trực tiếp không?",
+      "hint": "the show",
+      "sampleAnswer": "Is the show live?",
+      "alsoCorrect": [
+       "Is it a live show?"
+      ]
+     },
+     {
+      "promptVi": "Chúng tôi đang phát trực tiếp từ New York.",
+      "hint": "We're",
+      "sampleAnswer": "We're live from New York.",
+      "alsoCorrect": [
+       "We are live from New York."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "life",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cuộc sống"
+   },
+   {
+    "word": "alive",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "còn sống"
+   },
+   {
+    "word": "lively",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "sôi động"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 43,
+  "word": "forward",
+  "ipa": "ˈfɔrwɝd",
+  "level": "A2",
+  "topics": [
+   "Công nghệ & internet",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “FOR-werd”. Hai âm r đều cong lưỡi."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "về phía trước, tới trước",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một hàng người bước lên phía trước theo mũi tên trên sàn",
+     "prompt": "A line of people stepping ahead along a floor arrow at a ticket counter"
+    },
+    "examples": [
+     {
+      "collocation": "move forward",
+      "collocationVi": "tiến về phía trước, tiến lên",
+      "en": "Please move forward a little.",
+      "vi": "Xin tiến lên một chút.",
+      "grammar": {
+       "structure": "Please + V + forward + trạng ngữ",
+       "points": [
+        "forward đứng sau động từ chuyển động",
+        "a little nghĩa là một chút"
+       ]
+      }
+     },
+     {
+      "collocation": "step forward",
+      "collocationVi": "bước lên",
+      "en": "One brave student stepped forward.",
+      "vi": "Một học sinh can đảm bước lên.",
+      "grammar": {
+       "structure": "S + stepped + forward",
+       "points": [
+        "stepped nhân đôi chữ p",
+        "step forward còn nghĩa là đứng ra nhận việc"
+       ]
+      }
+     },
+     {
+      "collocation": "lean forward",
+      "collocationVi": "nghiêng người về phía trước, nghiêng người",
+      "en": "He leaned forward to hear better.",
+      "vi": "Anh ấy nghiêng người tới để nghe rõ hơn.",
+      "grammar": {
+       "structure": "S + V2 + forward + to V",
+       "points": [
+        "to hear chỉ mục đích",
+        "better là so sánh hơn của well"
+       ]
+      }
+     },
+     {
+      "collocation": "set the clock forward",
+      "collocationVi": "chỉnh đồng hồ tới",
+      "en": "We set the clocks forward in March.",
+      "vi": "Tháng Ba chúng tôi chỉnh đồng hồ tới một giờ.",
+      "grammar": {
+       "structure": "S + set + tân ngữ + forward",
+       "points": [
+        "nói về giờ mùa hè ở Mỹ",
+        "câu dễ nhớ là spring forward, fall back"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Moving forward ở đầu câu trong công việc nghĩa là từ nay về sau."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "ahead",
+      "nuance": "phía trước, không nhất thiết chuyển động",
+      "en": "There's a gas station ahead.",
+      "vi": "Phía trước có trạm xăng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "backward",
+      "nuance": "về phía sau",
+      "en": "She took a step backward.",
+      "vi": "Cô ấy lùi lại một bước."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bước lên phía trước, xin mời.",
+      "hint": "step",
+      "sampleAnswer": "Please step forward.",
+      "alsoCorrect": [
+       "Step forward, please."
+      ]
+     },
+     {
+      "promptVi": "Chiếc xe lăn về phía trước.",
+      "hint": "roll, quá khứ",
+      "sampleAnswer": "The car rolled forward.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hãy nghiêng người về phía trước một chút.",
+      "hint": "lean, a little",
+      "sampleAnswer": "Lean forward a little.",
+      "alsoCorrect": [
+       "Lean forward a bit."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "mong chờ, trông mong",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một em bé gạch từng ngày trên lịch chờ kỳ nghỉ biển",
+     "prompt": "A child excitedly crossing off days on a wall calendar next to a drawing of a beach"
+    },
+    "examples": [
+     {
+      "collocation": "look forward to",
+      "collocationVi": "mong chờ, mong tới",
+      "en": "I'm looking forward to the weekend.",
+      "vi": "Tôi đang mong tới cuối tuần.",
+      "grammar": {
+       "structure": "S + be + looking forward to + danh từ",
+       "points": [
+        "luôn đủ ba chữ look forward to",
+        "tiếp diễn làm câu nghe thân thiện hơn"
+       ]
+      }
+     },
+     {
+      "collocation": "look forward to doing",
+      "collocationVi": "mong được làm gì, mong được",
+      "en": "We look forward to seeing you.",
+      "vi": "Chúng tôi mong được gặp bạn.",
+      "grammar": {
+       "structure": "S + look forward to + V-ing",
+       "points": [
+        "to là giới từ nên sau nó là V-ing",
+        "hay dùng ở cuối thư"
+       ]
+      }
+     },
+     {
+      "collocation": "something to look forward to",
+      "collocationVi": "điều để mong chờ",
+      "en": "The trip gives us something to look forward to.",
+      "vi": "Chuyến đi cho chúng tôi một điều để mong chờ.",
+      "grammar": {
+       "structure": "S + gives + người + something + to V",
+       "points": [
+        "to look bổ nghĩa cho something",
+        "giới từ to ở cuối câu vẫn phải giữ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Lỗi hay gặp là look forward to see you. Phải là look forward to seeing you."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "dread",
+      "nuance": "sợ phải tới",
+      "en": "I dread Monday mornings.",
+      "vi": "Tôi sợ sáng thứ Hai."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi mong được gặp gia đình bạn.",
+      "hint": "meet, your family",
+      "sampleAnswer": "I'm looking forward to meeting your family.",
+      "alsoCorrect": [
+       "I look forward to meeting your family."
+      ]
+     },
+     {
+      "promptVi": "Bọn trẻ đang mong tới mùa hè.",
+      "hint": "the kids, summer",
+      "sampleAnswer": "The kids are looking forward to summer.",
+      "alsoCorrect": [
+       "The kids are looking forward to the summer."
+      ]
+     },
+     {
+      "promptVi": "Bạn đang mong chờ điều gì?",
+      "hint": "What",
+      "sampleAnswer": "What are you looking forward to?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "động từ",
+    "meaningVi": "chuyển tiếp (email, tin nhắn, thư) cho người khác",
+    "register": "trung tính",
+    "image": {
+     "alt": "Màn hình máy tính với phong bì có mũi tên bay sang một phong bì khác",
+     "prompt": "A laptop screen with an envelope icon and an arrow flying toward another person's laptop"
+    },
+    "examples": [
+     {
+      "collocation": "forward an email",
+      "collocationVi": "chuyển tiếp email",
+      "en": "Can you forward that email to me?",
+      "vi": "Bạn chuyển tiếp email đó cho tôi được không?",
+      "grammar": {
+       "structure": "Can you + V + tân ngữ + to + người?",
+       "points": [
+        "to + người nhận đứng sau tân ngữ",
+        "forward dùng như động từ thường"
+       ]
+      }
+     },
+     {
+      "collocation": "forward someone something",
+      "collocationVi": "chuyển cho ai cái gì, chuyển cho bạn",
+      "en": "I'll forward you the details.",
+      "vi": "Tôi sẽ chuyển cho bạn thông tin chi tiết.",
+      "grammar": {
+       "structure": "S + will + forward + người + tân ngữ",
+       "points": [
+        "người nhận đứng trước thì bỏ to",
+        "details số nhiều nghĩa là chi tiết"
+       ]
+      }
+     },
+     {
+      "collocation": "forward mail",
+      "collocationVi": "chuyển thư",
+      "en": "The post office forwards our mail.",
+      "vi": "Bưu điện chuyển thư cho chúng tôi tới địa chỉ mới.",
+      "grammar": {
+       "structure": "S + forwards + tân ngữ",
+       "points": [
+        "mail là thư giấy, không đếm được",
+        "forwards thêm s vì chủ ngữ số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Viết tắt ở tiêu đề email là Fwd hoặc FW."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "pass on",
+      "nuance": "chuyển lời, chuyển tiếp cho người khác",
+      "en": "I'll pass on your message.",
+      "vi": "Tôi sẽ chuyển lời của bạn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy chuyển tiếp tin nhắn cho sếp.",
+      "hint": "the message, her boss",
+      "sampleAnswer": "She forwarded the message to her boss.",
+      "alsoCorrect": [
+       "She forwarded her boss the message."
+      ]
+     },
+     {
+      "promptVi": "Đừng chuyển tiếp email này.",
+      "hint": "mệnh lệnh phủ định",
+      "sampleAnswer": "Don't forward this email.",
+      "alsoCorrect": [
+       "Please don't forward this email."
+      ]
+     },
+     {
+      "promptVi": "Tôi vừa chuyển nó cho bạn.",
+      "hint": "just, to you",
+      "sampleAnswer": "I just forwarded it to you.",
+      "alsoCorrect": [
+       "I've just forwarded it to you."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 44,
+  "word": "reach",
+  "ipa": "ˈriːtʃ",
+  "level": "A2",
+  "topics": [
+   "Động từ thông dụng",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, nguyên âm /iː/ dài, kết thúc bằng âm \"ch\"."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "chủ động liên lạc",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người gõ tin nhắn cho bạn cũ, trên bàn có ảnh hai người hồi nhỏ",
+     "prompt": "A person typing a message to an old friend with a childhood photo of the two of them on the desk"
+    },
+    "examples": [
+     {
+      "collocation": "reach out to",
+      "collocationVi": "chủ động liên lạc với, liên lạc với",
+      "en": "She reached out to her old teacher.",
+      "vi": "Cô ấy chủ động liên lạc với cô giáo cũ.",
+      "grammar": {
+       "structure": "S + reached out to + người",
+       "points": [
+        "reach out cần to trước người",
+        "ý là mình bắt chuyện trước"
+       ]
+      }
+     },
+     {
+      "collocation": "reach out for help",
+      "collocationVi": "tìm người giúp",
+      "en": "Don't be afraid to reach out for help.",
+      "vi": "Đừng ngại tìm người giúp.",
+      "grammar": {
+       "structure": "Don't be + tính từ + to V + for + danh từ",
+       "points": [
+        "afraid to + V",
+        "for help nêu điều đang cần"
+       ]
+      }
+     },
+     {
+      "collocation": "reach me at",
+      "collocationVi": "liên lạc với tôi qua",
+      "en": "You can reach me at this number.",
+      "vi": "Bạn có thể liên lạc với tôi qua số này.",
+      "grammar": {
+       "structure": "S + can + reach + người + at + số",
+       "points": [
+        "nghĩa này không có out hay to",
+        "at + số điện thoại hoặc email"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Thanks for reaching out là câu mở đầu thư rất phổ biến trong công việc: cảm ơn bạn đã liên lạc."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "contact",
+      "nuance": "liên lạc, trang trọng hơn",
+      "en": "Please contact the office.",
+      "vi": "Vui lòng liên hệ văn phòng."
+     },
+     {
+      "phrase": "get in touch",
+      "nuance": "liên lạc, thân mật",
+      "en": "Get in touch when you're in town.",
+      "vi": "Khi nào tới đây thì liên lạc nhé."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cảm ơn bạn đã liên lạc.",
+      "hint": "thanks for + V-ing",
+      "sampleAnswer": "Thanks for reaching out.",
+      "alsoCorrect": [
+       "Thank you for reaching out."
+      ]
+     },
+     {
+      "promptVi": "Tôi không liên lạc được với anh ấy.",
+      "hint": "can't + reach",
+      "sampleAnswer": "I can't reach him.",
+      "alsoCorrect": [
+       "I couldn't reach him."
+      ]
+     },
+     {
+      "promptVi": "Hãy liên lạc với tôi nếu bạn cần gì.",
+      "hint": "reach out, anything",
+      "sampleAnswer": "Reach out to me if you need anything.",
+      "alsoCorrect": [
+       "Please reach out to me if you need anything."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "với tới, chạm tới",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một cậu bé kiễng chân với hũ bánh trên kệ cao",
+     "prompt": "A little boy on tiptoes stretching to reach a cookie jar on a high kitchen shelf"
+    },
+    "examples": [
+     {
+      "collocation": "reach the shelf",
+      "collocationVi": "với tới cái kệ, với tới kệ",
+      "en": "I can't reach the top shelf.",
+      "vi": "Tôi không với tới kệ trên cùng.",
+      "grammar": {
+       "structure": "S + can't + reach + tân ngữ",
+       "points": [
+        "reach đi thẳng với tân ngữ, không thêm to",
+        "top đứng trước shelf"
+       ]
+      }
+     },
+     {
+      "collocation": "reach for",
+      "collocationVi": "với tay lấy",
+      "en": "He reached for his glasses.",
+      "vi": "Anh ấy với tay lấy kính.",
+      "grammar": {
+       "structure": "S + reached for + danh từ",
+       "points": [
+        "for + thứ muốn lấy, chưa chắc đã lấy được",
+        "glasses luôn số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "out of reach",
+      "collocationVi": "ngoài tầm với",
+      "en": "Keep medicine out of reach of children.",
+      "vi": "Để thuốc ngoài tầm với của trẻ em.",
+      "grammar": {
+       "structure": "Keep + tân ngữ + out of reach + of + người",
+       "points": [
+        "reach ở đây là danh từ",
+        "câu hay thấy trên hộp thuốc"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Within reach là trong tầm tay: Keep your phone within reach."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "touch",
+      "nuance": "chạm vào",
+      "en": "Don't touch the wet paint.",
+      "vi": "Đừng chạm vào sơn ướt."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn có với tới cái đèn không?",
+      "hint": "can, the lamp",
+      "sampleAnswer": "Can you reach the lamp?",
+      "alsoCorrect": [
+       "Can you reach the light?"
+      ]
+     },
+     {
+      "promptVi": "Tóc cô ấy dài tới thắt lưng.",
+      "hint": "her waist",
+      "sampleAnswer": "Her hair reaches her waist.",
+      "alsoCorrect": [
+       "Her hair reaches to her waist."
+      ]
+     },
+     {
+      "promptVi": "Em bé với lấy đồ chơi.",
+      "hint": "reach for, quá khứ",
+      "sampleAnswer": "The baby reached for the toy.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đạt được, đi đến",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người leo núi cắm cờ trơn trên đỉnh núi giữa mây",
+     "prompt": "A climber planting a plain flag on a mountain summit above the clouds"
+    },
+    "examples": [
+     {
+      "collocation": "reach a goal",
+      "collocationVi": "đạt được mục tiêu, đạt mục tiêu",
+      "en": "We reached our goal in one month.",
+      "vi": "Chúng tôi đạt mục tiêu trong một tháng.",
+      "grammar": {
+       "structure": "S + reached + tân ngữ + in + thời gian",
+       "points": [
+        "in one month nghĩa là mất một tháng",
+        "goal đi với reach hoặc achieve"
+       ]
+      }
+     },
+     {
+      "collocation": "reach an agreement",
+      "collocationVi": "đi đến thỏa thuận",
+      "en": "The two sides reached an agreement.",
+      "vi": "Hai bên đã đi đến thỏa thuận.",
+      "grammar": {
+       "structure": "S + reached + an + danh từ",
+       "points": [
+        "an vì agreement bắt đầu bằng nguyên âm",
+        "sides nghĩa là các bên"
+       ]
+      }
+     },
+     {
+      "collocation": "reach the top",
+      "collocationVi": "tới đỉnh",
+      "en": "It took hours to reach the top.",
+      "vi": "Mất mấy tiếng mới lên tới đỉnh.",
+      "grammar": {
+       "structure": "It took + thời gian + to V",
+       "points": [
+        "reach không cần to hay at trước nơi đến",
+        "took là quá khứ của take"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Arrive cần giới từ: arrive at the station. Reach thì không: reach the station."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "achieve",
+      "nuance": "đạt được nhờ nỗ lực",
+      "en": "He achieved great things.",
+      "vi": "Ông ấy đạt được nhiều điều lớn lao."
+     },
+     {
+      "phrase": "arrive",
+      "nuance": "tới nơi",
+      "en": "The train arrived early.",
+      "vi": "Tàu tới sớm."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Nhiệt độ có thể lên tới bốn mươi độ.",
+      "hint": "temperature, forty degrees",
+      "sampleAnswer": "The temperature may reach forty degrees.",
+      "alsoCorrect": [
+       "The temperature could reach forty degrees."
+      ]
+     },
+     {
+      "promptVi": "Chúng tôi tới thị trấn trước khi trời tối.",
+      "hint": "before dark",
+      "sampleAnswer": "We reached the town before dark.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tin tức đến tai cô ấy hôm nay.",
+      "hint": "the news, today",
+      "sampleAnswer": "The news reached her today.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 45,
+  "word": "relative",
+  "ipa": "ˈrɛlətɪv",
+  "level": "B1",
+  "topics": [
+   "Từ khái niệm chung",
+   "Gia đình & quan hệ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “REL-uh-tiv”. Chữ t giữa đọc nhẹ như /d/."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tương đối, so với",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con voi đứng cạnh con ngựa và con chuột, cho thấy kích thước khác nhau",
+     "prompt": "An elephant, a horse and a mouse standing side by side to show size comparison"
+    },
+    "examples": [
+     {
+      "collocation": "relative to",
+      "collocationVi": "so với",
+      "en": "Rent is cheap relative to other cities.",
+      "vi": "Tiền thuê nhà rẻ so với các thành phố khác.",
+      "grammar": {
+       "structure": "S + be + tính từ + relative to + danh từ",
+       "points": [
+        "relative to đứng sau tính từ",
+        "other đi với danh từ số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "it's all relative",
+      "collocationVi": "tất cả chỉ là tương đối, tương đối thôi",
+      "en": "Is that expensive? It's all relative.",
+      "vi": "Thế có đắt không? Cũng tương đối thôi.",
+      "grammar": {
+       "structure": "It's all relative",
+       "points": [
+        "câu cố định, nghĩa là còn tùy so với cái gì",
+        "all nhấn mạnh"
+       ]
+      }
+     },
+     {
+      "collocation": "relative calm",
+      "collocationVi": "sự yên tĩnh tương đối",
+      "en": "After the storm, there was relative calm.",
+      "vi": "Sau cơn bão là sự yên tĩnh tương đối.",
+      "grammar": {
+       "structure": "There was + tính từ + danh từ",
+       "points": [
+        "calm ở đây là danh từ không đếm được",
+        "relative đứng trước danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Nói \"tương đối dễ\" thì cần trạng từ: relatively easy, không nói relative easy."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "comparative",
+      "nuance": "có tính so sánh, trang trọng",
+      "en": "She studies comparative literature.",
+      "vi": "Cô ấy học văn học so sánh."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "absolute",
+      "nuance": "tuyệt đối",
+      "en": "There is no absolute answer.",
+      "vi": "Không có câu trả lời tuyệt đối."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cái đẹp là tương đối.",
+      "hint": "beauty",
+      "sampleAnswer": "Beauty is relative.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nó nhỏ so với nhà bạn.",
+      "hint": "relative to",
+      "sampleAnswer": "It's small relative to your house.",
+      "alsoCorrect": [
+       "It is small relative to your house."
+      ]
+     },
+     {
+      "promptVi": "Họ sống trong sự thoải mái tương đối.",
+      "hint": "comfort",
+      "sampleAnswer": "They live in relative comfort.",
+      "alsoCorrect": [
+       "They lived in relative comfort."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "họ hàng, người thân",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bữa cơm ngày Tết đông cô chú, ông bà và trẻ con quanh bàn",
+     "prompt": "A holiday dinner with aunts, uncles, grandparents and children around a long table"
+    },
+    "examples": [
+     {
+      "collocation": "a close relative",
+      "collocationVi": "họ hàng gần, người thân",
+      "en": "He lost a close relative last year.",
+      "vi": "Năm ngoái anh ấy mất một người thân.",
+      "grammar": {
+       "structure": "S + lost + a + tính từ + danh từ",
+       "points": [
+        "lost ở đây nghĩa là có người qua đời",
+        "close đọc với âm /s/ cuối"
+       ]
+      }
+     },
+     {
+      "collocation": "a distant relative",
+      "collocationVi": "họ hàng xa",
+      "en": "A distant relative left her the house.",
+      "vi": "Một người họ hàng xa để lại căn nhà cho cô ấy.",
+      "grammar": {
+       "structure": "S + left + người + tân ngữ",
+       "points": [
+        "left ở đây nghĩa là để lại khi mất",
+        "người nhận đứng trước"
+       ]
+      }
+     },
+     {
+      "collocation": "visit relatives",
+      "collocationVi": "thăm họ hàng",
+      "en": "We visit our relatives every summer.",
+      "vi": "Hè nào chúng tôi cũng đi thăm họ hàng.",
+      "grammar": {
+       "structure": "S + visit + tân ngữ + every + danh từ",
+       "points": [
+        "visit đi thẳng với người",
+        "every summer không cần in"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Parents là bố mẹ. Relatives là mọi người trong họ: cô, chú, anh em họ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "family",
+      "nuance": "gia đình, người nhà",
+      "en": "My whole family lives here.",
+      "vi": "Cả gia đình tôi sống ở đây."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "stranger",
+      "nuance": "người lạ",
+      "en": "Don't open the door to strangers.",
+      "vi": "Đừng mở cửa cho người lạ."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi có họ hàng ở California.",
+      "hint": "số nhiều",
+      "sampleAnswer": "I have relatives in California.",
+      "alsoCorrect": [
+       "I have some relatives in California."
+      ]
+     },
+     {
+      "promptVi": "Tất cả họ hàng của cô ấy tới đám cưới.",
+      "hint": "all, the wedding",
+      "sampleAnswer": "All her relatives came to the wedding.",
+      "alsoCorrect": [
+       "All of her relatives came to the wedding."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy là họ hàng của bạn à?",
+      "hint": "a relative of yours",
+      "sampleAnswer": "Is he a relative of yours?",
+      "alsoCorrect": [
+       "Is he your relative?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "relatively",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "tương đối"
+   },
+   {
+    "word": "relate",
+    "partOfSpeech": "động từ",
+    "meaningVi": "liên quan"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 46,
+  "word": "worth",
+  "ipa": "ˈwɝːθ",
+  "level": "B1",
+  "topics": [
+   "Mua sắm & tiền bạc"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Kết thúc bằng âm /θ/, đặt lưỡi giữa hai hàm răng."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "đáng, đáng giá",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai người leo núi mệt mỏi nhưng hạnh phúc nhìn cảnh bình minh trên đỉnh",
+     "prompt": "Two tired but happy hikers watching a spectacular sunrise from a mountain top"
+    },
+    "examples": [
+     {
+      "collocation": "be worth it",
+      "collocationVi": "đáng lắm, đáng",
+      "en": "The line was long, but it was worth it.",
+      "vi": "Xếp hàng lâu nhưng rất đáng.",
+      "grammar": {
+       "structure": "S + V, but + it + was + worth it",
+       "points": [
+        "worth it đứng sau be",
+        "it chỉ công sức hay tiền đã bỏ ra"
+       ]
+      }
+     },
+     {
+      "collocation": "worth doing",
+      "collocationVi": "đáng làm, đáng",
+      "en": "That museum is worth visiting.",
+      "vi": "Bảo tàng đó đáng đi xem.",
+      "grammar": {
+       "structure": "S + be + worth + V-ing",
+       "points": [
+        "sau worth dùng V-ing, không dùng to V",
+        "chủ ngữ là thứ được xem"
+       ]
+      }
+     },
+     {
+      "collocation": "be worth money",
+      "collocationVi": "trị giá",
+      "en": "This old coin is worth fifty dollars.",
+      "vi": "Đồng xu cũ này trị giá năm mươi đô.",
+      "grammar": {
+       "structure": "S + be + worth + số tiền",
+       "points": [
+        "worth đi thẳng với số tiền, không có of",
+        "hỏi giá: How much is it worth?"
+       ]
+      }
+     },
+     {
+      "collocation": "worth a try",
+      "collocationVi": "đáng thử",
+      "en": "It may not work, but it's worth a try.",
+      "vi": "Có thể không được, nhưng cũng đáng thử.",
+      "grammar": {
+       "structure": "S + may not + V, but + it's worth + danh từ",
+       "points": [
+        "worth a try, worth a look là cụm quen",
+        "may nói về khả năng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Worthy đi với of và trang trọng hơn: worthy of respect. Worth đi thẳng với danh từ hoặc V-ing."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "worthless",
+      "nuance": "vô giá trị",
+      "en": "The painting turned out to be worthless.",
+      "vi": "Hóa ra bức tranh chẳng có giá trị gì."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cuốn sách này đáng đọc.",
+      "hint": "worth + V-ing",
+      "sampleAnswer": "This book is worth reading.",
+      "alsoCorrect": [
+       "The book is worth reading."
+      ]
+     },
+     {
+      "promptVi": "Căn nhà trị giá bao nhiêu?",
+      "hint": "How much",
+      "sampleAnswer": "How much is the house worth?",
+      "alsoCorrect": [
+       "What is the house worth?"
+      ]
+     },
+     {
+      "promptVi": "Chuyện đó không đáng để cãi nhau.",
+      "hint": "argue about",
+      "sampleAnswer": "It's not worth arguing about.",
+      "alsoCorrect": [
+       "That's not worth arguing about."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "giá trị, số tiền",
+    "register": "trung tính",
+    "image": {
+     "alt": "Giỏ hàng tạp hóa đầy cạnh tờ hóa đơn dài",
+     "prompt": "A full grocery cart beside a long paper receipt and a stack of bills"
+    },
+    "examples": [
+     {
+      "collocation": "dollars' worth of",
+      "collocationVi": "trị giá bao nhiêu đô, hai mươi đô tiền",
+      "en": "He bought twenty dollars' worth of gas.",
+      "vi": "Anh ấy đổ hai mươi đô tiền xăng.",
+      "grammar": {
+       "structure": "S + V2 + số tiền + worth of + danh từ",
+       "points": [
+        "dollars' có dấu nháy sau s",
+        "worth ở đây là danh từ nên có of"
+       ]
+      }
+     },
+     {
+      "collocation": "a week's worth of",
+      "collocationVi": "đủ dùng một tuần",
+      "en": "She packed a week's worth of clothes.",
+      "vi": "Cô ấy xếp quần áo đủ dùng một tuần.",
+      "grammar": {
+       "structure": "S + V2 + a week's worth of + danh từ",
+       "points": [
+        "khoảng thời gian thêm 's",
+        "clothes luôn số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "prove your worth",
+      "collocationVi": "chứng tỏ giá trị, chứng tỏ năng lực",
+      "en": "The new player quickly proved his worth.",
+      "vi": "Cầu thủ mới nhanh chóng chứng tỏ giá trị của mình.",
+      "grammar": {
+       "structure": "S + trạng từ + V2 + tính từ sở hữu + worth",
+       "points": [
+        "worth ở đây là giá trị của một người",
+        "quickly đứng trước động từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Get your money's worth nghĩa là đáng đồng tiền bát gạo."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "value",
+      "nuance": "giá trị, dùng rộng hơn",
+      "en": "The value of the land doubled.",
+      "vi": "Giá trị mảnh đất tăng gấp đôi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi mua năm đô tiền kẹo.",
+      "hint": "five dollars' worth of",
+      "sampleAnswer": "I bought five dollars' worth of candy.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi có đồ ăn đủ một tháng.",
+      "hint": "a month's worth of",
+      "sampleAnswer": "We have a month's worth of food.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đừng nghi ngờ giá trị của bản thân.",
+      "hint": "doubt, your own",
+      "sampleAnswer": "Don't doubt your own worth.",
+      "alsoCorrect": [
+       "Never doubt your own worth."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "worthwhile",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "đáng công"
+   },
+   {
+    "word": "worthless",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "vô giá trị"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 47,
+  "word": "relieve",
+  "ipa": "rɪˈliːv",
+  "level": "B2",
+  "topics": [
+   "Sức khoẻ & cơ thể"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “rih-LEEV”. Kết thúc bằng /v/, khác với relief /f/."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "giảm đau, bớt căng thẳng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người ngâm chân trong chậu nước ấm, gương mặt thư giãn",
+     "prompt": "A person relaxing with feet in a basin of warm water, steam rising, peaceful smile"
+    },
+    "examples": [
+     {
+      "collocation": "relieve pain",
+      "collocationVi": "giảm đau",
+      "en": "This tea can help relieve stomach pain.",
+      "vi": "Trà này giúp giảm đau bụng.",
+      "grammar": {
+       "structure": "S + can help + V + tân ngữ",
+       "points": [
+        "help + động từ nguyên thể, không cần to",
+        "stomach đứng trước pain"
+       ]
+      }
+     },
+     {
+      "collocation": "relieve stress",
+      "collocationVi": "giảm căng thẳng, bớt căng thẳng",
+      "en": "I bake bread to relieve stress.",
+      "vi": "Tôi nướng bánh mì để giảm căng thẳng.",
+      "grammar": {
+       "structure": "S + V + tân ngữ + to V",
+       "points": [
+        "to relieve chỉ mục đích",
+        "stress không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "relieve the pressure",
+      "collocationVi": "giảm áp lực",
+      "en": "Hiring more people relieved the pressure on the team.",
+      "vi": "Tuyển thêm người đã giảm áp lực cho cả nhóm.",
+      "grammar": {
+       "structure": "V-ing + relieved + tân ngữ + on + người",
+       "points": [
+        "cả cụm V-ing làm chủ ngữ",
+        "pressure đi với on"
+       ]
+      }
+     },
+     {
+      "collocation": "relieve boredom",
+      "collocationVi": "cho đỡ chán",
+      "en": "We played cards to relieve the boredom.",
+      "vi": "Chúng tôi chơi bài cho đỡ chán.",
+      "grammar": {
+       "structure": "S + V2 + tân ngữ + to V",
+       "points": [
+        "boredom là danh từ của bored",
+        "played cards không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Trang trọng hơn có relieve someone of something: lấy đi khỏi ai một gánh nặng. He was relieved of his duties là ông ấy bị cho thôi chức."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "ease",
+      "nuance": "làm dịu bớt",
+      "en": "The medicine eased her cough.",
+      "vi": "Thuốc làm dịu cơn ho của cô ấy."
+     },
+     {
+      "phrase": "reduce",
+      "nuance": "giảm, dùng cho số lượng",
+      "en": "Try to reduce salt in your diet.",
+      "vi": "Cố giảm muối trong bữa ăn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "worsen",
+      "nuance": "làm nặng thêm",
+      "en": "Scratching will worsen the itch.",
+      "vi": "Gãi sẽ làm ngứa thêm."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Chườm đá sẽ giảm đau.",
+      "hint": "ice, will",
+      "sampleAnswer": "Ice will relieve the pain.",
+      "alsoCorrect": [
+       "Ice will help relieve the pain."
+      ]
+     },
+     {
+      "promptVi": "Đi bộ giúp tôi bớt căng thẳng.",
+      "hint": "help + relieve",
+      "sampleAnswer": "Walking helps me relieve stress.",
+      "alsoCorrect": [
+       "Walking helps relieve my stress."
+      ]
+     },
+     {
+      "promptVi": "Thuốc này giảm đau đầu.",
+      "hint": "headaches",
+      "sampleAnswer": "This medicine relieves headaches.",
+      "alsoCorrect": [
+       "This drug relieves headaches."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "relief",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự nhẹ nhõm, sự giảm đau"
+   },
+   {
+    "word": "relieved",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thấy nhẹ nhõm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 48,
+  "word": "relieved",
+  "ipa": "rɪˈliːvd",
+  "level": "B2",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “rih-LEEVD”. Đuôi -ed đọc là /d/, không thêm âm tiết."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "cảm thấy đỡ lo",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một học sinh nhìn điểm thi, tay đặt lên ngực, thở phào",
+     "prompt": "A student looking at a test result with one hand on the chest and a big relaxed smile"
+    },
+    "examples": [
+     {
+      "collocation": "relieved to",
+      "collocationVi": "nhẹ nhõm vì được, nhẹ cả người",
+      "en": "I'm so relieved to hear your voice.",
+      "vi": "Nghe được giọng bạn tôi nhẹ cả người.",
+      "grammar": {
+       "structure": "S + be + so + relieved + to V",
+       "points": [
+        "to hear nêu lý do của cảm giác",
+        "so nhấn mạnh tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "relieved that",
+      "collocationVi": "nhẹ nhõm vì",
+      "en": "She was relieved that nobody got hurt.",
+      "vi": "Cô ấy nhẹ nhõm vì không ai bị thương.",
+      "grammar": {
+       "structure": "S + was + relieved + that + S + V2",
+       "points": [
+        "sau that là một câu đầy đủ",
+        "got hurt nghĩa là bị thương"
+       ]
+      }
+     },
+     {
+      "collocation": "look relieved",
+      "collocationVi": "trông nhẹ nhõm, nhẹ nhõm",
+      "en": "You look relieved. Did you pass?",
+      "vi": "Trông bạn nhẹ nhõm quá. Bạn đậu rồi à?",
+      "grammar": {
+       "structure": "S + look + tính từ",
+       "points": [
+        "look + tính từ nghĩa là trông như thế nào",
+        "câu hỏi quá khứ dùng did"
+       ]
+      }
+     },
+     {
+      "collocation": "greatly relieved",
+      "collocationVi": "rất nhẹ nhõm, nhẹ nhõm vô cùng",
+      "en": "The passengers were greatly relieved when the plane landed.",
+      "vi": "Hành khách nhẹ nhõm vô cùng khi máy bay hạ cánh.",
+      "grammar": {
+       "structure": "S + were + greatly + relieved + when + S + V2",
+       "points": [
+        "greatly đứng trước relieved, hơi trang trọng",
+        "landed là quá khứ đơn"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Relieved là hết lo một chuyện cụ thể. Relaxed là thấy thoải mái, thư thái nói chung."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "glad",
+      "nuance": "vui, mừng",
+      "en": "I'm glad you're okay.",
+      "vi": "Tôi mừng là bạn không sao."
+     },
+     {
+      "phrase": "reassured",
+      "nuance": "được trấn an",
+      "en": "I felt reassured after calling the doctor.",
+      "vi": "Gọi cho bác sĩ xong tôi thấy yên tâm."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "anxious",
+      "nuance": "lo lắng",
+      "en": "He gets anxious before every flight.",
+      "vi": "Trước chuyến bay nào anh ấy cũng lo."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi nhẹ nhõm vì nó đã kết thúc.",
+      "hint": "relieved that, over",
+      "sampleAnswer": "I'm relieved that it's over.",
+      "alsoCorrect": [
+       "I'm relieved it's over."
+      ]
+     },
+     {
+      "promptVi": "Bố mẹ tôi nhẹ nhõm khi thấy tôi.",
+      "hint": "to see, quá khứ",
+      "sampleAnswer": "My parents were relieved to see me.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn sẽ thấy nhẹ nhõm sau kỳ thi.",
+      "hint": "will feel, the exam",
+      "sampleAnswer": "You will feel relieved after the exam.",
+      "alsoCorrect": [
+       "You'll feel so relieved after the exam."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "relieve",
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm giảm, làm bớt"
+   },
+   {
+    "word": "relief",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự nhẹ nhõm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 49,
+  "word": "competent",
+  "ipa": "ˈkɑːmpətɪnt",
+  "level": "C1",
+  "topics": [
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KAHM-puh-tunt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có năng lực, làm được việc",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Một nữ thợ điện tự tin kiểm tra tủ điện với dụng cụ gọn gàng",
+     "prompt": "A confident female electrician with neatly arranged tools checking an electrical panel"
+    },
+    "examples": [
+     {
+      "collocation": "a competent doctor",
+      "collocationVi": "bác sĩ có năng lực",
+      "en": "We need a competent doctor who speaks Spanish.",
+      "vi": "Chúng tôi cần một bác sĩ có năng lực và nói được tiếng Tây Ban Nha.",
+      "grammar": {
+       "structure": "S + need + a + tính từ + danh từ + who + V",
+       "points": [
+        "who nối mệnh đề tả bác sĩ",
+        "speaks thêm s vì doctor số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "competent enough",
+      "collocationVi": "đủ năng lực",
+      "en": "He's competent enough to run the whole department.",
+      "vi": "Anh ấy đủ năng lực để điều hành cả phòng ban.",
+      "grammar": {
+       "structure": "S + be + tính từ + enough + to V",
+       "points": [
+        "enough đứng sau tính từ",
+        "to run nêu việc làm được"
+       ]
+      }
+     },
+     {
+      "collocation": "highly competent",
+      "collocationVi": "rất có năng lực, rất giỏi",
+      "en": "The new manager is highly competent but hard to talk to.",
+      "vi": "Quản lý mới rất có năng lực nhưng khó nói chuyện.",
+      "grammar": {
+       "structure": "S + be + highly + tính từ + but + tính từ",
+       "points": [
+        "highly thay cho very, trang trọng hơn",
+        "hard to talk to giữ giới từ to ở cuối"
+       ]
+      }
+     },
+     {
+      "collocation": "competent at",
+      "collocationVi": "thạo việc, thạo",
+      "en": "After two years, she became competent at her job.",
+      "vi": "Sau hai năm, cô ấy đã thạo việc.",
+      "grammar": {
+       "structure": "S + became + competent at + danh từ",
+       "points": [
+        "competent đi với at hoặc in",
+        "became là quá khứ của become"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Competent là làm được việc, đạt yêu cầu, chưa phải xuất sắc. Khen ai thật giỏi thì dùng excellent, brilliant."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "capable",
+      "nuance": "có khả năng làm được",
+      "en": "She's a capable leader.",
+      "vi": "Cô ấy là một người lãnh đạo có năng lực."
+     },
+     {
+      "phrase": "skilled",
+      "nuance": "lành nghề",
+      "en": "Skilled carpenters are hard to find.",
+      "vi": "Khó tìm được thợ mộc lành nghề."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "incompetent",
+      "nuance": "kém cỏi, không làm được việc",
+      "en": "The incompetent waiter mixed up every order.",
+      "vi": "Người phục vụ kém cỏi lẫn lộn hết các món."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy là một luật sư có năng lực.",
+      "hint": "lawyer",
+      "sampleAnswer": "She is a competent lawyer.",
+      "alsoCorrect": [
+       "She's a very competent lawyer."
+      ]
+     },
+     {
+      "promptVi": "Tôi không nghĩ anh ấy đủ năng lực.",
+      "hint": "enough",
+      "sampleAnswer": "I don't think he's competent enough.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi thuê những nhân viên có năng lực.",
+      "hint": "hire, employees",
+      "sampleAnswer": "We hire competent employees.",
+      "alsoCorrect": [
+       "We hire competent staff."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "competence",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "năng lực"
+   },
+   {
+    "word": "competently",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách thành thạo"
+   },
+   {
+    "word": "incompetent",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "kém năng lực"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 50,
+  "word": "competence",
+  "ipa": "ˈkɑːmpətɪns",
+  "level": "C1",
+  "topics": [
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KAHM-puh-tuns”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "năng lực, sự thạo việc",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người hướng dẫn đánh dấu vào bảng kỹ năng khi học viên lái xe nâng",
+     "prompt": "An instructor ticking items on a clipboard while a trainee skillfully drives a forklift"
+    },
+    "examples": [
+     {
+      "collocation": "professional competence",
+      "collocationVi": "năng lực chuyên môn",
+      "en": "Nobody questions her professional competence.",
+      "vi": "Không ai nghi ngờ năng lực chuyên môn của cô ấy.",
+      "grammar": {
+       "structure": "Nobody + V(s) + tân ngữ",
+       "points": [
+        "nobody đi với động từ số ít",
+        "question ở đây là động từ, nghĩa là nghi ngờ"
+       ]
+      }
+     },
+     {
+      "collocation": "competence in",
+      "collocationVi": "sự thành thạo về, thành thạo",
+      "en": "The job requires competence in two languages.",
+      "vi": "Công việc đòi hỏi thành thạo hai ngôn ngữ.",
+      "grammar": {
+       "structure": "S + requires + competence in + danh từ",
+       "points": [
+        "competence đi với in",
+        "requires thêm s vì job số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "a high level of competence",
+      "collocationVi": "trình độ cao",
+      "en": "Pilots must show a high level of competence every year.",
+      "vi": "Phi công phải chứng tỏ trình độ cao mỗi năm.",
+      "grammar": {
+       "structure": "S + must + V + a level of + danh từ",
+       "points": [
+        "a level of + danh từ không đếm được",
+        "must nói về điều bắt buộc"
+       ]
+      }
+     },
+     {
+      "collocation": "doubt someone's competence",
+      "collocationVi": "nghi ngờ năng lực của ai, nghi ngờ năng lực",
+      "en": "After the mistake, clients began to doubt his competence.",
+      "vi": "Sau sai sót đó, khách hàng bắt đầu nghi ngờ năng lực của anh ta.",
+      "grammar": {
+       "structure": "S + began + to V + tân ngữ",
+       "points": [
+        "begin đi được với to V hoặc V-ing",
+        "began là quá khứ của begin"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Competence là năng lực làm được việc. Competition là cuộc thi, sự cạnh tranh. Hai chữ này trông giống nhau."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "ability",
+      "nuance": "khả năng, dùng rộng hơn",
+      "en": "He has the ability to calm people down.",
+      "vi": "Anh ấy có khả năng làm người khác bình tĩnh lại."
+     },
+     {
+      "phrase": "skill",
+      "nuance": "kỹ năng cụ thể",
+      "en": "Listening is an important skill.",
+      "vi": "Lắng nghe là một kỹ năng quan trọng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "incompetence",
+      "nuance": "sự kém cỏi",
+      "en": "The report blamed the crash on incompetence.",
+      "vi": "Bản báo cáo cho rằng vụ tai nạn là do kém năng lực."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bài kiểm tra này đo năng lực ngôn ngữ.",
+      "hint": "measure, language competence",
+      "sampleAnswer": "This test measures language competence.",
+      "alsoCorrect": [
+       "The test measures language competence."
+      ]
+     },
+     {
+      "promptVi": "Tôi tin vào năng lực của anh ấy.",
+      "hint": "trust",
+      "sampleAnswer": "I trust his competence.",
+      "alsoCorrect": [
+       "I believe in his competence."
+      ]
+     },
+     {
+      "promptVi": "Sự tự tin không phải lúc nào cũng có nghĩa là năng lực.",
+      "hint": "confidence, always mean",
+      "sampleAnswer": "Confidence doesn't always mean competence.",
+      "alsoCorrect": [
+       "Confidence does not always mean competence."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "competent",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có năng lực"
+   },
+   {
+    "word": "incompetence",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự kém năng lực"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

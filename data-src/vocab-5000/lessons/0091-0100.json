@@ -1,0 +1,2143 @@
+[
+ {
+  "id": 91,
+  "word": "behind",
+  "ipa": "bɪˈhaɪnd",
+  "level": "A1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “bih-HYND”. Nguyên âm sau là /aɪ/."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "giới từ",
+    "meaningVi": "ở phía sau, đằng sau",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một chú mèo trốn sau rèm cửa, đuôi thò ra ngoài",
+     "prompt": "A cat hiding behind a curtain with its tail sticking out"
+    },
+    "examples": [
+     {
+      "collocation": "behind the house",
+      "collocationVi": "sau nhà, phía sau nhà",
+      "en": "There's a small garden behind the house.",
+      "vi": "Có một khu vườn nhỏ sau nhà.",
+      "grammar": {
+       "structure": "There's + a + danh từ + behind + danh từ",
+       "points": [
+        "behind đi thẳng với danh từ, không thêm of",
+        "there's + danh từ số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "right behind you",
+      "collocationVi": "ngay sau lưng bạn, ngay sau lưng",
+      "en": "Don't move. The bee is right behind you.",
+      "vi": "Đừng cử động. Con ong ở ngay sau lưng bạn.",
+      "grammar": {
+       "structure": "S + be + right behind + người",
+       "points": [
+        "right nhấn mạnh nghĩa là ngay",
+        "sau behind dùng you, me, him"
+       ]
+      }
+     },
+     {
+      "collocation": "close the door behind you",
+      "collocationVi": "nhớ đóng cửa lại, đóng cửa",
+      "en": "Please close the door behind you.",
+      "vi": "Ra ngoài nhớ đóng cửa giúp nhé.",
+      "grammar": {
+       "structure": "Please + V + tân ngữ + behind you",
+       "points": [
+        "behind you nghĩa là sau khi bạn đi qua",
+        "please làm câu lịch sự hơn"
+       ]
+      }
+     },
+     {
+      "collocation": "behind the wheel",
+      "collocationVi": "cầm lái, ngồi sau tay lái",
+      "en": "She feels nervous behind the wheel.",
+      "vi": "Cô ấy thấy căng thẳng khi cầm lái.",
+      "grammar": {
+       "structure": "S + feels + tính từ + behind the wheel",
+       "points": [
+        "the wheel là vô lăng",
+        "feel + tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Behind là sau về vị trí. After là sau về thời gian: after lunch."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "in front of",
+      "nuance": "phía trước",
+      "en": "He parked in front of the bank.",
+      "vi": "Anh ấy đỗ xe trước ngân hàng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Ai đang ngồi sau bạn?",
+      "hint": "Who, sit",
+      "sampleAnswer": "Who is sitting behind you?",
+      "alsoCorrect": [
+       "Who's sitting behind you?"
+      ]
+     },
+     {
+      "promptVi": "Mặt trời ở sau những đám mây.",
+      "hint": "clouds",
+      "sampleAnswer": "The sun is behind the clouds.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy giấu món quà sau lưng.",
+      "hint": "hide, his back, quá khứ",
+      "sampleAnswer": "He hid the gift behind his back.",
+      "alsoCorrect": [
+       "He hid the present behind his back."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "chậm hơn, tụt lại phía sau",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một chú vịt con chạy theo đàn vịt đã đi xa",
+     "prompt": "One duckling hurrying to catch up with its family far ahead"
+    },
+    "examples": [
+     {
+      "collocation": "fall behind",
+      "collocationVi": "tụt lại, bị chậm",
+      "en": "I was sick, so I fell behind in class.",
+      "vi": "Tôi bị ốm nên tụt lại so với lớp.",
+      "grammar": {
+       "structure": "S + fell behind + in + danh từ",
+       "points": [
+        "fell là quá khứ của fall",
+        "trái với catch up"
+       ]
+      }
+     },
+     {
+      "collocation": "behind schedule",
+      "collocationVi": "chậm tiến độ, trễ tiến độ",
+      "en": "The new bridge is behind schedule.",
+      "vi": "Cây cầu mới bị chậm tiến độ.",
+      "grammar": {
+       "structure": "S + be + behind schedule",
+       "points": [
+        "schedule không có the trong cụm này",
+        "trái lại là ahead of schedule"
+       ]
+      }
+     },
+     {
+      "collocation": "leave behind",
+      "collocationVi": "bỏ quên, để lại",
+      "en": "Don't leave your umbrella behind.",
+      "vi": "Đừng bỏ quên ô nhé.",
+      "grammar": {
+       "structure": "Don't leave + tân ngữ + behind",
+       "points": [
+        "tân ngữ đứng giữa leave và behind",
+        "nghĩa là đi mà không mang theo"
+       ]
+      }
+     },
+     {
+      "collocation": "be behind by",
+      "collocationVi": "bị dẫn trước, thua",
+      "en": "We're behind by two points.",
+      "vi": "Đội mình đang thua hai điểm.",
+      "grammar": {
+       "structure": "S + be + behind by + số điểm",
+       "points": [
+        "by nêu mức chênh lệch",
+        "hay dùng trong thể thao"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Behind on + việc cần làm: behind on rent là trễ tiền nhà."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "late",
+      "nuance": "trễ",
+      "en": "The report is late.",
+      "vi": "Báo cáo bị trễ."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "ahead",
+      "nuance": "dẫn trước, đi trước",
+      "en": "Our team is ahead.",
+      "vi": "Đội mình đang dẫn trước."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi bị chậm việc.",
+      "hint": "on my work",
+      "sampleAnswer": "I'm behind on my work.",
+      "alsoCorrect": [
+       "I am behind on my work."
+      ]
+     },
+     {
+      "promptVi": "Đừng để ai bị bỏ lại.",
+      "hint": "leave anyone",
+      "sampleAnswer": "Don't leave anyone behind.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Dự án chậm một tuần.",
+      "hint": "the project, a week",
+      "sampleAnswer": "The project is a week behind.",
+      "alsoCorrect": [
+       "The project is one week behind."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 92,
+  "word": "match",
+  "ipa": "ˈmætʃ",
+  "level": "A1",
+  "topics": [
+   "Tính chất & mô tả",
+   "Thể thao & sở thích"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, kết thúc bằng âm \"ch\". Số nhiều matches có hai âm tiết."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "trận đấu, cuộc thi đấu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai người chơi quần vợt trên sân, khán giả hai bên",
+     "prompt": "Two tennis players on a court with spectators on both sides"
+    },
+    "examples": [
+     {
+      "collocation": "a tennis match",
+      "collocationVi": "trận quần vợt",
+      "en": "The tennis match lasted four hours.",
+      "vi": "Trận quần vợt kéo dài bốn tiếng.",
+      "grammar": {
+       "structure": "The + danh từ + lasted + thời gian",
+       "points": [
+        "last ở đây là động từ, nghĩa là kéo dài",
+        "không cần for"
+       ]
+      }
+     },
+     {
+      "collocation": "watch the match",
+      "collocationVi": "xem trận đấu",
+      "en": "We watched the match at a bar.",
+      "vi": "Chúng tôi xem trận đấu ở một quán bar.",
+      "grammar": {
+       "structure": "S + V2 + tân ngữ + at + nơi",
+       "points": [
+        "watch dùng cho thứ đang chuyển động",
+        "at + nơi cụ thể"
+       ]
+      }
+     },
+     {
+      "collocation": "win the match",
+      "collocationVi": "thắng trận",
+      "en": "She won the match in three sets.",
+      "vi": "Cô ấy thắng trận sau ba ván.",
+      "grammar": {
+       "structure": "S + won + the match + in + số + sets",
+       "points": [
+        "won là quá khứ của win",
+        "set là một ván trong quần vợt"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Người Mỹ gọi bóng chày, bóng rổ là game. Match dùng cho quần vợt, đấu vật, bóng đá kiểu châu Âu."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "game",
+      "nuance": "trận đấu, dùng nhiều ở Mỹ",
+      "en": "The baseball game starts at seven.",
+      "vi": "Trận bóng chày bắt đầu lúc bảy giờ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Anh ấy thua trận đầu tiên.",
+      "hint": "lose, first, quá khứ",
+      "sampleAnswer": "He lost his first match.",
+      "alsoCorrect": [
+       "He lost the first match."
+      ]
+     },
+     {
+      "promptVi": "Trận đấu bắt đầu lúc mấy giờ?",
+      "hint": "What time",
+      "sampleAnswer": "What time does the match start?",
+      "alsoCorrect": [
+       "When does the match start?"
+      ]
+     },
+     {
+      "promptVi": "Đó là một trận đấu sát sao.",
+      "hint": "close",
+      "sampleAnswer": "It was a close match.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "hợp nhau, khớp nhau",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người so hai chiếc tất cùng họa tiết",
+     "prompt": "A person holding up two socks with the same striped pattern"
+    },
+    "examples": [
+     {
+      "collocation": "match your shoes",
+      "collocationVi": "hợp với giày, hợp với",
+      "en": "That belt matches your shoes.",
+      "vi": "Cái thắt lưng đó hợp với giày của bạn.",
+      "grammar": {
+       "structure": "S + matches + tân ngữ",
+       "points": [
+        "match đi thẳng với tân ngữ, không cần with",
+        "matches thêm es"
+       ]
+      }
+     },
+     {
+      "collocation": "don't match",
+      "collocationVi": "không khớp nhau, không khớp",
+      "en": "Your socks don't match.",
+      "vi": "Tất của bạn không khớp nhau.",
+      "grammar": {
+       "structure": "S + don't match",
+       "points": [
+        "dùng cho hai thứ không cùng bộ",
+        "socks số nhiều nên dùng don't"
+       ]
+      }
+     },
+     {
+      "collocation": "match the description",
+      "collocationVi": "khớp với mô tả, khớp với lời tả",
+      "en": "The man matched the description.",
+      "vi": "Người đàn ông khớp với mô tả.",
+      "grammar": {
+       "structure": "S + matched + tân ngữ",
+       "points": [
+        "matched đuôi -ed đọc /t/",
+        "description có the vì đã nói tới"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Fit là vừa cỡ. Suit là hợp với người. Match là hợp màu, hợp bộ với thứ khác."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "go with",
+      "nuance": "hợp với",
+      "en": "The blue tie goes with your suit.",
+      "vi": "Cà vạt xanh hợp với bộ vest của bạn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "clash",
+      "nuance": "đối chọi, không hợp nhau",
+      "en": "Red and pink clash.",
+      "vi": "Màu đỏ và hồng không hợp nhau."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Rèm cửa hợp với ghế sofa.",
+      "hint": "the curtains, the couch",
+      "sampleAnswer": "The curtains match the couch.",
+      "alsoCorrect": [
+       "The curtains match the sofa."
+      ]
+     },
+     {
+      "promptVi": "Hai con số này không khớp nhau.",
+      "hint": "these two numbers",
+      "sampleAnswer": "These two numbers don't match.",
+      "alsoCorrect": [
+       "The two numbers don't match."
+      ]
+     },
+     {
+      "promptVi": "Hãy nối mỗi từ với một bức tranh.",
+      "hint": "each, with",
+      "sampleAnswer": "Match each word with a picture.",
+      "alsoCorrect": [
+       "Match each word to a picture."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "matching",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "cùng bộ, giống nhau"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "matches",
+   "matched",
+   "matching"
+  ]
+ },
+ {
+  "id": 93,
+  "word": "actually",
+  "ipa": "ˈæktʃuːəli",
+  "level": "A2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AK-choo-uh-lee”. Nói nhanh thường còn “AK-shuh-lee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "thật ra, thực sự",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người cầm quả táo giả bằng sáp với vẻ ngạc nhiên",
+     "prompt": "A surprised person holding a shiny apple that turns out to be a candle with a wick"
+    },
+    "examples": [
+     {
+      "collocation": "actually,",
+      "collocationVi": "thật ra, thực ra",
+      "en": "Actually, I'm not from here.",
+      "vi": "Thật ra tôi không phải người ở đây.",
+      "grammar": {
+       "structure": "Actually, S + be + not + from + nơi",
+       "points": [
+        "đứng đầu câu để đính chính nhẹ nhàng",
+        "sau actually có dấu phẩy"
+       ]
+      }
+     },
+     {
+      "collocation": "actually like",
+      "collocationVi": "thực sự thích, thực sự",
+      "en": "I didn't expect it, but I actually like this song.",
+      "vi": "Tôi không ngờ, nhưng tôi thực sự thích bài này.",
+      "grammar": {
+       "structure": "S + V, but + S + actually + V",
+       "points": [
+        "actually đứng trước động từ thường",
+        "tỏ ý trái với dự đoán"
+       ]
+      }
+     },
+     {
+      "collocation": "what actually happened",
+      "collocationVi": "chuyện gì đã thực sự xảy ra, thực sự xảy ra",
+      "en": "Tell me what actually happened.",
+      "vi": "Kể tôi nghe chuyện gì đã thực sự xảy ra.",
+      "grammar": {
+       "structure": "Tell + người + what + actually + V2",
+       "points": [
+        "what làm chủ ngữ của happened",
+        "actually nhấn vào sự thật"
+       ]
+      }
+     },
+     {
+      "collocation": "not actually",
+      "collocationVi": "không hẳn, thật ra",
+      "en": "He's not actually a doctor.",
+      "vi": "Thật ra anh ta không phải bác sĩ.",
+      "grammar": {
+       "structure": "S + be + not actually + a + danh từ",
+       "points": [
+        "actually đứng sau not",
+        "nghề nghiệp số ít cần a"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Actually không có nghĩa là hiện nay. Hiện nay là currently."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "in fact",
+      "nuance": "thực tế là",
+      "en": "It's old. In fact, it's an antique.",
+      "vi": "Nó cũ rồi. Thực tế nó là đồ cổ."
+     },
+     {
+      "phrase": "really",
+      "nuance": "thật sự",
+      "en": "Do you really mean it?",
+      "vi": "Bạn nói thật chứ?"
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "supposedly",
+      "nuance": "được cho là",
+      "en": "The house is supposedly haunted.",
+      "vi": "Ngôi nhà được cho là có ma."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Thật ra, tôi đổi ý rồi.",
+      "hint": "change my mind, quá khứ đơn",
+      "sampleAnswer": "Actually, I changed my mind.",
+      "alsoCorrect": [
+       "I actually changed my mind."
+      ]
+     },
+     {
+      "promptVi": "Bạn đã thực sự gặp cô ấy chưa?",
+      "hint": "Did you, meet",
+      "sampleAnswer": "Did you actually meet her?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Món đó thực sự ngon.",
+      "hint": "it's, pretty good",
+      "sampleAnswer": "It's actually pretty good.",
+      "alsoCorrect": [
+       "It is actually pretty good."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "actual",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thực tế, có thật"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 94,
+  "word": "sign",
+  "ipa": "ˈsaɪn",
+  "level": "A2",
+  "topics": [
+   "Học tập & trường lớp",
+   "Đi lại & du lịch",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, vần với fine. Chữ g câm."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đăng ký, ghi danh",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người điền tên vào tờ danh sách trên bảng thông báo",
+     "prompt": "A person writing on a sign-up sheet pinned to a bulletin board"
+    },
+    "examples": [
+     {
+      "collocation": "sign up for",
+      "collocationVi": "đăng ký, ghi danh",
+      "en": "I signed up for a cooking class.",
+      "vi": "Tôi đã đăng ký một lớp nấu ăn.",
+      "grammar": {
+       "structure": "S + signed up for + danh từ",
+       "points": [
+        "sign up cần for trước thứ đăng ký",
+        "signed đọc đuôi /d/"
+       ]
+      }
+     },
+     {
+      "collocation": "sign up online",
+      "collocationVi": "đăng ký trên mạng, đăng ký qua mạng",
+      "en": "You can sign up online in five minutes.",
+      "vi": "Bạn có thể đăng ký trên mạng trong năm phút.",
+      "grammar": {
+       "structure": "S + can + sign up + online + in + thời gian",
+       "points": [
+        "online không cần giới từ",
+        "in five minutes là mất năm phút"
+       ]
+      }
+     },
+     {
+      "collocation": "sign someone up",
+      "collocationVi": "đăng ký cho ai, đăng ký cho",
+      "en": "We signed our son up for swimming.",
+      "vi": "Chúng tôi đăng ký cho con trai học bơi.",
+      "grammar": {
+       "structure": "S + signed + người + up for + danh từ",
+       "points": [
+        "người đứng giữa sign và up",
+        "for + hoạt động"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Sign up là tạo tài khoản mới, ghi danh. Sign in là đăng nhập tài khoản đã có."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "register",
+      "nuance": "đăng ký, trang trọng hơn",
+      "en": "You must register before Friday.",
+      "vi": "Bạn phải đăng ký trước thứ Sáu."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "cancel",
+      "nuance": "hủy",
+      "en": "I canceled my gym membership.",
+      "vi": "Tôi hủy thẻ tập rồi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn đã đăng ký chưa?",
+      "hint": "Did you, yet",
+      "sampleAnswer": "Did you sign up yet?",
+      "alsoCorrect": [
+       "Have you signed up yet?"
+      ]
+     },
+     {
+      "promptVi": "Mười người đã đăng ký chuyến đi.",
+      "hint": "the trip, quá khứ",
+      "sampleAnswer": "Ten people signed up for the trip.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đăng ký miễn phí hôm nay.",
+      "hint": "for free",
+      "sampleAnswer": "Sign up for free today.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "ký",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn tay cầm bút ký ở cuối tờ giấy",
+     "prompt": "A hand holding a pen and signing at the bottom of a document"
+    },
+    "examples": [
+     {
+      "collocation": "sign here",
+      "collocationVi": "ký vào đây",
+      "en": "Please sign here.",
+      "vi": "Xin ký vào đây.",
+      "grammar": {
+       "structure": "Please + sign + here",
+       "points": [
+        "here không cần giới từ",
+        "câu nghe nhiều ở ngân hàng"
+       ]
+      }
+     },
+     {
+      "collocation": "sign a contract",
+      "collocationVi": "ký hợp đồng",
+      "en": "They signed the contract yesterday.",
+      "vi": "Họ ký hợp đồng hôm qua.",
+      "grammar": {
+       "structure": "S + signed + tân ngữ + yesterday",
+       "points": [
+        "sign đi thẳng với tân ngữ",
+        "yesterday đi với quá khứ đơn"
+       ]
+      }
+     },
+     {
+      "collocation": "sign for a package",
+      "collocationVi": "ký nhận gói hàng, ký nhận",
+      "en": "Someone has to sign for the package.",
+      "vi": "Phải có người ký nhận gói hàng.",
+      "grammar": {
+       "structure": "S + has to + sign for + danh từ",
+       "points": [
+        "sign for nghĩa là ký để nhận",
+        "someone đi với has"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Sign là động từ. Chữ ký là signature, không gọi là a sign."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đừng ký gì trước khi đọc nó.",
+      "hint": "anything, before you",
+      "sampleAnswer": "Don't sign anything before you read it.",
+      "alsoCorrect": [
+       "Don't sign anything before reading it."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy quên ký tấm thiệp.",
+      "hint": "forget to, the card, quá khứ",
+      "sampleAnswer": "She forgot to sign the card.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn có thể ký tên vào cuốn sách của tôi không?",
+      "hint": "Can you",
+      "sampleAnswer": "Can you sign my book?",
+      "alsoCorrect": [
+       "Could you sign my book?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "biển báo, dấu hiệu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Biển báo tam giác trơn bên đường núi quanh co",
+     "prompt": "A blank triangular warning sign beside a winding mountain road"
+    },
+    "examples": [
+     {
+      "collocation": "a stop sign",
+      "collocationVi": "biển dừng",
+      "en": "Turn left at the stop sign.",
+      "vi": "Rẽ trái ở biển dừng.",
+      "grammar": {
+       "structure": "Turn left + at + the + danh từ",
+       "points": [
+        "at + mốc trên đường",
+        "stop đứng trước sign để nói loại biển"
+       ]
+      }
+     },
+     {
+      "collocation": "a good sign",
+      "collocationVi": "dấu hiệu tốt",
+      "en": "She's eating again. That's a good sign.",
+      "vi": "Cô ấy ăn lại được rồi. Đó là dấu hiệu tốt.",
+      "grammar": {
+       "structure": "That's + a + tính từ + sign",
+       "points": [
+        "dùng khi đoán việc sẽ tốt lên",
+        "that chỉ điều vừa nói"
+       ]
+      }
+     },
+     {
+      "collocation": "a sign of",
+      "collocationVi": "dấu hiệu của",
+      "en": "Yawning is a sign of tiredness.",
+      "vi": "Ngáp là dấu hiệu của sự mệt mỏi.",
+      "grammar": {
+       "structure": "V-ing + is + a sign of + danh từ",
+       "points": [
+        "V-ing làm chủ ngữ",
+        "tiredness là danh từ của tired"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Sign language là ngôn ngữ ký hiệu của người khiếm thính."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "signal",
+      "nuance": "tín hiệu",
+      "en": "The light is a signal to stop.",
+      "vi": "Đèn là tín hiệu để dừng."
+     },
+     {
+      "phrase": "symptom",
+      "nuance": "triệu chứng",
+      "en": "Fever is a common symptom.",
+      "vi": "Sốt là triệu chứng hay gặp."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Biển báo ghi gì?",
+      "hint": "What, say",
+      "sampleAnswer": "What does the sign say?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Không có dấu hiệu nào của con mèo.",
+      "hint": "There is no",
+      "sampleAnswer": "There is no sign of the cat.",
+      "alsoCorrect": [
+       "There's no sign of the cat."
+      ]
+     },
+     {
+      "promptVi": "Tôi không thấy cái biển báo.",
+      "hint": "see, quá khứ",
+      "sampleAnswer": "I didn't see the sign.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "signature",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "chữ ký"
+   },
+   {
+    "word": "signal",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tín hiệu"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "signs",
+   "signed",
+   "signing"
+  ]
+ },
+ {
+  "id": 95,
+  "word": "addition",
+  "ipa": "əˈdɪʃən",
+  "level": "B1",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-DISH-un”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ngoài ra, thêm vào",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bàn tay thêm một khối gỗ nữa lên chồng khối",
+     "prompt": "A hand placing one more block on top of a stack of blocks"
+    },
+    "examples": [
+     {
+      "collocation": "in addition,",
+      "collocationVi": "ngoài ra",
+      "en": "In addition, all rooms have free breakfast.",
+      "vi": "Ngoài ra, tất cả các phòng đều có bữa sáng miễn phí.",
+      "grammar": {
+       "structure": "In addition, S + V + tân ngữ",
+       "points": [
+        "đứng đầu câu để thêm ý, có dấu phẩy",
+        "dùng nhiều khi viết"
+       ]
+      }
+     },
+     {
+      "collocation": "in addition to",
+      "collocationVi": "ngoài, bên cạnh",
+      "en": "In addition to English, she speaks Korean.",
+      "vi": "Ngoài tiếng Anh, cô ấy còn nói tiếng Hàn.",
+      "grammar": {
+       "structure": "In addition to + danh từ, S + V",
+       "points": [
+        "có to thì phải có danh từ hoặc V-ing theo sau",
+        "speaks thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "in addition to doing",
+      "collocationVi": "ngoài việc, bên cạnh việc",
+      "en": "In addition to teaching, he writes books.",
+      "vi": "Ngoài việc dạy học, ông ấy còn viết sách.",
+      "grammar": {
+       "structure": "In addition to + V-ing, S + V",
+       "points": [
+        "to là giới từ nên dùng V-ing",
+        "chủ ngữ hai vế là một người"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Khi nói chuyện, người Mỹ dùng also hoặc plus. In addition hợp với bài viết hơn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "also",
+      "nuance": "cũng, ngoài ra",
+      "en": "The hotel also has a pool.",
+      "vi": "Khách sạn cũng có hồ bơi."
+     },
+     {
+      "phrase": "besides",
+      "nuance": "ngoài ra, vả lại",
+      "en": "It's too far. Besides, I'm tired.",
+      "vi": "Xa quá. Vả lại tôi mệt."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Ngoài ra, bạn sẽ cần một cái mũ.",
+      "hint": "will need, hat",
+      "sampleAnswer": "In addition, you will need a hat.",
+      "alsoCorrect": [
+       "In addition, you'll need a hat."
+      ]
+     },
+     {
+      "promptVi": "Ngoài lương, chúng tôi trả tiền ăn trưa.",
+      "hint": "salary, pay for",
+      "sampleAnswer": "In addition to your salary, we pay for lunch.",
+      "alsoCorrect": [
+       "In addition to the salary, we pay for lunch."
+      ]
+     },
+     {
+      "promptVi": "Ngoài việc nấu ăn, anh ấy còn rửa bát.",
+      "hint": "cooking, do the dishes",
+      "sampleAnswer": "In addition to cooking, he does the dishes.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "phần thêm, người/vật mới",
+    "register": "trung tính",
+    "image": {
+     "alt": "Gia đình chào đón em bé mới sinh trong nôi",
+     "prompt": "A happy family gathered around a newborn baby in a crib"
+    },
+    "examples": [
+     {
+      "collocation": "a new addition",
+      "collocationVi": "thành viên mới, người mới",
+      "en": "We have a new addition to the family.",
+      "vi": "Gia đình chúng tôi có thành viên mới.",
+      "grammar": {
+       "structure": "S + have + a new addition + to + danh từ",
+       "points": [
+        "addition đi với to",
+        "thường nói về em bé hoặc thú nuôi"
+       ]
+      }
+     },
+     {
+      "collocation": "a great addition to",
+      "collocationVi": "sự bổ sung tuyệt vời cho, bổ sung tuyệt vời",
+      "en": "Garlic is a great addition to this soup.",
+      "vi": "Tỏi là thứ bổ sung tuyệt vời cho món súp này.",
+      "grammar": {
+       "structure": "S + be + a great addition + to + danh từ",
+       "points": [
+        "to + thứ được thêm vào",
+        "garlic không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "an addition to the house",
+      "collocationVi": "phần xây thêm, xây thêm",
+      "en": "They built an addition to the house.",
+      "vi": "Họ xây thêm một phần cho căn nhà.",
+      "grammar": {
+       "structure": "S + built + an addition + to + danh từ",
+       "points": [
+        "an vì addition bắt đầu bằng nguyên âm",
+        "built là quá khứ của build"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Addition còn là phép cộng trong toán: addition and subtraction."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "extra",
+      "nuance": "thứ thêm vào",
+      "en": "The car comes with a few extras.",
+      "vi": "Xe có kèm vài món thêm."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "removal",
+      "nuance": "sự loại bỏ",
+      "en": "The tree removal cost a lot.",
+      "vi": "Việc chặt bỏ cây tốn nhiều tiền."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy là sự bổ sung tốt cho đội.",
+      "hint": "good, the team",
+      "sampleAnswer": "She is a good addition to the team.",
+      "alsoCorrect": [
+       "She's a good addition to the team."
+      ]
+     },
+     {
+      "promptVi": "Đây là những bổ sung mới nhất của thư viện.",
+      "hint": "latest, the library",
+      "sampleAnswer": "These are the library's latest additions.",
+      "alsoCorrect": [
+       "These are the latest additions to the library."
+      ]
+     },
+     {
+      "promptVi": "Chú chó là thành viên mới của gia đình chúng tôi.",
+      "hint": "the dog, our family",
+      "sampleAnswer": "The dog is a new addition to our family.",
+      "alsoCorrect": [
+       "The dog is the new addition to our family."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "add",
+    "partOfSpeech": "động từ",
+    "meaningVi": "thêm vào"
+   },
+   {
+    "word": "additional",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thêm, bổ sung"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "additions"
+  ]
+ },
+ {
+  "id": 96,
+  "word": "admire",
+  "ipa": "ædˈmaɪr",
+  "level": "B1",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ad-MYR”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "khâm phục, ngưỡng mộ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một cô bé nhìn lên bức tượng nữ phi hành gia với đôi mắt sáng",
+     "prompt": "A young girl looking up at a statue of a female astronaut with shining eyes"
+    },
+    "examples": [
+     {
+      "collocation": "admire someone for",
+      "collocationVi": "khâm phục ai vì, khâm phục",
+      "en": "I admire her for telling the truth.",
+      "vi": "Tôi khâm phục cô ấy vì đã nói thật.",
+      "grammar": {
+       "structure": "S + admire + người + for + V-ing",
+       "points": [
+        "sau for dùng V-ing",
+        "admire không dùng tiếp diễn ở nghĩa này"
+       ]
+      }
+     },
+     {
+      "collocation": "admire your courage",
+      "collocationVi": "khâm phục lòng can đảm",
+      "en": "We all admire your courage.",
+      "vi": "Tất cả chúng tôi khâm phục lòng can đảm của bạn.",
+      "grammar": {
+       "structure": "S + all + admire + tân ngữ",
+       "points": [
+        "all đứng sau chủ ngữ là đại từ",
+        "courage không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "admire the view",
+      "collocationVi": "ngắm cảnh",
+      "en": "We stopped to admire the view.",
+      "vi": "Chúng tôi dừng lại ngắm cảnh.",
+      "grammar": {
+       "structure": "S + stopped + to V",
+       "points": [
+        "stop to + V là dừng lại để làm gì",
+        "admire ở đây là ngắm và thấy đẹp"
+       ]
+      }
+     },
+     {
+      "collocation": "widely admired",
+      "collocationVi": "được nhiều người ngưỡng mộ, được nhiều người khâm phục",
+      "en": "She is a widely admired judge.",
+      "vi": "Bà ấy là một thẩm phán được nhiều người khâm phục.",
+      "grammar": {
+       "structure": "S + be + a + trạng từ + V3 + danh từ",
+       "points": [
+        "admired đứng trước danh từ như tính từ",
+        "widely nghĩa là rộng rãi"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Envy là ghen tị, muốn có thứ của người khác. Admire là khen ngợi thật lòng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "respect",
+      "nuance": "tôn trọng",
+      "en": "I respect your decision.",
+      "vi": "Tôi tôn trọng quyết định của bạn."
+     },
+     {
+      "phrase": "look up to",
+      "nuance": "ngưỡng mộ, noi gương",
+      "en": "He looks up to his older brother.",
+      "vi": "Cậu ấy ngưỡng mộ anh trai mình."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "look down on",
+      "nuance": "coi thường",
+      "en": "Don't look down on anyone.",
+      "vi": "Đừng coi thường ai."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn ngưỡng mộ ai nhất?",
+      "hint": "Who, most",
+      "sampleAnswer": "Who do you admire most?",
+      "alsoCorrect": [
+       "Who do you admire the most?"
+      ]
+     },
+     {
+      "promptVi": "Tôi luôn ngưỡng mộ bố tôi.",
+      "hint": "hiện tại hoàn thành, always",
+      "sampleAnswer": "I have always admired my father.",
+      "alsoCorrect": [
+       "I've always admired my dad."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy đứng ngắm bức tranh.",
+      "hint": "stand, painting, quá khứ",
+      "sampleAnswer": "She stood admiring the painting.",
+      "alsoCorrect": [
+       "She stood and admired the painting."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "admiration",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự khâm phục"
+   },
+   {
+    "word": "admirable",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "đáng khâm phục"
+   },
+   {
+    "word": "admirer",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người hâm mộ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "admires",
+   "admired",
+   "admiring"
+  ]
+ },
+ {
+  "id": 97,
+  "word": "consistently",
+  "ipa": "kənˈsɪstəntli",
+  "level": "B2",
+  "topics": [
+   "Thời gian & tần suất",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “kun-SIS-tunt-lee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "lúc nào cũng, đều đặn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người bắn cung với các mũi tên đều cắm vào giữa bia",
+     "prompt": "An archer beside a target with every arrow stuck in the center"
+    },
+    "examples": [
+     {
+      "collocation": "consistently late",
+      "collocationVi": "lúc nào cũng trễ, lúc nào cũng",
+      "en": "The morning bus is consistently late.",
+      "vi": "Xe buýt buổi sáng lúc nào cũng trễ.",
+      "grammar": {
+       "structure": "S + be + consistently + tính từ",
+       "points": [
+        "consistently đứng sau be",
+        "nghĩa là lặp lại đều đặn"
+       ]
+      }
+     },
+     {
+      "collocation": "consistently good",
+      "collocationVi": "lúc nào cũng ngon, lúc nào cũng",
+      "en": "The food here is consistently good.",
+      "vi": "Đồ ăn ở đây lúc nào cũng ngon.",
+      "grammar": {
+       "structure": "S + be + consistently + tính từ",
+       "points": [
+        "khen chất lượng ổn định",
+        "food không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "work out consistently",
+      "collocationVi": "tập đều đặn, đều đặn",
+      "en": "He finally started working out consistently.",
+      "vi": "Cuối cùng anh ấy cũng bắt đầu tập đều đặn.",
+      "grammar": {
+       "structure": "S + started + V-ing + consistently",
+       "points": [
+        "start đi được với V-ing hoặc to V",
+        "consistently đứng cuối câu"
+       ]
+      }
+     },
+     {
+      "collocation": "consistently show",
+      "collocationVi": "đều cho thấy",
+      "en": "Studies consistently show that sleep helps memory.",
+      "vi": "Các nghiên cứu đều cho thấy giấc ngủ giúp ích cho trí nhớ.",
+      "grammar": {
+       "structure": "S + consistently + V + that + S + V",
+       "points": [
+        "consistently đứng trước động từ thường",
+        "studies ở đây là các nghiên cứu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Constantly là liên tục, hay kèm ý phàn nàn. Consistently là đều đặn, ổn định, thường là khen."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "regularly",
+      "nuance": "thường xuyên, đều đặn",
+      "en": "Do you exercise regularly?",
+      "vi": "Bạn có tập thể dục thường xuyên không?"
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "occasionally",
+      "nuance": "thỉnh thoảng",
+      "en": "We occasionally order pizza.",
+      "vi": "Thỉnh thoảng chúng tôi đặt pizza."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy lúc nào cũng đạt điểm cao.",
+      "hint": "get high scores",
+      "sampleAnswer": "She consistently gets high scores.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hãy tập luyện đều đặn và bạn sẽ khá lên.",
+      "hint": "practice, get better",
+      "sampleAnswer": "Practice consistently and you'll get better.",
+      "alsoCorrect": [
+       "Practice consistently, and you will get better."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy luôn từ chối trả lời.",
+      "hint": "refuse to answer, hiện tại hoàn thành",
+      "sampleAnswer": "He has consistently refused to answer.",
+      "alsoCorrect": [
+       "He's consistently refused to answer."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "consistent",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "đều đặn, nhất quán"
+   },
+   {
+    "word": "consistency",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự nhất quán"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 98,
+  "word": "inspire",
+  "ipa": "ɪnˈspaɪr",
+  "level": "B2",
+  "topics": [
+   "Cảm xúc & tính cách",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “in-SPYR”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "truyền cảm hứng, khiến ai muốn làm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cô giáo kể chuyện vũ trụ, các em nhỏ ngước nhìn các vì sao",
+     "prompt": "A teacher telling a story about space while children look up at glowing stars"
+    },
+    "examples": [
+     {
+      "collocation": "inspire someone to",
+      "collocationVi": "truyền cảm hứng cho ai làm gì, truyền cảm hứng",
+      "en": "My aunt inspired me to become a nurse.",
+      "vi": "Dì tôi truyền cảm hứng để tôi trở thành y tá.",
+      "grammar": {
+       "structure": "S + inspired + người + to V",
+       "points": [
+        "inspire + người + to V",
+        "become + nghề nghiệp có a"
+       ]
+      }
+     },
+     {
+      "collocation": "inspire others",
+      "collocationVi": "truyền cảm hứng cho người khác, truyền cảm hứng",
+      "en": "Her story continues to inspire others.",
+      "vi": "Câu chuyện của cô ấy vẫn truyền cảm hứng cho người khác.",
+      "grammar": {
+       "structure": "S + continues + to V + others",
+       "points": [
+        "others nghĩa là người khác nói chung",
+        "continues thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "feel inspired",
+      "collocationVi": "thấy có cảm hứng, có cảm hứng",
+      "en": "I feel inspired after every class.",
+      "vi": "Sau mỗi buổi học tôi đều thấy có cảm hứng.",
+      "grammar": {
+       "structure": "S + feel + inspired + after + danh từ",
+       "points": [
+        "inspired tả người, inspiring tả việc",
+        "every + danh từ số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "inspire confidence",
+      "collocationVi": "tạo niềm tin, khiến người ta tin tưởng",
+      "en": "A messy office doesn't inspire confidence.",
+      "vi": "Một văn phòng bừa bộn không tạo niềm tin.",
+      "grammar": {
+       "structure": "S + doesn't + inspire + danh từ",
+       "points": [
+        "confidence không đếm được",
+        "hay dùng ở dạng phủ định"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "The movie is inspiring là phim gây cảm hứng. I am inspired là tôi có cảm hứng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "motivate",
+      "nuance": "tạo động lực",
+      "en": "A good coach motivates the team.",
+      "vi": "Huấn luyện viên giỏi tạo động lực cho đội."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "discourage",
+      "nuance": "làm nản lòng",
+      "en": "Don't let one mistake discourage you.",
+      "vi": "Đừng để một lỗi làm bạn nản lòng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn truyền cảm hứng cho tôi mỗi ngày.",
+      "hint": "every day",
+      "sampleAnswer": "You inspire me every day.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ai đã truyền cảm hứng để bạn vẽ?",
+      "hint": "Who, paint",
+      "sampleAnswer": "Who inspired you to paint?",
+      "alsoCorrect": [
+       "Who inspired you to start painting?"
+      ]
+     },
+     {
+      "promptVi": "Bài phát biểu truyền cảm hứng cho cả nước.",
+      "hint": "the speech, the whole country, quá khứ",
+      "sampleAnswer": "The speech inspired the whole country.",
+      "alsoCorrect": [
+       "The speech inspired the entire country."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "gợi ra, là nguồn gốc của",
+    "register": "trung tính",
+    "image": {
+     "alt": "Họa sĩ nhìn đồng hoa hướng dương và vẽ lên khung vải",
+     "prompt": "A painter looking at a sunflower field and painting it on canvas"
+    },
+    "examples": [
+     {
+      "collocation": "be inspired by",
+      "collocationVi": "lấy cảm hứng từ",
+      "en": "The dress was inspired by old photographs.",
+      "vi": "Chiếc váy lấy cảm hứng từ những bức ảnh cũ.",
+      "grammar": {
+       "structure": "S + was + inspired by + danh từ",
+       "points": [
+        "bị động với by nêu nguồn gốc",
+        "dùng cho tác phẩm, thiết kế"
+       ]
+      }
+     },
+     {
+      "collocation": "inspire a movie",
+      "collocationVi": "là nguồn gốc của bộ phim, gợi ra",
+      "en": "Her life inspired a movie.",
+      "vi": "Cuộc đời bà ấy đã gợi ra một bộ phim.",
+      "grammar": {
+       "structure": "S + inspired + tân ngữ",
+       "points": [
+        "chủ ngữ là nguồn ý tưởng",
+        "a movie là thứ được tạo ra"
+       ]
+      }
+     },
+     {
+      "collocation": "inspired by a true story",
+      "collocationVi": "dựa trên chuyện có thật, chuyện có thật",
+      "en": "The film is inspired by a true story.",
+      "vi": "Phim dựa trên chuyện có thật.",
+      "grammar": {
+       "structure": "S + is + inspired by + a true story",
+       "points": [
+        "hay thấy ở đầu phim",
+        "tự do hơn based on a true story"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Based on là bám sát chuyện gốc. Inspired by là chỉ mượn ý, có thể thay đổi nhiều."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "influence",
+      "nuance": "ảnh hưởng đến",
+      "en": "Jazz influenced his early music.",
+      "vi": "Nhạc jazz ảnh hưởng đến âm nhạc thời đầu của ông ấy."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bài hát lấy cảm hứng từ con gái anh ấy.",
+      "hint": "the song, his daughter, quá khứ",
+      "sampleAnswer": "The song was inspired by his daughter.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Điều gì gợi ra cuốn sách này?",
+      "hint": "What, quá khứ",
+      "sampleAnswer": "What inspired this book?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thành phố này gợi ra nhiều bài thơ.",
+      "hint": "this city, poems, hiện tại hoàn thành",
+      "sampleAnswer": "This city has inspired many poems.",
+      "alsoCorrect": [
+       "This city has inspired a lot of poems."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "inspiration",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nguồn cảm hứng"
+   },
+   {
+    "word": "inspiring",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "truyền cảm hứng"
+   },
+   {
+    "word": "inspired",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có cảm hứng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "inspires",
+   "inspired",
+   "inspiring"
+  ]
+ },
+ {
+  "id": 99,
+  "word": "plug",
+  "ipa": "ˈplʌg",
+  "level": "C1",
+  "topics": [
+   "Nhà cửa & sinh hoạt",
+   "Công nghệ & internet"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, nguyên âm /ʌ/ ngắn. Khi thêm ing, viết hai chữ g: plugging."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "cắm điện, kết nối",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn tay cắm dây sạc vào ổ điện trên tường",
+     "prompt": "A hand plugging a charger into a wall outlet"
+    },
+    "examples": [
+     {
+      "collocation": "plug in",
+      "collocationVi": "cắm điện, cắm",
+      "en": "Did you plug in the toaster?",
+      "vi": "Bạn đã cắm điện máy nướng bánh chưa?",
+      "grammar": {
+       "structure": "Did + S + plug in + tân ngữ?",
+       "points": [
+        "có thể nói plug the toaster in",
+        "với đại từ phải nói plug it in"
+       ]
+      }
+     },
+     {
+      "collocation": "plug something into",
+      "collocationVi": "cắm vào, cắm dây cáp vào",
+      "en": "Plug the cable into your laptop.",
+      "vi": "Cắm dây cáp vào máy tính xách tay của bạn.",
+      "grammar": {
+       "structure": "Plug + tân ngữ + into + danh từ",
+       "points": [
+        "into + chỗ cắm",
+        "câu mệnh lệnh dùng động từ nguyên thể"
+       ]
+      }
+     },
+     {
+      "collocation": "plugged in",
+      "collocationVi": "đang cắm điện, cắm điện",
+      "en": "The lamp won't work unless it's plugged in.",
+      "vi": "Đèn không sáng nếu chưa cắm điện.",
+      "grammar": {
+       "structure": "S + won't + V + unless + S + be + V3",
+       "points": [
+        "unless nghĩa là nếu không",
+        "plugged in ở đây tả trạng thái"
+       ]
+      }
+     },
+     {
+      "collocation": "plug away at",
+      "collocationVi": "miệt mài làm, miệt mài",
+      "en": "She kept plugging away at her thesis for two years.",
+      "vi": "Cô ấy miệt mài làm luận văn suốt hai năm.",
+      "grammar": {
+       "structure": "S + kept + V-ing + at + danh từ",
+       "points": [
+        "keep + V-ing là cứ làm mãi",
+        "plug away nghĩa là cặm cụi làm"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Plug còn nghĩa là quảng cáo khéo: He plugged his new book on the show."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "connect",
+      "nuance": "kết nối",
+      "en": "Connect the printer to the computer.",
+      "vi": "Kết nối máy in với máy tính."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "unplug",
+      "nuance": "rút điện",
+      "en": "Unplug the iron before you leave.",
+      "vi": "Rút điện bàn là trước khi đi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Điện thoại của tôi chưa được cắm sạc.",
+      "hint": "isn't, in",
+      "sampleAnswer": "My phone isn't plugged in.",
+      "alsoCorrect": [
+       "My phone is not plugged in."
+      ]
+     },
+     {
+      "promptVi": "Bạn cắm nó vào đâu?",
+      "hint": "Where, it in",
+      "sampleAnswer": "Where do you plug it in?",
+      "alsoCorrect": [
+       "Where did you plug it in?"
+      ]
+     },
+     {
+      "promptVi": "Tôi cắm tai nghe vào.",
+      "hint": "headphones, quá khứ",
+      "sampleAnswer": "I plugged in my headphones.",
+      "alsoCorrect": [
+       "I plugged my headphones in."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "phích cắm; cái nút bịt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Phích cắm điện hai chấu đặt cạnh nút cao su của bồn tắm",
+     "prompt": "An electrical plug lying next to a round rubber bathtub stopper"
+    },
+    "examples": [
+     {
+      "collocation": "pull the plug",
+      "collocationVi": "rút phích cắm, chấm dứt",
+      "en": "The network pulled the plug on the show after one season.",
+      "vi": "Đài đã chấm dứt chương trình sau một mùa.",
+      "grammar": {
+       "structure": "S + pulled the plug + on + danh từ",
+       "points": [
+        "nghĩa bóng là cho dừng hẳn",
+        "on + thứ bị dừng"
+       ]
+      }
+     },
+     {
+      "collocation": "bathtub plug",
+      "collocationVi": "nút bồn tắm",
+      "en": "The bathtub plug is missing, so the water drains out.",
+      "vi": "Nút bồn tắm bị mất nên nước chảy đi hết.",
+      "grammar": {
+       "structure": "S + be + missing, so + S + V",
+       "points": [
+        "missing nghĩa là bị mất, không thấy",
+        "so nối nguyên nhân với kết quả"
+       ]
+      }
+     },
+     {
+      "collocation": "a plug adapter",
+      "collocationVi": "đầu chuyển phích cắm, đầu chuyển",
+      "en": "Pack a plug adapter if you're traveling to Europe.",
+      "vi": "Hãy mang đầu chuyển phích cắm nếu bạn đi châu Âu.",
+      "grammar": {
+       "structure": "V + tân ngữ + if + S + be + V-ing",
+       "points": [
+        "tiếp diễn nói kế hoạch tương lai",
+        "plug đứng trước adapter"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Plug là phích cắm trên dây. Outlet là ổ điện trên tường."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "stopper",
+      "nuance": "nút, nắp bịt",
+      "en": "Put the stopper back in the bottle.",
+      "vi": "Đậy nút lại vào chai đi."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "outlet",
+      "nuance": "ổ điện",
+      "en": "Is there an outlet near the bed?",
+      "vi": "Gần giường có ổ điện không?"
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Phích cắm này không vừa.",
+      "hint": "fit",
+      "sampleAnswer": "This plug doesn't fit.",
+      "alsoCorrect": [
+       "The plug doesn't fit."
+      ]
+     },
+     {
+      "promptVi": "Rút nút ra và để nước chảy đi.",
+      "hint": "pull, let the water drain",
+      "sampleAnswer": "Pull the plug and let the water drain.",
+      "alsoCorrect": [
+       "Pull out the plug and let the water drain."
+      ]
+     },
+     {
+      "promptVi": "Phích cắm bị cong.",
+      "hint": "bent",
+      "sampleAnswer": "The plug is bent.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "unplug",
+    "partOfSpeech": "động từ",
+    "meaningVi": "rút điện"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "plugs",
+   "plugged",
+   "plugging"
+  ]
+ },
+ {
+  "id": 100,
+  "word": "guilt",
+  "ipa": "ˈgɪlt",
+  "level": "C1",
+  "topics": [
+   "Luật pháp & tội phạm",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, vần với built. Chữ u câm."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cảm giác có lỗi, day dứt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người ngồi cúi đầu cạnh chiếc bình vỡ",
+     "prompt": "A person sitting with head down next to a broken vase"
+    },
+    "examples": [
+     {
+      "collocation": "feel guilt",
+      "collocationVi": "thấy có lỗi, day dứt",
+      "en": "She felt guilt about leaving her old dog behind.",
+      "vi": "Cô ấy day dứt vì để con chó già ở lại.",
+      "grammar": {
+       "structure": "S + felt + guilt + about + V-ing",
+       "points": [
+        "guilt không đếm được, không có a",
+        "sau about dùng V-ing"
+       ]
+      }
+     },
+     {
+      "collocation": "a sense of guilt",
+      "collocationVi": "cảm giác tội lỗi, cảm giác có lỗi",
+      "en": "He was carrying a deep sense of guilt.",
+      "vi": "Anh ấy mang trong lòng cảm giác tội lỗi sâu sắc.",
+      "grammar": {
+       "structure": "S + was carrying + a + tính từ + sense of guilt",
+       "points": [
+        "a sense of + danh từ không đếm được",
+        "carry ở đây là nghĩa bóng"
+       ]
+      }
+     },
+     {
+      "collocation": "guilt trip",
+      "collocationVi": "làm cho thấy có lỗi, thấy có lỗi",
+      "en": "My mom gave me a guilt trip for not calling.",
+      "vi": "Mẹ làm tôi thấy có lỗi vì không gọi điện.",
+      "grammar": {
+       "structure": "S + gave + người + a guilt trip + for + not + V-ing",
+       "points": [
+        "cách nói thân mật",
+        "for not + V-ing nêu lý do"
+       ]
+      }
+     },
+     {
+      "collocation": "out of guilt",
+      "collocationVi": "vì thấy có lỗi, vì áy náy",
+      "en": "He bought her flowers out of guilt.",
+      "vi": "Anh ấy mua hoa cho cô ấy vì thấy có lỗi.",
+      "grammar": {
+       "structure": "S + V2 + người + tân ngữ + out of + danh từ",
+       "points": [
+        "out of + cảm xúc nêu động cơ",
+        "bought là quá khứ của buy"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Guilt là danh từ. Khi nói tôi thấy có lỗi, người Mỹ hay dùng tính từ: I feel guilty."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "remorse",
+      "nuance": "sự hối hận",
+      "en": "The thief showed no remorse.",
+      "vi": "Tên trộm không tỏ ra hối hận."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "pride",
+      "nuance": "niềm tự hào",
+      "en": "His eyes shone with pride.",
+      "vi": "Mắt ông ấy ánh lên niềm tự hào."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cảm giác tội lỗi khiến tôi mất ngủ.",
+      "hint": "keep me awake, quá khứ",
+      "sampleAnswer": "The guilt kept me awake.",
+      "alsoCorrect": [
+       "Guilt kept me awake."
+      ]
+     },
+     {
+      "promptVi": "Đừng mang theo cảm giác có lỗi đó mãi.",
+      "hint": "carry, that, forever",
+      "sampleAnswer": "Don't carry that guilt forever.",
+      "alsoCorrect": [
+       "Don't carry that guilt around forever."
+      ]
+     },
+     {
+      "promptVi": "Tôi ăn cái bánh mà không thấy có lỗi.",
+      "hint": "without, quá khứ",
+      "sampleAnswer": "I ate the cake without guilt.",
+      "alsoCorrect": [
+       "I ate the cake without any guilt."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tội, có tội",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Chiếc cân công lý và búa của thẩm phán trên bàn gỗ",
+     "prompt": "Scales of justice and a judge's gavel on a wooden desk"
+    },
+    "examples": [
+     {
+      "collocation": "prove someone's guilt",
+      "collocationVi": "chứng minh ai có tội, chứng minh",
+      "en": "The lawyer couldn't prove his guilt.",
+      "vi": "Luật sư không chứng minh được anh ta có tội.",
+      "grammar": {
+       "structure": "S + couldn't + prove + sở hữu + guilt",
+       "points": [
+        "dùng his guilt, không dùng he guilt",
+        "couldn't là không thể trong quá khứ"
+       ]
+      }
+     },
+     {
+      "collocation": "admit guilt",
+      "collocationVi": "nhận tội",
+      "en": "The company paid a fine but didn't admit guilt.",
+      "vi": "Công ty nộp phạt nhưng không nhận tội.",
+      "grammar": {
+       "structure": "S + V2 + but + didn't + V + danh từ",
+       "points": [
+        "admit guilt không có the",
+        "didn't + động từ nguyên thể"
+       ]
+      }
+     },
+     {
+      "collocation": "evidence of guilt",
+      "collocationVi": "bằng chứng có tội, bằng chứng phạm tội",
+      "en": "Running away is not evidence of guilt.",
+      "vi": "Bỏ chạy không phải là bằng chứng có tội.",
+      "grammar": {
+       "structure": "V-ing + is not + evidence of + danh từ",
+       "points": [
+        "V-ing làm chủ ngữ",
+        "evidence không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Ở tòa, người ta tuyên guilty (có tội) hoặc not guilty (vô tội). Cả hai là tính từ."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "innocence",
+      "nuance": "sự vô tội",
+      "en": "The video proved her innocence.",
+      "vi": "Đoạn phim chứng minh cô ấy vô tội."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Không ai nghi ngờ tội của ông ta.",
+      "hint": "nobody, doubt, quá khứ",
+      "sampleAnswer": "Nobody doubted his guilt.",
+      "alsoCorrect": [
+       "No one doubted his guilt."
+      ]
+     },
+     {
+      "promptVi": "Bồi thẩm đoàn tranh cãi về việc bà ấy có tội hay không.",
+      "hint": "the jury, argue about, quá khứ",
+      "sampleAnswer": "The jury argued about her guilt.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Có đủ bằng chứng về tội của họ không?",
+      "hint": "Is there enough, proof",
+      "sampleAnswer": "Is there enough proof of their guilt?",
+      "alsoCorrect": [
+       "Is there enough evidence of their guilt?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "guilty",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có lỗi, có tội"
+   },
+   {
+    "word": "guiltless",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "vô tội"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

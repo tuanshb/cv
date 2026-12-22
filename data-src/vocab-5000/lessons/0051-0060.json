@@ -1,0 +1,2081 @@
+[
+ {
+  "id": 51,
+  "word": "other",
+  "ipa": "ˈʌðɝ",
+  "level": "A1",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “UH-ther”. Âm giữa là /ð/, lưỡi chạm răng và có rung."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "khác, còn lại",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai chiếc tất trên sàn, một chiếc đỏ và một chiếc xanh",
+     "prompt": "A child holding one red sock while looking at the matching sock across the room"
+    },
+    "examples": [
+     {
+      "collocation": "the other side",
+      "collocationVi": "phía bên kia, bên kia",
+      "en": "The bank is on the other side of the street.",
+      "vi": "Ngân hàng ở bên kia đường.",
+      "grammar": {
+       "structure": "S + be + on the other side of + danh từ",
+       "points": [
+        "the other nghĩa là cái còn lại trong hai cái",
+        "on đi với side"
+       ]
+      }
+     },
+     {
+      "collocation": "other people",
+      "collocationVi": "người khác",
+      "en": "Don't worry about what other people think.",
+      "vi": "Đừng lo người khác nghĩ gì.",
+      "grammar": {
+       "structure": "Don't + V + about + what + S + V",
+       "points": [
+        "other + danh từ số nhiều",
+        "people đã là số nhiều nên dùng think"
+       ]
+      }
+     },
+     {
+      "collocation": "any other questions",
+      "collocationVi": "còn câu hỏi nào khác",
+      "en": "Do you have any other questions?",
+      "vi": "Bạn còn câu hỏi nào khác không?",
+      "grammar": {
+       "structure": "Do + S + have + any other + danh từ?",
+       "points": [
+        "any other dùng trong câu hỏi",
+        "questions số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "the other day",
+      "collocationVi": "hôm nọ",
+      "en": "I saw your cousin the other day.",
+      "vi": "Hôm nọ tôi gặp anh họ của bạn.",
+      "grammar": {
+       "structure": "S + V2 + tân ngữ + the other day",
+       "points": [
+        "the other day là cách đây vài ngày, đi với quá khứ đơn",
+        "không cần giới từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Another + danh từ số ít: another cup. Other + danh từ số nhiều: other cups."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "different",
+      "nuance": "khác nhau, không giống",
+      "en": "They wear different uniforms.",
+      "vi": "Họ mặc đồng phục khác nhau."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "same",
+      "nuance": "giống, cùng",
+      "en": "We were born in the same year.",
+      "vi": "Chúng tôi sinh cùng năm."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Mắt kia của tôi vẫn ổn.",
+      "hint": "the other eye, fine",
+      "sampleAnswer": "My other eye is fine.",
+      "alsoCorrect": [
+       "My other eye is OK."
+      ]
+     },
+     {
+      "promptVi": "Bạn có màu nào khác không?",
+      "hint": "any, colors",
+      "sampleAnswer": "Do you have any other colors?",
+      "alsoCorrect": [
+       "Do you have this in other colors?"
+      ]
+     },
+     {
+      "promptVi": "Những học sinh còn lại đang ở ngoài sân.",
+      "hint": "outside",
+      "sampleAnswer": "The other students are outside.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "đại từ",
+    "meaningVi": "cái/người khác, cái còn lại",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai con mèo, một con ngủ và một con chơi cuộn len",
+     "prompt": "Two cats on a rug, one sleeping and one playing with a ball of yarn"
+    },
+    "examples": [
+     {
+      "collocation": "one ... the other",
+      "collocationVi": "một cái, cái còn lại, chị kia",
+      "en": "One of my sisters is tall, and the other is short.",
+      "vi": "Một chị tôi cao, còn chị kia thấp.",
+      "grammar": {
+       "structure": "One + V, and + the other + V",
+       "points": [
+        "dùng khi chỉ có hai người hay hai vật",
+        "the other thay cho danh từ đã nói"
+       ]
+      }
+     },
+     {
+      "collocation": "the others",
+      "collocationVi": "những người còn lại, những người kia",
+      "en": "Where are the others?",
+      "vi": "Những người còn lại đâu rồi?",
+      "grammar": {
+       "structure": "Where + are + the others?",
+       "points": [
+        "the others là tất cả số còn lại",
+        "động từ số nhiều are"
+       ]
+      }
+     },
+     {
+      "collocation": "help others",
+      "collocationVi": "giúp người khác",
+      "en": "She loves helping others.",
+      "vi": "Cô ấy thích giúp người khác.",
+      "grammar": {
+       "structure": "S + loves + V-ing + tân ngữ",
+       "points": [
+        "others không có the nghĩa là người khác nói chung",
+        "sau others không có danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "each other",
+      "collocationVi": "nhau, lẫn nhau",
+      "en": "They call each other every night.",
+      "vi": "Tối nào họ cũng gọi cho nhau.",
+      "grammar": {
+       "structure": "S + V + each other",
+       "points": [
+        "each other luôn viết hai chữ",
+        "đứng sau động từ như tân ngữ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Others là đại từ, sau nó không có danh từ. Đừng nói others people, phải là other people."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Một tay tôi lạnh, tay kia ấm.",
+      "hint": "one hand, the other",
+      "sampleAnswer": "One hand is cold, and the other is warm.",
+      "alsoCorrect": [
+       "One of my hands is cold, and the other is warm."
+      ]
+     },
+     {
+      "promptVi": "Một số người đồng ý, những người khác thì không.",
+      "hint": "some, others",
+      "sampleAnswer": "Some people agree, but others don't.",
+      "alsoCorrect": [
+       "Some people agree, and others don't."
+      ]
+     },
+     {
+      "promptVi": "Tôi sẽ đợi những người còn lại.",
+      "hint": "the others",
+      "sampleAnswer": "I'll wait for the others.",
+      "alsoCorrect": [
+       "I will wait for the others."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "another",
+    "partOfSpeech": "từ hạn định",
+    "meaningVi": "một cái khác, thêm một"
+   },
+   {
+    "word": "otherwise",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "nếu không thì"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "others"
+  ]
+ },
+ {
+  "id": 52,
+  "word": "talk",
+  "ipa": "ˈtɔk",
+  "level": "A1",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Chữ l câm: đọc /tɔk/, không đọc âm l."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "nói chuyện, nói về",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai người bạn ngồi ghế công viên trò chuyện vui vẻ",
+     "prompt": "Two friends chatting happily on a park bench with empty speech bubbles above them"
+    },
+    "examples": [
+     {
+      "collocation": "talk to",
+      "collocationVi": "nói chuyện với",
+      "en": "Can I talk to you for a minute?",
+      "vi": "Tôi nói chuyện với bạn một phút được không?",
+      "grammar": {
+       "structure": "Can I + V + to + người + for + thời gian",
+       "points": [
+        "talk cần to hoặc with trước người",
+        "câu này dùng để xin nói riêng"
+       ]
+      }
+     },
+     {
+      "collocation": "talk about",
+      "collocationVi": "nói về",
+      "en": "They talked about their childhood.",
+      "vi": "Họ nói về thời thơ ấu.",
+      "grammar": {
+       "structure": "S + talked about + danh từ",
+       "points": [
+        "about + chủ đề",
+        "talked đuôi -ed đọc /t/"
+       ]
+      }
+     },
+     {
+      "collocation": "talk on the phone",
+      "collocationVi": "nói chuyện điện thoại",
+      "en": "She's talking on the phone right now.",
+      "vi": "Cô ấy đang nói chuyện điện thoại.",
+      "grammar": {
+       "structure": "S + be + V-ing + on the phone",
+       "points": [
+        "on the phone có the",
+        "right now đi với hiện tại tiếp diễn"
+       ]
+      }
+     },
+     {
+      "collocation": "talk someone into",
+      "collocationVi": "thuyết phục ai làm gì, thuyết phục",
+      "en": "He talked me into buying the red shoes.",
+      "vi": "Anh ấy thuyết phục tôi mua đôi giày đỏ.",
+      "grammar": {
+       "structure": "S + talked + người + into + V-ing",
+       "points": [
+        "sau into dùng V-ing",
+        "ngược lại là talk someone out of"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Say đi với lời nói: say hello. Tell đi với người nghe: tell me. Talk là trò chuyện, không có lời nói theo sau."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "speak",
+      "nuance": "nói, trang trọng hơn hoặc nói một thứ tiếng",
+      "en": "Do you speak English?",
+      "vi": "Bạn nói tiếng Anh được không?"
+     },
+     {
+      "phrase": "chat",
+      "nuance": "tán gẫu",
+      "en": "We chatted over coffee.",
+      "vi": "Chúng tôi tán gẫu bên ly cà phê."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "listen",
+      "nuance": "lắng nghe",
+      "en": "Listen to your grandmother.",
+      "vi": "Nghe lời bà con đi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Chúng ta cần nói chuyện.",
+      "hint": "need to",
+      "sampleAnswer": "We need to talk.",
+      "alsoCorrect": [
+       "You and I need to talk."
+      ]
+     },
+     {
+      "promptVi": "Đừng nói về công việc trong bữa tối.",
+      "hint": "about work, at dinner",
+      "sampleAnswer": "Don't talk about work at dinner.",
+      "alsoCorrect": [
+       "Let's not talk about work at dinner."
+      ]
+     },
+     {
+      "promptVi": "Bạn đang nói chuyện với ai vậy?",
+      "hint": "Who",
+      "sampleAnswer": "Who are you talking to?",
+      "alsoCorrect": [
+       "Who are you talking with?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "buổi nói chuyện, bài nói",
+    "register": "trung tính",
+    "image": {
+     "alt": "Diễn giả đứng trên sân khấu nhỏ trước khán giả chăm chú",
+     "prompt": "A speaker on a small stage gesturing in front of an attentive audience"
+    },
+    "examples": [
+     {
+      "collocation": "have a talk",
+      "collocationVi": "nói chuyện nghiêm túc, nói chuyện",
+      "en": "My dad and I had a long talk.",
+      "vi": "Bố và tôi đã nói chuyện rất lâu.",
+      "grammar": {
+       "structure": "S + had + a + tính từ + talk",
+       "points": [
+        "have a talk thường là nói chuyện quan trọng",
+        "My dad and I làm chủ ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "give a talk",
+      "collocationVi": "thuyết trình, nói chuyện",
+      "en": "She gave a talk on healthy food.",
+      "vi": "Cô ấy thuyết trình về thực phẩm lành mạnh.",
+      "grammar": {
+       "structure": "S + gave + a talk + on + chủ đề",
+       "points": [
+        "talk đi với give, không dùng make",
+        "on nghĩa là về"
+       ]
+      }
+     },
+     {
+      "collocation": "small talk",
+      "collocationVi": "chuyện xã giao, trò xã giao",
+      "en": "I'm bad at small talk.",
+      "vi": "Tôi dở khoản chuyện trò xã giao.",
+      "grammar": {
+       "structure": "S + be + bad at + danh từ",
+       "points": [
+        "small talk không đếm được, không có a",
+        "bad at trái với good at"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Dạng số nhiều talks hay dùng cho đàm phán: peace talks là hòa đàm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "conversation",
+      "nuance": "cuộc trò chuyện",
+      "en": "We had a nice conversation.",
+      "vi": "Chúng tôi trò chuyện rất vui."
+     },
+     {
+      "phrase": "speech",
+      "nuance": "bài phát biểu trang trọng",
+      "en": "The president's speech lasted an hour.",
+      "vi": "Bài phát biểu của tổng thống kéo dài một tiếng."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cảm ơn bạn về cuộc nói chuyện.",
+      "hint": "the talk",
+      "sampleAnswer": "Thanks for the talk.",
+      "alsoCorrect": [
+       "Thank you for the talk."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy sẽ có bài nói về âm nhạc.",
+      "hint": "give, on music",
+      "sampleAnswer": "He will give a talk on music.",
+      "alsoCorrect": [
+       "He's going to give a talk on music."
+      ]
+     },
+     {
+      "promptVi": "Bài nói bắt đầu lúc hai giờ.",
+      "hint": "at two",
+      "sampleAnswer": "The talk starts at two.",
+      "alsoCorrect": [
+       "The talk begins at two."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "talkative",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hay nói, nhiều chuyện"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 53,
+  "word": "catch",
+  "ipa": "ˈkætʃ",
+  "level": "A2",
+  "topics": [
+   "Đi lại & du lịch",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết. Quá khứ caught đọc /kɔt/, “gh” câm."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "bắt, chộp, đón (xe)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chú chó nhảy lên ngoạm đĩa bay trong công viên",
+     "prompt": "A dog leaping in the air to grab a frisbee in a sunny park"
+    },
+    "examples": [
+     {
+      "collocation": "catch a ball",
+      "collocationVi": "bắt bóng",
+      "en": "He caught the ball with one hand.",
+      "vi": "Anh ấy bắt bóng bằng một tay.",
+      "grammar": {
+       "structure": "S + caught + tân ngữ + with + danh từ",
+       "points": [
+        "caught là quá khứ của catch",
+        "with nêu bộ phận dùng để làm"
+       ]
+      }
+     },
+     {
+      "collocation": "catch a bus",
+      "collocationVi": "đón xe buýt, bắt xe buýt, bắt chuyến xe buýt",
+      "en": "We have to catch the last bus.",
+      "vi": "Chúng tôi phải bắt chuyến xe buýt cuối.",
+      "grammar": {
+       "structure": "S + have to + V + tân ngữ",
+       "points": [
+        "catch dùng cho bus, train, flight",
+        "last ở đây nghĩa là cuối cùng"
+       ]
+      }
+     },
+     {
+      "collocation": "catch a cold",
+      "collocationVi": "bị cảm",
+      "en": "I catch a cold every winter.",
+      "vi": "Mùa đông nào tôi cũng bị cảm.",
+      "grammar": {
+       "structure": "S + catch + a cold + every + danh từ",
+       "points": [
+        "catch còn nghĩa là mắc bệnh lây",
+        "cold ở đây là danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "catch someone doing",
+      "collocationVi": "bắt gặp ai đang làm gì, bắt gặp",
+      "en": "Mom caught me eating candy in bed.",
+      "vi": "Mẹ bắt gặp tôi ăn kẹo trên giường.",
+      "grammar": {
+       "structure": "S + caught + người + V-ing",
+       "points": [
+        "V-ing tả việc đang làm lúc bị thấy",
+        "in bed không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "It caught my eye nghĩa là nó làm tôi chú ý. That dress caught my eye."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "grab",
+      "nuance": "chộp nhanh",
+      "en": "Grab my hand!",
+      "vi": "Nắm lấy tay tôi!"
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "miss",
+      "nuance": "lỡ, trượt",
+      "en": "We missed the train by a minute.",
+      "vi": "Chúng tôi lỡ tàu đúng một phút."
+     },
+     {
+      "phrase": "drop",
+      "nuance": "làm rơi",
+      "en": "She dropped her phone in the sink.",
+      "vi": "Cô ấy làm rơi điện thoại vào bồn rửa."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Con mèo bắt được một con chuột.",
+      "hint": "a mouse, quá khứ",
+      "sampleAnswer": "The cat caught a mouse.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bắt lấy!",
+      "hint": "mệnh lệnh",
+      "sampleAnswer": "Catch!",
+      "alsoCorrect": [
+       "Catch it!"
+      ]
+     },
+     {
+      "promptVi": "Anh ấy phải đón chuyến bay lúc sáu giờ.",
+      "hint": "a flight at six",
+      "sampleAnswer": "He has to catch a flight at six.",
+      "alsoCorrect": [
+       "He needs to catch a flight at six."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "nghe rõ, hiểu được",
+    "register": "thân mật",
+    "image": {
+     "alt": "Một người đưa tay lên tai giữa nơi ồn ào",
+     "prompt": "A person cupping a hand to one ear in a noisy crowded street"
+    },
+    "examples": [
+     {
+      "collocation": "didn't catch that",
+      "collocationVi": "chưa nghe rõ",
+      "en": "Sorry, I didn't catch that.",
+      "vi": "Xin lỗi, tôi chưa nghe rõ.",
+      "grammar": {
+       "structure": "S + didn't + catch + that",
+       "points": [
+        "cách lịch sự để nhờ nhắc lại",
+        "sau didn't dùng catch, không dùng caught"
+       ]
+      }
+     },
+     {
+      "collocation": "catch someone's name",
+      "collocationVi": "nghe rõ tên ai, nghe rõ tên",
+      "en": "I didn't quite catch your name.",
+      "vi": "Tôi chưa nghe rõ tên bạn lắm.",
+      "grammar": {
+       "structure": "S + didn't quite + V + tân ngữ",
+       "points": [
+        "quite làm câu phủ định nhẹ hơn",
+        "dùng khi mới gặp ai"
+       ]
+      }
+     },
+     {
+      "collocation": "catch what someone said",
+      "collocationVi": "nghe kịp ai nói gì, nghe kịp",
+      "en": "Did you catch what the driver said?",
+      "vi": "Bạn có nghe kịp tài xế nói gì không?",
+      "grammar": {
+       "structure": "Did + S + V + what + S + V2?",
+       "points": [
+        "sau what giữ thứ tự câu kể",
+        "said là quá khứ của say"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "I didn't catch that lịch sự hơn What? khi muốn người ta nói lại."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "hear",
+      "nuance": "nghe thấy",
+      "en": "Can you hear the birds?",
+      "vi": "Bạn có nghe tiếng chim không?"
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi chỉ nghe kịp phần cuối.",
+      "hint": "only, the last part",
+      "sampleAnswer": "I only caught the last part.",
+      "alsoCorrect": [
+       "I only caught the end."
+      ]
+     },
+     {
+      "promptVi": "Bạn có nghe rõ địa chỉ không?",
+      "hint": "the address",
+      "sampleAnswer": "Did you catch the address?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy không nghe kịp câu đùa.",
+      "hint": "the joke",
+      "sampleAnswer": "She didn't catch the joke.",
+      "alsoCorrect": [
+       "She did not catch the joke."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "động từ",
+    "meaningVi": "bắt kịp, gặp nhau hỏi thăm",
+    "register": "thân mật",
+    "image": {
+     "alt": "Hai người bạn cũ ôm nhau trước quán cà phê",
+     "prompt": "Two old friends hugging outside a coffee shop with big smiles"
+    },
+    "examples": [
+     {
+      "collocation": "catch up with",
+      "collocationVi": "đuổi kịp, bắt kịp",
+      "en": "Go ahead. I'll catch up with you.",
+      "vi": "Cứ đi trước đi. Tôi sẽ đuổi kịp.",
+      "grammar": {
+       "structure": "S + will + catch up with + người",
+       "points": [
+        "catch up cần with trước người",
+        "go ahead nghĩa là cứ đi trước"
+       ]
+      }
+     },
+     {
+      "collocation": "catch up on",
+      "collocationVi": "làm bù, ngủ bù",
+      "en": "I need to catch up on sleep.",
+      "vi": "Tôi cần ngủ bù.",
+      "grammar": {
+       "structure": "S + need to + catch up on + danh từ",
+       "points": [
+        "on + việc đang bị thiếu, bị trễ",
+        "sleep ở đây là danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "let's catch up",
+      "collocationVi": "gặp nhau hỏi thăm, gặp nhau",
+      "en": "Let's catch up over lunch.",
+      "vi": "Mình gặp nhau ăn trưa, hỏi thăm tình hình nhé.",
+      "grammar": {
+       "structure": "Let's + V + over + bữa ăn",
+       "points": [
+        "over lunch nghĩa là trong lúc ăn trưa",
+        "dùng với người lâu không gặp"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Good to catch up là câu hay nói lúc chia tay sau khi trò chuyện với bạn cũ."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "fall behind",
+      "nuance": "tụt lại phía sau",
+      "en": "He fell behind in math class.",
+      "vi": "Bạn ấy bị tụt lại trong lớp toán."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy chạy nhanh để bắt kịp tôi.",
+      "hint": "run fast, quá khứ",
+      "sampleAnswer": "She ran fast to catch up with me.",
+      "alsoCorrect": [
+       "She ran fast to catch up to me."
+      ]
+     },
+     {
+      "promptVi": "Rất vui được gặp lại hỏi thăm bạn.",
+      "hint": "great to",
+      "sampleAnswer": "It was great to catch up with you.",
+      "alsoCorrect": [
+       "It was great catching up with you."
+      ]
+     },
+     {
+      "promptVi": "Tối nay tôi phải làm bù bài tập.",
+      "hint": "homework, tonight",
+      "sampleAnswer": "I have to catch up on homework tonight.",
+      "alsoCorrect": [
+       "I have to catch up on my homework tonight."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "catchy",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "dễ nhớ, bắt tai"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "caught"
+  ]
+ },
+ {
+  "id": 54,
+  "word": "anyway",
+  "ipa": "ˈɛniːweɪ",
+  "level": "A2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “EN-ee-way”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "dù sao, dù gì",
+    "register": "thân mật",
+    "image": {
+     "alt": "Một người che ô đi dạo với chó dưới mưa, vẫn vui vẻ",
+     "prompt": "A person with an umbrella happily walking a dog in the rain"
+    },
+    "examples": [
+     {
+      "collocation": "do it anyway",
+      "collocationVi": "vẫn cứ làm, vẫn",
+      "en": "It was raining, but we went anyway.",
+      "vi": "Trời mưa nhưng chúng tôi vẫn đi.",
+      "grammar": {
+       "structure": "S + V, but + S + V2 + anyway",
+       "points": [
+        "anyway ở cuối câu nghĩa là bất chấp điều vừa nói",
+        "went là quá khứ của go"
+       ]
+      }
+     },
+     {
+      "collocation": "thanks anyway",
+      "collocationVi": "dù sao cũng cảm ơn",
+      "en": "You don't have it? OK, thanks anyway.",
+      "vi": "Bạn không có à? Thôi, dù sao cũng cảm ơn.",
+      "grammar": {
+       "structure": "Thanks anyway",
+       "points": [
+        "nói khi người ta muốn giúp mà không giúp được",
+        "don't have là phủ định hiện tại đơn"
+       ]
+      }
+     },
+     {
+      "collocation": "not hungry anyway",
+      "collocationVi": "dù sao cũng không, dù sao",
+      "en": "Eat my fries. I'm not hungry anyway.",
+      "vi": "Ăn khoai của tôi đi. Dù sao tôi cũng không đói.",
+      "grammar": {
+       "structure": "S + be + not + tính từ + anyway",
+       "points": [
+        "anyway thêm một lý do cho câu trước",
+        "fries là khoai tây chiên, luôn số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Anyways là cách nói rất thân mật ở Mỹ. Khi viết, dùng anyway không có s."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "regardless",
+      "nuance": "bất kể, trang trọng hơn",
+      "en": "The show will go on regardless.",
+      "vi": "Buổi diễn vẫn tiếp tục bất kể thế nào."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi biết nó đắt nhưng vẫn mua.",
+      "hint": "expensive, quá khứ của buy",
+      "sampleAnswer": "I knew it was expensive, but I bought it anyway.",
+      "alsoCorrect": [
+       "It was expensive, but I bought it anyway."
+      ]
+     },
+     {
+      "promptVi": "Đừng lo, dù sao tôi cũng đã trễ.",
+      "hint": "already late",
+      "sampleAnswer": "Don't worry, I was already late anyway.",
+      "alsoCorrect": [
+       "Don't worry. I was late anyway."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy mệt nhưng vẫn giúp chúng tôi.",
+      "hint": "tired, help",
+      "sampleAnswer": "He was tired, but he helped us anyway.",
+      "alsoCorrect": [
+       "He was tired but helped us anyway."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "thôi thì, à mà",
+    "register": "thân mật",
+    "image": {
+     "alt": "Hai người nói chuyện ở cửa, một người nhìn đồng hồ và vẫy tay chào",
+     "prompt": "Two neighbors at a doorway, one glancing at a watch and waving goodbye"
+    },
+    "examples": [
+     {
+      "collocation": "anyway, I should go",
+      "collocationVi": "thôi, tôi phải đi",
+      "en": "Anyway, I should go. See you Monday!",
+      "vi": "Thôi, tôi phải đi đây. Hẹn thứ Hai nhé!",
+      "grammar": {
+       "structure": "Anyway, S + should + V",
+       "points": [
+        "anyway đầu câu báo hiệu muốn kết thúc chuyện",
+        "sau anyway có dấu phẩy"
+       ]
+      }
+     },
+     {
+      "collocation": "anyway, how are you",
+      "collocationVi": "à mà",
+      "en": "Anyway, how was your trip?",
+      "vi": "À mà chuyến đi của bạn thế nào?",
+      "grammar": {
+       "structure": "Anyway, how + was + danh từ?",
+       "points": [
+        "dùng để đổi sang chuyện khác",
+        "how was hỏi về trải nghiệm đã qua"
+       ]
+      }
+     },
+     {
+      "collocation": "so anyway",
+      "collocationVi": "thế rồi, thôi thì",
+      "en": "So anyway, we finally found the car.",
+      "vi": "Thế rồi cuối cùng chúng tôi cũng tìm ra xe.",
+      "grammar": {
+       "structure": "So anyway, S + finally + V2",
+       "points": [
+        "dùng để quay lại câu chuyện đang kể",
+        "finally đứng trước động từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Đầu câu: chuyển hoặc kết thúc chuyện. Cuối câu: dù sao, vẫn cứ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "by the way",
+      "nuance": "nhân tiện, thêm chuyện mới",
+      "en": "By the way, your package came.",
+      "vi": "Nhân tiện, gói hàng của bạn tới rồi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Thôi, để tôi gọi lại cho bạn sau.",
+      "hint": "let me, later",
+      "sampleAnswer": "Anyway, let me call you back later.",
+      "alsoCorrect": [
+       "Anyway, I'll call you back later."
+      ]
+     },
+     {
+      "promptVi": "À mà bạn muốn ăn gì tối nay?",
+      "hint": "What, tonight",
+      "sampleAnswer": "Anyway, what do you want to eat tonight?",
+      "alsoCorrect": [
+       "Anyway, what do you want for dinner tonight?"
+      ]
+     },
+     {
+      "promptVi": "Thôi, muộn rồi.",
+      "hint": "late",
+      "sampleAnswer": "Anyway, it's late.",
+      "alsoCorrect": [
+       "Anyway, it's getting late."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 55,
+  "word": "though",
+  "ipa": "ˈðoʊ",
+  "level": "B1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, vần với go. Bắt đầu bằng /ð/, “gh” câm."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "liên từ",
+    "meaningVi": "mặc dù, dù",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người mỉm cười ăn quả ớt dù mặt đỏ bừng",
+     "prompt": "A person with a bright red face smiling while eating a hot chili pepper"
+    },
+    "examples": [
+     {
+      "collocation": "though",
+      "collocationVi": "mặc dù, dù",
+      "en": "Though he is rich, he lives simply.",
+      "vi": "Dù giàu, anh ấy sống giản dị.",
+      "grammar": {
+       "structure": "Though + S + V, S + V",
+       "points": [
+        "đã có though thì không thêm but",
+        "mệnh đề đầu kết thúc bằng dấu phẩy"
+       ]
+      }
+     },
+     {
+      "collocation": "even though",
+      "collocationVi": "mặc dù, cho dù, dù",
+      "en": "She smiled even though she was sad.",
+      "vi": "Cô ấy vẫn cười dù đang buồn.",
+      "grammar": {
+       "structure": "S + V2 + even though + S + V2",
+       "points": [
+        "even though mạnh hơn though",
+        "sau nó là câu có chủ ngữ và động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "as though",
+      "collocationVi": "như thể",
+      "en": "He talks as though he knows everything.",
+      "vi": "Anh ta nói như thể biết hết mọi thứ.",
+      "grammar": {
+       "structure": "S + V + as though + S + V",
+       "points": [
+        "as though giống as if",
+        "everything đi với động từ số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Though + câu đầy đủ. Despite + danh từ: despite the rain."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "although",
+      "nuance": "mặc dù, hơi trang trọng hơn",
+      "en": "Although it was cold, the kids played outside.",
+      "vi": "Dù trời lạnh, bọn trẻ vẫn chơi ngoài trời."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Dù đã muộn, chúng tôi không mệt.",
+      "hint": "late, tired",
+      "sampleAnswer": "Though it was late, we weren't tired.",
+      "alsoCorrect": [
+       "Even though it was late, we weren't tired."
+      ]
+     },
+     {
+      "promptVi": "Tôi thích chiếc xe dù nó cũ.",
+      "hint": "even though",
+      "sampleAnswer": "I like the car even though it's old.",
+      "alsoCorrect": [
+       "I like the car, though it's old."
+      ]
+     },
+     {
+      "promptVi": "Trông như thể trời sắp mưa.",
+      "hint": "It looks as though",
+      "sampleAnswer": "It looks as though it's going to rain.",
+      "alsoCorrect": [
+       "It looks as though it will rain."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "nhưng mà, có điều",
+    "register": "thân mật",
+    "image": {
+     "alt": "Một chiếc bánh ngon nhưng rất nhỏ trên đĩa to",
+     "prompt": "A tiny delicious-looking cupcake on a very large plate, a person looking amused"
+    },
+    "examples": [
+     {
+      "collocation": "though",
+      "collocationVi": "nhưng mà, có điều",
+      "en": "The room is small. It's cozy, though.",
+      "vi": "Phòng nhỏ. Nhưng mà ấm cúng.",
+      "grammar": {
+       "structure": "S + V + tính từ, though",
+       "points": [
+        "though ở cuối câu nghĩa là nhưng",
+        "trước nó thường có dấu phẩy"
+       ]
+      }
+     },
+     {
+      "collocation": "thanks, though",
+      "collocationVi": "nhưng cảm ơn",
+      "en": "No, I'm fine. Thanks, though.",
+      "vi": "Không, tôi ổn. Nhưng cảm ơn bạn nhé.",
+      "grammar": {
+       "structure": "Thanks, though",
+       "points": [
+        "câu từ chối lịch sự",
+        "giọng nói hạ xuống ở though"
+       ]
+      }
+     },
+     {
+      "collocation": "good, though",
+      "collocationVi": "có điều",
+      "en": "He's strict. He's a good teacher, though.",
+      "vi": "Thầy ấy nghiêm khắc. Có điều thầy dạy giỏi.",
+      "grammar": {
+       "structure": "S + be + a + tính từ + danh từ, though",
+       "points": [
+        "dùng trong văn nói, ít dùng khi viết trang trọng",
+        "a đứng trước tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Although không đứng cuối câu được. Chỉ though mới làm được việc này."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "however",
+      "nuance": "tuy nhiên, trang trọng",
+      "en": "The plan is good. However, it costs too much.",
+      "vi": "Kế hoạch hay. Tuy nhiên, nó quá tốn kém."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bộ phim dài. Nhưng mà tôi thích nó.",
+      "hint": "like, quá khứ",
+      "sampleAnswer": "The movie was long. I liked it, though.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đồ ăn đắt. Nhưng mà ngon.",
+      "hint": "good",
+      "sampleAnswer": "The food is expensive. It's good, though.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không đi được. Nhưng chúc vui nhé!",
+      "hint": "have fun",
+      "sampleAnswer": "I can't go. Have fun, though!",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "although",
+    "partOfSpeech": "liên từ",
+    "meaningVi": "mặc dù"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 56,
+  "word": "necessarily",
+  "ipa": "nɛsəˈsɛrəli",
+  "level": "B1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “neh-suh-SEHR-uh-lee”. Tính từ necessary lại nhấn âm đầu."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "nhất thiết, hẳn (thường ở câu phủ định)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chiếc xe sang và chiếc xe cũ cùng dừng đèn đỏ, người lái xe cũ cười tươi",
+     "prompt": "A shiny sports car with a gloomy driver next to an old small car with a cheerful driver at a red light"
+    },
+    "examples": [
+     {
+      "collocation": "not necessarily",
+      "collocationVi": "chưa chắc, không hẳn",
+      "en": "Is it hard to learn? Not necessarily.",
+      "vi": "Học nó khó không? Không hẳn.",
+      "grammar": {
+       "structure": "Not necessarily",
+       "points": [
+        "câu trả lời ngắn khi không đồng ý hoàn toàn",
+        "it is hard to + V hỏi về độ khó"
+       ]
+      }
+     },
+     {
+      "collocation": "doesn't necessarily mean",
+      "collocationVi": "không nhất thiết có nghĩa, không hẳn có nghĩa",
+      "en": "Being quiet doesn't necessarily mean being shy.",
+      "vi": "Ít nói không hẳn có nghĩa là nhút nhát.",
+      "grammar": {
+       "structure": "V-ing + doesn't necessarily mean + V-ing",
+       "points": [
+        "necessarily đứng giữa doesn't và động từ",
+        "V-ing làm chủ ngữ số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "won't necessarily",
+      "collocationVi": "chưa chắc sẽ, chưa chắc",
+      "en": "More money won't necessarily solve the problem.",
+      "vi": "Thêm tiền chưa chắc đã giải quyết được vấn đề.",
+      "grammar": {
+       "structure": "S + won't necessarily + V + tân ngữ",
+       "points": [
+        "necessarily đứng sau won't",
+        "money không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "not necessarily true",
+      "collocationVi": "chưa chắc đúng, chưa chắc đã đúng",
+      "en": "What you read online is not necessarily true.",
+      "vi": "Điều bạn đọc trên mạng chưa chắc đã đúng.",
+      "grammar": {
+       "structure": "What + S + V + is + not necessarily + tính từ",
+       "points": [
+        "cả cụm what you read online làm chủ ngữ",
+        "is số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Not necessarily là chưa chắc. Not necessary là không cần thiết: It's not necessary to call."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "automatically",
+      "nuance": "đương nhiên, tự động",
+      "en": "Seniors don't automatically get a discount.",
+      "vi": "Người cao tuổi không đương nhiên được giảm giá."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đắt hơn chưa chắc đã tốt hơn.",
+      "hint": "more expensive, better",
+      "sampleAnswer": "More expensive doesn't necessarily mean better.",
+      "alsoCorrect": [
+       "More expensive is not necessarily better."
+      ]
+     },
+     {
+      "promptVi": "Bạn không nhất thiết phải đồng ý với tôi.",
+      "hint": "don't have to",
+      "sampleAnswer": "You don't necessarily have to agree with me.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ không hẳn là sai.",
+      "hint": "wrong",
+      "sampleAnswer": "They're not necessarily wrong.",
+      "alsoCorrect": [
+       "They aren't necessarily wrong."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "necessary",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "cần thiết"
+   },
+   {
+    "word": "necessity",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự cần thiết, nhu yếu phẩm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 57,
+  "word": "resist",
+  "ipa": "rɪˈzɪst",
+  "level": "B2",
+  "topics": [
+   "Chiến tranh & quân sự",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “rih-ZIST”. Chữ s đầu đọc /z/."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "cưỡng lại, kìm lòng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Một người nhìn chiếc bánh sô cô la trong tủ kính với ánh mắt thèm thuồng",
+     "prompt": "A person staring longingly at a chocolate cake in a bakery window with hands behind the back"
+    },
+    "examples": [
+     {
+      "collocation": "can't resist",
+      "collocationVi": "không cưỡng lại được",
+      "en": "I can't resist fresh bread.",
+      "vi": "Tôi không cưỡng lại được bánh mì mới ra lò.",
+      "grammar": {
+       "structure": "S + can't resist + danh từ",
+       "points": [
+        "resist đi thẳng với tân ngữ, không có giới từ",
+        "bread không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "couldn't resist doing",
+      "collocationVi": "không nhịn được, không kìm được",
+      "en": "He couldn't resist telling everyone the news.",
+      "vi": "Anh ấy không nhịn được, kể tin cho mọi người.",
+      "grammar": {
+       "structure": "S + couldn't resist + V-ing",
+       "points": [
+        "sau resist dùng V-ing",
+        "tell + người + điều được kể"
+       ]
+      }
+     },
+     {
+      "collocation": "resist the urge",
+      "collocationVi": "kìm lại ý muốn, kìm lại",
+      "en": "Resist the urge to check your phone.",
+      "vi": "Hãy kìm lại ý muốn xem điện thoại.",
+      "grammar": {
+       "structure": "Resist the urge + to V",
+       "points": [
+        "the urge to + V là sự thôi thúc làm gì",
+        "câu mệnh lệnh dùng động từ nguyên thể"
+       ]
+      }
+     },
+     {
+      "collocation": "hard to resist",
+      "collocationVi": "khó cưỡng lại, khó cưỡng, khó mà cưỡng lại",
+      "en": "Those puppies are hard to resist.",
+      "vi": "Mấy chú chó con đó khó mà cưỡng lại.",
+      "grammar": {
+       "structure": "S + be + hard + to V",
+       "points": [
+        "chủ ngữ chính là thứ làm ta xiêu lòng",
+        "those đi với danh từ số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Irresistible là không cưỡng nổi: The smell was irresistible."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "give in",
+      "nuance": "chịu thua, chiều theo",
+      "en": "I gave in and ate the last cookie.",
+      "vi": "Tôi chịu thua và ăn cái bánh quy cuối cùng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy không thể cưỡng lại một đợt giảm giá.",
+      "hint": "a good sale",
+      "sampleAnswer": "She can't resist a good sale.",
+      "alsoCorrect": [
+       "She can't resist a sale."
+      ]
+     },
+     {
+      "promptVi": "Tôi không nhịn được cười.",
+      "hint": "laugh, quá khứ",
+      "sampleAnswer": "I couldn't resist laughing.",
+      "alsoCorrect": [
+       "I couldn't resist a laugh."
+      ]
+     },
+     {
+      "promptVi": "Làm sao bạn cưỡng lại được cái mặt đó?",
+      "hint": "that face",
+      "sampleAnswer": "How can you resist that face?",
+      "alsoCorrect": [
+       "How could you resist that face?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "chống lại, kháng cự",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cây tre cong mình trong gió bão nhưng không gãy",
+     "prompt": "A bamboo tree bending in a strong storm without breaking"
+    },
+    "examples": [
+     {
+      "collocation": "resist change",
+      "collocationVi": "chống lại thay đổi",
+      "en": "Some companies resist change for too long.",
+      "vi": "Một số công ty chống lại thay đổi quá lâu.",
+      "grammar": {
+       "structure": "S + resist + tân ngữ + for + thời gian",
+       "points": [
+        "change ở đây là danh từ không đếm được",
+        "too long nghĩa là quá lâu"
+       ]
+      }
+     },
+     {
+      "collocation": "resist arrest",
+      "collocationVi": "chống lại việc bắt giữ, chống người thi hành công vụ",
+      "en": "The driver was charged with resisting arrest.",
+      "vi": "Người lái xe bị buộc tội chống người thi hành công vụ.",
+      "grammar": {
+       "structure": "S + was charged with + V-ing",
+       "points": [
+        "sau with dùng V-ing",
+        "be charged with nghĩa là bị buộc tội"
+       ]
+      }
+     },
+     {
+      "collocation": "resist disease",
+      "collocationVi": "chống lại bệnh tật, chống bệnh",
+      "en": "Good sleep helps your body resist disease.",
+      "vi": "Ngủ ngon giúp cơ thể chống bệnh.",
+      "grammar": {
+       "structure": "S + helps + tân ngữ + V",
+       "points": [
+        "help + người/vật + động từ nguyên thể",
+        "helps thêm s vì sleep số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Tính từ resistant đi với to: resistant to heat là chịu nhiệt. Water-resistant là chống nước."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "oppose",
+      "nuance": "phản đối",
+      "en": "Many neighbors oppose the new road.",
+      "vi": "Nhiều hàng xóm phản đối con đường mới."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "accept",
+      "nuance": "chấp nhận",
+      "en": "She accepted the decision calmly.",
+      "vi": "Cô ấy bình tĩnh chấp nhận quyết định."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Loại sơn này chống được nhiệt.",
+      "hint": "paint, heat",
+      "sampleAnswer": "This paint resists heat.",
+      "alsoCorrect": [
+       "This paint can resist heat."
+      ]
+     },
+     {
+      "promptVi": "Người lính chống trả suốt nhiều ngày.",
+      "hint": "the soldiers, for days",
+      "sampleAnswer": "The soldiers resisted for days.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Trẻ con thường chống lại luật mới.",
+      "hint": "often, new rules",
+      "sampleAnswer": "Children often resist new rules.",
+      "alsoCorrect": [
+       "Kids often resist new rules."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "resistance",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự kháng cự, sức đề kháng"
+   },
+   {
+    "word": "resistant",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có sức chống chịu"
+   },
+   {
+    "word": "irresistible",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "không cưỡng lại được"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 58,
+  "word": "essentially",
+  "ipa": "ɛˈsɛnʃəli",
+  "level": "B2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ih-SEN-shuh-lee”. Chữ ti đọc như \"sh\"."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "về cơ bản, thực chất",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai chiếc điện thoại gần giống hệt nhau, chỉ khác màu",
+     "prompt": "Two nearly identical phones side by side differing only in color with a magnifying glass above"
+    },
+    "examples": [
+     {
+      "collocation": "essentially the same",
+      "collocationVi": "về cơ bản là giống nhau, về cơ bản",
+      "en": "The two plans are essentially the same.",
+      "vi": "Hai kế hoạch về cơ bản là giống nhau.",
+      "grammar": {
+       "structure": "S + be + essentially + tính từ",
+       "points": [
+        "essentially đứng sau be",
+        "the same luôn có the"
+       ]
+      }
+     },
+     {
+      "collocation": "it's essentially",
+      "collocationVi": "nó thực chất là, thực chất là",
+      "en": "A tomato is essentially a fruit.",
+      "vi": "Cà chua thực chất là một loại quả.",
+      "grammar": {
+       "structure": "S + is + essentially + a + danh từ",
+       "points": [
+        "dùng để nói bản chất của sự vật",
+        "a tomato chỉ cà chua nói chung"
+       ]
+      }
+     },
+     {
+      "collocation": "essentially,",
+      "collocationVi": "nói cho cùng, về cơ bản",
+      "en": "Essentially, they want us to work for free.",
+      "vi": "Về cơ bản, họ muốn chúng tôi làm không công.",
+      "grammar": {
+       "structure": "Essentially, S + want + người + to V",
+       "points": [
+        "đứng đầu câu để tóm ý, có dấu phẩy",
+        "for free nghĩa là miễn phí"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Essentially hơi trang trọng hơn basically. Nói chuyện thường ngày thì basically phổ biến hơn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "basically",
+      "nuance": "về cơ bản, thân mật hơn",
+      "en": "It's basically a big sandwich.",
+      "vi": "Về cơ bản đó là một cái bánh mì kẹp to."
+     },
+     {
+      "phrase": "virtually",
+      "nuance": "gần như",
+      "en": "The store is virtually empty.",
+      "vi": "Cửa hàng gần như trống không."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Công việc về cơ bản đã xong.",
+      "hint": "the job, done",
+      "sampleAnswer": "The job is essentially done.",
+      "alsoCorrect": [
+       "The work is essentially done."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy thực chất là người điều hành công ty.",
+      "hint": "run the company",
+      "sampleAnswer": "She essentially runs the company.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Về cơ bản, chúng ta có hai lựa chọn.",
+      "hint": "two choices",
+      "sampleAnswer": "Essentially, we have two choices.",
+      "alsoCorrect": [
+       "We essentially have two choices."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "essential",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thiết yếu"
+   },
+   {
+    "word": "essence",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bản chất"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 59,
+  "word": "partially",
+  "ipa": "ˈpɑːrʃəli",
+  "level": "C1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “PAR-shuh-lee”. Chữ ti đọc như \"sh\"."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một phần, phần nào",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Mặt trăng bị mây che một nửa trên bầu trời đêm",
+     "prompt": "A full moon half hidden behind clouds in a night sky"
+    },
+    "examples": [
+     {
+      "collocation": "partially responsible",
+      "collocationVi": "chịu một phần trách nhiệm",
+      "en": "I feel partially responsible for what happened.",
+      "vi": "Tôi thấy mình chịu một phần trách nhiệm về chuyện đã xảy ra.",
+      "grammar": {
+       "structure": "S + feel + partially + tính từ + for + what + V2",
+       "points": [
+        "responsible đi với for",
+        "what happened là mệnh đề làm tân ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "partially open",
+      "collocationVi": "mở hé, hé mở",
+      "en": "The window was partially open when the storm hit.",
+      "vi": "Cửa sổ đang mở hé khi cơn bão ập tới.",
+      "grammar": {
+       "structure": "S + was + partially + tính từ + when + S + V2",
+       "points": [
+        "partially đứng trước tính từ",
+        "hit có quá khứ giống nguyên thể"
+       ]
+      }
+     },
+     {
+      "collocation": "partially covered",
+      "collocationVi": "được bảo hiểm trả một phần, được trả một phần",
+      "en": "The surgery is only partially covered by insurance.",
+      "vi": "Ca phẫu thuật chỉ được bảo hiểm trả một phần.",
+      "grammar": {
+       "structure": "S + is + only + partially + V3 + by + danh từ",
+       "points": [
+        "câu bị động",
+        "cover trong bảo hiểm nghĩa là chi trả"
+       ]
+      }
+     },
+     {
+      "collocation": "partially true",
+      "collocationVi": "đúng một phần",
+      "en": "His explanation was only partially true.",
+      "vi": "Lời giải thích của anh ta chỉ đúng một phần.",
+      "grammar": {
+       "structure": "S + was + only + partially + tính từ",
+       "points": [
+        "only nhấn rằng chưa đủ",
+        "explanation là danh từ của explain"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Partly gần như đồng nghĩa và hay dùng để nêu lý do: partly because. Partially thiên về mức độ chưa trọn vẹn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "partly",
+      "nuance": "một phần, hay dùng cho lý do",
+      "en": "He quit partly because of the pay.",
+      "vi": "Anh ấy nghỉ một phần vì lương."
+     },
+     {
+      "phrase": "somewhat",
+      "nuance": "phần nào, hơi",
+      "en": "I was somewhat surprised.",
+      "vi": "Tôi hơi ngạc nhiên."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "completely",
+      "nuance": "hoàn toàn",
+      "en": "The lake is completely frozen.",
+      "vi": "Hồ đóng băng hoàn toàn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Con đường bị chặn một phần.",
+      "hint": "block, bị động",
+      "sampleAnswer": "The road is partially blocked.",
+      "alsoCorrect": [
+       "The road was partially blocked."
+      ]
+     },
+     {
+      "promptVi": "Kế hoạch chỉ thành công một phần.",
+      "hint": "only, successful",
+      "sampleAnswer": "The plan was only partially successful.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ông ấy bị mù một phần.",
+      "hint": "blind",
+      "sampleAnswer": "He is partially blind.",
+      "alsoCorrect": [
+       "He's partially blind."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "partial",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "một phần, thiên vị"
+   },
+   {
+    "word": "part",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "phần"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 60,
+  "word": "hack",
+  "ipa": "ˈhæk",
+  "level": "C1",
+  "topics": [
+   "Nhà cửa & sinh hoạt",
+   "Công nghệ & internet"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, nguyên âm /æ/ mở rộng miệng."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "mẹo vặt, mẹo hay",
+    "register": "thân mật",
+    "image": {
+     "alt": "Một người dùng kẹp giấy để giữ dây sạc gọn trên bàn",
+     "prompt": "A person using a binder clip to neatly hold charging cables on a desk edge"
+    },
+    "examples": [
+     {
+      "collocation": "a life hack",
+      "collocationVi": "mẹo vặt cuộc sống, mẹo vặt",
+      "en": "My favorite life hack is freezing leftover coffee.",
+      "vi": "Mẹo vặt tôi thích nhất là làm đông cà phê thừa.",
+      "grammar": {
+       "structure": "S + is + V-ing",
+       "points": [
+        "life hack là mẹo giúp cuộc sống dễ hơn",
+        "V-ing đứng sau is để gọi tên việc làm"
+       ]
+      }
+     },
+     {
+      "collocation": "a kitchen hack",
+      "collocationVi": "mẹo nhà bếp",
+      "en": "She posts kitchen hacks that save people hours.",
+      "vi": "Cô ấy đăng các mẹo nhà bếp giúp người ta đỡ tốn hàng giờ.",
+      "grammar": {
+       "structure": "S + V + tân ngữ + that + V",
+       "points": [
+        "that nối mệnh đề tả hacks",
+        "save + người + thời gian"
+       ]
+      }
+     },
+     {
+      "collocation": "a simple hack",
+      "collocationVi": "mẹo đơn giản",
+      "en": "Here's a simple hack for removing stickers.",
+      "vi": "Đây là mẹo đơn giản để bóc nhãn dán.",
+      "grammar": {
+       "structure": "Here's + a + tính từ + danh từ + for + V-ing",
+       "points": [
+        "sau for dùng V-ing",
+        "here's dùng để giới thiệu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Hack kiểu này rất phổ biến trên mạng. Khi viết trang trọng, dùng tip hoặc technique."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "trick",
+      "nuance": "mẹo, thủ thuật",
+      "en": "There's a trick to opening this jar.",
+      "vi": "Mở cái lọ này có mẹo đấy."
+     },
+     {
+      "phrase": "tip",
+      "nuance": "lời khuyên nhỏ",
+      "en": "Thanks for the travel tips.",
+      "vi": "Cảm ơn mấy lời khuyên du lịch của bạn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Mẹo này tiết kiệm cho tôi rất nhiều thời gian.",
+      "hint": "save, a lot of",
+      "sampleAnswer": "This hack saves me a lot of time.",
+      "alsoCorrect": [
+       "This hack saves me lots of time."
+      ]
+     },
+     {
+      "promptVi": "Bạn có mẹo du lịch nào không?",
+      "hint": "travel hacks",
+      "sampleAnswer": "Do you have any travel hacks?",
+      "alsoCorrect": [
+       "Do you know any travel hacks?"
+      ]
+     },
+     {
+      "promptVi": "Tôi học mẹo đó từ bà tôi.",
+      "hint": "grandmother",
+      "sampleAnswer": "I learned that hack from my grandmother.",
+      "alsoCorrect": [
+       "I learned that hack from my grandma."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "xâm nhập (máy tính)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Màn hình máy tính hiện ổ khóa bị vỡ trong phòng tối",
+     "prompt": "A computer screen in a dark room showing a broken padlock icon"
+    },
+    "examples": [
+     {
+      "collocation": "get hacked",
+      "collocationVi": "bị hack, bị xâm nhập",
+      "en": "My account got hacked over the weekend.",
+      "vi": "Tài khoản của tôi bị hack hồi cuối tuần.",
+      "grammar": {
+       "structure": "S + got + V3 + trạng ngữ",
+       "points": [
+        "get + V3 là bị động kiểu thân mật",
+        "over the weekend nghĩa là trong dịp cuối tuần"
+       ]
+      }
+     },
+     {
+      "collocation": "hack into",
+      "collocationVi": "xâm nhập vào",
+      "en": "Someone hacked into the hospital's computers.",
+      "vi": "Ai đó đã xâm nhập vào máy tính của bệnh viện.",
+      "grammar": {
+       "structure": "S + hacked into + tân ngữ",
+       "points": [
+        "into chỉ việc vào bên trong hệ thống",
+        "hospital's là sở hữu cách"
+       ]
+      }
+     },
+     {
+      "collocation": "try to hack",
+      "collocationVi": "tìm cách xâm nhập",
+      "en": "Criminals tried to hack the bank twice this year.",
+      "vi": "Năm nay tội phạm hai lần tìm cách xâm nhập ngân hàng.",
+      "grammar": {
+       "structure": "S + tried + to V + tân ngữ",
+       "points": [
+        "try to + V là cố làm gì",
+        "twice nghĩa là hai lần"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "I can't hack it lại có nghĩa khác: tôi không kham nổi."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "break into",
+      "nuance": "đột nhập",
+      "en": "Thieves broke into the garage.",
+      "vi": "Trộm đột nhập vào nhà để xe."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "protect",
+      "nuance": "bảo vệ",
+      "en": "A strong password protects your data.",
+      "vi": "Mật khẩu mạnh bảo vệ dữ liệu của bạn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Có người đã xâm nhập email của tôi.",
+      "hint": "someone, quá khứ",
+      "sampleAnswer": "Someone hacked my email.",
+      "alsoCorrect": [
+       "Someone hacked into my email."
+      ]
+     },
+     {
+      "promptVi": "Trang web bị tấn công tối qua.",
+      "hint": "the website, last night",
+      "sampleAnswer": "The website was hacked last night.",
+      "alsoCorrect": [
+       "The website got hacked last night."
+      ]
+     },
+     {
+      "promptVi": "Mật khẩu này dễ bị bẻ khóa.",
+      "hint": "easy to",
+      "sampleAnswer": "This password is easy to hack.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "hacker",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "kẻ xâm nhập máy tính, tin tặc"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

@@ -39,6 +39,8 @@ SPOKEN = [
     (r"(?i)\bclose (?=down|the |your |her |his |my |it)", "cloze "),
     (r"\bAm I close\?", "Am I cloce?"),
     (r"(?i)\bexcuse me\b", "excuze me"),
+    (r"\bexcuse the\b", "excuze the"),
+    (r"(?i)\blive and learn\b", "liv and learn"),
     (r"(?i)\buse (?=this|the |your |my )", "yooze "),
     (r"\bused to\b", "yoost to"),
     (r"\brecord the\b", "recoard the"),

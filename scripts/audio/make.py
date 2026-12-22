@@ -8,6 +8,7 @@ Cài một lần:
 Chạy ở thư mục gốc của repo, sau khi thêm hoặc sửa bài học:
     npx tsx scripts/audio/list.ts | python scripts/audio/make.py <thư mục chứa mô hình>
     npm run data
+Thêm --prune để xoá gói của những bài không còn trong danh sách.
 
 Chỉ tạo câu mới hoặc câu đã sửa. Định dạng gói mô tả ở src/lib/audio-pack.ts.
 """
@@ -41,7 +42,10 @@ SPOKEN = [
     (r"(?i)\bexcuse me\b", "excuze me"),
     (r"\bexcuse the\b", "excuze the"),
     (r"(?i)\blive and learn\b", "liv and learn"),
-    (r"(?i)\buse (?=this|the |your |my )", "yooze "),
+    (r"(?i)\buse (?=this|the |your |my |up|it up|them up|water)", "yooze "),
+    (r"\buses up\b", "yoozes up"),
+    (r"\b(your|my|his|her) resume\b", r"\1 résumé"),
+    (r"\bin 1970\b", "in nineteen seventy"),
     (r"\bused to\b", "yoost to"),
     (r"\brecord the\b", "recoard the"),
     (r"\bresume\b", "rezoomay"),
@@ -116,6 +120,9 @@ def main() -> None:
             if line:
                 print(line, flush=True)
 
+    # Danh sách có thể chỉ gồm vài bài, nên chỉ xoá gói thừa khi được yêu cầu rõ
+    if "--prune" not in sys.argv:
+        return
     wanted = {OUT / job["path"] for job in jobs}
     for path in OUT.glob("*/*.bin"):
         if path not in wanted:

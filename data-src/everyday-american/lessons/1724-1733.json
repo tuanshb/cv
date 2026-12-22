@@ -1,0 +1,1880 @@
+[
+ {
+  "id": 1724,
+  "phrase": "go ahead",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡoʊ əˈhɛd/",
+   "ipaTokens": [
+    {
+     "word": "go",
+     "ipa": "ɡoʊ"
+    },
+    {
+     "word": "ahead",
+     "ipa": "əˈhɛd"
+    }
+   ],
+   "stressNote": "Nhấn vào -head. Go nối liền sang ahead."
+  },
+  "meanings": [
+   {
+    "vi": "Cứ tự nhiên, cứ làm đi",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tiến hành, diễn ra theo kế hoạch",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đi trước",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ahead là phía trước. Đường trống đó, đi đi. Vì vậy ai xin phép mà nghe Go ahead là được đồng ý.",
+   "usagePatterns": [
+    {
+     "pattern": "Go ahead.",
+     "note": "Cho phép.",
+     "example": {
+      "en": "Can I sit here? Go ahead.",
+      "vi": "Tôi ngồi đây được không? Cứ tự nhiên.",
+      "grammar": {
+       "structure": "Câu hỏi với Can I, rồi câu mệnh lệnh",
+       "points": [
+        "sit here: ngồi đây",
+        "Go ahead: cứ tự nhiên"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "go ahead (with + việc)",
+     "note": "Tiến hành.",
+     "example": {
+      "en": "The wedding will go ahead in June.",
+      "vi": "Đám cưới vẫn diễn ra vào tháng Sáu.",
+      "grammar": {
+       "structure": "will + động từ",
+       "points": [
+        "The wedding: đám cưới",
+        "in June: vào tháng Sáu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "go ahead (of + người)",
+     "note": "Đi trước.",
+     "example": {
+      "en": "Go ahead of us. We walk slowly.",
+      "vi": "Đi trước tụi tôi đi. Tụi tôi đi chậm lắm.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, rồi hiện tại đơn",
+       "points": [
+        "of us: trước tụi tôi",
+        "slowly: chậm"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Giọng gằn thì thành thách thức: Go ahead, try it.",
+    "Danh từ the go-ahead là sự cho phép: We got the go-ahead."
+   ],
+   "commonMistakes": [
+    "Nói “go ahead to do it”. Nói go ahead and do it.",
+    "Nhầm với go on. Đang làm mà làm tiếp thì dùng go on."
+   ],
+   "contrasts": [
+    {
+     "phrase": "go first",
+     "difference": "Go first là đi lượt đầu tiên."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "be my guest",
+     "nuance": "Xin cứ tự nhiên."
+    },
+    {
+     "phrase": "proceed",
+     "nuance": "Tiến hành, trang trọng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "hold off",
+     "nuance": "Khoan đã, hoãn lại."
+    }
+   ],
+   "collocations": [
+    "go ahead and start",
+    "go ahead with the plan",
+    "go ahead of me",
+    "sure, go ahead"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "went ahead",
+    "goes ahead",
+    "going ahead",
+    "gone ahead"
+   ],
+   "grammarNote": "Go, went, gone. Hay gặp mẫu go ahead and + động từ."
+  },
+  "examples": [
+   {
+    "en": "Go ahead and eat. Don't wait for me.",
+    "vi": "Cứ ăn đi. Đừng đợi tôi.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, go ahead and + động từ",
+     "points": [
+      "wait for: đợi",
+      "Don't: đừng"
+     ]
+    }
+   },
+   {
+    "en": "The game went ahead in the rain.",
+    "vi": "Trận đấu vẫn diễn ra dưới mưa.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "went: quá khứ của go",
+      "in the rain: dưới mưa"
+     ]
+    }
+   },
+   {
+    "en": "You only have milk? Go ahead of me.",
+    "vi": "Bạn chỉ mua sữa thôi hả? Đứng trước tôi đi.",
+    "grammar": {
+     "structure": "Câu hỏi bằng ngữ điệu, rồi câu mệnh lệnh",
+     "points": [
+      "of me: trước tôi",
+      "only: chỉ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Go ahead, laugh. I know I look silly.",
+    "vi": "Cứ cười đi. Tôi biết nhìn tôi ngố lắm.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, rồi hiện tại đơn",
+     "points": [
+      "laugh: cười",
+      "silly: ngố"
+     ]
+    }
+   },
+   {
+    "en": "She went ahead and bought the piano.",
+    "vi": "Cô ấy cứ thế mà mua luôn cây đàn piano.",
+    "grammar": {
+     "structure": "Quá khứ đơn, went ahead and + động từ",
+     "points": [
+      "bought: quá khứ của buy",
+      "the piano: đàn piano"
+     ]
+    }
+   },
+   {
+    "en": "Are we going ahead with the barbecue?",
+    "vi": "Mình vẫn làm tiệc nướng chứ?",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn chỉ kế hoạch",
+     "points": [
+      "with the barbecue: với tiệc nướng",
+      "Are we: câu hỏi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người ở quán kem",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Can I taste your ice cream?",
+      "vi": "Cho tớ nếm kem của cậu được không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Sure, go ahead.",
+      "vi": "Được, cứ tự nhiên."
+     },
+     {
+      "speaker": "A",
+      "en": "Thanks. Wow, so good!",
+      "vi": "Cảm ơn. Chà, ngon quá!"
+     },
+     {
+      "speaker": "B",
+      "en": "I meant with a spoon.",
+      "vi": "Ý tớ là dùng muỗng cơ."
+     }
+    ],
+    "grammar": {
+     "structure": "Xin nếm thử",
+     "points": [
+      "taste: nếm",
+      "spoon: cái muỗng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Yes, you can open the window.",
+     "hint": "Dùng Sure.",
+     "sampleAnswer": "Sure, go ahead and open it."
+    },
+    {
+     "prompt": "They still held the concert without the singer.",
+     "hint": "Dùng The concert, quá khứ.",
+     "sampleAnswer": "The concert went ahead without the singer."
+    },
+    {
+     "prompt": "Please walk in front of us.",
+     "hint": "Dùng câu mệnh lệnh, of us.",
+     "sampleAnswer": "Please go ahead of us."
+    }
+   ],
+   "sampleSentences": [
+    "Go ahead, I'm listening.",
+    "You can go ahead and sit down."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1728,
+  "phrase": "write back",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/raɪt bæk/",
+   "ipaTokens": [
+    {
+     "word": "write",
+     "ipa": "raɪt"
+    },
+    {
+     "word": "back",
+     "ipa": "bæk"
+    }
+   ],
+   "stressNote": "Chữ w câm. Nhấn vào back."
+  },
+  "meanings": [
+   {
+    "vi": "Hồi âm, trả lời thư hoặc tin nhắn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Người ta viết qua, mình viết về. Thư giấy, email hay tin nhắn đều dùng được.",
+   "usagePatterns": [
+    {
+     "pattern": "write back",
+     "note": "Trả lời.",
+     "example": {
+      "en": "Please write back soon.",
+      "vi": "Nhớ trả lời sớm nha.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "soon: sớm",
+        "write back: hồi âm"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "write back to + người",
+     "note": "Hồi âm cho ai.",
+     "example": {
+      "en": "He wrote back to every fan.",
+      "vi": "Anh ấy trả lời từng fan một.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "wrote: quá khứ của write",
+        "every fan: mỗi người hâm mộ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "write + người + back",
+     "note": "Trả lời ai.",
+     "example": {
+      "en": "She never wrote me back.",
+      "vi": "Cô ấy chẳng bao giờ hồi âm cho tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "me đứng giữa",
+        "never: không bao giờ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Tin nhắn điện thoại thì người trẻ hay nói text back.",
+    "Cuối thư thân mật có thể viết Write back soon!"
+   ],
+   "commonMistakes": [
+    "Nói “write back me”. Đúng là write me back hoặc write back to me.",
+    "Quá khứ là wrote, không phải “writed”."
+   ],
+   "contrasts": [
+    {
+     "phrase": "write down",
+     "difference": "Write down là ghi chép lại."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "reply",
+     "nuance": "Trả lời, dùng trong công việc."
+    },
+    {
+     "phrase": "get back to",
+     "nuance": "Phản hồi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "ignore",
+     "nuance": "Lờ đi."
+    }
+   ],
+   "collocations": [
+    "write back soon",
+    "write me back",
+    "write back right away",
+    "forget to write back"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "wrote back",
+    "writes back",
+    "writing back",
+    "written back",
+    "write me back",
+    "wrote me back",
+    "writes me back",
+    "write her back",
+    "wrote him back",
+    "wrote her back",
+    "write him back"
+   ],
+   "grammarNote": "Write, wrote, written. Người đứng giữa hoặc đứng sau to."
+  },
+  "examples": [
+   {
+    "en": "I sent him three emails before he wrote back.",
+    "vi": "Tôi gửi ba cái email anh ấy mới trả lời.",
+    "grammar": {
+     "structure": "Quá khứ đơn, before + mệnh đề",
+     "points": [
+      "sent: quá khứ của send",
+      "wrote: quá khứ của write"
+     ]
+    }
+   },
+   {
+    "en": "My pen pal writes back in purple ink.",
+    "vi": "Bạn qua thư của tôi hồi âm bằng mực tím.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "pen pal: bạn qua thư",
+      "purple ink: mực tím"
+     ]
+    }
+   },
+   {
+    "en": "I'll write back after lunch.",
+    "vi": "Ăn trưa xong tôi trả lời.",
+    "grammar": {
+     "structure": "will + động từ",
+     "points": [
+      "after lunch: sau bữa trưa",
+      "I'll: I will"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Santa wrote me back, and he spelled my name wrong!",
+    "vi": "Ông già Noel trả lời con, mà viết sai tên con!",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "spelled: đã đánh vần",
+      "wrong: sai"
+     ]
+    }
+   },
+   {
+    "en": "Did the landlord write back yet?",
+    "vi": "Chủ nhà trả lời chưa?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn với yet",
+     "points": [
+      "landlord: chủ nhà",
+      "yet: chưa"
+     ]
+    }
+   },
+   {
+    "en": "Sorry for not writing back sooner.",
+    "vi": "Xin lỗi vì không trả lời sớm hơn.",
+    "grammar": {
+     "structure": "Sorry for + not + V-ing",
+     "points": [
+      "sooner: sớm hơn",
+      "writing: bỏ e thêm ing"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai chị em nói về bà",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did Grandma write back?",
+      "vi": "Bà trả lời thư chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes! She sent my letter back too.",
+      "vi": "Rồi! Bà gửi trả luôn lá thư của em."
+     },
+     {
+      "speaker": "A",
+      "en": "Why?",
+      "vi": "Sao vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "She fixed all my spelling mistakes.",
+      "vi": "Bà sửa hết lỗi chính tả cho em."
+     }
+    ],
+    "grammar": {
+     "structure": "Viết thư cho bà",
+     "points": [
+      "letter: lá thư",
+      "mistakes: lỗi sai"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I emailed her, and she answered in one minute.",
+     "hint": "Dùng She, in one minute.",
+     "sampleAnswer": "She wrote back in one minute."
+    },
+    {
+     "prompt": "Please answer my letter.",
+     "hint": "Dùng me.",
+     "sampleAnswer": "Please write me back."
+    },
+    {
+     "prompt": "He always answers his students' messages.",
+     "hint": "Dùng always, to.",
+     "sampleAnswer": "He always writes back to his students."
+    }
+   ],
+   "sampleSentences": [
+    "Thanks for writing back so fast.",
+    "I forgot to write back to my aunt."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1729,
+  "phrase": "get back to",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡɛt bæk tu/",
+   "ipaTokens": [
+    {
+     "word": "get",
+     "ipa": "ɡɛt"
+    },
+    {
+     "word": "back",
+     "ipa": "bæk"
+    },
+    {
+     "word": "to",
+     "ipa": "tu"
+    }
+   ],
+   "stressNote": "Nhấn vào back. To đọc lướt."
+  },
+  "meanings": [
+   {
+    "vi": "Phản hồi, liên lạc lại với ai đó",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Quay trở lại làm việc gì đó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Quay lại với ai hoặc với việc gì. Chưa có câu trả lời thì hẹn quay lại sau, nghỉ xong thì quay lại làm.",
+   "usagePatterns": [
+    {
+     "pattern": "get back to + người (on + việc)",
+     "note": "Trả lời sau.",
+     "example": {
+      "en": "Can I get back to you tomorrow?",
+      "vi": "Mai tôi trả lời bạn được không?",
+      "grammar": {
+       "structure": "Câu hỏi với Can I",
+       "points": [
+        "you: người cần trả lời",
+        "tomorrow: ngày mai"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "get back to + việc",
+     "note": "Làm tiếp.",
+     "example": {
+      "en": "Let's get back to work.",
+      "vi": "Mình làm việc tiếp đi.",
+      "grammar": {
+       "structure": "Let's + động từ",
+       "points": [
+        "work: công việc",
+        "back: trở lại"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Trong công việc, I'll get back to you là lời hẹn trả lời, nên nói thêm khi nào.",
+    "Nói You'll hear back from us thì trang trọng hơn."
+   ],
+   "commonMistakes": [
+    "Nói “get back you”. Phải có to: get back to you.",
+    "Sau to là danh từ hoặc V-ing: get back to studying."
+   ],
+   "contrasts": [
+    {
+     "phrase": "get back",
+     "difference": "Get back không có to là về tới nơi, hoặc lấy lại được."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "reply",
+     "nuance": "Trả lời."
+    },
+    {
+     "phrase": "return to",
+     "nuance": "Quay lại với."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "ignore",
+     "nuance": "Lờ đi."
+    }
+   ],
+   "collocations": [
+    "get back to you soon",
+    "get back to work",
+    "get back to sleep",
+    "get back to me on that"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "got back to",
+    "gets back to",
+    "getting back to",
+    "gotten back to"
+   ],
+   "grammarNote": "Get, got, gotten. Sau to là danh từ hoặc V-ing."
+  },
+  "examples": [
+   {
+    "en": "I don't know yet. I'll get back to you.",
+    "vi": "Tôi chưa biết. Tôi sẽ trả lời bạn sau.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi will",
+     "points": [
+      "yet: chưa",
+      "I'll: I will"
+     ]
+    }
+   },
+   {
+    "en": "The noise stopped, so I got back to sleep.",
+    "vi": "Hết ồn nên tôi ngủ lại được.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "got: quá khứ của get",
+      "stopped: đã ngừng"
+     ]
+    }
+   },
+   {
+    "en": "The hotel never got back to us.",
+    "vi": "Khách sạn chẳng bao giờ trả lời tụi tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "never: không hề",
+      "us: chúng tôi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She took a break and got back to painting.",
+    "vi": "Cô ấy nghỉ một lát rồi vẽ tiếp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, get back to + V-ing",
+     "points": [
+      "took a break: nghỉ giải lao",
+      "painting: vẽ"
+     ]
+    }
+   },
+   {
+    "en": "My brother gets back to me after a week.",
+    "vi": "Em trai tôi cả tuần sau mới trả lời.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "gets: thêm s",
+      "after a week: sau một tuần"
+     ]
+    }
+   },
+   {
+    "en": "Let me check the price and get back to you.",
+    "vi": "Để tôi xem giá rồi báo lại cho bạn.",
+    "grammar": {
+     "structure": "Let me + động từ",
+     "points": [
+      "the price: giá",
+      "check: kiểm tra"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Khách gọi hỏi thợ sửa mái nhà",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You said you'd get back to me in March.",
+      "vi": "Anh nói tháng Ba sẽ báo lại cho tôi."
+     },
+     {
+      "speaker": "B",
+      "en": "Yes, about your leaking roof.",
+      "vi": "Dạ, vụ mái nhà bị dột."
+     },
+     {
+      "speaker": "A",
+      "en": "It's December now.",
+      "vi": "Giờ tháng Mười Hai rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Good news! We have time in March.",
+      "vi": "Tin vui đây! Tháng Ba tụi tôi rảnh."
+     }
+    ],
+    "grammar": {
+     "structure": "Hẹn hoài",
+     "points": [
+      "roof: mái nhà",
+      "leaking: bị dột"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I will answer you by Friday.",
+     "hint": "Dùng I'll.",
+     "sampleAnswer": "I'll get back to you by Friday."
+    },
+    {
+     "prompt": "The break is over. Continue your homework.",
+     "hint": "Dùng câu mệnh lệnh, your homework.",
+     "sampleAnswer": "The break is over. Get back to your homework."
+    },
+    {
+     "prompt": "The doctor called me with an answer the next day.",
+     "hint": "Dùng The doctor, quá khứ.",
+     "sampleAnswer": "The doctor got back to me the next day."
+    }
+   ],
+   "sampleSentences": [
+    "Sorry for getting back to you so late.",
+    "I need to get back to my book."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1730,
+  "phrase": "get together",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡɛt təˈɡɛðɚ/",
+   "ipaTokens": [
+    {
+     "word": "get",
+     "ipa": "ɡɛt"
+    },
+    {
+     "word": "together",
+     "ipa": "təˈɡɛðɚ"
+    }
+   ],
+   "stressNote": "Together nhấn ở vần giữa. Hai chữ t liền nhau chỉ đọc một lần."
+  },
+  "meanings": [
+   {
+    "vi": "Tụ tập, gặp mặt, họp mặt",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bắt đầu yêu nhau, thành đôi",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Hợp tác, bắt tay làm việc",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Together là cùng nhau. Tới ngồi cùng nhau ăn phở, tới với nhau thành đôi, hay chụm đầu cùng làm một việc.",
+   "usagePatterns": [
+    {
+     "pattern": "get together (with + người)",
+     "note": "Gặp nhau.",
+     "example": {
+      "en": "Let's get together this weekend.",
+      "vi": "Cuối tuần này gặp nhau đi.",
+      "grammar": {
+       "structure": "Let's + động từ",
+       "points": [
+        "this weekend: cuối tuần này",
+        "Let's: rủ rê"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "cặp đôi + get together",
+     "note": "Thành đôi.",
+     "example": {
+      "en": "They got together in college.",
+      "vi": "Họ quen nhau từ hồi đại học.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "got: quá khứ của get",
+        "in college: hồi đại học"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "get together to + động từ",
+     "note": "Chung tay.",
+     "example": {
+      "en": "The neighbors got together to build a park.",
+      "vi": "Hàng xóm chung tay xây công viên.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + động từ",
+       "points": [
+        "to build: để xây",
+        "neighbors: hàng xóm"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Danh từ get-together là buổi họp mặt nhỏ, thân mật.",
+    "Get back together là quay lại với người yêu cũ."
+   ],
+   "commonMistakes": [
+    "Nói “get together with each other”. Bỏ phần sau, chỉ cần get together.",
+    "Nhầm với get along. Get along là hoà thuận."
+   ],
+   "contrasts": [
+    {
+     "phrase": "meet",
+     "difference": "Meet hay dùng cho lần đầu gặp, hoặc cuộc hẹn công việc."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "meet up",
+     "nuance": "Gặp nhau, hẹn gặp."
+    },
+    {
+     "phrase": "team up",
+     "nuance": "Hợp tác."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "break up",
+     "nuance": "Chia tay."
+    }
+   ],
+   "collocations": [
+    "get together for dinner",
+    "get together with friends",
+    "get back together",
+    "get together once a month"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "got together",
+    "gets together",
+    "getting together",
+    "gotten together",
+    "got back together",
+    "get back together"
+   ],
+   "grammarNote": "Get, got, gotten. Không có tân ngữ, cần with trước người."
+  },
+  "examples": [
+   {
+    "en": "My family gets together every New Year.",
+    "vi": "Tết nào gia đình tôi cũng quây quần.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "gets: thêm s",
+      "every New Year: mỗi dịp năm mới"
+     ]
+    }
+   },
+   {
+    "en": "How did you and Dad get together?",
+    "vi": "Mẹ với bố quen nhau thế nào vậy?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "you and Dad: mẹ và bố",
+      "How: bằng cách nào"
+     ]
+    }
+   },
+   {
+    "en": "We're getting together for coffee at noon.",
+    "vi": "Trưa nay tụi tôi gặp nhau uống cà phê.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn chỉ kế hoạch",
+     "points": [
+      "for coffee: uống cà phê",
+      "at noon: giữa trưa"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "They broke up in May and got back together in June.",
+    "vi": "Họ chia tay tháng Năm, tháng Sáu quay lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "broke up: đã chia tay",
+      "back: lại"
+     ]
+    }
+   },
+   {
+    "en": "Six chefs got together and wrote a cookbook.",
+    "vi": "Sáu đầu bếp bắt tay viết một cuốn sách nấu ăn.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "chefs: đầu bếp",
+      "cookbook: sách nấu ăn"
+     ]
+    }
+   },
+   {
+    "en": "I miss getting together with my old classmates.",
+    "vi": "Tôi nhớ những lần tụ tập với bạn học cũ.",
+    "grammar": {
+     "structure": "miss + V-ing",
+     "points": [
+      "classmates: bạn cùng lớp",
+      "miss: nhớ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn hẹn nhau hoài không được",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "We should get together soon!",
+      "vi": "Mình phải gặp nhau sớm mới được!"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes! I'm free next Tuesday.",
+      "vi": "Ừ! Thứ Ba tuần sau tớ rảnh."
+     },
+     {
+      "speaker": "A",
+      "en": "Not me. How about March?",
+      "vi": "Tớ thì không. Tháng Ba được không?"
+     },
+     {
+      "speaker": "B",
+      "en": "March of what year?",
+      "vi": "Tháng Ba năm nào?"
+     }
+    ],
+    "grammar": {
+     "structure": "Bận rộn",
+     "points": [
+      "free: rảnh",
+      "soon: sớm"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Let's meet and have lunch on Sunday.",
+     "hint": "Dùng for lunch.",
+     "sampleAnswer": "Let's get together for lunch on Sunday."
+    },
+    {
+     "prompt": "They became a couple last summer.",
+     "hint": "Dùng They, quá khứ.",
+     "sampleAnswer": "They got together last summer."
+    },
+    {
+     "prompt": "The parents worked as a group to paint the school.",
+     "hint": "Dùng The parents, to paint.",
+     "sampleAnswer": "The parents got together to paint the school."
+    }
+   ],
+   "sampleSentences": [
+    "When can we get together?",
+    "We get together twice a year."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1731,
+  "phrase": "ask out",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/æsk aʊt/",
+   "ipaTokens": [
+    {
+     "word": "ask",
+     "ipa": "æsk"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Ask nối liền sang out."
+  },
+  "meanings": [
+   {
+    "vi": "Rủ, mời ai đó đi hẹn hò",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hỏi ai đó có muốn ra ngoài với mình không. Tim đập, tay run, tập nói trước gương ba lần.",
+   "usagePatterns": [
+    {
+     "pattern": "ask + người + out",
+     "note": "Mời hẹn hò.",
+     "example": {
+      "en": "He finally asked her out.",
+      "vi": "Cuối cùng anh ấy cũng mời cô ấy đi chơi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "her đứng giữa",
+        "finally: cuối cùng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "ask + người + out to/for + chỗ, bữa",
+     "note": "Mời đi đâu.",
+     "example": {
+      "en": "She asked me out to dinner.",
+      "vi": "Cô ấy mời tôi đi ăn tối.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "to dinner: đi ăn tối",
+        "me đứng giữa"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Cứ nói ask out là người ta hiểu chuyện tình cảm. Rủ bạn thường thì dùng invite.",
+    "Bị mời là get asked out: She gets asked out a lot."
+   ],
+   "commonMistakes": [
+    "Nói “ask out her”. Đại từ đứng giữa: ask her out.",
+    "Nói “ask her to out”. Out đứng ngay sau người, không có to."
+   ],
+   "contrasts": [
+    {
+     "phrase": "go out with",
+     "difference": "Go out with là đã đi hẹn hò rồi, không phải mới mời."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "ask on a date",
+     "nuance": "Mời đi hẹn hò."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "turn down",
+     "nuance": "Từ chối lời mời."
+    }
+   ],
+   "collocations": [
+    "ask her out",
+    "ask someone out",
+    "ask him out to a movie",
+    "afraid to ask her out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "asked her out",
+    "asks her out",
+    "asking her out",
+    "ask her out",
+    "ask him out",
+    "asked him out",
+    "asked me out",
+    "ask me out",
+    "ask you out",
+    "asked out",
+    "asked you out",
+    "asking me out",
+    "ask anyone out"
+   ],
+   "grammarNote": "Người luôn đứng giữa ask và out."
+  },
+  "examples": [
+   {
+    "en": "I want to ask him out, but I'm shy.",
+    "vi": "Tôi muốn mời anh ấy đi chơi mà nhát quá.",
+    "grammar": {
+     "structure": "want to + động từ",
+     "points": [
+      "him đứng giữa",
+      "shy: nhút nhát"
+     ]
+    }
+   },
+   {
+    "en": "He asked me out with a paper airplane.",
+    "vi": "Anh ấy ngỏ lời hẹn tôi bằng một chiếc máy bay giấy.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "paper airplane: máy bay giấy",
+      "with: bằng"
+     ]
+    }
+   },
+   {
+    "en": "Are you asking me out?",
+    "vi": "Bạn đang rủ tôi hẹn hò hả?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn",
+     "points": [
+      "me đứng giữa",
+      "asking: thêm ing"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She gets asked out at the gym all the time.",
+    "vi": "Ở phòng tập cô ấy bị mời đi chơi hoài.",
+    "grammar": {
+     "structure": "Bị động với get",
+     "points": [
+      "gets asked: được mời",
+      "all the time: hoài"
+     ]
+    }
+   },
+   {
+    "en": "Did you ask her out yet?",
+    "vi": "Cậu mời cô ấy đi chơi chưa?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn với yet",
+     "points": [
+      "her đứng giữa",
+      "yet: chưa"
+     ]
+    }
+   },
+   {
+    "en": "My grandma asked my grandpa out first.",
+    "vi": "Bà tôi là người mời ông tôi trước.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "my grandpa đứng giữa",
+      "first: trước"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn ở quán cà phê",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Today I'm going to ask the barista out.",
+      "vi": "Hôm nay tớ sẽ mời cô pha cà phê đi chơi."
+     },
+     {
+      "speaker": "B",
+      "en": "You said that yesterday.",
+      "vi": "Hôm qua cậu cũng nói vậy."
+     },
+     {
+      "speaker": "A",
+      "en": "Yesterday I got nervous.",
+      "vi": "Hôm qua tớ run."
+     },
+     {
+      "speaker": "B",
+      "en": "That's why we drank six coffees.",
+      "vi": "Bởi vậy tụi mình uống tới sáu ly."
+     }
+    ],
+    "grammar": {
+     "structure": "Lấy can đảm",
+     "points": [
+      "barista: người pha cà phê",
+      "nervous: hồi hộp"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He invited Lucy to go on a date.",
+     "hint": "Dùng He, Lucy.",
+     "sampleAnswer": "He asked Lucy out."
+    },
+    {
+     "prompt": "I'm too nervous to invite her on a date.",
+     "hint": "Dùng her.",
+     "sampleAnswer": "I'm too nervous to ask her out."
+    },
+    {
+     "prompt": "She invited him to a jazz concert as a date.",
+     "hint": "Dùng She, him, to.",
+     "sampleAnswer": "She asked him out to a jazz concert."
+    }
+   ],
+   "sampleSentences": [
+    "Just ask him out!",
+    "Nobody asked me out this year."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1732,
+  "phrase": "go out (with)",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡoʊ aʊt wɪð/",
+   "ipaTokens": [
+    {
+     "word": "go",
+     "ipa": "ɡoʊ"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    },
+    {
+     "word": "with",
+     "ipa": "wɪð"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Go nối sang out, nghe như có w nhẹ ở giữa."
+  },
+  "meanings": [
+   {
+    "vi": "Hẹn hò, yêu đương với ai đó",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đi ra ngoài, đi chơi cùng ai",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đèn, lửa bị tắt",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đi ra. Người đi ra ngoài chơi, hai người đi ra ngoài cùng nhau hoài thì thành yêu. Còn ngọn nến mà đi ra thì là tắt.",
+   "usagePatterns": [
+    {
+     "pattern": "go out with + người yêu",
+     "note": "Hẹn hò.",
+     "example": {
+      "en": "Is she going out with Ben?",
+      "vi": "Cô ấy đang quen Ben hả?",
+      "grammar": {
+       "structure": "Câu hỏi hiện tại tiếp diễn",
+       "points": [
+        "with Ben: với Ben",
+        "going out: đang hẹn hò"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "go out (for/to + việc)",
+     "note": "Đi chơi, đi ăn.",
+     "example": {
+      "en": "We went out for pizza.",
+      "vi": "Tụi tôi ra ngoài ăn pizza.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "went: quá khứ của go",
+        "for pizza: để ăn pizza"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "đèn, lửa + go out",
+     "note": "Tắt.",
+     "example": {
+      "en": "The candle went out.",
+      "vi": "Ngọn nến tắt rồi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "The candle: ngọn nến",
+        "went out: đã tắt"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Với nghĩa hẹn hò, going out thường là đang quen nhau được một thời gian.",
+    "Cúp điện thì nói The power went out."
+   ],
+   "commonMistakes": [
+    "Nói “go out to eat outside”. Go out to eat là đủ.",
+    "Nói “She goes out me”. Phải có with: goes out with me."
+   ],
+   "contrasts": [
+    {
+     "phrase": "ask out",
+     "difference": "Ask out là mời, chưa chắc đã đi."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "date",
+     "nuance": "Hẹn hò với."
+    },
+    {
+     "phrase": "hit the town",
+     "nuance": "Ra phố quậy."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "stay in",
+     "nuance": "Ở nhà."
+    },
+    {
+     "phrase": "break up",
+     "nuance": "Chia tay."
+    }
+   ],
+   "collocations": [
+    "go out to eat",
+    "go out for a walk",
+    "go out with friends",
+    "the lights went out",
+    "the power went out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "went out",
+    "goes out",
+    "going out",
+    "gone out"
+   ],
+   "grammarNote": "Go, went, gone. Nghĩa tắt thì chủ ngữ là đèn, lửa, điện."
+  },
+  "examples": [
+   {
+    "en": "They went out for two years before the wedding.",
+    "vi": "Họ quen nhau hai năm rồi mới cưới.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "for two years: trong hai năm",
+      "before: trước"
+     ]
+    }
+   },
+   {
+    "en": "Let's go out tonight. I'm tired of cooking.",
+    "vi": "Tối nay đi ăn ngoài đi. Em nấu ăn chán rồi.",
+    "grammar": {
+     "structure": "Let's + động từ, rồi hiện tại đơn",
+     "points": [
+      "tired of + V-ing: chán làm gì",
+      "tonight: tối nay"
+     ]
+    }
+   },
+   {
+    "en": "The lights went out, and the kids screamed.",
+    "vi": "Đèn tắt phụt, tụi nhỏ hét lên.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "The lights: đèn",
+      "screamed: đã hét"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She goes out with her girlfriends on Thursdays.",
+    "vi": "Thứ Năm nào cô ấy cũng đi chơi với hội bạn gái.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "girlfriends: bạn nữ",
+      "goes: thêm es"
+     ]
+    }
+   },
+   {
+    "en": "Don't let the campfire go out.",
+    "vi": "Đừng để lửa trại tắt nha.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh phủ định, let + vật + động từ",
+     "points": [
+      "campfire: lửa trại",
+      "go out: tắt"
+     ]
+    }
+   },
+   {
+    "en": "I went out to buy bread and came back with shoes.",
+    "vi": "Tôi ra ngoài mua bánh mì mà về với đôi giày.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ",
+     "points": [
+      "came back: đã về",
+      "to buy: để mua"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng tối thứ Bảy",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The lights went out! How romantic!",
+      "vi": "Đèn tắt rồi! Lãng mạn quá!"
+     },
+     {
+      "speaker": "B",
+      "en": "Did you light the candles?",
+      "vi": "Em thắp nến chưa?"
+     },
+     {
+      "speaker": "A",
+      "en": "Yes. Is this a surprise?",
+      "vi": "Rồi. Anh làm em bất ngờ hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "No. I forgot the electric bill.",
+      "vi": "Không. Anh quên đóng tiền điện."
+     }
+    ],
+    "grammar": {
+     "structure": "Muốn lãng mạn",
+     "points": [
+      "candles: nến",
+      "electric bill: tiền điện"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "My sister is dating a firefighter.",
+     "hint": "Dùng My sister, a firefighter.",
+     "sampleAnswer": "My sister is going out with a firefighter."
+    },
+    {
+     "prompt": "The fire stopped burning during the night.",
+     "hint": "Dùng The fire, quá khứ.",
+     "sampleAnswer": "The fire went out during the night."
+    },
+    {
+     "prompt": "We ate at a restaurant last night.",
+     "hint": "Dùng We, to eat.",
+     "sampleAnswer": "We went out to eat last night."
+    }
+   ],
+   "sampleSentences": [
+    "Do you want to go out for dinner?",
+    "The power went out again."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1733,
+  "phrase": "break up",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/breɪk ʌp/",
+   "ipaTokens": [
+    {
+     "word": "break",
+     "ipa": "breɪk"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up. Break nối liền sang up."
+  },
+  "meanings": [
+   {
+    "vi": "Chia tay, chấm dứt mối quan hệ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tan rã, giải tán",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tín hiệu chập chờn, đứt quãng",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đang là một khối thì vỡ thành nhiều mảnh. Đôi tình nhân thành hai người lạ, ban nhạc thành bốn người đi solo, giọng nói trong điện thoại thành từng khúc.",
+   "usagePatterns": [
+    {
+     "pattern": "break up (with + người)",
+     "note": "Chia tay.",
+     "example": {
+      "en": "She broke up with him by text.",
+      "vi": "Cô ấy chia tay anh ta qua tin nhắn.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "broke: quá khứ của break",
+        "by text: qua tin nhắn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "nhóm, đám đông + break up",
+     "note": "Tan.",
+     "example": {
+      "en": "The party broke up at midnight.",
+      "vi": "Bữa tiệc tan lúc nửa đêm.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "at midnight: lúc nửa đêm",
+        "The party: bữa tiệc"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "You're breaking up.",
+     "note": "Nghe đứt quãng.",
+     "example": {
+      "en": "You're breaking up. Say that again.",
+      "vi": "Sóng chập chờn quá. Nói lại đi.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn, rồi câu mệnh lệnh",
+       "points": [
+        "You're: tiếng của bạn",
+        "again: lần nữa"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Danh từ breakup viết liền: a bad breakup.",
+    "Vợ chồng ly hôn thì nói get divorced hoặc split up."
+   ],
+   "commonMistakes": [
+    "Nói “break up him”. Phải có with: break up with him.",
+    "Nhầm với break down. Break down là hư máy, hoặc suy sụp."
+   ],
+   "contrasts": [
+    {
+     "phrase": "hang up",
+     "difference": "Hang up là cúp máy. Breaking up là sóng yếu."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "split up",
+     "nuance": "Chia tay, tách ra."
+    },
+    {
+     "phrase": "call it quits",
+     "nuance": "Chấm dứt."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "get together",
+     "nuance": "Thành đôi."
+    },
+    {
+     "phrase": "make up",
+     "nuance": "Làm lành."
+    }
+   ],
+   "collocations": [
+    "break up with someone",
+    "the band broke up",
+    "break up a fight",
+    "you're breaking up"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "broke up",
+    "breaks up",
+    "breaking up",
+    "broken up"
+   ],
+   "grammarNote": "Break, broke, broken. Người kia đứng sau with."
+  },
+  "examples": [
+   {
+    "en": "Did they break up again?",
+    "vi": "Họ lại chia tay nữa hả?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn",
+     "points": [
+      "again: lần nữa",
+      "Did + nguyên mẫu"
+     ]
+    }
+   },
+   {
+    "en": "I cried when my favorite band broke up.",
+    "vi": "Ban nhạc tôi thích tan rã, tôi khóc luôn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, when + mệnh đề",
+     "points": [
+      "favorite: yêu thích",
+      "cried: đã khóc"
+     ]
+    }
+   },
+   {
+    "en": "You're breaking up. Are you in an elevator?",
+    "vi": "Nghe không rõ. Bạn đang trong thang máy hả?",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, rồi câu hỏi với be",
+     "points": [
+      "elevator: thang máy",
+      "breaking up: đứt quãng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "He broke up with her and kept the cat.",
+    "vi": "Anh ta chia tay cô ấy mà giữ con mèo.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "kept: quá khứ của keep",
+      "the cat: con mèo"
+     ]
+    }
+   },
+   {
+    "en": "The teacher broke up the fight.",
+    "vi": "Thầy giáo can hai đứa đánh nhau ra.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "the fight: cuộc ẩu đả",
+      "broke up: đã can ra"
+     ]
+    }
+   },
+   {
+    "en": "Breaking up is hard, but you'll be fine.",
+    "vi": "Chia tay thì khó, nhưng rồi bạn sẽ ổn.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ, rồi will",
+     "points": [
+      "hard: khó khăn",
+      "fine: ổn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn gọi video",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "We're breaking up.",
+      "vi": "Tụi tớ chia tay."
+     },
+     {
+      "speaker": "B",
+      "en": "No, I can hear you fine.",
+      "vi": "Đâu, tớ nghe cậu rõ mà."
+     },
+     {
+      "speaker": "A",
+      "en": "Not the call. Me and Jason.",
+      "vi": "Không phải cuộc gọi. Tớ với Jason."
+     },
+     {
+      "speaker": "B",
+      "en": "Oh. I'll bring ice cream.",
+      "vi": "Ồ. Để tớ đem kem qua."
+     }
+    ],
+    "grammar": {
+     "structure": "Sóng yếu",
+     "points": [
+      "the call: cuộc gọi",
+      "ice cream: kem"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Tina ended her relationship with Mike.",
+     "hint": "Dùng Tina, with.",
+     "sampleAnswer": "Tina broke up with Mike."
+    },
+    {
+     "prompt": "I can't hear you well. Your voice keeps cutting out.",
+     "hint": "Dùng You're.",
+     "sampleAnswer": "I can't hear you well. You're breaking up."
+    },
+    {
+     "prompt": "The Beatles stopped being a band in 1970.",
+     "hint": "Dùng The Beatles, quá khứ.",
+     "sampleAnswer": "The Beatles broke up in 1970."
+    }
+   ],
+   "sampleSentences": [
+    "Why did you two break up?",
+    "You're breaking up. I'll call you later."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

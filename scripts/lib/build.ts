@@ -42,6 +42,7 @@ export function buildCollection(src: CollectionSource): Record<string, string> {
     ...src.taxonomy,
     shardSize: SHARD_SIZE,
     shards: Object.fromEntries([...shards].map(([name, l]) => [name, l.length])),
+    audio: src.audio,
   }
   files['meta.json'] = `${JSON.stringify(meta, null, 2)}\n`
   return files

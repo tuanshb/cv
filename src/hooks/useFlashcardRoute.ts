@@ -11,6 +11,8 @@ const levelOf = (state: unknown): FlashcardLevel => {
 /** Gắn màn Flashcard với lịch sử trình duyệt, để thao tác quay lại lùi từng màn. */
 export function useFlashcardRoute() {
   const [level, setLevel] = useState<FlashcardLevel>(0)
+  /** Mở thẳng bộ thẻ gắn sao, từ lối tắt ở trang cá nhân. */
+  const [starred, setStarred] = useState(false)
   const leaving = useRef(false)
 
   useEffect(() => {
@@ -24,10 +26,11 @@ export function useFlashcardRoute() {
     return () => window.removeEventListener('popstate', onPop)
   }, [])
 
-  const enter = useCallback((next: 1 | 2) => {
+  const enter = useCallback((next: 1 | 2, onlyStarred = false) => {
     if (leaving.current) return
     history.pushState({ flashcards: next }, '')
     setLevel(next)
+    if (next === 1) setStarred(onlyStarred)
   }, [])
 
   const back = useCallback(() => {
@@ -36,5 +39,5 @@ export function useFlashcardRoute() {
     history.back()
   }, [])
 
-  return { level, enter, back }
+  return { level, starred, enter, back }
 }

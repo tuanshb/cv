@@ -40,3 +40,28 @@
 - **Công tắc im lặng của iPhone** có thể tắt tiếng mà máy vẫn báo đã đọc, nên không phát hiện được; Cài đặt có ghi chú nhắc.
 - **Danh sách giọng của máy trong Cài đặt**, ngoài lựa chọn Nam/Nữ của đặc tả, vì chất lượng giọng khác nhau nhiều. Ẩn các giọng hiệu ứng của Apple, xếp giọng máy kiểu cũ xuống cuối. Giọng đã chọn bị gỡ khỏi máy thì quay về tự động.
 - **Có `wrangler.jsonc`** để Cloudflare biết phải đưa `dist` lên. Thiếu file này, lệnh `wrangler versions upload` dùng cho bản xem thử của nhánh báo lỗi. `name` phải trùng tên Worker trên Cloudflare.
+
+## Giọng đọc tạo sẵn và giọng Gemini
+
+- **Giọng mặc định là âm thanh tạo sẵn bằng Kokoro** (nữ `af_heart`, nam `am_michael`), thay cho giọng của trình duyệt như đặc tả. Hien đã nghe thử và đồng ý hai giọng này. Giọng của trình duyệt vẫn chọn được, và dùng cho câu chưa có âm thanh.
+- **Mỗi bài và mỗi giọng là một gói `.bin`** chứa nhiều đoạn mp3, vì gói miễn phí của Cloudflare Workers giới hạn 20.000 file mỗi phiên bản. Mỗi gói khoảng 400 KB, nên đủ 2.106 bài sẽ vào khoảng 1,7 GB; cần tính lại chỗ lưu trước khi làm hàng loạt.
+- **Gemini là lựa chọn thêm.** Hạn mức miễn phí của giọng Gemini thấp, nên âm thanh đã tạo được lưu trong IndexedDB. Model chính hết lượt thì thử `gemini-3.8-flash-lite-tts` trước khi lùi về giọng tạo sẵn.
+
+## Giai đoạn 4: quản lý API và chấm AI
+
+- **Gọi API bằng `fetch`, không dùng SDK**, vì ứng dụng nói chuyện với năm loại máy chủ và chỉ cần vài kiểu yêu cầu.
+- **Đã kiểm tra CORS của Gemini và Anthropic.** OpenAI và OpenRouter chưa kiểm tra được từ môi trường phát triển.
+- **Tạm nghỉ tính theo từng model của từng key**: bị giới hạn tốc độ thì nghỉ theo thời gian nhà cung cấp báo (mặc định 1 phút), hết quota hoặc sai key thì nghỉ 1 giờ. Sửa key hoặc kiểm tra kết nối thành công thì dùng lại ngay.
+- **Mỗi key ghi riêng model cho chấm câu, chấm phát âm và giọng đọc.** Để trống là không dùng key đó cho tính năng ấy.
+- **Mật khẩu bảo vệ key**: ô đặt mật khẩu luôn hiện sẵn nhưng không bắt buộc. Mật khẩu chỉ giữ trong bộ nhớ, nên mở lại ứng dụng phải nhập lại. Quên thì phải xoá key và nhập key mới.
+- **Bản ghi âm được đổi sang WAV 16 kHz** trước khi gửi, vì định dạng ghi âm của Safari không nằm trong danh sách Gemini hỗ trợ. Bản ghi không được lưu lại.
+- **Phát âm: từ 80 là Đạt, từ 60 là Khá**, dưới đó là Cần luyện. Đặc tả chưa cho ngưỡng.
+
+## Giai đoạn 5: trang cá nhân
+
+- **Hoàn thành một điểm luyện tập** nghĩa là cả ba câu viết lại, hoặc câu tự đặt, được AI chấm Đúng hoặc từ 50 điểm. Không có key thì cụm chỉ tính là đã học qua Flashcard.
+- **% câu làm đúng chỉ tính kết luận Đúng**, không tính đúng một phần.
+- **Chuỗi ngày học** tính ngày có ít nhất một lượt Flashcard, luyện câu hoặc phát âm được chấm. Hôm nay chưa học thì chuỗi tới hôm qua vẫn giữ.
+- **Thời gian học** cộng mỗi 15 giây khi đang mở bài hoặc Flashcard, dừng sau 2 phút không thao tác.
+- **Nhập tiến độ là gộp**: Flashcard giữ kết quả mới hơn, lịch sử không nhân đôi.
+- **Trên màn hẹp hơn 360 px**, nút API nằm trong Cài đặt vì đầu trang không đủ chỗ.

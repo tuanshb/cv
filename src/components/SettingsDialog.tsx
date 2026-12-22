@@ -1,15 +1,19 @@
-import { Volume2, X } from 'lucide-react'
+import { KeyRound, Volume2, X } from 'lucide-react'
 import { useId, type ReactNode } from 'react'
 import {
   canSpeak,
   genderStore,
   RATES,
   rateStore,
+  sourceStore,
   speak,
   useSpeechState,
   useVoices,
   voiceStore,
+  type VoiceSource,
 } from '../lib/speech'
+import { useApiKeys } from '../lib/ai/keys'
+import { openPanel } from '../lib/panels'
 import type { SpeechStatus } from '../lib/speaker'
 import { useStore } from '../lib/store'
 import { themeStore, useTheme, type Theme } from '../lib/theme'
@@ -56,6 +60,18 @@ const GENDERS: { value: Gender; label: string }[] = [
   { value: 'female', label: 'Nữ' },
   { value: 'male', label: 'Nam' },
 ]
+const SOURCES: { value: VoiceSource; label: string }[] = [
+  { value: 'ready', label: 'Tạo sẵn' },
+  { value: 'gemini', label: 'Gemini' },
+  { value: 'device', label: 'Của máy' },
+]
+const SOURCE_NOTE: Record<VoiceSource, string> = {
+  ready:
+    'Giọng AI Kokoro đã tạo sẵn cho các bài học, không cần key. Cụm chưa có bài thì đọc bằng giọng của máy.',
+  gemini:
+    'Tạo bằng key Gemini của bạn khi bấm loa rồi lưu trên máy, nghe lại không tốn lượt. Hết lượt thì dùng giọng tạo sẵn hoặc giọng của máy.',
+  device: 'Giọng có sẵn của trình duyệt.',
+}
 const THEMES: { value: Theme; label: string }[] = [
   { value: 'system', label: 'Theo máy' },
   { value: 'light', label: 'Sáng' },
@@ -69,7 +85,9 @@ function voiceNote(gender: Gender, picked: ReturnType<typeof pickVoice>): string
   return `Không nhận ra giọng ${wanted} tiếng Anh Mỹ trên máy này, nên đang dùng giọng ${picked.voice.name}.`
 }
 
-const SAMPLE = 'Our meeting ran over by twenty minutes.'
+/** Câu nghe thử lấy từ một bài đã có giọng đọc sẵn. */
+const SAMPLE = 'Can we run over the schedule one more time?'
+const SAMPLE_LESSON = 1073
 
 function VoiceList({ voices }: { voices: readonly SpeechSynthesisVoice[] }) {
   const name = useId()
@@ -84,7 +102,9 @@ function VoiceList({ voices }: { voices: readonly SpeechSynthesisVoice[] }) {
   return (
     <fieldset className="mt-5">
       <legend className="font-bold text-heading">Chọn giọng cụ thể</legend>
-      <p className="mt-1 text-sm text-muted">Máy này có {list.length} giọng. Chạm vào một giọng để nghe thử.</p>
+      <p className="mt-1 text-sm text-muted">
+        Máy này có {list.length} giọng. Chạm vào một giọng để nghe thử.
+      </p>
       <div className="mt-2 max-h-64 overflow-y-auto rounded-xl border border-line">
         {rows.map((row) => (
           <label
@@ -97,7 +117,7 @@ function VoiceList({ voices }: { voices: readonly SpeechSynthesisVoice[] }) {
               checked={known ? row.uri === chosen : row.uri === ''}
               onChange={() => {
                 voiceStore.set(row.uri)
-                speak(SAMPLE)
+                void speak(SAMPLE)
               }}
               className="size-4 shrink-0 accent-navy"
             />
@@ -123,10 +143,14 @@ export function SettingsDialog({ onClose }: { onClose: () => void }) {
   const gender = useStore(genderStore)
   const speed = useStore(rateStore)
   const theme = useTheme()
+  const source = useStore(sourceStore)
   const voices = useVoices()
   const chosen = useStore(voiceStore)
   const own = voices.find((v) => v.voiceURI === chosen)
   const status = STATUS[useSpeechState().status]
+  const { keys } = useApiKeys()
+  const hasGemini = keys.some((k) => k.provider === 'gemini' && k.enabled && k.models.voice)
+  const listed = source === 'device' && canSpeak
 
   return (
     <Modal
@@ -146,41 +170,60 @@ export function SettingsDialog({ onClose }: { onClose: () => void }) {
             <X className="size-5" aria-hidden="true" />
           </button>
         </div>
-        {canSpeak ? (
-          <>
-            <Choice
-              label="Giọng đọc"
-              options={GENDERS}
-              value={gender}
-              onChange={(next) => {
-                genderStore.set(next)
-                // Chọn Nam/Nữ nghĩa là muốn quay lại chế độ tự động.
-                voiceStore.set('')
-              }}
-            >
-              <p className="mt-2 text-sm text-muted">
-                {own ? `Đang dùng giọng ${own.name} bạn đã chọn.` : voiceNote(gender, pickVoice(voices, gender))}
-              </p>
-            </Choice>
-            <VoiceList voices={voices} />
-            <Choice label="Tốc độ đọc" options={RATES} value={speed} onChange={rateStore.set} />
+        <Choice label="Nguồn giọng đọc" options={SOURCES} value={source} onChange={sourceStore.set}>
+          <p className="mt-2 text-sm text-muted">{SOURCE_NOTE[source]}</p>
+          {source === 'gemini' && !hasGemini && (
             <button
               type="button"
-              onClick={() => speak(SAMPLE)}
-              className="mt-4 inline-flex h-11 items-center gap-2 rounded-full border border-line px-5 text-sm font-semibold text-heading"
+              onClick={() => openPanel('api')}
+              className="mt-1 h-10 text-sm font-semibold text-link underline"
             >
-              <Volume2 className="size-5" aria-hidden="true" />
-              Nghe thử
+              Nhập key Gemini
             </button>
+          )}
+        </Choice>
+        <Choice
+          label="Giọng"
+          options={GENDERS}
+          value={gender}
+          onChange={(next) => {
+            genderStore.set(next)
+            // Chọn Nam/Nữ nghĩa là muốn quay lại chế độ tự động.
+            voiceStore.set('')
+          }}
+        >
+          {listed && (
             <p className="mt-2 text-sm text-muted">
-              {status && <strong role="status">{status} </strong>}
-              {NO_SOUND_TIP}
+              {own
+                ? `Đang dùng giọng ${own.name} bạn đã chọn.`
+                : voiceNote(gender, pickVoice(voices, gender))}
             </p>
-          </>
-        ) : (
-          <p className="mt-4 text-muted">{UNSUPPORTED}</p>
-        )}
+          )}
+        </Choice>
+        {source === 'device' && !canSpeak && <p className="mt-2 text-sm text-muted">{UNSUPPORTED}</p>}
+        {listed && <VoiceList voices={voices} />}
+        <Choice label="Tốc độ đọc" options={RATES} value={speed} onChange={rateStore.set} />
+        <button
+          type="button"
+          onClick={() => void speak(SAMPLE, SAMPLE_LESSON)}
+          className="mt-4 inline-flex h-11 items-center gap-2 rounded-full border border-line px-5 text-sm font-semibold text-heading"
+        >
+          <Volume2 className="size-5" aria-hidden="true" />
+          Nghe thử
+        </button>
+        <p className="mt-2 text-sm text-muted">
+          {status && <strong role="status">{status} </strong>}
+          {NO_SOUND_TIP}
+        </p>
         <Choice label="Màu nền" options={THEMES} value={theme} onChange={themeStore.set} />
+        <button
+          type="button"
+          onClick={() => openPanel('api')}
+          className="mt-6 inline-flex h-11 items-center gap-2 rounded-full border border-line px-5 text-sm font-semibold text-heading"
+        >
+          <KeyRound className="size-5" aria-hidden="true" />
+          Quản lý API
+        </button>
       </div>
     </Modal>
   )

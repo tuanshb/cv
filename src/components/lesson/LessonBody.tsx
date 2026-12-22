@@ -11,7 +11,15 @@ const TONES = {
   orange: 'bg-orange-soft text-orange-deep',
 }
 
-function Section({ title, tone, children }: { title: string; tone: keyof typeof TONES; children: ReactNode }) {
+function Section({
+  title,
+  tone,
+  children,
+}: {
+  title: string
+  tone: keyof typeof TONES
+  children: ReactNode
+}) {
   return (
     <section className="mt-7">
       <h3 className={`inline-block rounded-lg px-2.5 py-1 text-sm font-bold ${TONES[tone]}`}>{title}</h3>
@@ -32,7 +40,15 @@ export function MeaningRow({ no, children }: { no: number; children: ReactNode }
   )
 }
 
-function Terms({ label, items, base }: { label: string; items: { phrase: string; note: string }[]; base: string }) {
+function Terms({
+  label,
+  items,
+  base,
+}: {
+  label: string
+  items: { phrase: string; note: string }[]
+  base: string
+}) {
   if (items.length === 0) return null
   return (
     <div className="mt-4">
@@ -51,7 +67,8 @@ function Terms({ label, items, base }: { label: string; items: { phrase: string;
   )
 }
 
-export function LessonBody({ lesson, practice = true }: { lesson: Lesson; practice?: boolean }) {
+/** Phần thân bài học. Có `collectionId` thì kèm phần luyện tập; mặt sau Flashcard không có. */
+export function LessonBody({ lesson, collectionId }: { lesson: Lesson; collectionId?: string }) {
   const [more, setMore] = useState(false)
   const { explanation: e, related, forms, pronunciation } = lesson
   const withNote = (list: { phrase: string; nuance: string }[]) =>
@@ -181,9 +198,9 @@ export function LessonBody({ lesson, practice = true }: { lesson: Lesson; practi
         </Section>
       )}
 
-      {practice && (
+      {collectionId !== undefined && (
         <Section title="Luyện tập" tone="green">
-          <Practice lesson={lesson} />
+          <Practice collectionId={collectionId} lesson={lesson} />
         </Section>
       )}
     </div>

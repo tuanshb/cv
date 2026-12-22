@@ -38,6 +38,7 @@ export function Workspace({ collectionId, meta, entries, showIpa, flashcards }: 
           entries={entries}
           stars={stars}
           level={flashcards.level}
+          startStarred={flashcards.starred}
           onStudy={() => flashcards.enter(2)}
           onBack={flashcards.back}
         />

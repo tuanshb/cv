@@ -1,9 +1,10 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { lessonTexts, packName, readPack } from '../src/lib/audio-pack'
 import type { Lesson } from '../src/lib/types'
 import { buildCollection } from './lib/build'
 import { checkLinks, checkSource } from './lib/checks'
-import { OUT_DIR, readCollection, readCollections } from './lib/source'
+import { AUDIO_DIR, OUT_DIR, readCollection, readCollections } from './lib/source'
 
 const errors: string[] = []
 
@@ -36,6 +37,19 @@ for (const info of readCollections()) {
       .map(([k, v]) => `${k} ${v?.length ?? 0}`)
       .join(', ')
   console.log(`${info.id}: ${src.phrases.length} cụm (${by('level')}; ${by('type')})`)
+  // Câu thiếu giọng đọc sẵn vẫn nghe được bằng giọng của máy, nên chỉ nhắc chứ không chặn.
+  const silent = src.lessons.filter((l) =>
+    (['female', 'male'] as const).some((voice) => {
+      const name = packName(l.id, voice)
+      if (!(name in src.audio)) return true
+      const pack = readPack(new Uint8Array(readFileSync(join(AUDIO_DIR, info.id, name))).buffer)
+      return lessonTexts(l).some((t) => !pack.has(t))
+    }),
+  )
+  if (silent.length > 0)
+    console.warn(
+      `  Thiếu giọng đọc sẵn, xem scripts/audio/make.py: ${silent.map((l) => `#${l.id}`).join(', ')}`,
+    )
   console.log(`  ${src.lessons.length} bài học, ${links} liên kết chéo`)
 }
 

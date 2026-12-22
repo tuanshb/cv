@@ -3,7 +3,5 @@
   // Tên phải trùng với Worker đã tạo trên Cloudflare.
   "name": "cv",
   "compatibility_date": "2026-12-01",
-  // Cloudflare chỉ chạy lệnh triển khai, nên wrangler phải tự build trước.
-  "build": { "command": "npm run build" },
   "assets": { "directory": "./dist" }
 }

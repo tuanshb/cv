@@ -5,6 +5,7 @@ const PRECACHE = '__PRECACHE__'
 const SHELL = `ea-shell-${VERSION}`
 // Bài học đã mở được giữ qua các phiên bản để vẫn học offline sau khi cập nhật.
 const LESSONS = 'ea-lessons'
+const AUDIO = 'ea-audio'
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -41,12 +42,29 @@ async function lesson(event) {
   return saved
 }
 
+/** Địa chỉ gói giọng đọc có mã nội dung, nên bản đã lưu luôn đúng; bản cũ của cùng gói thì bỏ. */
+async function audio(request) {
+  const cache = await caches.open(AUDIO)
+  const saved = await cache.match(request, { ignoreVary: true })
+  if (saved) return saved
+  const res = await fetch(request)
+  if (res.ok) {
+    await cache.delete(request, { ignoreSearch: true, ignoreVary: true })
+    await cache.put(request, res.clone())
+  }
+  return res
+}
+
 self.addEventListener('fetch', (event) => {
   const { request } = event
   const url = new URL(request.url)
   if (request.method !== 'GET' || !url.href.startsWith(self.registration.scope)) return
   if (/\/data\/[^/]+\/lessons\//.test(url.pathname)) {
     event.respondWith(lesson(event))
+    return
+  }
+  if (/\/audio\/[^/]+\/[^/]+\.bin$/.test(url.pathname)) {
+    event.respondWith(audio(request))
     return
   }
   const key = request.mode === 'navigate' ? './' : request

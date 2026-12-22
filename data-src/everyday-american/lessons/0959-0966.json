@@ -1,0 +1,2089 @@
+[
+ {
+  "id": 959,
+  "phrase": "up and about",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ʌp ənd əˈbaʊt/",
+   "ipaTokens": [
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    },
+    {
+     "word": "and",
+     "ipa": "ənd"
+    },
+    {
+     "word": "about",
+     "ipa": "əˈbaʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào up và âm thứ hai của about."
+  },
+  "meanings": [
+   {
+    "vi": "Khỏe lại, đi lại sinh hoạt bình thường",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đã thức dậy, rời giường hoạt động",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Rèm kéo ra, giường trống, tiếng chân đi trong bếp.",
+   "usagePatterns": [
+    {
+     "pattern": "be up and about",
+     "note": "Khoẻ, đi lại được rồi.",
+     "example": {
+      "en": "She's up and about after the flu.",
+      "vi": "Cô ấy khoẻ lại rồi sau trận cúm.",
+      "grammar": {
+       "structure": "Hiện tại đơn, after + danh từ",
+       "points": [
+        "flu: bệnh cúm",
+        "after: sau"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be up and about by + giờ",
+     "note": "Mấy giờ đã dậy.",
+     "example": {
+      "en": "He's up and about by six.",
+      "vi": "Sáu giờ là anh ấy đã dậy lục đục rồi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, by + giờ",
+       "points": [
+        "six: sáu giờ",
+        "by: trước, muộn nhất"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay dùng sau bệnh, sau mổ, sau khi sinh.",
+    "Khác awake: awake có thể vẫn nằm trên giường."
+   ],
+   "commonMistakes": [
+    "Nói “up and around” cũng đúng, nhưng đừng nói “about and up”."
+   ],
+   "contrasts": [
+    {
+     "phrase": "out and about",
+     "difference": "Out and about là ra ngoài đi đây đi đó."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "back on my feet",
+     "nuance": "Đứng dậy được, hồi phục."
+    },
+    {
+     "phrase": "out of bed",
+     "nuance": "Ra khỏi giường."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "laid up",
+     "nuance": "Nằm liệt vì bệnh."
+    },
+    {
+     "phrase": "still asleep",
+     "nuance": "Còn đang ngủ."
+    }
+   ],
+   "collocations": [
+    "up and about again",
+    "up and about by seven",
+    "good to see you up and about",
+    "already up and about"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "up and about"
+   ],
+   "grammarNote": "Đứng sau be, get, see + người. Không đổi dạng."
+  },
+  "examples": [
+   {
+    "en": "Grandpa was up and about a day after surgery, chasing the nurse's cat.",
+    "vi": "Mổ xong một ngày ông đã đi lại, rượt con mèo của cô y tá.",
+    "grammar": {
+     "structure": "Quá khứ đơn, V-ing đi kèm",
+     "points": [
+      "surgery: ca mổ",
+      "nurse: y tá"
+     ]
+    }
+   },
+   {
+    "en": "The rooster is never up and about before ten. We need a refund.",
+    "vi": "Con gà trống chưa bao giờ dậy trước mười giờ. Phải đòi lại tiền thôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn với never",
+     "points": [
+      "rooster: gà trống",
+      "refund: hoàn tiền"
+     ]
+    }
+   },
+   {
+    "en": "The mummy is up and about again, so the museum is closed.",
+    "vi": "Xác ướp lại đi lại bình thường rồi, nên bảo tàng đóng cửa.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so + mệnh đề",
+     "points": [
+      "mummy: xác ướp",
+      "museum: bảo tàng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My toddler was up and about by four, wearing my boots.",
+    "vi": "Mới bốn giờ sáng con tôi đã dậy, mang đôi ủng của tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + giờ",
+     "points": [
+      "toddler: trẻ mới biết đi",
+      "boots: đôi ủng"
+     ]
+    }
+   },
+   {
+    "en": "I'm up and about, but my brain is still in bed.",
+    "vi": "Tôi dậy rồi, mà bộ não vẫn còn nằm trên giường.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "brain: bộ não",
+      "still: vẫn còn"
+     ]
+    }
+   },
+   {
+    "en": "Is the bear up and about, or can we finish our sandwiches?",
+    "vi": "Con gấu dậy chưa, hay mình ăn nốt bánh mì được?",
+    "grammar": {
+     "structure": "Câu hỏi với be và can",
+     "points": [
+      "bear: con gấu",
+      "finish: ăn hết, làm xong"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai hàng xóm",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "It's good to see you up and about!",
+      "vi": "Mừng thấy bác đi lại được rồi!"
+     },
+     {
+      "speaker": "B",
+      "en": "Thanks. The doctor took away my crutches.",
+      "vi": "Cảm ơn. Bác sĩ thu nạng của tôi rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "Because you're better?",
+      "vi": "Vì bác khoẻ rồi hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "Because I used them to climb the roof.",
+      "vi": "Vì tôi lấy nạng leo lên mái nhà."
+     }
+    ],
+    "grammar": {
+     "structure": "Gặp nhau ngoài sân",
+     "points": [
+      "crutches: nạng",
+      "roof: mái nhà"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He was sick, but he's walking around now.",
+     "hint": "Dùng He was sick, but he's, again.",
+     "sampleAnswer": "He was sick, but he's up and about again."
+    },
+    {
+     "prompt": "The kids got out of bed very early.",
+     "hint": "Dùng The kids were, very early.",
+     "sampleAnswer": "The kids were up and about very early."
+    },
+    {
+     "prompt": "I hope you recover soon.",
+     "hint": "Dùng I hope you're, soon.",
+     "sampleAnswer": "I hope you're up and about soon."
+    }
+   ],
+   "sampleSentences": [
+    "I'm finally up and about again.",
+    "Is anyone up and about yet?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 960,
+  "phrase": "to get the edge on someone",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tə ɡɛt ði ɛdʒ ɑn ˈsʌmwʌn/",
+   "ipaTokens": [
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "get",
+     "ipa": "ɡɛt"
+    },
+    {
+     "word": "the",
+     "ipa": "ði"
+    },
+    {
+     "word": "edge",
+     "ipa": "ɛdʒ"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    },
+    {
+     "word": "someone",
+     "ipa": "ˈsʌmwʌn"
+    }
+   ],
+   "stressNote": "Nhấn vào edge. The trước nguyên âm đọc nhẹ thành “thi”."
+  },
+  "meanings": [
+   {
+    "vi": "Chiếm ưu thế, có lợi thế hơn ai đó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hai người chạy song song, một người nhích lên nửa bàn chân.",
+   "usagePatterns": [
+    {
+     "pattern": "get/have the edge on + người",
+     "note": "Nhỉnh hơn ai.",
+     "example": {
+      "en": "She has the edge on the other candidates.",
+      "vi": "Cô ấy nhỉnh hơn các ứng viên khác.",
+      "grammar": {
+       "structure": "Hiện tại đơn, on + người",
+       "points": [
+        "candidates: ứng viên",
+        "other: khác"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "give + người + the edge",
+     "note": "Giúp ai có lợi thế.",
+     "example": {
+      "en": "Good shoes gave him the edge.",
+      "vi": "Đôi giày tốt cho anh ấy lợi thế.",
+      "grammar": {
+       "structure": "Quá khứ đơn, give + người + danh từ",
+       "points": [
+        "shoes: đôi giày",
+        "good: tốt"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hơn một chút thôi, không phải bỏ xa.",
+    "Get an edge, have the edge over cũng rất hay gặp."
+   ],
+   "commonMistakes": [
+    "Nói “get the edge of him” với nghĩa này. Dùng on hoặc over."
+   ],
+   "contrasts": [
+    {
+     "phrase": "on edge",
+     "difference": "On edge là bồn chồn, căng thẳng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "get a leg up on",
+     "nuance": "Có lợi thế hơn."
+    },
+    {
+     "phrase": "gain the upper hand",
+     "nuance": "Chiếm thế thượng phong."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fall behind",
+     "nuance": "Tụt lại."
+    },
+    {
+     "phrase": "be at a disadvantage",
+     "nuance": "Ở thế bất lợi."
+    }
+   ],
+   "collocations": [
+    "get the edge on the competition",
+    "have a slight edge on them",
+    "gain an edge on your rivals",
+    "give you the edge"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "get the edge on",
+    "got the edge on",
+    "have the edge on",
+    "has the edge on",
+    "had the edge on",
+    "gets the edge on",
+    "gave him the edge",
+    "an edge on",
+    "give you the edge",
+    "gives you the edge",
+    "gives me the edge",
+    "give me the edge",
+    "a slight edge on",
+    "getting the edge on"
+   ],
+   "grammarNote": "Đổi động từ: get, have, gain, give. Edge giữ nguyên."
+  },
+  "examples": [
+   {
+    "en": "The snail drank espresso to get the edge on the turtle.",
+    "vi": "Con ốc sên uống cà phê đậm để nhỉnh hơn con rùa.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+     "points": [
+      "snail: ốc sên",
+      "turtle: con rùa"
+     ]
+    }
+   },
+   {
+    "en": "Grandma has the edge on every poker player. She smells like cookies.",
+    "vi": "Bà có lợi thế hơn mọi tay chơi bài. Người bà thơm mùi bánh quy.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "poker: một kiểu đánh bài",
+      "player: người chơi"
+     ]
+    }
+   },
+   {
+    "en": "My fake mustache gives me the edge at job interviews.",
+    "vi": "Bộ ria giả cho tôi lợi thế khi đi phỏng vấn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, give + người + danh từ",
+     "points": [
+      "fake: giả",
+      "interviews: phỏng vấn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The mice got the edge on the cat by hiring a dog.",
+    "vi": "Bầy chuột chiếm ưu thế trước con mèo nhờ thuê một con chó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + V-ing",
+     "points": [
+      "mice: những con chuột",
+      "hiring: thuê"
+     ]
+    }
+   },
+   {
+    "en": "He trained for months to gain an edge on his own shadow.",
+    "vi": "Anh ấy tập mấy tháng trời để hơn được cái bóng của mình.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+     "points": [
+      "trained: đã tập",
+      "shadow: cái bóng"
+     ]
+    }
+   },
+   {
+    "en": "Do longer legs really have the edge on roller skates?",
+    "vi": "Chân dài có thật sự hơn giày trượt không?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn",
+     "points": [
+      "legs: đôi chân",
+      "roller skates: giày trượt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai bố con",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How do I get the edge on my rival?",
+      "vi": "Làm sao con hơn được đối thủ hả bố?"
+     },
+     {
+      "speaker": "B",
+      "en": "Practice your spelling every day.",
+      "vi": "Ngày nào cũng tập đánh vần."
+     },
+     {
+      "speaker": "A",
+      "en": "That takes too long.",
+      "vi": "Lâu quá."
+     },
+     {
+      "speaker": "B",
+      "en": "Then give her a sandwich with extra peanut butter.",
+      "vi": "Vậy cho bạn ấy cái bánh mì thật nhiều bơ đậu phộng."
+     }
+    ],
+    "grammar": {
+     "structure": "Trước cuộc thi đánh vần",
+     "points": [
+      "rival: đối thủ",
+      "spelling: đánh vần"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Our store is slightly better than the competition.",
+     "hint": "Dùng Our store, a slight edge, the competition.",
+     "sampleAnswer": "Our store has a slight edge on the competition."
+    },
+    {
+     "prompt": "Learning Spanish will help you do better than others.",
+     "hint": "Dùng Learning Spanish will give you.",
+     "sampleAnswer": "Learning Spanish will give you the edge."
+    },
+    {
+     "prompt": "He studied all night to do better than his classmates.",
+     "hint": "Dùng He studied all night, his classmates.",
+     "sampleAnswer": "He studied all night to get the edge on his classmates."
+    }
+   ],
+   "sampleSentences": [
+    "I need something to give me the edge.",
+    "They have the edge on us this year."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 961,
+  "phrase": "to waste away to nothing",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tə weɪst əˈweɪ ˈnʌθɪŋ/",
+   "ipaTokens": [
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "waste",
+     "ipa": "weɪst"
+    },
+    {
+     "word": "away",
+     "ipa": "əˈweɪ"
+    },
+    {
+     "word": "nothing",
+     "ipa": "ˈnʌθɪŋ"
+    }
+   ],
+   "stressNote": "Nhấn vào waste, away và nothing."
+  },
+  "meanings": [
+   {
+    "vi": "Gầy rộc, suy kiệt chỉ còn da bọc xương",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Hao mòn, héo úa dần đến chẳng còn gì",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cây nến cháy lụn dần, còn lại vệt sáp.",
+   "usagePatterns": [
+    {
+     "pattern": "waste away (to nothing)",
+     "note": "Gầy mòn đi.",
+     "example": {
+      "en": "The sick cat was wasting away to nothing.",
+      "vi": "Con mèo bệnh gầy rộc chỉ còn da bọc xương.",
+      "grammar": {
+       "structure": "Quá khứ tiếp diễn",
+       "points": [
+        "sick: bệnh",
+        "cat: con mèo"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "something wastes away to nothing",
+     "note": "Hao mòn hết.",
+     "example": {
+      "en": "Their savings wasted away to nothing.",
+      "vi": "Tiền tiết kiệm của họ hao dần tới hết sạch.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + danh từ",
+       "points": [
+        "savings: tiền tiết kiệm",
+        "Their: của họ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Các bà hay nói đùa để ép con cháu ăn thêm.",
+    "Với người bệnh thật, đây là câu nặng nề, cần dè dặt.",
+    "Dùng cho cơ bắp, tài sản, thị trấn, tình cảm."
+   ],
+   "commonMistakes": [
+    "Viết “waist away”. Waist là cái eo, đọc giống hệt."
+   ],
+   "contrasts": [
+    {
+     "phrase": "waste time",
+     "difference": "Waste time là phí thời gian."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "wither away",
+     "nuance": "Héo mòn."
+    },
+    {
+     "phrase": "dwindle",
+     "nuance": "Vơi dần."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fill out",
+     "nuance": "Đầy đặn lên."
+    },
+    {
+     "phrase": "thrive",
+     "nuance": "Phát triển mạnh."
+    }
+   ],
+   "collocations": [
+    "waste away to nothing",
+    "you're wasting away",
+    "slowly wasting away",
+    "waste away in bed"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "wasting away",
+    "wasted away",
+    "wastes away",
+    "waste away"
+   ],
+   "grammarNote": "Theo quy tắc: wasted away, wasting away. Không có tân ngữ."
+  },
+  "examples": [
+   {
+    "en": "Grandma says I'm wasting away. I just ate a whole ham.",
+    "vi": "Bà nói tôi gầy rộc rồi. Tôi vừa ăn hết nguyên cái giăm bông.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, quá khứ đơn với just",
+     "points": [
+      "whole: nguyên cả",
+      "ham: giăm bông"
+     ]
+    }
+   },
+   {
+    "en": "The snowman wasted away to nothing on a beach vacation.",
+    "vi": "Người tuyết hao mòn tới chẳng còn gì trong chuyến đi biển.",
+    "grammar": {
+     "structure": "Quá khứ đơn, on + danh từ",
+     "points": [
+      "snowman: người tuyết",
+      "vacation: kỳ nghỉ"
+     ]
+    }
+   },
+   {
+    "en": "The vampire is wasting away because everyone here wears turtlenecks.",
+    "vi": "Ma cà rồng đang gầy mòn vì ở đây ai cũng mặc áo cổ lọ.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, because + mệnh đề",
+     "points": [
+      "vampire: ma cà rồng",
+      "turtlenecks: áo cổ lọ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My soap wastes away to nothing whenever my brother visits.",
+    "vi": "Cứ em trai tôi tới chơi là cục xà phòng mòn sạch.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề whenever",
+     "points": [
+      "soap: xà phòng",
+      "visits: tới thăm"
+     ]
+    }
+   },
+   {
+    "en": "Skeletons can't waste away. That's just their fashion.",
+    "vi": "Bộ xương thì gầy thêm sao được. Đó là gu thời trang của họ thôi.",
+    "grammar": {
+     "structure": "can't + động từ, hiện tại đơn",
+     "points": [
+      "skeletons: bộ xương",
+      "fashion: thời trang"
+     ]
+    }
+   },
+   {
+    "en": "Will the dog waste away to nothing between breakfast and lunch?",
+    "vi": "Giữa bữa sáng với bữa trưa con chó có gầy trơ xương được không?",
+    "grammar": {
+     "structure": "Câu hỏi với will",
+     "points": [
+      "breakfast: bữa sáng",
+      "lunch: bữa trưa"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Bà và cháu",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Look at you. You're wasting away to nothing!",
+      "vi": "Nhìn cháu kìa. Gầy trơ xương rồi!"
+     },
+     {
+      "speaker": "B",
+      "en": "I gained ten pounds, Grandma.",
+      "vi": "Cháu tăng bốn ký rưỡi rồi bà."
+     },
+     {
+      "speaker": "A",
+      "en": "So skinny. Eat more dumplings.",
+      "vi": "Gầy nhom à. Ăn thêm bánh bột đi."
+     },
+     {
+      "speaker": "B",
+      "en": "The chair is making noises.",
+      "vi": "Cái ghế đang kêu răng rắc rồi bà ơi."
+     }
+    ],
+    "grammar": {
+     "structure": "Bữa cơm nhà bà",
+     "points": [
+      "dumplings: bánh bột",
+      "skinny: gầy nhom"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He was sick for months and became extremely thin.",
+     "hint": "Dùng He was sick for months and, quá khứ.",
+     "sampleAnswer": "He was sick for months and wasted away to nothing."
+    },
+    {
+     "prompt": "The old town is slowly losing everything.",
+     "hint": "Dùng The old town is slowly.",
+     "sampleAnswer": "The old town is slowly wasting away to nothing."
+    },
+    {
+     "prompt": "Eat something, or you'll get too thin.",
+     "hint": "Dùng Eat something, or you'll.",
+     "sampleAnswer": "Eat something, or you'll waste away."
+    }
+   ],
+   "sampleSentences": [
+    "Have some food before you waste away!",
+    "Don't worry, I'm not wasting away."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 962,
+  "phrase": "bank on",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/bæŋk ɑn/",
+   "ipaTokens": [
+    {
+     "word": "bank",
+     "ipa": "bæŋk"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào bank. Âm k nối sang on."
+  },
+  "meanings": [
+   {
+    "vi": "Trông cậy vào, tin chắc điều gì sẽ xảy ra",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đem hết niềm tin gửi vào một chỗ như gửi tiền ngân hàng.",
+   "usagePatterns": [
+    {
+     "pattern": "bank on + thứ gì",
+     "note": "Trông cậy vào.",
+     "example": {
+      "en": "I'm banking on good weather.",
+      "vi": "Tôi đang trông vào thời tiết đẹp.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn, on + danh từ",
+       "points": [
+        "weather: thời tiết",
+        "good: tốt"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "bank on + người + V-ing",
+     "note": "Tin chắc ai sẽ làm.",
+     "example": {
+      "en": "They banked on him winning.",
+      "vi": "Họ tin chắc anh ấy sẽ thắng.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + người + V-ing",
+       "points": [
+        "winning: thắng",
+        "him: anh ấy"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "I wouldn't bank on it nghĩa là đừng hy vọng nhiều."
+   ],
+   "commonMistakes": [
+    "Nói “bank in you”. Giới từ là on."
+   ],
+   "contrasts": [
+    {
+     "phrase": "bank with",
+     "difference": "Bank with là mở tài khoản ở ngân hàng nào."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "count on",
+     "nuance": "Trông cậy vào."
+    },
+    {
+     "phrase": "rely on",
+     "nuance": "Dựa vào."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "doubt",
+     "nuance": "Nghi ngờ."
+    },
+    {
+     "phrase": "rule out",
+     "nuance": "Loại trừ khả năng."
+    }
+   ],
+   "collocations": [
+    "don't bank on it",
+    "bank on a win",
+    "banking on good weather",
+    "bank on her support"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "banked on",
+    "banking on",
+    "banks on"
+   ],
+   "grammarNote": "Theo quy tắc: banked on, banking on."
+  },
+  "examples": [
+   {
+    "en": "The turtle is banking on a nap by the rabbit.",
+    "vi": "Con rùa đang trông chờ con thỏ ngủ một giấc.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, on + danh từ",
+     "points": [
+      "turtle: con rùa",
+      "rabbit: con thỏ"
+     ]
+    }
+   },
+   {
+    "en": "I banked on my charm, but the parking meter wanted coins.",
+    "vi": "Tôi trông vào sức quyến rũ của mình, mà đồng hồ đậu xe lại đòi tiền xu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, but + mệnh đề",
+     "points": [
+      "charm: sức quyến rũ",
+      "coins: tiền xu"
+     ]
+    }
+   },
+   {
+    "en": "Dad banks on the smoke alarm to tell him dinner is ready.",
+    "vi": "Bố trông vào chuông báo khói để biết cơm tối đã xong.",
+    "grammar": {
+     "structure": "Hiện tại đơn, to + động từ",
+     "points": [
+      "smoke: khói",
+      "ready: sẵn sàng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Never bank on a cat to guard the salmon.",
+    "vi": "Đừng bao giờ trông cậy con mèo canh con cá hồi.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh với never",
+     "points": [
+      "guard: canh giữ",
+      "salmon: cá hồi"
+     ]
+    }
+   },
+   {
+    "en": "The bride banked on sunshine and got a very wet llama.",
+    "vi": "Cô dâu tin chắc trời nắng, rồi nhận được một con lạc đà ướt nhẹp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "bride: cô dâu",
+      "wet: ướt"
+     ]
+    }
+   },
+   {
+    "en": "Can we bank on the ghost paying half the rent?",
+    "vi": "Mình có trông vào con ma trả nửa tiền nhà được không?",
+    "grammar": {
+     "structure": "Câu hỏi với can, on + người + V-ing",
+     "points": [
+      "ghost: con ma",
+      "rent: tiền thuê nhà"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'm banking on a big bonus this year.",
+      "vi": "Năm nay tôi trông vào khoản thưởng lớn."
+     },
+     {
+      "speaker": "B",
+      "en": "I wouldn't bank on it.",
+      "vi": "Tôi thì không dám hy vọng đâu."
+     },
+     {
+      "speaker": "A",
+      "en": "Why? What did we get last year?",
+      "vi": "Sao vậy? Năm ngoái mình được gì?"
+     },
+     {
+      "speaker": "B",
+      "en": "Half a mug each.",
+      "vi": "Mỗi người nửa cái cốc."
+     }
+    ],
+    "grammar": {
+     "structure": "Chờ thưởng cuối năm",
+     "points": [
+      "bonus: tiền thưởng",
+      "mug: cái cốc"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I'm counting on you to help me.",
+     "hint": "Dùng I'm, your help.",
+     "sampleAnswer": "I'm banking on your help."
+    },
+    {
+     "prompt": "He might come, but don't be too sure.",
+     "hint": "Dùng He might come, but don't, it.",
+     "sampleAnswer": "He might come, but don't bank on it."
+    },
+    {
+     "prompt": "We were sure the train would be late.",
+     "hint": "Dùng We, the train being late, quá khứ.",
+     "sampleAnswer": "We banked on the train being late."
+    }
+   ],
+   "sampleSentences": [
+    "You can bank on it.",
+    "I wouldn't bank on him showing up."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 963,
+  "phrase": "act out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Nói về người khác"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ækt aʊt/",
+   "ipaTokens": [
+    {
+     "word": "act",
+     "ipa": "ækt"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Âm t của act nối sang out."
+  },
+  "meanings": [
+   {
+    "vi": "Quậy phá, nổi loạn, cư xử tệ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đóng vai, diễn lại bằng hành động",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Không kể bằng lời nữa mà đứng lên làm y như trong truyện.",
+   "usagePatterns": [
+    {
+     "pattern": "act out (at/in + nơi)",
+     "note": "Quậy phá.",
+     "example": {
+      "en": "He's been acting out at school.",
+      "vi": "Dạo này nó quậy phá ở trường.",
+      "grammar": {
+       "structure": "Hiện tại hoàn thành tiếp diễn",
+       "points": [
+        "school: trường học",
+        "at: ở"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "act out + câu chuyện, cảnh",
+     "note": "Diễn lại.",
+     "example": {
+      "en": "The kids acted out the story.",
+      "vi": "Bọn trẻ diễn lại câu chuyện.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ trực tiếp",
+       "points": [
+        "story: câu chuyện",
+        "kids: bọn trẻ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay nói về trẻ em, tuổi mới lớn, vì buồn hoặc muốn được chú ý.",
+    "Nghĩa này có tân ngữ và tách được: act it out."
+   ],
+   "commonMistakes": [
+    "Nói “act out bad”. Act out đã có nghĩa cư xử tệ rồi."
+   ],
+   "contrasts": [
+    {
+     "phrase": "act up",
+     "difference": "Act up là giở chứng, cả với máy móc."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "misbehave",
+     "nuance": "Hư, cư xử tệ."
+    },
+    {
+     "phrase": "perform",
+     "nuance": "Biểu diễn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "behave",
+     "nuance": "Ngoan ngoãn."
+    },
+    {
+     "phrase": "describe in words",
+     "nuance": "Tả bằng lời."
+    }
+   ],
+   "collocations": [
+    "act out in class",
+    "act out for attention",
+    "act out a scene",
+    "act it out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "acting out",
+    "acted out",
+    "acts out",
+    "act it out",
+    "acted it out",
+    "acting it out"
+   ],
+   "grammarNote": "Theo quy tắc: acted out, acting out."
+  },
+  "examples": [
+   {
+    "en": "My printer acts out whenever I wear a tie.",
+    "vi": "Cứ tôi đeo cà vạt là máy in lại quậy.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề whenever",
+     "points": [
+      "printer: máy in",
+      "tie: cà vạt"
+     ]
+    }
+   },
+   {
+    "en": "Uncle Bob acted out the whole movie, including the popcorn.",
+    "vi": "Chú Bob diễn lại nguyên bộ phim, kể cả bắp rang.",
+    "grammar": {
+     "structure": "Quá khứ đơn, including + danh từ",
+     "points": [
+      "whole: toàn bộ",
+      "popcorn: bắp rang"
+     ]
+    }
+   },
+   {
+    "en": "The king is acting out again. He crowned a turnip.",
+    "vi": "Nhà vua lại nổi loạn rồi. Ngài phong vương cho củ cải.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, quá khứ đơn",
+     "points": [
+      "crowned: phong vương",
+      "turnip: củ cải"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She acted out her dream, and now we need a new lamp.",
+    "vi": "Cô ấy diễn lại giấc mơ, giờ nhà tôi phải mua đèn mới.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "dream: giấc mơ",
+      "lamp: cây đèn"
+     ]
+    }
+   },
+   {
+    "en": "The puppy acts out in church, but he loves the choir.",
+    "vi": "Cún con hay quậy trong nhà thờ, nhưng nó mê dàn hợp xướng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "church: nhà thờ",
+      "choir: dàn hợp xướng"
+     ]
+    }
+   },
+   {
+    "en": "Can you act out \"quarterly report\" without crying?",
+    "vi": "Bạn diễn tả “báo cáo quý” mà không khóc được không?",
+    "grammar": {
+     "structure": "Câu hỏi với can, without + V-ing",
+     "points": [
+      "report: báo cáo",
+      "crying: khóc"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Cô giáo và phụ huynh",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Your son is acting out in class.",
+      "vi": "Con trai chị quậy phá trong lớp."
+     },
+     {
+      "speaker": "B",
+      "en": "Maybe he wants attention.",
+      "vi": "Chắc cháu muốn được chú ý."
+     },
+     {
+      "speaker": "A",
+      "en": "He taught the hamster to bite.",
+      "vi": "Cháu dạy con chuột cảnh cắn người."
+     },
+     {
+      "speaker": "B",
+      "en": "See? He's a natural teacher.",
+      "vi": "Thấy chưa? Cháu có khiếu làm thầy."
+     }
+    ],
+    "grammar": {
+     "structure": "Họp phụ huynh",
+     "points": [
+      "attention: sự chú ý",
+      "hamster: chuột cảnh"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Teenagers sometimes behave badly when they're stressed.",
+     "hint": "Dùng Teenagers sometimes, when they're stressed.",
+     "sampleAnswer": "Teenagers sometimes act out when they're stressed."
+    },
+    {
+     "prompt": "We performed a scene from the play.",
+     "hint": "Dùng We, a scene from the play, quá khứ.",
+     "sampleAnswer": "We acted out a scene from the play."
+    },
+    {
+     "prompt": "Don't tell me what happened. Show me with actions.",
+     "hint": "Dùng Don't tell me what happened.",
+     "sampleAnswer": "Don't tell me what happened. Act it out."
+    }
+   ],
+   "sampleSentences": [
+    "My daughter acts out when she's tired.",
+    "Let's act out the dialogue."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 964,
+  "phrase": "sour mood",
+  "level": "B",
+  "type": "collocation",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Nói về người khác"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈsaʊɚ mud/",
+   "ipaTokens": [
+    {
+     "word": "sour",
+     "ipa": "ˈsaʊɚ"
+    },
+    {
+     "word": "mood",
+     "ipa": "mud"
+    }
+   ],
+   "stressNote": "Nhấn vào cả hai từ."
+  },
+  "meanings": [
+   {
+    "vi": "Tâm trạng cáu kỉnh, khó chịu, bực bội",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Mặt nhăn như vừa cắn miếng chanh, hỏi gì cũng gắt.",
+   "usagePatterns": [
+    {
+     "pattern": "be in a sour mood",
+     "note": "Đang bực bội.",
+     "example": {
+      "en": "He's in a sour mood today.",
+      "vi": "Hôm nay anh ấy đang cáu kỉnh.",
+      "grammar": {
+       "structure": "Hiện tại đơn, in + danh từ",
+       "points": [
+        "today: hôm nay",
+        "He: anh ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "put + người + in a sour mood",
+     "note": "Làm ai bực.",
+     "example": {
+      "en": "The traffic put me in a sour mood.",
+      "vi": "Kẹt xe làm tôi bực bội.",
+      "grammar": {
+       "structure": "Quá khứ đơn của put",
+       "points": [
+        "traffic: xe cộ, giao thông",
+        "me: tôi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Bad mood thông dụng hơn. Sour gợi vẻ mặt chua chát."
+   ],
+   "commonMistakes": [
+    "Nói “he has a sour mood”. Nói he's in a sour mood."
+   ],
+   "contrasts": [
+    {
+     "phrase": "go sour",
+     "difference": "Go sour là bị chua, hoặc đổ vỡ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "a bad mood",
+     "nuance": "Tâm trạng xấu."
+    },
+    {
+     "phrase": "grumpy",
+     "nuance": "Cáu kỉnh."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a good mood",
+     "nuance": "Tâm trạng vui."
+    },
+    {
+     "phrase": "cheerful",
+     "nuance": "Vui vẻ."
+    }
+   ],
+   "collocations": [
+    "in a sour mood",
+    "put me in a sour mood",
+    "such a sour mood",
+    "wake up in a sour mood"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "sour moods"
+   ],
+   "grammarNote": "Danh từ đếm được: a sour mood."
+  },
+  "examples": [
+   {
+    "en": "The lemon was in a sour mood, which surprised nobody.",
+    "vi": "Quả chanh đang cáu kỉnh, chẳng ai ngạc nhiên.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề which",
+     "points": [
+      "lemon: quả chanh",
+      "surprised: làm ngạc nhiên"
+     ]
+    }
+   },
+   {
+    "en": "My cat is in a sour mood because the sunbeam moved.",
+    "vi": "Con mèo của tôi đang bực vì vệt nắng dời chỗ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, because + mệnh đề",
+     "points": [
+      "sunbeam: tia nắng",
+      "moved: đã dời"
+     ]
+    }
+   },
+   {
+    "en": "Losing at bingo put Grandma in a sour mood until Easter.",
+    "vi": "Thua lô tô làm bà bực bội tới tận lễ Phục sinh.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ, until + thời điểm",
+     "points": [
+      "losing: thua",
+      "Easter: lễ Phục sinh"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The clown showed up in a sour mood and made square balloons.",
+    "vi": "Chú hề tới với bộ mặt cau có, thổi toàn bong bóng vuông.",
+    "grammar": {
+     "structure": "Quá khứ đơn, in + trạng thái",
+     "points": [
+      "clown: chú hề",
+      "square: hình vuông"
+     ]
+    }
+   },
+   {
+    "en": "Nobody can stay in a sour mood near a penguin on ice.",
+    "vi": "Đứng cạnh con chim cánh cụt trên băng thì không ai bực nổi.",
+    "grammar": {
+     "structure": "can + động từ với nobody",
+     "points": [
+      "penguin: chim cánh cụt",
+      "ice: băng"
+     ]
+    }
+   },
+   {
+    "en": "Is the boss in a sour mood, or is that his passport face?",
+    "vi": "Sếp đang bực hay đó là khuôn mặt chụp hộ chiếu?",
+    "grammar": {
+     "structure": "Câu hỏi với be",
+     "points": [
+      "passport: hộ chiếu",
+      "face: khuôn mặt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Why is Tom in a sour mood?",
+      "vi": "Sao Tom cáu kỉnh vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Someone ate his doughnut.",
+      "vi": "Có người ăn mất bánh vòng của anh ấy."
+     },
+     {
+      "speaker": "A",
+      "en": "That's terrible. Who would do that?",
+      "vi": "Tệ thật. Ai mà làm vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "You have sugar on your nose.",
+      "vi": "Trên mũi bạn dính đường kìa."
+     }
+    ],
+    "grammar": {
+     "structure": "Sáng thứ hai",
+     "points": [
+      "doughnut: bánh vòng",
+      "sugar: đường"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She's been grumpy since this morning.",
+     "hint": "Dùng She's been, since this morning.",
+     "sampleAnswer": "She's been in a sour mood since this morning."
+    },
+    {
+     "prompt": "The bad news made everyone unhappy and irritable.",
+     "hint": "Dùng The bad news put.",
+     "sampleAnswer": "The bad news put everyone in a sour mood."
+    },
+    {
+     "prompt": "Don't talk to him now. He's cranky.",
+     "hint": "Dùng Don't talk to him now.",
+     "sampleAnswer": "Don't talk to him now. He's in a sour mood."
+    }
+   ],
+   "sampleSentences": [
+    "Sorry, I'm in a sour mood today.",
+    "What put you in such a sour mood?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 965,
+  "phrase": "honest to a fault",
+  "level": "B",
+  "type": "idiom",
+  "situations": [
+   "Nói về người khác"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈɑnəst tu ə fɔlt/",
+   "ipaTokens": [
+    {
+     "word": "honest",
+     "ipa": "ˈɑnəst"
+    },
+    {
+     "word": "to",
+     "ipa": "tu"
+    },
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "fault",
+     "ipa": "fɔlt"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của honest và vào fault. Chữ h câm."
+  },
+  "meanings": [
+   {
+    "vi": "Thật thà, thẳng thắn đến mức thái quá",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hỏi áo này đẹp không, đáp ngay là không, chẳng kịp nghĩ.",
+   "usagePatterns": [
+    {
+     "pattern": "be honest to a fault",
+     "note": "Thật thà quá mức.",
+     "example": {
+      "en": "My sister is honest to a fault.",
+      "vi": "Chị tôi thật thà tới mức thái quá.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "sister: chị, em gái",
+        "My: của tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "tính từ tốt + to a fault",
+     "note": "Khuôn chung.",
+     "example": {
+      "en": "He's generous to a fault.",
+      "vi": "Anh ấy rộng rãi quá mức.",
+      "grammar": {
+       "structure": "Hiện tại đơn, tính từ + to a fault",
+       "points": [
+        "generous: rộng rãi",
+        "He: anh ấy"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Chỉ đi với tính tốt: generous, loyal, polite, kind, modest."
+   ],
+   "commonMistakes": [
+    "Nói “lazy to a fault” chỉ hợp khi đùa. Khuôn này vốn dành cho tính tốt."
+   ],
+   "contrasts": [
+    {
+     "phrase": "at fault",
+     "difference": "At fault là có lỗi, phải chịu trách nhiệm."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "brutally honest",
+     "nuance": "Thẳng tới phũ phàng."
+    },
+    {
+     "phrase": "too honest",
+     "nuance": "Quá thật thà."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "two-faced",
+     "nuance": "Hai mặt."
+    },
+    {
+     "phrase": "sneaky",
+     "nuance": "Gian, lén lút."
+    }
+   ],
+   "collocations": [
+    "honest to a fault",
+    "generous to a fault",
+    "polite to a fault",
+    "loyal to a fault"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "to a fault",
+    "generous to a fault",
+    "polite to a fault",
+    "loyal to a fault"
+   ],
+   "grammarNote": "Đứng sau be. Thay honest bằng tính từ khác được."
+  },
+  "examples": [
+   {
+    "en": "The mirror is honest to a fault. We covered it with a towel.",
+    "vi": "Cái gương thật thà quá mức. Tụi tôi lấy khăn che nó lại.",
+    "grammar": {
+     "structure": "Hiện tại đơn, quá khứ đơn",
+     "points": [
+      "mirror: cái gương",
+      "towel: khăn tắm"
+     ]
+    }
+   },
+   {
+    "en": "My son is honest to a fault, so everyone knows my weight.",
+    "vi": "Con trai tôi thật thà quá nên giờ ai cũng biết cân nặng của tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so + mệnh đề",
+     "points": [
+      "weight: cân nặng",
+      "knows: biết"
+     ]
+    }
+   },
+   {
+    "en": "The burglar was honest to a fault and left his phone number.",
+    "vi": "Tên trộm thật thà quá mức, để lại luôn số điện thoại.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "burglar: tên trộm",
+      "number: số"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Our waiter was polite to a fault. He bowed to the soup.",
+    "vi": "Anh phục vụ lịch sự quá mức. Anh ấy cúi chào cả tô súp.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "polite: lịch sự",
+      "bowed: đã cúi chào"
+     ]
+    }
+   },
+   {
+    "en": "My dog is loyal to a fault. He attends my dentist appointments.",
+    "vi": "Con chó của tôi trung thành quá mức. Tôi đi khám răng nó cũng đi theo.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "loyal: trung thành",
+      "appointments: cuộc hẹn"
+     ]
+    }
+   },
+   {
+    "en": "Was the fortune teller honest to a fault, or just hungry?",
+    "vi": "Bà thầy bói thật thà quá mức hay chỉ đang đói?",
+    "grammar": {
+     "structure": "Câu hỏi với was",
+     "points": [
+      "fortune teller: thầy bói",
+      "hungry: đói"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How do I look in this dress?",
+      "vi": "Em mặc váy này nhìn sao?"
+     },
+     {
+      "speaker": "B",
+      "en": "I'm honest to a fault. Are you sure?",
+      "vi": "Anh thật thà quá mức đó. Em chắc muốn nghe không?"
+     },
+     {
+      "speaker": "A",
+      "en": "Yes, tell me.",
+      "vi": "Chắc, nói đi."
+     },
+     {
+      "speaker": "B",
+      "en": "We have that curtain in the kitchen.",
+      "vi": "Nhà mình có cái rèm đó trong bếp."
+     }
+    ],
+    "grammar": {
+     "structure": "Chuẩn bị đi tiệc",
+     "points": [
+      "dress: váy",
+      "curtain: rèm cửa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He always tells the truth, even when it hurts him.",
+     "hint": "Dùng He's, even when it hurts him.",
+     "sampleAnswer": "He's honest to a fault, even when it hurts him."
+    },
+    {
+     "prompt": "She gives away too much money because she's so kind.",
+     "hint": "Dùng She's generous.",
+     "sampleAnswer": "She's generous to a fault."
+    },
+    {
+     "prompt": "My lawyer tells the truth too much.",
+     "hint": "Dùng My lawyer is.",
+     "sampleAnswer": "My lawyer is honest to a fault."
+    }
+   ],
+   "sampleSentences": [
+    "I'm honest to a fault, so don't ask me.",
+    "She's loyal to a fault."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 966,
+  "phrase": "fall out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/fɔl aʊt/",
+   "ipaTokens": [
+    {
+     "word": "fall",
+     "ipa": "fɔl"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out. Fall nối sang out."
+  },
+  "meanings": [
+   {
+    "vi": "Cãi nhau, bất hòa, rạn nứt quan hệ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bị rụng, rơi ra ngoài",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Giải tán, rời hàng ngũ",
+    "register": "thô tục nhẹ",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hàng lính đang thẳng tắp, nghe lệnh thì tản ra.",
+   "usagePatterns": [
+    {
+     "pattern": "fall out with + người (over + chuyện)",
+     "note": "Giận nhau vì chuyện gì.",
+     "example": {
+      "en": "I fell out with my cousin over money.",
+      "vi": "Tôi giận người anh họ vì chuyện tiền bạc.",
+      "grammar": {
+       "structure": "Quá khứ đơn, with + người, over + danh từ",
+       "points": [
+        "cousin: anh chị em họ",
+        "money: tiền"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hair/teeth fall out",
+     "note": "Rụng tóc, rụng răng.",
+     "example": {
+      "en": "My baby tooth fell out at lunch.",
+      "vi": "Răng sữa của tôi rụng lúc ăn trưa.",
+      "grammar": {
+       "structure": "Quá khứ đơn, at + thời điểm",
+       "points": [
+        "tooth: cái răng",
+        "lunch: bữa trưa"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "Fall out!",
+     "note": "Lệnh giải tán.",
+     "example": {
+      "en": "The sergeant yelled, \"Fall out!\"",
+      "vi": "Trung sĩ hô “Giải tán!”.",
+      "grammar": {
+       "structure": "Quá khứ đơn, câu trích dẫn",
+       "points": [
+        "sergeant: trung sĩ",
+        "yelled: hô, hét"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Danh từ là a falling-out: They had a falling-out.",
+    "Rơi ra khỏi cái gì thì nói fall out of the car.",
+    "Chỉ dùng trong quân đội, diễu hành. Ngược lại là fall in."
+   ],
+   "commonMistakes": [
+    "Nói “fall out to my friend”. Dùng with."
+   ],
+   "contrasts": [
+    {
+     "phrase": "fallout",
+     "difference": "Fallout viết liền là hậu quả, hoặc bụi phóng xạ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "have a falling-out",
+     "nuance": "Giận nhau."
+    },
+    {
+     "phrase": "come out",
+     "nuance": "Rụng ra."
+    },
+    {
+     "phrase": "break ranks",
+     "nuance": "Rời hàng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "make up",
+     "nuance": "Làm lành."
+    },
+    {
+     "phrase": "stay in place",
+     "nuance": "Ở yên chỗ cũ."
+    },
+    {
+     "phrase": "fall in",
+     "nuance": "Vào hàng."
+    }
+   ],
+   "collocations": [
+    "fall out with a friend",
+    "fall out over money",
+    "my hair is falling out",
+    "fall out of bed"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "fell out",
+    "falling out",
+    "falls out",
+    "fallen out",
+    "falling-out",
+    "a falling-out"
+   ],
+   "grammarNote": "Fall bất quy tắc: fall, fell, fallen."
+  },
+  "examples": [
+   {
+    "en": "The twins fell out over a grape and hired two lawyers.",
+    "vi": "Cặp sinh đôi giận nhau vì một trái nho, rồi thuê hai luật sư.",
+    "grammar": {
+     "structure": "Quá khứ đơn, over + nguyên nhân",
+     "points": [
+      "grape: trái nho",
+      "lawyers: luật sư"
+     ]
+    }
+   },
+   {
+    "en": "The witch's tooth fell out, so the apple won.",
+    "vi": "Răng mụ phù thuỷ rụng mất, vậy là quả táo thắng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "witch: phù thuỷ",
+      "apple: quả táo"
+     ]
+    }
+   },
+   {
+    "en": "I've fallen out with my scale. We don't speak until January.",
+    "vi": "Tôi giận cái cân rồi. Tới tháng giêng mới nói chuyện lại.",
+    "grammar": {
+     "structure": "Hiện tại hoàn thành, until + thời điểm",
+     "points": [
+      "scale: cái cân",
+      "January: tháng giêng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The captain yelled \"Fall out!\" and the ducks left in pairs.",
+    "vi": "Đại uý hô “Giải tán!” và đàn vịt đi ra từng cặp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, câu trích dẫn",
+     "points": [
+      "captain: đại uý",
+      "pairs: từng cặp"
+     ]
+    }
+   },
+   {
+    "en": "His hair is falling out, but his eyebrows are doing great.",
+    "vi": "Tóc anh ấy đang rụng, nhưng lông mày thì vẫn phơi phới.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, but + mệnh đề",
+     "points": [
+      "hair: tóc",
+      "eyebrows: lông mày"
+     ]
+    }
+   },
+   {
+    "en": "Did you fall out of bed, or is the floor your new boyfriend?",
+    "vi": "Bạn rớt khỏi giường hay sàn nhà là bạn trai mới vậy?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn và hiện tại đơn",
+     "points": [
+      "floor: sàn nhà",
+      "boyfriend: bạn trai"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Why did you fall out with your neighbor?",
+      "vi": "Sao bạn giận hàng xóm vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Over his rooster.",
+      "vi": "Vì con gà trống của ông ấy."
+     },
+     {
+      "speaker": "A",
+      "en": "Was it too noisy?",
+      "vi": "Nó ồn quá hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "No, it was delicious.",
+      "vi": "Không, nó ngon lắm."
+     }
+    ],
+    "grammar": {
+     "structure": "Hỏi thăm",
+     "points": [
+      "neighbor: hàng xóm",
+      "rooster: gà trống"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "They argued and stopped being friends.",
+     "hint": "Dùng They, quá khứ, last year.",
+     "sampleAnswer": "They fell out last year."
+    },
+    {
+     "prompt": "He's losing his hair because of stress.",
+     "hint": "Dùng His hair is, because of stress.",
+     "sampleAnswer": "His hair is falling out because of stress."
+    },
+    {
+     "prompt": "My keys dropped from my pocket.",
+     "hint": "Dùng My keys, of my pocket, quá khứ.",
+     "sampleAnswer": "My keys fell out of my pocket."
+    }
+   ],
+   "sampleSentences": [
+    "We fell out over something silly.",
+    "My phone keeps falling out of my pocket."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

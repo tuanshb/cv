@@ -1,0 +1,2714 @@
+[
+ {
+  "id": 34,
+  "goal": "Kể thói quen hoặc tình trạng ngày xưa mà bây giờ không còn.",
+  "before": [
+   21
+  ],
+  "next": [
+   58
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**S + used to + V nguyên mẫu**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Dạng",
+       "Cấu trúc",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "Khẳng định",
+        "S + used to + V",
+        "I **used to smoke**."
+       ],
+       [
+        "Phủ định",
+        "S + didn't use to + V",
+        "I **didn't use to like** fish."
+       ],
+       [
+        "Câu hỏi",
+        "Did + S + use to + V?",
+        "**Did** you **use to live** here?"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Sau did và didn't thì bỏ chữ d: **use to**. used to giống nhau ở mọi ngôi."
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Thói quen trong quá khứ, nay đã bỏ.**"
+     },
+     {
+      "kind": "example",
+      "en": "He **used to bite** his nails.",
+      "vi": "Hồi trước anh ấy hay cắn móng tay."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Tình trạng trong quá khứ, nay đã khác.**"
+     },
+     {
+      "kind": "example",
+      "en": "There **used to be** a park here.",
+      "vi": "Trước đây chỗ này có một công viên."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "So với **quá khứ đơn**: việc xảy ra một lần thì dùng quá khứ đơn, không dùng used to."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "used to",
+       "quá khứ đơn"
+      ],
+      "rows": [
+       [
+        "I **used to go** there every week. (lặp lại)",
+        "I **went** there last week. (một lần)"
+       ],
+       [
+        "She **used to have** long hair. (nay tóc ngắn)",
+        "She **cut** her hair in May. (một lần)"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Hay đi kèm **but now** hoặc **not anymore** để nói sự thay đổi."
+     },
+     {
+      "kind": "example",
+      "en": "I used to drink soda, **but now** I drink water.",
+      "vi": "Trước tôi uống nước ngọt, giờ tôi uống nước lọc."
+     },
+     {
+      "kind": "note",
+      "text": "Hiện tại không có dạng use to. Nói thói quen bây giờ thì dùng **usually**: I usually walk to work."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "We used to live on a farm.",
+    "vi": "Trước đây chúng tôi sống ở nông trại.",
+    "grammar": {
+     "structure": "S + used to + V",
+     "points": [
+      "bây giờ không còn sống ở đó nữa"
+     ]
+    },
+    "words": [
+     "live",
+     "farm"
+    ]
+   },
+   {
+    "en": "My grandma used to tell us stories.",
+    "vi": "Ngày xưa bà hay kể chuyện cho chúng tôi.",
+    "grammar": {
+     "structure": "S + used to + V + O + O",
+     "points": [
+      "việc lặp lại nhiều lần trong quá khứ"
+     ]
+    },
+    "words": [
+     "tell",
+     "story"
+    ]
+   },
+   {
+    "en": "Did you use to play an instrument?",
+    "vi": "Hồi trước bạn có chơi nhạc cụ nào không?",
+    "grammar": {
+     "structure": "Did + S + use to + V?",
+     "points": [
+      "có did nên viết use, không có d"
+     ]
+    },
+    "words": [
+     "play",
+     "instrument"
+    ]
+   },
+   {
+    "en": "She didn't use to eat vegetables.",
+    "vi": "Trước đây cô ấy không ăn rau.",
+    "grammar": {
+     "structure": "S + didn't + use to + V",
+     "points": [
+      "ngụ ý bây giờ cô ấy ăn rau rồi"
+     ]
+    },
+    "words": [
+     "eat",
+     "vegetable"
+    ]
+   },
+   {
+    "en": "This building used to be a hospital.",
+    "vi": "Tòa nhà này trước là bệnh viện.",
+    "grammar": {
+     "structure": "S + used to be + danh từ",
+     "points": [
+      "nói về tình trạng cũ của một nơi"
+     ]
+    },
+    "words": [
+     "building",
+     "hospital"
+    ]
+   },
+   {
+    "en": "He used to be shy, but he isn't anymore.",
+    "vi": "Trước anh ấy nhút nhát nhưng giờ thì không.",
+    "grammar": {
+     "structure": "S + used to be + tính từ, but + S + isn't anymore",
+     "points": [
+      "anymore nhấn mạnh việc không còn nữa"
+     ]
+    },
+    "words": [
+     "anymore"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I use to play soccer when I was a kid.",
+    "right": "I used to play soccer when I was a kid.",
+    "why": "Câu khẳng định phải có d: **used to**."
+   },
+   {
+    "wrong": "Did you used to live here?",
+    "right": "Did you use to live here?",
+    "why": "Sau **did** dùng use to."
+   },
+   {
+    "wrong": "I used to going to that school.",
+    "right": "I used to go to that school.",
+    "why": "Sau used to là động từ **nguyên mẫu**."
+   },
+   {
+    "wrong": "I am used to work there. (ngày xưa)",
+    "right": "I used to work there.",
+    "why": "Nói về ngày xưa thì không có **am** trước used to."
+   }
+  ],
+  "tip": "**Used to** là \"hồi xưa hay\". Gặp **did** thì chữ d ở used rơi mất.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "My dad ___ to have a mustache.",
+    "hint": "Tình trạng trong quá khứ",
+    "answers": [
+     "used"
+    ],
+    "note": "Câu khẳng định dùng **used to**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Did they ___ to be friends?",
+    "hint": "Có did ở đầu câu",
+    "answers": [
+     "use"
+    ],
+    "note": "Đã có Did nên bỏ d: **use to**."
+   },
+   {
+    "type": "fill",
+    "prompt": "There used to ___ a lake here. (be)",
+    "hint": "Động từ nguyên mẫu",
+    "answers": [
+     "be"
+    ],
+    "note": "Sau used to là động từ nguyên mẫu **be**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I ___ use to like spicy food, but now I love it.",
+    "hint": "Phủ định",
+    "answers": [
+     "didn't"
+    ],
+    "note": "Phủ định của used to là **didn't use to**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I had long hair in high school, but now it's short. (I used to...)",
+    "hint": "used to + động từ",
+    "answers": [
+     "I used to have long hair in high school.",
+     "I used to have long hair.",
+     "I used to have long hair, but now it's short."
+    ],
+    "note": "Tình trạng cũ nay đã đổi nên dùng **used to have**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "She doesn't work here anymore. (She used to...)",
+    "hint": "Trước đây có làm",
+    "answers": [
+     "She used to work here."
+    ],
+    "note": "Không còn nữa nghĩa là trước kia có: **used to work**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "He never exercised before, but now he does. (He didn't...)",
+    "hint": "didn't use to",
+    "answers": [
+     "He didn't use to exercise.",
+     "He didn't use to exercise, but now he does."
+    ],
+    "note": "never trong quá khứ đổi thành **didn't use to**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Hồi trước tôi hay đi học bằng xe đạp.",
+    "hint": "ride my bike",
+    "answers": [
+     "I used to ride my bike to school.",
+     "I used to ride a bike to school.",
+     "I used to go to school by bike.",
+     "I used to bike to school."
+    ],
+    "note": "Thói quen cũ dùng **used to + V**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Trước đây bạn có hút thuốc không?",
+    "hint": "smoke",
+    "answers": [
+     "Did you use to smoke?"
+    ],
+    "note": "Câu hỏi có **Did** nên dùng use to."
+   },
+   {
+    "type": "translate",
+    "prompt": "Trước kia họ rất nghèo.",
+    "hint": "poor",
+    "answers": [
+     "They used to be very poor.",
+     "They used to be really poor.",
+     "They used to be so poor."
+    ],
+    "note": "Tình trạng cũ dùng **used to be**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 35,
+  "goal": "Nói về trải nghiệm, việc vừa xong và việc kéo dài từ quá khứ tới giờ.",
+  "before": [
+   21,
+   31
+  ],
+  "next": [
+   56,
+   57
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**S + have / has + V3**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Dạng",
+       "I, you, we, they",
+       "He, she, it"
+      ],
+      "rows": [
+       [
+        "Khẳng định",
+        "I **have finished**.",
+        "She **has finished**."
+       ],
+       [
+        "Phủ định",
+        "I **haven't finished**.",
+        "She **hasn't finished**."
+       ],
+       [
+        "Câu hỏi",
+        "**Have** you **finished**?",
+        "**Has** she **finished**?"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "V3 của động từ thường giống dạng ed. Động từ bất quy tắc phải học thuộc: go, went, **gone**; see, saw, **seen**; do, did, **done**; eat, ate, **eaten**; be, was, **been**."
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Trải nghiệm trong đời**, không nói rõ lúc nào. Hay đi với ever, never."
+     },
+     {
+      "kind": "example",
+      "en": "**Have** you **ever been** to Hawaii?",
+      "vi": "Bạn đã bao giờ tới Hawaii chưa?"
+     },
+     {
+      "kind": "text",
+      "text": "**2. Việc vừa xong hoặc còn ảnh hưởng tới bây giờ.** Hay đi với just, already, yet."
+     },
+     {
+      "kind": "example",
+      "en": "I**'ve lost** my wallet. I can't pay.",
+      "vi": "Tôi mất ví rồi. Tôi không trả tiền được."
+     },
+     {
+      "kind": "text",
+      "text": "**3. Việc bắt đầu trong quá khứ và vẫn còn tới giờ**, với since, for."
+     },
+     {
+      "kind": "example",
+      "en": "We **have lived** here **for** ten years.",
+      "vi": "Chúng tôi sống ở đây được mười năm rồi."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "table",
+      "head": [
+       "Từ",
+       "Nghĩa",
+       "Vị trí"
+      ],
+      "rows": [
+       [
+        "**just**",
+        "vừa mới",
+        "sau have"
+       ],
+       [
+        "**already**",
+        "đã, rồi",
+        "sau have hoặc cuối câu"
+       ],
+       [
+        "**yet**",
+        "chưa",
+        "cuối câu hỏi, câu phủ định"
+       ],
+       [
+        "**since** + mốc",
+        "kể từ",
+        "since 2015, since Monday"
+       ],
+       [
+        "**for** + khoảng thời gian",
+        "được bao lâu",
+        "for two hours"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "**So với quá khứ đơn:** nói rõ thời điểm như yesterday, last year, in 2010 thì phải dùng quá khứ đơn."
+     },
+     {
+      "kind": "example",
+      "en": "I **saw** that movie last week.",
+      "vi": "Tôi xem phim đó tuần trước."
+     },
+     {
+      "kind": "note",
+      "text": "Người Mỹ khi nói thường dùng quá khứ đơn với just, already, yet: Did you eat yet? Đi thi thì nên dùng hiện tại hoàn thành."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "I have never eaten snails.",
+    "vi": "Tôi chưa ăn ốc bao giờ.",
+    "grammar": {
+     "structure": "S + have + never + V3 + O",
+     "points": [
+      "never đứng giữa have và V3",
+      "eaten là V3 của eat"
+     ]
+    },
+    "words": [
+     "never",
+     "eat"
+    ]
+   },
+   {
+    "en": "She has just left the office.",
+    "vi": "Cô ấy vừa rời văn phòng.",
+    "grammar": {
+     "structure": "S + has + just + V3 + O",
+     "points": [
+      "just cho biết việc mới xảy ra"
+     ]
+    },
+    "words": [
+     "leave",
+     "office"
+    ]
+   },
+   {
+    "en": "Have you finished your report yet?",
+    "vi": "Bạn làm xong báo cáo chưa?",
+    "grammar": {
+     "structure": "Have + S + V3 + O + yet?",
+     "points": [
+      "yet đứng cuối câu hỏi, nghĩa là chưa"
+     ]
+    },
+    "words": [
+     "finish",
+     "report"
+    ]
+   },
+   {
+    "en": "He has worked here since 2018.",
+    "vi": "Anh ấy làm ở đây từ năm 2018.",
+    "grammar": {
+     "structure": "S + has + V3 + since + mốc thời gian",
+     "points": [
+      "2018 là một mốc nên dùng since",
+      "bây giờ anh ấy vẫn làm"
+     ]
+    },
+    "words": [
+     "work"
+    ]
+   },
+   {
+    "en": "I've known her for a long time.",
+    "vi": "Tôi quen cô ấy lâu rồi.",
+    "grammar": {
+     "structure": "S + have + V3 + O + for + khoảng thời gian",
+     "points": [
+      "a long time là khoảng thời gian nên dùng for"
+     ]
+    },
+    "words": [
+     "know",
+     "long"
+    ]
+   },
+   {
+    "en": "We've already bought the tickets.",
+    "vi": "Chúng tôi mua vé rồi.",
+    "grammar": {
+     "structure": "S + have + already + V3 + O",
+     "points": [
+      "already nhấn mạnh việc đã xong"
+     ]
+    },
+    "words": [
+     "already",
+     "buy",
+     "ticket"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I have seen him yesterday.",
+    "right": "I saw him yesterday.",
+    "why": "Có **yesterday** thì dùng quá khứ đơn."
+   },
+   {
+    "wrong": "She has went home.",
+    "right": "She has gone home.",
+    "why": "Sau has là **V3**: gone, không phải went."
+   },
+   {
+    "wrong": "I live here since 2020.",
+    "right": "I have lived here since 2020.",
+    "why": "Việc kéo dài từ quá khứ tới giờ thì dùng **have lived**."
+   },
+   {
+    "wrong": "He has been sick since three days.",
+    "right": "He has been sick for three days.",
+    "why": "Khoảng thời gian đi với **for**."
+   }
+  ],
+  "tip": "Có **thời điểm rõ** thì quá khứ đơn. Không nói lúc nào hoặc **còn tới giờ** thì have + V3.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "They have been married ___ 1995.",
+    "hint": "1995 là một mốc",
+    "answers": [
+     "since"
+    ],
+    "note": "Mốc thời gian đi với **since**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I haven't had breakfast ___.",
+    "hint": "Chưa",
+    "answers": [
+     "yet"
+    ],
+    "note": "Câu phủ định dùng **yet** ở cuối."
+   },
+   {
+    "type": "fill",
+    "prompt": "___ Sara ever ridden a horse?",
+    "hint": "Chủ ngữ là một người",
+    "answers": [
+     "Has"
+    ],
+    "note": "Sara là số ít nên dùng **Has**."
+   },
+   {
+    "type": "fill",
+    "prompt": "He has ___ three books. (write)",
+    "hint": "V3 của write",
+    "answers": [
+     "written"
+    ],
+    "note": "write, wrote, **written**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I moved to Chicago in May. I still live there. (I have lived...)",
+    "hint": "since + mốc",
+    "answers": [
+     "I have lived in Chicago since May.",
+     "I have lived there since May."
+    ],
+    "note": "Việc còn tới giờ nên dùng **have lived ... since**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "This is my first time eating sushi. (I have never...)",
+    "hint": "never + V3 + before",
+    "answers": [
+     "I have never eaten sushi before.",
+     "I have never eaten sushi.",
+     "I have never had sushi before.",
+     "I have never tried sushi before."
+    ],
+    "note": "Lần đầu tiên nghĩa là trước đó **chưa bao giờ**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "We met five years ago. (We have known each other...)",
+    "hint": "for + khoảng thời gian",
+    "answers": [
+     "We have known each other for five years."
+    ],
+    "note": "five years là khoảng thời gian nên dùng **for**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi vừa ăn trưa xong.",
+    "hint": "just, lunch",
+    "answers": [
+     "I have just had lunch.",
+     "I have just eaten lunch.",
+     "I just had lunch.",
+     "I just ate lunch.",
+     "I have just finished lunch."
+    ],
+    "note": "Việc vừa xong dùng **have just + V3**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Bạn đã bao giờ gặp người nổi tiếng chưa?",
+    "hint": "ever, famous person",
+    "answers": [
+     "Have you ever met a famous person?",
+     "Have you ever met someone famous?",
+     "Have you ever met a celebrity?",
+     "Have you ever seen a famous person?"
+    ],
+    "note": "Trải nghiệm dùng **Have you ever + V3**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Anh ấy vẫn chưa gọi cho tôi.",
+    "hint": "call, yet",
+    "answers": [
+     "He hasn't called me yet.",
+     "He still hasn't called me."
+    ],
+    "note": "Chưa thì dùng **hasn't ... yet**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 36,
+  "goal": "Chia động từ đúng với chủ ngữ, kể cả khi chủ ngữ dài.",
+  "before": [
+   9,
+   22,
+   24
+  ],
+  "next": [
+   59
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**chủ ngữ số ít + V-s / is / has. chủ ngữ số nhiều + V / are / have**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Chủ ngữ",
+       "Động từ",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "he, she, it, một người, một vật",
+        "số ít",
+        "The dog **barks**."
+       ],
+       [
+        "you, we, they, nhiều người, nhiều vật",
+        "số nhiều",
+        "The dogs **bark**."
+       ],
+       [
+        "danh từ không đếm được",
+        "số ít",
+        "The water **is** cold."
+       ],
+       [
+        "A **and** B",
+        "số nhiều",
+        "Joe and Kim **are** here."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Tìm danh từ chính.** Phần đứng sau of, in, with, on không quyết định động từ."
+     },
+     {
+      "kind": "example",
+      "en": "The **boxes** on the table **are** empty.",
+      "vi": "Mấy cái hộp trên bàn trống không."
+     },
+     {
+      "kind": "text",
+      "text": "**2. everyone, someone, nobody, each, every** đi với số ít."
+     },
+     {
+      "kind": "example",
+      "en": "**Everyone** in the family **likes** cheese.",
+      "vi": "Cả nhà ai cũng thích phô mai."
+     },
+     {
+      "kind": "text",
+      "text": "**3. V-ing làm chủ ngữ** đi với số ít."
+     },
+     {
+      "kind": "example",
+      "en": "**Swimming is** good exercise.",
+      "vi": "Bơi là cách tập thể dục tốt."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Từ có s nhưng là số ít: **news, math, physics, the United States**."
+     },
+     {
+      "kind": "example",
+      "en": "**Physics is** my worst subject.",
+      "vi": "Vật lý là môn tôi học kém nhất."
+     },
+     {
+      "kind": "text",
+      "text": "Từ luôn là số nhiều: **people, police, pants, glasses, clothes**."
+     },
+     {
+      "kind": "example",
+      "en": "The **police are** outside.",
+      "vi": "Cảnh sát đang ở ngoài kia."
+     },
+     {
+      "kind": "text",
+      "text": "Khoảng thời gian, số tiền, khoảng cách tính là **một khối**, đi với số ít."
+     },
+     {
+      "kind": "example",
+      "en": "**Ten dollars is** too much for a coffee.",
+      "vi": "Mười đô là quá đắt cho một ly cà phê."
+     },
+     {
+      "kind": "note",
+      "text": "Người Mỹ coi **team, family, company** là số ít: My family **is** big."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "My brother and I share a room.",
+    "vi": "Anh trai tôi và tôi ở chung phòng.",
+    "grammar": {
+     "structure": "A + and + I + V",
+     "points": [
+      "hai người nối bằng and là số nhiều nên share không thêm s"
+     ]
+    },
+    "words": [
+     "brother",
+     "share",
+     "room"
+    ]
+   },
+   {
+    "en": "The color of these walls is ugly.",
+    "vi": "Màu của mấy bức tường này xấu quá.",
+    "grammar": {
+     "structure": "S (số ít) + of + danh từ số nhiều + is",
+     "points": [
+      "chủ ngữ chính là color, không phải walls"
+     ]
+    },
+    "words": [
+     "color",
+     "wall"
+    ]
+   },
+   {
+    "en": "People need friends.",
+    "vi": "Con người cần bạn bè.",
+    "grammar": {
+     "structure": "S (số nhiều) + V",
+     "points": [
+      "people là số nhiều nên need không thêm s"
+     ]
+    },
+    "words": [
+     "people",
+     "need",
+     "friend"
+    ]
+   },
+   {
+    "en": "My jeans are still wet.",
+    "vi": "Quần jean của tôi vẫn còn ướt.",
+    "grammar": {
+     "structure": "S + are + tính từ",
+     "points": [
+      "jeans luôn là số nhiều dù chỉ có một chiếc"
+     ]
+    },
+    "words": [
+     "wet"
+    ]
+   },
+   {
+    "en": "Each student gets a free book.",
+    "vi": "Mỗi học sinh được một quyển sách miễn phí.",
+    "grammar": {
+     "structure": "Each + danh từ số ít + V-s",
+     "points": [
+      "each luôn đi với số ít"
+     ]
+    },
+    "words": [
+     "student",
+     "free",
+     "book"
+    ]
+   },
+   {
+    "en": "Two hours is enough time.",
+    "vi": "Hai tiếng là đủ.",
+    "grammar": {
+     "structure": "khoảng thời gian + is",
+     "points": [
+      "coi hai tiếng là một khối thời gian nên dùng is"
+     ]
+    },
+    "words": [
+     "hour",
+     "enough",
+     "time"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "My friend and his wife lives in Dallas.",
+    "right": "My friend and his wife live in Dallas.",
+    "why": "Hai người nối bằng **and** là số nhiều."
+   },
+   {
+    "wrong": "Everybody know the truth.",
+    "right": "Everybody knows the truth.",
+    "why": "**everybody** đi với động từ số ít."
+   },
+   {
+    "wrong": "The people is waiting.",
+    "right": "The people are waiting.",
+    "why": "**people** là số nhiều."
+   },
+   {
+    "wrong": "The price of the tickets are high.",
+    "right": "The price of the tickets is high.",
+    "why": "Chủ ngữ chính là **price**, số ít."
+   }
+  ],
+  "tip": "Che phần đứng sau **of, in, with** lại, rồi chia động từ theo danh từ còn thấy.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "Math ___ easy for her.",
+    "hint": "Môn học, tận cùng s, hiện tại",
+    "answers": [
+     "is"
+    ],
+    "note": "Tên môn học là số ít nên dùng **is**."
+   },
+   {
+    "type": "fill",
+    "prompt": "The students in this class ___ from ten countries. (come)",
+    "hint": "Chủ ngữ chính là students",
+    "answers": [
+     "come"
+    ],
+    "note": "Chủ ngữ chính là **students**, số nhiều."
+   },
+   {
+    "type": "fill",
+    "prompt": "Nobody ___ to do the dishes. (want)",
+    "hint": "nobody là số ít",
+    "answers": [
+     "wants"
+    ],
+    "note": "**nobody** đi với động từ thêm s."
+   },
+   {
+    "type": "fill",
+    "prompt": "Where ___ my pants?",
+    "hint": "pants luôn là số nhiều, hiện tại",
+    "answers": [
+     "are"
+    ],
+    "note": "**pants** luôn đi với are."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "It is fun to cook. (Cooking...)",
+    "hint": "V-ing làm chủ ngữ",
+    "answers": [
+     "Cooking is fun."
+    ],
+    "note": "V-ing làm chủ ngữ thì dùng **is**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Lily has a cold. Her sister has a cold, too. (Lily and her sister...)",
+    "hint": "Hai người nối bằng and",
+    "answers": [
+     "Lily and her sister have colds.",
+     "Lily and her sister have a cold.",
+     "Lily and her sister both have colds.",
+     "Lily and her sister both have a cold."
+    ],
+    "note": "Hai người thì has đổi thành **have**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "All of the rooms have a TV. (Every room...)",
+    "hint": "Đổi sang số ít",
+    "answers": [
+     "Every room has a TV."
+    ],
+    "note": "**every** đi với has."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tin tức hôm nay rất buồn.",
+    "hint": "news, sad",
+    "answers": [
+     "The news today is very sad.",
+     "Today's news is very sad.",
+     "The news is very sad today.",
+     "The news today is so sad.",
+     "Today's news is so sad."
+    ],
+    "note": "**news** là số ít nên dùng is."
+   },
+   {
+    "type": "translate",
+    "prompt": "Một trong các con tôi bị ốm.",
+    "hint": "one of my kids",
+    "answers": [
+     "One of my kids is sick.",
+     "One of my children is sick."
+    ],
+    "note": "Chủ ngữ chính là **one** nên dùng is."
+   },
+   {
+    "type": "translate",
+    "prompt": "Kính của tôi ở đâu?",
+    "hint": "glasses",
+    "answers": [
+     "Where are my glasses?"
+    ],
+    "note": "**glasses** luôn đi với are."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 37,
+  "goal": "Biết sau động từ nào dùng to V, sau động từ nào dùng V-ing.",
+  "before": [
+   18
+  ],
+  "next": [
+   45,
+   60,
+   61
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**V + to V / V + V-ing**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Đi với to V",
+       "Đi với V-ing",
+       "Đi với cả hai"
+      ],
+      "rows": [
+       [
+        "want, need, hope",
+        "enjoy, finish, keep",
+        "like, love, hate"
+       ],
+       [
+        "decide, plan, agree",
+        "avoid, mind, quit",
+        "start, begin"
+       ],
+       [
+        "learn, promise, offer",
+        "practice, suggest, miss",
+        "continue"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Nhóm to V** thường nói về việc chưa làm, hướng tới tương lai."
+     },
+     {
+      "kind": "example",
+      "en": "She **decided to quit** her job.",
+      "vi": "Cô ấy quyết định nghỉ việc."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Nhóm V-ing** thường nói về việc đang làm hoặc đã làm."
+     },
+     {
+      "kind": "example",
+      "en": "I **enjoy cooking** for friends.",
+      "vi": "Tôi thích nấu ăn cho bạn bè."
+     },
+     {
+      "kind": "text",
+      "text": "**3. Sau giới từ luôn là V-ing.**"
+     },
+     {
+      "kind": "example",
+      "en": "He is good **at fixing** cars.",
+      "vi": "Anh ấy sửa xe giỏi."
+     },
+     {
+      "kind": "text",
+      "text": "**4. Sau tính từ thường là to V.**"
+     },
+     {
+      "kind": "example",
+      "en": "It's **hard to say** goodbye.",
+      "vi": "Thật khó nói lời tạm biệt."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**V-ing làm chủ ngữ** được coi là số ít."
+     },
+     {
+      "kind": "example",
+      "en": "**Smoking is** bad for you.",
+      "vi": "Hút thuốc có hại cho bạn."
+     },
+     {
+      "kind": "text",
+      "text": "Phủ định thì đặt **not** ngay trước: decide **not to go**, enjoy **not working**."
+     },
+     {
+      "kind": "note",
+      "text": "**like to V** và **like V-ing** gần như cùng nghĩa trong tiếng Mỹ: I like to read và I like reading."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "I want to learn how to drive.",
+    "vi": "Tôi muốn học lái xe.",
+    "grammar": {
+     "structure": "S + want + to V",
+     "points": [
+      "want luôn đi với to V",
+      "how to V nghĩa là cách làm gì"
+     ]
+    },
+    "words": [
+     "want",
+     "learn",
+     "drive"
+    ]
+   },
+   {
+    "en": "Do you mind waiting a few minutes?",
+    "vi": "Bạn chờ vài phút được không?",
+    "grammar": {
+     "structure": "Do you mind + V-ing?",
+     "points": [
+      "mind đi với V-ing",
+      "trả lời đồng ý là No, not at all"
+     ]
+    },
+    "words": [
+     "mind",
+     "wait",
+     "minute"
+    ]
+   },
+   {
+    "en": "We hope to see you soon.",
+    "vi": "Chúng tôi mong sớm gặp bạn.",
+    "grammar": {
+     "structure": "S + hope + to V",
+     "points": [
+      "hope hướng tới tương lai nên đi với to V"
+     ]
+    },
+    "words": [
+     "hope",
+     "see",
+     "soon"
+    ]
+   },
+   {
+    "en": "Finding a good job takes time.",
+    "vi": "Tìm được việc tốt cần có thời gian.",
+    "grammar": {
+     "structure": "V-ing + O + V-s",
+     "points": [
+      "cả cụm finding a good job là chủ ngữ số ít nên takes có s"
+     ]
+    },
+    "words": [
+     "find",
+     "job",
+     "time"
+    ]
+   },
+   {
+    "en": "It's nice to meet you.",
+    "vi": "Rất vui được gặp bạn.",
+    "grammar": {
+     "structure": "It's + tính từ + to V",
+     "points": [
+      "sau tính từ nice dùng to V"
+     ]
+    },
+    "words": [
+     "nice",
+     "meet"
+    ]
+   },
+   {
+    "en": "Thank you for helping me today.",
+    "vi": "Cảm ơn bạn đã giúp tôi hôm nay.",
+    "grammar": {
+     "structure": "Thank you for + V-ing",
+     "points": [
+      "sau giới từ for là V-ing"
+     ]
+    },
+    "words": [
+     "thank",
+     "help",
+     "today"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I enjoy to watch old movies.",
+    "right": "I enjoy watching old movies.",
+    "why": "**enjoy** đi với V-ing."
+   },
+   {
+    "wrong": "He wants going home.",
+    "right": "He wants to go home.",
+    "why": "**want** đi với to V."
+   },
+   {
+    "wrong": "She is afraid of fly.",
+    "right": "She is afraid of flying.",
+    "why": "Sau giới từ **of** là V-ing."
+   },
+   {
+    "wrong": "Learn English is fun.",
+    "right": "Learning English is fun.",
+    "why": "Động từ làm chủ ngữ phải thêm **ing**."
+   }
+  ],
+  "tip": "Việc **chưa làm** thì **to V**. Việc **đang, đã làm** thì **V-ing**. Sau **giới từ** luôn V-ing.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "They agreed ___ us some money. (lend)",
+    "hint": "agree đi với gì?",
+    "answers": [
+     "to lend"
+    ],
+    "note": "**agree** đi với to V."
+   },
+   {
+    "type": "fill",
+    "prompt": "Have you finished ___ your room? (clean)",
+    "hint": "finish đi với gì?",
+    "answers": [
+     "cleaning"
+    ],
+    "note": "**finish** đi với V-ing."
+   },
+   {
+    "type": "fill",
+    "prompt": "He left without ___ goodbye. (say)",
+    "hint": "Sau giới từ",
+    "answers": [
+     "saying"
+    ],
+    "note": "Sau giới từ **without** là V-ing."
+   },
+   {
+    "type": "fill",
+    "prompt": "It's important ___ enough water. (drink)",
+    "hint": "Sau tính từ",
+    "answers": [
+     "to drink"
+    ],
+    "note": "Sau tính từ dùng **to V**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "It is fun to travel with friends. (Traveling...)",
+    "hint": "V-ing làm chủ ngữ",
+    "answers": [
+     "Traveling with friends is fun."
+    ],
+    "note": "V-ing làm chủ ngữ thì đi với **is**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "He said, \"I will pay you back.\" (He promised...)",
+    "hint": "promise + to V",
+    "answers": [
+     "He promised to pay me back."
+    ],
+    "note": "**promise** đi với to V."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "She doesn't smoke anymore. (She quit...)",
+    "hint": "quit + V-ing",
+    "answers": [
+     "She quit smoking."
+    ],
+    "note": "**quit** đi với V-ing."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi định học đại học ở Mỹ.",
+    "hint": "plan, college, the US",
+    "answers": [
+     "I plan to go to college in the US.",
+     "I plan to go to college in America.",
+     "I plan to study at a college in the US.",
+     "I plan to attend college in the US."
+    ],
+    "note": "**plan** đi với to V."
+   },
+   {
+    "type": "translate",
+    "prompt": "Anh ấy cứ hỏi tôi mãi câu đó.",
+    "hint": "keep, that question",
+    "answers": [
+     "He keeps asking me that question.",
+     "He keeps asking me the same question.",
+     "He kept asking me that question."
+    ],
+    "note": "**keep** đi với V-ing, nghĩa là cứ làm mãi."
+   },
+   {
+    "type": "translate",
+    "prompt": "Bơi lội rất tốt cho tim.",
+    "hint": "swimming, heart",
+    "answers": [
+     "Swimming is very good for your heart.",
+     "Swimming is good for your heart.",
+     "Swimming is very good for the heart.",
+     "Swimming is good for the heart.",
+     "Swimming is great for your heart."
+    ],
+    "note": "**V-ing** làm chủ ngữ, động từ số ít."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 38,
+  "goal": "Nói việc được làm, bị làm mà không cần nêu ai làm.",
+  "before": [
+   9,
+   21,
+   35
+  ],
+  "next": [
+   62,
+   63
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**S + be + V3 (+ by ...)**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Thì",
+       "Chủ động",
+       "Bị động"
+      ],
+      "rows": [
+       [
+        "hiện tại đơn",
+        "They **clean** the room every day.",
+        "The room **is cleaned** every day."
+       ],
+       [
+        "quá khứ đơn",
+        "They **cleaned** the room.",
+        "The room **was cleaned**."
+       ],
+       [
+        "phủ định",
+        "They **didn't clean** it.",
+        "It **wasn't cleaned**."
+       ],
+       [
+        "câu hỏi",
+        "**Did** they **clean** it?",
+        "**Was** it **cleaned**?"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Tân ngữ của câu chủ động trở thành chủ ngữ của câu bị động. **be** mang thì, động từ chính luôn ở V3."
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Không biết hoặc không cần nói ai làm.**"
+     },
+     {
+      "kind": "example",
+      "en": "My car **was stolen** last night.",
+      "vi": "Đêm qua xe tôi bị lấy trộm."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Nói về quy trình, sự thật chung.**"
+     },
+     {
+      "kind": "example",
+      "en": "Coffee **is grown** in Brazil.",
+      "vi": "Cà phê được trồng ở Brazil."
+     },
+     {
+      "kind": "text",
+      "text": "**3. Muốn nêu người làm thì thêm by.**"
+     },
+     {
+      "kind": "example",
+      "en": "This song **was written by** my friend.",
+      "vi": "Bài hát này do bạn tôi viết."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Tiếng Việt có hai từ \"được\" và \"bị\", tiếng Anh dùng chung một cấu trúc."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Tiếng Việt",
+       "Tiếng Anh"
+      ],
+      "rows": [
+       [
+        "Tôi **được** mời.",
+        "I **was invited**."
+       ],
+       [
+        "Tôi **bị** phạt.",
+        "I **was punished**."
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Cụm hay gặp: **be born** (sinh ra), **be made of** (làm bằng), **be called** (được gọi là)."
+     },
+     {
+      "kind": "example",
+      "en": "This ring **is made of** gold.",
+      "vi": "Chiếc nhẫn này làm bằng vàng."
+     },
+     {
+      "kind": "note",
+      "text": "Động từ không có tân ngữ thì không có bị động: happen, arrive, die, sleep. Nói **It happened**, không nói It was happened."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "English is spoken in many countries.",
+    "vi": "Tiếng Anh được nói ở nhiều nước.",
+    "grammar": {
+     "structure": "S + is + V3 + nơi chốn",
+     "points": [
+      "không cần nói ai nói nên bỏ by people",
+      "spoken là V3 của speak"
+     ]
+    },
+    "words": [
+     "speak",
+     "country"
+    ]
+   },
+   {
+    "en": "The letter was sent yesterday.",
+    "vi": "Lá thư được gửi hôm qua.",
+    "grammar": {
+     "structure": "S + was + V3 + thời gian",
+     "points": [
+      "sent là V3 của send",
+      "yesterday nên dùng was"
+     ]
+    },
+    "words": [
+     "letter",
+     "send"
+    ]
+   },
+   {
+    "en": "These shoes are made in Italy.",
+    "vi": "Đôi giày này sản xuất ở Ý.",
+    "grammar": {
+     "structure": "S + are + V3 + in + nơi chốn",
+     "points": [
+      "shoes số nhiều nên dùng are"
+     ]
+    },
+    "words": [
+     "shoe",
+     "make"
+    ]
+   },
+   {
+    "en": "Were you invited to the wedding?",
+    "vi": "Bạn có được mời dự đám cưới không?",
+    "grammar": {
+     "structure": "Were + S + V3 + to + danh từ?",
+     "points": [
+      "đưa were lên trước you để hỏi"
+     ]
+    },
+    "words": [
+     "invite",
+     "wedding"
+    ]
+   },
+   {
+    "en": "The window was broken by a ball.",
+    "vi": "Cửa sổ bị một quả bóng làm vỡ.",
+    "grammar": {
+     "structure": "S + was + V3 + by + danh từ",
+     "points": [
+      "by nêu thứ gây ra việc đó"
+     ]
+    },
+    "words": [
+     "window",
+     "break",
+     "ball"
+    ]
+   },
+   {
+    "en": "I was born in a small village.",
+    "vi": "Tôi sinh ra ở một ngôi làng nhỏ.",
+    "grammar": {
+     "structure": "S + was + born + nơi chốn",
+     "points": [
+      "luôn dùng quá khứ was born, không nói am born"
+     ]
+    },
+    "words": [
+     "born",
+     "village"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "The house built in 1950.",
+    "right": "The house was built in 1950.",
+    "why": "Câu bị động phải có **was**."
+   },
+   {
+    "wrong": "The food is cook every morning.",
+    "right": "The food is cooked every morning.",
+    "why": "Sau **is** phải là V3: cooked."
+   },
+   {
+    "wrong": "The accident was happened at night.",
+    "right": "The accident happened at night.",
+    "why": "**happen** không có dạng bị động."
+   },
+   {
+    "wrong": "I am born in Vietnam.",
+    "right": "I was born in Vietnam.",
+    "why": "Việc sinh ra đã qua nên dùng **was born**."
+   }
+  ],
+  "tip": "Hai mảnh: **be** (chia thì) + **V3** (không đổi).",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "The new school ___ opened in 2022.",
+    "hint": "Quá khứ, số ít",
+    "answers": [
+     "was"
+    ],
+    "note": "Năm 2022 là quá khứ nên dùng **was**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Milk ___ kept in the fridge.",
+    "hint": "Sự thật chung ở hiện tại",
+    "answers": [
+     "is"
+    ],
+    "note": "Sự thật chung và milk là số ít nên dùng **is**."
+   },
+   {
+    "type": "fill",
+    "prompt": "These photos were ___ by my uncle. (take)",
+    "hint": "V3 của take",
+    "answers": [
+     "taken"
+    ],
+    "note": "take, took, **taken**."
+   },
+   {
+    "type": "fill",
+    "prompt": "The toys are made ___ wood.",
+    "hint": "Làm bằng chất liệu",
+    "answers": [
+     "of"
+    ],
+    "note": "Chất liệu còn nhận ra được thì dùng **made of**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Someone found my dog in the park. (My dog...)",
+    "hint": "was + V3",
+    "answers": [
+     "My dog was found in the park."
+    ],
+    "note": "V3 của find là **found**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "They sell fresh bread here. (Fresh bread...)",
+    "hint": "is + V3",
+    "answers": [
+     "Fresh bread is sold here."
+    ],
+    "note": "V3 của sell là **sold**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Mark Twain wrote this book. (This book...)",
+    "hint": "was + V3 + by",
+    "answers": [
+     "This book was written by Mark Twain."
+    ],
+    "note": "Người làm đứng sau **by**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Phòng này được dọn mỗi ngày.",
+    "hint": "clean",
+    "answers": [
+     "This room is cleaned every day.",
+     "The room is cleaned every day."
+    ],
+    "note": "Việc lặp lại ở hiện tại nên dùng **is cleaned**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Anh trai tôi bị sa thải tháng trước.",
+    "hint": "fire",
+    "answers": [
+     "My brother was fired last month.",
+     "My older brother was fired last month.",
+     "My brother got fired last month.",
+     "My brother was laid off last month."
+    ],
+    "note": "Bị ở quá khứ dùng **was + V3**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Cây cầu này được xây khi nào?",
+    "hint": "when, build",
+    "answers": [
+     "When was this bridge built?",
+     "When was the bridge built?"
+    ],
+    "note": "Từ hỏi đứng đầu, rồi **was + chủ ngữ + V3**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 39,
+  "goal": "Dùng đúng các giới từ và cụm giới từ hay gặp trong đời sống.",
+  "before": [
+   11,
+   12
+  ],
+  "next": [
+   64
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**giới từ + danh từ / đại từ / V-ing**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Giới từ",
+       "Nghĩa",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "**to**",
+        "tới, đến",
+        "go **to** the bank"
+       ],
+       [
+        "**from ... to**",
+        "từ ... tới",
+        "**from** 9 **to** 5"
+       ],
+       [
+        "**with, without**",
+        "với, không có",
+        "tea **with** milk"
+       ],
+       [
+        "**for**",
+        "cho, để, trong khoảng",
+        "a gift **for** you"
+       ],
+       [
+        "**about**",
+        "về",
+        "a book **about** cats"
+       ],
+       [
+        "**by**",
+        "bằng (phương tiện), trước lúc",
+        "**by** car, **by** Friday"
+       ],
+       [
+        "**during**",
+        "trong suốt",
+        "**during** the show"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Hướng di chuyển**: to, into, out of, through, across, along, past."
+     },
+     {
+      "kind": "example",
+      "en": "We walked **through** the park.",
+      "vi": "Chúng tôi đi bộ xuyên qua công viên."
+     },
+     {
+      "kind": "example",
+      "en": "The cat jumped **into** the box.",
+      "vi": "Con mèo nhảy vào trong hộp."
+     },
+     {
+      "kind": "text",
+      "text": "**2. by và with.** by đi với phương tiện, cách làm. with đi với dụng cụ cầm tay."
+     },
+     {
+      "kind": "example",
+      "en": "I cut the bread **with** a knife.",
+      "vi": "Tôi cắt bánh mì bằng dao."
+     },
+     {
+      "kind": "text",
+      "text": "**3. for và during.** for đi với số đo thời gian, during đi với tên một sự việc."
+     },
+     {
+      "kind": "example",
+      "en": "I slept **for** two hours **during** the flight.",
+      "vi": "Tôi ngủ hai tiếng trong chuyến bay."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Một số cụm cố định cần thuộc."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Cụm",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "**on time**",
+        "đúng giờ"
+       ],
+       [
+        "**in time**",
+        "kịp giờ"
+       ],
+       [
+        "**on foot**",
+        "đi bộ"
+       ],
+       [
+        "**by mistake**",
+        "do nhầm lẫn"
+       ],
+       [
+        "**on purpose**",
+        "cố ý"
+       ],
+       [
+        "**for example**",
+        "ví dụ"
+       ],
+       [
+        "**in a hurry**",
+        "đang vội"
+       ]
+      ]
+     },
+     {
+      "kind": "example",
+      "en": "I took your coat **by mistake**.",
+      "vi": "Tôi cầm nhầm áo khoác của bạn."
+     },
+     {
+      "kind": "note",
+      "text": "**home, here, there** không cần to: go **home**, come **here**. Riêng **school, work, bed** thì cần to: go **to** work."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'm calling about the apartment.",
+    "vi": "Tôi gọi để hỏi về căn hộ.",
+    "grammar": {
+     "structure": "S + be + V-ing + about + O",
+     "points": [
+      "about nêu chủ đề của cuộc gọi"
+     ]
+    },
+    "words": [
+     "call",
+     "apartment"
+    ]
+   },
+   {
+    "en": "She goes to school by bike.",
+    "vi": "Cô ấy đi học bằng xe đạp.",
+    "grammar": {
+     "structure": "S + V + to + nơi chốn + by + phương tiện",
+     "points": [
+      "sau by không có a hay the"
+     ]
+    },
+    "words": [
+     "school",
+     "bike"
+    ]
+   },
+   {
+    "en": "Please finish this by Monday.",
+    "vi": "Làm ơn làm xong việc này trước thứ Hai.",
+    "grammar": {
+     "structure": "V + O + by + mốc thời gian",
+     "points": [
+      "by nghĩa là muộn nhất là lúc đó",
+      "until nghĩa là kéo dài cho tới lúc đó"
+     ]
+    },
+    "words": [
+     "finish",
+     "Monday"
+    ]
+   },
+   {
+    "en": "He ran across the street.",
+    "vi": "Cậu ấy chạy qua đường.",
+    "grammar": {
+     "structure": "S + V2 + across + O",
+     "points": [
+      "across là băng từ bên này sang bên kia"
+     ]
+    },
+    "words": [
+     "run",
+     "street"
+    ]
+   },
+   {
+    "en": "I can't live without music.",
+    "vi": "Tôi không thể sống thiếu âm nhạc.",
+    "grammar": {
+     "structure": "S + can't + V + without + O",
+     "points": [
+      "without ngược nghĩa với with"
+     ]
+    },
+    "words": [
+     "live",
+     "music"
+    ]
+   },
+   {
+    "en": "Nobody talked during the exam.",
+    "vi": "Không ai nói chuyện trong giờ thi.",
+    "grammar": {
+     "structure": "S + V-ed + during + danh từ",
+     "points": [
+      "exam là một sự việc nên dùng during, không dùng while"
+     ]
+    },
+    "words": [
+     "nobody",
+     "talk",
+     "exam"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I go to home at six.",
+    "right": "I go home at six.",
+    "why": "**home** không đi với to."
+   },
+   {
+    "wrong": "He opened the can by a knife.",
+    "right": "He opened the can with a knife.",
+    "why": "Dụng cụ cầm tay đi với **with**."
+   },
+   {
+    "wrong": "She called me while dinner.",
+    "right": "She called me during dinner.",
+    "why": "Trước danh từ dùng **during**."
+   },
+   {
+    "wrong": "We go to work by foot.",
+    "right": "We go to work on foot.",
+    "why": "Đi bộ là **on foot**."
+   }
+  ],
+  "tip": "**by** phương tiện, **with** dụng cụ, **on** foot là ngoại lệ.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "He works ___ nine to five.",
+    "hint": "Mốc bắt đầu",
+    "answers": [
+     "from"
+    ],
+    "note": "Cặp từ ... tới là **from ... to**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I broke your cup, but I didn't do it on ___.",
+    "hint": "Cố ý",
+    "answers": [
+     "purpose"
+    ],
+    "note": "Cố ý là **on purpose**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Come ___ the house. It's cold outside.",
+    "hint": "Đi vào bên trong",
+    "answers": [
+     "into",
+     "in",
+     "inside"
+    ],
+    "note": "Di chuyển vào bên trong dùng **into**."
+   },
+   {
+    "type": "fill",
+    "prompt": "This is a movie ___ a lost dog.",
+    "hint": "Nói về",
+    "answers": [
+     "about"
+    ],
+    "note": "Chủ đề của phim dùng **about**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "We flew to Miami. (We went to Miami...)",
+    "hint": "by + phương tiện",
+    "answers": [
+     "We went to Miami by plane.",
+     "We went to Miami by air."
+    ],
+    "note": "Phương tiện đi với **by**, không có a hay the."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "She drinks coffee, but she doesn't add sugar. (She drinks coffee without...)",
+    "hint": "without + danh từ",
+    "answers": [
+     "She drinks coffee without sugar."
+    ],
+    "note": "Không có đường là **without sugar**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The train arrived at 8:00, just as planned. (The train arrived on...)",
+    "hint": "Đúng giờ",
+    "answers": [
+     "The train arrived on time."
+    ],
+    "note": "Đúng như lịch là **on time**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Món quà này dành cho mẹ tôi.",
+    "hint": "gift, for",
+    "answers": [
+     "This gift is for my mom.",
+     "This gift is for my mother.",
+     "This present is for my mom.",
+     "This present is for my mother."
+    ],
+    "note": "Dành cho ai thì dùng **for**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi viết bằng bút chì.",
+    "hint": "write, pencil",
+    "answers": [
+     "I write with a pencil.",
+     "I am writing with a pencil.",
+     "I wrote with a pencil.",
+     "I write in pencil."
+    ],
+    "note": "Dụng cụ cầm tay đi với **with**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Chúng tôi đang vội.",
+    "hint": "hurry",
+    "answers": [
+     "We are in a hurry."
+    ],
+    "note": "Đang vội là **in a hurry**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 40,
+  "goal": "Thêm câu hỏi ngắn ở cuối câu để xác nhận lại điều vừa nói.",
+  "before": [
+   14,
+   21
+  ],
+  "next": [
+   65
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**câu khẳng định, + đuôi phủ định? câu phủ định, + đuôi khẳng định?**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Câu nói",
+       "Câu hỏi đuôi"
+      ],
+      "rows": [
+       [
+        "It**'s** cold,",
+        "**isn't it**?"
+       ],
+       [
+        "You **like** tea,",
+        "**don't you**?"
+       ],
+       [
+        "She **works** here,",
+        "**doesn't she**?"
+       ],
+       [
+        "They **left**,",
+        "**didn't they**?"
+       ],
+       [
+        "He **can** swim,",
+        "**can't he**?"
+       ],
+       [
+        "You **aren't** busy,",
+        "**are you**?"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Đuôi luôn gồm trợ động từ và đại từ. Không lặp lại tên hay danh từ."
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Xác nhận điều mình gần như chắc.** Xuống giọng ở cuối."
+     },
+     {
+      "kind": "example",
+      "en": "It's a beautiful day, **isn't it**?",
+      "vi": "Hôm nay trời đẹp nhỉ?"
+     },
+     {
+      "kind": "text",
+      "text": "**2. Hỏi thật vì chưa chắc.** Lên giọng ở cuối."
+     },
+     {
+      "kind": "example",
+      "en": "You don't eat meat, **do you**?",
+      "vi": "Bạn không ăn thịt đúng không?"
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**Cách trả lời:** nói theo sự thật, không theo \"đúng\" hay \"không đúng\" như tiếng Việt."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Câu hỏi",
+       "Sự thật",
+       "Trả lời"
+      ],
+      "rows": [
+       [
+        "You don't smoke, do you?",
+        "tôi không hút",
+        "**No**, I don't."
+       ],
+       [
+        "You don't smoke, do you?",
+        "tôi có hút",
+        "**Yes**, I do."
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Khi động từ chính là have với nghĩa là có, người Mỹ dùng **do**: You have a car, **don't you**?"
+     },
+     {
+      "kind": "note",
+      "text": "Nói chuyện hằng ngày, người Mỹ hay dùng **right?** cho mọi câu: You're from Texas, right?"
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "You're coming with us, aren't you?",
+    "vi": "Bạn đi cùng chúng tôi chứ?",
+    "grammar": {
+     "structure": "S + are + V-ing, aren't you?",
+     "points": [
+      "câu trước khẳng định nên đuôi phủ định"
+     ]
+    },
+    "words": [
+     "come"
+    ]
+   },
+   {
+    "en": "He doesn't live here, does he?",
+    "vi": "Anh ấy không sống ở đây đúng không?",
+    "grammar": {
+     "structure": "S + doesn't + V, does he?",
+     "points": [
+      "câu trước phủ định nên đuôi khẳng định"
+     ]
+    },
+    "words": [
+     "live"
+    ]
+   },
+   {
+    "en": "Your sister speaks French, doesn't she?",
+    "vi": "Chị bạn nói được tiếng Pháp phải không?",
+    "grammar": {
+     "structure": "S + V-s, doesn't she?",
+     "points": [
+      "speaks là hiện tại đơn nên dùng does",
+      "your sister đổi thành she"
+     ]
+    },
+    "words": [
+     "sister",
+     "speak"
+    ]
+   },
+   {
+    "en": "They won the game, didn't they?",
+    "vi": "Họ thắng trận rồi đúng không?",
+    "grammar": {
+     "structure": "S + V2, didn't they?",
+     "points": [
+      "won là quá khứ nên dùng did"
+     ]
+    },
+    "words": [
+     "win",
+     "game"
+    ]
+   },
+   {
+    "en": "We can park here, can't we?",
+    "vi": "Mình đỗ xe ở đây được chứ?",
+    "grammar": {
+     "structure": "S + can + V, can't we?",
+     "points": [
+      "có sẵn can nên lặp lại can"
+     ]
+    },
+    "words": [
+     "park"
+    ]
+   },
+   {
+    "en": "That wasn't very nice, was it?",
+    "vi": "Như thế không hay lắm nhỉ?",
+    "grammar": {
+     "structure": "That + wasn't + tính từ, was it?",
+     "points": [
+      "that ở câu trước đổi thành it ở đuôi"
+     ]
+    },
+    "words": [
+     "nice"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "You like coffee, isn't it?",
+    "right": "You like coffee, don't you?",
+    "why": "Đuôi phải theo chủ ngữ và động từ của câu trước."
+   },
+   {
+    "wrong": "She is a nurse, isn't Mary?",
+    "right": "Mary is a nurse, isn't she?",
+    "why": "Đuôi dùng **đại từ**, không dùng tên."
+   },
+   {
+    "wrong": "He can drive, can he?",
+    "right": "He can drive, can't he?",
+    "why": "Câu khẳng định thì đuôi **phủ định**."
+   },
+   {
+    "wrong": "They went home, don't they?",
+    "right": "They went home, didn't they?",
+    "why": "Câu ở quá khứ thì đuôi dùng **didn't**."
+   }
+  ],
+  "tip": "Trước **cộng** thì sau **trừ**, trước **trừ** thì sau **cộng**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "The movie was great, ___ it?",
+    "hint": "was, câu khẳng định",
+    "answers": [
+     "wasn't"
+    ],
+    "note": "Câu khẳng định với was nên đuôi là **wasn't**."
+   },
+   {
+    "type": "fill",
+    "prompt": "You don't know him, ___ you?",
+    "hint": "Câu trước phủ định",
+    "answers": [
+     "do"
+    ],
+    "note": "Câu phủ định với don't nên đuôi là **do**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Tom and Sue have two kids, don't ___?",
+    "hint": "Thay cho Tom and Sue",
+    "answers": [
+     "they"
+    ],
+    "note": "Hai người đổi thành **they**."
+   },
+   {
+    "type": "fill",
+    "prompt": "It will be okay, ___ it?",
+    "hint": "Phủ định của will",
+    "answers": [
+     "won't"
+    ],
+    "note": "Phủ định của will là **won't**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I think you are tired. Is that right? (You are tired...)",
+    "hint": "Thêm đuôi",
+    "answers": [
+     "You are tired, aren't you?"
+    ],
+    "note": "Câu khẳng định với are nên đuôi là **aren't you**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I think she didn't call. Is that right? (She didn't call...)",
+    "hint": "Thêm đuôi",
+    "answers": [
+     "She didn't call, did she?"
+    ],
+    "note": "Câu phủ định với didn't nên đuôi là **did she**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I believe the bus stops here. Am I right? (The bus stops here...)",
+    "hint": "Hiện tại đơn, chủ ngữ là vật",
+    "answers": [
+     "The bus stops here, doesn't it?"
+    ],
+    "note": "stops là hiện tại đơn nên đuôi là **doesn't it**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Hôm nay lạnh nhỉ?",
+    "hint": "cold, it",
+    "answers": [
+     "It's cold today, isn't it?",
+     "It is cold today, isn't it?"
+    ],
+    "note": "Câu khẳng định với is nên đuôi là **isn't it**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Bạn biết bơi phải không?",
+    "hint": "can",
+    "answers": [
+     "You can swim, can't you?"
+    ],
+    "note": "Câu khẳng định với can nên đuôi là **can't you**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Họ không phải người Mỹ đúng không?",
+    "hint": "American",
+    "answers": [
+     "They aren't American, are they?"
+    ],
+    "note": "Câu phủ định nên đuôi **are they**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 41,
+  "goal": "Nói điều luôn đúng và điều có thể xảy ra thật khi có một điều kiện.",
+  "before": [
+   30,
+   32
+  ],
+  "next": [
+   51,
+   66
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**Loại 0: If + hiện tại đơn, hiện tại đơn**"
+     },
+     {
+      "kind": "formula",
+      "text": "**Loại 1: If + hiện tại đơn, S + will + V**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Loại",
+       "Dùng cho",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "0",
+        "sự thật, thói quen, luôn đúng",
+        "If you **heat** ice, it **melts**."
+       ],
+       [
+        "1",
+        "việc có thể xảy ra trong tương lai",
+        "If it **rains**, we **will stay** home."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Loại 0: cứ có điều kiện là có kết quả.** Có thể thay if bằng when."
+     },
+     {
+      "kind": "example",
+      "en": "If I **drink** coffee late, I **can't** sleep.",
+      "vi": "Cứ uống cà phê muộn là tôi không ngủ được."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Loại 1: điều có thể xảy ra thật.**"
+     },
+     {
+      "kind": "example",
+      "en": "If you **study**, you **will pass**.",
+      "vi": "Nếu học bài, bạn sẽ đỗ."
+     },
+     {
+      "kind": "text",
+      "text": "**3. Dùng mệnh lệnh, can, should ở mệnh đề chính.**"
+     },
+     {
+      "kind": "example",
+      "en": "If you **need** help, **call** me.",
+      "vi": "Nếu cần giúp thì gọi cho tôi."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Mệnh đề if đứng đầu thì có **dấu phẩy**. Đứng sau thì không có."
+     },
+     {
+      "kind": "example",
+      "en": "I will be angry **if** you forget.",
+      "vi": "Tôi sẽ giận nếu bạn quên."
+     },
+     {
+      "kind": "text",
+      "text": "**unless** nghĩa là \"nếu không, trừ khi\", bằng if ... not."
+     },
+     {
+      "kind": "example",
+      "en": "**Unless** you hurry, you'll miss the train.",
+      "vi": "Nếu không nhanh lên, bạn sẽ lỡ tàu."
+     },
+     {
+      "kind": "note",
+      "text": "Không dùng **will** ngay sau if, dù tiếng Việt nói \"nếu trời sẽ mưa\"."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "If you mix red and yellow, you get orange.",
+    "vi": "Trộn đỏ với vàng thì ra cam.",
+    "grammar": {
+     "structure": "If + S + V, S + V",
+     "points": [
+      "sự thật luôn đúng nên cả hai vế dùng hiện tại đơn"
+     ]
+    },
+    "words": [
+     "red",
+     "yellow",
+     "orange"
+    ]
+   },
+   {
+    "en": "If we leave now, we'll catch the train.",
+    "vi": "Nếu đi ngay, mình sẽ kịp tàu.",
+    "grammar": {
+     "structure": "If + S + V, S + will + V",
+     "points": [
+      "việc có thể xảy ra thật nên dùng loại 1"
+     ]
+    },
+    "words": [
+     "leave",
+     "catch",
+     "train"
+    ]
+   },
+   {
+    "en": "I'll lend you the book if you want it.",
+    "vi": "Tôi sẽ cho bạn mượn sách nếu bạn muốn.",
+    "grammar": {
+     "structure": "S + will + V + if + S + V",
+     "points": [
+      "if đứng giữa câu nên không có dấu phẩy"
+     ]
+    },
+    "words": [
+     "lend",
+     "book",
+     "want"
+    ]
+   },
+   {
+    "en": "If she doesn't answer, send her a text.",
+    "vi": "Nếu cô ấy không nghe máy thì nhắn tin nhé.",
+    "grammar": {
+     "structure": "If + S + doesn't + V, V + O",
+     "points": [
+      "mệnh đề chính là câu mệnh lệnh"
+     ]
+    },
+    "words": [
+     "answer",
+     "send",
+     "text"
+    ]
+   },
+   {
+    "en": "What will you do if you lose your job?",
+    "vi": "Bạn sẽ làm gì nếu mất việc?",
+    "grammar": {
+     "structure": "What + will + S + V + if + S + V?",
+     "points": [
+      "will nằm ở mệnh đề chính, sau if vẫn là hiện tại đơn"
+     ]
+    },
+    "words": [
+     "lose",
+     "job"
+    ]
+   },
+   {
+    "en": "Babies cry if they are hungry.",
+    "vi": "Em bé khóc khi đói.",
+    "grammar": {
+     "structure": "S + V + if + S + be + tính từ",
+     "points": [
+      "điều luôn đúng nên là loại 0"
+     ]
+    },
+    "words": [
+     "baby",
+     "cry",
+     "hungry"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "If it will rain, I will stay in.",
+    "right": "If it rains, I will stay in.",
+    "why": "Sau **if** không dùng will."
+   },
+   {
+    "wrong": "If he come, I will tell him.",
+    "right": "If he comes, I will tell him.",
+    "why": "Chủ ngữ he nên **comes** phải có s."
+   },
+   {
+    "wrong": "If you will see Dan, say hi.",
+    "right": "If you see Dan, say hi.",
+    "why": "Sau **if** dùng hiện tại đơn."
+   },
+   {
+    "wrong": "Unless you don't eat, you will be hungry.",
+    "right": "Unless you eat, you will be hungry.",
+    "why": "**unless** đã có nghĩa phủ định nên không thêm don't."
+   }
+  ],
+  "tip": "Một câu có hai vế, chữ **will** chỉ ở vế **không có if**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "If you ___ too much candy, you will feel sick. (eat)",
+    "hint": "Sau if",
+    "answers": [
+     "eat"
+    ],
+    "note": "Sau if dùng **hiện tại đơn**."
+   },
+   {
+    "type": "fill",
+    "prompt": "If the store is closed, we ___ come back tomorrow.",
+    "hint": "Kết quả trong tương lai",
+    "answers": [
+     "will",
+     "can"
+    ],
+    "note": "Mệnh đề chính của loại 1 dùng **will**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Plants die if they ___ get water.",
+    "hint": "Phủ định, sự thật chung",
+    "answers": [
+     "don't"
+    ],
+    "note": "Sự thật chung với they nên dùng **don't**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I won't go ___ you come with me.",
+    "hint": "Trừ khi",
+    "answers": [
+     "unless"
+    ],
+    "note": "Trừ khi là **unless**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Take a taxi, or you will be late. (If you don't...)",
+    "hint": "If + phủ định",
+    "answers": [
+     "If you don't take a taxi, you will be late."
+    ],
+    "note": "Mệnh lệnh kèm or nghĩa là **if you don't**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "If you don't try, you won't know. (Unless...)",
+    "hint": "Bỏ don't",
+    "answers": [
+     "Unless you try, you won't know."
+    ],
+    "note": "**unless** thay cho if ... not."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Maybe I will have time. Then I will help you. (If I...)",
+    "hint": "Sau if không dùng will",
+    "answers": [
+     "If I have time, I will help you."
+    ],
+    "note": "Sau if dùng **have**, không dùng will have."
+   },
+   {
+    "type": "translate",
+    "prompt": "Nếu trời đẹp, chúng tôi sẽ đi biển.",
+    "hint": "the weather, the beach",
+    "answers": [
+     "If the weather is nice, we will go to the beach.",
+     "If the weather is good, we will go to the beach.",
+     "We will go to the beach if the weather is nice.",
+     "We will go to the beach if the weather is good."
+    ],
+    "note": "Loại 1: sau if là **is**, vế kia có will."
+   },
+   {
+    "type": "translate",
+    "prompt": "Nếu bạn mệt thì đi ngủ đi.",
+    "hint": "tired, go to bed",
+    "answers": [
+     "If you are tired, go to bed.",
+     "If you are tired, go to sleep.",
+     "Go to bed if you are tired."
+    ],
+    "note": "Mệnh đề chính là câu mệnh lệnh."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi sẽ gọi cho bạn nếu tôi đến muộn.",
+    "hint": "call, late",
+    "answers": [
+     "I will call you if I am late.",
+     "If I am late, I will call you.",
+     "I will call you if I am running late."
+    ],
+    "note": "Sau if dùng **am**, không dùng will be."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

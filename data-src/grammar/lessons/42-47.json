@@ -1,0 +1,2038 @@
+[
+ {
+  "id": 42,
+  "goal": "Thêm thông tin cho danh từ bằng who, which, that, where.",
+  "before": [
+   1,
+   14
+  ],
+  "next": [
+   67
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**danh từ + who / which / that / where + mệnh đề**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Từ nối",
+       "Thay cho",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "**who**",
+        "người",
+        "the man **who** called"
+       ],
+       [
+        "**which**",
+        "vật, con vật",
+        "the phone **which** broke"
+       ],
+       [
+        "**that**",
+        "cả người và vật",
+        "the bus **that** goes downtown"
+       ],
+       [
+        "**where**",
+        "nơi chốn",
+        "the town **where** I grew up"
+       ],
+       [
+        "**when**",
+        "thời gian",
+        "the day **when** we met"
+       ],
+       [
+        "**whose**",
+        "của người đó",
+        "the girl **whose** bike is red"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Từ nối làm chủ ngữ**: đứng ngay trước động từ. Không được bỏ."
+     },
+     {
+      "kind": "example",
+      "en": "I know a man **who fixes** clocks.",
+      "vi": "Tôi biết một người đàn ông sửa đồng hồ."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Từ nối làm tân ngữ**: sau nó là một chủ ngữ khác. Được phép bỏ."
+     },
+     {
+      "kind": "example",
+      "en": "The cake **(that) you made** was great.",
+      "vi": "Cái bánh bạn làm ngon lắm."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Tiếng Việt chỉ dùng chữ \"mà\" hoặc không dùng gì. Tiếng Anh bắt buộc có từ nối khi nó làm chủ ngữ."
+     },
+     {
+      "kind": "text",
+      "text": "**Không lặp lại đại từ** cho danh từ đã được thay."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Sai",
+       "Đúng"
+      ],
+      "rows": [
+       [
+        "the book that I read **it**",
+        "the book that I read"
+       ],
+       [
+        "the man who **he** called",
+        "the man who called"
+       ]
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Mệnh đề này cho biết đang nói tới cái nào, nên **không có dấu phẩy**."
+     },
+     {
+      "kind": "note",
+      "text": "Người Mỹ hay dùng **that** cho đồ vật. Với người thì **who** nghe tự nhiên và lịch sự hơn."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "The woman who lives next door is a nurse.",
+    "vi": "Người phụ nữ sống cạnh nhà là y tá.",
+    "grammar": {
+     "structure": "S + who + V-s + ... + V",
+     "points": [
+      "who thay cho the woman",
+      "động từ chính của câu là is"
+     ]
+    },
+    "words": [
+     "woman",
+     "live",
+     "nurse"
+    ]
+   },
+   {
+    "en": "I like movies that make me laugh.",
+    "vi": "Tôi thích những bộ phim làm tôi cười.",
+    "grammar": {
+     "structure": "S + V + danh từ + that + V",
+     "points": [
+      "that làm chủ ngữ của make nên không bỏ được"
+     ]
+    },
+    "words": [
+     "movie",
+     "laugh"
+    ]
+   },
+   {
+    "en": "This is the restaurant where we had our first date.",
+    "vi": "Đây là nhà hàng chúng tôi hẹn hò lần đầu.",
+    "grammar": {
+     "structure": "S + be + danh từ + where + S + V",
+     "points": [
+      "where thay cho nơi chốn",
+      "sau where là câu đủ chủ ngữ và động từ"
+     ]
+    },
+    "words": [
+     "restaurant",
+     "first",
+     "date"
+    ]
+   },
+   {
+    "en": "The jacket I bought is too tight.",
+    "vi": "Cái áo khoác tôi mua chật quá.",
+    "grammar": {
+     "structure": "S + (that) + S + V + be + tính từ",
+     "points": [
+      "that làm tân ngữ nên đã được bỏ"
+     ]
+    },
+    "words": [
+     "jacket",
+     "buy"
+    ]
+   },
+   {
+    "en": "Do you remember the day when we moved here?",
+    "vi": "Bạn có nhớ ngày mình chuyển tới đây không?",
+    "grammar": {
+     "structure": "Do + S + V + the day + when + S + V?",
+     "points": [
+      "when thay cho thời gian"
+     ]
+    },
+    "words": [
+     "remember",
+     "day",
+     "move"
+    ]
+   },
+   {
+    "en": "He is the boy whose dog ran away.",
+    "vi": "Cậu ấy là cậu bé có con chó bị lạc.",
+    "grammar": {
+     "structure": "S + be + danh từ + whose + danh từ + V",
+     "points": [
+      "whose chỉ sự sở hữu, sau nó phải có danh từ"
+     ]
+    },
+    "words": [
+     "boy",
+     "dog",
+     "run"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I have a friend lives in Paris.",
+    "right": "I have a friend who lives in Paris.",
+    "why": "Phải có **who** khi nó là chủ ngữ của lives."
+   },
+   {
+    "wrong": "The man which called you is my boss.",
+    "right": "The man who called you is my boss.",
+    "why": "Người thì dùng **who**, không dùng which."
+   },
+   {
+    "wrong": "The movie that I saw it was boring.",
+    "right": "The movie that I saw was boring.",
+    "why": "**that** đã thay cho the movie nên bỏ it."
+   },
+   {
+    "wrong": "This is the house where I bought.",
+    "right": "This is the house that I bought.",
+    "why": "Sau bought thiếu tân ngữ nên dùng **that**, không dùng where."
+   }
+  ],
+  "tip": "Người **who**, vật **which**, cả hai **that**, nơi chốn **where**, của ai **whose**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "The teacher ___ helped me the most was Mrs. Hill.",
+    "hint": "Thay cho người",
+    "answers": [
+     "who",
+     "that"
+    ],
+    "note": "Thay cho người nên dùng **who**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Is there a store ___ I can buy stamps?",
+    "hint": "Thay cho nơi chốn, sau đó là câu đầy đủ",
+    "answers": [
+     "where"
+    ],
+    "note": "Nơi chốn dùng **where**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I lost the pen ___ you gave me.",
+    "hint": "Thay cho vật",
+    "answers": [
+     "that",
+     "which"
+    ],
+    "note": "Thay cho vật nên dùng **that** hoặc which."
+   },
+   {
+    "type": "fill",
+    "prompt": "I met a man ___ son goes to my school.",
+    "hint": "Con trai của người đó",
+    "answers": [
+     "whose"
+    ],
+    "note": "Chỉ sự sở hữu dùng **whose**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "A girl won the race. She is only ten. (The girl who...)",
+    "hint": "Nối hai câu",
+    "answers": [
+     "The girl who won the race is only ten."
+    ],
+    "note": "**who** thay cho she."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I ordered a book. It came today. (The book...)",
+    "hint": "Nối hai câu, that có thể bỏ",
+    "answers": [
+     "The book that I ordered came today.",
+     "The book I ordered came today.",
+     "The book which I ordered came today."
+    ],
+    "note": "**that** thay cho it, làm tân ngữ nên bỏ được."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "We stayed at a hotel. It had a pool. (We stayed at a hotel that...)",
+    "hint": "Nối hai câu",
+    "answers": [
+     "We stayed at a hotel that had a pool."
+    ],
+    "note": "**that** thay cho it, làm chủ ngữ của had."
+   },
+   {
+    "type": "translate",
+    "prompt": "Người đàn ông đang đứng kia là chú tôi.",
+    "hint": "who, over there",
+    "answers": [
+     "The man who is standing over there is my uncle.",
+     "The man standing over there is my uncle.",
+     "The man that is standing over there is my uncle."
+    ],
+    "note": "**who** làm chủ ngữ của is standing."
+   },
+   {
+    "type": "translate",
+    "prompt": "Đây là chiếc xe tôi muốn mua.",
+    "hint": "the car, buy",
+    "answers": [
+     "This is the car I want to buy.",
+     "This is the car that I want to buy.",
+     "This is the car which I want to buy."
+    ],
+    "note": "**that** làm tân ngữ nên bỏ được."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi thích những người thật thà.",
+    "hint": "people, honest",
+    "answers": [
+     "I like people who are honest.",
+     "I like honest people.",
+     "I like people that are honest."
+    ],
+    "note": "Người thì dùng **who**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 43,
+  "goal": "Nói quá, đủ và quá đến nỗi mà.",
+  "before": [
+   27,
+   37
+  ],
+  "next": [
+   45,
+   53
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**too + adj / adv + to V. adj / adv + enough + to V**"
+     },
+     {
+      "kind": "formula",
+      "text": "**so + adj / adv + that. such (a) + adj + danh từ + that**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Từ",
+       "Nghĩa",
+       "Vị trí"
+      ],
+      "rows": [
+       [
+        "**too**",
+        "quá, tới mức không tốt",
+        "trước tính từ"
+       ],
+       [
+        "**enough**",
+        "đủ",
+        "**sau** tính từ, **trước** danh từ"
+       ],
+       [
+        "**so ... that**",
+        "quá đến nỗi",
+        "so + tính từ"
+       ],
+       [
+        "**such ... that**",
+        "quá đến nỗi",
+        "such + (a) + tính từ + danh từ"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. too: quá mức cần thiết**, thường mang ý xấu."
+     },
+     {
+      "kind": "example",
+      "en": "This coffee is **too** hot **to** drink.",
+      "vi": "Cà phê này nóng quá không uống được."
+     },
+     {
+      "kind": "text",
+      "text": "**2. enough: đủ.**"
+     },
+     {
+      "kind": "example",
+      "en": "You are **old enough** to vote.",
+      "vi": "Bạn đủ tuổi đi bầu cử."
+     },
+     {
+      "kind": "example",
+      "en": "We don't have **enough chairs**.",
+      "vi": "Chúng tôi không có đủ ghế."
+     },
+     {
+      "kind": "text",
+      "text": "**3. so và such: nêu kết quả.**"
+     },
+     {
+      "kind": "example",
+      "en": "The box was **so** heavy **that** I couldn't lift it.",
+      "vi": "Cái hộp nặng đến nỗi tôi không nhấc nổi."
+     },
+     {
+      "kind": "example",
+      "en": "It was **such a** good book **that** I read it twice.",
+      "vi": "Quyển sách hay đến nỗi tôi đọc hai lần."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Muốn nói quá khó **đối với ai** thì thêm **for + người** trước to V."
+     },
+     {
+      "kind": "example",
+      "en": "The bag is too heavy **for me** to carry.",
+      "vi": "Cái túi quá nặng, tôi không xách nổi."
+     },
+     {
+      "kind": "text",
+      "text": "Danh từ đi với **too many** (đếm được) hoặc **too much** (không đếm được)."
+     },
+     {
+      "kind": "example",
+      "en": "There are **too many** people in here.",
+      "vi": "Trong này đông người quá."
+     },
+     {
+      "kind": "note",
+      "text": "**too** khác **very**: The tea is very hot nghĩa là rất nóng nhưng vẫn uống được. Khi nói, chữ **that** sau so có thể bỏ."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "He is too young to drive.",
+    "vi": "Cậu ấy còn quá nhỏ, chưa lái xe được.",
+    "grammar": {
+     "structure": "S + be + too + adj + to V",
+     "points": [
+      "too mang nghĩa phủ định sẵn, không cần not"
+     ]
+    },
+    "words": [
+     "young",
+     "drive"
+    ]
+   },
+   {
+    "en": "Is the water warm enough to swim?",
+    "vi": "Nước có đủ ấm để bơi không?",
+    "grammar": {
+     "structure": "Be + S + adj + enough + to V?",
+     "points": [
+      "enough đứng sau tính từ warm"
+     ]
+    },
+    "words": [
+     "water",
+     "warm",
+     "swim"
+    ]
+   },
+   {
+    "en": "I don't have enough money for a taxi.",
+    "vi": "Tôi không đủ tiền đi taxi.",
+    "grammar": {
+     "structure": "S + don't have + enough + danh từ",
+     "points": [
+      "enough đứng trước danh từ money"
+     ]
+    },
+    "words": [
+     "money",
+     "taxi"
+    ]
+   },
+   {
+    "en": "She was so tired that she fell asleep on the bus.",
+    "vi": "Cô ấy mệt đến nỗi ngủ quên trên xe buýt.",
+    "grammar": {
+     "structure": "S + be + so + adj + that + S + V",
+     "points": [
+      "sau so chỉ có tính từ, không có danh từ"
+     ]
+    },
+    "words": [
+     "tired",
+     "asleep",
+     "bus"
+    ]
+   },
+   {
+    "en": "It was such a cold night that the lake froze.",
+    "vi": "Đêm lạnh đến nỗi mặt hồ đóng băng.",
+    "grammar": {
+     "structure": "It + be + such + a + adj + danh từ + that + S + V",
+     "points": [
+      "có danh từ night nên dùng such, không dùng so"
+     ]
+    },
+    "words": [
+     "cold",
+     "night",
+     "lake"
+    ]
+   },
+   {
+    "en": "You're driving too fast.",
+    "vi": "Bạn đang lái nhanh quá đấy.",
+    "grammar": {
+     "structure": "S + be + V-ing + too + adv",
+     "points": [
+      "too đứng trước trạng từ fast"
+     ]
+    },
+    "words": [
+     "drive",
+     "fast"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He isn't enough strong to lift it.",
+    "right": "He isn't strong enough to lift it.",
+    "why": "**enough** đứng sau tính từ."
+   },
+   {
+    "wrong": "The soup is too hot that I can't eat it.",
+    "right": "The soup is so hot that I can't eat it.",
+    "why": "Cặp với that là **so**, không phải too."
+   },
+   {
+    "wrong": "It was so a nice day that we went out.",
+    "right": "It was such a nice day that we went out.",
+    "why": "Có danh từ day nên dùng **such a**."
+   },
+   {
+    "wrong": "I'm very tired to cook tonight.",
+    "right": "I'm too tired to cook tonight.",
+    "why": "Mệt tới mức không làm được thì dùng **too ... to**."
+   }
+  ],
+  "tip": "**enough** đứng **sau tính từ** nhưng **trước danh từ**. Có **danh từ** thì such, không có thì so.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "These pants are ___ small. I can't wear them.",
+    "hint": "Quá mức",
+    "answers": [
+     "too"
+    ],
+    "note": "Nhỏ tới mức không mặc được nên dùng **too**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Do we have ___ eggs to make a cake?",
+    "hint": "Đủ",
+    "answers": [
+     "enough"
+    ],
+    "note": "Đủ là **enough**, đứng trước danh từ."
+   },
+   {
+    "type": "fill",
+    "prompt": "They are ___ nice people that everyone loves them.",
+    "hint": "Có danh từ people",
+    "answers": [
+     "such"
+    ],
+    "note": "Có danh từ nên dùng **such**, không có a vì people là số nhiều."
+   },
+   {
+    "type": "fill",
+    "prompt": "He spoke ___ quietly that nobody heard him.",
+    "hint": "Chỉ có trạng từ",
+    "answers": [
+     "so"
+    ],
+    "note": "Chỉ có trạng từ quietly nên dùng **so**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "She is very short. She can't reach the shelf. (She is too...)",
+    "hint": "too + adj + to V",
+    "answers": [
+     "She is too short to reach the shelf."
+    ],
+    "note": "**too ... to** đã có nghĩa là không làm được."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The room isn't big enough for ten people. (The room is too...)",
+    "hint": "Ngược nghĩa của big",
+    "answers": [
+     "The room is too small for ten people."
+    ],
+    "note": "Không đủ lớn nghĩa là **too small**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The show was so funny that we couldn't stop laughing. (It was such...)",
+    "hint": "such a + adj + danh từ",
+    "answers": [
+     "It was such a funny show that we couldn't stop laughing."
+    ],
+    "note": "Có danh từ show nên đổi so thành **such a**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Phim này dài quá.",
+    "hint": "too",
+    "answers": [
+     "This movie is too long.",
+     "This film is too long.",
+     "The movie is too long.",
+     "This movie is so long."
+    ],
+    "note": "Quá mức thì dùng **too**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Anh ấy đủ cao để chơi bóng rổ.",
+    "hint": "tall, enough",
+    "answers": [
+     "He is tall enough to play basketball."
+    ],
+    "note": "**enough** đứng sau tall."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi đói đến nỗi ăn hai cái bánh mì kẹp.",
+    "hint": "so ... that, sandwich",
+    "answers": [
+     "I was so hungry that I ate two sandwiches.",
+     "I was so hungry I ate two sandwiches."
+    ],
+    "note": "Không có danh từ sau tính từ nên dùng **so ... that**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 44,
+  "goal": "Nói mình cũng vậy hoặc mình cũng không bằng so, too, neither, either.",
+  "before": [
+   14,
+   40
+  ],
+  "next": [
+   49,
+   86
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**So + trợ động từ + S. Neither + trợ động từ + S**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Người kia nói",
+       "Tôi cũng vậy",
+       "Cách nói khác"
+      ],
+      "rows": [
+       [
+        "I **am** tired.",
+        "**So am** I.",
+        "I am, **too**."
+       ],
+       [
+        "I **like** jazz.",
+        "**So do** I.",
+        "I do, **too**."
+       ],
+       [
+        "I **went** home.",
+        "**So did** I.",
+        "I did, **too**."
+       ],
+       [
+        "I **can't** cook.",
+        "**Neither can** I.",
+        "I can't, **either**."
+       ],
+       [
+        "I **don't** smoke.",
+        "**Neither do** I.",
+        "I don't, **either**."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Câu khẳng định**: dùng so hoặc too."
+     },
+     {
+      "kind": "example",
+      "en": "\"I work on Sundays.\" \"**So do** I.\"",
+      "vi": "\"Chủ nhật tôi đi làm.\" \"Tôi cũng vậy.\""
+     },
+     {
+      "kind": "text",
+      "text": "**2. Câu phủ định**: dùng neither hoặc either."
+     },
+     {
+      "kind": "example",
+      "en": "\"I didn't sleep well.\" \"**Neither did** I.\"",
+      "vi": "\"Tôi ngủ không ngon.\" \"Tôi cũng không.\""
+     },
+     {
+      "kind": "text",
+      "text": "**3. Chọn trợ động từ theo câu trước**: am, is, do, does, did, can, will, have."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**so và neither đảo trợ động từ lên trước chủ ngữ**. too và either thì không đảo và đứng cuối câu."
+     },
+     {
+      "kind": "example",
+      "en": "My wife loves Thai food, and **so do** I.",
+      "vi": "Vợ tôi thích món Thái, tôi cũng vậy."
+     },
+     {
+      "kind": "text",
+      "text": "Khi nói nhanh, bạn bè hay dùng **Me too** (khẳng định) và **Me neither** (phủ định)."
+     },
+     {
+      "kind": "note",
+      "text": "Muốn nói **mình thì khác** thì chỉ cần chủ ngữ và trợ động từ: \"I like snakes.\" \"I don't.\""
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "My sister is a teacher, and so is her husband.",
+    "vi": "Chị tôi là giáo viên, chồng chị cũng vậy.",
+    "grammar": {
+     "structure": "S + is + ..., and so + is + S",
+     "points": [
+      "câu trước dùng is nên sau so cũng là is",
+      "is đứng trước chủ ngữ"
+     ]
+    },
+    "words": [
+     "sister",
+     "teacher",
+     "husband"
+    ]
+   },
+   {
+    "en": "I can't swim, and neither can my kids.",
+    "vi": "Tôi không biết bơi, các con tôi cũng không.",
+    "grammar": {
+     "structure": "S + can't + V, and neither + can + S",
+     "points": [
+      "neither đã phủ định nên dùng can, không dùng can't"
+     ]
+    },
+    "words": [
+     "swim",
+     "kid"
+    ]
+   },
+   {
+    "en": "He speaks Spanish, and I do, too.",
+    "vi": "Anh ấy nói tiếng Tây Ban Nha, tôi cũng vậy.",
+    "grammar": {
+     "structure": "S + V, and S + do, too",
+     "points": [
+      "speaks là hiện tại đơn nên lặp lại bằng do",
+      "too đứng cuối câu"
+     ]
+    },
+    "words": [
+     "speak"
+    ]
+   },
+   {
+    "en": "She doesn't eat meat, and he doesn't, either.",
+    "vi": "Cô ấy không ăn thịt, anh ấy cũng không.",
+    "grammar": {
+     "structure": "S + doesn't + V, and S + doesn't, either",
+     "points": [
+      "câu phủ định nên dùng either, không dùng too"
+     ]
+    },
+    "words": [
+     "eat",
+     "meat"
+    ]
+   },
+   {
+    "en": "We enjoyed the show, and so did our friends.",
+    "vi": "Chúng tôi thích buổi diễn, bạn chúng tôi cũng vậy.",
+    "grammar": {
+     "structure": "S + V-ed, and so + did + S",
+     "points": [
+      "enjoyed là quá khứ nên dùng did"
+     ]
+    },
+    "words": [
+     "enjoy",
+     "show",
+     "friend"
+    ]
+   },
+   {
+    "en": "Dad will be there, and so will I.",
+    "vi": "Bố sẽ có mặt, tôi cũng vậy.",
+    "grammar": {
+     "structure": "S + will + V, and so + will + S",
+     "points": [
+      "có sẵn will nên lặp lại will"
+     ]
+    },
+    "words": [
+     "dad"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "\"I like tea.\" \"So I do.\"",
+    "right": "\"I like tea.\" \"So do I.\"",
+    "why": "Sau so phải **đảo** trợ động từ lên trước."
+   },
+   {
+    "wrong": "\"I'm hungry.\" \"So do I.\"",
+    "right": "\"I'm hungry.\" \"So am I.\"",
+    "why": "Câu trước dùng **am** nên trả lời bằng am."
+   },
+   {
+    "wrong": "I don't like it, and she doesn't, too.",
+    "right": "I don't like it, and she doesn't, either.",
+    "why": "Câu phủ định dùng **either**."
+   },
+   {
+    "wrong": "\"I can't sing.\" \"Neither can't I.\"",
+    "right": "\"I can't sing.\" \"Neither can I.\"",
+    "why": "**neither** đã phủ định nên không thêm not."
+   }
+  ],
+  "tip": "Cộng thì **so / too**. Trừ thì **neither / either**. Trợ động từ lấy từ câu trước.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "\"I have a headache.\" \"So ___ I.\"",
+    "hint": "have ở đây là động từ thường",
+    "answers": [
+     "do"
+    ],
+    "note": "have là động từ thường ở hiện tại đơn nên dùng **do**."
+   },
+   {
+    "type": "fill",
+    "prompt": "\"I'm not ready.\" \"___ am I.\"",
+    "hint": "Đồng tình với câu phủ định",
+    "answers": [
+     "Neither",
+     "Nor"
+    ],
+    "note": "Câu phủ định nên dùng **Neither**."
+   },
+   {
+    "type": "fill",
+    "prompt": "Amy passed the test, and Paul did, ___.",
+    "hint": "Câu khẳng định, đứng cuối",
+    "answers": [
+     "too"
+    ],
+    "note": "Câu khẳng định, đứng cuối thì dùng **too**."
+   },
+   {
+    "type": "fill",
+    "prompt": "I haven't seen it, and my brother hasn't, ___.",
+    "hint": "Câu phủ định, đứng cuối",
+    "answers": [
+     "either"
+    ],
+    "note": "Câu phủ định, đứng cuối thì dùng **either**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I was late. My boss was late, too. (I was late, and so...)",
+    "hint": "so + was + S",
+    "answers": [
+     "I was late, and so was my boss."
+    ],
+    "note": "Lặp lại **was** và đưa lên trước chủ ngữ."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Kate doesn't drive. Her mom doesn't drive, either. (Kate doesn't drive, and neither...)",
+    "hint": "neither + does + S",
+    "answers": [
+     "Kate doesn't drive, and neither does her mom."
+    ],
+    "note": "**neither** đi với does ở dạng khẳng định."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Bill lives downtown, and so do I. (Bill lives downtown, and I...)",
+    "hint": "Dùng too",
+    "answers": [
+     "Bill lives downtown, and I do, too.",
+     "Bill lives downtown, and I live downtown, too."
+    ],
+    "note": "**too** đứng cuối và không đảo."
+   },
+   {
+    "type": "translate",
+    "prompt": "\"Tôi mệt.\" \"Tôi cũng vậy.\" (chỉ dịch câu sau)",
+    "hint": "Dùng so",
+    "answers": [
+     "So am I.",
+     "I am, too.",
+     "Me too.",
+     "I'm tired, too."
+    ],
+    "note": "Câu trước là I am nên trả lời **So am I**."
+   },
+   {
+    "type": "translate",
+    "prompt": "\"Tôi không biết.\" \"Tôi cũng không.\" (chỉ dịch câu sau)",
+    "hint": "Dùng neither",
+    "answers": [
+     "Neither do I.",
+     "I don't, either.",
+     "Me neither.",
+     "I don't know, either."
+    ],
+    "note": "Câu phủ định nên dùng **Neither do I**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi thích mèo, và vợ tôi cũng vậy.",
+    "hint": "and so",
+    "answers": [
+     "I like cats, and so does my wife.",
+     "I like cats, and my wife does, too.",
+     "I like cats, and my wife likes cats, too.",
+     "I love cats, and so does my wife."
+    ],
+    "note": "my wife là một người nên dùng **does**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 45,
+  "goal": "Nói làm việc gì để làm gì.",
+  "before": [
+   26,
+   37
+  ],
+  "next": [
+   50
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**S + V + to V / in order to V / so as to V**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Cách nói",
+       "Sắc thái",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "**to V**",
+        "thông dụng nhất",
+        "I went out **to get** milk."
+       ],
+       [
+        "**in order to V**",
+        "trang trọng",
+        "We met **in order to** plan the trip."
+       ],
+       [
+        "**so as to V**",
+        "trang trọng, hay dùng khi viết",
+        "He ran **so as to** catch the bus."
+       ],
+       [
+        "**for + danh từ**",
+        "mục đích là một vật, một việc",
+        "I went out **for** milk."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. to V trả lời câu hỏi \"để làm gì?\".**"
+     },
+     {
+      "kind": "example",
+      "en": "She called **to say** thank you.",
+      "vi": "Cô ấy gọi để nói cảm ơn."
+     },
+     {
+      "kind": "text",
+      "text": "**2. Phủ định: in order not to, so as not to.** Không dùng not to một mình để chỉ mục đích."
+     },
+     {
+      "kind": "example",
+      "en": "He whispered **so as not to** wake the baby.",
+      "vi": "Anh ấy nói thì thầm để không đánh thức em bé."
+     },
+     {
+      "kind": "text",
+      "text": "**3. so that + câu đầy đủ**, thường có can, could, will, would."
+     },
+     {
+      "kind": "example",
+      "en": "Speak up **so that** everyone **can** hear you.",
+      "vi": "Nói to lên để mọi người nghe được."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Nói **công dụng** của đồ vật thì dùng **for + V-ing**."
+     },
+     {
+      "kind": "example",
+      "en": "This knife is **for cutting** bread.",
+      "vi": "Dao này để cắt bánh mì."
+     },
+     {
+      "kind": "text",
+      "text": "Hỏi mục đích bằng **Why** hoặc **What ... for**."
+     },
+     {
+      "kind": "example",
+      "en": "**What** do you need it **for**?",
+      "vi": "Bạn cần nó để làm gì?"
+     },
+     {
+      "kind": "note",
+      "text": "Tiếng Việt nói \"để\", dễ dịch thành for to. Tiếng Anh chỉ dùng **to**: I came to help, không nói for to help."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'm saving money to buy a car.",
+    "vi": "Tôi đang để dành tiền mua xe.",
+    "grammar": {
+     "structure": "S + V + O + to V",
+     "points": [
+      "to buy nêu mục đích của việc để dành tiền"
+     ]
+    },
+    "words": [
+     "save",
+     "money",
+     "car"
+    ]
+   },
+   {
+    "en": "He went to the store for some bread.",
+    "vi": "Anh ấy ra cửa hàng mua bánh mì.",
+    "grammar": {
+     "structure": "S + V + nơi chốn + for + danh từ",
+     "points": [
+      "sau for là danh từ, không phải động từ"
+     ]
+    },
+    "words": [
+     "store",
+     "bread"
+    ]
+   },
+   {
+    "en": "We left early in order to avoid traffic.",
+    "vi": "Chúng tôi đi sớm để tránh kẹt xe.",
+    "grammar": {
+     "structure": "S + V + in order to + V",
+     "points": [
+      "in order to trang trọng hơn to"
+     ]
+    },
+    "words": [
+     "leave",
+     "early",
+     "avoid",
+     "traffic"
+    ]
+   },
+   {
+    "en": "I wrote it down so that I wouldn't forget.",
+    "vi": "Tôi ghi lại để khỏi quên.",
+    "grammar": {
+     "structure": "S + V2 + so that + S + wouldn't + V",
+     "points": [
+      "hai vế cùng ở quá khứ nên dùng wouldn't"
+     ]
+    },
+    "words": [
+     "write",
+     "forget"
+    ]
+   },
+   {
+    "en": "She opened the door to let the dog out.",
+    "vi": "Cô ấy mở cửa cho con chó ra ngoài.",
+    "grammar": {
+     "structure": "S + V-ed + O + to V",
+     "points": [
+      "hai việc do cùng một người làm nên dùng to V"
+     ]
+    },
+    "words": [
+     "open",
+     "door",
+     "dog"
+    ]
+   },
+   {
+    "en": "What is this button for?",
+    "vi": "Cái nút này để làm gì?",
+    "grammar": {
+     "structure": "What + be + S + for?",
+     "points": [
+      "for đứng cuối câu hỏi về công dụng"
+     ]
+    },
+    "words": [
+     "button"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I went there for buy a gift.",
+    "right": "I went there to buy a gift.",
+    "why": "Mục đích là động từ thì dùng **to V**."
+   },
+   {
+    "wrong": "She studies hard for to pass.",
+    "right": "She studies hard to pass.",
+    "why": "Không dùng **for** trước to."
+   },
+   {
+    "wrong": "I left quietly to not wake him.",
+    "right": "I left quietly so as not to wake him.",
+    "why": "Mục đích phủ định dùng **so as not to**."
+   },
+   {
+    "wrong": "He came here so that learn English.",
+    "right": "He came here to learn English.",
+    "why": "Sau **so that** phải là câu đủ chủ ngữ và động từ."
+   }
+  ],
+  "tip": "Để **làm** gì: **to + động từ**. Để **lấy** gì: **for + danh từ**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "I turned on the light ___ read the map.",
+    "hint": "Mục đích, sau là động từ",
+    "answers": [
+     "to",
+     "in order to",
+     "so as to"
+    ],
+    "note": "Trước động từ dùng **to**."
+   },
+   {
+    "type": "fill",
+    "prompt": "We stopped at a cafe ___ lunch.",
+    "hint": "Sau là danh từ",
+    "answers": [
+     "for"
+    ],
+    "note": "Trước danh từ dùng **for**."
+   },
+   {
+    "type": "fill",
+    "prompt": "He wore a hat so ___ nobody would know him.",
+    "hint": "Sau đó là câu đầy đủ",
+    "answers": [
+     "that"
+    ],
+    "note": "Trước câu đầy đủ dùng **so that**."
+   },
+   {
+    "type": "fill",
+    "prompt": "She walked slowly in order ___ to fall.",
+    "hint": "Mục đích phủ định",
+    "answers": [
+     "not"
+    ],
+    "note": "Phủ định là **in order not to**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I need a pen because I want to sign this form. (I need a pen to...)",
+    "hint": "to + động từ",
+    "answers": [
+     "I need a pen to sign this form."
+    ],
+    "note": "**to sign** nêu mục đích."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "He took a taxi. He didn't want to be late. (He took a taxi so as...)",
+    "hint": "so as not to",
+    "answers": [
+     "He took a taxi so as not to be late."
+    ],
+    "note": "Mục đích phủ định dùng **so as not to**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "I'll give you my number. Then you can call me. (I'll give you my number so that...)",
+    "hint": "so that + câu",
+    "answers": [
+     "I'll give you my number so that you can call me."
+    ],
+    "note": "Sau **so that** là câu có can."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tôi đến đây để giúp bạn.",
+    "hint": "come, help",
+    "answers": [
+     "I came here to help you.",
+     "I am here to help you.",
+     "I came to help you."
+    ],
+    "note": "Mục đích là động từ nên dùng **to help**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Cô ấy tập thể dục để giữ sức khỏe.",
+    "hint": "exercise, stay healthy",
+    "answers": [
+     "She exercises to stay healthy.",
+     "She exercises in order to stay healthy.",
+     "She works out to stay healthy.",
+     "She exercises to keep healthy.",
+     "She exercises to keep fit."
+    ],
+    "note": "**to stay healthy** nêu mục đích."
+   },
+   {
+    "type": "translate",
+    "prompt": "Cái hộp này để đựng thư.",
+    "hint": "for, letters",
+    "answers": [
+     "This box is for letters.",
+     "This box is for keeping letters.",
+     "This box is for holding letters.",
+     "This box is for storing letters."
+    ],
+    "note": "Công dụng của đồ vật dùng **for**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 46,
+  "goal": "Nhận ra loại từ qua đuôi từ và chọn đúng danh từ, động từ, tính từ, trạng từ.",
+  "before": [
+   27,
+   28
+  ],
+  "next": [
+   71
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**gốc từ + đuôi = loại từ mới**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Loại từ",
+       "Đuôi hay gặp",
+       "Ví dụ"
+      ],
+      "rows": [
+       [
+        "Danh từ chỉ người",
+        "**er, or, ist**",
+        "teach, **teacher**; act, **actor**"
+       ],
+       [
+        "Danh từ chỉ việc",
+        "**tion, ment, ness**",
+        "move, **movement**; kind, **kindness**"
+       ],
+       [
+        "Tính từ",
+        "**ful, less, y, ous, able**",
+        "care, **careful**; rain, **rainy**"
+       ],
+       [
+        "Trạng từ",
+        "**ly**",
+        "quick, **quickly**"
+       ],
+       [
+        "Tính từ trái nghĩa",
+        "un, im, dis ở đầu",
+        "happy, **unhappy**"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. Nhìn vị trí để biết cần loại từ nào.**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Vị trí",
+       "Cần loại từ"
+      ],
+      "rows": [
+       [
+        "sau a, an, the, my, this",
+        "danh từ"
+       ],
+       [
+        "trước danh từ, sau be",
+        "tính từ"
+       ],
+       [
+        "sau động từ thường, bổ nghĩa cho nó",
+        "trạng từ"
+       ],
+       [
+        "sau chủ ngữ, sau to, can, will",
+        "động từ"
+       ]
+      ]
+     },
+     {
+      "kind": "example",
+      "en": "Her **decision** was a surprise.",
+      "vi": "Quyết định của cô ấy là một bất ngờ."
+     },
+     {
+      "kind": "text",
+      "text": "**2.** Đuôi **ful** là có, đuôi **less** là không có."
+     },
+     {
+      "kind": "example",
+      "en": "The movie was **harmless** but silly.",
+      "vi": "Bộ phim vô hại nhưng ngớ ngẩn."
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**Danh từ ghép** gồm hai danh từ. Từ đứng sau là nghĩa chính, từ đứng trước ở dạng số ít."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Danh từ ghép",
+       "Nghĩa"
+      ],
+      "rows": [
+       [
+        "a **bus stop**",
+        "trạm xe buýt"
+       ],
+       [
+        "a **toothbrush**",
+        "bàn chải đánh răng"
+       ],
+       [
+        "a **shoe store**",
+        "tiệm giày"
+       ],
+       [
+        "a **swimming pool**",
+        "hồ bơi"
+       ]
+      ]
+     },
+     {
+      "kind": "example",
+      "en": "The **coffee shop** is closed today.",
+      "vi": "Hôm nay quán cà phê đóng cửa."
+     },
+     {
+      "kind": "note",
+      "text": "Trọng âm của danh từ ghép thường rơi vào **từ đầu**: BUS stop, TOOTHbrush."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "My son wants to be a singer.",
+    "vi": "Con trai tôi muốn làm ca sĩ.",
+    "grammar": {
+     "structure": "S + want + to be + a + danh từ",
+     "points": [
+      "sing thêm er thành người hát",
+      "sau a là danh từ"
+     ]
+    },
+    "words": [
+     "son",
+     "singer"
+    ]
+   },
+   {
+    "en": "Be careful with that glass.",
+    "vi": "Cẩn thận với cái ly đó.",
+    "grammar": {
+     "structure": "Be + tính từ + with + O",
+     "points": [
+      "care thêm “ful” thành tính từ"
+     ]
+    },
+    "words": [
+     "careful",
+     "glass"
+    ]
+   },
+   {
+    "en": "It was a cloudy morning.",
+    "vi": "Đó là một buổi sáng nhiều mây.",
+    "grammar": {
+     "structure": "It + was + a + tính từ + danh từ",
+     "points": [
+      "cloud thêm y thành tính từ"
+     ]
+    },
+    "words": [
+     "morning"
+    ]
+   },
+   {
+    "en": "He answered all the questions correctly.",
+    "vi": "Anh ấy trả lời đúng hết các câu hỏi.",
+    "grammar": {
+     "structure": "S + V-ed + O + trạng từ",
+     "points": [
+      "correct thêm ly để bổ nghĩa cho động từ answered"
+     ]
+    },
+    "words": [
+     "answer",
+     "question",
+     "correct"
+    ]
+   },
+   {
+    "en": "We need more information about the job.",
+    "vi": "Chúng tôi cần thêm thông tin về công việc.",
+    "grammar": {
+     "structure": "S + V + more + danh từ",
+     "points": [
+      "inform thành danh từ nhờ đuôi “ation”"
+     ]
+    },
+    "words": [
+     "need",
+     "information",
+     "job"
+    ]
+   },
+   {
+    "en": "This chair is really uncomfortable.",
+    "vi": "Cái ghế này ngồi rất khó chịu.",
+    "grammar": {
+     "structure": "S + be + really + tính từ",
+     "points": [
+      "un đứng đầu làm nghĩa ngược lại"
+     ]
+    },
+    "words": [
+     "chair",
+     "comfortable"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He is a very success man.",
+    "right": "He is a very successful man.",
+    "why": "Trước danh từ man cần tính từ **successful**."
+   },
+   {
+    "wrong": "She smiled happy.",
+    "right": "She smiled happily.",
+    "why": "Bổ nghĩa cho động từ cần trạng từ **happily**."
+   },
+   {
+    "wrong": "I made a decide.",
+    "right": "I made a decision.",
+    "why": "Sau **a** phải là danh từ."
+   },
+   {
+    "wrong": "We went to a shoes store.",
+    "right": "We went to a shoe store.",
+    "why": "Từ đứng trước trong danh từ ghép ở dạng **số ít**."
+   }
+  ],
+  "tip": "Nhìn **đuôi** để đoán loại từ, nhìn **vị trí** để biết cần loại nào.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "Thank you for your ___. (kind)",
+    "hint": "Sau your cần danh từ",
+    "answers": [
+     "kindness"
+    ],
+    "note": "Sau your là danh từ, kind thêm **ness**."
+   },
+   {
+    "type": "fill",
+    "prompt": "The snow made the roads ___. (danger)",
+    "hint": "Tả con đường, cần tính từ",
+    "answers": [
+     "dangerous"
+    ],
+    "note": "Tả con đường cần tính từ, danger thêm **ous**."
+   },
+   {
+    "type": "fill",
+    "prompt": "The rain stopped ___. (sudden)",
+    "hint": "Bổ nghĩa cho động từ",
+    "answers": [
+     "suddenly"
+    ],
+    "note": "Bổ nghĩa cho stopped nên thêm **ly**."
+   },
+   {
+    "type": "fill",
+    "prompt": "My aunt is a ___ at a big company. (manage)",
+    "hint": "Người làm việc đó",
+    "answers": [
+     "manager"
+    ],
+    "note": "Chỉ người thì thêm **r** sau manage thành manager."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "Leah paints pictures for a living. (Leah is...)",
+    "hint": "paint + đuôi chỉ người",
+    "answers": [
+     "Leah is a painter."
+    ],
+    "note": "paint thêm er thành **painter**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The weather is going to be sunny. (There is going to be a lot of...)",
+    "hint": "Đổi sunny về danh từ",
+    "answers": [
+     "There is going to be a lot of sun.",
+     "There is going to be a lot of sunshine."
+    ],
+    "note": "Sau **a lot of** cần danh từ."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The bus driver was not polite. (The bus driver was im...)",
+    "hint": "im đứng đầu",
+    "answers": [
+     "The bus driver was impolite."
+    ],
+    "note": "**im** làm nghĩa ngược lại của polite."
+   },
+   {
+    "type": "translate",
+    "prompt": "Cô ấy là một vũ công nổi tiếng.",
+    "hint": "dance, famous",
+    "answers": [
+     "She is a famous dancer."
+    ],
+    "note": "dance thêm r thành **dancer**; famous là tính từ đuôi **ous**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Xin hãy nói rõ ràng.",
+    "hint": "clear",
+    "answers": [
+     "Please speak clearly.",
+     "Speak clearly, please.",
+     "Please talk clearly."
+    ],
+    "note": "Bổ nghĩa cho speak nên dùng **clearly**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Có một tiệm sách gần đây.",
+    "hint": "book + store",
+    "answers": [
+     "There is a bookstore near here.",
+     "There is a bookstore nearby.",
+     "There is a book store near here.",
+     "There is a bookshop near here."
+    ],
+    "note": "Danh từ ghép: **bookstore**."
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 47,
+  "goal": "Khen, chê, ngạc nhiên bằng câu bắt đầu với What hoặc How.",
+  "before": [
+   5,
+   27
+  ],
+  "next": [
+   69
+  ],
+  "sections": [
+   {
+    "title": "Công thức",
+    "blocks": [
+     {
+      "kind": "formula",
+      "text": "**What + (a / an) + adj + danh từ!**"
+     },
+     {
+      "kind": "formula",
+      "text": "**How + adj / adv + (S + V)!**"
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Có danh từ: What",
+       "Không có danh từ: How"
+      ],
+      "rows": [
+       [
+        "**What a** beautiful day!",
+        "**How** beautiful!"
+       ],
+       [
+        "**What** nice shoes!",
+        "**How** nice!"
+       ],
+       [
+        "**What** good advice!",
+        "**How** helpful!"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách dùng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "**1. What a, What an** đi với danh từ đếm được số ít."
+     },
+     {
+      "kind": "example",
+      "en": "**What a** cute baby!",
+      "vi": "Em bé dễ thương quá!"
+     },
+     {
+      "kind": "text",
+      "text": "**2. What không có a** khi danh từ là số nhiều hoặc không đếm được."
+     },
+     {
+      "kind": "example",
+      "en": "**What** terrible weather!",
+      "vi": "Thời tiết tệ quá!"
+     },
+     {
+      "kind": "text",
+      "text": "**3. How** đi với tính từ hoặc trạng từ."
+     },
+     {
+      "kind": "example",
+      "en": "**How** sweet of you!",
+      "vi": "Bạn tử tế quá!"
+     }
+    ]
+   },
+   {
+    "title": "Mở rộng",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Có thể thêm chủ ngữ và động từ ở cuối. Thứ tự vẫn là **S + V**, không đảo như câu hỏi."
+     },
+     {
+      "kind": "example",
+      "en": "**How fast** he runs!",
+      "vi": "Anh ấy chạy nhanh thật!"
+     },
+     {
+      "kind": "text",
+      "text": "Nói chuyện hằng ngày, người Mỹ hay dùng **so** và **such** hơn How."
+     },
+     {
+      "kind": "table",
+      "head": [
+       "Trong sách",
+       "Khi nói"
+      ],
+      "rows": [
+       [
+        "How cute it is!",
+        "It's **so** cute!"
+       ],
+       [
+        "What a nice man he is!",
+        "He's **such a** nice man!"
+       ]
+      ]
+     },
+     {
+      "kind": "note",
+      "text": "Có cụm không cần tính từ: **What a mess!** (Bừa bộn quá!), **What a shame!** (Tiếc quá!), **What a day!** (Một ngày thật dài!)."
+     }
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "en": "What a great idea!",
+    "vi": "Ý hay quá!",
+    "grammar": {
+     "structure": "What + a + adj + danh từ!",
+     "points": [
+      "idea là danh từ đếm được số ít nên cần a",
+      "a chọn theo chữ great đứng ngay sau"
+     ]
+    },
+    "words": [
+     "great",
+     "idea"
+    ]
+   },
+   {
+    "en": "What an amazing view!",
+    "vi": "Cảnh đẹp tuyệt vời!",
+    "grammar": {
+     "structure": "What + an + adj + danh từ!",
+     "points": [
+      "amazing bắt đầu bằng nguyên âm nên dùng an"
+     ]
+    },
+    "words": [
+     "amazing",
+     "view"
+    ]
+   },
+   {
+    "en": "How strange!",
+    "vi": "Lạ thật!",
+    "grammar": {
+     "structure": "How + adj!",
+     "points": [
+      "không có danh từ nên dùng How"
+     ]
+    },
+    "words": [
+     "strange"
+    ]
+   },
+   {
+    "en": "What lovely flowers these are!",
+    "vi": "Mấy bông hoa này đẹp quá!",
+    "grammar": {
+     "structure": "What + adj + danh từ số nhiều + S + V!",
+     "points": [
+      "flowers là số nhiều nên không có a"
+     ]
+    },
+    "words": [
+     "flower"
+    ]
+   },
+   {
+    "en": "How quickly time flies!",
+    "vi": "Thời gian trôi nhanh thật!",
+    "grammar": {
+     "structure": "How + adv + S + V!",
+     "points": [
+      "quickly là trạng từ bổ nghĩa cho flies",
+      "không đảo động từ"
+     ]
+    },
+    "words": [
+     "quickly",
+     "time",
+     "fly"
+    ]
+   },
+   {
+    "en": "You have such a big garden!",
+    "vi": "Vườn nhà bạn rộng quá!",
+    "grammar": {
+     "structure": "S + V + such a + adj + danh từ!",
+     "points": [
+      "cách nói tự nhiên hằng ngày thay cho What a"
+     ]
+    },
+    "words": [
+     "big",
+     "garden"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "What beautiful dress!",
+    "right": "What a beautiful dress!",
+    "why": "dress là số ít đếm được nên cần **a**."
+   },
+   {
+    "wrong": "How a nice house!",
+    "right": "What a nice house!",
+    "why": "Có danh từ house thì dùng **What a**."
+   },
+   {
+    "wrong": "What a delicious food!",
+    "right": "What delicious food!",
+    "why": "food không đếm được nên không có **a**."
+   },
+   {
+    "wrong": "How tall is he!",
+    "right": "How tall he is!",
+    "why": "Câu cảm thán không đảo động từ. Đảo thì thành câu hỏi."
+   }
+  ],
+  "tip": "Có **danh từ** thì **What**, chỉ có tính từ thì **How**.",
+  "practice": [
+   {
+    "type": "fill",
+    "prompt": "___ a wonderful surprise!",
+    "hint": "Có danh từ surprise",
+    "answers": [
+     "What"
+    ],
+    "note": "Có danh từ nên dùng **What**."
+   },
+   {
+    "type": "fill",
+    "prompt": "___ kind of you to come!",
+    "hint": "Chỉ có tính từ",
+    "answers": [
+     "How"
+    ],
+    "note": "Chỉ có tính từ kind nên dùng **How**."
+   },
+   {
+    "type": "fill",
+    "prompt": "What ___ awful smell!",
+    "hint": "awful bắt đầu bằng nguyên âm",
+    "answers": [
+     "an"
+    ],
+    "note": "smell đếm được số ít, awful bắt đầu bằng nguyên âm nên dùng **an**."
+   },
+   {
+    "type": "fill",
+    "prompt": "She is ___ a good dancer!",
+    "hint": "Cách nói hằng ngày thay cho What a",
+    "answers": [
+     "such"
+    ],
+    "note": "Có danh từ dancer nên dùng **such a**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The cake is very delicious. (What a...)",
+    "hint": "Có danh từ cake",
+    "answers": [
+     "What a delicious cake!",
+     "What a delicious cake it is!"
+    ],
+    "note": "cake là số ít nên có **a**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "These kids are very smart. (What...)",
+    "hint": "Danh từ số nhiều",
+    "answers": [
+     "What smart kids!",
+     "What smart kids they are!",
+     "What smart kids these are!"
+    ],
+    "note": "kids số nhiều nên không có **a**."
+   },
+   {
+    "type": "rewrite",
+    "prompt": "The puppy is very small. (How...)",
+    "hint": "Dùng it ở cuối",
+    "answers": [
+     "How small it is!",
+     "How small the puppy is!",
+     "How small!"
+    ],
+    "note": "Không đảo: **it is** đứng cuối."
+   },
+   {
+    "type": "translate",
+    "prompt": "Căn phòng to quá!",
+    "hint": "what, big",
+    "answers": [
+     "What a big room!",
+     "How big the room is!",
+     "What a large room!",
+     "The room is so big!",
+     "What a big room it is!"
+    ],
+    "note": "Có danh từ room thì dùng **What a**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Chán thật!",
+    "hint": "how",
+    "answers": [
+     "How boring!",
+     "It's so boring!",
+     "That's so boring!"
+    ],
+    "note": "Chỉ có tính từ nên dùng **How**."
+   },
+   {
+    "type": "translate",
+    "prompt": "Tiếc quá!",
+    "hint": "what, shame",
+    "answers": [
+     "What a shame!",
+     "What a pity!",
+     "That's too bad!",
+     "That's a shame!"
+    ],
+    "note": "Cụm cố định: **What a shame!**"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

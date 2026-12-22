@@ -51,6 +51,7 @@ SPOKEN = [
     (r"20/20", "twenty twenty"),
     (r"\bRSVPed\b", "R S V peed"),
     (r"\bRSVPs\b", "R S V peas"),
+    (r"\bTGIF\b", "T G I F"),
     (r"\b(your|my|his|her) resume\b", r"\1 résumé"),
     (r"\bin 1970\b", "in nineteen seventy"),
     (r"\bused to\b", "yoost to"),

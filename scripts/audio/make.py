@@ -26,6 +26,8 @@ from kokoro_onnx import Kokoro
 
 VOICES = {"female": "af_heart", "male": "am_michael"}
 OUT = Path("public/audio")
+# Chữ bộ đọc phát âm sai: "24/7" bị đọc thành "twenty-four slash seven".
+SPOKEN = {"24/7": "twenty-four seven"}
 
 
 def read_pack(path: Path) -> dict[str, bytes]:
@@ -61,6 +63,8 @@ def load(models: str) -> None:
 
 
 def say(text: str, voice: str) -> bytes:
+    for written, spoken in SPOKEN.items():
+        text = text.replace(written, spoken)
     audio, rate = kokoro.create(text, voice=VOICES[voice], speed=0.95, lang="en-us")
     # Khoảng lặng ngắn hai đầu để trình duyệt không cắt mất âm đầu và âm cuối.
     pad = np.zeros(int(rate * 0.12), dtype=np.float32)

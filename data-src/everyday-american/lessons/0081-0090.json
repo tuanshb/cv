@@ -1,0 +1,2583 @@
+[
+ {
+  "id": 81,
+  "phrase": "add up to something",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Thành công, thất bại, may rủi",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/æd ʌp tə ˈsʌmθɪŋ/",
+   "ipaTokens": [
+    {
+     "word": "add",
+     "ipa": "æd"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    },
+    {
+     "word": "to",
+     "ipa": "tə"
+    },
+    {
+     "word": "something",
+     "ipa": "ˈsʌmθɪŋ"
+    }
+   ],
+   "stressNote": "Nhấn vào add và up. To đọc lướt thành /tə/."
+  },
+  "meanings": [
+   {
+    "vi": "Cộng lại thành, lên tới",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Dẫn tới kết quả nào đó, cho thấy điều gì",
+    "register": "trung tính",
+    "note": "Nhiều điều nhỏ gộp lại nói lên một điều lớn."
+   }
+  ],
+  "explanation": {
+   "core": "Cộng từng phần lại thì ra tổng: add up to nói về con số cuối cùng, rồi mở rộng sang chuyện khác. Nhiều việc nhỏ gộp lại sẽ thành một kết quả đáng kể, tốt hay xấu.",
+   "usagePatterns": [
+    {
+     "pattern": "add up to + con số",
+     "note": "Nói tổng cộng.",
+     "example": {
+      "en": "The bill adds up to sixty dollars.",
+      "vi": "Hoá đơn tổng cộng sáu mươi đô.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "adds: thêm s với chủ ngữ số ít",
+        "to + con số"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "add up to + kết quả",
+     "note": "Nhiều thứ gộp lại thành điều gì.",
+     "example": {
+      "en": "Small savings add up to big money.",
+      "vi": "Tiết kiệm từng chút rồi thành khoản lớn.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "savings: khoản tiết kiệm, số nhiều",
+        "add up to + kết quả"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "It all adds up, không có to, nghĩa là góp gió thành bão, hoặc là mọi chuyện nghe hợp lý.",
+    "It doesn't add up là nghe vô lý, có gì đó đáng ngờ."
+   ],
+   "commonMistakes": [
+    "Bỏ to khi nêu tổng: “It adds up fifty dollars”. Phải là adds up to fifty dollars.",
+    "Thêm be sau to: “add up to be fifty dollars”. Chỉ cần add up to + danh từ hoặc con số."
+   ],
+   "contrasts": [
+    {
+     "phrase": "add up",
+     "difference": "Không có to: có lý, hoặc tích lại dần."
+    },
+    {
+     "phrase": "add to",
+     "difference": "Add to là làm tăng thêm: It adds to the stress."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "come to",
+     "nuance": "Tổng cộng là, hay dùng khi tính tiền: That comes to ten dollars."
+    },
+    {
+     "phrase": "total",
+     "nuance": "Tổng cộng là, trang trọng hơn."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "add up to a lot",
+    "add up to nothing",
+    "add up to a total of"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Không tách. Chủ ngữ thường là số tiền hoặc những thứ được cộng lại."
+  },
+  "examples": [
+   {
+    "en": "All these little fees add up to a lot.",
+    "vi": "Mấy khoản phí lặt vặt này cộng lại cũng nhiều lắm.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "fees: các khoản phí",
+      "a lot: rất nhiều"
+     ]
+    }
+   },
+   {
+    "en": "Our trips to the coffee shop added up to eighty bucks last month.",
+    "vi": "Tháng trước tiền đi cà phê của tụi mình lên tới tám chục đô.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "added: quá khứ của add",
+      "bucks: đô la, thân mật"
+     ]
+    }
+   },
+   {
+    "en": "Ten minutes a day adds up to an hour a week.",
+    "vi": "Mỗi ngày mười phút thì mỗi tuần được khoảng một tiếng.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "khoảng thời gian coi như số ít nên adds",
+      "a day: mỗi ngày"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "What does it all add up to?",
+    "vi": "Tất cả cộng lại là bao nhiêu?",
+    "grammar": {
+     "structure": "Câu hỏi với does",
+     "points": [
+      "does + chủ ngữ + động từ nguyên mẫu",
+      "to đứng cuối câu"
+     ]
+    }
+   },
+   {
+    "en": "Late nights and bad food add up to poor health.",
+    "vi": "Thức khuya và ăn uống bậy bạ thì sức khoẻ sẽ kém.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "hai chủ ngữ nối bằng and nên add không s",
+      "poor health: sức khoẻ kém"
+     ]
+    }
+   },
+   {
+    "en": "All that talk added up to nothing.",
+    "vi": "Nói cho nhiều rồi cũng chẳng đi tới đâu.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "nothing: chẳng gì cả",
+      "All that talk: tất cả những lời đó, số ít"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng xem lại chi tiêu",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How did we spend so much this month?",
+      "vi": "Sao tháng này mình tiêu nhiều vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Five streaming services add up to seventy dollars.",
+      "vi": "Năm dịch vụ xem phim cộng lại là bảy chục đô rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "Seventy? Let's cancel a few.",
+      "vi": "Bảy chục hả? Huỷ bớt vài cái đi."
+     }
+    ],
+    "grammar": {
+     "structure": "Hiện tại đơn và Let's",
+     "points": [
+      "How did we spend: sao mình tiêu",
+      "Let's + động từ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The total cost of the trip is nine hundred dollars.",
+     "hint": "Chủ ngữ là The trip costs.",
+     "sampleAnswer": "The trip costs add up to nine hundred dollars."
+    },
+    {
+     "prompt": "Many small mistakes became one big problem.",
+     "hint": "Giữ quá khứ đơn.",
+     "sampleAnswer": "Many small mistakes added up to one big problem."
+    },
+    {
+     "prompt": "How much is everything together?",
+     "hint": "Bắt đầu bằng What does everything.",
+     "sampleAnswer": "What does everything add up to?"
+    }
+   ],
+   "sampleSentences": [
+    "These numbers add up to one hundred.",
+    "Little changes can add up to better health."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 82,
+  "phrase": "trade-off",
+  "level": "A",
+  "type": "other",
+  "situations": [
+   "Công việc & học tập",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/treɪd ɔf/",
+   "ipaTokens": [
+    {
+     "word": "trade",
+     "ipa": "treɪd"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào TRADE. Khi là danh từ, nhấn chữ đầu."
+  },
+  "meanings": [
+   {
+    "vi": "Sự đánh đổi, được cái này thì mất cái kia",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Trade-off là tình huống không thể có cả hai: muốn thứ này thì phải chịu bớt thứ kia. Không hẳn là xấu, chỉ là phải cân nhắc điều nào quan trọng hơn.",
+   "usagePatterns": [
+    {
+     "pattern": "the trade-off is + điều phải chịu",
+     "note": "Nêu mặt trái của lựa chọn.",
+     "example": {
+      "en": "The rent is cheap. The trade-off is the long drive.",
+      "vi": "Tiền thuê rẻ. Đổi lại phải lái xe xa.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "the trade-off is + danh từ hoặc mệnh đề",
+        "the long drive: quãng đường lái xe dài"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a trade-off between A and B",
+     "note": "Nêu hai bên phải cân.",
+     "example": {
+      "en": "There's a trade-off between speed and quality.",
+      "vi": "Muốn nhanh thì phải giảm chất lượng, và ngược lại.",
+      "grammar": {
+       "structure": "There is + danh từ",
+       "points": [
+        "between A and B: giữa A và B",
+        "There's = There is"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Câu quen: It's a trade-off, nói khi chấp nhận rằng được cái này mất cái kia.",
+    "Hợp cả công việc lẫn đời sống, nghe chín chắn."
+   ],
+   "commonMistakes": [
+    "Hiểu là trao đổi hàng hoá. Đổi đồ với nhau là a trade hoặc a swap.",
+    "Nói “make trade-off”. Cần mạo từ: make a trade-off."
+   ],
+   "contrasts": [
+    {
+     "phrase": "trade in",
+     "difference": "Trade in là đổi đồ cũ lấy đồ mới có bù tiền."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "compromise",
+     "nuance": "Nhượng bộ giữa hai người hoặc hai ý muốn."
+    },
+    {
+     "phrase": "give and take",
+     "nuance": "Có qua có lại, hai bên cùng nhường."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "win-win",
+     "nuance": "Đôi bên cùng có lợi, không ai mất gì."
+    }
+   ],
+   "collocations": [
+    "a fair trade-off",
+    "worth the trade-off",
+    "make a trade-off",
+    "a trade-off between"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "trade-offs (số nhiều)",
+    "tradeoff (viết liền, cũng đúng)",
+    "trade off (động từ, không gạch nối)"
+   ],
+   "grammarNote": "Danh từ đếm được. Làm động từ thì viết rời: trade off sleep for study time."
+  },
+  "examples": [
+   {
+    "en": "I work from home, but the trade-off is that I feel lonely.",
+    "vi": "Tôi làm ở nhà, nhưng đổi lại thấy cô đơn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, the trade-off is that + mệnh đề",
+     "points": [
+      "feel lonely: thấy cô đơn",
+      "but nêu mặt trái"
+     ]
+    }
+   },
+   {
+    "en": "Less money for more free time? That's a fair trade-off.",
+    "vi": "Ít tiền hơn mà nhiều thời gian rảnh hơn hả? Đánh đổi vậy cũng đáng.",
+    "grammar": {
+     "structure": "Câu hỏi rút gọn, hiện tại đơn",
+     "points": [
+      "fair: hợp lý, công bằng",
+      "less + danh từ không đếm được"
+     ]
+    }
+   },
+   {
+    "en": "Every job has trade-offs.",
+    "vi": "Việc nào cũng có cái được cái mất.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "every + danh từ số ít, động từ has",
+      "trade-offs: số nhiều thêm s"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "For us, a smaller house was worth the trade-off.",
+    "vi": "Với tụi tôi, chịu ở nhà nhỏ hơn để đổi lại điều khác là đáng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, worth + danh từ",
+     "points": [
+      "be worth: đáng",
+      "worth + danh từ"
+     ]
+    }
+   },
+   {
+    "en": "They made a trade-off between price and location.",
+    "vi": "Họ phải cân giữa giá cả và vị trí.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "made: quá khứ của make",
+      "trade-off between A and B"
+     ]
+    }
+   },
+   {
+    "en": "What's the trade-off if I choose the cheaper plan?",
+    "vi": "Chọn gói rẻ hơn thì tôi mất gì?",
+    "grammar": {
+     "structure": "Câu hỏi What, mệnh đề if",
+     "points": [
+      "cheaper: so sánh hơn của cheap",
+      "if + hiện tại đơn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn bàn chuyện mua xe",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Why not get the bigger car? You have three kids.",
+      "vi": "Sao không mua chiếc to hơn? Bạn có ba đứa con mà."
+     },
+     {
+      "speaker": "B",
+      "en": "It uses too much gas.",
+      "vi": "Nó tốn xăng quá."
+     },
+     {
+      "speaker": "A",
+      "en": "So you get less space, but you save on gas.",
+      "vi": "Vậy là chật hơn nhưng đỡ tốn xăng."
+     },
+     {
+      "speaker": "B",
+      "en": "Exactly. It's a trade-off.",
+      "vi": "Đúng vậy. Được cái này mất cái kia."
+     }
+    ],
+    "grammar": {
+     "structure": "Câu hỏi Why not và hiện tại đơn",
+     "points": [
+      "Why not + động từ: sao không",
+      "save on gas: đỡ tốn xăng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "You get a great view, but you have to climb the stairs.",
+     "hint": "Dùng the trade-off is, nhắc tới the stairs.",
+     "sampleAnswer": "You get a great view, but the trade-off is the stairs."
+    },
+    {
+     "prompt": "You can't have both low cost and high quality.",
+     "hint": "Dùng There's và between.",
+     "sampleAnswer": "There's a trade-off between low cost and high quality."
+    },
+    {
+     "prompt": "I gave up sleep for a second job, and it was a good choice.",
+     "hint": "Dùng worth.",
+     "sampleAnswer": "I got a second job, and it was worth the trade-off."
+    }
+   ],
+   "sampleSentences": [
+    "Living downtown is a trade-off.",
+    "What trade-offs did you have to make?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 83,
+  "phrase": "stick to",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/stɪk tu/",
+   "ipaTokens": [
+    {
+     "word": "stick",
+     "ipa": "stɪk"
+    },
+    {
+     "word": "to",
+     "ipa": "tu"
+    }
+   ],
+   "stressNote": "Nhấn vào stick. To thường đọc lướt /tə/, trước nguyên âm đọc /tu/."
+  },
+  "meanings": [
+   {
+    "vi": "Bám sát, giữ đúng, không bỏ giữa chừng",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Chỉ chọn, chỉ dùng một thứ quen thuộc",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Dính chặt vào vật gì đó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Stick là dính. Từ nghĩa đen dính vào vật, stick to thành ra không rời khỏi kế hoạch, lời hứa hay món quen. Cứ hình dung mình dính vào điều đó và không nhảy sang thứ khác.",
+   "usagePatterns": [
+    {
+     "pattern": "stick to + kế hoạch, quy định",
+     "note": "Giữ đúng, không đổi ý.",
+     "example": {
+      "en": "Let's stick to the plan.",
+      "vi": "Mình cứ theo đúng kế hoạch đi.",
+      "grammar": {
+       "structure": "Let's + động từ",
+       "points": [
+        "stick to + danh từ",
+        "Let's + động từ nguyên mẫu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "stick to + món, thứ quen dùng",
+     "note": "Chỉ chọn thứ đó.",
+     "example": {
+      "en": "I'll stick to water tonight.",
+      "vi": "Tối nay tôi chỉ uống nước lọc thôi.",
+      "grammar": {
+       "structure": "Tương lai đơn, quyết định lúc nói",
+       "points": [
+        "I'll = I will",
+        "stick to + thứ mình chọn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "stick to + bề mặt",
+     "note": "Dính vào vật.",
+     "example": {
+      "en": "My shirt stuck to my back.",
+      "vi": "Áo dính chặt vào lưng tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "stuck: quá khứ của stick",
+        "stuck to + bề mặt"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Stick to your guns là giữ vững lập trường dù bị phản đối.",
+    "Nhắc ai đừng lạc đề: Please stick to the topic."
+   ],
+   "commonMistakes": [
+    "Quá khứ viết “sticked”. Đúng là stuck.",
+    "Dùng to + động từ nguyên mẫu: “stick to do it”. Sau to là danh từ hoặc V-ing."
+   ],
+   "contrasts": [
+    {
+     "phrase": "stick with",
+     "difference": "Stick with gần giống, nhấn vào tiếp tục với người hoặc lựa chọn đó."
+    },
+    {
+     "phrase": "stick up for",
+     "difference": "Stick up for là bênh vực ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "follow",
+     "nuance": "Làm theo, trung tính."
+    },
+    {
+     "phrase": "hold on to",
+     "nuance": "Giữ lấy, không buông."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "give up on",
+     "nuance": "Bỏ cuộc với việc gì."
+    }
+   ],
+   "collocations": [
+    "stick to the plan",
+    "stick to a budget",
+    "stick to the rules",
+    "stick to the facts"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Không tách. Quá khứ và phân từ đều là stuck."
+  },
+  "examples": [
+   {
+    "en": "I made a budget, but I can't stick to it.",
+    "vi": "Tôi lập ngân sách rồi mà không giữ được.",
+    "grammar": {
+     "structure": "Quá khứ đơn và can't",
+     "points": [
+      "stick to it: giữ đúng nó",
+      "made a budget: đã lập ngân sách"
+     ]
+    }
+   },
+   {
+    "en": "She stuck to her diet for six months.",
+    "vi": "Cô ấy theo đúng chế độ ăn suốt sáu tháng.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "for six months: trong sáu tháng",
+      "stuck: quá khứ của stick"
+     ]
+    }
+   },
+   {
+    "en": "Rice always sticks to this pan.",
+    "vi": "Cơm cứ hay dính vào cái chảo này.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "always đứng trước động từ thường",
+      "sticks: thêm s vì Rice không đếm được"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "If you don't like spicy food, stick to the noodles.",
+    "vi": "Không ăn được cay thì cứ chọn món mì.",
+    "grammar": {
+     "structure": "Câu điều kiện với mệnh lệnh",
+     "points": [
+      "If + hiện tại đơn, rồi mệnh lệnh",
+      "don't like: phủ định hiện tại đơn"
+     ]
+    }
+   },
+   {
+    "en": "He's sticking to his story.",
+    "vi": "Anh ta vẫn khăng khăng câu chuyện của mình.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "story: lời kể, lời khai",
+      "He's + V-ing: việc đang tiếp diễn"
+     ]
+    }
+   },
+   {
+    "en": "Stick to what you know best.",
+    "vi": "Cứ làm thứ bạn rành nhất đi.",
+    "grammar": {
+     "structure": "Mệnh lệnh với what",
+     "points": [
+      "what you know best: điều bạn biết rõ nhất",
+      "Stick: mệnh lệnh, dùng động từ nguyên mẫu"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng đi siêu thị",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Ooh, look at this ice cream!",
+      "vi": "Ồ, nhìn kem này kìa!"
+     },
+     {
+      "speaker": "B",
+      "en": "It's not on the list. Let's stick to the list.",
+      "vi": "Không có trong danh sách. Mình mua đúng danh sách thôi."
+     },
+     {
+      "speaker": "A",
+      "en": "Just this once?",
+      "vi": "Lần này thôi?"
+     },
+     {
+      "speaker": "B",
+      "en": "You said that last week!",
+      "vi": "Tuần trước em cũng nói vậy!"
+     }
+    ],
+    "grammar": {
+     "structure": "Mệnh lệnh và hiện tại đơn",
+     "points": [
+      "on the list: có trong danh sách",
+      "just this once: lần này thôi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Don't change the original idea.",
+     "hint": "Dùng Stick to.",
+     "sampleAnswer": "Stick to the original idea."
+    },
+    {
+     "prompt": "I only wear comfortable shoes.",
+     "hint": "Nghĩa chỉ chọn một thứ.",
+     "sampleAnswer": "I stick to comfortable shoes."
+    },
+    {
+     "prompt": "The gum is on my shoe and won't come off.",
+     "hint": "Quá khứ đơn, nghĩa dính.",
+     "sampleAnswer": "The gum stuck to my shoe."
+    }
+   ],
+   "sampleSentences": [
+    "It's hard to stick to a schedule with kids.",
+    "We stuck to the main road."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 84,
+  "phrase": "check all the boxes",
+  "level": "A",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tʃɛk ɔl ðə ˈbɑksɪz/",
+   "ipaTokens": [
+    {
+     "word": "check",
+     "ipa": "tʃɛk"
+    },
+    {
+     "word": "all",
+     "ipa": "ɔl"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "boxes",
+     "ipa": "ˈbɑksɪz"
+    }
+   ],
+   "stressNote": "Nhấn vào all và BOX. Boxes đọc hai âm tiết."
+  },
+  "meanings": [
+   {
+    "vi": "Đáp ứng đủ mọi tiêu chí, yêu cầu",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hình ảnh một danh sách có ô vuông, thứ nào đạt thì đánh dấu. Check all the boxes là đánh dấu được hết, tức là có đủ mọi thứ mình cần. Hay nói về căn nhà, công việc, người yêu.",
+   "usagePatterns": [
+    {
+     "pattern": "check all the boxes",
+     "note": "Có đủ mọi điều mong muốn.",
+     "example": {
+      "en": "This apartment checks all the boxes.",
+      "vi": "Căn hộ này đủ hết mọi tiêu chí.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "checks: thêm s với chủ ngữ số ít",
+        "This + danh từ số ít"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "check all the boxes for + someone",
+     "note": "Nói rõ đáp ứng cho ai.",
+     "example": {
+      "en": "The school checks all the boxes for us.",
+      "vi": "Trường đó có đủ mọi thứ nhà tôi cần.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "for us: đối với chúng tôi",
+        "the school là số ít nên dùng checks"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "check all + tính từ sở hữu + boxes",
+     "note": "Tiêu chí của riêng ai.",
+     "example": {
+      "en": "He checks all my boxes.",
+      "vi": "Anh ấy đủ hết tiêu chuẩn của tôi.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "my thay cho the",
+        "boxes ở đây là các tiêu chuẩn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Đôi khi có ý chê: đủ tiêu chí trên giấy mà vẫn thiếu cảm xúc.",
+    "Người Anh nói tick all the boxes."
+   ],
+   "commonMistakes": [
+    "Bỏ the: “check all boxes”. Cụm cố định có the hoặc my, her.",
+    "Hiểu là đi kiểm tra từng cái hộp. Boxes ở đây là ô đánh dấu."
+   ],
+   "contrasts": [
+    {
+     "phrase": "check the box",
+     "difference": "Check the box là đánh dấu vào ô trên giấy tờ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "have it all",
+     "nuance": "Có đủ mọi thứ."
+    },
+    {
+     "phrase": "fit the bill",
+     "nuance": "Đúng thứ đang cần."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fall short",
+     "nuance": "Không đạt, còn thiếu."
+    }
+   ],
+   "collocations": [
+    "check all the boxes",
+    "check all my boxes",
+    "check most of the boxes"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "tick all the boxes (kiểu Anh)",
+    "check every box (nhấn từng tiêu chí)"
+   ],
+   "grammarNote": "Check chia theo thì, phần còn lại giữ nguyên."
+  },
+  "examples": [
+   {
+    "en": "She's smart, kind, and funny. She checks all the boxes!",
+    "vi": "Cô ấy thông minh, tốt bụng, lại vui tính. Đủ tiêu chuẩn luôn!",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "liệt kê ba tính từ, and trước từ cuối",
+      "checks: thêm s với She"
+     ]
+    }
+   },
+   {
+    "en": "The first house checked all the boxes, so we bought it.",
+    "vi": "Căn đầu tiên đủ hết tiêu chí nên tụi tôi mua luôn.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "bought: quá khứ của buy",
+      "so + mệnh đề: nên"
+     ]
+    }
+   },
+   {
+    "en": "No job will check all the boxes.",
+    "vi": "Chẳng công việc nào đủ hết mọi thứ đâu.",
+    "grammar": {
+     "structure": "Tương lai đơn với will",
+     "points": [
+      "no + danh từ: không ... nào",
+      "will + động từ nguyên mẫu"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Cheap, quiet, near the beach? This hotel checks all the boxes.",
+    "vi": "Rẻ, yên tĩnh, gần biển hả? Khách sạn này có đủ.",
+    "grammar": {
+     "structure": "Câu hỏi rút gọn, hiện tại đơn",
+     "points": [
+      "near + nơi chốn, không có to",
+      "câu đầu lược bỏ chủ ngữ và động từ"
+     ]
+    }
+   },
+   {
+    "en": "He checked all my boxes, but I felt nothing.",
+    "vi": "Anh ấy đủ hết tiêu chuẩn, nhưng tôi không có cảm xúc gì.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "felt: quá khứ của feel",
+      "nothing: không gì cả"
+     ]
+    }
+   },
+   {
+    "en": "Does this laptop check all the boxes for school?",
+    "vi": "Cái laptop này có đủ mọi thứ cần cho việc học không?",
+    "grammar": {
+     "structure": "Câu hỏi với does",
+     "points": [
+      "does + chủ ngữ + động từ nguyên mẫu",
+      "for school: để dùng cho việc học"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai chị em nói chuyện sau khi đi xem nhà",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How was the house?",
+      "vi": "Căn nhà sao rồi?"
+     },
+     {
+      "speaker": "B",
+      "en": "Big yard, good schools, low price. It checks all the boxes.",
+      "vi": "Sân rộng, trường tốt, giá thấp. Đủ hết tiêu chí."
+     },
+     {
+      "speaker": "A",
+      "en": "So what's stopping you?",
+      "vi": "Vậy còn chờ gì nữa?"
+     },
+     {
+      "speaker": "B",
+      "en": "Nothing. I'm calling them tomorrow!",
+      "vi": "Không gì hết. Mai em gọi họ!"
+     }
+    ],
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "How was + danh từ: ... sao rồi",
+      "What's stopping you: còn chờ gì nữa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "This car has everything we want.",
+     "hint": "Hiện tại đơn.",
+     "sampleAnswer": "This car checks all the boxes."
+    },
+    {
+     "prompt": "The restaurant had everything we needed.",
+     "hint": "Quá khứ đơn.",
+     "sampleAnswer": "The restaurant checked all the boxes."
+    },
+    {
+     "prompt": "Is this phone everything you're looking for?",
+     "hint": "Dùng Does và your.",
+     "sampleAnswer": "Does this phone check all your boxes?"
+    }
+   ],
+   "sampleSentences": [
+    "My new job checks all the boxes.",
+    "That dress checks all the boxes for the party."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 85,
+  "phrase": "one step forward, two steps back",
+  "level": "A",
+  "type": "idiom",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/wʌn stɛp ˈfɔrwərd tuː stɛps bæk/",
+   "ipaTokens": [
+    {
+     "word": "one",
+     "ipa": "wʌn"
+    },
+    {
+     "word": "step",
+     "ipa": "stɛp"
+    },
+    {
+     "word": "forward",
+     "ipa": "ˈfɔrwərd"
+    },
+    {
+     "word": "two",
+     "ipa": "tuː"
+    },
+    {
+     "word": "steps",
+     "ipa": "stɛps"
+    },
+    {
+     "word": "back",
+     "ipa": "bæk"
+    }
+   ],
+   "stressNote": "Ngắt ở dấu phẩy. Nhấn vào one, FOR, two, back."
+  },
+  "meanings": [
+   {
+    "vi": "Tiến một bước, lùi hai bước",
+    "register": "thân mật",
+    "note": "Than thở khi tiến được chút lại gặp chuyện tệ hơn."
+   }
+  ],
+  "explanation": {
+   "core": "Mỗi lần tiến lên được chút thì lại có chuyện kéo mình lùi xa hơn, nên tính ra vẫn tệ đi. Dùng khi bực bội vì công việc, sức khoẻ hay chuyện tiền bạc mãi không khá lên.",
+   "usagePatterns": [
+    {
+     "pattern": "it's one step forward, two steps back",
+     "note": "Than về tiến độ.",
+     "example": {
+      "en": "It's one step forward, two steps back with this house.",
+      "vi": "Căn nhà này cứ tiến một bước lại lùi hai bước.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "with + việc đang nói tới",
+        "steps có s vì là hai bước"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "it feels like one step forward, two steps back",
+     "note": "Nói theo cảm giác.",
+     "example": {
+      "en": "Some days it feels like one step forward, two steps back.",
+      "vi": "Có ngày tôi thấy cứ tiến một bước lại lùi hai bước.",
+      "grammar": {
+       "structure": "Hiện tại đơn, feel like + cụm danh từ",
+       "points": [
+        "some days: có những ngày",
+        "feel like + cụm danh từ: có cảm giác như"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Muốn lạc quan hơn thì đảo số: two steps forward, one step back, tức là chậm nhưng vẫn tiến.",
+    "Đây là lời than về hoàn cảnh, không trách riêng ai."
+   ],
+   "commonMistakes": [
+    "Quên s: “two step back”. Sau two là steps.",
+    "Đảo số mà không để ý nghĩa. Two steps forward, one step back lại là vẫn có tiến bộ."
+   ],
+   "contrasts": [
+    {
+     "phrase": "take a step back",
+     "difference": "Lùi lại một chút để nhìn cho rõ, mang nghĩa tốt."
+    },
+    {
+     "phrase": "step by step",
+     "difference": "Từng bước một."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "back to square one",
+     "nuance": "Quay về vạch xuất phát."
+    },
+    {
+     "phrase": "get nowhere",
+     "nuance": "Chẳng đi tới đâu."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "make steady progress",
+     "nuance": "Tiến bộ đều đặn."
+    }
+   ],
+   "collocations": [
+    "it's one step forward, two steps back",
+    "it feels like one step forward, two steps back"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "one step forward and two steps back (có and)"
+   ],
+   "grammarNote": "Cụm cố định, dùng như danh từ sau be hoặc feel like."
+  },
+  "examples": [
+   {
+    "en": "I fix one leak and find two more. One step forward, two steps back!",
+    "vi": "Sửa xong một chỗ rò lại thấy thêm hai chỗ. Tiến một lùi hai!",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi cụm cố định",
+     "points": [
+      "two more: thêm hai cái nữa",
+      "fix và find cùng ở hiện tại đơn"
+     ]
+    }
+   },
+   {
+    "en": "Learning to walk again was one step forward, two steps back.",
+    "vi": "Tập đi lại cứ tiến một bước lại lùi hai bước.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ, quá khứ đơn",
+     "points": [
+      "Learning to walk: việc tập đi",
+      "again: lại, một lần nữa"
+     ]
+    }
+   },
+   {
+    "en": "We save money, and then the car dies. One step forward, two steps back.",
+    "vi": "Để dành được chút tiền thì xe hỏng. Đúng là tiến một lùi hai.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "the car dies: xe chết máy hẳn",
+      "and then: rồi thì"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "With my diet, it's always one step forward, two steps back.",
+    "vi": "Chuyện ăn kiêng của tôi lúc nào cũng tiến một lùi hai.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "always đứng sau be",
+      "With my diet: nói về chuyện ăn kiêng"
+     ]
+    }
+   },
+   {
+    "en": "The peace talks were one step forward, two steps back.",
+    "vi": "Đàm phán hoà bình cứ tiến một bước lại lùi hai bước.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "talks: cuộc đàm phán, số nhiều",
+      "were vì talks là số nhiều"
+     ]
+    }
+   },
+   {
+    "en": "Don't quit now, even if it's one step forward, two steps back.",
+    "vi": "Đừng bỏ lúc này, dù cứ tiến một bước lại lùi hai bước.",
+    "grammar": {
+     "structure": "Mệnh lệnh phủ định, even if",
+     "points": [
+      "even if: cho dù",
+      "Don't + động từ nguyên mẫu"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hỏi thăm người đang sửa nhà",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Is the kitchen done yet?",
+      "vi": "Nhà bếp xong chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "We put in the new sink, and then the wall cracked.",
+      "vi": "Vừa lắp bồn rửa mới xong thì tường nứt."
+     },
+     {
+      "speaker": "A",
+      "en": "Oh no!",
+      "vi": "Trời ơi!"
+     },
+     {
+      "speaker": "B",
+      "en": "Yeah. It's one step forward, two steps back.",
+      "vi": "Ừ. Cứ tiến một bước lại lùi hai bước."
+     }
+    ],
+    "grammar": {
+     "structure": "Quá khứ đơn và hiện tại đơn",
+     "points": [
+      "put in: lắp vào",
+      "cracked: bị nứt"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "My health gets a little better, then a lot worse.",
+     "hint": "Dùng It's.",
+     "sampleAnswer": "It's one step forward, two steps back with my health."
+    },
+    {
+     "prompt": "Our project moves ahead a little, then falls far behind.",
+     "hint": "Chủ ngữ là Our project.",
+     "sampleAnswer": "Our project is one step forward, two steps back."
+    },
+    {
+     "prompt": "I feel like things get worse after every small win.",
+     "hint": "Dùng It feels like.",
+     "sampleAnswer": "It feels like one step forward, two steps back."
+    }
+   ],
+   "sampleSentences": [
+    "Raising a puppy is one step forward, two steps back.",
+    "This year was one step forward, two steps back."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 86,
+  "phrase": "clock-in / clock-out",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/klɑk ɪn klɑk aʊt/",
+   "ipaTokens": [
+    {
+     "word": "clock",
+     "ipa": "klɑk"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    },
+    {
+     "word": "clock",
+     "ipa": "klɑk"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào in và out để người nghe phân biệt."
+  },
+  "meanings": [
+   {
+    "vi": "Chấm công vào làm (clock in)",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Chấm công ra về (clock out)",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Clock là đồng hồ chấm công. Clock in là ghi giờ bắt đầu ca, clock out là ghi giờ kết thúc ca, bằng thẻ, máy hoặc ứng dụng. Hay gặp ở chỗ trả lương theo giờ.",
+   "usagePatterns": [
+    {
+     "pattern": "clock in / clock out + at + giờ",
+     "note": "Nói giờ vào hoặc ra ca.",
+     "example": {
+      "en": "I clock in at eight every morning.",
+      "vi": "Sáng nào tôi cũng chấm công vào lúc tám giờ.",
+      "grammar": {
+       "structure": "Hiện tại đơn, thói quen",
+       "points": [
+        "at + giờ cụ thể",
+        "every morning: mỗi sáng, dấu hiệu thói quen"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "forget to clock in / clock out",
+     "note": "Quên chấm công.",
+     "example": {
+      "en": "I forgot to clock out yesterday.",
+      "vi": "Hôm qua tôi quên chấm công ra.",
+      "grammar": {
+       "structure": "Quá khứ đơn, forget to + động từ",
+       "points": [
+        "forgot: quá khứ của forget",
+        "forget to + động từ: quên làm việc cần làm"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Làm văn phòng lương tháng thì thường không chấm công, nhưng người ta vẫn nói đùa I'm clocking out khi nghỉ tay.",
+    "Off the clock là ngoài giờ làm, không được tính lương."
+   ],
+   "commonMistakes": [
+    "Viết gạch nối khi là động từ: “I clock-in at nine”. Động từ viết rời: clock in.",
+    "Nhầm hai chiều, nói clock in khi tan làm. Vào làm là in, ra về là out."
+   ],
+   "contrasts": [
+    {
+     "phrase": "clock",
+     "difference": "Clock không có in, out: đo được tốc độ hoặc thời gian."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "punch in / punch out",
+     "nuance": "Như nhau, gợi hình máy bấm thẻ."
+    },
+    {
+     "phrase": "get off work",
+     "nuance": "Tan làm, không nói tới chấm công."
+    }
+   ],
+   "antonyms": [],
+   "collocations": [
+    "clock in late",
+    "clock out early",
+    "clock in for my shift",
+    "forget to clock out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "punch in / punch out (tương đương)",
+    "clock-in time (danh từ, có gạch nối)"
+   ],
+   "grammarNote": "Động từ viết rời, không có tân ngữ. Viết gạch nối khi đứng trước danh từ: clock-in time."
+  },
+  "examples": [
+   {
+    "en": "She clocked in five minutes late.",
+    "vi": "Cô ấy chấm công vào trễ năm phút.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "five minutes late: trễ năm phút",
+      "clocked in: quá khứ có quy tắc"
+     ]
+    }
+   },
+   {
+    "en": "What time do you clock out today?",
+    "vi": "Hôm nay mấy giờ bạn hết ca?",
+    "grammar": {
+     "structure": "Câu hỏi với do, hiện tại đơn",
+     "points": [
+      "What time + do + chủ ngữ + động từ",
+      "clock out: chấm công lúc ra về"
+     ]
+    }
+   },
+   {
+    "en": "We clock in with an app on our phones now.",
+    "vi": "Giờ tụi tôi chấm công vào bằng ứng dụng điện thoại.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "with + công cụ: bằng cái gì",
+      "now đứng cuối câu: bây giờ, khác với trước đây"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Don't clock out before you clean the tables.",
+    "vi": "Đừng chấm công ra trước khi lau bàn.",
+    "grammar": {
+     "structure": "Mệnh lệnh phủ định",
+     "points": [
+      "before + hiện tại đơn",
+      "Don't + động từ nguyên mẫu"
+     ]
+    }
+   },
+   {
+    "en": "He clocked out and ran to catch the bus.",
+    "vi": "Anh ấy chấm công ra rồi chạy cho kịp xe buýt.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "ran: quá khứ của run",
+      "to catch: để bắt kịp"
+     ]
+    }
+   },
+   {
+    "en": "If you forget to clock in, tell your manager.",
+    "vi": "Nếu quên chấm công vào thì báo quản lý.",
+    "grammar": {
+     "structure": "Câu điều kiện với mệnh lệnh",
+     "points": [
+      "forget to + động từ: quên làm gì",
+      "tell + người: báo cho ai"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp ở siêu thị",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you remember to clock in?",
+      "vi": "Bạn nhớ chấm công vào chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "Oh no. I went straight to the register!",
+      "vi": "Ôi thôi. Tôi vào thẳng quầy tính tiền luôn!"
+     },
+     {
+      "speaker": "A",
+      "en": "Go now. I'll cover for you.",
+      "vi": "Đi đi. Tôi trông giùm cho."
+     },
+     {
+      "speaker": "B",
+      "en": "Thanks! I owe you one.",
+      "vi": "Cảm ơn! Tôi nợ bạn lần này."
+     }
+    ],
+    "grammar": {
+     "structure": "Quá khứ đơn, câu hỏi Did you",
+     "points": [
+      "Did you remember to: bạn có nhớ",
+      "I owe you one: tôi nợ bạn lần này"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I start my shift at six and record the time.",
+     "hint": "Hiện tại đơn, giờ vào.",
+     "sampleAnswer": "I clock in at six."
+    },
+    {
+     "prompt": "She finished work and recorded her time at noon.",
+     "hint": "Quá khứ đơn, giờ ra.",
+     "sampleAnswer": "She clocked out at noon."
+    },
+    {
+     "prompt": "Please record the time when you leave.",
+     "hint": "Dùng when you leave.",
+     "sampleAnswer": "Please clock out when you leave."
+    }
+   ],
+   "sampleSentences": [
+    "I can't wait to clock out today.",
+    "You need your card to clock in."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 87,
+  "phrase": "stand in someone's way",
+  "level": "A",
+  "type": "idiom",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/stænd ɪn ˈsʌmwʌnz weɪ/",
+   "ipaTokens": [
+    {
+     "word": "stand",
+     "ipa": "stænd"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    },
+    {
+     "word": "someone's",
+     "ipa": "ˈsʌmwʌnz"
+    },
+    {
+     "word": "way",
+     "ipa": "weɪ"
+    }
+   ],
+   "stressNote": "Nhấn vào stand và way."
+  },
+  "meanings": [
+   {
+    "vi": "Cản trở, ngáng đường ai đó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đứng chắn giữa đường thì người ta không đi được. Stand in someone's way là ngăn ai đó làm điều họ muốn. Hay dùng ở dạng phủ định để nói mình tôn trọng quyết định của người kia.",
+   "usagePatterns": [
+    {
+     "pattern": "won't stand in + someone's + way",
+     "note": "Hứa không cản.",
+     "example": {
+      "en": "If you want to go, I won't stand in your way.",
+      "vi": "Nếu con muốn đi, mẹ sẽ không cản.",
+      "grammar": {
+       "structure": "Câu điều kiện loại 1",
+       "points": [
+        "won't = will not",
+        "your đổi theo người nói tới"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "nothing / no one can stand in + someone's + way",
+     "note": "Nói về quyết tâm.",
+     "example": {
+      "en": "Nothing can stand in her way.",
+      "vi": "Không gì cản được cô ấy.",
+      "grammar": {
+       "structure": "can + động từ",
+       "points": [
+        "nothing làm chủ ngữ, động từ không phủ định nữa",
+        "can + động từ nguyên mẫu"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Chủ ngữ có thể là vật hoặc hoàn cảnh: Money stood in his way.",
+    "Nghe nghiêm túc và nhiều cảm xúc, hay gặp khi bàn chuyện lớn."
+   ],
+   "commonMistakes": [
+    "Nói “stand on my way”. Giới từ đúng là in.",
+    "Nhầm on my way: I'm on my way nghĩa là tôi đang tới."
+   ],
+   "contrasts": [
+    {
+     "phrase": "in the way",
+     "difference": "Be in the way là đang chắn lối, vướng chân."
+    },
+    {
+     "phrase": "on the way",
+     "difference": "On the way là đang trên đường."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "hold someone back",
+     "nuance": "Kìm chân, làm ai đó không tiến lên được."
+    },
+    {
+     "phrase": "get in the way",
+     "nuance": "Cản trở, nhẹ và thông dụng hơn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "support",
+     "nuance": "Ủng hộ."
+    }
+   ],
+   "collocations": [
+    "won't stand in your way",
+    "let nothing stand in my way",
+    "stand in the way of"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "stand in the way of + something (cản trở điều gì)",
+    "get in someone's way (thân mật hơn)"
+   ],
+   "grammarNote": "Stand chia theo thì, quá khứ là stood. One's đổi thành my, your, his, her, their."
+  },
+  "examples": [
+   {
+    "en": "I love you, so I won't stand in your way.",
+    "vi": "Anh yêu em, nên anh sẽ không cản em.",
+    "grammar": {
+     "structure": "Tương lai đơn phủ định",
+     "points": [
+      "so + mệnh đề: nên",
+      "won't = will not"
+     ]
+    }
+   },
+   {
+    "en": "Her fear of flying stood in her way for years.",
+    "vi": "Nỗi sợ đi máy bay cản bước cô ấy nhiều năm.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "stood: quá khứ của stand",
+      "for years: nhiều năm"
+     ]
+    }
+   },
+   {
+    "en": "Don't let anyone stand in your way.",
+    "vi": "Đừng để ai cản đường bạn.",
+    "grammar": {
+     "structure": "Mệnh lệnh phủ định với let",
+     "points": [
+      "let + người + động từ nguyên mẫu",
+      "stand in your way: cản đường bạn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "He wants to be a chef, and nothing will stand in his way.",
+    "vi": "Anh ấy muốn làm đầu bếp, và không gì cản được.",
+    "grammar": {
+     "structure": "Hiện tại đơn, rồi will",
+     "points": [
+      "a chef: đầu bếp",
+      "his đổi theo He"
+     ]
+    }
+   },
+   {
+    "en": "Is money the only thing standing in your way?",
+    "vi": "Chỉ có tiền là thứ đang cản bạn thôi hả?",
+    "grammar": {
+     "structure": "Câu hỏi với be, V-ing bổ nghĩa",
+     "points": [
+      "the only thing standing: thứ duy nhất đang cản",
+      "Is + chủ ngữ để hỏi"
+     ]
+    }
+   },
+   {
+    "en": "My parents never stood in my way.",
+    "vi": "Bố mẹ chưa bao giờ ngăn cản tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "never đứng trước động từ",
+      "stood: quá khứ của stand"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Con gái nói với bố về chuyện học xa",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Dad, I got into the art school in Paris.",
+      "vi": "Bố ơi, con đậu trường mỹ thuật ở Paris rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Paris? That's so far away.",
+      "vi": "Paris hả? Xa quá con."
+     },
+     {
+      "speaker": "A",
+      "en": "I know. Are you upset?",
+      "vi": "Con biết. Bố buồn hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "I'll miss you, but I won't stand in your way.",
+      "vi": "Bố sẽ nhớ con, nhưng bố không cản con đâu."
+     }
+    ],
+    "grammar": {
+     "structure": "Hiện tại hoàn thành và câu điều kiện",
+     "points": [
+      "got into: được nhận vào",
+      "miss: nhớ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I will not stop you from leaving.",
+     "hint": "Dùng won't.",
+     "sampleAnswer": "I won't stand in your way."
+    },
+    {
+     "prompt": "Bad grades kept him from his dream.",
+     "hint": "Quá khứ đơn, dùng his.",
+     "sampleAnswer": "Bad grades stood in his way."
+    },
+    {
+     "prompt": "No one can stop us now.",
+     "hint": "Giữ No one, dùng our.",
+     "sampleAnswer": "No one can stand in our way now."
+    }
+   ],
+   "sampleSentences": [
+    "I don't want to stand in anyone's way.",
+    "Nothing stood in their way."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 88,
+  "phrase": "a big plus",
+  "level": "A",
+  "type": "collocation",
+  "situations": [
+   "Ý kiến, đồng ý / từ chối",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ə bɪɡ plʌs/",
+   "ipaTokens": [
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "big",
+     "ipa": "bɪɡ"
+    },
+    {
+     "word": "plus",
+     "ipa": "plʌs"
+    }
+   ],
+   "stressNote": "Nhấn vào big và plus."
+  },
+  "meanings": [
+   {
+    "vi": "Một điểm cộng lớn, lợi thế lớn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Plus là dấu cộng, là điều có thêm làm một lựa chọn hấp dẫn hơn. A big plus thì nặng ký, nhưng vẫn là điều cộng thêm chứ không bắt buộc phải có.",
+   "usagePatterns": [
+    {
+     "pattern": "be a big plus",
+     "note": "Nêu lợi thế.",
+     "example": {
+      "en": "Free parking is a big plus.",
+      "vi": "Có chỗ đậu xe miễn phí là điểm cộng lớn.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "plus ở đây là danh từ nên có a",
+        "Free + danh từ: miễn phí"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a big plus for + someone",
+     "note": "Nói rõ có lợi cho ai.",
+     "example": {
+      "en": "The big yard is a big plus for our dogs.",
+      "vi": "Sân rộng là điểm cộng lớn cho mấy con chó nhà mình.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "for + người hưởng lợi",
+        "the big yard là số ít nên dùng is"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "that's a big plus",
+     "note": "Phản ứng khi nghe điều hay.",
+     "example": {
+      "en": "They have a pool? That's a big plus!",
+      "vi": "Ở đó có hồ bơi hả? Điểm cộng lớn đó!",
+      "grammar": {
+       "structure": "Câu hỏi giữ trật tự câu kể",
+       "points": [
+        "lên giọng cuối câu để hỏi",
+        "That's = That is"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Trong tin tuyển dụng, a big plus là có thì tốt, không có vẫn nộp được.",
+    "Đối lại, a big minus là điểm trừ lớn."
+   ],
+   "commonMistakes": [
+    "Bỏ a: “It's big plus”. Phải có a.",
+    "Nói “a plus point”. Người Mỹ ít nói vậy, chỉ cần a plus."
+   ],
+   "contrasts": [
+    {
+     "phrase": "plus-size",
+     "difference": "Plus-size là cỡ lớn, nói về quần áo."
+    },
+    {
+     "phrase": "A-plus",
+     "difference": "A-plus là điểm A cộng, xuất sắc."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "a big advantage",
+     "nuance": "Lợi thế lớn, trang trọng hơn."
+    },
+    {
+     "phrase": "a bonus",
+     "nuance": "Phần có thêm ngoài mong đợi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a drawback",
+     "nuance": "Điểm bất lợi."
+    }
+   ],
+   "collocations": [
+    "be a big plus",
+    "a big plus for me",
+    "a huge plus",
+    "a definite plus"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Danh từ đếm được, thường ở số ít. Số nhiều là pluses."
+  },
+  "examples": [
+   {
+    "en": "Speaking Spanish is a big plus for this job.",
+    "vi": "Biết tiếng Tây Ban Nha là lợi thế lớn cho việc này.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ, hiện tại đơn",
+     "points": [
+      "Speaking Spanish: chủ ngữ số ít",
+      "for this job: đối với việc này"
+     ]
+    }
+   },
+   {
+    "en": "He can cook, which is a big plus.",
+    "vi": "Anh ấy biết nấu ăn, điểm cộng lớn đó.",
+    "grammar": {
+     "structure": "Mệnh đề với which",
+     "points": [
+      "which thay cho cả ý phía trước",
+      "can + động từ nguyên mẫu: biết làm gì"
+     ]
+    }
+   },
+   {
+    "en": "The hotel was near the train station, and that was a big plus.",
+    "vi": "Khách sạn gần ga tàu, đó là một điểm cộng lớn.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "near + nơi chốn",
+      "was: quá khứ của is"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "For me, working from home is a big plus.",
+    "vi": "Với tôi, được làm ở nhà là điểm cộng lớn.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ",
+     "points": [
+      "For me đứng đầu câu, có dấu phẩy",
+      "working from home: V-ing làm chủ ngữ"
+     ]
+    }
+   },
+   {
+    "en": "A sense of humor is always a big plus.",
+    "vi": "Có khiếu hài hước lúc nào cũng là điểm cộng lớn.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "sense of humor: khiếu hài hước",
+      "always đứng sau be"
+     ]
+    }
+   },
+   {
+    "en": "Is experience a big plus or a must?",
+    "vi": "Kinh nghiệm là điểm cộng hay là bắt buộc?",
+    "grammar": {
+     "structure": "Câu hỏi lựa chọn với or",
+     "points": [
+      "a must: điều bắt buộc",
+      "or nối hai lựa chọn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp bàn về người vừa phỏng vấn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "What did you think of the last guy?",
+      "vi": "Bạn thấy anh cuối cùng sao?"
+     },
+     {
+      "speaker": "B",
+      "en": "Friendly, and he can start Monday.",
+      "vi": "Thân thiện, mà thứ Hai là làm được luôn."
+     },
+     {
+      "speaker": "A",
+      "en": "That's a big plus. We need help fast.",
+      "vi": "Điểm cộng lớn đó. Mình đang cần người gấp."
+     }
+    ],
+    "grammar": {
+     "structure": "Quá khứ đơn và hiện tại đơn",
+     "points": [
+      "What did you think of: bạn thấy sao",
+      "he can start Monday: thứ Hai làm được"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "A quiet street is a great advantage.",
+     "hint": "Giữ chủ ngữ.",
+     "sampleAnswer": "A quiet street is a big plus."
+    },
+    {
+     "prompt": "Your teaching experience will help you a lot here.",
+     "hint": "Dùng will be.",
+     "sampleAnswer": "Your teaching experience will be a big plus here."
+    },
+    {
+     "prompt": "There's a gym? That makes it much better!",
+     "hint": "Dùng That's.",
+     "sampleAnswer": "There's a gym? That's a big plus!"
+    }
+   ],
+   "sampleSentences": [
+    "Good weather is a big plus in this town.",
+    "It's cheap, and that's a big plus for students."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 89,
+  "phrase": "cut in",
+  "level": "A",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/kʌt ɪn/",
+   "ipaTokens": [
+    {
+     "word": "cut",
+     "ipa": "kʌt"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    }
+   ],
+   "stressNote": "Nhấn vào in. Âm t nối sang in và đọc nhẹ gần như d."
+  },
+  "meanings": [
+   {
+    "vi": "Chen ngang, ngắt lời người khác",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Chen hàng; tạt vào trước đầu xe người khác",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Máy móc tự động bật lên",
+    "register": "trung tính",
+    "note": "Ít gặp hơn hai nghĩa trên."
+   }
+  ],
+  "explanation": {
+   "core": "Cut in là chen vào giữa: giữa câu chuyện, giữa hàng người, hay giữa dòng xe. Dùng với máy thì là máy tự chạy lên khi cần.",
+   "usagePatterns": [
+    {
+     "pattern": "cut in (on + someone)",
+     "note": "Ngắt lời ai.",
+     "example": {
+      "en": "Sorry to cut in, but your phone is ringing.",
+      "vi": "Xin lỗi tôi ngắt lời, nhưng điện thoại bạn đang reo.",
+      "grammar": {
+       "structure": "Sorry to + động từ",
+       "points": [
+        "is ringing: đang reo",
+        "Sorry to + động từ: xin lỗi vì phải"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "cut in line",
+     "note": "Chen hàng.",
+     "example": {
+      "en": "Hey, you can't cut in line!",
+      "vi": "Này, không được chen hàng!",
+      "grammar": {
+       "structure": "can't chỉ điều không được phép",
+       "points": [
+        "in line: trong hàng",
+        "can't: không được phép"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "cut in front of + someone",
+     "note": "Chen lên trước ai.",
+     "example": {
+      "en": "A van cut in front of me on the highway.",
+      "vi": "Một chiếc xe van tạt vào trước đầu xe tôi trên cao tốc.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "cut: quá khứ vẫn là cut",
+        "in front of + người: trước mặt ai"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Sorry to cut in là cách lịch sự nhất khi cần ngắt lời.",
+    "Chen hàng ở Mỹ bị xem là rất bất lịch sự, người lạ cũng sẽ lên tiếng."
+   ],
+   "commonMistakes": [
+    "Viết quá khứ “cutted in”. Cut không đổi ở quá khứ.",
+    "Nói “cut the line in”. Phải là cut in line hoặc cut the line."
+   ],
+   "contrasts": [
+    {
+     "phrase": "cut off",
+     "difference": "Cut off là ngắt hẳn, hoặc tạt sát đầu xe người khác."
+    },
+    {
+     "phrase": "cut in half",
+     "difference": "Cut in half là cắt làm đôi."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "interrupt",
+     "nuance": "Ngắt lời, trung tính."
+    },
+    {
+     "phrase": "butt in",
+     "nuance": "Xía vào, có ý chê rõ hơn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "wait your turn",
+     "nuance": "Chờ tới lượt mình."
+    }
+   ],
+   "collocations": [
+    "sorry to cut in",
+    "cut in line",
+    "cut in front of me",
+    "cut in on a conversation"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Không có tân ngữ trực tiếp. Quá khứ và phân từ đều là cut."
+  },
+  "examples": [
+   {
+    "en": "She always cuts in when I'm telling a story.",
+    "vi": "Tôi đang kể chuyện là cô ấy lại chen vào.",
+    "grammar": {
+     "structure": "Hiện tại đơn với when",
+     "points": [
+      "am telling: đang kể",
+      "cuts in: thêm s với She"
+     ]
+    }
+   },
+   {
+    "en": "That guy just cut in line at the bakery.",
+    "vi": "Anh kia vừa chen hàng ở tiệm bánh.",
+    "grammar": {
+     "structure": "Quá khứ đơn với just",
+     "points": [
+      "just: vừa mới",
+      "cut ở đây là quá khứ, không đổi dạng"
+     ]
+    }
+   },
+   {
+    "en": "Can I cut in for a second? I have good news.",
+    "vi": "Tôi chen vào một chút được không? Tôi có tin vui.",
+    "grammar": {
+     "structure": "Câu xin phép với Can I",
+     "points": [
+      "for a second: một chút thôi",
+      "Can I + động từ: xin phép"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The backup power cut in after ten seconds.",
+    "vi": "Mười giây sau thì nguồn điện dự phòng tự bật.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "backup power: nguồn dự phòng",
+      "after + khoảng thời gian: sau bao lâu"
+     ]
+    }
+   },
+   {
+    "en": "Don't cut in front of trucks. They can't stop fast.",
+    "vi": "Đừng tạt đầu xe tải. Họ không dừng nhanh được đâu.",
+    "grammar": {
+     "structure": "Mệnh lệnh phủ định",
+     "points": [
+      "in front of: phía trước",
+      "can't + động từ: không thể"
+     ]
+    }
+   },
+   {
+    "en": "He cut in on our talk and changed the subject.",
+    "vi": "Anh ấy chen vào câu chuyện của tụi tôi rồi đổi đề tài.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "cut in on + cuộc nói chuyện",
+      "changed the subject: đổi đề tài"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Xếp hàng mua vé",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Excuse me, are you trying to cut in line?",
+      "vi": "Xin lỗi, bạn định chen hàng hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "Oh, sorry! I didn't see you there.",
+      "vi": "Ồ, xin lỗi! Tôi không thấy bạn đứng đó."
+     },
+     {
+      "speaker": "A",
+      "en": "No problem. The line starts back there.",
+      "vi": "Không sao. Hàng bắt đầu ở đằng kia."
+     }
+    ],
+    "grammar": {
+     "structure": "Mệnh lệnh lịch sự và hiện tại đơn",
+     "points": [
+      "The line starts: hàng bắt đầu ở",
+      "I didn't see: tôi không thấy"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Please don't interrupt while I'm talking.",
+     "hint": "Nghĩa ngắt lời.",
+     "sampleAnswer": "Please don't cut in while I'm talking."
+    },
+    {
+     "prompt": "A boy pushed ahead of us in the line.",
+     "hint": "Dùng in front of us.",
+     "sampleAnswer": "A boy cut in front of us."
+    },
+    {
+     "prompt": "I'm sorry to interrupt, but lunch is ready.",
+     "hint": "Dùng Sorry to.",
+     "sampleAnswer": "Sorry to cut in, but lunch is ready."
+    }
+   ],
+   "sampleSentences": [
+    "May I cut in with a quick question?",
+    "A taxi cut in front of the bus."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 90,
+  "phrase": "get the hang of",
+  "level": "A",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡɛt ðə hæŋ ʌv/",
+   "ipaTokens": [
+    {
+     "word": "get",
+     "ipa": "ɡɛt"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "hang",
+     "ipa": "hæŋ"
+    },
+    {
+     "word": "of",
+     "ipa": "ʌv"
+    }
+   ],
+   "stressNote": "Nhấn vào hang. Of đọc nhẹ, nối liền với hang."
+  },
+  "meanings": [
+   {
+    "vi": "Nắm được cách làm, bắt đầu quen tay",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Get the hang of là qua giai đoạn lóng ngóng và bắt đầu làm được, thường với việc cần luyện tay hoặc luyện thói quen: lái xe, dùng máy mới, chơi nhạc cụ. Chưa phải giỏi, chỉ là đã quen.",
+   "usagePatterns": [
+    {
+     "pattern": "get the hang of + something",
+     "note": "Quen với việc gì.",
+     "example": {
+      "en": "It took me a week to get the hang of this phone.",
+      "vi": "Tôi mất một tuần mới quen dùng cái điện thoại này.",
+      "grammar": {
+       "structure": "It took + người + thời gian + to",
+       "points": [
+        "took: quá khứ của take",
+        "It took + người + thời gian + to + động từ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be getting the hang of it",
+     "note": "Đang quen dần.",
+     "example": {
+      "en": "You're getting the hang of it!",
+      "vi": "Bạn bắt đầu quen tay rồi đó!",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn",
+       "points": [
+        "getting: gấp đôi t",
+        "You're + V-ing: đang dần"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "You'll get the hang of it là câu an ủi rất hay dùng với người mới học.",
+    "Dùng cho kỹ năng, không dùng cho kiến thức phải học thuộc."
+   ],
+   "commonMistakes": [
+    "Bỏ the: “get hang of it”. Phải có the.",
+    "Nói “get the hang to drive”. Sau of là danh từ hoặc V-ing: get the hang of driving."
+   ],
+   "contrasts": [
+    {
+     "phrase": "hang out",
+     "difference": "Hang out là đi chơi, tụ tập."
+    },
+    {
+     "phrase": "get used to",
+     "difference": "Get used to là quen với hoàn cảnh; get the hang of là làm được một kỹ năng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "get the knack of",
+     "nuance": "Nắm được mẹo làm, gần như nhau."
+    },
+    {
+     "phrase": "pick up",
+     "nuance": "Học được một cách tự nhiên."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "lose your touch",
+     "nuance": "Mất tay nghề, không còn giỏi như trước."
+    }
+   ],
+   "collocations": [
+    "get the hang of it",
+    "getting the hang of things",
+    "never got the hang of"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Get chia theo thì. The hang giữ nguyên. Sau of là danh từ, đại từ hoặc V-ing."
+  },
+  "examples": [
+   {
+    "en": "Don't worry, you'll get the hang of it.",
+    "vi": "Đừng lo, rồi bạn sẽ quen tay thôi.",
+    "grammar": {
+     "structure": "Tương lai đơn với will",
+     "points": [
+      "Don't + động từ",
+      "you'll = you will"
+     ]
+    }
+   },
+   {
+    "en": "I never got the hang of using chopsticks.",
+    "vi": "Tôi chưa bao giờ cầm đũa cho quen được.",
+    "grammar": {
+     "structure": "Quá khứ đơn, of + V-ing",
+     "points": [
+      "using: V-ing sau of",
+      "never + quá khứ đơn: chưa bao giờ làm được"
+     ]
+    }
+   },
+   {
+    "en": "She got the hang of driving a stick shift pretty fast.",
+    "vi": "Cô ấy quen lái xe số sàn khá nhanh.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "stick shift: xe số sàn",
+      "pretty fast: khá nhanh"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Once you get the hang of it, knitting is relaxing.",
+    "vi": "Quen tay rồi thì đan len thư giãn lắm.",
+    "grammar": {
+     "structure": "Once + hiện tại đơn",
+     "points": [
+      "once: một khi đã",
+      "is relaxing: tả việc đan len thư giãn"
+     ]
+    }
+   },
+   {
+    "en": "Is your dad getting the hang of video calls?",
+    "vi": "Bố bạn đã quen gọi video chưa?",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn dạng câu hỏi",
+     "points": [
+      "video calls: cuộc gọi có hình",
+      "Is + chủ ngữ + V-ing để hỏi"
+     ]
+    }
+   },
+   {
+    "en": "I'm still trying to get the hang of this coffee machine.",
+    "vi": "Tôi vẫn đang mò cho quen cái máy pha cà phê này.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "still: vẫn còn",
+      "try to + động từ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Bố dạy con đi xe đạp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I keep falling! I can't do this.",
+      "vi": "Con cứ ngã hoài! Con không làm được đâu."
+     },
+     {
+      "speaker": "B",
+      "en": "Look ahead, not at your feet. Try again.",
+      "vi": "Nhìn phía trước, đừng nhìn chân. Thử lại đi."
+     },
+     {
+      "speaker": "A",
+      "en": "Like this? Hey, I'm doing it!",
+      "vi": "Vậy hả bố? Ê, con đi được rồi!"
+     },
+     {
+      "speaker": "B",
+      "en": "See? You're getting the hang of it!",
+      "vi": "Thấy chưa? Con quen dần rồi đó!"
+     }
+    ],
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn và lời khích lệ",
+     "points": [
+      "keep falling: cứ ngã hoài",
+      "Look ahead: nhìn phía trước"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I finally learned how to use the new oven.",
+     "hint": "Quá khứ đơn, bỏ how to use.",
+     "sampleAnswer": "I finally got the hang of the new oven."
+    },
+    {
+     "prompt": "Skiing gets easy after you practice a bit.",
+     "hint": "Dùng Once you và it.",
+     "sampleAnswer": "Skiing gets easy once you get the hang of it."
+    },
+    {
+     "prompt": "He's slowly learning to swim.",
+     "hint": "Hiện tại tiếp diễn, sau of dùng V-ing.",
+     "sampleAnswer": "He's slowly getting the hang of swimming."
+    }
+   ],
+   "sampleSentences": [
+    "It takes time to get the hang of a new job.",
+    "I think I'm getting the hang of this game."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

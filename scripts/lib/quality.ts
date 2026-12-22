@@ -39,7 +39,7 @@ const LEMMA = new Map(
 /** Dạng quá khứ và phân từ bất quy tắc, gồm cả động từ không đổi dạng. */
 const PAST = new Set([
   ...IRREGULAR.split(/[|\n]/).flatMap((g) => g.trim().split(' ').slice(1)),
-  ...'put cut read hit let set shut hurt cost quit bet'.split(' '),
+  ...'put cut read hit let set shut hurt cost quit bet beat'.split(' '),
 ])
 
 function lemma(word: string): string {
@@ -51,7 +51,8 @@ function lemma(word: string): string {
     .replace(/(?<=ss|x|ch|sh|o)es$/, '')
     .replace(/(?<=[^su])s$/, '')
     .replace(/(?:ing|ed)$/, (m, at: number) => (at >= 2 ? '' : m))
-  return base.replace(/([^aeiouls])\1$/, '$1').replace(/e$/, '')
+  const stem = base.replace(/(?<=..)([^aeiouls])\1$/, '$1').replace(/e$/, '')
+  return LEMMA.get(stem) ?? LEMMA.get(`${stem}e`) ?? stem
 }
 
 const SLOTS = new Set(
@@ -61,7 +62,7 @@ my your his her our their be to of and or`.split(/\s/),
 const SELF = /^(my|your|him|her|it|our|them|one)sel(f|ves)$/
 
 function words(text: string): string[] {
-  return tokenize(text)
+  return tokenize(text.replace(/(?<=\w)-(?=\w)/g, ' '))
     .flatMap(({ text: t }) =>
       SLOTS.has(t)
         ? [t]
@@ -236,7 +237,7 @@ const viWords = new Set(
     .split('\n')
     .map((w) => toneless(w.split('/')[0] ?? '')),
 )
-for (const w of ['phượt', 'trừu', 'ing', 'ừm', 'nguôi', 'ngoai', 'cược', 'cún']) viWords.add(toneless(w))
+for (const w of ['phượt', 'trừu', 'ing', 'ừm', 'nguôi', 'ngoai', 'cược', 'cún', 'nghía', 'điềm']) viWords.add(toneless(w))
 
 /** "hoà" và "hòa" đều đúng: đưa dấu thanh về cuối để so như nhau. */
 function toneless(word: string): string {

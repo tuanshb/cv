@@ -177,6 +177,7 @@ const WEAK: Record<string, string> = {
 function plainIpa(ipa: string): string {
   return ipa
     .normalize('NFC')
+    .replace(/ɔ\./g, 'ɑ') // "drawing" /ˈdrɔ.ɪŋ/: hai âm tiết, không phải nguyên âm đôi ɔɪ
     .replace(/[ˈˌː.\s()/]/g, '')
     .replace(/ɡ/g, 'g')
     .replace(/ɹ/g, 'r')
@@ -425,17 +426,19 @@ export function checkRepeats(lessons: LessonSource[]): Finding[] {
   const all = lessons.flatMap((l) =>
     englishSentences(l)
       .filter((s) => !s.at.startsWith('hội thoại'))
-      .map((s) => ({ id: l.id, ...s, words: new Set(words(s.en)) })),
+      .map((s) => ({ id: l.id, ...s, key: fold(s.en), words: new Set(words(s.en)) })),
   )
   const byWord = Map.groupBy(all, (s) => s.words.size)
   for (const a of all)
     for (let size = a.words.size; size <= a.words.size + 2; size++)
       for (const b of byWord.get(size) ?? []) {
         if (a.id === b.id || (size === a.words.size && a.id > b.id)) continue
-        const shared = [...a.words].filter((w) => b.words.has(w)).length
+        const same = a.key === b.key
+        if (!same && a.words.size < 5) continue
+        let shared = 0
+        for (const w of a.words) if (b.words.has(w)) shared++
         const score = shared / (a.words.size + b.words.size - shared)
-        const same = fold(a.en) === fold(b.en)
-        if (same || (score >= 0.75 && a.words.size >= 5))
+        if (same || score >= 0.75)
           found.push({
             id: Math.max(a.id, b.id),
             level: same ? 'error' : 'warn',

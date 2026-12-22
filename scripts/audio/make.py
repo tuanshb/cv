@@ -34,6 +34,7 @@ RESPELL = "--respell" in sys.argv
 # make.py với --respell để đọc lại những câu khớp mẫu trong bài đã có giọng.
 SPOKEN = [
     (r"24/7", "twenty-four seven"),
+    (r"\bmovie/game\b", "movie, or a game"),
     (r" vs\.? ", " versus "),
     (r"\bis A ", "is eigh "),
     (r"\bof A and", "of eigh and"),

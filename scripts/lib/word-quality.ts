@@ -3,7 +3,14 @@ import type { WordLessonSource } from '../../src/lib/types'
 import { meaningPattern, targetPattern } from '../../src/lib/words'
 import { checkEnglish, checkTexts, type Finding, type Sentence } from './quality'
 
-const uses = (text: string, l: WordLessonSource) => targetPattern(l).test(text)
+// Dựng mẫu tìm từ tốn thời gian, nên mỗi bài chỉ dựng một lần.
+const patterns = new WeakMap<WordLessonSource, RegExp>()
+const uses = (text: string, l: WordLessonSource) => {
+  const pattern = patterns.get(l) ?? targetPattern(l)
+  patterns.set(l, pattern)
+  pattern.lastIndex = 0
+  return pattern.test(text)
+}
 
 export function wordSentences(l: WordLessonSource): Sentence[] {
   return l.senses.flatMap((s) => [

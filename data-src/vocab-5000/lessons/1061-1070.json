@@ -1,0 +1,1502 @@
+[
+ {
+  "id": 1061,
+  "word": "cost",
+  "ipa": "ˈkɑːst",
+  "level": "A1",
+  "topics": [
+   "Mua sắm & tiền bạc"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “kawst”. Quá khứ cũng là cost."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tiền phải trả, chi phí",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hóa đơn dài thượt cuộn từ quầy tính tiền xuống sàn",
+     "prompt": "A receipt so long it curls off the counter"
+    },
+    "examples": [
+     {
+      "collocation": "the cost of living",
+      "collocationVi": "chi phí sinh hoạt",
+      "en": "The cost of living is high here.",
+      "vi": "Chi phí sinh hoạt ở đây cao.",
+      "grammar": {
+       "structure": "the cost of + danh từ",
+       "points": [
+        "living là sinh sống",
+        "is vì cost số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "at no cost",
+      "collocationVi": "miễn phí, không mất tiền",
+      "en": "They fixed it at no cost.",
+      "vi": "Họ sửa nó miễn phí.",
+      "grammar": {
+       "structure": "V + at no cost",
+       "points": [
+        "trang trọng hơn free",
+        "đứng cuối câu"
+       ]
+      }
+     },
+     {
+      "collocation": "cut costs",
+      "collocationVi": "cắt giảm chi phí, giảm chi phí",
+      "en": "The company needs to cut costs.",
+      "vi": "Công ty cần cắt giảm chi phí.",
+      "grammar": {
+       "structure": "cut + costs",
+       "points": [
+        "costs số nhiều",
+        "needs to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "at all costs",
+      "collocationVi": "bằng mọi giá",
+      "en": "Avoid that road at all costs.",
+      "vi": "Tránh con đường đó bằng mọi giá.",
+      "grammar": {
+       "structure": "V + at all costs",
+       "points": [
+        "thành ngữ",
+        "costs có s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Price là giá ghi trên món hàng. Cost là số tiền phải bỏ ra."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "expense",
+      "nuance": "khoản chi",
+      "en": "Rent is my biggest expense.",
+      "vi": "Tiền nhà là khoản chi lớn nhất của tôi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chi phí sửa mái là bao nhiêu?",
+      "hint": "what's the, of fixing the roof",
+      "sampleAnswer": "What's the cost of fixing the roof?",
+      "alsoCorrect": [
+       "What is the cost of fixing the roof?"
+      ]
+     },
+     {
+      "promptVi": "Chúng tôi chia đều chi phí xăng.",
+      "hint": "share the, of gas, quá khứ",
+      "sampleAnswer": "We shared the cost of gas.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Giá vé bao gồm chi phí ăn uống.",
+      "hint": "the ticket, cover the, of food, hiện tại đơn",
+      "sampleAnswer": "The ticket covers the cost of food.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "có giá, tốn tiền",
+    "register": "trung tính",
+    "image": {
+     "alt": "Áo len có thẻ giá quá nhiều số không, khách tròn mắt",
+     "prompt": "A sweater tag with too many zeros, a shopper stunned"
+    },
+    "examples": [
+     {
+      "collocation": "how much does it cost",
+      "collocationVi": "giá bao nhiêu, bao nhiêu tiền",
+      "en": "How much does this cost?",
+      "vi": "Cái này giá bao nhiêu?",
+      "grammar": {
+       "structure": "How much + does + S + cost",
+       "points": [
+        "does nên cost không thêm s",
+        "câu mua sắm cơ bản"
+       ]
+      }
+     },
+     {
+      "collocation": "cost me",
+      "collocationVi": "làm tôi tốn, tốn của tôi",
+      "en": "The repair cost me ninety dollars.",
+      "vi": "Lần sửa đó làm tôi tốn chín mươi đô.",
+      "grammar": {
+       "structure": "S + cost + người + số tiền",
+       "points": [
+        "quá khứ không đổi",
+        "người đứng trước số tiền"
+       ]
+      }
+     },
+     {
+      "collocation": "cost him his job",
+      "collocationVi": "khiến anh ấy mất việc, làm anh ấy mất việc",
+      "en": "That lie cost him his job.",
+      "vi": "Lời nói dối đó khiến anh ấy mất việc.",
+      "grammar": {
+       "structure": "S + cost + người + danh từ",
+       "points": [
+        "nghĩa bóng: phải trả giá",
+        "cost là quá khứ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Đừng nói costed: cost, cost, cost."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Vé giá mười hai đô.",
+      "hint": "tickets, twelve dollars, hiện tại đơn",
+      "sampleAnswer": "Tickets cost twelve dollars.",
+      "alsoCorrect": [
+       "The tickets cost twelve dollars."
+      ]
+     },
+     {
+      "promptVi": "Lời xin lỗi chẳng tốn gì.",
+      "hint": "an apology, nothing, hiện tại đơn",
+      "sampleAnswer": "An apology costs nothing.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đám cưới của bạn tốn bao nhiêu?",
+      "hint": "how much, wedding, quá khứ",
+      "sampleAnswer": "How much did your wedding cost?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "costly",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tốn kém"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "costs",
+   "costing"
+  ]
+ },
+ {
+  "id": 1062,
+  "word": "could",
+  "ipa": "ˈkʊd",
+  "level": "A1",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “kuud”. Chữ l câm."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trợ động từ",
+    "meaningVi": "có thể, được phép",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người gõ cửa hàng xóm, cầm cái chén không xin đường",
+     "prompt": "A person at a neighbor's door with an empty cup"
+    },
+    "examples": [
+     {
+      "collocation": "could you",
+      "collocationVi": "bạn có thể, bạn làm ơn",
+      "en": "Could you open the window?",
+      "vi": "Bạn có thể mở cửa sổ được không?",
+      "grammar": {
+       "structure": "Could you + V",
+       "points": [
+        "lịch sự hơn can you",
+        "V nguyên thể"
+       ]
+      }
+     },
+     {
+      "collocation": "could I",
+      "collocationVi": "tôi có thể, cho tôi",
+      "en": "Could I borrow your pen?",
+      "vi": "Tôi có thể mượn bút của bạn không?",
+      "grammar": {
+       "structure": "Could I + V",
+       "points": [
+        "xin phép lịch sự",
+        "đáp: Sure, không nói Yes, you could"
+       ]
+      }
+     },
+     {
+      "collocation": "when I was young, I could",
+      "collocationVi": "hồi trẻ tôi có thể, có thể",
+      "en": "When I was young, I could run for hours.",
+      "vi": "Hồi trẻ tôi có thể chạy hàng giờ liền.",
+      "grammar": {
+       "structure": "S + could + V",
+       "points": [
+        "quá khứ của can",
+        "khả năng nói chung trong quá khứ"
+       ]
+      }
+     },
+     {
+      "collocation": "it could be",
+      "collocationVi": "có thể là, có khi là",
+      "en": "It could be the battery.",
+      "vi": "Có thể là do cục pin.",
+      "grammar": {
+       "structure": "S + could + be",
+       "points": [
+        "đoán, không chắc",
+        "hiện tại, không phải quá khứ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Làm được một lần cụ thể thì dùng was able to, không dùng could."
+     },
+     {
+      "title": "Dễ nhầm với",
+      "body": "Could've là could have, đừng viết could of."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "might",
+      "nuance": "có thể (không chắc)",
+      "en": "It might snow later.",
+      "vi": "Lát nữa có thể có tuyết."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn có thể nói chậm lại không?",
+      "hint": "speak more slowly",
+      "sampleAnswer": "Could you speak more slowly?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy biết đọc khi lên bốn.",
+      "hint": "read when she was four, quá khứ",
+      "sampleAnswer": "She could read when she was four.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng ta có thể đi vào ngày mai.",
+      "hint": "go tomorrow",
+      "sampleAnswer": "We could go tomorrow.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "can",
+    "partOfSpeech": "trợ động từ",
+    "meaningVi": "có thể"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1063,
+  "word": "cover",
+  "ipa": "ˈkʌvɝ",
+  "level": "A2",
+  "topics": [
+   "Tin tức & truyền thông",
+   "Động từ thông dụng",
+   "Mua sắm & tiền bạc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KUH-ver”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "che, phủ, đậy",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tay kéo tấm bạt xanh phủ lên chiếc xe cổ",
+     "prompt": "Hands pulling a blue tarp over a vintage car"
+    },
+    "examples": [
+     {
+      "collocation": "cover your mouth",
+      "collocationVi": "che miệng",
+      "en": "Cover your mouth when you cough.",
+      "vi": "Che miệng khi ho nhé.",
+      "grammar": {
+       "structure": "cover + sở hữu + bộ phận",
+       "points": [
+        "when + S + V",
+        "câu mệnh lệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "cover with",
+      "collocationVi": "đậy cái tô bằng, đậy bằng",
+      "en": "Cover the bowl with a towel.",
+      "vi": "Đậy cái tô bằng khăn.",
+      "grammar": {
+       "structure": "cover + A + with + B",
+       "points": [
+        "with + thứ dùng để phủ",
+        "hay gặp trong công thức"
+       ]
+      }
+     },
+     {
+      "collocation": "cover up",
+      "collocationVi": "che đậy, giấu nhẹm",
+      "en": "They tried to cover up the mistake.",
+      "vi": "Họ cố che đậy sai lầm.",
+      "grammar": {
+       "structure": "cover up + tân ngữ",
+       "points": [
+        "nghĩa bóng: giấu chuyện xấu",
+        "tried to + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Discover không phải bỏ che mà là khám phá ra."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "hide",
+      "nuance": "che giấu",
+      "en": "The hat hides his bald spot.",
+      "vi": "Chiếc mũ che chỗ hói của anh ấy."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "uncover",
+      "nuance": "mở ra, để lộ",
+      "en": "Uncover the pot and stir.",
+      "vi": "Mở nắp nồi ra rồi khuấy."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tuyết phủ kín thành phố.",
+      "hint": "snow, the city, quá khứ",
+      "sampleAnswer": "Snow covered the city.",
+      "alsoCorrect": [
+       "The snow covered the city."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy lấy tay che mắt.",
+      "hint": "her eyes with her hands, quá khứ",
+      "sampleAnswer": "She covered her eyes with her hands.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đậy đồ ăn lại đi.",
+      "hint": "the food",
+      "sampleAnswer": "Cover the food.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "trả tiền, chi trả",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bạn đặt thẻ lên khay tính tiền, tay kia xua bạn mình",
+     "prompt": "A friend placing a card on the bill, waving off another"
+    },
+    "examples": [
+     {
+      "collocation": "cover the cost",
+      "collocationVi": "chi trả chi phí, trả chi phí",
+      "en": "My job covers the cost of parking.",
+      "vi": "Chỗ làm chi trả chi phí đậu xe cho tôi.",
+      "grammar": {
+       "structure": "cover + the cost + of",
+       "points": [
+        "covers thêm s",
+        "of + khoản tiền"
+       ]
+      }
+     },
+     {
+      "collocation": "covered lunch",
+      "collocationVi": "trả tiền bữa trưa, trả bữa trưa",
+      "en": "My boss covered lunch for everyone.",
+      "vi": "Sếp tôi trả tiền bữa trưa cho mọi người.",
+      "grammar": {
+       "structure": "cover + bữa ăn",
+       "points": [
+        "nghĩa: mời cả nhóm",
+        "covered thêm ed"
+       ]
+      }
+     },
+     {
+      "collocation": "does insurance cover",
+      "collocationVi": "có chi trả khoản này không, có chi trả",
+      "en": "Does my insurance cover this?",
+      "vi": "Bảo hiểm của tôi có chi trả khoản này không?",
+      "grammar": {
+       "structure": "Does + insurance + cover + danh từ",
+       "points": [
+        "câu cần hỏi ở phòng khám Mỹ",
+        "does nên cover không thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Cover for me là làm thay tôi: Can you cover for me Friday?"
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "pay for",
+      "nuance": "trả tiền",
+      "en": "Dad paid for the gas.",
+      "vi": "Bố trả tiền xăng."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tiền này đủ trả tiền thuê nhà không?",
+      "hint": "this money, the rent, hiện tại đơn",
+      "sampleAnswer": "Does this money cover the rent?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Học bổng chi trả tiền sách.",
+      "hint": "the scholarship, books, hiện tại đơn",
+      "sampleAnswer": "The scholarship covers books.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi sẽ trả tiền taxi cho bạn.",
+      "hint": "your cab fare",
+      "sampleAnswer": "I'll cover your cab fare.",
+      "alsoCorrect": [
+       "I will cover your cab fare."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bìa, trang bìa",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cuốn sách bìa cứng đỏ thẫm in hình con chìa khóa vàng",
+     "prompt": "A crimson hardback stamped with a golden key"
+    },
+    "examples": [
+     {
+      "collocation": "on the cover",
+      "collocationVi": "trên bìa, ở trang bìa",
+      "en": "Her face is on the cover.",
+      "vi": "Gương mặt cô ấy ở trang bìa.",
+      "grammar": {
+       "structure": "on + the cover + of",
+       "points": [
+        "đi với on",
+        "of + sách, tạp chí"
+       ]
+      }
+     },
+     {
+      "collocation": "judge a book by its cover",
+      "collocationVi": "trông mặt mà bắt hình dong, đánh giá qua vẻ ngoài",
+      "en": "Don't judge a book by its cover.",
+      "vi": "Đừng trông mặt mà bắt hình dong.",
+      "grammar": {
+       "structure": "judge a book by its cover",
+       "points": [
+        "thành ngữ",
+        "its không có dấu phẩy trên"
+       ]
+      }
+     },
+     {
+      "collocation": "cover letter",
+      "collocationVi": "thư xin việc",
+      "en": "Send your cover letter with it.",
+      "vi": "Gửi kèm thư xin việc của bạn.",
+      "grammar": {
+       "structure": "a cover letter",
+       "points": [
+        "gửi cùng hồ sơ xin việc",
+        "cover đứng trước"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "From cover to cover là đọc từ đầu đến cuối."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "jacket",
+      "nuance": "bìa bọc (sách)",
+      "en": "The book jacket is torn.",
+      "vi": "Bìa bọc của cuốn sách bị rách."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi thích bìa cuốn sách này.",
+      "hint": "this book's, hiện tại đơn",
+      "sampleAnswer": "I like this book's cover.",
+      "alsoCorrect": [
+       "I like the cover of this book."
+      ]
+     },
+     {
+      "promptVi": "Bìa bị rách.",
+      "hint": "the, torn, hiện tại",
+      "sampleAnswer": "The cover is torn.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ai thiết kế trang bìa?",
+      "hint": "who, design the, quá khứ",
+      "sampleAnswer": "Who designed the cover?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "coverage",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "phạm vi chi trả"
+   },
+   {
+    "word": "covered",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "được phủ, được lo"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "covers",
+   "covering"
+  ]
+ },
+ {
+  "id": 1064,
+  "word": "creative",
+  "ipa": "kriːˈeɪtɪv",
+  "level": "A2",
+  "topics": [
+   "Cảm xúc & tính cách",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “kree-AY-tiv”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "sáng tạo, có óc sáng tạo",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chậu cây làm từ đôi ủng cũ sơn hoa sặc sỡ",
+     "prompt": "Old boots painted with flowers and used as planters"
+    },
+    "examples": [
+     {
+      "collocation": "a creative person",
+      "collocationVi": "người sáng tạo, người có óc sáng tạo",
+      "en": "Anyone can be a creative person.",
+      "vi": "Ai cũng có thể là người sáng tạo.",
+      "grammar": {
+       "structure": "a creative + danh từ",
+       "points": [
+        "đứng trước danh từ",
+        "anyone + động từ số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "get creative",
+      "collocationVi": "sáng tạo lên, xoay xở sáng tạo",
+      "en": "We had no oven, so we got creative.",
+      "vi": "Không có lò nướng nên chúng tôi phải xoay xở sáng tạo.",
+      "grammar": {
+       "structure": "get + creative",
+       "points": [
+        "nghĩa: tìm cách mới",
+        "got là quá khứ của get"
+       ]
+      }
+     },
+     {
+      "collocation": "creative writing",
+      "collocationVi": "viết sáng tạo, môn viết sáng tạo",
+      "en": "She teaches creative writing.",
+      "vi": "Cô ấy dạy môn viết sáng tạo.",
+      "grammar": {
+       "structure": "creative writing",
+       "points": [
+        "gồm truyện, thơ, kịch",
+        "teaches thêm es"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Creative là sáng tạo. Created là đã được tạo ra."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "imaginative",
+      "nuance": "giàu trí tưởng tượng",
+      "en": "He tells imaginative stories.",
+      "vi": "Anh ấy kể những câu chuyện giàu trí tưởng tượng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "unoriginal",
+      "nuance": "rập khuôn",
+      "en": "The plot is unoriginal.",
+      "vi": "Cốt truyện rập khuôn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đó là một giải pháp rất sáng tạo.",
+      "hint": "it's a very, solution, hiện tại",
+      "sampleAnswer": "It's a very creative solution.",
+      "alsoCorrect": [
+       "That's a very creative solution."
+      ]
+     },
+     {
+      "promptVi": "Tôi không sáng tạo lắm.",
+      "hint": "very, hiện tại",
+      "sampleAnswer": "I'm not very creative.",
+      "alsoCorrect": [
+       "I am not very creative."
+      ]
+     },
+     {
+      "promptVi": "Bọn trẻ sáng tạo hơn khi buồn chán.",
+      "hint": "kids, more, when they're bored, hiện tại",
+      "sampleAnswer": "Kids are more creative when they're bored.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "creativity",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự sáng tạo"
+   },
+   {
+    "word": "create",
+    "partOfSpeech": "động từ",
+    "meaningVi": "tạo ra"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1065,
+  "word": "annoyed",
+  "ipa": "əˈnɔɪd",
+  "level": "B1",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-NOYD”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "bực, khó chịu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người gối đầu bịt tai, tường bên kia nốt nhạc bay sang",
+     "prompt": "A person with a pillow over their ears as notes drift through a wall"
+    },
+    "examples": [
+     {
+      "collocation": "annoyed with",
+      "collocationVi": "bực với, bực mình với",
+      "en": "She's annoyed with her brother.",
+      "vi": "Cô ấy đang bực với em trai.",
+      "grammar": {
+       "structure": "be + annoyed with + người",
+       "points": [
+        "with + người",
+        "at, about + chuyện"
+       ]
+      }
+     },
+     {
+      "collocation": "annoyed that",
+      "collocationVi": "bực vì, khó chịu vì",
+      "en": "He was annoyed that we were late.",
+      "vi": "Anh ấy bực vì chúng tôi đến trễ.",
+      "grammar": {
+       "structure": "be + annoyed + that + S + V",
+       "points": [
+        "that có thể bỏ",
+        "hai động từ cùng ở quá khứ"
+       ]
+      }
+     },
+     {
+      "collocation": "get annoyed",
+      "collocationVi": "bực lên, nổi bực",
+      "en": "I get annoyed when people cut in line.",
+      "vi": "Tôi nổi bực khi người ta chen hàng.",
+      "grammar": {
+       "structure": "get + annoyed",
+       "points": [
+        "cut in line là chen hàng",
+        "get + tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Người bực thì annoyed. Thứ gây bực thì annoying."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "irritated",
+      "nuance": "cáu",
+      "en": "Lack of sleep makes me irritated.",
+      "vi": "Thiếu ngủ làm tôi cáu."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "pleased",
+      "nuance": "hài lòng",
+      "en": "We're pleased with the result.",
+      "vi": "Chúng tôi hài lòng với kết quả."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn có bực tôi không?",
+      "hint": "with me, hiện tại",
+      "sampleAnswer": "Are you annoyed with me?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Giọng cô ấy nghe khó chịu.",
+      "hint": "sound, quá khứ",
+      "sampleAnswer": "She sounded annoyed.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Khách hàng khó chịu vì phải chờ.",
+      "hint": "the customers, about the wait, quá khứ",
+      "sampleAnswer": "The customers were annoyed about the wait.",
+      "alsoCorrect": [
+       "The customers were annoyed by the wait."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "annoy",
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm bực mình"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1066,
+  "word": "annoying",
+  "ipa": "əˈnɔɪɪŋ",
+  "level": "B1",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-NOY-ing”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "khó chịu, làm phiền",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con muỗi vo ve quanh tai người đang ngủ",
+     "prompt": "A mosquito circling a sleeper's ear"
+    },
+    "examples": [
+     {
+      "collocation": "so annoying",
+      "collocationVi": "khó chịu ghê, bực mình ghê",
+      "en": "This ad is so annoying.",
+      "vi": "Quảng cáo này khó chịu ghê.",
+      "grammar": {
+       "structure": "S + be + so annoying",
+       "points": [
+        "so nhấn mạnh",
+        "tả vật, việc gây bực"
+       ]
+      }
+     },
+     {
+      "collocation": "an annoying habit",
+      "collocationVi": "thói quen khó chịu, tật khó chịu",
+      "en": "He has an annoying habit.",
+      "vi": "Anh ấy có một thói quen khó chịu.",
+      "grammar": {
+       "structure": "an annoying + danh từ",
+       "points": [
+        "an trước nguyên âm",
+        "đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "find it annoying",
+      "collocationVi": "thấy khó chịu, thấy bực",
+      "en": "I find it annoying when phones ring.",
+      "vi": "Tôi thấy khó chịu khi điện thoại reo.",
+      "grammar": {
+       "structure": "find it annoying + when + S + V",
+       "points": [
+        "it là tân ngữ giả",
+        "when + điều gây bực"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "I'm annoying là tôi hay làm phiền người khác. Tôi đang bực là I'm annoyed."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "irritating",
+      "nuance": "gây khó chịu",
+      "en": "That alarm is irritating.",
+      "vi": "Tiếng chuông đó gây khó chịu."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "pleasant",
+      "nuance": "dễ chịu",
+      "en": "The waiter was pleasant.",
+      "vi": "Anh bồi bàn rất dễ chịu."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Em trai tôi có lúc rất phiền.",
+      "hint": "little brother, can be",
+      "sampleAnswer": "My little brother can be annoying.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tiếng ồn đó thật khó chịu.",
+      "hint": "that noise, hiện tại",
+      "sampleAnswer": "That noise is annoying.",
+      "alsoCorrect": [
+       "That noise is so annoying."
+      ]
+     },
+     {
+      "promptVi": "Đừng làm phiền nữa!",
+      "hint": "stop being so",
+      "sampleAnswer": "Stop being so annoying!",
+      "alsoCorrect": [
+       "Stop being annoying!"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "annoy",
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm bực mình"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1067,
+  "word": "inform",
+  "ipa": "ɪnˈfɔrm",
+  "level": "B2",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “in-FORM”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "báo, cho biết",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Y tá cầm bảng ghi nói với gia đình ở phòng chờ",
+     "prompt": "A nurse with a clipboard talking to a waiting family"
+    },
+    "examples": [
+     {
+      "collocation": "inform someone of",
+      "collocationVi": "báo cho chúng tôi biết, thông báo cho",
+      "en": "Please inform us of any changes.",
+      "vi": "Xin báo cho chúng tôi biết mọi thay đổi.",
+      "grammar": {
+       "structure": "inform + người + of + danh từ",
+       "points": [
+        "người đứng ngay sau, không có to",
+        "văn phong trang trọng"
+       ]
+      }
+     },
+     {
+      "collocation": "inform you that",
+      "collocationVi": "báo cho bạn biết rằng, thông báo rằng",
+      "en": "We're happy to inform you that you passed.",
+      "vi": "Chúng tôi vui mừng thông báo rằng bạn đã đậu.",
+      "grammar": {
+       "structure": "inform + người + that + S + V",
+       "points": [
+        "hay gặp trong thư",
+        "happy to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "keep me informed",
+      "collocationVi": "cập nhật cho tôi, báo tin cho tôi",
+      "en": "Keep me informed, okay?",
+      "vi": "Nhớ cập nhật cho tôi nhé?",
+      "grammar": {
+       "structure": "keep + người + informed",
+       "points": [
+        "informed ở đây là tính từ",
+        "thân mật: keep me posted"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Inform cần người: inform me. Announce thì announce to me."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "notify",
+      "nuance": "thông báo",
+      "en": "Notify the bank right away.",
+      "vi": "Thông báo cho ngân hàng ngay."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Không ai báo cho tôi về cuộc họp.",
+      "hint": "nobody, me of the meeting, quá khứ",
+      "sampleAnswer": "Nobody informed me of the meeting.",
+      "alsoCorrect": [
+       "No one informed me of the meeting."
+      ]
+     },
+     {
+      "promptVi": "Họ đã báo cho cảnh sát.",
+      "hint": "the police, quá khứ",
+      "sampleAnswer": "They informed the police.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bác sĩ báo rằng cô ấy có thai.",
+      "hint": "the doctor, her that, pregnant, quá khứ",
+      "sampleAnswer": "The doctor informed her that she was pregnant.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "information",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thông tin"
+   },
+   {
+    "word": "informative",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nhiều thông tin"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "informs",
+   "informed",
+   "informing"
+  ]
+ },
+ {
+  "id": 1068,
+  "word": "initial",
+  "ipa": "ɪˈnɪʃəl",
+  "level": "B2",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ih-NIH-shul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "đầu tiên, lúc đầu",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bản phác thảo bút chì thô bên bức tranh hoàn chỉnh",
+     "prompt": "A rough pencil sketch beside the finished painting"
+    },
+    "examples": [
+     {
+      "collocation": "initial reaction",
+      "collocationVi": "phản ứng đầu tiên, phản ứng ban đầu",
+      "en": "My initial reaction was anger.",
+      "vi": "Phản ứng đầu tiên của tôi là tức giận.",
+      "grammar": {
+       "structure": "sở hữu + initial reaction",
+       "points": [
+        "đứng trước danh từ",
+        "was là quá khứ của be"
+       ]
+      }
+     },
+     {
+      "collocation": "initial cost",
+      "collocationVi": "chi phí ban đầu",
+      "en": "The initial cost is high.",
+      "vi": "Chi phí ban đầu khá cao.",
+      "grammar": {
+       "structure": "the initial cost",
+       "points": [
+        "trái lại là chi phí về sau",
+        "is vì số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "the initial plan",
+      "collocationVi": "kế hoạch ban đầu, kế hoạch lúc đầu",
+      "en": "The initial plan was to drive.",
+      "vi": "Kế hoạch ban đầu là lái xe đi.",
+      "grammar": {
+       "structure": "the initial plan + was + to V",
+       "points": [
+        "was + to V",
+        "hàm ý sau đó đã đổi"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Initials là chữ cái đầu của tên: Write your initials here."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "first",
+      "nuance": "đầu tiên",
+      "en": "My first thought was food.",
+      "vi": "Ý nghĩ đầu tiên của tôi là đồ ăn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "final",
+      "nuance": "cuối cùng",
+      "en": "This is our final offer.",
+      "vi": "Đây là đề nghị cuối cùng của chúng tôi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Kết quả ban đầu trông rất tốt.",
+      "hint": "the, results, look good, hiện tại đơn",
+      "sampleAnswer": "The initial results look good.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Sau cú sốc ban đầu, cô ấy bật cười.",
+      "hint": "after the, shock, laugh, quá khứ",
+      "sampleAnswer": "After the initial shock, she laughed.",
+      "alsoCorrect": [
+       "She laughed after the initial shock."
+      ]
+     },
+     {
+      "promptVi": "Báo cáo ban đầu bị sai.",
+      "hint": "the, report, wrong, quá khứ",
+      "sampleAnswer": "The initial report was wrong.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "initially",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "lúc đầu"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1069,
+  "word": "canvas",
+  "ipa": "ˈkænvəs",
+  "level": "C1",
+  "topics": [
+   "Tính chất & mô tả",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KAN-vus”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vải bạt; toan vẽ (tấm vải căng trên khung để vẽ tranh)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khung trắng trên giá vẽ, vệt sơn xanh đầu tiên chéo qua",
+     "prompt": "A white frame on an easel with a first blue brushstroke"
+    },
+    "examples": [
+     {
+      "collocation": "a blank canvas",
+      "collocationVi": "tấm toan trắng, tấm toan trống",
+      "en": "She stared at the blank canvas.",
+      "vi": "Cô ấy nhìn chằm chằm vào tấm toan trắng.",
+      "grammar": {
+       "structure": "a blank canvas",
+       "points": [
+        "blank là trống",
+        "nghĩa bóng: khởi đầu mới tinh"
+       ]
+      }
+     },
+     {
+      "collocation": "canvas bag",
+      "collocationVi": "túi vải bạt",
+      "en": "I carry a canvas bag to the store.",
+      "vi": "Tôi mang túi vải bạt đi mua đồ.",
+      "grammar": {
+       "structure": "a canvas bag",
+       "points": [
+        "canvas đứng trước danh từ",
+        "to + nơi"
+       ]
+      }
+     },
+     {
+      "collocation": "paint on canvas",
+      "collocationVi": "vẽ trên toan, vẽ lên toan",
+      "en": "He paints on canvas, not paper.",
+      "vi": "Anh ấy vẽ trên toan, không vẽ trên giấy.",
+      "grammar": {
+       "structure": "paint + on canvas",
+       "points": [
+        "on canvas không có mạo từ",
+        "paints thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "canvas tent",
+      "collocationVi": "lều vải bạt",
+      "en": "They slept in a canvas tent.",
+      "vi": "Họ ngủ trong lều vải bạt.",
+      "grammar": {
+       "structure": "a canvas tent",
+       "points": [
+        "slept là quá khứ của sleep",
+        "in + tent"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Canvass (hai chữ s) là đi vận động phiếu từng nhà."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy mua ba tấm toan.",
+      "hint": "buy three, quá khứ",
+      "sampleAnswer": "She bought three canvases.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đôi giày này làm bằng vải bạt.",
+      "hint": "these shoes, made of, hiện tại",
+      "sampleAnswer": "These shoes are made of canvas.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tấm toan lớn hơn tôi.",
+      "hint": "the, bigger than me, hiện tại",
+      "sampleAnswer": "The canvas is bigger than me.",
+      "alsoCorrect": [
+       "The canvas is bigger than I am."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "canvases"
+  ]
+ },
+ {
+  "id": 1070,
+  "word": "capability",
+  "ipa": "keɪpəˈbɪləti",
+  "level": "C1",
+  "topics": [
+   "Từ khái niệm chung",
+   "Công nghệ & internet"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “kay-puh-BIL-uh-tee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khả năng, năng lực",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Cánh tay máy cầm quả trứng nhẹ nhàng, bên kia nâng ô tô",
+     "prompt": "A robot arm cradling an egg, another lifting a car"
+    },
+    "examples": [
+     {
+      "collocation": "have the capability to",
+      "collocationVi": "có khả năng, có năng lực",
+      "en": "We have the capability to build it.",
+      "vi": "Chúng tôi có khả năng xây nó.",
+      "grammar": {
+       "structure": "have + the capability + to V",
+       "points": [
+        "to + V",
+        "trang trọng hơn can"
+       ]
+      }
+     },
+     {
+      "collocation": "beyond my capabilities",
+      "collocationVi": "vượt quá khả năng của tôi, ngoài khả năng của tôi",
+      "en": "This job is beyond my capabilities.",
+      "vi": "Công việc này vượt quá khả năng của tôi.",
+      "grammar": {
+       "structure": "beyond + sở hữu + capabilities",
+       "points": [
+        "thường số nhiều",
+        "beyond là vượt quá"
+       ]
+      }
+     },
+     {
+      "collocation": "camera capabilities",
+      "collocationVi": "tính năng máy ảnh, khả năng chụp ảnh",
+      "en": "The phone has great camera capabilities.",
+      "vi": "Điện thoại này có khả năng chụp ảnh tuyệt vời.",
+      "grammar": {
+       "structure": "danh từ + capabilities",
+       "points": [
+        "nói về máy móc",
+        "has là hiện tại đơn"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Ability là khả năng của người. Capability hay dùng cho máy móc, tổ chức."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "ability",
+      "nuance": "khả năng",
+      "en": "Her ability to listen is rare.",
+      "vi": "Khả năng lắng nghe của cô ấy hiếm có."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "inability",
+      "nuance": "sự bất lực, không thể",
+      "en": "His inability to cook is famous.",
+      "vi": "Chuyện anh ấy không thể nấu ăn thì ai cũng biết."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn đang đánh giá thấp năng lực của cô ấy.",
+      "hint": "underestimate her, số nhiều, hiện tại tiếp diễn",
+      "sampleAnswer": "You're underestimating her capabilities.",
+      "alsoCorrect": [
+       "You are underestimating her capabilities."
+      ]
+     },
+     {
+      "promptVi": "Máy bay có khả năng bay vào ban đêm.",
+      "hint": "the plane, have the, to fly at night, hiện tại đơn",
+      "sampleAnswer": "The plane has the capability to fly at night.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mỗi đứa trẻ có khả năng khác nhau.",
+      "hint": "each child, have different, số nhiều, hiện tại đơn",
+      "sampleAnswer": "Each child has different capabilities.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "capable",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có khả năng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "capabilities"
+  ]
+ }
+]

@@ -39,7 +39,7 @@ const EXPECTED = {
   levels: { A1: 856, A2: 793, B1: 690, B2: 1298, C1: 1273 } as Record<string, number>,
   topicUses: 7666,
   /** Số nghĩa -> số từ. */
-  meanings: { 1: 2840, 2: 1763, 3: 284, 4: 22, 5: 1 } as Record<number, number>,
+  meanings: { 1: 2840, 2: 1763, 3: 284, 4: 23 } as Record<number, number>,
 }
 
 export const imageName = (id: number, senseNo: number) => `${String(id).padStart(4, '0')}-${senseNo}.webp`

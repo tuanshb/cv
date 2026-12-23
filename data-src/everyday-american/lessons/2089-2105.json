@@ -1,0 +1,2339 @@
+[
+ {
+  "id": 2089,
+  "phrase": "rag on",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Nói về người khác",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ræɡ ɑn/",
+   "ipaTokens": [
+    {
+     "word": "rag",
+     "ipa": "ræɡ"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào rag."
+  },
+  "meanings": [
+   {
+    "vi": "Trêu chọc, chế giễu ai đó dai dẳng",
+    "register": "tiếng lóng",
+    "note": null
+   },
+   {
+    "vi": "Cằn nhằn, bắt bẻ, chỉ trích liên tục",
+    "register": "tiếng lóng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Chưa kịp ngồi xuống đã nghe hết chuyện này tới chuyện kia.",
+   "usagePatterns": [
+    {
+     "pattern": "rag on + ai + about",
+     "note": "Chọc ai hoài về.",
+     "example": {
+      "en": "They rag on me about my car.",
+      "vi": "Tụi nó cứ chọc hoài chiếc xe của tôi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, about + danh từ",
+       "points": [
+        "car: xe hơi",
+        "about: về"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "rag on + ai + for",
+     "note": "Cằn nhằn ai vì.",
+     "example": {
+      "en": "Stop ragging on him for that.",
+      "vi": "Đừng cằn nhằn anh ấy vì chuyện đó nữa.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, stop + V-ing",
+       "points": [
+        "him: anh ấy",
+        "that: chuyện đó"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Tiếng lóng, giữa bạn bè, anh em trong nhà.",
+    "Nghe bực mình hơn nghĩa trêu chọc."
+   ],
+   "commonMistakes": [
+    "Nói “rag to me”. Đi với on: rag on me."
+   ],
+   "contrasts": [
+    {
+     "phrase": "a rag",
+     "difference": "A rag là miếng giẻ lau."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "tease",
+     "nuance": "Trêu chọc."
+    },
+    {
+     "phrase": "nag",
+     "nuance": "Cằn nhằn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "compliment",
+     "nuance": "Khen."
+    },
+    {
+     "phrase": "leave alone",
+     "nuance": "Để yên."
+    }
+   ],
+   "collocations": [
+    "rag on me",
+    "ragging on his hat",
+    "always ragging on her",
+    "rag on each other"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "rags on",
+    "ragged on",
+    "ragging on"
+   ],
+   "grammarNote": "Không tách. Gấp đôi g: ragged, ragging."
+  },
+  "examples": [
+   {
+    "en": "My cousins ragged on my haircut until the barber joined in.",
+    "vi": "Mấy đứa em họ chọc kiểu tóc của tôi tới khi thợ cắt tóc cũng hùa theo.",
+    "grammar": {
+     "structure": "Quá khứ đơn, until + mệnh đề",
+     "points": [
+      "cousins: anh em họ",
+      "barber: thợ cắt tóc"
+     ]
+    }
+   },
+   {
+    "en": "The mop rags on the towel for being too dry.",
+    "vi": "Cây lau nhà chọc cái khăn vì khô khan quá.",
+    "grammar": {
+     "structure": "Hiện tại đơn, for + V-ing",
+     "points": [
+      "mop: cây lau nhà",
+      "towel: cái khăn"
+     ]
+    }
+   },
+   {
+    "en": "Grandma rags on the weatherman, and he apologizes through the TV.",
+    "vi": "Bà cằn nhằn anh dự báo thời tiết, và anh ấy xin lỗi qua ti vi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "weatherman: người dự báo thời tiết",
+      "apologizes: xin lỗi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My GPS rags on me for stopping at every bakery.",
+    "vi": "Máy chỉ đường cằn nhằn tôi vì tiệm bánh vòng nào cũng ghé.",
+    "grammar": {
+     "structure": "Hiện tại đơn, for + V-ing",
+     "points": [
+      "stopping: dừng lại",
+      "bakery: tiệm bánh"
+     ]
+    }
+   },
+   {
+    "en": "The crows ragged on the scarecrow's outfit, and he quit.",
+    "vi": "Bầy quạ chế bộ đồ của con bù nhìn, và nó nghỉ việc.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "crows: con quạ",
+      "scarecrow: bù nhìn"
+     ]
+    }
+   },
+   {
+    "en": "Why do you rag on my cooking when the smoke alarm loves it?",
+    "vi": "Sao bạn cứ chê tôi nấu ăn trong khi máy báo khói mê lắm?",
+    "grammar": {
+     "structure": "Câu hỏi với why, mệnh đề when",
+     "points": [
+      "cooking: việc nấu ăn",
+      "alarm: chuông báo"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Quit ragging on my playlist.",
+      "vi": "Thôi chê danh sách nhạc của em đi."
+     },
+     {
+      "speaker": "B",
+      "en": "It's nine hours of flute.",
+      "vi": "Chín tiếng toàn sáo."
+     },
+     {
+      "speaker": "A",
+      "en": "It's relaxing!",
+      "vi": "Nghe thư giãn mà!"
+     },
+     {
+      "speaker": "B",
+      "en": "You're driving, and you've yawned forty times.",
+      "vi": "Em đang lái xe, mà ngáp bốn chục lần rồi đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Trên xe",
+     "points": [
+      "playlist: danh sách nhạc",
+      "flute: sáo"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "His brothers tease him constantly about his height.",
+     "hint": "Dùng His brothers, about his height.",
+     "sampleAnswer": "His brothers rag on him about his height."
+    },
+    {
+     "prompt": "My roommate keeps criticizing me for leaving dishes.",
+     "hint": "Dùng My roommate keeps, for leaving dishes.",
+     "sampleAnswer": "My roommate keeps ragging on me for leaving dishes."
+    },
+    {
+     "prompt": "Everybody made fun of the team after the loss.",
+     "hint": "Dùng Everybody, after the loss.",
+     "sampleAnswer": "Everybody ragged on the team after the loss."
+    }
+   ],
+   "sampleSentences": [
+    "My sisters still rag on me for that prom photo.",
+    "Quit ragging on the new guy, he's trying."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2092,
+  "phrase": "screw around",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Đi chơi, hẹn hò, giải trí",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/skru əˈraʊnd/",
+   "ipaTokens": [
+    {
+     "word": "screw",
+     "ipa": "skru"
+    },
+    {
+     "word": "around",
+     "ipa": "əˈraʊnd"
+    }
+   ],
+   "stressNote": "Nhấn vào screw và âm sau của around."
+  },
+  "meanings": [
+   {
+    "vi": "Lãng phí thời gian, chơi bời tào lao",
+    "register": "tiếng lóng",
+    "note": null
+   },
+   {
+    "vi": "Đùa cợt, giỡn mặt",
+    "register": "tiếng lóng",
+    "note": null
+   },
+   {
+    "vi": "Lăng nhăng, ngoại tình",
+    "register": "thô tục nhẹ",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Có gia đình rồi mà vẫn lén hẹn hò với người khác.",
+   "usagePatterns": [
+    {
+     "pattern": "stop screwing around",
+     "note": "Thôi chơi nữa.",
+     "example": {
+      "en": "Stop screwing around and work.",
+      "vi": "Thôi chơi nữa, làm việc đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, stop + V-ing",
+       "points": [
+        "work: làm việc",
+        "stop: dừng lại"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "I'm just screwing around",
+     "note": "Tôi giỡn thôi.",
+     "example": {
+      "en": "Relax, I'm just screwing around.",
+      "vi": "Bình tĩnh, tôi giỡn thôi.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn, trạng từ just",
+       "points": [
+        "relax: bình tĩnh",
+        "just: chỉ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "screw around on + ai",
+     "note": "Lừa dối ai.",
+     "example": {
+      "en": "He screwed around on his wife.",
+      "vi": "Anh ta lừa dối vợ.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + danh từ",
+       "points": [
+        "wife: vợ",
+        "he: anh ta"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hơi thô. Trong công ty nên nói goof off, waste time.",
+    "Người đang giận nói câu này nghe rất gắt.",
+    "Thô. Cách nói trung tính là cheat on."
+   ],
+   "commonMistakes": [
+    "Nói “screw around with his wife” để tả lừa dối vợ. Đúng là screw around on."
+   ],
+   "contrasts": [
+    {
+     "phrase": "screw up",
+     "difference": "Screw up là làm hỏng việc."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "goof off",
+     "nuance": "Chơi bời, lười việc."
+    },
+    {
+     "phrase": "kid around",
+     "nuance": "Đùa giỡn."
+    },
+    {
+     "phrase": "cheat on",
+     "nuance": "Lừa dối."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "get to work",
+     "nuance": "Bắt tay vào làm."
+    },
+    {
+     "phrase": "be serious",
+     "nuance": "Nghiêm túc."
+    },
+    {
+     "phrase": "be faithful",
+     "nuance": "Chung thuỷ."
+    }
+   ],
+   "collocations": [
+    "stop screwing around",
+    "just screwing around",
+    "screw around at work",
+    "screw around all day"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "screws around",
+    "screwed around",
+    "screwing around"
+   ],
+   "grammarNote": "Không tách. Nghĩa ba cần on trước người bị lừa dối."
+  },
+  "examples": [
+   {
+    "en": "We screwed around with the shelf until it became a boat.",
+    "vi": "Tụi tôi nghịch cái kệ tới khi nó thành chiếc thuyền.",
+    "grammar": {
+     "structure": "Quá khứ đơn, until + mệnh đề",
+     "points": [
+      "shelf: cái kệ",
+      "boat: chiếc thuyền"
+     ]
+    }
+   },
+   {
+    "en": "The loose bolt was fired for screwing around.",
+    "vi": "Con ốc lỏng bị đuổi việc vì cứ xoay vòng vòng chơi.",
+    "grammar": {
+     "structure": "Bị động quá khứ, chơi chữ với screw",
+     "points": [
+      "loose: lỏng",
+      "fired: bị đuổi việc"
+     ]
+    }
+   },
+   {
+    "en": "Dad says he's fixing the sink, but he's screwing around with a duck.",
+    "vi": "Bố nói đang sửa bồn rửa, nhưng bố đang chơi với con vịt cao su.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, but + mệnh đề",
+     "points": [
+      "sink: bồn rửa",
+      "duck: con vịt"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My cat doesn't screw around when the tuna opens.",
+    "vi": "Con mèo của tôi không giỡn chơi khi hộp cá ngừ mở ra.",
+    "grammar": {
+     "structure": "Phủ định hiện tại đơn, mệnh đề when",
+     "points": [
+      "cat: con mèo",
+      "tuna: cá ngừ"
+     ]
+    }
+   },
+   {
+    "en": "The elves screwed around all November, and now everybody gets socks.",
+    "vi": "Mấy chú lùn chơi bời cả tháng Mười Một, và giờ ai cũng nhận vớ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "elves: chú lùn",
+      "socks: vớ"
+     ]
+    }
+   },
+   {
+    "en": "Are you screwing around, or is that truly your passport photo?",
+    "vi": "Bạn đang giỡn, hay đó thật sự là ảnh hộ chiếu của bạn?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, or + câu hỏi",
+     "points": [
+      "passport: hộ chiếu",
+      "truly: thật sự"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Quit screwing around! Are the slides ready?",
+      "vi": "Thôi giỡn đi! Trang trình chiếu xong chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "Almost. I added a dinosaur.",
+      "vi": "Gần xong. Mình thêm con khủng long rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "This is a budget meeting.",
+      "vi": "Đây là họp ngân sách mà."
+     },
+     {
+      "speaker": "B",
+      "en": "He eats the budget on slide four.",
+      "vi": "Tới trang bốn nó ăn hết ngân sách."
+     }
+    ],
+    "grammar": {
+     "structure": "Văn phòng, gần giờ họp",
+     "points": [
+      "slides: trang trình chiếu",
+      "dinosaur: khủng long"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "We wasted the whole afternoon doing nothing useful.",
+     "hint": "Dùng We, all afternoon.",
+     "sampleAnswer": "We screwed around all afternoon."
+    },
+    {
+     "prompt": "Don't be mad, I was only joking.",
+     "hint": "Dùng Don't be mad, I was only.",
+     "sampleAnswer": "Don't be mad, I was only screwing around."
+    },
+    {
+     "prompt": "The boys were being silly instead of studying.",
+     "hint": "Dùng The boys were, instead of studying.",
+     "sampleAnswer": "The boys were screwing around instead of studying."
+    }
+   ],
+   "sampleSentences": [
+    "We don't have time to screw around.",
+    "I was just screwing around on the guitar."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2098,
+  "phrase": "wise up",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Nói về người khác",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/waɪz ʌp/",
+   "ipaTokens": [
+    {
+     "word": "wise",
+     "ipa": "waɪz"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào wise và up."
+  },
+  "meanings": [
+   {
+    "vi": "Khôn ra, tỉnh ngộ, tỉnh táo lại",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bị gạt tới lần thứ ba, lần này mới chịu lắc đầu.",
+   "usagePatterns": [
+    {
+     "pattern": "wise up",
+     "note": "Khôn ra đi.",
+     "example": {
+      "en": "You need to wise up.",
+      "vi": "Bạn cần khôn ra đi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, need + to",
+       "points": [
+        "need: cần",
+        "you: bạn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "wise up to + mánh khoé",
+     "note": "Nhận ra.",
+     "example": {
+      "en": "She wised up to his tricks.",
+      "vi": "Cô ấy nhận ra mánh khoé của anh ta.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + danh từ",
+       "points": [
+        "tricks: mánh khoé",
+        "his: của anh ta"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Thân mật, hơi gắt nếu nói thẳng với ai."
+   ],
+   "commonMistakes": [
+    "Nói “wise up with his tricks”. Đi với to: wise up to."
+   ],
+   "contrasts": [
+    {
+     "phrase": "wise guy",
+     "difference": "Wise guy là kẻ ra vẻ khôn lỏi."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "smarten up",
+     "nuance": "Khôn ra."
+    },
+    {
+     "phrase": "catch on",
+     "nuance": "Hiểu ra."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fall for it",
+     "nuance": "Mắc lừa."
+    },
+    {
+     "phrase": "stay naive",
+     "nuance": "Cứ ngây thơ mãi."
+    }
+   ],
+   "collocations": [
+    "wise up",
+    "wise up to the scam",
+    "time to wise up",
+    "wise up before it's too late"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "wises up",
+    "wised up",
+    "wising up"
+   ],
+   "grammarNote": "Không tách. Thêm to trước điều nhận ra."
+  },
+  "examples": [
+   {
+    "en": "The turkey wised up in November and learned to drive.",
+    "vi": "Con gà tây khôn ra vào tháng Mười Một và học lái xe.",
+    "grammar": {
+     "structure": "Quá khứ đơn, learn + to",
+     "points": [
+      "turkey: gà tây",
+      "learned: đã học"
+     ]
+    }
+   },
+   {
+    "en": "My owl never wises up, he just looks like it.",
+    "vi": "Con cú của tôi chẳng khôn ra bao giờ, nó chỉ trông có vẻ vậy.",
+    "grammar": {
+     "structure": "Hiện tại đơn, trạng từ never",
+     "points": [
+      "owl: con cú",
+      "never: không bao giờ"
+     ]
+    }
+   },
+   {
+    "en": "The fish wised up to the hook but still wanted the hat.",
+    "vi": "Con cá nhận ra cái lưỡi câu nhưng vẫn muốn cái nón.",
+    "grammar": {
+     "structure": "Quá khứ đơn, but + động từ",
+     "points": [
+      "hook: lưỡi câu",
+      "hat: cái nón"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad wised up and hid his ice cream behind the broccoli.",
+    "vi": "Bố khôn ra và giấu kem sau bịch bông cải.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "hid: đã giấu",
+      "broccoli: bông cải xanh"
+     ]
+    }
+   },
+   {
+    "en": "The mice wised up and started ordering cheese online.",
+    "vi": "Bầy chuột khôn ra và bắt đầu đặt phô mai trên mạng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, start + V-ing",
+     "points": [
+      "mice: bầy chuột",
+      "cheese: phô mai"
+     ]
+    }
+   },
+   {
+    "en": "When will the dog wise up to the fake throw?",
+    "vi": "Chừng nào con chó mới nhận ra trò ném giả?",
+    "grammar": {
+     "structure": "Câu hỏi với when, tương lai với will",
+     "points": [
+      "fake: giả",
+      "throw: cú ném"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai chị em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "A prince wants to send me gold.",
+      "vi": "Một hoàng tử muốn gửi vàng cho em."
+     },
+     {
+      "speaker": "B",
+      "en": "Wise up! It's a scam.",
+      "vi": "Tỉnh lại đi! Lừa đảo đó."
+     },
+     {
+      "speaker": "A",
+      "en": "He only needs money for stamps.",
+      "vi": "Anh ấy chỉ cần tiền mua tem thôi."
+     },
+     {
+      "speaker": "B",
+      "en": "That's what the last prince said!",
+      "vi": "Hoàng tử lần trước cũng nói vậy đó!"
+     }
+    ],
+    "grammar": {
+     "structure": "Xem điện thoại",
+     "points": [
+      "prince: hoàng tử",
+      "stamps: con tem"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "People are starting to notice the company's lies.",
+     "hint": "Dùng People are, the company's lies.",
+     "sampleAnswer": "People are wising up to the company's lies."
+    },
+    {
+     "prompt": "He finally got smarter and left the bad deal.",
+     "hint": "Dùng He finally, and left the bad deal.",
+     "sampleAnswer": "He finally wised up and left the bad deal."
+    },
+    {
+     "prompt": "Be smarter before you lose all your money.",
+     "hint": "Dùng một câu mệnh lệnh, before you lose all your money.",
+     "sampleAnswer": "Wise up before you lose all your money."
+    }
+   ],
+   "sampleSentences": [
+    "Shoppers have wised up to fake discounts.",
+    "I wish I had wised up sooner."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2099,
+  "phrase": "cop out",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Nói về người khác"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/kɑp aʊt/",
+   "ipaTokens": [
+    {
+     "word": "cop",
+     "ipa": "kɑp"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào cop và out."
+  },
+  "meanings": [
+   {
+    "vi": "Thoái thác, trốn tránh trách nhiệm",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tới lượt mình trả lời thì bỗng đau bụng, xin về sớm.",
+   "usagePatterns": [
+    {
+     "pattern": "cop out",
+     "note": "Thoái thác.",
+     "example": {
+      "en": "He copped out at the last minute.",
+      "vi": "Anh ấy thoái thác vào phút chót.",
+      "grammar": {
+       "structure": "Quá khứ đơn, at + thời điểm",
+       "points": [
+        "last: cuối cùng",
+        "minute: phút"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "cop out of + việc",
+     "note": "Né việc gì.",
+     "example": {
+      "en": "Don't cop out of the talk.",
+      "vi": "Đừng né buổi nói chuyện đó.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định, of + danh từ",
+       "points": [
+        "talk: buổi nói chuyện",
+        "don't: đừng"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Chê trách. Danh từ: a cop-out, cái cớ dễ dãi."
+   ],
+   "commonMistakes": [
+    "Nói “cop out the talk”. Cần of: cop out of the talk."
+   ],
+   "contrasts": [
+    {
+     "phrase": "cop to",
+     "difference": "Cop to là nhận lỗi, ngược hẳn nghĩa."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "back out",
+     "nuance": "Rút lui."
+    },
+    {
+     "phrase": "weasel out",
+     "nuance": "Lươn lẹo né việc."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "step up",
+     "nuance": "Đứng ra nhận việc."
+    },
+    {
+     "phrase": "follow through",
+     "nuance": "Làm tới cùng."
+    }
+   ],
+   "collocations": [
+    "cop out of the deal",
+    "a total cop-out",
+    "cop out at the last minute",
+    "don't cop out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "cops out",
+    "copped out",
+    "copping out",
+    "cop-out"
+   ],
+   "grammarNote": "Nội động từ, thêm of trước việc bị né. Gấp đôi p: copped."
+  },
+  "examples": [
+   {
+    "en": "The groundhog copped out and sent a voice message about spring.",
+    "vi": "Con chuột chũi thoái thác và gửi tin nhắn thoại báo mùa xuân.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "groundhog: chuột chũi",
+      "voice: giọng nói"
+     ]
+    }
+   },
+   {
+    "en": "My diet copped out on day one and blamed the cheesecake.",
+    "vi": "Chế độ ăn kiêng của tôi bỏ cuộc ngay ngày đầu và đổ lỗi cho bánh phô mai.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "diet: chế độ ăn kiêng",
+      "blamed: đã đổ lỗi"
+     ]
+    }
+   },
+   {
+    "en": "Ending the movie with \"it was a dream\" is a cop-out, says my pillow.",
+    "vi": "Kết phim bằng câu “chỉ là mơ thôi” là dễ dãi, cái gối tôi nói vậy.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ, danh từ cop-out",
+     "points": [
+      "dream: giấc mơ",
+      "pillow: cái gối"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandpa copped out of karaoke by pretending to be a coat.",
+    "vi": "Ông né vụ karaoke bằng cách giả làm cái áo khoác.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + V-ing",
+     "points": [
+      "pretending: giả vờ",
+      "coat: áo khoác"
+     ]
+    }
+   },
+   {
+    "en": "The knight copped out of the duel and sent the horse.",
+    "vi": "Hiệp sĩ né trận đấu tay đôi và cử con ngựa đi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, of + danh từ",
+     "points": [
+      "knight: hiệp sĩ",
+      "duel: trận đấu tay đôi"
+     ]
+    }
+   },
+   {
+    "en": "Are you copping out, or did your leg really turn into a noodle?",
+    "vi": "Bạn đang né, hay chân bạn thật sự biến thành cọng mì?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, or + câu hỏi",
+     "points": [
+      "leg: cái chân",
+      "noodle: cọng mì"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You're not copping out, are you?",
+      "vi": "Bạn không định né đó chứ?"
+     },
+     {
+      "speaker": "B",
+      "en": "My ankle hurts.",
+      "vi": "Mắt cá chân mình đau."
+     },
+     {
+      "speaker": "A",
+      "en": "We haven't left the car yet.",
+      "vi": "Tụi mình còn chưa ra khỏi xe mà."
+     },
+     {
+      "speaker": "B",
+      "en": "It hurts because it saw the summit.",
+      "vi": "Nó đau vì nó thấy đỉnh núi rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Dưới chân núi",
+     "points": [
+      "summit: đỉnh núi",
+      "ankle: mắt cá chân"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She promised to help but avoided it in the end.",
+     "hint": "Dùng She promised to help but, in the end.",
+     "sampleAnswer": "She promised to help but copped out in the end."
+    },
+    {
+     "prompt": "Blaming the weather is just an easy excuse.",
+     "hint": "Dùng Blaming the weather is just.",
+     "sampleAnswer": "Blaming the weather is just a cop-out."
+    },
+    {
+     "prompt": "The mayor avoided the hard question.",
+     "hint": "Dùng The mayor, the hard question.",
+     "sampleAnswer": "The mayor copped out of the hard question."
+    }
+   ],
+   "sampleSentences": [
+    "Saying you're too busy is such a cop-out.",
+    "We had a deal, so don't cop out on me now."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2100,
+  "phrase": "snitch on",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/snɪtʃ ɑn/",
+   "ipaTokens": [
+    {
+     "word": "snitch",
+     "ipa": "snɪtʃ"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào snitch."
+  },
+  "meanings": [
+   {
+    "vi": "Mách lẻo, tố giác, chỉ điểm ai đó",
+    "register": "tiếng lóng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đứa em chạy thẳng vào bếp, một phút sau mẹ gọi cả họ tên.",
+   "usagePatterns": [
+    {
+     "pattern": "snitch on + ai",
+     "note": "Mách tội ai.",
+     "example": {
+      "en": "My brother snitched on me.",
+      "vi": "Em trai tôi mách tội tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + tân ngữ",
+       "points": [
+        "brother: anh em trai",
+        "me: tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "snitch on + ai + to",
+     "note": "Mách ai với.",
+     "example": {
+      "en": "She snitched on us to the teacher.",
+      "vi": "Bạn ấy mách tụi tôi với cô giáo.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + danh từ",
+       "points": [
+        "teacher: giáo viên",
+        "us: chúng tôi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ý chê bai. Người mách lẻo cũng gọi là a snitch."
+   ],
+   "commonMistakes": [
+    "Nói “snitch me to Mom”. Đúng là snitch on me to Mom."
+   ],
+   "contrasts": [
+    {
+     "phrase": "snatch",
+     "difference": "Snatch là giật lấy, viết gần giống."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "tattle on",
+     "nuance": "Mách lẻo, kiểu trẻ con."
+    },
+    {
+     "phrase": "tell on",
+     "nuance": "Mách tội."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "cover for",
+     "nuance": "Che giấu giúp."
+    },
+    {
+     "phrase": "keep a secret",
+     "nuance": "Giữ bí mật."
+    }
+   ],
+   "collocations": [
+    "snitch on me",
+    "snitch on your friends",
+    "snitch on him to the cops",
+    "don't snitch on us"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "snitches on",
+    "snitched on",
+    "snitching on"
+   ],
+   "grammarNote": "Không tách. Người nghe mách đi sau to."
+  },
+  "examples": [
+   {
+    "en": "The parrot snitched on Dad, word for word, with sound effects.",
+    "vi": "Con vẹt mách tội bố, từng chữ một, có cả hiệu ứng âm thanh.",
+    "grammar": {
+     "structure": "Quá khứ đơn, on + tân ngữ",
+     "points": [
+      "parrot: con vẹt",
+      "effects: hiệu ứng"
+     ]
+    }
+   },
+   {
+    "en": "My smart scale snitched on me to the refrigerator.",
+    "vi": "Cái cân thông minh mách tội tôi với tủ lạnh.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + danh từ",
+     "points": [
+      "scale: cái cân",
+      "refrigerator: tủ lạnh"
+     ]
+    }
+   },
+   {
+    "en": "The chocolate on his chin snitched on him immediately.",
+    "vi": "Vết sô-cô-la trên cằm tố cáo nó ngay lập tức.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ immediately",
+     "points": [
+      "chin: cái cằm",
+      "immediately: ngay lập tức"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "One gingerbread man snitched on the others for a glass of milk.",
+    "vi": "Một chiếc bánh gừng hình người khai ra mấy cái còn lại để đổi ly sữa.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + danh từ",
+     "points": [
+      "gingerbread: bánh gừng",
+      "milk: sữa"
+     ]
+    }
+   },
+   {
+    "en": "The floor always snitches on me when I visit the kitchen at night.",
+    "vi": "Sàn nhà lúc nào cũng mách tội tôi khi tôi vô bếp ban đêm.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề when",
+     "points": [
+      "floor: sàn nhà",
+      "kitchen: nhà bếp"
+     ]
+    }
+   },
+   {
+    "en": "Did the dog snitch on me, or is that a regular bark?",
+    "vi": "Con chó mách tội tôi, hay đó là tiếng sủa bình thường?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ, or + câu hỏi",
+     "points": [
+      "bark: tiếng sủa",
+      "regular: bình thường"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Mom knows about the cookies.",
+      "vi": "Mẹ biết vụ bánh quy rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Did you snitch on me?",
+      "vi": "Em mách tội anh hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "She offered me a cookie.",
+      "vi": "Mẹ cho em một cái bánh."
+     },
+     {
+      "speaker": "B",
+      "en": "We ate all of them! You need a better lawyer.",
+      "vi": "Mình ăn hết rồi mà! Em cần luật sư giỏi hơn."
+     }
+    ],
+    "grammar": {
+     "structure": "Hộp bánh trống trơn",
+     "points": [
+      "cookies: bánh quy",
+      "lawyer: luật sư"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He told the boss what his coworkers did.",
+     "hint": "Dùng He, his coworkers to the boss.",
+     "sampleAnswer": "He snitched on his coworkers to the boss."
+    },
+    {
+     "prompt": "Please don't tell the coach what I did.",
+     "hint": "Dùng Please don't, to the coach.",
+     "sampleAnswer": "Please don't snitch on me to the coach."
+    },
+    {
+     "prompt": "Somebody told the police about the gang.",
+     "hint": "Dùng Somebody, the gang.",
+     "sampleAnswer": "Somebody snitched on the gang."
+    }
+   ],
+   "sampleSentences": [
+    "Nobody likes a kid who snitches on everyone.",
+    "I won't snitch on you, but fix it."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2101,
+  "phrase": "rat out",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Xin lỗi, cãi nhau, làm hoà",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ræt aʊt/",
+   "ipaTokens": [
+    {
+     "word": "rat",
+     "ipa": "ræt"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào rat và out."
+  },
+  "meanings": [
+   {
+    "vi": "Tố cáo, chỉ điểm, bán đứng ai đó",
+    "register": "tiếng lóng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Trong phòng thẩm vấn, một người đẩy tờ giấy có tên đồng bọn qua bàn.",
+   "usagePatterns": [
+    {
+     "pattern": "rat + ai + out",
+     "note": "Bán đứng ai.",
+     "example": {
+      "en": "Someone ratted us out.",
+      "vi": "Ai đó đã bán đứng tụi tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, đại từ đứng giữa",
+       "points": [
+        "someone: ai đó",
+        "us: chúng tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "rat + ai + out to",
+     "note": "Chỉ điểm ai với.",
+     "example": {
+      "en": "He ratted them out to the police.",
+      "vi": "Anh ta chỉ điểm họ với cảnh sát.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + danh từ",
+       "points": [
+        "police: cảnh sát",
+        "them: họ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nặng hơn snitch on, có màu phim xã hội đen. Ý chê bai."
+   ],
+   "commonMistakes": [
+    "Nói “rat out him”. Đại từ đứng giữa: rat him out."
+   ],
+   "contrasts": [
+    {
+     "phrase": "smell a rat",
+     "difference": "Smell a rat là thấy có gì mờ ám."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "snitch on",
+     "nuance": "Mách tội."
+    },
+    {
+     "phrase": "turn in",
+     "nuance": "Giao nộp, tố giác."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "cover for",
+     "nuance": "Bao che."
+    },
+    {
+     "phrase": "keep quiet",
+     "nuance": "Giữ im lặng."
+    }
+   ],
+   "collocations": [
+    "rat me out",
+    "rat out your friends",
+    "ratted out by his partner",
+    "rat him out to the cops"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "rats out",
+    "ratted out",
+    "ratting out",
+    "rat me out",
+    "ratted me out",
+    "rat you out",
+    "rat him out",
+    "ratted him out",
+    "ratted us out",
+    "ratted them out",
+    "rat us out",
+    "rat them out",
+    "rats me out",
+    "ratting me out",
+    "ratted her out",
+    "rat her out",
+    "ratted you out",
+    "ratting us out",
+    "ratting him out"
+   ],
+   "grammarNote": "Tách được. Gấp đôi t: ratted, ratting."
+  },
+  "examples": [
+   {
+    "en": "The mouse ratted out the hamster for one slice of cheese.",
+    "vi": "Con chuột bán đứng con chuột hamster để lấy một lát phô mai.",
+    "grammar": {
+     "structure": "Quá khứ đơn, chơi chữ với rat",
+     "points": [
+      "mouse: con chuột",
+      "slice: lát"
+     ]
+    }
+   },
+   {
+    "en": "My doorbell camera ratted me out for dancing with the mailbox.",
+    "vi": "Camera chuông cửa tố cáo tôi nhảy với hộp thư.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + V-ing",
+     "points": [
+      "doorbell: chuông cửa",
+      "mailbox: hộp thư"
+     ]
+    }
+   },
+   {
+    "en": "The snowman never ratted out the kids, and he melted a hero.",
+    "vi": "Người tuyết không hề khai ra bọn trẻ, và nó tan chảy như một anh hùng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ never",
+     "points": [
+      "snowman: người tuyết",
+      "hero: anh hùng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma ratted out her bingo club, and now everyone wears wigs.",
+    "vi": "Bà bán đứng hội bingo của bà, và giờ ai cũng đội tóc giả.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "club: câu lạc bộ",
+      "wigs: tóc giả"
+     ]
+    }
+   },
+   {
+    "en": "My stomach ratted me out in the quietest part of the wedding.",
+    "vi": "Cái bụng tố cáo tôi ngay lúc đám cưới im ắng nhất.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so sánh nhất",
+     "points": [
+      "stomach: cái bụng",
+      "wedding: đám cưới"
+     ]
+    }
+   },
+   {
+    "en": "Will the goldfish rat us out, or has he forgotten already?",
+    "vi": "Con cá vàng có khai tụi mình ra không, hay nó quên rồi?",
+    "grammar": {
+     "structure": "Câu hỏi tương lai với will, hiện tại hoàn thành",
+     "points": [
+      "goldfish: cá vàng",
+      "forgotten: đã quên"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Who ratted out the surprise party?",
+      "vi": "Ai làm lộ bữa tiệc bất ngờ vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Not me!",
+      "vi": "Không phải mình!"
+     },
+     {
+      "speaker": "A",
+      "en": "The boss knew the cake flavor.",
+      "vi": "Sếp biết cả vị bánh kem."
+     },
+     {
+      "speaker": "B",
+      "en": "Fine, but I never mentioned the balloon arch.",
+      "vi": "Thôi được, nhưng mình không hề nhắc tới cổng bong bóng."
+     }
+    ],
+    "grammar": {
+     "structure": "Sinh nhật bất ngờ thất bại",
+     "points": [
+      "surprise: sự bất ngờ",
+      "balloon: bong bóng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "His partner gave his name to the detectives.",
+     "hint": "Dùng His partner, to the detectives.",
+     "sampleAnswer": "His partner ratted him out to the detectives."
+    },
+    {
+     "prompt": "I'd never betray my friends to the principal.",
+     "hint": "Dùng I'd never, my friends to the principal.",
+     "sampleAnswer": "I'd never rat out my friends to the principal."
+    },
+    {
+     "prompt": "She told the landlord about our secret puppy.",
+     "hint": "Dùng She, to the landlord about our secret puppy.",
+     "sampleAnswer": "She ratted us out to the landlord about our secret puppy."
+    }
+   ],
+   "sampleSentences": [
+    "If you rat me out, we both get in trouble.",
+    "The driver ratted out the whole crew."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2103,
+  "phrase": "amp up",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/æmp ʌp/",
+   "ipaTokens": [
+    {
+     "word": "amp",
+     "ipa": "æmp"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào amp và up."
+  },
+  "meanings": [
+   {
+    "vi": "Đẩy mạnh, gia tăng cường độ",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Khuấy động, làm ai đó phấn khích",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Trước giờ ra sân, cả đội đấm ngực, hò hét, nhảy tại chỗ.",
+   "usagePatterns": [
+    {
+     "pattern": "amp up + việc, mức độ",
+     "note": "Tăng cường.",
+     "example": {
+      "en": "They amped up security.",
+      "vi": "Họ đã tăng cường an ninh.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ trực tiếp",
+       "points": [
+        "security: an ninh",
+        "they: họ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "amp + ai + up",
+     "note": "Làm ai hừng hực.",
+     "example": {
+      "en": "That song amps me up.",
+      "vi": "Bài đó làm tôi hừng hực khí thế.",
+      "grammar": {
+       "structure": "Hiện tại đơn, đại từ đứng giữa",
+       "points": [
+        "song: bài hát",
+        "me: tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be amped up for",
+     "note": "Phấn khích vì.",
+     "example": {
+      "en": "We're amped up for the show.",
+      "vi": "Tụi tôi đang phấn khích chờ buổi diễn.",
+      "grammar": {
+       "structure": "Hiện tại đơn, for + danh từ",
+       "points": [
+        "show: buổi diễn",
+        "we're: chúng tôi đang"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay gặp với pressure, volume, efforts.",
+    "Tính từ: amped, amped up."
+   ],
+   "commonMistakes": [
+    "Nói “amp up me”. Đại từ đứng giữa: amp me up."
+   ],
+   "contrasts": [
+    {
+     "phrase": "amp",
+     "difference": "Amp là cái loa khuếch đại của dân chơi nhạc."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "ramp up",
+     "nuance": "Tăng dần lên."
+    },
+    {
+     "phrase": "pump up",
+     "nuance": "Làm hăng lên."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "tone down",
+     "nuance": "Giảm bớt lại."
+    },
+    {
+     "phrase": "calm down",
+     "nuance": "Làm dịu xuống."
+    }
+   ],
+   "collocations": [
+    "amp up the volume",
+    "amp up the pressure",
+    "amp up the crowd",
+    "all amped up"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "amps up",
+    "amped up",
+    "amping up",
+    "amp me up",
+    "amps me up",
+    "amp it up",
+    "amp us up",
+    "amped me up",
+    "amp them up",
+    "amped it up",
+    "amped us up",
+    "amps us up",
+    "amped them up",
+    "amps him up",
+    "amp him up",
+    "amps everyone up",
+    "amp everyone up"
+   ],
+   "grammarNote": "Tách được. Đại từ đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "Grandma amped up her knitting, and the sheep are nervous.",
+    "vi": "Bà đan len dữ hơn hẳn, và bầy cừu đang lo.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "knitting: việc đan len",
+      "sheep: con cừu"
+     ]
+    }
+   },
+   {
+    "en": "The librarian amped up the crowd with one loud whisper.",
+    "vi": "Cô thủ thư khuấy động đám đông bằng một tiếng thì thầm thật to.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "crowd: đám đông",
+      "whisper: tiếng thì thầm"
+     ]
+    }
+   },
+   {
+    "en": "My cat gets amped up at midnight for absolutely no event.",
+    "vi": "Con mèo của tôi hừng hực lúc nửa đêm dù chẳng có sự kiện gì.",
+    "grammar": {
+     "structure": "Hiện tại đơn, get + tính từ",
+     "points": [
+      "midnight: nửa đêm",
+      "event: sự kiện"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad amped up the barbecue sauce until the ribs filed a complaint.",
+    "vi": "Bố tăng độ cay nước xốt tới mức mấy miếng sườn nộp đơn khiếu nại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, until + mệnh đề",
+     "points": [
+      "sauce: nước xốt",
+      "complaint: đơn khiếu nại"
+     ]
+    }
+   },
+   {
+    "en": "The turtles amp themselves up by breathing slightly faster.",
+    "vi": "Bầy rùa tự lên tinh thần bằng cách thở nhanh hơn một chút.",
+    "grammar": {
+     "structure": "Hiện tại đơn, by + V-ing",
+     "points": [
+      "turtles: con rùa",
+      "breathing: việc thở"
+     ]
+    }
+   },
+   {
+    "en": "Are you amped up for the race, or did you sit on a bee?",
+    "vi": "Bạn đang hừng hực chờ cuộc đua, hay bạn vừa ngồi lên con ong?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "race: cuộc đua",
+      "bee: con ong"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng đội",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "That speech amped me up!",
+      "vi": "Bài phát biểu đó làm mình hừng hực quá!"
+     },
+     {
+      "speaker": "B",
+      "en": "Me too! Let's break something!",
+      "vi": "Mình cũng vậy! Đập phá cái gì đi!"
+     },
+     {
+      "speaker": "A",
+      "en": "Easy. It's chess.",
+      "vi": "Từ từ. Mình chơi cờ vua mà."
+     },
+     {
+      "speaker": "B",
+      "en": "Then let's sit down extremely hard!",
+      "vi": "Vậy thì mình ngồi xuống thật mạnh!"
+     }
+    ],
+    "grammar": {
+     "structure": "Phòng thay đồ",
+     "points": [
+      "speech: bài phát biểu",
+      "chess: cờ vua"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The brand increased its advertising before the holidays.",
+     "hint": "Dùng The brand, its advertising before the holidays.",
+     "sampleAnswer": "The brand amped up its advertising before the holidays."
+    },
+    {
+     "prompt": "Loud music gets me excited before a workout.",
+     "hint": "Dùng Loud music, before a workout.",
+     "sampleAnswer": "Loud music amps me up before a workout."
+    },
+    {
+     "prompt": "The kids were very excited about the zoo.",
+     "hint": "Dùng The kids were, for the zoo.",
+     "sampleAnswer": "The kids were amped up for the zoo."
+    }
+   ],
+   "sampleSentences": [
+    "We need to amp up our marketing this quarter.",
+    "The band knows how to amp up a crowd."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2104,
+  "phrase": "beef up",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/bif ʌp/",
+   "ipaTokens": [
+    {
+     "word": "beef",
+     "ipa": "bif"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào beef và up."
+  },
+  "meanings": [
+   {
+    "vi": "Tăng cường, củng cố cho mạnh hơn",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cửa cũ một ổ khoá, giờ thêm ba ổ và một thanh sắt.",
+   "usagePatterns": [
+    {
+     "pattern": "beef up + security, đội ngũ",
+     "note": "Củng cố.",
+     "example": {
+      "en": "We need to beef up security.",
+      "vi": "Mình cần củng cố an ninh.",
+      "grammar": {
+       "structure": "Hiện tại đơn, need + to",
+       "points": [
+        "security: an ninh",
+        "need: cần"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "beef up + hồ sơ, bài viết",
+     "note": "Làm cho dày dặn hơn.",
+     "example": {
+      "en": "She beefed up her resume.",
+      "vi": "Cô ấy làm hồ sơ dày dặn hơn.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ trực tiếp",
+       "points": [
+        "resume: hồ sơ xin việc",
+        "her: của cô ấy"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Thân mật nhưng hay gặp trên báo. Thêm chất, thêm số lượng."
+   ],
+   "commonMistakes": [
+    "Nói “beef up it”. Đại từ đứng giữa: beef it up."
+   ],
+   "contrasts": [
+    {
+     "phrase": "have beef with",
+     "difference": "Have beef with là có hiềm khích với."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "strengthen",
+     "nuance": "Củng cố."
+    },
+    {
+     "phrase": "bulk up",
+     "nuance": "Làm cho to, dày hơn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "cut back",
+     "nuance": "Cắt giảm."
+    },
+    {
+     "phrase": "weaken",
+     "nuance": "Làm yếu đi."
+    }
+   ],
+   "collocations": [
+    "beef up security",
+    "beef up your resume",
+    "beef it up",
+    "beef up the team"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "beefs up",
+    "beefed up",
+    "beefing up",
+    "beef it up",
+    "beefed it up",
+    "beef them up",
+    "beefed them up"
+   ],
+   "grammarNote": "Tách được. Đại từ đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "The chef beefed up the salad, and it's now a burger.",
+    "vi": "Đầu bếp thêm chất cho món salad, và giờ nó là cái burger.",
+    "grammar": {
+     "structure": "Quá khứ đơn, chơi chữ với beef",
+     "points": [
+      "chef: đầu bếp",
+      "burger: bánh burger"
+     ]
+    }
+   },
+   {
+    "en": "The snowmen beefed up their army with one more carrot.",
+    "vi": "Đội người tuyết củng cố quân đội bằng thêm một củ cà rốt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "army: quân đội",
+      "carrot: cà rốt"
+     ]
+    }
+   },
+   {
+    "en": "Dad beefed up the birdhouse, so the birds now pay for parking.",
+    "vi": "Bố nâng cấp cái chuồng chim, nên giờ mấy con chim phải trả tiền đậu xe.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "birdhouse: chuồng chim",
+      "parking: việc đậu xe"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I beefed up my resume with the word \"legend,\" twice.",
+    "vi": "Tôi làm dày hồ sơ bằng chữ “huyền thoại”, hai lần.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "word: từ",
+      "twice: hai lần"
+     ]
+    }
+   },
+   {
+    "en": "The castle beefed up the moat with sharks, but they're vegetarian.",
+    "vi": "Lâu đài tăng cường hào nước bằng cá mập, nhưng chúng ăn chay.",
+    "grammar": {
+     "structure": "Quá khứ đơn, but + mệnh đề",
+     "points": [
+      "castle: lâu đài",
+      "sharks: cá mập"
+     ]
+    }
+   },
+   {
+    "en": "Should we beef up the fence, or teach the cows to respect it?",
+    "vi": "Mình nên gia cố hàng rào, hay dạy bầy bò tôn trọng nó?",
+    "grammar": {
+     "structure": "Câu hỏi với should, or + động từ",
+     "points": [
+      "fence: hàng rào",
+      "respect: tôn trọng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người canh gác",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "We need to beef up the night shift.",
+      "vi": "Mình phải tăng cường ca đêm."
+     },
+     {
+      "speaker": "B",
+      "en": "How many guards do we have?",
+      "vi": "Mình có bao nhiêu bảo vệ?"
+     },
+     {
+      "speaker": "A",
+      "en": "Two, and one of them is a statue.",
+      "vi": "Hai, mà một người là bức tượng."
+     },
+     {
+      "speaker": "B",
+      "en": "He's never late, though.",
+      "vi": "Nhưng anh ấy chưa bao giờ đi trễ."
+     }
+    ],
+    "grammar": {
+     "structure": "Viện bảo tàng",
+     "points": [
+      "guards: người bảo vệ",
+      "statue: bức tượng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The city added more buses to make the system stronger.",
+     "hint": "Dùng The city, the system with more buses.",
+     "sampleAnswer": "The city beefed up the system with more buses."
+    },
+    {
+     "prompt": "Your essay is too thin, so add more examples.",
+     "hint": "Dùng Your essay is too thin, so, with more examples.",
+     "sampleAnswer": "Your essay is too thin, so beef it up with more examples."
+    },
+    {
+     "prompt": "The team is getting stronger before the playoffs.",
+     "hint": "Dùng The team is, its defense before the playoffs.",
+     "sampleAnswer": "The team is beefing up its defense before the playoffs."
+    }
+   ],
+   "sampleSentences": [
+    "You should beef up your password.",
+    "They've beefed up the menu since last year."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2105,
+  "phrase": "ride out",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/raɪd aʊt/",
+   "ipaTokens": [
+    {
+     "word": "ride",
+     "ipa": "raɪd"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào ride và out."
+  },
+  "meanings": [
+   {
+    "vi": "Kiên trì chống chịu, vượt qua khó khăn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Thuyền buộc chặt, người ngồi yên trong khoang chờ sóng lặng.",
+   "usagePatterns": [
+    {
+     "pattern": "ride out + cơn bão, khủng hoảng",
+     "note": "Chống chịu qua.",
+     "example": {
+      "en": "We rode out the storm at home.",
+      "vi": "Tụi tôi ở nhà chịu qua cơn bão.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ trực tiếp",
+       "points": [
+        "storm: cơn bão",
+        "home: nhà"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "ride it out",
+     "note": "Cố chịu cho qua.",
+     "example": {
+      "en": "Just stay calm and ride it out.",
+      "vi": "Cứ bình tĩnh và chịu cho qua.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, đại từ đứng giữa",
+       "points": [
+        "calm: bình tĩnh",
+        "stay: giữ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nhấn mạnh việc chờ cho qua, không nhất thiết phải chống lại."
+   ],
+   "commonMistakes": [
+    "Nói “rided it out”. Quá khứ là rode."
+   ],
+   "contrasts": [
+    {
+     "phrase": "ride on",
+     "difference": "Ride on là phụ thuộc vào."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "weather the storm",
+     "nuance": "Vượt qua sóng gió."
+    },
+    {
+     "phrase": "tough it out",
+     "nuance": "Ráng chịu đựng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "give in",
+     "nuance": "Chịu thua."
+    },
+    {
+     "phrase": "panic",
+     "nuance": "Hoảng loạn."
+    }
+   ],
+   "collocations": [
+    "ride out the storm",
+    "ride it out",
+    "ride out the recession",
+    "ride out the bad weather"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "rides out",
+    "rode out",
+    "riding out",
+    "ridden out",
+    "ride it out",
+    "rode it out",
+    "riding it out",
+    "ridden it out",
+    "rides it out",
+    "ride this out",
+    "ride them out"
+   ],
+   "grammarNote": "Tách được. Bất quy tắc: ride, rode, ridden."
+  },
+  "examples": [
+   {
+    "en": "Dad rode out the hurricane in the bathtub with a snorkel.",
+    "vi": "Bố chịu qua cơn bão trong bồn tắm với ống thở.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "hurricane: cơn bão lớn",
+      "bathtub: bồn tắm"
+     ]
+    }
+   },
+   {
+    "en": "The cowboy rode out his bad mood on a mechanical bull.",
+    "vi": "Anh cao bồi vượt qua tâm trạng xấu trên con bò máy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, chơi chữ với ride",
+     "points": [
+      "mood: tâm trạng",
+      "bull: con bò"
+     ]
+    }
+   },
+   {
+    "en": "We're riding out the winter on soup and bad jokes.",
+    "vi": "Tụi tôi chịu qua mùa đông nhờ súp và chuyện cười dở.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, on + danh từ",
+     "points": [
+      "winter: mùa đông",
+      "jokes: chuyện cười"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The ice cube tried to ride out July and lost.",
+    "vi": "Cục đá cố chịu qua tháng Bảy và thua.",
+    "grammar": {
+     "structure": "Quá khứ đơn, try + to",
+     "points": [
+      "cube: khối",
+      "July: tháng Bảy"
+     ]
+    }
+   },
+   {
+    "en": "Grandma rode out the power cut by insulting the dark.",
+    "vi": "Bà chịu qua vụ cúp điện bằng cách mắng bóng tối.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + V-ing",
+     "points": [
+      "power: điện",
+      "dark: bóng tối"
+     ]
+    }
+   },
+   {
+    "en": "Can we ride out this family dinner, or should I fake a sneeze?",
+    "vi": "Mình chịu qua nổi bữa tối gia đình này không, hay tôi giả bộ hắt hơi?",
+    "grammar": {
+     "structure": "Câu hỏi với can, or + câu hỏi",
+     "points": [
+      "fake: giả vờ",
+      "sneeze: cái hắt hơi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Let's ride out the rain under here.",
+      "vi": "Mình đứng đây chờ mưa tạnh đi."
+     },
+     {
+      "speaker": "B",
+      "en": "Good idea. Is that your umbrella?",
+      "vi": "Hay đó. Dù của bạn hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "Yes, but I don't want to get it wet.",
+      "vi": "Ừ, nhưng mình không muốn làm nó ướt."
+     },
+     {
+      "speaker": "B",
+      "en": "We're standing in a puddle.",
+      "vi": "Tụi mình đang đứng trong vũng nước nè."
+     }
+    ],
+    "grammar": {
+     "structure": "Mắc mưa dưới mái hiên",
+     "points": [
+      "umbrella: cái dù",
+      "puddle: vũng nước"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The company survived the crisis by waiting and saving.",
+     "hint": "Dùng The company, the crisis.",
+     "sampleAnswer": "The company rode out the crisis."
+    },
+    {
+     "prompt": "The pain will pass, so just wait patiently.",
+     "hint": "Dùng The pain will pass, so just.",
+     "sampleAnswer": "The pain will pass, so just ride it out."
+    },
+    {
+     "prompt": "Many families stayed home until the hurricane ended.",
+     "hint": "Dùng Many families, the hurricane at home.",
+     "sampleAnswer": "Many families rode out the hurricane at home."
+    }
+   ],
+   "sampleSentences": [
+    "We have enough cash to ride out a slow year.",
+    "Stocks are down, but I'm going to ride it out."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

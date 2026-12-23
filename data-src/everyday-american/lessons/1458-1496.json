@@ -1,0 +1,2845 @@
+[
+ {
+  "id": 1458,
+  "phrase": "weather the storm",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈwɛðər ðə stɔrm/",
+   "ipaTokens": [
+    {
+     "word": "weather",
+     "ipa": "ˈwɛðər"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "storm",
+     "ipa": "stɔrm"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của weather và vào storm."
+  },
+  "meanings": [
+   {
+    "vi": "Vượt qua sóng gió, trụ vững qua khó khăn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Con thuyền tả tơi cánh buồm mà vẫn nổi khi trời hửng.",
+   "usagePatterns": [
+    {
+     "pattern": "weather the storm",
+     "note": "Trụ vững.",
+     "example": {
+      "en": "Our family weathered the storm.",
+      "vi": "Gia đình tôi đã trụ vững qua sóng gió.",
+      "grammar": {
+       "structure": "Quá khứ đơn, cụm cố định",
+       "points": [
+        "family: gia đình",
+        "storm: cơn bão"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "help + ai + weather the storm",
+     "note": "Giúp ai trụ vững.",
+     "example": {
+      "en": "Savings helped us weather the storm.",
+      "vi": "Tiền tiết kiệm giúp tụi tôi trụ vững.",
+      "grammar": {
+       "structure": "Help + tân ngữ + động từ nguyên mẫu",
+       "points": [
+        "savings: tiền tiết kiệm",
+        "helped: đã giúp"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Weather ở đây là động từ. Hay nói về công ty, hôn nhân, kinh tế."
+   ],
+   "commonMistakes": [
+    "Viết “whether the storm”. Đúng là weather."
+   ],
+   "contrasts": [
+    {
+     "phrase": "under the weather",
+     "difference": "Under the weather là không khoẻ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "ride it out",
+     "nuance": "Gắng chịu cho qua."
+    },
+    {
+     "phrase": "pull through",
+     "nuance": "Vượt qua được."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fall apart",
+     "nuance": "Sụp đổ."
+    },
+    {
+     "phrase": "give up",
+     "nuance": "Bỏ cuộc."
+    }
+   ],
+   "collocations": [
+    "weather the storm",
+    "help us weather the storm",
+    "weather the storm together",
+    "weather the financial storm"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "weathers the storm",
+    "weathered the storm",
+    "weathering the storm"
+   ],
+   "grammarNote": "Ngoại động từ, tân ngữ thường là the storm. Có thể thêm tính từ: the financial storm."
+  },
+  "examples": [
+   {
+    "en": "Our tent didn't weather the storm, but the neighbor's tree has a nice new hat.",
+    "vi": "Cái lều của tụi tôi không trụ nổi cơn bão, mà cái cây hàng xóm có nón mới đẹp.",
+    "grammar": {
+     "structure": "Quá khứ đơn phủ định, but + mệnh đề",
+     "points": [
+      "tent: cái lều",
+      "tree: cái cây"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa weathered the storm with soup, cards, and terrible singing.",
+    "vi": "Ông trụ qua cơn bão nhờ súp, bài tây và giọng hát dở tệ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + liệt kê",
+     "points": [
+      "soup: súp",
+      "terrible: tệ"
+     ]
+    }
+   },
+   {
+    "en": "The snowman weathered the storm and then lost to a sunny Tuesday.",
+    "vi": "Người tuyết trụ qua cơn bão rồi thua một ngày thứ ba nắng đẹp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "snowman: người tuyết",
+      "sunny: nắng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We can weather the storm if nobody eats the emergency cookies.",
+    "vi": "Mình trụ được nếu không ai ăn bánh quy dự phòng.",
+    "grammar": {
+     "structure": "Can + động từ, câu điều kiện với if",
+     "points": [
+      "nobody: không ai",
+      "emergency: khẩn cấp"
+     ]
+    }
+   },
+   {
+    "en": "My umbrella promised to weather the storm and then turned inside out.",
+    "vi": "Cây dù của tôi hứa sẽ trụ qua cơn bão rồi lật ngược ra.",
+    "grammar": {
+     "structure": "Quá khứ đơn, promise + to",
+     "points": [
+      "umbrella: cây dù",
+      "inside: bên trong"
+     ]
+    }
+   },
+   {
+    "en": "Are we weathering the storm, or did the boat just burp?",
+    "vi": "Mình đang trụ qua bão, hay chiếc thuyền vừa ợ?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, or + câu hỏi",
+     "points": [
+      "boat: chiếc thuyền",
+      "burp: ợ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng chủ tiệm",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "No customers again today.",
+      "vi": "Hôm nay lại không có khách."
+     },
+     {
+      "speaker": "B",
+      "en": "We'll weather the storm, honey.",
+      "vi": "Mình sẽ trụ được mà, anh."
+     },
+     {
+      "speaker": "A",
+      "en": "How?",
+      "vi": "Bằng cách nào?"
+     },
+     {
+      "speaker": "B",
+      "en": "Well, we have four hundred muffins and two mouths.",
+      "vi": "Thì mình có bốn trăm cái muffin và hai cái miệng."
+     }
+    ],
+    "grammar": {
+     "structure": "Tiệm bánh vắng khách",
+     "points": [
+      "muffins: bánh muffin",
+      "customers: khách hàng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The company survived the hard times.",
+     "hint": "Dùng The company.",
+     "sampleAnswer": "The company weathered the storm."
+    },
+    {
+     "prompt": "Good friends help you get through tough periods.",
+     "hint": "Dùng Good friends help you.",
+     "sampleAnswer": "Good friends help you weather the storm."
+    },
+    {
+     "prompt": "They're surviving a difficult year together.",
+     "hint": "Dùng They're, together.",
+     "sampleAnswer": "They're weathering the storm together."
+    }
+   ],
+   "sampleSentences": [
+    "Small shops are trying to weather the storm.",
+    "If we cut costs now, we can weather the storm."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1466,
+  "phrase": "put something on ice",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pʊt ˈsʌmθɪŋ ɑn aɪs/",
+   "ipaTokens": [
+    {
+     "word": "put",
+     "ipa": "pʊt"
+    },
+    {
+     "word": "something",
+     "ipa": "ˈsʌmθɪŋ"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    },
+    {
+     "word": "ice",
+     "ipa": "aɪs"
+    }
+   ],
+   "stressNote": "Nhấn vào ice."
+  },
+  "meanings": [
+   {
+    "vi": "Tạm hoãn, tạm gác lại kế hoạch",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ướp lạnh đồ ăn, thức uống trong đá",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Thùng đá đầy ắp, chai nước ngọt nằm lút cổ.",
+   "usagePatterns": [
+    {
+     "pattern": "put + kế hoạch + on ice",
+     "note": "Tạm gác lại.",
+     "example": {
+      "en": "They put the project on ice.",
+      "vi": "Họ tạm gác dự án lại.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "project: dự án",
+        "ice: đá"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be put on ice until",
+     "note": "Bị hoãn tới.",
+     "example": {
+      "en": "The sale was put on ice until May.",
+      "vi": "Vụ mua bán bị hoãn tới tháng Năm.",
+      "grammar": {
+       "structure": "Quá khứ đơn, bị động",
+       "points": [
+        "sale: vụ mua bán",
+        "until: cho tới"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "put the drinks on ice",
+     "note": "Ướp lạnh đồ uống.",
+     "example": {
+      "en": "Put the drinks on ice.",
+      "vi": "Ướp đồ uống trong đá đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, tân ngữ đứng giữa",
+       "points": [
+        "drinks: đồ uống",
+        "put: đặt, để"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hoãn chứ chưa huỷ. Hay gặp trong báo chí, công sở.",
+    "Cũng dùng khi chườm đá chỗ đau: put ice on it."
+   ],
+   "commonMistakes": [
+    "Nói “put in ice the plan”. Kế hoạch đứng giữa: put the plan on ice."
+   ],
+   "contrasts": [
+    {
+     "phrase": "break the ice",
+     "difference": "Break the ice là phá bầu không khí ngại ngùng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "put on hold",
+     "nuance": "Tạm hoãn."
+    },
+    {
+     "phrase": "chill",
+     "nuance": "Làm lạnh."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "move forward with",
+     "nuance": "Tiến hành tiếp."
+    },
+    {
+     "phrase": "warm up",
+     "nuance": "Hâm nóng."
+    }
+   ],
+   "collocations": [
+    "put the plan on ice",
+    "put the deal on ice",
+    "put the champagne on ice",
+    "put your ankle on ice"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "on ice",
+    "puts it on ice",
+    "put it on ice",
+    "putting it on ice"
+   ],
+   "grammarNote": "Tân ngữ đứng giữa put và on ice. Quá khứ vẫn là put."
+  },
+  "examples": [
+   {
+    "en": "Mom put my dream of owning a llama on ice.",
+    "vi": "Mẹ tạm gác ước mơ nuôi lạc đà không bướu của tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, of + V-ing",
+     "points": [
+      "dream: ước mơ",
+      "owning: sở hữu"
+     ]
+    }
+   },
+   {
+    "en": "We put the lemonade on ice, and a penguin asked for the address.",
+    "vi": "Tụi tôi ướp lạnh nước chanh, và một con chim cánh cụt hỏi xin địa chỉ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "lemonade: nước chanh",
+      "penguin: chim cánh cụt"
+     ]
+    }
+   },
+   {
+    "en": "The wedding is on ice, and so is the groom, because he fell at the rink.",
+    "vi": "Đám cưới bị hoãn, chú rể thì nằm trên đá, vì anh té ở sân băng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, đảo ngữ với so",
+     "points": [
+      "groom: chú rể",
+      "rink: sân băng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad put his diet on ice, right next to the ice cream.",
+    "vi": "Bố tạm gác kế hoạch ăn kiêng, ngay cạnh hũ kem.",
+    "grammar": {
+     "structure": "Quá khứ đơn, next to + danh từ",
+     "points": [
+      "diet: chế độ ăn kiêng",
+      "cream: kem"
+     ]
+    }
+   },
+   {
+    "en": "They put the volcano project on ice, and now nothing works.",
+    "vi": "Họ gác dự án núi lửa vô đá, và giờ chẳng có gì chạy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "volcano: núi lửa",
+      "nothing: không gì cả"
+     ]
+    }
+   },
+   {
+    "en": "Did you put the shrimp on ice, or are they on vacation?",
+    "vi": "Bạn ướp đá tôm chưa, hay tụi nó đi nghỉ mát rồi?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "shrimp: tôm",
+      "vacation: kỳ nghỉ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you put the soda on ice?",
+      "vi": "Anh ướp lạnh nước ngọt chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes, it's in the bathtub.",
+      "vi": "Rồi, trong bồn tắm."
+     },
+     {
+      "speaker": "A",
+      "en": "Great. Where's your mother?",
+      "vi": "Tốt. Mẹ anh đâu?"
+     },
+     {
+      "speaker": "B",
+      "en": "Also in the bathtub. She was there first.",
+      "vi": "Cũng trong bồn tắm. Mẹ vô đó trước mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Chuẩn bị tiệc",
+     "points": [
+      "soda: nước ngọt",
+      "bathtub: bồn tắm"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The city delayed the plan because of money.",
+     "hint": "Dùng The city, because of money.",
+     "sampleAnswer": "The city put the plan on ice because of money."
+    },
+    {
+     "prompt": "Chill the champagne before the guests come.",
+     "hint": "Dùng Put, before the guests come.",
+     "sampleAnswer": "Put the champagne on ice before the guests come."
+    },
+    {
+     "prompt": "We've postponed the trip for now.",
+     "hint": "Dùng We've, for now.",
+     "sampleAnswer": "We've put the trip on ice for now."
+    }
+   ],
+   "sampleSentences": [
+    "The studio put the movie on ice after the strike.",
+    "There's plenty of beer on ice in the back yard."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1467,
+  "phrase": "snowed under",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/snoʊd ˈʌndər/",
+   "ipaTokens": [
+    {
+     "word": "snowed",
+     "ipa": "snoʊd"
+    },
+    {
+     "word": "under",
+     "ipa": "ˈʌndər"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của under."
+  },
+  "meanings": [
+   {
+    "vi": "Ngập đầu trong công việc, quá tải",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Giấy tờ rơi như tuyết, chỉ còn thấy bàn tay vẫy.",
+   "usagePatterns": [
+    {
+     "pattern": "be snowed under with + việc",
+     "note": "Ngập trong việc.",
+     "example": {
+      "en": "I'm snowed under with work.",
+      "vi": "Tôi đang ngập đầu trong công việc.",
+      "grammar": {
+       "structure": "Hiện tại đơn với be, with + danh từ",
+       "points": [
+        "work: công việc",
+        "under: bên dưới"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "completely snowed under",
+     "note": "Ngập đầu hoàn toàn.",
+     "example": {
+      "en": "She's completely snowed under this week.",
+      "vi": "Tuần này cô ấy ngập đầu ngập cổ.",
+      "grammar": {
+       "structure": "Hiện tại đơn, trạng từ mức độ",
+       "points": [
+        "week: tuần",
+        "completely: hoàn toàn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay dùng để từ chối khéo. Người Mỹ cũng hay nói swamped."
+   ],
+   "commonMistakes": [
+    "Nói “I'm snowing under”. Luôn dùng dạng snowed under."
+   ],
+   "contrasts": [
+    {
+     "phrase": "snowed in",
+     "difference": "Snowed in là kẹt trong nhà vì tuyết."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "swamped",
+     "nuance": "Ngập việc."
+    },
+    {
+     "phrase": "up to my ears in work",
+     "nuance": "Việc ngập tới tai."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "have a light week",
+     "nuance": "Tuần nhẹ việc."
+    },
+    {
+     "phrase": "all caught up",
+     "nuance": "Làm xong hết việc."
+    }
+   ],
+   "collocations": [
+    "snowed under with work",
+    "completely snowed under",
+    "snowed under at the office",
+    "a bit snowed under"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Dùng với be hoặc feel, get. Không dùng thể chủ động."
+  },
+  "examples": [
+   {
+    "en": "The weatherman is snowed under with calls about the sun.",
+    "vi": "Anh dự báo thời tiết ngập đầu với các cuộc gọi hỏi về mặt trời.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "calls: cuộc gọi",
+      "sun: mặt trời"
+     ]
+    }
+   },
+   {
+    "en": "Santa is snowed under in December and unemployed by New Year's.",
+    "vi": "Ông già Noel ngập việc trong tháng Mười Hai và thất nghiệp khi sang năm mới.",
+    "grammar": {
+     "structure": "Hiện tại đơn, in + tháng",
+     "points": [
+      "December: tháng Mười Hai",
+      "unemployed: thất nghiệp"
+     ]
+    }
+   },
+   {
+    "en": "I was so snowed under that I scheduled a sneeze for Friday.",
+    "vi": "Tôi ngập việc tới mức phải xếp lịch hắt hơi vào thứ sáu.",
+    "grammar": {
+     "structure": "So + tính từ + that, quá khứ đơn",
+     "points": [
+      "scheduled: đã xếp lịch",
+      "sneeze: cái hắt hơi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad says he's snowed under, but we can see the video game.",
+    "vi": "Bố nói bố ngập việc, mà tụi tôi thấy trò chơi điện tử.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "game: trò chơi",
+      "see: thấy"
+     ]
+    }
+   },
+   {
+    "en": "The tooth fairy was snowed under after the hockey game.",
+    "vi": "Bà tiên răng ngập việc sau trận khúc côn cầu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, after + danh từ",
+     "points": [
+      "tooth: cái răng",
+      "hockey: khúc côn cầu"
+     ]
+    }
+   },
+   {
+    "en": "Are you snowed under, or is that a fort made of paper?",
+    "vi": "Bạn đang ngập việc, hay đó là pháo đài bằng giấy?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "fort: pháo đài",
+      "paper: giấy"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Lunch?",
+      "vi": "Ăn trưa không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Can't. I'm snowed under with these folders.",
+      "vi": "Không được. Tôi ngập trong đống hồ sơ này."
+     },
+     {
+      "speaker": "A",
+      "en": "I'm getting burritos.",
+      "vi": "Tôi đi mua burrito đó."
+     },
+     {
+      "speaker": "B",
+      "en": "Dig me out. I'll come.",
+      "vi": "Đào tôi ra đi. Tôi đi với."
+     }
+    ],
+    "grammar": {
+     "structure": "Gần giờ trưa",
+     "points": [
+      "folders: hồ sơ",
+      "burrito: bánh cuốn Mexico"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I have far too much homework right now.",
+     "hint": "Dùng I'm, with homework right now.",
+     "sampleAnswer": "I'm snowed under with homework right now."
+    },
+    {
+     "prompt": "The office was extremely busy with orders.",
+     "hint": "Dùng The office was, with orders.",
+     "sampleAnswer": "The office was snowed under with orders."
+    },
+    {
+     "prompt": "Sorry I didn't call, I had too much work.",
+     "hint": "Dùng Sorry I didn't call, I was.",
+     "sampleAnswer": "Sorry I didn't call, I was snowed under."
+    }
+   ],
+   "sampleSentences": [
+    "We get snowed under every year at tax time.",
+    "Can it wait until Monday? I'm a little snowed under."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1474,
+  "phrase": "a piece of the pie",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ə pis əv ðə paɪ/",
+   "ipaTokens": [
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "piece",
+     "ipa": "pis"
+    },
+    {
+     "word": "of",
+     "ipa": "əv"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "pie",
+     "ipa": "paɪ"
+    }
+   ],
+   "stressNote": "Nhấn vào piece và pie."
+  },
+  "meanings": [
+   {
+    "vi": "Một phần lợi ích, lợi nhuận hay thị phần",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cái bánh để giữa bàn, ai cũng cầm sẵn nĩa.",
+   "usagePatterns": [
+    {
+     "pattern": "want a piece of the pie",
+     "note": "Muốn được chia phần.",
+     "example": {
+      "en": "Everybody wants a piece of the pie.",
+      "vi": "Ai cũng muốn được chia phần.",
+      "grammar": {
+       "structure": "Hiện tại đơn, tân ngữ trực tiếp",
+       "points": [
+        "everybody: mọi người",
+        "piece: miếng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "get a bigger piece of the pie",
+     "note": "Được phần lớn hơn.",
+     "example": {
+      "en": "We got a bigger piece of the pie.",
+      "vi": "Tụi tôi được chia phần lớn hơn.",
+      "grammar": {
+       "structure": "Quá khứ đơn, so sánh hơn",
+       "points": [
+        "bigger: lớn hơn",
+        "got: đã được"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay nói về tiền bạc, kinh doanh. Cũng nói a slice of the pie."
+   ],
+   "commonMistakes": [
+    "Nói “a piece of cake” với nghĩa này. Piece of cake là việc dễ ợt."
+   ],
+   "contrasts": [
+    {
+     "phrase": "easy as pie",
+     "difference": "Easy as pie là dễ như ăn bánh."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "a cut",
+     "nuance": "Phần chia."
+    },
+    {
+     "phrase": "a share of the profits",
+     "nuance": "Phần lợi nhuận."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "get left out",
+     "nuance": "Bị gạt ra ngoài."
+    },
+    {
+     "phrase": "come away empty-handed",
+     "nuance": "Ra về tay trắng."
+    }
+   ],
+   "collocations": [
+    "a piece of the pie",
+    "want a piece of the pie",
+    "a bigger piece of the pie",
+    "fight for a piece of the pie"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "piece of the pie"
+   ],
+   "grammarNote": "Danh từ. Đi với want, get, fight for."
+  },
+  "examples": [
+   {
+    "en": "Everyone wants a piece of the pie, but nobody wants to wash the pan.",
+    "vi": "Ai cũng muốn được chia phần, mà không ai muốn rửa khuôn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "wash: rửa",
+      "pan: cái chảo, khuôn"
+     ]
+    }
+   },
+   {
+    "en": "The pirates fought over a piece of the pie and forgot the gold.",
+    "vi": "Mấy tên cướp biển giành phần bánh và quên luôn vàng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "pirates: cướp biển",
+      "gold: vàng"
+     ]
+    }
+   },
+   {
+    "en": "My lawyer got a piece of the pie, the plate, and the bakery.",
+    "vi": "Luật sư của tôi được chia phần, lấy luôn cái dĩa và tiệm bánh.",
+    "grammar": {
+     "structure": "Quá khứ đơn, liệt kê",
+     "points": [
+      "lawyer: luật sư",
+      "plate: cái dĩa"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The dog doesn't understand business, but he wants a piece of the pie.",
+    "vi": "Con chó không hiểu kinh doanh, nhưng nó muốn được chia phần.",
+    "grammar": {
+     "structure": "Hiện tại đơn phủ định, but + mệnh đề",
+     "points": [
+      "business: kinh doanh",
+      "understand: hiểu"
+     ]
+    }
+   },
+   {
+    "en": "Grandma gave herself the biggest piece of the pie for legal reasons.",
+    "vi": "Bà tự chia cho mình phần lớn nhất vì lý do pháp lý.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so sánh nhất",
+     "points": [
+      "biggest: lớn nhất",
+      "reasons: lý do"
+     ]
+    }
+   },
+   {
+    "en": "Do I get a piece of the pie, or just the fork?",
+    "vi": "Tôi có được chia phần không, hay chỉ được cái nĩa?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, or + danh từ",
+     "points": [
+      "fork: cái nĩa",
+      "just: chỉ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "We made ten dollars! I want my piece of the pie.",
+      "vi": "Mình kiếm được mười đô! Em muốn phần của em."
+     },
+     {
+      "speaker": "B",
+      "en": "You get five percent.",
+      "vi": "Em được năm phần trăm."
+     },
+     {
+      "speaker": "A",
+      "en": "I squeezed all the lemons!",
+      "vi": "Em vắt hết chanh đó!"
+     },
+     {
+      "speaker": "B",
+      "en": "Into my eye, Timmy.",
+      "vi": "Vô mắt anh đó, Timmy."
+     }
+    ],
+    "grammar": {
+     "structure": "Bán nước chanh",
+     "points": [
+      "lemons: chanh",
+      "percent: phần trăm"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The workers want some of the profits too.",
+     "hint": "Dùng The workers want, too.",
+     "sampleAnswer": "The workers want a piece of the pie too."
+    },
+    {
+     "prompt": "Three companies are fighting for part of the market.",
+     "hint": "Dùng Three companies are fighting for.",
+     "sampleAnswer": "Three companies are fighting for a piece of the pie."
+    },
+    {
+     "prompt": "Investors expect a larger share.",
+     "hint": "Dùng Investors expect, bigger.",
+     "sampleAnswer": "Investors expect a bigger piece of the pie."
+    }
+   ],
+   "sampleSentences": [
+    "Online stores keep taking a bigger piece of the pie.",
+    "There's enough money here for everyone to get a piece of the pie."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1477,
+  "phrase": "grasp at straws",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡræsp æt strɔz/",
+   "ipaTokens": [
+    {
+     "word": "grasp",
+     "ipa": "ɡræsp"
+    },
+    {
+     "word": "at",
+     "ipa": "æt"
+    },
+    {
+     "word": "straws",
+     "ipa": "strɔz"
+    }
+   ],
+   "stressNote": "Nhấn vào grasp và straws."
+  },
+  "meanings": [
+   {
+    "vi": "Cố bám víu vào hy vọng mong manh",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Người sắp chìm chụp lấy mấy cọng rơm trôi trên mặt nước.",
+   "usagePatterns": [
+    {
+     "pattern": "be grasping at straws",
+     "note": "Bám víu.",
+     "example": {
+      "en": "The police were grasping at straws.",
+      "vi": "Cảnh sát chỉ đang bám víu vào manh mối mong manh.",
+      "grammar": {
+       "structure": "Quá khứ tiếp diễn, at + danh từ",
+       "points": [
+        "police: cảnh sát",
+        "straws: cọng rơm"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "it's like grasping at straws",
+     "note": "Như bám víu.",
+     "example": {
+      "en": "It feels like grasping at straws.",
+      "vi": "Cảm giác như bám víu vào hy vọng mong manh.",
+      "grammar": {
+       "structure": "Feel like + V-ing",
+       "points": [
+        "feels: cảm thấy",
+        "like: như"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng khi lý lẽ hay cách cứu vãn quá yếu. Cũng nói clutch at straws."
+   ],
+   "commonMistakes": [
+    "Nói “grasp the straws”. Cần at: grasp at straws."
+   ],
+   "contrasts": [
+    {
+     "phrase": "the last straw",
+     "difference": "The last straw là giọt nước tràn ly."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "cling to false hope",
+     "nuance": "Bám vào hy vọng hão."
+    },
+    {
+     "phrase": "make a desperate attempt",
+     "nuance": "Cố một cách tuyệt vọng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "have solid proof",
+     "nuance": "Có bằng chứng chắc chắn."
+    },
+    {
+     "phrase": "face reality",
+     "nuance": "Đối diện thực tế."
+    }
+   ],
+   "collocations": [
+    "grasping at straws",
+    "you're just grasping at straws",
+    "a man grasping at straws"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "grasps at straws",
+    "grasped at straws",
+    "grasping at straws"
+   ],
+   "grammarNote": "Thường ở thể tiếp diễn. Straws luôn số nhiều."
+  },
+  "examples": [
+   {
+    "en": "The scarecrow was grasping at straws and found his own elbow.",
+    "vi": "Con bù nhìn chụp mấy cọng rơm và chụp trúng cùi chỏ của nó.",
+    "grammar": {
+     "structure": "Quá khứ tiếp diễn, quá khứ đơn",
+     "points": [
+      "elbow: cùi chỏ",
+      "found: đã tìm thấy"
+     ]
+    }
+   },
+   {
+    "en": "My excuse involved a whale, so yes, I was grasping at straws.",
+    "vi": "Lý do của tôi có một con cá voi, nên đúng, tôi đang bám víu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "excuse: lý do",
+      "whale: cá voi"
+     ]
+    }
+   },
+   {
+    "en": "Dad grasped at straws and blamed the empty fridge on the moon.",
+    "vi": "Bố bám víu lung tung và đổ lỗi tủ lạnh trống cho mặt trăng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, blame + tân ngữ + on",
+     "points": [
+      "fridge: tủ lạnh",
+      "empty: trống"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The juice box detective is always grasping at straws.",
+    "vi": "Thám tử hộp nước trái cây lúc nào cũng chụp ống hút.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, trạng từ always",
+     "points": [
+      "juice: nước trái cây",
+      "detective: thám tử"
+     ]
+    }
+   },
+   {
+    "en": "When he said the goldfish was his alibi, he was grasping at straws.",
+    "vi": "Khi anh ta nói con cá vàng làm chứng cho mình, anh ta đang bám víu.",
+    "grammar": {
+     "structure": "Mệnh đề when, quá khứ tiếp diễn",
+     "points": [
+      "goldfish: cá vàng",
+      "alibi: chứng cứ ngoại phạm"
+     ]
+    }
+   },
+   {
+    "en": "Are we grasping at straws, or could the cat really be guilty?",
+    "vi": "Mình đang bám víu, hay con mèo thật sự có tội?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, or + câu hỏi",
+     "points": [
+      "guilty: có tội",
+      "really: thật sự"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "She sent me a thumbs up. We're soulmates.",
+      "vi": "Cô ấy gửi mình ngón cái. Tụi mình là tri kỷ."
+     },
+     {
+      "speaker": "B",
+      "en": "You're grasping at straws.",
+      "vi": "Bạn đang bám víu đó."
+     },
+     {
+      "speaker": "A",
+      "en": "It was a very warm thumb.",
+      "vi": "Ngón cái đó ấm áp lắm."
+     },
+     {
+      "speaker": "B",
+      "en": "It was a reply to \"I'm at the dentist.\"",
+      "vi": "Đó là trả lời câu “Mình đang ở nha sĩ” mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Đọc tin nhắn",
+     "points": [
+      "thumb: ngón cái",
+      "soulmates: tri kỷ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The lawyer had no real arguments left.",
+     "hint": "Dùng The lawyer was.",
+     "sampleAnswer": "The lawyer was grasping at straws."
+    },
+    {
+     "prompt": "You have no proof, only weak guesses.",
+     "hint": "Dùng You have no proof, you're just.",
+     "sampleAnswer": "You have no proof, you're just grasping at straws."
+    },
+    {
+     "prompt": "The team tried anything, however hopeless, to win.",
+     "hint": "Dùng The team, to win.",
+     "sampleAnswer": "The team grasped at straws to win."
+    }
+   ],
+   "sampleSentences": [
+    "I may be grasping at straws, but let's call one more hospital.",
+    "With no evidence, they were left grasping at straws."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1478,
+  "phrase": "hit below the belt",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Xin lỗi, cãi nhau, làm hoà",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/hɪt bɪˈloʊ ðə bɛlt/",
+   "ipaTokens": [
+    {
+     "word": "hit",
+     "ipa": "hɪt"
+    },
+    {
+     "word": "below",
+     "ipa": "bɪˈloʊ"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "belt",
+     "ipa": "bɛlt"
+    }
+   ],
+   "stressNote": "Nhấn vào hit và belt."
+  },
+  "meanings": [
+   {
+    "vi": "Chơi xấu, tấn công hèn hạ, bất công",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Võ sĩ đấm xuống dưới thắt lưng, cả khán đài la ó.",
+   "usagePatterns": [
+    {
+     "pattern": "hit below the belt",
+     "note": "Chơi xấu.",
+     "example": {
+      "en": "You hit below the belt with that joke.",
+      "vi": "Câu đùa đó của bạn chơi xấu quá.",
+      "grammar": {
+       "structure": "Quá khứ đơn, with + danh từ",
+       "points": [
+        "joke: câu đùa",
+        "belt: thắt lưng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "that's below the belt",
+     "note": "Vậy là quá đáng.",
+     "example": {
+      "en": "That's below the belt, Karen.",
+      "vi": "Nói vậy quá đáng đó, Karen.",
+      "grammar": {
+       "structure": "Hiện tại đơn với be, cụm giới từ",
+       "points": [
+        "below: bên dưới",
+        "that: điều đó"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Gốc từ quyền Anh. Hay nói khi ai đem chuyện riêng ra công kích."
+   ],
+   "commonMistakes": [
+    "Nói “hit under the belt”. Cụm cố định là below the belt."
+   ],
+   "contrasts": [
+    {
+     "phrase": "tighten your belt",
+     "difference": "Tighten your belt là thắt chặt chi tiêu."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "play dirty",
+     "nuance": "Chơi bẩn."
+    },
+    {
+     "phrase": "take a cheap shot",
+     "nuance": "Công kích hèn hạ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fight fair",
+     "nuance": "Đấu công bằng."
+    },
+    {
+     "phrase": "take the high road",
+     "nuance": "Cư xử cao thượng."
+    }
+   ],
+   "collocations": [
+    "hit below the belt",
+    "that's below the belt",
+    "a comment below the belt",
+    "a little below the belt"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "below the belt"
+   ],
+   "grammarNote": "Hit giữ nguyên ở quá khứ. Hay rút gọn: below the belt."
+  },
+  "examples": [
+   {
+    "en": "She called my dancing legal evidence, and that hit below the belt.",
+    "vi": "Cô ấy gọi điệu nhảy của tôi là tang chứng, chơi xấu thật.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "dancing: điệu nhảy",
+      "evidence: bằng chứng"
+     ]
+    }
+   },
+   {
+    "en": "The burrito hit below the belt about an hour after lunch.",
+    "vi": "Cái burrito chơi xấu tôi khoảng một tiếng sau bữa trưa.",
+    "grammar": {
+     "structure": "Quá khứ đơn, after + danh từ",
+     "points": [
+      "hour: giờ",
+      "lunch: bữa trưa"
+     ]
+    }
+   },
+   {
+    "en": "My sister hit below the belt by bringing baby pictures to my date.",
+    "vi": "Chị tôi chơi xấu khi đem hình hồi nhỏ của tôi tới buổi hẹn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + V-ing",
+     "points": [
+      "sister: chị em gái",
+      "pictures: hình ảnh"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandpa wears his pants so high that nothing hits below the belt.",
+    "vi": "Ông mặc quần cao tới mức chẳng có gì trúng dưới thắt lưng.",
+    "grammar": {
+     "structure": "So + trạng từ + that, hiện tại đơn",
+     "points": [
+      "pants: quần",
+      "high: cao"
+     ]
+    }
+   },
+   {
+    "en": "The scale hit below the belt before I even had coffee.",
+    "vi": "Cái cân chơi xấu tôi khi tôi còn chưa kịp uống cà phê.",
+    "grammar": {
+     "structure": "Quá khứ đơn, before + mệnh đề",
+     "points": [
+      "scale: cái cân",
+      "coffee: cà phê"
+     ]
+    }
+   },
+   {
+    "en": "Was that below the belt, or is he just very short?",
+    "vi": "Vậy là chơi xấu, hay tại anh ấy lùn quá?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ với be, or + câu hỏi",
+     "points": [
+      "short: thấp, lùn",
+      "very: rất"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You still sleep with a blanket named Gary!",
+      "vi": "Anh vẫn ngủ với cái mền tên Gary!"
+     },
+     {
+      "speaker": "B",
+      "en": "That's below the belt!",
+      "vi": "Nói vậy là chơi xấu!"
+     },
+     {
+      "speaker": "A",
+      "en": "Sorry. That was low.",
+      "vi": "Xin lỗi. Vậy hèn thật."
+     },
+     {
+      "speaker": "B",
+      "en": "Tell Gary, not me. He's crying.",
+      "vi": "Xin lỗi Gary kìa, đâu phải anh. Nó đang khóc."
+     }
+    ],
+    "grammar": {
+     "structure": "Đang cãi nhau",
+     "points": [
+      "blanket: cái mền",
+      "low: hèn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "It was unfair to mention her divorce.",
+     "hint": "Dùng Mentioning her divorce was.",
+     "sampleAnswer": "Mentioning her divorce was below the belt."
+    },
+    {
+     "prompt": "In the debate, he attacked his rival's family unfairly.",
+     "hint": "Dùng In the debate, he, with comments about his rival's family.",
+     "sampleAnswer": "In the debate, he hit below the belt with comments about his rival's family."
+    },
+    {
+     "prompt": "Let's argue, but let's keep it fair.",
+     "hint": "Dùng Let's argue, but let's not.",
+     "sampleAnswer": "Let's argue, but let's not hit below the belt."
+    }
+   ],
+   "sampleSentences": [
+    "I was angry, but I shouldn't have hit below the belt.",
+    "Jokes about his weight are below the belt."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1484,
+  "phrase": "throw someone a curveball",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/θroʊ ˈsʌmˌwʌn ə ˈkɝvˌbɔl/",
+   "ipaTokens": [
+    {
+     "word": "throw",
+     "ipa": "θroʊ"
+    },
+    {
+     "word": "someone",
+     "ipa": "ˈsʌmˌwʌn"
+    },
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "curveball",
+     "ipa": "ˈkɝvˌbɔl"
+    }
+   ],
+   "stressNote": "Nhấn vào throw và âm đầu của từ cuối."
+  },
+  "meanings": [
+   {
+    "vi": "Khiến ai đó bất ngờ, trở tay không kịp",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Quả bóng đang bay thẳng bỗng bẻ cong, gậy vung vào khoảng không.",
+   "usagePatterns": [
+    {
+     "pattern": "throw + ai + a curveball",
+     "note": "Làm ai trở tay không kịp.",
+     "example": {
+      "en": "The last question threw me a curveball.",
+      "vi": "Câu hỏi cuối làm tôi trở tay không kịp.",
+      "grammar": {
+       "structure": "Quá khứ đơn, hai tân ngữ",
+       "points": [
+        "question: câu hỏi",
+        "last: cuối"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "life throws you curveballs",
+     "note": "Đời hay có bất ngờ.",
+     "example": {
+      "en": "Life throws you curveballs sometimes.",
+      "vi": "Đời đôi khi đưa tới những chuyện bất ngờ.",
+      "grammar": {
+       "structure": "Hiện tại đơn, hai tân ngữ",
+       "points": [
+        "life: cuộc đời",
+        "sometimes: đôi khi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Gốc từ bóng chày. Thường là chuyện khó, hiếm khi là tin vui."
+   ],
+   "commonMistakes": [
+    "Nói “throw a curveball me”. Người đứng trước: “throw me a curveball”."
+   ],
+   "contrasts": [
+    {
+     "phrase": "throw a fit",
+     "difference": "Throw a fit là nổi cơn tam bành."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "catch someone off guard",
+     "nuance": "Làm ai bất ngờ."
+    },
+    {
+     "phrase": "blindside",
+     "nuance": "Đánh úp bất ngờ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "give someone a heads-up",
+     "nuance": "Báo trước cho ai."
+    },
+    {
+     "phrase": "go as planned",
+     "nuance": "Đúng như kế hoạch."
+    }
+   ],
+   "collocations": [
+    "throw me a curveball",
+    "life throws you a curveball",
+    "that was a real curveball"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "a curveball",
+    "curveballs"
+   ],
+   "grammarNote": "Hai tân ngữ: người trước, “a curveball” sau. Quá khứ threw."
+  },
+  "examples": [
+   {
+    "en": "My toddler threw me a curveball by asking who married the moon.",
+    "vi": "Đứa nhỏ làm tôi trở tay không kịp khi hỏi ai cưới mặt trăng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + V-ing",
+     "points": [
+      "married: đã cưới",
+      "moon: mặt trăng"
+     ]
+    }
+   },
+   {
+    "en": "The chef threw us a curveball: the dessert was a potato.",
+    "vi": "Đầu bếp làm tụi tôi bất ngờ: món tráng miệng là củ khoai tây.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai tân ngữ",
+     "points": [
+      "dessert: món tráng miệng",
+      "potato: khoai tây"
+     ]
+    }
+   },
+   {
+    "en": "Grandma threw the priest a curveball and answered, \"Maybe.\"",
+    "vi": "Bà làm ông cha xứ trở tay không kịp khi trả lời “Có thể”.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "priest: cha xứ",
+      "answered: đã trả lời"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The weather threw the picnic a curveball, and the ants brought umbrellas.",
+    "vi": "Thời tiết gây bất ngờ cho buổi dã ngoại, và lũ kiến đem theo dù.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "picnic: dã ngoại",
+      "ants: con kiến"
+     ]
+    }
+   },
+   {
+    "en": "Every time I relax, my car throws me a curveball and a wheel.",
+    "vi": "Cứ lúc tôi thảnh thơi, xe tôi lại gây bất ngờ và văng một cái bánh.",
+    "grammar": {
+     "structure": "Hiện tại đơn, every time + mệnh đề",
+     "points": [
+      "relax: thư giãn",
+      "wheel: bánh xe"
+     ]
+    }
+   },
+   {
+    "en": "Is life throwing you a curveball, or did you park on the tracks again?",
+    "vi": "Đời đang gây bất ngờ cho bạn, hay bạn lại đậu xe trên đường ray?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, or + câu hỏi",
+     "points": [
+      "tracks: đường ray",
+      "again: lại"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How was the interview?",
+      "vi": "Buổi phỏng vấn sao rồi?"
+     },
+     {
+      "speaker": "B",
+      "en": "They threw me a curveball.",
+      "vi": "Họ làm mình trở tay không kịp."
+     },
+     {
+      "speaker": "A",
+      "en": "Like \"What animal would you be?\"",
+      "vi": "Kiểu như “Bạn muốn làm con vật nào?” hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "No, like \"Why are you holding our stapler?\"",
+      "vi": "Không, kiểu “Sao bạn cầm đồ bấm giấy của tụi tôi?”"
+     }
+    ],
+    "grammar": {
+     "structure": "Sau buổi phỏng vấn",
+     "points": [
+      "animal: con vật",
+      "stapler: đồ bấm giấy"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The boss surprised us with a new deadline.",
+     "hint": "Dùng The boss, with a new deadline.",
+     "sampleAnswer": "The boss threw us a curveball with a new deadline."
+    },
+    {
+     "prompt": "You never know when something unexpected will happen in life.",
+     "hint": "Dùng You never know when life will.",
+     "sampleAnswer": "You never know when life will throw you a curveball."
+    },
+    {
+     "prompt": "Her question caught him completely by surprise.",
+     "hint": "Dùng Her question.",
+     "sampleAnswer": "Her question threw him a curveball."
+    }
+   ],
+   "sampleSentences": [
+    "The flight change threw everyone a curveball.",
+    "Just when things were calm, my landlord threw me a curveball."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1485,
+  "phrase": "full-court press",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/fʊl kɔrt prɛs/",
+   "ipaTokens": [
+    {
+     "word": "full",
+     "ipa": "fʊl"
+    },
+    {
+     "word": "court",
+     "ipa": "kɔrt"
+    },
+    {
+     "word": "press",
+     "ipa": "prɛs"
+    }
+   ],
+   "stressNote": "Nhấn vào full và press."
+  },
+  "meanings": [
+   {
+    "vi": "Dồn toàn lực, gây sức ép tối đa",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Phòng thủ toàn sân trong bóng rổ",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Năm cầu thủ bám người từ tận vạch cuối sân bên kia.",
+   "usagePatterns": [
+    {
+     "pattern": "a full-court press to + động từ",
+     "note": "Dồn toàn lực để.",
+     "example": {
+      "en": "They launched a full-court press to win votes.",
+      "vi": "Họ dồn toàn lực để giành phiếu.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+       "points": [
+        "votes: lá phiếu",
+        "launched: đã phát động"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "run, use a full-court press",
+     "note": "Kèm toàn sân.",
+     "example": {
+      "en": "The Bulls used a full-court press.",
+      "vi": "Đội Bulls dùng lối phòng thủ toàn sân.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ trực tiếp",
+       "points": [
+        "used: đã dùng",
+        "court: sân"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "break the full-court press",
+     "note": "Phá lối kèm toàn sân.",
+     "example": {
+      "en": "We couldn't break their full-court press.",
+      "vi": "Tụi tôi không phá nổi lối kèm toàn sân của họ.",
+      "grammar": {
+       "structure": "Could phủ định, tính từ sở hữu",
+       "points": [
+        "break: phá",
+        "their: của họ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay nói về chính trị, bán hàng, vận động.",
+    "Thuật ngữ bóng rổ, là gốc của nghĩa kia."
+   ],
+   "commonMistakes": [
+    "Nói “full-court pressure”. Tên gọi cố định là press."
+   ],
+   "contrasts": [
+    {
+     "phrase": "the press",
+     "difference": "The press là giới báo chí."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "an all-out effort",
+     "nuance": "Nỗ lực hết mình."
+    },
+    {
+     "phrase": "tight defense",
+     "nuance": "Phòng thủ chặt."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a half-hearted try",
+     "nuance": "Cố cho có."
+    },
+    {
+     "phrase": "a zone defense",
+     "nuance": "Phòng thủ khu vực."
+    }
+   ],
+   "collocations": [
+    "a full-court press",
+    "launch a full-court press",
+    "put on a full-court press",
+    "run a full-court press"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "full-court presses"
+   ],
+   "grammarNote": "Danh từ đếm được, thường dùng a. Đi với launch, put on, run, use."
+  },
+  "examples": [
+   {
+    "en": "My kids put on a full-court press for a puppy, with charts.",
+    "vi": "Bọn trẻ dồn toàn lực xin cún con, có cả biểu đồ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + danh từ",
+     "points": [
+      "puppy: cún con",
+      "charts: biểu đồ"
+     ]
+    }
+   },
+   {
+    "en": "Grandma ran a full-court press on the last meatball.",
+    "vi": "Bà dồn toàn lực giành viên thịt cuối cùng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, on + danh từ",
+     "points": [
+      "last: cuối cùng",
+      "meatball: thịt viên"
+     ]
+    }
+   },
+   {
+    "en": "The seagulls used a full-court press, and we lost the fries by halftime.",
+    "vi": "Bầy mòng biển kèm toàn sân, và tụi tôi mất khoai chiên trước giờ nghỉ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "seagulls: mòng biển",
+      "fries: khoai chiên"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Mom launched a full-court press to find me a wife before dessert.",
+    "vi": "Mẹ dồn toàn lực kiếm vợ cho tôi trước món tráng miệng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+     "points": [
+      "wife: vợ",
+      "dessert: món tráng miệng"
+     ]
+    }
+   },
+   {
+    "en": "Our coach drew a full-court press, but it looked like spaghetti.",
+    "vi": "Huấn luyện viên vẽ sơ đồ kèm toàn sân, mà trông như mì Ý.",
+    "grammar": {
+     "structure": "Quá khứ đơn, look like + danh từ",
+     "points": [
+      "coach: huấn luyện viên",
+      "spaghetti: mì Ý"
+     ]
+    }
+   },
+   {
+    "en": "Is this a full-court press, or do they always hug like that?",
+    "vi": "Đây là kèm toàn sân, hay lúc nào họ cũng ôm nhau vậy?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "hug: ôm",
+      "always: luôn luôn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Three agents called today.",
+      "vi": "Hôm nay ba người môi giới gọi."
+     },
+     {
+      "speaker": "B",
+      "en": "It's a full-court press.",
+      "vi": "Họ dồn toàn lực đó."
+     },
+     {
+      "speaker": "A",
+      "en": "One sent a fruit basket.",
+      "vi": "Một người gửi giỏ trái cây."
+     },
+     {
+      "speaker": "B",
+      "en": "Stay strong. Wait for the cheese.",
+      "vi": "Vững lòng nha. Đợi tới phô mai."
+     }
+    ],
+    "grammar": {
+     "structure": "Hàng xóm bán nhà",
+     "points": [
+      "agents: người môi giới nhà",
+      "fruit: trái cây"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The company did everything it could to land the client.",
+     "hint": "Dùng The company put on, to land the client.",
+     "sampleAnswer": "The company put on a full-court press to land the client."
+    },
+    {
+     "prompt": "They defended us all over the floor in the fourth quarter.",
+     "hint": "Dùng They ran, in the fourth quarter.",
+     "sampleAnswer": "They ran a full-court press in the fourth quarter."
+    },
+    {
+     "prompt": "The mayor is pushing very hard for the new stadium.",
+     "hint": "Dùng The mayor launched, for the new stadium.",
+     "sampleAnswer": "The mayor launched a full-court press for the new stadium."
+    }
+   ],
+   "sampleSentences": [
+    "The White House began a full-court press to pass the bill.",
+    "Our guards get nervous against a full-court press."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1489,
+  "phrase": "a whole new ballgame",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ə hoʊl nu ˈbɔlˌɡeɪm/",
+   "ipaTokens": [
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "whole",
+     "ipa": "hoʊl"
+    },
+    {
+     "word": "new",
+     "ipa": "nu"
+    },
+    {
+     "word": "ballgame",
+     "ipa": "ˈbɔlˌɡeɪm"
+    }
+   ],
+   "stressNote": "Nhấn vào whole, new và âm đầu của ballgame."
+  },
+  "meanings": [
+   {
+    "vi": "Một cục diện, tình huống hoàn toàn khác",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Vừa đổi sân, đổi luật, đổi cả đối thủ, phải tính lại từ đầu.",
+   "usagePatterns": [
+    {
+     "pattern": "it's a whole new ballgame",
+     "note": "Tình hình khác hẳn.",
+     "example": {
+      "en": "With twins, it's a whole new ballgame.",
+      "vi": "Có cặp sinh đôi thì mọi chuyện khác hẳn.",
+      "grammar": {
+       "structure": "Hiện tại đơn với be, with + danh từ",
+       "points": [
+        "twins: cặp sinh đôi",
+        "whole: toàn bộ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "become a whole new ballgame",
+     "note": "Trở nên khác hẳn.",
+     "example": {
+      "en": "Winter driving became a whole new ballgame.",
+      "vi": "Lái xe mùa đông trở thành chuyện khác hẳn.",
+      "grammar": {
+       "structure": "Quá khứ đơn, become + danh từ",
+       "points": [
+        "winter: mùa đông",
+        "driving: việc lái xe"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Gốc từ bóng chày. Cũng nói a different ballgame."
+   ],
+   "commonMistakes": [
+    "Nói “a new whole ballgame”. Whole đứng trước new."
+   ],
+   "contrasts": [
+    {
+     "phrase": "a ballpark figure",
+     "difference": "A ballpark figure là con số ước chừng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "a different story",
+     "nuance": "Chuyện khác hẳn."
+    },
+    {
+     "phrase": "a game changer",
+     "nuance": "Thứ làm thay đổi cục diện."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "business as usual",
+     "nuance": "Vẫn như thường lệ."
+    },
+    {
+     "phrase": "more of the same",
+     "nuance": "Vẫn y như cũ."
+    }
+   ],
+   "collocations": [
+    "it's a whole new ballgame",
+    "that's a whole new ballgame",
+    "suddenly it was a whole new ballgame"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "whole new ballgame"
+   ],
+   "grammarNote": "Danh từ số ít, gần như luôn đi sau be hoặc become."
+  },
+  "examples": [
+   {
+    "en": "Cooking is easy, but cooking without fire alarms is a whole new ballgame.",
+    "vi": "Nấu ăn dễ, nhưng nấu mà chuông báo cháy không kêu là chuyện khác hẳn.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ, but + mệnh đề",
+     "points": [
+      "alarms: chuông báo",
+      "easy: dễ"
+     ]
+    }
+   },
+   {
+    "en": "When Grandma joined the video chat, it was a whole new ballgame.",
+    "vi": "Khi bà vào cuộc gọi video, mọi chuyện khác hẳn.",
+    "grammar": {
+     "structure": "Mệnh đề when, quá khứ đơn",
+     "points": [
+      "joined: đã tham gia",
+      "chat: trò chuyện"
+     ]
+    }
+   },
+   {
+    "en": "The mice learned to open the fridge, so it's a whole new ballgame.",
+    "vi": "Lũ chuột biết mở tủ lạnh rồi, nên cục diện khác hẳn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "mice: chuột",
+      "open: mở"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Golf with a real bear is a whole new ballgame.",
+    "vi": "Chơi golf với một con gấu thật là chuyện khác hẳn.",
+    "grammar": {
+     "structure": "Hiện tại đơn với be, with + danh từ",
+     "points": [
+      "bear: con gấu",
+      "real: thật"
+     ]
+    }
+   },
+   {
+    "en": "I can fold shirts, but a fitted sheet is a whole new ballgame.",
+    "vi": "Tôi gấp được áo, nhưng ga giường bo chun là chuyện khác hẳn.",
+    "grammar": {
+     "structure": "Can + động từ, but + mệnh đề",
+     "points": [
+      "fold: gấp",
+      "sheet: ga giường"
+     ]
+    }
+   },
+   {
+    "en": "Is this a whole new ballgame, or did we walk into the wrong stadium?",
+    "vi": "Đây là cục diện mới, hay mình đi nhầm sân vận động?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "wrong: nhầm, sai",
+      "stadium: sân vận động"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I've walked dogs for years.",
+      "vi": "Tôi dắt chó đi dạo nhiều năm rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "That's a goose on a leash.",
+      "vi": "Con đó là ngỗng đeo dây mà."
+     },
+     {
+      "speaker": "A",
+      "en": "I know. It's a whole new ballgame.",
+      "vi": "Biết chứ. Chuyện khác hẳn luôn."
+     },
+     {
+      "speaker": "B",
+      "en": "Who's walking who?",
+      "vi": "Ai đang dắt ai vậy?"
+     }
+    ],
+    "grammar": {
+     "structure": "Trong công viên",
+     "points": [
+      "leash: dây dắt",
+      "goose: con ngỗng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Having a second child changes everything.",
+     "hint": "Dùng Having a second child is.",
+     "sampleAnswer": "Having a second child is a whole new ballgame."
+    },
+    {
+     "prompt": "The rules changed, so everything is different now.",
+     "hint": "Dùng The rules changed, so now it's.",
+     "sampleAnswer": "The rules changed, so now it's a whole new ballgame."
+    },
+    {
+     "prompt": "I've taught adults, but teaching teenagers is totally different.",
+     "hint": "Dùng I've taught adults, but teaching teenagers is.",
+     "sampleAnswer": "I've taught adults, but teaching teenagers is a whole new ballgame."
+    }
+   ],
+   "sampleSentences": [
+    "Once the lawyers got involved, it was a whole new ballgame.",
+    "Running a farm is a whole new ballgame for city people."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1491,
+  "phrase": "at the end of your rope",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/æt ðə ɛnd əv jɔr roʊp/",
+   "ipaTokens": [
+    {
+     "word": "at",
+     "ipa": "æt"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "end",
+     "ipa": "ɛnd"
+    },
+    {
+     "word": "of",
+     "ipa": "əv"
+    },
+    {
+     "word": "your",
+     "ipa": "jɔr"
+    },
+    {
+     "word": "rope",
+     "ipa": "roʊp"
+    }
+   ],
+   "stressNote": "Nhấn vào end và rope."
+  },
+  "meanings": [
+   {
+    "vi": "Hết chịu nổi, cạn kiên nhẫn, bế tắc",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tay bám tới khúc dây cuối, dưới chân chẳng còn gì.",
+   "usagePatterns": [
+    {
+     "pattern": "be at the end of my rope",
+     "note": "Tôi hết chịu nổi.",
+     "example": {
+      "en": "I'm at the end of my rope with this printer.",
+      "vi": "Tôi hết chịu nổi cái máy in này.",
+      "grammar": {
+       "structure": "Hiện tại đơn với be, with + danh từ",
+       "points": [
+        "printer: máy in",
+        "rope: sợi dây"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "reach the end of your rope",
+     "note": "Tới giới hạn.",
+     "example": {
+      "en": "She reached the end of her rope last night.",
+      "vi": "Tối qua cô ấy chịu hết nổi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tính từ sở hữu",
+       "points": [
+        "reached: đã tới",
+        "night: đêm"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nói khi đã thử hết cách. Nếu ai nói câu này rất nghiêm túc, hãy hỏi thăm họ."
+   ],
+   "commonMistakes": [
+    "Nói “in the end of my rope”. Đúng là at the end."
+   ],
+   "contrasts": [
+    {
+     "phrase": "learn the ropes",
+     "difference": "Learn the ropes là học việc, làm quen việc."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "at my wits' end",
+     "nuance": "Hết cách."
+    },
+    {
+     "phrase": "have had it",
+     "nuance": "Chịu hết nổi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "keep it together",
+     "nuance": "Giữ được bình tĩnh."
+    },
+    {
+     "phrase": "have plenty of patience",
+     "nuance": "Còn nhiều kiên nhẫn."
+    }
+   ],
+   "collocations": [
+    "at the end of my rope",
+    "reach the end of your rope",
+    "parents at the end of their rope"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "at the end of my rope",
+    "the end of my rope",
+    "the end of her rope",
+    "the end of his rope",
+    "the end of their rope",
+    "the end of our rope",
+    "the end of your rope",
+    "the end of its rope"
+   ],
+   "grammarNote": "Tính từ sở hữu đổi theo chủ ngữ. Rope thường ở số ít."
+  },
+  "examples": [
+   {
+    "en": "The babysitter was at the end of her rope, and the twins were holding it.",
+    "vi": "Cô trông trẻ hết chịu nổi, và cặp sinh đôi đang cầm sợi dây đó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, quá khứ tiếp diễn",
+     "points": [
+      "babysitter: người trông trẻ",
+      "holding: đang cầm"
+     ]
+    }
+   },
+   {
+    "en": "Dad is at the end of his rope with the raccoon who sings at night.",
+    "vi": "Bố hết chịu nổi con gấu mèo hay hát ban đêm.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề quan hệ với who",
+     "points": [
+      "raccoon: gấu mèo",
+      "sings: hát"
+     ]
+    }
+   },
+   {
+    "en": "By page nine of the bookshelf instructions, I was at the end of my rope.",
+    "vi": "Tới trang chín của tờ hướng dẫn ráp kệ sách, tôi hết chịu nổi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + thời điểm",
+     "points": [
+      "page: trang",
+      "instructions: hướng dẫn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The cowboy was at the end of his rope, and so was the cow.",
+    "vi": "Chàng cao bồi ở cuối sợi dây, con bò cũng vậy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, đảo ngữ với so",
+     "points": [
+      "cowboy: cao bồi",
+      "cow: con bò"
+     ]
+    }
+   },
+   {
+    "en": "The teacher reached the end of her rope when the hamster got a lawyer.",
+    "vi": "Cô giáo hết chịu nổi khi con hamster thuê luật sư.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề when",
+     "points": [
+      "teacher: giáo viên",
+      "lawyer: luật sư"
+     ]
+    }
+   },
+   {
+    "en": "Are you at the end of your rope, or do you need a snack?",
+    "vi": "Bạn hết chịu nổi rồi, hay chỉ cần ăn vặt?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "snack: đồ ăn vặt",
+      "need: cần"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "He won't sleep. I'm at the end of my rope.",
+      "vi": "Con không chịu ngủ. Em hết chịu nổi rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Let me sing him a lullaby.",
+      "vi": "Để anh hát ru cho."
+     },
+     {
+      "speaker": "A",
+      "en": "Did it work? Hello?",
+      "vi": "Được không? Anh ơi?"
+     },
+     {
+      "speaker": "B",
+      "en": "Quiet, Mom. Daddy's snoring.",
+      "vi": "Nhỏ tiếng thôi mẹ. Bố đang ngáy."
+     }
+    ],
+    "grammar": {
+     "structure": "Con không chịu ngủ",
+     "points": [
+      "lullaby: bài hát ru",
+      "snoring: ngáy"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I have no patience left with this phone company.",
+     "hint": "Dùng I'm, with this phone company.",
+     "sampleAnswer": "I'm at the end of my rope with this phone company."
+    },
+    {
+     "prompt": "After months without work, he didn't know what else to do.",
+     "hint": "Dùng After months without work, he was.",
+     "sampleAnswer": "After months without work, he was at the end of his rope."
+    },
+    {
+     "prompt": "The neighbors can't take the noise any longer.",
+     "hint": "Dùng The neighbors are, with the noise.",
+     "sampleAnswer": "The neighbors are at the end of their rope with the noise."
+    }
+   ],
+   "sampleSentences": [
+    "We tried everything, and we're at the end of our rope.",
+    "Call me before you reach the end of your rope."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1496,
+  "phrase": "get your wires crossed",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡɛt jɔr waɪərz krɔst/",
+   "ipaTokens": [
+    {
+     "word": "get",
+     "ipa": "ɡɛt"
+    },
+    {
+     "word": "your",
+     "ipa": "jɔr"
+    },
+    {
+     "word": "wires",
+     "ipa": "waɪərz"
+    },
+    {
+     "word": "crossed",
+     "ipa": "krɔst"
+    }
+   ],
+   "stressNote": "Nhấn vào wires và crossed."
+  },
+  "meanings": [
+   {
+    "vi": "Hiểu nhầm ý nhau, lệch pha thông tin",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hai đường dây điện thoại chập nhau, người này nghe chuyện người kia.",
+   "usagePatterns": [
+    {
+     "pattern": "get our wires crossed",
+     "note": "Hiểu nhầm nhau.",
+     "example": {
+      "en": "We got our wires crossed about dinner.",
+      "vi": "Tụi tôi hiểu nhầm nhau về bữa tối.",
+      "grammar": {
+       "structure": "Quá khứ đơn, get + tân ngữ + quá khứ phân từ",
+       "points": [
+        "wires: dây điện",
+        "dinner: bữa tối"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "wires got crossed",
+     "note": "Có hiểu nhầm.",
+     "example": {
+      "en": "Our wires got crossed somewhere.",
+      "vi": "Có chỗ nào đó mình hiểu nhầm nhau.",
+      "grammar": {
+       "structure": "Quá khứ đơn, bị động với get",
+       "points": [
+        "somewhere: đâu đó",
+        "crossed: bắt chéo"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nhẹ nhàng, không đổ lỗi cho ai. Hợp để xin lỗi ở công sở."
+   ],
+   "commonMistakes": [
+    "Nói “get our wires cross”. Cần dạng crossed."
+   ],
+   "contrasts": [
+    {
+     "phrase": "cross the line",
+     "difference": "Cross the line là quá giới hạn."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "have a mix-up",
+     "nuance": "Có sự nhầm lẫn."
+    },
+    {
+     "phrase": "talk past each other",
+     "nuance": "Nói mà không hiểu ý nhau."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "be on the same page",
+     "nuance": "Hiểu ý nhau."
+    },
+    {
+     "phrase": "make it crystal clear",
+     "nuance": "Nói rõ như ban ngày."
+    }
+   ],
+   "collocations": [
+    "get your wires crossed",
+    "got our wires crossed",
+    "we must have gotten our wires crossed",
+    "the wires got crossed"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "got our wires crossed",
+    "get our wires crossed",
+    "got their wires crossed",
+    "get their wires crossed",
+    "wires got crossed",
+    "wires crossed",
+    "wires were crossed"
+   ],
+   "grammarNote": "Tính từ sở hữu đổi theo chủ ngữ. Wires luôn số nhiều."
+  },
+  "examples": [
+   {
+    "en": "We got our wires crossed, and now there are two clowns and no cake.",
+    "vi": "Tụi tôi hiểu nhầm nhau, và giờ có hai chú hề mà không có bánh.",
+    "grammar": {
+     "structure": "Quá khứ đơn, there are",
+     "points": [
+      "clowns: chú hề",
+      "cake: bánh kem"
+     ]
+    }
+   },
+   {
+    "en": "The florist got her wires crossed and sent my boss \"Rest in Peace.\"",
+    "vi": "Cô bán hoa hiểu nhầm và gửi sếp tôi dòng “Yên nghỉ nhé”.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "florist: người bán hoa",
+      "boss: sếp"
+     ]
+    }
+   },
+   {
+    "en": "Two robots got their wires crossed and are now happily married.",
+    "vi": "Hai con robot chập dây và giờ là vợ chồng hạnh phúc.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "robots: người máy",
+      "married: đã kết hôn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I said bring a date, and Mom got her wires crossed and brought fruit.",
+    "vi": "Tôi nói đem theo bạn hẹn, mẹ hiểu nhầm và đem trái chà là.",
+    "grammar": {
+     "structure": "Quá khứ đơn, chơi chữ với date",
+     "points": [
+      "date: bạn hẹn, chà là",
+      "fruit: trái cây"
+     ]
+    }
+   },
+   {
+    "en": "The electrician got his wires crossed, and the toaster plays jazz now.",
+    "vi": "Ông thợ điện nối nhầm dây, và giờ cái lò nướng bánh chơi nhạc jazz.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "electrician: thợ điện",
+      "toaster: lò nướng bánh"
+     ]
+    }
+   },
+   {
+    "en": "Did we get our wires crossed, or is this really a costume party?",
+    "vi": "Mình hiểu nhầm nhau, hay đây thật sự là tiệc hoá trang?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "costume: đồ hoá trang",
+      "party: bữa tiệc"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'm at the airport. Where are you?",
+      "vi": "Mình ở sân bay rồi. Bạn đâu?"
+     },
+     {
+      "speaker": "B",
+      "en": "I'm at the airport too!",
+      "vi": "Mình cũng ở sân bay nè!"
+     },
+     {
+      "speaker": "A",
+      "en": "In Portland, Maine?",
+      "vi": "Portland ở bang Maine hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "Oregon. I think we got our wires crossed.",
+      "vi": "Oregon. Chắc mình hiểu nhầm nhau rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Nói chuyện điện thoại",
+     "points": [
+      "airport: sân bay",
+      "Portland: thành phố Portland"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "We misunderstood each other about the meeting time.",
+     "hint": "Dùng We, about the meeting time.",
+     "sampleAnswer": "We got our wires crossed about the meeting time."
+    },
+    {
+     "prompt": "There was some confusion, and two people ordered lunch.",
+     "hint": "Dùng Some wires, and two people ordered lunch.",
+     "sampleAnswer": "Some wires got crossed, and two people ordered lunch."
+    },
+    {
+     "prompt": "I thought you had the keys, so we must have misunderstood.",
+     "hint": "Dùng I thought you had the keys, so we must have gotten.",
+     "sampleAnswer": "I thought you had the keys, so we must have gotten our wires crossed."
+    }
+   ],
+   "sampleSentences": [
+    "Sorry, I think we got our wires crossed on the date.",
+    "To avoid getting our wires crossed, let's put it in writing."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

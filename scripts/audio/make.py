@@ -33,6 +33,16 @@ RESPELL = "--respell" in sys.argv
 # và tính từ close /s/, read hiện tại và quá khứ. Thêm mẫu mới thì chạy
 # make.py với --respell để đọc lại những câu khớp mẫu trong bài đã có giọng.
 SPOKEN = [
+    # Giờ, năm và số điện thoại: bộ đọc nói "eight zero zero", "one thousand eight hundred ninety"
+    (r"\b(\d{1,2}):00\b", r"\1 o'clock"),
+    (r"\b(\d{1,2}):(\d\d)\b", r"\1 \2"),
+    (r"\b911\b", "nine one one"),
+    (r"\bextension 204\b", "extension two oh four"),
+    (r"\b(1\d)60s\b", r"\1 sixties"),
+    (r"\b(1\d)70s\b", r"\1 seventies"),
+    (r"\b(1\d)0([1-9])\b", r"\1 oh \2"),
+    (r"\b(1[1-9])([1-9]\d)\b", r"\1 \2"),
+    (r"\b20([2-9]\d)\b", r"20 \1"),
     # Chữ có hai cách đọc trong Vocab 5000 (dò bằng bộ phiên âm của Kokoro)
     (r"^live$", "liv"),
     (r"\b(grandparents|Lions|Turtles) live\b", r"\1 liv"),
@@ -160,6 +170,7 @@ PHONEMES = [
     ("sɪɾi pɜːmɪts", "sˈɪɾi pɚmˈɪts"),
     ("wɪl diːkɹiːs", "wɪl dɪkɹˈiːs"),
     ("ɐn ædvəkeɪt", "ɐn ˈædvəkət"),
+    ("ædvəkʌt", "ˈædvəkət"),
     ("stɹɔŋ ædvəkeɪt", "stɹˈɔŋ ˈædvəkət"),
     ("ɐ duːplᵻkeɪt", "ɐ dˈuːplɪkət"),
 ]

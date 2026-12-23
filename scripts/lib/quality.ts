@@ -146,6 +146,8 @@ const ARPA: Record<string, string> = {
   ZH: 'ʒ',
 }
 const WEAK: Record<string, string> = {
+  // CMU chép nhầm nguyên âm, khác cả "swank"
+  swanky: 'swæŋki',
   to: 'tə',
   for: 'fər',
   of: 'əv',
@@ -259,7 +261,7 @@ for (const w of [
   'se',
   'cozying',
   'cozied',
-  'unturned', 'vacay', 'vacays', 'cartoonesque', 'bougie', '2fer', '2fers', 'hubristic', 'wishy', 'wishy-washy',
+  'unturned', 'urbanite', 'urbanites', 'charley', 'vacay', 'vacays', 'cartoonesque', 'bougie', '2fer', '2fers', 'hubristic', 'wishy', 'wishy-washy',
   'nitty',
   'nitty-gritty',
   'stuffer',

@@ -1,0 +1,1848 @@
+[
+ {
+  "id": 2161,
+  "word": "lesson",
+  "ipa": "ˈlɛsən",
+  "level": "A1",
+  "topics": [
+   "Học tập & trường lớp"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “LES-un”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "buổi học, lớp học",
+    "register": "trung tính",
+    "image": {
+     "alt": "Thầy giáo và học trò ngồi cạnh nhau trước đàn piano",
+     "prompt": "A teacher and pupil side by side at a piano"
+    },
+    "examples": [
+     {
+      "collocation": "piano lesson",
+      "collocationVi": "buổi học đàn, buổi học piano",
+      "en": "I have a piano lesson at four.",
+      "vi": "Tôi có buổi học piano lúc bốn giờ.",
+      "grammar": {
+       "structure": "môn + lesson",
+       "points": [
+        "a + danh từ ghép",
+        "at + giờ"
+       ]
+      }
+     },
+     {
+      "collocation": "take lessons",
+      "collocationVi": "đi học, theo học",
+      "en": "She takes swimming lessons.",
+      "vi": "Cô ấy đi học bơi.",
+      "grammar": {
+       "structure": "take + môn + lessons",
+       "points": [
+        "takes thêm s",
+        "lessons số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "first lesson",
+      "collocationVi": "buổi học đầu tiên",
+      "en": "The first lesson is free.",
+      "vi": "Buổi học đầu tiên miễn phí.",
+      "grammar": {
+       "structure": "the first lesson",
+       "points": [
+        "is + tính từ",
+        "the + số thứ tự"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Lesson là một buổi học. Class là lớp, nhóm học."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "class",
+      "nuance": "lớp học",
+      "en": "My class starts at noon.",
+      "vi": "Lớp học của tôi bắt đầu lúc trưa."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy dạy lái xe theo buổi.",
+      "hint": "give driving, hiện tại đơn, số nhiều",
+      "sampleAnswer": "She gives driving lessons.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Buổi học kéo dài một tiếng.",
+      "hint": "the, last an hour, hiện tại đơn",
+      "sampleAnswer": "The lesson lasts an hour.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi bỏ lỡ buổi học tuần trước.",
+      "hint": "miss last week's, quá khứ",
+      "sampleAnswer": "I missed last week's lesson.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bài học (rút ra)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người nhìn bàn tay dán băng rồi nhìn bếp nóng",
+     "prompt": "Someone glancing from a bandaged hand to a hot stove"
+    },
+    "examples": [
+     {
+      "collocation": "learned my lesson",
+      "collocationVi": "rút ra bài học, học được bài học",
+      "en": "I've learned my lesson.",
+      "vi": "Tôi đã rút ra bài học rồi.",
+      "grammar": {
+       "structure": "learn + sở hữu + lesson",
+       "points": [
+        "I've + V3",
+        "my + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "teach him a lesson",
+      "collocationVi": "dạy cho anh ta một bài học, cho anh ta một bài học",
+      "en": "Let that teach him a lesson.",
+      "vi": "Cứ để chuyện đó dạy cho anh ta một bài học.",
+      "grammar": {
+       "structure": "teach + người + a lesson",
+       "points": [
+        "let + điều + V",
+        "him là tân ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "valuable lesson",
+      "collocationVi": "bài học quý giá",
+      "en": "It was a valuable lesson.",
+      "vi": "Đó là một bài học quý giá.",
+      "grammar": {
+       "structure": "a valuable lesson",
+       "points": [
+        "was + a",
+        "valuable đứng trước danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Let that be a lesson to you là coi đó là bài học nhé."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "moral",
+      "nuance": "bài học đạo lý",
+      "en": "The moral of the story is clear.",
+      "vi": "Bài học đạo lý của câu chuyện rất rõ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đó là một bài học đắt giá.",
+      "hint": "it, an expensive, quá khứ",
+      "sampleAnswer": "It was an expensive lesson.",
+      "alsoCorrect": [
+       "That was an expensive lesson."
+      ]
+     },
+     {
+      "promptVi": "Bạn rút ra bài học gì?",
+      "hint": "what, learn, quá khứ",
+      "sampleAnswer": "What lesson did you learn?",
+      "alsoCorrect": [
+       "What lessons did you learn?"
+      ]
+     },
+     {
+      "promptVi": "Bài học rất đơn giản: hãy nghe mẹ.",
+      "hint": "the, simple, listen to your mom, hiện tại",
+      "sampleAnswer": "The lesson is simple: listen to your mom.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "lessons"
+  ]
+ },
+ {
+  "id": 2162,
+  "word": "letter",
+  "ipa": "ˈlɛtɝ",
+  "level": "A1",
+  "topics": [
+   "Học tập & trường lớp",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “LET-er”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lá thư, bức thư",
+    "register": "trung tính",
+    "image": {
+     "alt": "Phong bì dán tem và bút mực trên bàn gỗ",
+     "prompt": "A stamped envelope and fountain pen on a wooden desk"
+    },
+    "examples": [
+     {
+      "collocation": "write a letter",
+      "collocationVi": "viết thư, viết một lá thư",
+      "en": "He wrote a letter to the mayor.",
+      "vi": "Anh ấy viết một lá thư cho thị trưởng.",
+      "grammar": {
+       "structure": "write + a letter + to",
+       "points": [
+        "wrote là quá khứ của write",
+        "to + người nhận"
+       ]
+      }
+     },
+     {
+      "collocation": "love letter",
+      "collocationVi": "thư tình, bức thư tình",
+      "en": "She kept every love letter.",
+      "vi": "Cô ấy giữ lại mọi bức thư tình.",
+      "grammar": {
+       "structure": "a love letter",
+       "points": [
+        "kept là quá khứ của keep",
+        "every + số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "cover letter",
+      "collocationVi": "thư xin việc",
+      "en": "Attach your cover letter here.",
+      "vi": "Đính kèm thư xin việc của bạn ở đây.",
+      "grammar": {
+       "structure": "a cover letter",
+       "points": [
+        "câu mệnh lệnh",
+        "gửi kèm hồ sơ xin việc"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Mail là thư từ nói chung, không đếm được."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "note",
+      "nuance": "mẩu thư ngắn",
+      "en": "He left a note on my door.",
+      "vi": "Anh ấy để lại mẩu thư ngắn trên cửa nhà tôi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Có một lá thư cho bạn.",
+      "hint": "there's a, for you",
+      "sampleAnswer": "There's a letter for you.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi vẫn chưa mở lá thư.",
+      "hint": "open the, phủ định, hiện tại hoàn thành",
+      "sampleAnswer": "I haven't opened the letter yet.",
+      "alsoCorrect": [
+       "I haven't opened the letter."
+      ]
+     },
+     {
+      "promptVi": "Bà viết cho tôi một lá thư mỗi tháng.",
+      "hint": "Grandma, write me a, every month, hiện tại đơn",
+      "sampleAnswer": "Grandma writes me a letter every month.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "chữ cái",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khối gỗ đồ chơi in ABC xếp thành tháp",
+     "prompt": "Toy blocks marked ABC stacked in a tower"
+    },
+    "examples": [
+     {
+      "collocation": "capital letter",
+      "collocationVi": "chữ hoa, chữ cái viết hoa",
+      "en": "Start with a capital letter.",
+      "vi": "Hãy bắt đầu bằng chữ hoa.",
+      "grammar": {
+       "structure": "a capital letter",
+       "points": [
+        "start with + danh từ",
+        "câu mệnh lệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "first letter",
+      "collocationVi": "chữ cái đầu, chữ cái đầu tiên",
+      "en": "What's the first letter of your name?",
+      "vi": "Chữ cái đầu trong tên bạn là gì?",
+      "grammar": {
+       "structure": "the first letter of",
+       "points": [
+        "what's là what is",
+        "of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "five letters",
+      "collocationVi": "năm chữ cái",
+      "en": "The word has five letters.",
+      "vi": "Từ này có năm chữ cái.",
+      "grammar": {
+       "structure": "số + letters",
+       "points": [
+        "has đi với số ít",
+        "letters số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "To the letter là đúng từng li từng tí."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "character",
+      "nuance": "ký tự",
+      "en": "The password needs eight characters.",
+      "vi": "Mật khẩu cần tám ký tự."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bảng chữ cái tiếng Anh có hai mươi sáu chữ.",
+      "hint": "the English alphabet, twenty-six, hiện tại đơn",
+      "sampleAnswer": "The English alphabet has twenty-six letters.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Dùng chữ in hoa cho tiêu đề.",
+      "hint": "use capital, số nhiều, for the title",
+      "sampleAnswer": "Use capital letters for the title.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chữ k trong “knee” câm.",
+      "hint": "the, K in \"knee\" is silent",
+      "sampleAnswer": "The letter K in \"knee\" is silent.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "letters"
+  ]
+ },
+ {
+  "id": 2163,
+  "word": "lead",
+  "ipa": "ˈlɛd",
+  "level": "A2",
+  "topics": [
+   "Động từ thông dụng",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “leed”. Quá khứ led đọc “led”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "dẫn đến, gây ra",
+    "register": "trung tính",
+    "image": {
+     "alt": "Dãy quân cờ đổ nối nhau tới một cái chuông",
+     "prompt": "Falling tiles running up to a bell"
+    },
+    "examples": [
+     {
+      "collocation": "lead to",
+      "collocationVi": "dẫn đến, dẫn tới",
+      "en": "Stress can lead to headaches.",
+      "vi": "Căng thẳng có thể dẫn đến đau đầu.",
+      "grammar": {
+       "structure": "lead to + danh từ",
+       "points": [
+        "can + V",
+        "to là giới từ"
+       ]
+      }
+     },
+     {
+      "collocation": "led to his arrest",
+      "collocationVi": "dẫn đến việc anh ta bị bắt",
+      "en": "The tip led to his arrest.",
+      "vi": "Tin báo đó dẫn đến việc anh ta bị bắt.",
+      "grammar": {
+       "structure": "lead to + sở hữu + danh từ",
+       "points": [
+        "led là quá khứ của lead",
+        "tip là tin báo"
+       ]
+      }
+     },
+     {
+      "collocation": "leads to losing",
+      "collocationVi": "dẫn đến việc mất, dẫn tới mất",
+      "en": "Bad service leads to losing customers.",
+      "vi": "Phục vụ kém dẫn đến việc mất khách.",
+      "grammar": {
+       "structure": "lead to + V-ing",
+       "points": [
+        "sau to là V-ing",
+        "leads thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Lead (“led”) còn là chì. Viết giống, đọc khác."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "result in",
+      "nuance": "dẫn tới",
+      "en": "The error resulted in a refund.",
+      "vi": "Lỗi đó dẫn tới việc hoàn tiền."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Một sai lầm dẫn đến sai lầm khác.",
+      "hint": "one mistake, another, hiện tại đơn",
+      "sampleAnswer": "One mistake leads to another.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cuộc cãi vã dẫn đến ly hôn.",
+      "hint": "the fight, divorce, quá khứ",
+      "sampleAnswer": "The fight led to divorce.",
+      "alsoCorrect": [
+       "The fight led to a divorce."
+      ]
+     },
+     {
+      "promptVi": "Hút thuốc có thể dẫn đến ung thư.",
+      "hint": "smoking, can, cancer",
+      "sampleAnswer": "Smoking can lead to cancer.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "dẫn đầu, lãnh đạo",
+    "register": "trung tính",
+    "image": {
+     "alt": "Vịt mẹ đi trước, đàn vịt con nối đuôi qua đường",
+     "prompt": "A mother duck ahead of ducklings crossing a road"
+    },
+    "examples": [
+     {
+      "collocation": "lead the team",
+      "collocationVi": "lãnh đạo đội, dẫn dắt đội",
+      "en": "She'll lead the team next year.",
+      "vi": "Năm sau cô ấy sẽ lãnh đạo đội.",
+      "grammar": {
+       "structure": "lead + danh từ",
+       "points": [
+        "she'll là she will",
+        "next year không có in"
+       ]
+      }
+     },
+     {
+      "collocation": "leading by two",
+      "collocationVi": "dẫn trước hai, đang dẫn hai",
+      "en": "We're leading by two points.",
+      "vi": "Chúng tôi đang dẫn trước hai điểm.",
+      "grammar": {
+       "structure": "lead by + số điểm",
+       "points": [
+        "be + V-ing",
+        "by chỉ khoảng cách"
+       ]
+      }
+     },
+     {
+      "collocation": "lead the way",
+      "collocationVi": "dẫn đường, đi trước dẫn đường",
+      "en": "You know the park, so lead the way.",
+      "vi": "Bạn rành công viên này thì dẫn đường đi.",
+      "grammar": {
+       "structure": "lead the way",
+       "points": [
+        "so nối hai vế",
+        "câu mệnh lệnh"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Lead singer là giọng ca chính của ban nhạc."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "guide",
+      "nuance": "dẫn dắt",
+      "en": "She guided us through the cave.",
+      "vi": "Cô ấy dẫn dắt chúng tôi qua hang động."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "follow",
+      "nuance": "đi theo",
+      "en": "I'll follow you.",
+      "vi": "Tôi sẽ đi theo bạn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Ai đang dẫn đầu cuộc đua?",
+      "hint": "who's, the race",
+      "sampleAnswer": "Who's leading the race?",
+      "alsoCorrect": [
+       "Who is leading the race?"
+      ]
+     },
+     {
+      "promptVi": "Ông ấy lãnh đạo đất nước mười năm.",
+      "hint": "the country for ten years, quá khứ",
+      "sampleAnswer": "He led the country for ten years.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Người hướng dẫn dẫn chúng tôi tới thác nước.",
+      "hint": "the guide, us to the waterfall, quá khứ",
+      "sampleAnswer": "The guide led us to the waterfall.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "leader",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người lãnh đạo"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "leads",
+   "led",
+   "leading"
+  ]
+ },
+ {
+  "id": 2164,
+  "word": "leader",
+  "ipa": "ˈliːdɝ",
+  "level": "A2",
+  "topics": [
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “LEE-der”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người lãnh đạo, thủ lĩnh",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người cầm cờ đứng đầu đoàn leo núi trên đỉnh",
+     "prompt": "A flag-bearer at the head of climbers on a ridge"
+    },
+    "examples": [
+     {
+      "collocation": "team leader",
+      "collocationVi": "trưởng nhóm, đội trưởng",
+      "en": "Ask your team leader for help.",
+      "vi": "Hỏi trưởng nhóm của bạn để được giúp.",
+      "grammar": {
+       "structure": "team leader",
+       "points": [
+        "ask + người + for",
+        "câu mệnh lệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "world leaders",
+      "collocationVi": "lãnh đạo các nước, các nhà lãnh đạo thế giới",
+      "en": "World leaders met in Paris.",
+      "vi": "Lãnh đạo các nước họp ở Paris.",
+      "grammar": {
+       "structure": "world leaders",
+       "points": [
+        "met là quá khứ của meet",
+        "leaders số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "natural leader",
+      "collocationVi": "người lãnh đạo bẩm sinh, thủ lĩnh bẩm sinh",
+      "en": "Your daughter is a natural leader.",
+      "vi": "Con gái bạn là một thủ lĩnh bẩm sinh.",
+      "grammar": {
+       "structure": "a natural leader",
+       "points": [
+        "is + a",
+        "natural ở đây là bẩm sinh"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Boss là sếp có quyền. Leader là người được người khác đi theo."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "head",
+      "nuance": "người đứng đầu",
+      "en": "He's the head of the household.",
+      "vi": "Ông ấy là người đứng đầu gia đình."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "follower",
+      "nuance": "người đi theo",
+      "en": "He's a follower by nature.",
+      "vi": "Bản tính anh ấy là người đi theo."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Chúng ta cần một người lãnh đạo mạnh mẽ.",
+      "hint": "need a strong, hiện tại đơn",
+      "sampleAnswer": "We need a strong leader.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thủ lĩnh của băng đảng bỏ trốn.",
+      "hint": "the, of the gang, run away, quá khứ",
+      "sampleAnswer": "The leader of the gang ran away.",
+      "alsoCorrect": [
+       "The gang leader ran away."
+      ]
+     },
+     {
+      "promptVi": "Người lãnh đạo giỏi biết lắng nghe.",
+      "hint": "good, số nhiều, listen, hiện tại đơn",
+      "sampleAnswer": "Good leaders listen.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "leadership",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khả năng lãnh đạo"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "leaders"
+  ]
+ },
+ {
+  "id": 2165,
+  "word": "organized",
+  "ipa": "ˈɔrgənaɪzd",
+  "level": "B1",
+  "topics": [
+   "Luật pháp & tội phạm",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “OR-guh-nyzd”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "ngăn nắp, có tổ chức",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn làm việc với hộp nhãn màu, bút xếp thẳng hàng",
+     "prompt": "A desk of color-tagged boxes and lined-up pens"
+    },
+    "examples": [
+     {
+      "collocation": "stay organized",
+      "collocationVi": "giữ ngăn nắp, giữ mọi thứ ngăn nắp",
+      "en": "Lists help me stay organized.",
+      "vi": "Danh sách giúp tôi giữ mọi thứ ngăn nắp.",
+      "grammar": {
+       "structure": "stay + organized",
+       "points": [
+        "help + người + V",
+        "lists số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "get organized",
+      "collocationVi": "sắp xếp lại, sắp xếp mọi thứ",
+      "en": "I need to get organized before school starts.",
+      "vi": "Tôi cần sắp xếp mọi thứ trước khi vào năm học.",
+      "grammar": {
+       "structure": "get organized",
+       "points": [
+        "need to + V",
+        "before + câu"
+       ]
+      }
+     },
+     {
+      "collocation": "well organized",
+      "collocationVi": "được tổ chức tốt, sắp xếp gọn gàng",
+      "en": "The event was well organized.",
+      "vi": "Sự kiện được tổ chức tốt.",
+      "grammar": {
+       "structure": "well + organized",
+       "points": [
+        "was + trạng từ + tính từ",
+        "well bổ nghĩa"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Trái nghĩa là disorganized: lộn xộn, thiếu ngăn nắp."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "orderly",
+      "nuance": "có trật tự",
+      "en": "Form an orderly line.",
+      "vi": "Hãy xếp hàng có trật tự."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "messy",
+      "nuance": "lộn xộn",
+      "en": "His files are messy.",
+      "vi": "Hồ sơ của anh ấy lộn xộn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy là người rất ngăn nắp.",
+      "hint": "a very, person, hiện tại",
+      "sampleAnswer": "She's a very organized person.",
+      "alsoCorrect": [
+       "She is a very organized person."
+      ]
+     },
+     {
+      "promptVi": "Nhà bếp của bạn ngăn nắp quá!",
+      "hint": "your, so, hiện tại",
+      "sampleAnswer": "Your kitchen is so organized!",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi ước mình ngăn nắp hơn.",
+      "hint": "wish I were more",
+      "sampleAnswer": "I wish I were more organized.",
+      "alsoCorrect": [
+       "I wish I was more organized."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có tổ chức",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bàn tròn với bóng người đội mũ, dây nối các ảnh trên tường",
+     "prompt": "Hatted silhouettes at a round table by a web of photos"
+    },
+    "examples": [
+     {
+      "collocation": "organized crime",
+      "collocationVi": "tội phạm có tổ chức",
+      "en": "The movie is about organized crime.",
+      "vi": "Bộ phim nói về tội phạm có tổ chức.",
+      "grammar": {
+       "structure": "organized crime",
+       "points": [
+        "không đếm được",
+        "is about + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "organized religion",
+      "collocationVi": "tôn giáo có tổ chức",
+      "en": "He distrusts organized religion.",
+      "vi": "Anh ấy không tin tôn giáo có tổ chức.",
+      "grammar": {
+       "structure": "organized religion",
+       "points": [
+        "distrusts thêm s",
+        "không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "organized protest",
+      "collocationVi": "cuộc biểu tình có tổ chức",
+      "en": "It was an organized protest.",
+      "vi": "Đó là một cuộc biểu tình có tổ chức.",
+      "grammar": {
+       "structure": "an organized protest",
+       "points": [
+        "an trước nguyên âm",
+        "was + an"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nghĩa này đứng trước danh từ: organized sports, organized labor."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "coordinated",
+      "nuance": "có phối hợp",
+      "en": "It was a coordinated attack.",
+      "vi": "Đó là một vụ tấn công có phối hợp."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cảnh sát chống tội phạm có tổ chức.",
+      "hint": "police, fight, crime, hiện tại đơn",
+      "sampleAnswer": "Police fight organized crime.",
+      "alsoCorrect": [
+       "The police fight organized crime."
+      ]
+     },
+     {
+      "promptVi": "Bọn trẻ tham gia thể thao có tổ chức.",
+      "hint": "the kids, play, sports, hiện tại đơn",
+      "sampleAnswer": "The kids play organized sports.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó là một nhóm có tổ chức.",
+      "hint": "it, group, quá khứ",
+      "sampleAnswer": "It was an organized group.",
+      "alsoCorrect": [
+       "They were an organized group."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "organize",
+    "partOfSpeech": "động từ",
+    "meaningVi": "sắp xếp, tổ chức"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2166,
+  "word": "organizer",
+  "ipa": "ˈɔrgənaɪzɝ",
+  "level": "B1",
+  "topics": [
+   "Nhà cửa & sinh hoạt",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “OR-guh-ny-zer”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người tổ chức",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đeo bộ đàm cầm bảng kẹp giữa sân khấu đang dựng",
+     "prompt": "A headset-wearing planner with a clipboard at a half-built stage"
+    },
+    "examples": [
+     {
+      "collocation": "event organizer",
+      "collocationVi": "người tổ chức sự kiện, nhà tổ chức sự kiện",
+      "en": "The event organizer thanked us.",
+      "vi": "Nhà tổ chức sự kiện cảm ơn chúng tôi.",
+      "grammar": {
+       "structure": "event organizer",
+       "points": [
+        "thanked thêm ed",
+        "the + danh từ ghép"
+       ]
+      }
+     },
+     {
+      "collocation": "organizer of",
+      "collocationVi": "người tổ chức",
+      "en": "She's the organizer of the race.",
+      "vi": "Cô ấy là người tổ chức cuộc đua.",
+      "grammar": {
+       "structure": "the organizer of + danh từ",
+       "points": [
+        "she's là she is",
+        "of + sự kiện"
+       ]
+      }
+     },
+     {
+      "collocation": "the organizers canceled",
+      "collocationVi": "ban tổ chức hủy, ban tổ chức đã hủy",
+      "en": "The organizers canceled the show.",
+      "vi": "Ban tổ chức đã hủy buổi diễn.",
+      "grammar": {
+       "structure": "the organizers + V",
+       "points": [
+        "canceled một chữ l ở Mỹ",
+        "số nhiều là cả ban"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Union organizer là người vận động lập công đoàn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "planner",
+      "nuance": "người lên kế hoạch",
+      "en": "The wedding planner is late.",
+      "vi": "Người lên kế hoạch đám cưới đến trễ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Liên hệ người tổ chức nếu có thắc mắc.",
+      "hint": "contact the, with questions",
+      "sampleAnswer": "Contact the organizer with questions.",
+      "alsoCorrect": [
+       "Contact the organizers with questions."
+      ]
+     },
+     {
+      "promptVi": "Người tổ chức chuẩn bị ghế cho một trăm khách.",
+      "hint": "the, set up chairs for a hundred guests, quá khứ",
+      "sampleAnswer": "The organizer set up chairs for a hundred guests.",
+      "alsoCorrect": [
+       "The organizers set up chairs for a hundred guests."
+      ]
+     },
+     {
+      "promptVi": "Ai là người tổ chức?",
+      "hint": "who's the",
+      "sampleAnswer": "Who's the organizer?",
+      "alsoCorrect": [
+       "Who is the organizer?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khay đựng, bộ sắp xếp",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khay gỗ nhiều ngăn chứa tất, cà vạt, đồng hồ",
+     "prompt": "A slotted wooden tray holding socks, ties and a watch"
+    },
+    "examples": [
+     {
+      "collocation": "drawer organizer",
+      "collocationVi": "khay chia ngăn kéo, khay đựng trong ngăn kéo",
+      "en": "I bought a drawer organizer.",
+      "vi": "Tôi mua một khay chia ngăn kéo.",
+      "grammar": {
+       "structure": "a drawer organizer",
+       "points": [
+        "bought là quá khứ của buy",
+        "danh từ + organizer"
+       ]
+      }
+     },
+     {
+      "collocation": "desk organizer",
+      "collocationVi": "khay đựng đồ trên bàn, khay đựng đồ để bàn",
+      "en": "Put the pens in the desk organizer.",
+      "vi": "Bỏ bút vào khay đựng đồ trên bàn.",
+      "grammar": {
+       "structure": "desk organizer",
+       "points": [
+        "put + vật + in",
+        "câu mệnh lệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "closet organizer",
+      "collocationVi": "bộ kệ tủ quần áo, bộ sắp xếp tủ quần áo",
+      "en": "The closet organizer saves space.",
+      "vi": "Bộ sắp xếp tủ quần áo tiết kiệm chỗ.",
+      "grammar": {
+       "structure": "closet organizer",
+       "points": [
+        "saves thêm s",
+        "space không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Pill organizer là hộp chia thuốc theo ngày."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "tray",
+      "nuance": "khay",
+      "en": "Set the keys on the tray.",
+      "vi": "Đặt chìa khóa lên khay."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Khay đựng này có sáu ngăn.",
+      "hint": "this, six slots, hiện tại đơn",
+      "sampleAnswer": "This organizer has six slots.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bà dùng hộp chia thuốc.",
+      "hint": "Grandma, use a pill, hiện tại đơn",
+      "sampleAnswer": "Grandma uses a pill organizer.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi cần một khay đựng đồ trang điểm.",
+      "hint": "need a makeup, hiện tại đơn",
+      "sampleAnswer": "I need a makeup organizer.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "organizers"
+  ]
+ },
+ {
+  "id": 2167,
+  "word": "breast",
+  "ipa": "ˈbrɛst",
+  "level": "B2",
+  "topics": [
+   "Sức khoẻ & cơ thể",
+   "Ăn uống & nấu nướng"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “brest”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ngực (của phụ nữ), vú",
+    "register": "trung tính",
+    "image": {
+     "alt": "Dải nơ hồng cài trên áo blouse bác sĩ",
+     "prompt": "A pink loop pinned to a doctor's coat"
+    },
+    "examples": [
+     {
+      "collocation": "breast cancer",
+      "collocationVi": "ung thư vú",
+      "en": "She survived breast cancer.",
+      "vi": "Cô ấy đã vượt qua ung thư vú.",
+      "grammar": {
+       "structure": "breast cancer",
+       "points": [
+        "không đếm được",
+        "survived thêm d"
+       ]
+      }
+     },
+     {
+      "collocation": "breast milk",
+      "collocationVi": "sữa mẹ",
+      "en": "Breast milk protects newborns.",
+      "vi": "Sữa mẹ bảo vệ trẻ sơ sinh.",
+      "grammar": {
+       "structure": "breast milk",
+       "points": [
+        "protects thêm s",
+        "newborns số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "breast exam",
+      "collocationVi": "khám ngực, khám vú",
+      "en": "Get a breast exam every year.",
+      "vi": "Hãy đi khám vú mỗi năm.",
+      "grammar": {
+       "structure": "a breast exam",
+       "points": [
+        "câu mệnh lệnh",
+        "every + số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Chest là ngực nói chung, cả nam lẫn nữ. Breast là vú."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bác sĩ tìm thấy một khối u ở ngực cô ấy.",
+      "hint": "the doctor, find a lump in her, quá khứ",
+      "sampleAnswer": "The doctor found a lump in her breast.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tháng Mười là tháng nhận thức về ung thư vú.",
+      "hint": "October, cancer awareness month, hiện tại",
+      "sampleAnswer": "October is breast cancer awareness month.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ngực cô ấy đau sau khi sinh.",
+      "hint": "her, số nhiều, hurt after the birth, quá khứ",
+      "sampleAnswer": "Her breasts hurt after the birth.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ức (thịt ức gia cầm)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Miếng thịt gà nướng vàng cắt lát trên thớt với chanh",
+     "prompt": "Sliced golden poultry on a board with lemon"
+    },
+    "examples": [
+     {
+      "collocation": "chicken breast",
+      "collocationVi": "ức gà, thịt ức gà",
+      "en": "Grill the chicken breast for six minutes.",
+      "vi": "Nướng ức gà trong sáu phút.",
+      "grammar": {
+       "structure": "chicken breast",
+       "points": [
+        "for + khoảng thời gian",
+        "câu mệnh lệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "turkey breast",
+      "collocationVi": "ức gà tây",
+      "en": "I'd like sliced turkey breast.",
+      "vi": "Cho tôi ức gà tây thái lát.",
+      "grammar": {
+       "structure": "turkey breast",
+       "points": [
+        "I'd like + danh từ",
+        "sliced là đã thái"
+       ]
+      }
+     },
+     {
+      "collocation": "breast or thigh",
+      "collocationVi": "ức hay đùi, thịt ức hay thịt đùi",
+      "en": "Do you want breast or thigh?",
+      "vi": "Bạn muốn thịt ức hay thịt đùi?",
+      "grammar": {
+       "structure": "breast or thigh",
+       "points": [
+        "do you + V",
+        "không cần mạo từ khi hỏi phần thịt"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "White meat là thịt ức, dark meat là thịt đùi."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "thigh",
+      "nuance": "thịt đùi",
+      "en": "The thigh is juicier.",
+      "vi": "Thịt đùi mọng nước hơn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Ức gà bị khô.",
+      "hint": "the chicken, dry, quá khứ",
+      "sampleAnswer": "The chicken breast was dry.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mua bốn miếng ức gà.",
+      "hint": "buy four chicken, số nhiều",
+      "sampleAnswer": "Buy four chicken breasts.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ức vịt là món đặc biệt hôm nay.",
+      "hint": "duck, today's special, hiện tại",
+      "sampleAnswer": "Duck breast is today's special.",
+      "alsoCorrect": [
+       "Today's special is duck breast."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "breasts"
+  ]
+ },
+ {
+  "id": 2168,
+  "word": "breath",
+  "ipa": "ˈbrɛθ",
+  "level": "B2",
+  "topics": [
+   "Sức khoẻ & cơ thể"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “breth”. Động từ breathe đọc “breeth”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "hơi thở, hơi",
+    "register": "trung tính",
+    "image": {
+     "alt": "Làn khói trắng bay ra từ miệng người giữa trời đông",
+     "prompt": "A white puff leaving a mouth in winter air"
+    },
+    "examples": [
+     {
+      "collocation": "take a deep breath",
+      "collocationVi": "hít một hơi sâu, hít sâu một hơi",
+      "en": "Take a deep breath and start over.",
+      "vi": "Hít một hơi sâu rồi làm lại từ đầu.",
+      "grammar": {
+       "structure": "take a deep breath",
+       "points": [
+        "hai câu mệnh lệnh nối bằng and",
+        "a + deep breath"
+       ]
+      }
+     },
+     {
+      "collocation": "out of breath",
+      "collocationVi": "hụt hơi, thở không ra hơi",
+      "en": "I'm out of breath from the stairs.",
+      "vi": "Tôi hụt hơi vì leo cầu thang.",
+      "grammar": {
+       "structure": "out of breath",
+       "points": [
+        "from + nguyên nhân",
+        "không có mạo từ"
+       ]
+      }
+     },
+     {
+      "collocation": "hold your breath",
+      "collocationVi": "nín thở",
+      "en": "Hold your breath under the water.",
+      "vi": "Hãy nín thở khi ở dưới nước.",
+      "grammar": {
+       "structure": "hold + sở hữu + breath",
+       "points": [
+        "under là ở dưới",
+        "câu mệnh lệnh"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Breath là danh từ. Breathe là động từ, có thêm e."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "gasp",
+      "nuance": "tiếng thở gấp",
+      "en": "A gasp came from the crowd.",
+      "vi": "Một tiếng thở gấp vang lên từ đám đông."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Hơi thở của con chó hôi quá.",
+      "hint": "the dog's, smell bad, hiện tại đơn",
+      "sampleAnswer": "The dog's breath smells bad.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chờ chút, để tôi lấy lại hơi.",
+      "hint": "wait, let me catch my",
+      "sampleAnswer": "Wait, let me catch my breath.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi nhìn thấy hơi thở của mình trong cái lạnh.",
+      "hint": "can see my, in the cold",
+      "sampleAnswer": "I can see my breath in the cold.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "breathe",
+    "partOfSpeech": "động từ",
+    "meaningVi": "thở"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "breaths"
+  ]
+ },
+ {
+  "id": 2169,
+  "word": "dividend",
+  "ipa": "ˈdɪvɪdɛnd",
+  "level": "C1",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Mua sắm & tiền bạc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “DIV-uh-dend”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cổ tức",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Chiếc bánh lợi nhuận cắt lát chia cho các cổ đông",
+     "prompt": "A profit pie sliced among waiting shareholders"
+    },
+    "examples": [
+     {
+      "collocation": "pay a dividend",
+      "collocationVi": "trả cổ tức, chia cổ tức",
+      "en": "Not all firms pay a dividend.",
+      "vi": "Không phải công ty nào cũng trả cổ tức.",
+      "grammar": {
+       "structure": "pay a dividend",
+       "points": [
+        "not all + số nhiều",
+        "pay không s"
+       ]
+      }
+     },
+     {
+      "collocation": "quarterly dividend",
+      "collocationVi": "cổ tức hàng quý",
+      "en": "She lives off a quarterly dividend.",
+      "vi": "Bà ấy sống nhờ cổ tức hàng quý.",
+      "grammar": {
+       "structure": "a quarterly dividend",
+       "points": [
+        "live off là sống nhờ",
+        "lives thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "cut its dividend",
+      "collocationVi": "cắt cổ tức, giảm cổ tức",
+      "en": "The bank cut its dividend.",
+      "vi": "Ngân hàng cắt cổ tức.",
+      "grammar": {
+       "structure": "cut + its dividend",
+       "points": [
+        "cut quá khứ giữ nguyên",
+        "its thay cho bank"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Interest là tiền lãi gửi, vay. Dividend là phần lãi chia cho cổ đông."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "payout",
+      "nuance": "khoản chi trả",
+      "en": "The payout was small.",
+      "vi": "Khoản chi trả khá nhỏ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cổ tức tăng năm nay.",
+      "hint": "the, go up this year, quá khứ",
+      "sampleAnswer": "The dividend went up this year.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi tái đầu tư cổ tức của mình.",
+      "hint": "reinvest my, số nhiều, hiện tại đơn",
+      "sampleAnswer": "I reinvest my dividends.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cổ phiếu này không trả cổ tức.",
+      "hint": "this stock, pay, số nhiều, phủ định, hiện tại đơn",
+      "sampleAnswer": "This stock doesn't pay dividends.",
+      "alsoCorrect": [
+       "This stock doesn't pay a dividend."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sinh lợi, có kết quả tốt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Vườn cây trĩu quả, bên cạnh ảnh cây con ngày trước",
+     "prompt": "A fruit-laden orchard beside a photo of its saplings"
+    },
+    "examples": [
+     {
+      "collocation": "pay dividends",
+      "collocationVi": "sinh lợi, đem lại kết quả tốt",
+      "en": "Good habits pay dividends later.",
+      "vi": "Thói quen tốt sẽ đem lại kết quả tốt về sau.",
+      "grammar": {
+       "structure": "pay dividends",
+       "points": [
+        "luôn số nhiều ở nghĩa này",
+        "habits số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "paid dividends",
+      "collocationVi": "sinh lợi, đã đem lại kết quả tốt",
+      "en": "All that practice paid dividends.",
+      "vi": "Bao nhiêu tập luyện đó đã đem lại kết quả tốt.",
+      "grammar": {
+       "structure": "pay dividends",
+       "points": [
+        "paid là quá khứ của pay",
+        "practice không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "pay big dividends",
+      "collocationVi": "sinh lợi lớn, đem lại lợi ích lớn",
+      "en": "A little kindness can pay big dividends.",
+      "vi": "Một chút tử tế có thể đem lại lợi ích lớn.",
+      "grammar": {
+       "structure": "pay big dividends",
+       "points": [
+        "can + V",
+        "a little + không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nghĩa bóng: pay dividends, luôn số nhiều."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "pay off",
+      "nuance": "được đền đáp",
+      "en": "Her hard work paid off.",
+      "vi": "Sự chăm chỉ của cô ấy được đền đáp."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Học thêm tiếng Anh sẽ có kết quả tốt.",
+      "hint": "studying English, will pay",
+      "sampleAnswer": "Studying English will pay dividends.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chuyến đi đó đã sinh lợi.",
+      "hint": "the trip, pay, quá khứ",
+      "sampleAnswer": "The trip paid dividends.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ngủ đủ đem lại lợi ích lớn.",
+      "hint": "good sleep, pay big, hiện tại đơn",
+      "sampleAnswer": "Good sleep pays big dividends.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "dividends"
+  ]
+ },
+ {
+  "id": 2170,
+  "word": "doctrine",
+  "ipa": "ˈdɑːktrən",
+  "level": "C1",
+  "topics": [
+   "Chính trị & xã hội",
+   "Luật pháp & tội phạm"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “DAHK-trin”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "học thuyết, giáo lý",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Cuộn giấy da cổ dưới ánh nến trong thư phòng tu viện",
+     "prompt": "An aged parchment under candlelight in a monastery study"
+    },
+    "examples": [
+     {
+      "collocation": "church doctrine",
+      "collocationVi": "giáo lý nhà thờ, giáo lý của nhà thờ",
+      "en": "The priest explained church doctrine.",
+      "vi": "Vị linh mục giải thích giáo lý nhà thờ.",
+      "grammar": {
+       "structure": "church doctrine",
+       "points": [
+        "explained thêm ed",
+        "không đếm được ở đây"
+       ]
+      }
+     },
+     {
+      "collocation": "military doctrine",
+      "collocationVi": "học thuyết quân sự",
+      "en": "The war changed military doctrine.",
+      "vi": "Cuộc chiến thay đổi học thuyết quân sự.",
+      "grammar": {
+       "structure": "military doctrine",
+       "points": [
+        "changed thêm d",
+        "không có the khi nói chung"
+       ]
+      }
+     },
+     {
+      "collocation": "political doctrine",
+      "collocationVi": "học thuyết chính trị",
+      "en": "He rejects every political doctrine.",
+      "vi": "Ông ấy bác bỏ mọi học thuyết chính trị.",
+      "grammar": {
+       "structure": "political doctrine",
+       "points": [
+        "rejects thêm s",
+        "every + số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Monroe Doctrine là học thuyết đối ngoại nổi tiếng của Mỹ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "teaching",
+      "nuance": "lời dạy",
+      "en": "They follow his teachings.",
+      "vi": "Họ làm theo lời dạy của ông."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Giáo lý này rất cổ.",
+      "hint": "this, very old, hiện tại",
+      "sampleAnswer": "This doctrine is very old.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ tranh luận về giáo lý.",
+      "hint": "debate, quá khứ",
+      "sampleAnswer": "They debated doctrine.",
+      "alsoCorrect": [
+       "They debated the doctrine."
+      ]
+     },
+     {
+      "promptVi": "Tổng thống công bố một học thuyết mới.",
+      "hint": "the president, announce a new, quá khứ",
+      "sampleAnswer": "The president announced a new doctrine.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nguyên tắc pháp lý",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Cột đá tòa án với dòng chữ khắc dưới cán cân",
+     "prompt": "A courthouse pillar with carved words beneath scales"
+    },
+    "examples": [
+     {
+      "collocation": "legal doctrine",
+      "collocationVi": "nguyên tắc pháp lý, học thuyết pháp lý",
+      "en": "It's an old legal doctrine.",
+      "vi": "Đó là một nguyên tắc pháp lý lâu đời.",
+      "grammar": {
+       "structure": "a legal doctrine",
+       "points": [
+        "an old + danh từ",
+        "it's là it is"
+       ]
+      }
+     },
+     {
+      "collocation": "fair use doctrine",
+      "collocationVi": "nguyên tắc sử dụng hợp lý",
+      "en": "The fair use doctrine protects teachers.",
+      "vi": "Nguyên tắc sử dụng hợp lý bảo vệ giáo viên.",
+      "grammar": {
+       "structure": "the + tên + doctrine",
+       "points": [
+        "protects thêm s",
+        "có the"
+       ]
+      }
+     },
+     {
+      "collocation": "applied the doctrine",
+      "collocationVi": "áp dụng nguyên tắc, đã áp dụng nguyên tắc",
+      "en": "The court applied the doctrine.",
+      "vi": "Tòa án đã áp dụng nguyên tắc đó.",
+      "grammar": {
+       "structure": "apply + the doctrine",
+       "points": [
+        "applied đổi y thành i",
+        "the court"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Gặp nhiều trong phán quyết của tòa, ít dùng khi nói chuyện."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "principle",
+      "nuance": "nguyên tắc",
+      "en": "It's a basic principle of law.",
+      "vi": "Đó là một nguyên tắc cơ bản của luật."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Thẩm phán trích dẫn nguyên tắc này.",
+      "hint": "the judge, cite this, quá khứ",
+      "sampleAnswer": "The judge cited this doctrine.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nguyên tắc này không áp dụng ở đây.",
+      "hint": "the, apply here, phủ định, hiện tại đơn",
+      "sampleAnswer": "The doctrine doesn't apply here.",
+      "alsoCorrect": [
+       "This doctrine doesn't apply here."
+      ]
+     },
+     {
+      "promptVi": "Sinh viên luật học nguyên tắc này.",
+      "hint": "law students, study this, hiện tại đơn",
+      "sampleAnswer": "Law students study this doctrine.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "doctrines"
+  ]
+ }
+]

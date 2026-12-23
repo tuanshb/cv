@@ -261,7 +261,7 @@ for (const w of [
   'se',
   'cozying',
   'cozied',
-  'unturned', 'darndest', 'spick', 'bootstrapper', 'bootstrappers', 'potahto', 'potayto', 'urbanite', 'urbanites', 'charley', 'vacay', 'vacays', 'cartoonesque', 'bougie', '2fer', '2fers', 'hubristic', 'wishy', 'wishy-washy',
+  'unturned', 'curveball', 'curveballs', 'darndest', 'spick', 'bootstrapper', 'bootstrappers', 'potahto', 'potayto', 'urbanite', 'urbanites', 'charley', 'vacay', 'vacays', 'cartoonesque', 'bougie', '2fer', '2fers', 'hubristic', 'wishy', 'wishy-washy',
   'nitty',
   'nitty-gritty',
   'stuffer',

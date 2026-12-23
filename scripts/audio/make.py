@@ -105,7 +105,7 @@ SPOKEN = [
     (r"\b(Risk|users|Stress) increases\b", r"\1 in creases"),
     (r"\bYou read it in a day\b", "You red it in a day"),
     (r"\bShe read the whole\b", "She red the whole"),
-    (r"\b(island|island mainly) lives\b", r"\1 livs"),
+    (r"\b(island|island mainly|lady) lives\b", r"\1 livs"),
     (r"\bI read a mystery\b", "I red a mystery"),
     (r"24/7", "twenty-four seven"),
     (r"\bmovie/game\b", "movie, or a game"),

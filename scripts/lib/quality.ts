@@ -249,6 +249,11 @@ for (const w of [
   'noonish',
   'thirtyish',
   'fortyish',
+  // "weird someone out" dùng weird như động từ
+  'weirds',
+  'snuck',
+  'weirded',
+  'weirding',
 ])
   en.add(w)
 const vi = nspell(vietnamese)
@@ -258,7 +263,7 @@ const viWords = new Set(
     .split('\n')
     .map((w) => toneless(w.split('/')[0] ?? '')),
 )
-for (const w of ['phượt', 'trừu', 'ing', 'ừm', 'nguôi', 'ngoai', 'cược', 'cún', 'nghía', 'điềm', 'sạc', 'xịn', 'tàm', 'ê-kíp', 'mẩu', 'rôn', 'sô-cô-la', 'catalô', 'ắc-quy']) viWords.add(toneless(w))
+for (const w of ['phượt', 'trừu', 'ing', 'ừm', 'nguôi', 'ngoai', 'cược', 'cún', 'nghía', 'điềm', 'sạc', 'xịn', 'tàm', 'ê-kíp', 'mẩu', 'rôn', 'sô-cô-la', 'catalô', 'ắc-quy', 'vin']) viWords.add(toneless(w))
 
 /** "hoà" và "hòa" đều đúng: đưa dấu thanh về cuối để so như nhau. */
 function toneless(word: string): string {

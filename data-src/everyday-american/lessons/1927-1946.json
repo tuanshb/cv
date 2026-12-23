@@ -1,0 +1,2469 @@
+[
+ {
+  "id": 1927,
+  "phrase": "head over",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/hɛd ˈoʊvɚ/",
+   "ipaTokens": [
+    {
+     "word": "head",
+     "ipa": "hɛd"
+    },
+    {
+     "word": "over",
+     "ipa": "ˈoʊvɚ"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của over."
+  },
+  "meanings": [
+   {
+    "vi": "Đi sang, ghé qua",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tắt đèn nhà mình, băng qua đường sang nhà bạn.",
+   "usagePatterns": [
+    {
+     "pattern": "head over to + nơi",
+     "note": "Đi sang đâu.",
+     "example": {
+      "en": "I'm heading over to Sam's house.",
+      "vi": "Tôi đang qua nhà Sam.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn, sở hữu cách",
+       "points": [
+        "house: nhà",
+        "to: tới"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "head over + thời gian",
+     "note": "Qua lúc nào.",
+     "example": {
+      "en": "You can head over around six.",
+      "vi": "Khoảng sáu giờ bạn qua được.",
+      "grammar": {
+       "structure": "Câu với can, around + giờ",
+       "points": [
+        "around: khoảng",
+        "six: sáu giờ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Chỗ tới thường gần: nhà bạn, quán quen, phòng bên."
+   ],
+   "commonMistakes": [
+    "Nói “head over my house”. Phải có to: head over to my house."
+   ],
+   "contrasts": [
+    {
+     "phrase": "head over heels",
+     "difference": "Head over heels là yêu say đắm."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "go over",
+     "nuance": "Đi sang."
+    },
+    {
+     "phrase": "come by",
+     "nuance": "Ghé qua."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "stay put",
+     "nuance": "Ở yên tại chỗ."
+    },
+    {
+     "phrase": "head home",
+     "nuance": "Đi về nhà."
+    }
+   ],
+   "collocations": [
+    "head over to my place",
+    "head over there",
+    "heading over now",
+    "head over after work"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "heads over",
+    "headed over",
+    "heading over"
+   ],
+   "grammarNote": "Head, headed, headed. Có nơi chốn thì thêm to."
+  },
+  "examples": [
+   {
+    "en": "I headed over to Grandma's for five minutes. That was in March.",
+    "vi": "Tôi ghé nhà bà năm phút. Chuyện đó hồi tháng ba.",
+    "grammar": {
+     "structure": "Quá khứ đơn, sở hữu cách",
+     "points": [
+      "March: tháng ba",
+      "minutes: phút"
+     ]
+    }
+   },
+   {
+    "en": "The raccoons are heading over with chips. Hide the good chips.",
+    "vi": "Bầy gấu mèo đang qua với bịch khoai. Giấu khoai ngon đi.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, câu mệnh lệnh",
+     "points": [
+      "raccoons: gấu mèo",
+      "hide: giấu"
+     ]
+    }
+   },
+   {
+    "en": "When the oven smokes, the firefighters head over with forks.",
+    "vi": "Khi lò nướng bốc khói, lính cứu hoả chạy qua với cái nĩa.",
+    "grammar": {
+     "structure": "Mệnh đề when, hiện tại đơn",
+     "points": [
+      "oven: lò nướng",
+      "forks: cái nĩa"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad headed over to the neighbors to complain and stayed for soup.",
+    "vi": "Bố qua nhà hàng xóm để than phiền, rồi ở lại ăn súp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+     "points": [
+      "neighbors: hàng xóm",
+      "soup: súp"
+     ]
+    }
+   },
+   {
+    "en": "My cat heads over to your house at noon as \"Professor Whiskers.\"",
+    "vi": "Trưa nào con mèo của tôi cũng qua nhà bạn dưới tên “Giáo sư Ria Mép”.",
+    "grammar": {
+     "structure": "Hiện tại đơn, as + danh từ",
+     "points": [
+      "cat: con mèo",
+      "noon: buổi trưa"
+     ]
+    }
+   },
+   {
+    "en": "Should I head over now, or is the pizza still lonely?",
+    "vi": "Tôi qua bây giờ nha, hay cái pizza vẫn còn cô đơn?",
+    "grammar": {
+     "structure": "Câu hỏi với should, or + câu hỏi",
+     "points": [
+      "pizza: bánh pizza",
+      "lonely: cô đơn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I made tacos. Want to head over?",
+      "vi": "Tôi làm bánh taco nè. Qua không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Sure! Give me ten minutes.",
+      "vi": "Qua chứ! Cho tôi mười phút."
+     },
+     {
+      "speaker": "A",
+      "en": "Who's knocking on my door?",
+      "vi": "Ai đang gõ cửa nhà tôi vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Sorry. I ran.",
+      "vi": "Xin lỗi. Tôi chạy."
+     }
+    ],
+    "grammar": {
+     "structure": "Gọi điện",
+     "points": [
+      "tacos: bánh taco",
+      "door: cửa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Let's go to the coffee shop.",
+     "hint": "Dùng Let's, the coffee shop.",
+     "sampleAnswer": "Let's head over to the coffee shop."
+    },
+    {
+     "prompt": "She went to the office to help.",
+     "hint": "Dùng She, the office to help.",
+     "sampleAnswer": "She headed over to the office to help."
+    },
+    {
+     "prompt": "I'll come to your place after dinner.",
+     "hint": "Dùng I'll, your place after dinner.",
+     "sampleAnswer": "I'll head over to your place after dinner."
+    }
+   ],
+   "sampleSentences": [
+    "Text me before you head over.",
+    "We're about to head over to the park."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1928,
+  "phrase": "set out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/sɛt aʊt/",
+   "ipaTokens": [
+    {
+     "word": "set",
+     "ipa": "sɛt"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Khởi hành, lên đường",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đặt mục tiêu, bắt tay làm việc gì",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Trình bày, diễn giải rõ ràng",
+    "register": "trang trọng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Từng điểm một xếp ngay hàng trên giấy.",
+   "usagePatterns": [
+    {
+     "pattern": "set out for + nơi",
+     "note": "Lên đường tới.",
+     "example": {
+      "en": "They set out for the mountains.",
+      "vi": "Họ lên đường tới vùng núi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, for + nơi chốn",
+       "points": [
+        "mountains: núi",
+        "they: họ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "set out to + động từ",
+     "note": "Quyết tâm làm.",
+     "example": {
+      "en": "She set out to change the world.",
+      "vi": "Cô ấy quyết tâm thay đổi thế giới.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + động từ",
+       "points": [
+        "world: thế giới",
+        "change: thay đổi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "set out + lý do, điều khoản",
+     "note": "Trình bày.",
+     "example": {
+      "en": "The letter sets out the rules.",
+      "vi": "Lá thư trình bày rõ các quy định.",
+      "grammar": {
+       "structure": "Hiện tại đơn, ngôi thứ ba số ít",
+       "points": [
+        "letter: lá thư",
+        "rules: quy định"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay dùng cho chuyến đi dài, trong truyện kể.",
+    "Có chủ đích ngay từ đầu.",
+    "Văn viết. Người Mỹ hay nói lay out hơn."
+   ],
+   "commonMistakes": [
+    "Nói “set out changing the world”. Sau set out là to + động từ."
+   ],
+   "contrasts": [
+    {
+     "phrase": "set up",
+     "difference": "Set up là dựng lên, sắp đặt."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "head off",
+     "nuance": "Lên đường."
+    },
+    {
+     "phrase": "aim",
+     "nuance": "Nhắm tới."
+    },
+    {
+     "phrase": "lay out",
+     "nuance": "Trình bày."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "come back",
+     "nuance": "Quay về."
+    },
+    {
+     "phrase": "give up",
+     "nuance": "Bỏ cuộc."
+    },
+    {
+     "phrase": "leave unclear",
+     "nuance": "Để mập mờ."
+    }
+   ],
+   "collocations": [
+    "set out on a journey",
+    "set out to prove",
+    "set out for home",
+    "set out the terms"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "sets out",
+    "setting out"
+   ],
+   "grammarNote": "Set không đổi: set, set, set. V-ing: setting."
+  },
+  "examples": [
+   {
+    "en": "We set out for Paris and arrived at a place called Paris, Texas.",
+    "vi": "Tụi tôi lên đường đi Paris và tới một nơi tên là Paris, Texas.",
+    "grammar": {
+     "structure": "Quá khứ đơn, cụm phân từ called",
+     "points": [
+      "place: nơi",
+      "called: được gọi là"
+     ]
+    }
+   },
+   {
+    "en": "The ant set out to lift a piano. He's now in therapy.",
+    "vi": "Con kiến quyết tâm nhấc cây đàn piano. Giờ nó đang trị liệu tâm lý.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ",
+     "points": [
+      "ant: con kiến",
+      "therapy: trị liệu"
+     ]
+    }
+   },
+   {
+    "en": "My toddler's letter sets out three demands, all of them cheese.",
+    "vi": "Lá thư của đứa con nhỏ nêu ba yêu sách, cả ba đều là phô mai.",
+    "grammar": {
+     "structure": "Hiện tại đơn, all of + đại từ",
+     "points": [
+      "demands: yêu sách",
+      "cheese: phô mai"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I never set out to own nine lamps. They followed me home.",
+    "vi": "Tôi đâu có định sở hữu chín cây đèn. Tụi nó theo tôi về.",
+    "grammar": {
+     "structure": "Quá khứ đơn, set out to + động từ",
+     "points": [
+      "lamps: cây đèn",
+      "home: nhà"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa sets out at dawn to beat traffic to the mailbox.",
+    "vi": "Ông lên đường từ rạng đông để tránh kẹt xe trên đường ra hộp thư.",
+    "grammar": {
+     "structure": "Hiện tại đơn, to + động từ chỉ mục đích",
+     "points": [
+      "dawn: rạng đông",
+      "mailbox: hộp thư"
+     ]
+    }
+   },
+   {
+    "en": "Did you set out to paint a horse, or is that Aunt Carol?",
+    "vi": "Bạn định vẽ con ngựa, hay kia là dì Carol?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "horse: con ngựa",
+      "paint: vẽ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "We set out at sunrise, brave and strong.",
+      "vi": "Mình lên đường lúc mặt trời mọc, gan dạ và mạnh mẽ."
+     },
+     {
+      "speaker": "B",
+      "en": "Do we have a flashlight?",
+      "vi": "Mình có đèn pin không?"
+     },
+     {
+      "speaker": "A",
+      "en": "No.",
+      "vi": "Không."
+     },
+     {
+      "speaker": "B",
+      "en": "We set out after breakfast, brave and full.",
+      "vi": "Vậy ăn sáng xong mình đi, gan dạ và no bụng."
+     }
+    ],
+    "grammar": {
+     "structure": "Đi thám hiểm",
+     "points": [
+      "cave: cái hang",
+      "flashlight: đèn pin"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The family left on a long journey.",
+     "hint": "Dùng The family, on a long journey.",
+     "sampleAnswer": "The family set out on a long journey."
+    },
+    {
+     "prompt": "His goal from the start was to win.",
+     "hint": "Dùng From the start, he, win.",
+     "sampleAnswer": "From the start, he set out to win."
+    },
+    {
+     "prompt": "The report clearly explains the reasons.",
+     "hint": "Dùng The report clearly, the reasons.",
+     "sampleAnswer": "The report clearly sets out the reasons."
+    }
+   ],
+   "sampleSentences": [
+    "He did exactly what he set out to do.",
+    "They set out early to avoid the heat."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1930,
+  "phrase": "touch down",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tʌtʃ daʊn/",
+   "ipaTokens": [
+    {
+     "word": "touch",
+     "ipa": "tʌtʃ"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào down."
+  },
+  "meanings": [
+   {
+    "vi": "Hạ cánh, tiếp đất",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bánh xe chạm đường băng, cả khoang rung nhẹ một cái.",
+   "usagePatterns": [
+    {
+     "pattern": "touch down in, at + nơi",
+     "note": "Hạ cánh ở.",
+     "example": {
+      "en": "We touched down in Denver at noon.",
+      "vi": "Tụi tôi hạ cánh ở Denver lúc trưa.",
+      "grammar": {
+       "structure": "Quá khứ đơn, in + thành phố",
+       "points": [
+        "noon: buổi trưa",
+        "in: ở"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "touch down + thời gian",
+     "note": "Hạ cánh lúc nào.",
+     "example": {
+      "en": "My flight touches down at nine.",
+      "vi": "Chuyến bay của tôi hạ cánh lúc chín giờ.",
+      "grammar": {
+       "structure": "Hiện tại đơn nói lịch trình, at + giờ",
+       "points": [
+        "flight: chuyến bay",
+        "nine: chín giờ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho máy bay, tàu vũ trụ, và cả lốc xoáy. Viết liền thành danh từ là bàn thắng trong bóng bầu dục Mỹ."
+   ],
+   "commonMistakes": [
+    "Nói “touch down to Denver”. Đúng là touch down in Denver."
+   ],
+   "contrasts": [
+    {
+     "phrase": "touch on",
+     "difference": "Touch on là nhắc sơ qua một đề tài."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "land",
+     "nuance": "Hạ cánh."
+    },
+    {
+     "phrase": "come down",
+     "nuance": "Đáp xuống."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "take off",
+     "nuance": "Cất cánh."
+    },
+    {
+     "phrase": "lift off",
+     "nuance": "Rời bệ phóng."
+    }
+   ],
+   "collocations": [
+    "the plane touched down",
+    "touch down safely",
+    "touch down in Boston",
+    "a tornado touched down"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "touches down",
+    "touched down",
+    "touching down"
+   ],
+   "grammarNote": "Touch, touched, touched. Ngôi thứ ba thêm es: touches."
+  },
+  "examples": [
+   {
+    "en": "The plane touched down, and everyone clapped except the pilot's mom.",
+    "vi": "Máy bay hạ cánh, và ai cũng vỗ tay trừ mẹ của phi công.",
+    "grammar": {
+     "structure": "Quá khứ đơn, except + danh từ",
+     "points": [
+      "plane: máy bay",
+      "pilot: phi công"
+     ]
+    }
+   },
+   {
+    "en": "My omelet touched down on the dog. It was a perfect landing.",
+    "vi": "Món trứng chiên của tôi đáp xuống con chó. Một cú hạ cánh hoàn hảo.",
+    "grammar": {
+     "structure": "Quá khứ đơn, on + danh từ",
+     "points": [
+      "omelet: trứng chiên",
+      "perfect: hoàn hảo"
+     ]
+    }
+   },
+   {
+    "en": "The aliens touched down in our yard and asked for the restroom.",
+    "vi": "Người ngoài hành tinh đáp xuống sân nhà tôi và hỏi nhà vệ sinh ở đâu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "aliens: người ngoài hành tinh",
+      "yard: sân"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "A pigeon touches down on my head at eight every morning.",
+    "vi": "Tám giờ sáng nào cũng có một con bồ câu đáp xuống đầu tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, at + giờ",
+     "points": [
+      "pigeon: bồ câu",
+      "head: cái đầu"
+     ]
+    }
+   },
+   {
+    "en": "Grandma jumped off the couch and touched down like a gymnast.",
+    "vi": "Bà nhảy khỏi ghế sofa và tiếp đất như vận động viên thể dục.",
+    "grammar": {
+     "structure": "Quá khứ đơn, like + danh từ",
+     "points": [
+      "gymnast: vận động viên thể dục",
+      "couch: ghế sofa"
+     ]
+    }
+   },
+   {
+    "en": "Did we touch down yet, or is that turbulence chewing gum?",
+    "vi": "Mình hạ cánh chưa, hay rung lắc nãy giờ là do ai nhai kẹo cao su?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, trạng từ yet",
+     "points": [
+      "turbulence: rung lắc",
+      "gum: kẹo cao su"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai hành khách",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Has the plane touched down?",
+      "vi": "Máy bay hạ cánh chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "Not yet.",
+      "vi": "Chưa."
+     },
+     {
+      "speaker": "A",
+      "en": "Then why is my seat so quiet?",
+      "vi": "Vậy sao ghế tôi êm quá vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Sir, we haven't left the ground.",
+      "vi": "Anh ơi, mình chưa rời mặt đất mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Trên máy bay",
+     "points": [
+      "ground: mặt đất",
+      "seat: ghế"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The helicopter landed on the roof.",
+     "hint": "Dùng The helicopter, on the roof.",
+     "sampleAnswer": "The helicopter touched down on the roof."
+    },
+    {
+     "prompt": "Our plane will land in ten minutes.",
+     "hint": "Dùng Our plane will, in ten minutes.",
+     "sampleAnswer": "Our plane will touch down in ten minutes."
+    },
+    {
+     "prompt": "The storm reached the ground near the farm.",
+     "hint": "Dùng The tornado, near the farm.",
+     "sampleAnswer": "The tornado touched down near the farm."
+    }
+   ],
+   "sampleSentences": [
+    "Text me when you touch down.",
+    "They touched down safely just after midnight."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1933,
+  "phrase": "see off",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/si ɔf/",
+   "ipaTokens": [
+    {
+     "word": "see",
+     "ipa": "si"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào off."
+  },
+  "meanings": [
+   {
+    "vi": "Tiễn ai đó lên đường",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đánh bại, loại đối thủ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đuổi ai đó đi, xua đuổi",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Con chó sủa vang ở hàng rào, người lạ bỏ chạy.",
+   "usagePatterns": [
+    {
+     "pattern": "see + người + off (at + nơi)",
+     "note": "Tiễn ai.",
+     "example": {
+      "en": "We saw her off at the airport.",
+      "vi": "Tụi tôi tiễn cô ấy ở sân bay.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "airport: sân bay",
+        "her: cô ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "see off + đối thủ",
+     "note": "Đánh bại.",
+     "example": {
+      "en": "They saw off a strong team.",
+      "vi": "Họ đánh bại một đội mạnh.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tính từ trước danh từ",
+       "points": [
+        "strong: mạnh",
+        "team: đội"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "see off + kẻ lạ",
+     "note": "Đuổi đi.",
+     "example": {
+      "en": "Our dog saw off the fox.",
+      "vi": "Con chó nhà tôi đuổi con cáo đi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "fox: con cáo",
+        "our: của tụi tôi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Đi tới tận nơi khởi hành. Tiễn ra cửa là see someone out.",
+    "Gặp trong báo thể thao, nghiêng về tiếng Anh ở Anh.",
+    "Người Mỹ hay nói chase off, run off hơn."
+   ],
+   "commonMistakes": [
+    "Nói “see off her”. Đại từ đứng giữa: see her off."
+   ],
+   "contrasts": [
+    {
+     "phrase": "see out",
+     "difference": "See someone out là tiễn ra tới cửa."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "say goodbye to",
+     "nuance": "Chào tạm biệt."
+    },
+    {
+     "phrase": "defeat",
+     "nuance": "Đánh bại."
+    },
+    {
+     "phrase": "chase off",
+     "nuance": "Đuổi đi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "pick up",
+     "nuance": "Đi đón."
+    },
+    {
+     "phrase": "lose to",
+     "nuance": "Thua ai."
+    },
+    {
+     "phrase": "welcome in",
+     "nuance": "Mời vào."
+    }
+   ],
+   "collocations": [
+    "see someone off",
+    "see me off at the station",
+    "came to see us off",
+    "see off a challenge"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "sees off",
+    "saw off",
+    "seen off",
+    "seeing off",
+    "see her off",
+    "saw her off",
+    "see him off",
+    "saw him off",
+    "see me off",
+    "see us off",
+    "saw us off",
+    "see you off",
+    "see them off",
+    "saw them off",
+    "saw me off",
+    "sees us off"
+   ],
+   "grammarNote": "See bất quy tắc: see, saw, seen."
+  },
+  "examples": [
+   {
+    "en": "The whole village came to see off the last slice of cake.",
+    "vi": "Cả làng ra tiễn miếng bánh kem cuối cùng lên đường.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+     "points": [
+      "village: ngôi làng",
+      "slice: miếng"
+     ]
+    }
+   },
+   {
+    "en": "Grandma saw off a bear with a broom and strong opinions.",
+    "vi": "Bà đuổi một con gấu đi bằng cây chổi và những ý kiến cứng rắn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "bear: con gấu",
+      "broom: cây chổi"
+     ]
+    }
+   },
+   {
+    "en": "My parents saw me off at the station, then changed the locks.",
+    "vi": "Bố mẹ tiễn tôi ở ga, rồi về thay ổ khoá.",
+    "grammar": {
+     "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+     "points": [
+      "station: nhà ga",
+      "locks: ổ khoá"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The old toaster saw off two new toasters. It plays dirty.",
+    "vi": "Cái máy nướng cũ đánh bại hai cái máy mới. Nó chơi xấu lắm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "toaster: máy nướng bánh",
+      "dirty: bẩn, gian"
+     ]
+    }
+   },
+   {
+    "en": "The goose sees us off every morning, mostly by biting.",
+    "vi": "Sáng nào con ngỗng cũng tiễn tụi tôi đi, chủ yếu là bằng cách cắn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, by + V-ing",
+     "points": [
+      "goose: con ngỗng",
+      "biting: cắn"
+     ]
+    }
+   },
+   {
+    "en": "Who will see me off if everybody is on the same boat?",
+    "vi": "Ai sẽ tiễn tôi nếu mọi người đi chung một thuyền?",
+    "grammar": {
+     "structure": "Câu hỏi với will, mệnh đề if",
+     "points": [
+      "boat: thuyền",
+      "same: cùng một"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You came to see me off!",
+      "vi": "Bạn tới tiễn tôi hả!"
+     },
+     {
+      "speaker": "B",
+      "en": "Of course! I brought balloons.",
+      "vi": "Dĩ nhiên! Tôi đem bong bóng nè."
+     },
+     {
+      "speaker": "A",
+      "en": "I'll miss you so much.",
+      "vi": "Tôi sẽ nhớ bạn lắm."
+     },
+     {
+      "speaker": "B",
+      "en": "It's a weekend trip. Go!",
+      "vi": "Đi có hai ngày cuối tuần. Đi đi!"
+     }
+    ],
+    "grammar": {
+     "structure": "Ở sân bay",
+     "points": [
+      "balloons: bong bóng",
+      "gate: cổng ra máy bay"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I went to the airport to say goodbye to my son.",
+     "hint": "Dùng I went to the airport to, my son.",
+     "sampleAnswer": "I went to the airport to see off my son."
+    },
+    {
+     "prompt": "The guard chased the thieves away.",
+     "hint": "Dùng The guard, the thieves.",
+     "sampleAnswer": "The guard saw off the thieves."
+    },
+    {
+     "prompt": "The champion beat three young players.",
+     "hint": "Dùng The champion, three young players.",
+     "sampleAnswer": "The champion saw off three young players."
+    }
+   ],
+   "sampleSentences": [
+    "My sister cried when we saw her off.",
+    "Thanks for coming to see us off."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1937,
+  "phrase": "get away",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡɛt əˈweɪ/",
+   "ipaTokens": [
+    {
+     "word": "get",
+     "ipa": "ɡɛt"
+    },
+    {
+     "word": "away",
+     "ipa": "əˈweɪ"
+    }
+   ],
+   "stressNote": "Nhấn vào âm sau của away."
+  },
+  "meanings": [
+   {
+    "vi": "Trốn thoát, tẩu thoát",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đi nghỉ ngơi, xả hơi",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Tránh xa, rời xa ai đó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Xua tay, lùi lại, giữ khoảng cách.",
+   "usagePatterns": [
+    {
+     "pattern": "get away from + người",
+     "note": "Thoát khỏi tay ai.",
+     "example": {
+      "en": "The thief got away from the police.",
+      "vi": "Tên trộm thoát khỏi tay cảnh sát.",
+      "grammar": {
+       "structure": "Quá khứ đơn, from + danh từ",
+       "points": [
+        "thief: tên trộm",
+        "police: cảnh sát"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "get away for + thời gian",
+     "note": "Đi chơi xa.",
+     "example": {
+      "en": "We need to get away for a few days.",
+      "vi": "Mình cần đi chơi xa vài ngày.",
+      "grammar": {
+       "structure": "Need to, for + khoảng thời gian",
+       "points": [
+        "days: ngày",
+        "few: vài"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "get away from + vật, người",
+     "note": "Tránh xa ra.",
+     "example": {
+      "en": "Get away from the stove!",
+      "vi": "Tránh xa cái bếp ra!",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, from + danh từ",
+       "points": [
+        "stove: bếp lò",
+        "from: khỏi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Chủ ngữ thường là kẻ trộm, con cá, con thú.",
+    "Get away from it all là bỏ hết mọi thứ để đi nghỉ.",
+    "Hô “Get away from me!” là rất gắt."
+   ],
+   "commonMistakes": [
+    "Nói “get away the city”. Phải có from: get away from the city."
+   ],
+   "contrasts": [
+    {
+     "phrase": "get away with",
+     "difference": "Get away with là làm sai mà không bị phạt."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "escape",
+     "nuance": "Trốn thoát."
+    },
+    {
+     "phrase": "take a break",
+     "nuance": "Nghỉ xả hơi."
+    },
+    {
+     "phrase": "stay clear of",
+     "nuance": "Tránh xa."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "get caught",
+     "nuance": "Bị bắt."
+    },
+    {
+     "phrase": "stay home",
+     "nuance": "Ở nhà."
+    },
+    {
+     "phrase": "come closer",
+     "nuance": "Lại gần."
+    }
+   ],
+   "collocations": [
+    "get away from it all",
+    "get away for the weekend",
+    "let him get away",
+    "get away from me"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "gets away",
+    "got away",
+    "getting away",
+    "gotten away"
+   ],
+   "grammarNote": "Get bất quy tắc: get, got, gotten."
+  },
+  "examples": [
+   {
+    "en": "The pancake got away. Last seen on the ceiling.",
+    "vi": "Cái bánh kếp tẩu thoát rồi. Lần cuối thấy là trên trần nhà.",
+    "grammar": {
+     "structure": "Quá khứ đơn, câu rút gọn bị động",
+     "points": [
+      "pancake: bánh kếp",
+      "ceiling: trần nhà"
+     ]
+    }
+   },
+   {
+    "en": "We got away for the weekend, but the kids found the tent.",
+    "vi": "Tụi tôi trốn đi nghỉ cuối tuần, mà bọn trẻ tìm ra cái lều.",
+    "grammar": {
+     "structure": "Quá khứ đơn, but + mệnh đề",
+     "points": [
+      "weekend: cuối tuần",
+      "tent: cái lều"
+     ]
+    }
+   },
+   {
+    "en": "Get away from that button. It launches Grandpa.",
+    "vi": "Tránh xa cái nút đó ra. Nó phóng ông đi đó.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, hiện tại đơn",
+     "points": [
+      "button: cái nút",
+      "launches: phóng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The robbers got away on a swan boat, very slowly.",
+    "vi": "Bọn cướp tẩu thoát bằng thuyền thiên nga, rất chậm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, on + phương tiện",
+     "points": [
+      "robbers: kẻ cướp",
+      "slowly: chậm"
+     ]
+    }
+   },
+   {
+    "en": "I tried to get away from my shadow, but it had a car.",
+    "vi": "Tôi cố trốn khỏi cái bóng của mình, mà nó có xe hơi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, try to + động từ",
+     "points": [
+      "shadow: cái bóng",
+      "car: xe hơi"
+     ]
+    }
+   },
+   {
+    "en": "How did the lobster get away, and who drove the car?",
+    "vi": "Con tôm hùm trốn thoát bằng cách nào, và ai lái xe?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, câu hỏi với who",
+     "points": [
+      "lobster: tôm hùm",
+      "car: xe hơi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Let's get away this weekend. No phones, no work.",
+      "vi": "Cuối tuần này mình đi trốn đi. Không điện thoại, không công việc."
+     },
+     {
+      "speaker": "B",
+      "en": "Perfect! I'll find a cabin.",
+      "vi": "Tuyệt! Để anh tìm một căn nhà gỗ."
+     },
+     {
+      "speaker": "A",
+      "en": "Does it have a bathtub?",
+      "vi": "Có bồn tắm không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Better. It has a bear.",
+      "vi": "Hơn vậy nữa. Có gấu."
+     }
+    ],
+    "grammar": {
+     "structure": "Kế hoạch cuối tuần",
+     "points": [
+      "phones: điện thoại",
+      "cabin: nhà gỗ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The prisoner escaped through a window.",
+     "hint": "Dùng The prisoner, through a window.",
+     "sampleAnswer": "The prisoner got away through a window."
+    },
+    {
+     "prompt": "I want to take a short trip this month.",
+     "hint": "Dùng I want to, for a few days this month.",
+     "sampleAnswer": "I want to get away for a few days this month."
+    },
+    {
+     "prompt": "Don't stand near that dog!",
+     "hint": "Dùng, that dog!",
+     "sampleAnswer": "Get away from that dog!"
+    }
+   ],
+   "sampleSentences": [
+    "It's nice to get away from the city.",
+    "The biggest fish always gets away."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1942,
+  "phrase": "walk out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/wɔk aʊt/",
+   "ipaTokens": [
+    {
+     "word": "walk",
+     "ipa": "wɔk"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Bỏ ra ngoài để phản đối",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đình công, bãi công",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đột ngột bỏ rơi ai đó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tủ quần áo trống một nửa, trên bàn chỉ còn chùm chìa khoá.",
+   "usagePatterns": [
+    {
+     "pattern": "walk out of + cuộc họp, buổi diễn",
+     "note": "Bỏ ra khỏi.",
+     "example": {
+      "en": "Half the crowd walked out of the show.",
+      "vi": "Nửa số khán giả bỏ ra khỏi buổi diễn.",
+      "grammar": {
+       "structure": "Quá khứ đơn, of + danh từ",
+       "points": [
+        "crowd: đám đông",
+        "half: một nửa"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "công nhân + walk out over + lý do",
+     "note": "Đình công vì.",
+     "example": {
+      "en": "Workers walked out over low pay.",
+      "vi": "Công nhân đình công vì lương thấp.",
+      "grammar": {
+       "structure": "Quá khứ đơn, over + nguyên nhân",
+       "points": [
+        "workers: công nhân",
+        "pay: lương"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "walk out on + người",
+     "note": "Bỏ rơi ai.",
+     "example": {
+      "en": "He walked out on his family.",
+      "vi": "Anh ta bỏ rơi gia đình.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + người",
+       "points": [
+        "family: gia đình",
+        "his: của anh ta"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Vì giận, vì chán, hoặc để phản đối.",
+    "Học sinh bỏ lớp để phản đối cũng dùng được.",
+    "Nặng nề, có ý trách."
+   ],
+   "commonMistakes": [
+    "Nói “walked out his family”. Phải có on: walked out on his family."
+   ],
+   "contrasts": [
+    {
+     "phrase": "work out",
+     "difference": "Work out là tập thể dục, đừng nhầm với walk out."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "storm out",
+     "nuance": "Đùng đùng bỏ ra."
+    },
+    {
+     "phrase": "go on strike",
+     "nuance": "Đình công."
+    },
+    {
+     "phrase": "abandon",
+     "nuance": "Bỏ rơi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "sit through",
+     "nuance": "Ngồi hết buổi."
+    },
+    {
+     "phrase": "go back to work",
+     "nuance": "Đi làm lại."
+    },
+    {
+     "phrase": "stand by",
+     "nuance": "Sát cánh bên."
+    }
+   ],
+   "collocations": [
+    "walk out of a meeting",
+    "walk out in protest",
+    "walk out on someone",
+    "workers walked out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "walks out",
+    "walked out",
+    "walking out"
+   ],
+   "grammarNote": "Walk, walked, walked. Bỏ rơi ai thì thêm on."
+  },
+  "examples": [
+   {
+    "en": "I walked out of the horror movie and into a clown convention.",
+    "vi": "Tôi bỏ ra khỏi phim kinh dị rồi đi lạc vô hội nghị chú hề.",
+    "grammar": {
+     "structure": "Quá khứ đơn, into + danh từ",
+     "points": [
+      "horror: kinh dị",
+      "clown: chú hề"
+     ]
+    }
+   },
+   {
+    "en": "Santa's elves walked out over candy cane working conditions.",
+    "vi": "Mấy chú lùn của ông già Noel đình công vì điều kiện làm kẹo gậy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, over + nguyên nhân",
+     "points": [
+      "elves: chú lùn, yêu tinh",
+      "candy: kẹo"
+     ]
+    }
+   },
+   {
+    "en": "My goldfish walked out on me, which raised many questions.",
+    "vi": "Con cá vàng bỏ rơi tôi mà đi, và chuyện đó gây ra nhiều thắc mắc.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề quan hệ which",
+     "points": [
+      "goldfish: cá vàng",
+      "questions: câu hỏi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "When Dad started the slideshow, even the chairs walked out.",
+    "vi": "Khi bố bắt đầu chiếu hình, tới mấy cái ghế cũng bỏ đi.",
+    "grammar": {
+     "structure": "Mệnh đề when, trạng từ even",
+     "points": [
+      "chairs: cái ghế",
+      "started: đã bắt đầu"
+     ]
+    }
+   },
+   {
+    "en": "The chef walked out because someone asked for ketchup on cake.",
+    "vi": "Ông đầu bếp bỏ việc vì có người xin tương cà ăn với bánh kem.",
+    "grammar": {
+     "structure": "Quá khứ đơn, because + mệnh đề",
+     "points": [
+      "chef: đầu bếp",
+      "ketchup: tương cà"
+     ]
+    }
+   },
+   {
+    "en": "Would you walk out if your dentist started singing?",
+    "vi": "Bạn có bỏ ra ngoài không nếu nha sĩ của bạn bắt đầu hát?",
+    "grammar": {
+     "structure": "Câu điều kiện loại 2",
+     "points": [
+      "dentist: nha sĩ",
+      "singing: hát"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did people like your play?",
+      "vi": "Khán giả có thích vở kịch của bạn không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Some of them walked out.",
+      "vi": "Vài người bỏ ra ngoài."
+     },
+     {
+      "speaker": "A",
+      "en": "How many?",
+      "vi": "Mấy người?"
+     },
+     {
+      "speaker": "B",
+      "en": "Well, the lead actor, for one.",
+      "vi": "Ờ, đầu tiên là diễn viên chính."
+     }
+    ],
+    "grammar": {
+     "structure": "Sau buổi diễn",
+     "points": [
+      "play: vở kịch",
+      "actor: diễn viên"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She left the meeting because she was angry.",
+     "hint": "Dùng She, the meeting because she was angry.",
+     "sampleAnswer": "She walked out of the meeting because she was angry."
+    },
+    {
+     "prompt": "The nurses went on strike last week.",
+     "hint": "Dùng The nurses, last week.",
+     "sampleAnswer": "The nurses walked out last week."
+    },
+    {
+     "prompt": "His wife suddenly left him.",
+     "hint": "Dùng His wife, him.",
+     "sampleAnswer": "His wife walked out on him."
+    }
+   ],
+   "sampleSentences": [
+    "The movie was so bad that we walked out.",
+    "You can't just walk out on your partner."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1943,
+  "phrase": "walk away",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/wɔk əˈweɪ/",
+   "ipaTokens": [
+    {
+     "word": "walk",
+     "ipa": "wɔk"
+    },
+    {
+     "word": "away",
+     "ipa": "əˈweɪ"
+    }
+   ],
+   "stressNote": "Nhấn vào âm sau của away."
+  },
+  "meanings": [
+   {
+    "vi": "Rút lui, buông bỏ, né xung đột",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Quay lưng bỏ đi, rời đi",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Thoát nạn bình an vô sự",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Chiếc xe bẹp dúm, người lái phủi áo bước ra.",
+   "usagePatterns": [
+    {
+     "pattern": "walk away from + cuộc cãi vã, thoả thuận",
+     "note": "Bỏ qua, rút khỏi.",
+     "example": {
+      "en": "Just walk away from the fight.",
+      "vi": "Cứ bỏ qua trận cãi nhau đó đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, from + danh từ",
+       "points": [
+        "fight: trận cãi nhau",
+        "just: cứ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "walk away without + V-ing",
+     "note": "Bỏ đi mà không.",
+     "example": {
+      "en": "He walked away without saying a word.",
+      "vi": "Anh ấy bỏ đi không nói một lời.",
+      "grammar": {
+       "structure": "Quá khứ đơn, without + V-ing",
+       "points": [
+        "word: lời",
+        "saying: nói"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "walk away from + tai nạn",
+     "note": "Bình an sau.",
+     "example": {
+      "en": "She walked away from the crash.",
+      "vi": "Cô ấy bình an sau vụ tai nạn.",
+      "grammar": {
+       "structure": "Quá khứ đơn, from + danh từ",
+       "points": [
+        "crash: vụ đâm xe",
+        "she: cô ấy"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Trong thương lượng, sẵn sàng bỏ đi là một chiêu mạnh.",
+    "Nghĩa đen, có khi lạnh lùng.",
+    "Hay thêm unharmed, without a scratch."
+   ],
+   "commonMistakes": [
+    "Nói “walk away the fight”. Phải có from: walk away from the fight."
+   ],
+   "contrasts": [
+    {
+     "phrase": "walk away with",
+     "difference": "Walk away with là ẵm giải, thắng dễ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "back off",
+     "nuance": "Rút lui."
+    },
+    {
+     "phrase": "leave",
+     "nuance": "Rời đi."
+    },
+    {
+     "phrase": "survive",
+     "nuance": "Sống sót."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "stay and fight",
+     "nuance": "Ở lại đấu tới cùng."
+    },
+    {
+     "phrase": "approach",
+     "nuance": "Lại gần."
+    },
+    {
+     "phrase": "get hurt",
+     "nuance": "Bị thương."
+    }
+   ],
+   "collocations": [
+    "walk away from a deal",
+    "walk away from an accident",
+    "just walk away",
+    "turned and walked away"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "walks away",
+    "walked away",
+    "walking away"
+   ],
+   "grammarNote": "Walk, walked, walked."
+  },
+  "examples": [
+   {
+    "en": "I walked away from the buffet a stronger, rounder person.",
+    "vi": "Tôi rời quầy buffet, thành một người mạnh mẽ hơn, tròn trịa hơn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so sánh hơn",
+     "points": [
+      "buffet: tiệc tự chọn",
+      "person: người"
+     ]
+    }
+   },
+   {
+    "en": "The egg fell two floors and walked away. We follow him now.",
+    "vi": "Quả trứng rớt hai tầng lầu rồi bình an bước đi. Giờ tụi tôi theo nó học đạo.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "egg: quả trứng",
+      "floors: tầng lầu"
+     ]
+    }
+   },
+   {
+    "en": "Never argue with a goose. Walk away, but not with your back turned.",
+    "vi": "Đừng bao giờ cãi với ngỗng. Bỏ đi đi, nhưng đừng quay lưng lại.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh với never",
+     "points": [
+      "goose: con ngỗng",
+      "argue: cãi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad walked away from a great deal on a used submarine.",
+    "vi": "Bố từ chối một món hời: chiếc tàu ngầm cũ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, on + danh từ",
+     "points": [
+      "deal: món hời",
+      "submarine: tàu ngầm"
+     ]
+    }
+   },
+   {
+    "en": "She walked away in slow motion, mostly because of her shoes.",
+    "vi": "Cô ấy bỏ đi như phim quay chậm, chủ yếu là do đôi giày.",
+    "grammar": {
+     "structure": "Quá khứ đơn, because of + danh từ",
+     "points": [
+      "motion: chuyển động",
+      "shoes: giày"
+     ]
+    }
+   },
+   {
+    "en": "Can you walk away from a warm cookie, or are you lying?",
+    "vi": "Bạn bỏ đi được trước cái bánh quy nóng hổi không, hay đang nói xạo?",
+    "grammar": {
+     "structure": "Câu hỏi với can, or + câu hỏi",
+     "points": [
+      "cookie: bánh quy",
+      "lying: nói dối"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "If the price is too high, just walk away.",
+      "vi": "Nếu giá cao quá thì cứ bỏ đi."
+     },
+     {
+      "speaker": "B",
+      "en": "I did.",
+      "vi": "Tôi bỏ đi rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "Great! Did the dealer call you back?",
+      "vi": "Tuyệt! Người bán có gọi lại không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes. I forgot my shoes.",
+      "vi": "Có. Tôi để quên đôi giày."
+     }
+    ],
+    "grammar": {
+     "structure": "Trả giá xe",
+     "points": [
+      "price: giá",
+      "dealer: người bán xe"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "We decided not to accept the offer.",
+     "hint": "Dùng We, the offer.",
+     "sampleAnswer": "We walked away from the offer."
+    },
+    {
+     "prompt": "She turned and left him standing there.",
+     "hint": "Dùng She turned and, him.",
+     "sampleAnswer": "She turned and walked away from him."
+    },
+    {
+     "prompt": "The driver wasn't hurt in the accident.",
+     "hint": "Dùng The driver, the accident without a scratch.",
+     "sampleAnswer": "The driver walked away from the accident without a scratch."
+    }
+   ],
+   "sampleSentences": [
+    "Sometimes it's better to walk away.",
+    "Don't walk away while I'm talking to you."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1945,
+  "phrase": "sneak out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Đi chơi, hẹn hò, giải trí",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/snik aʊt/",
+   "ipaTokens": [
+    {
+     "word": "sneak",
+     "ipa": "snik"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Lẻn ra ngoài, lén chuồn đi",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Nhón chân trên sàn gỗ, tay xách đôi giày, nín thở.",
+   "usagePatterns": [
+    {
+     "pattern": "sneak out of + nơi",
+     "note": "Lẻn ra khỏi.",
+     "example": {
+      "en": "He snuck out of the house at night.",
+      "vi": "Ban đêm cậu ấy lẻn ra khỏi nhà.",
+      "grammar": {
+       "structure": "Quá khứ đơn, of + danh từ",
+       "points": [
+        "house: nhà",
+        "night: đêm"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "sneak out to + động từ",
+     "note": "Lẻn đi để làm gì.",
+     "example": {
+      "en": "They sneaked out to see a movie.",
+      "vi": "Họ lẻn đi xem phim.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+       "points": [
+        "movie: phim",
+        "see: xem"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay nói về tuổi teen trốn bố mẹ, hoặc lẻn về sớm."
+   ],
+   "commonMistakes": [
+    "Nói “sneak out the house” cũng nghe được, nhưng chuẩn hơn là sneak out of the house."
+   ],
+   "contrasts": [
+    {
+     "phrase": "sneak up on",
+     "difference": "Sneak up on là rón rén tới sau lưng ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "slip out",
+     "nuance": "Lẻn ra."
+    },
+    {
+     "phrase": "steal away",
+     "nuance": "Lén rời đi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "sneak in",
+     "nuance": "Lẻn vào."
+    },
+    {
+     "phrase": "march out",
+     "nuance": "Đường hoàng đi ra."
+    }
+   ],
+   "collocations": [
+    "sneak out of the house",
+    "sneak out at night",
+    "sneak out early",
+    "catch someone sneaking out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "sneaks out",
+    "sneaked out",
+    "snuck out",
+    "sneaking out"
+   ],
+   "grammarNote": "Sneak, sneaked hoặc snuck. Người Mỹ hay nói snuck."
+  },
+  "examples": [
+   {
+    "en": "I snuck out of the party and into a better party.",
+    "vi": "Tôi lẻn khỏi bữa tiệc này để qua bữa tiệc vui hơn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so sánh hơn",
+     "points": [
+      "party: bữa tiệc",
+      "better: tốt hơn"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa sneaks out at midnight to visit the leftovers.",
+    "vi": "Nửa đêm ông lẻn ra thăm mớ đồ ăn thừa.",
+    "grammar": {
+     "structure": "Hiện tại đơn, to + động từ chỉ mục đích",
+     "points": [
+      "midnight: nửa đêm",
+      "leftovers: đồ ăn thừa"
+     ]
+    }
+   },
+   {
+    "en": "The broccoli sneaked out of my plate and into the dog.",
+    "vi": "Bông cải xanh lẻn khỏi dĩa của tôi, chui vô bụng con chó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, into + danh từ",
+     "points": [
+      "plate: cái dĩa",
+      "broccoli: bông cải xanh"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She tried to sneak out, but her tap shoes had other plans.",
+    "vi": "Cô ấy cố lẻn ra, mà đôi giày nhảy gõ có kế hoạch khác.",
+    "grammar": {
+     "structure": "Quá khứ đơn, try to + động từ",
+     "points": [
+      "shoes: giày",
+      "plans: kế hoạch"
+     ]
+    }
+   },
+   {
+    "en": "My parents caught me sneaking out and asked to come along.",
+    "vi": "Bố mẹ bắt gặp tôi đang lẻn đi, rồi xin đi theo.",
+    "grammar": {
+     "structure": "Catch + người + V-ing",
+     "points": [
+      "parents: bố mẹ",
+      "along: theo cùng"
+     ]
+    }
+   },
+   {
+    "en": "Did the ham sneak out, or should we question the cat?",
+    "vi": "Miếng giăm bông lẻn đi rồi, hay mình phải tra hỏi con mèo?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "ham: giăm bông",
+      "question: tra hỏi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai mẹ con",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Were you sneaking out?",
+      "vi": "Con đang lẻn ra ngoài hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "No, I was coming in.",
+      "vi": "Không, con đang đi vô."
+     },
+     {
+      "speaker": "A",
+      "en": "That's worse!",
+      "vi": "Vậy còn tệ hơn!"
+     },
+     {
+      "speaker": "B",
+      "en": "Mom, why are you in the window too?",
+      "vi": "Mẹ, sao mẹ cũng đang leo cửa sổ?"
+     }
+    ],
+    "grammar": {
+     "structure": "Hai giờ sáng",
+     "points": [
+      "window: cửa sổ",
+      "kitchen: nhà bếp"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The kids quietly left the room.",
+     "hint": "Dùng The kids, the room.",
+     "sampleAnswer": "The kids snuck out of the room."
+    },
+    {
+     "prompt": "Let's leave early and not tell anyone.",
+     "hint": "Dùng Let's, early.",
+     "sampleAnswer": "Let's sneak out early."
+    },
+    {
+     "prompt": "She left secretly to meet her friends.",
+     "hint": "Dùng She, to meet her friends.",
+     "sampleAnswer": "She sneaked out to meet her friends."
+    }
+   ],
+   "sampleSentences": [
+    "I used to sneak out when I was a teenager.",
+    "He got caught sneaking out of class."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1946,
+  "phrase": "sneak in",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Đi chơi, hẹn hò, giải trí",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/snik ɪn/",
+   "ipaTokens": [
+    {
+     "word": "sneak",
+     "ipa": "snik"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    }
+   ],
+   "stressNote": "Nhấn vào in."
+  },
+  "meanings": [
+   {
+    "vi": "Lẻn vào, đi lén vào",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Lén mang, tuồn thứ gì vào",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Tranh thủ chèn thêm việc gì vào",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Giữa hai cuộc họp còn đúng mười phút, vừa đủ chợp mắt.",
+   "usagePatterns": [
+    {
+     "pattern": "sneak into + nơi",
+     "note": "Lẻn vào đâu.",
+     "example": {
+      "en": "We snuck into the theater.",
+      "vi": "Tụi tôi lẻn vào rạp.",
+      "grammar": {
+       "structure": "Quá khứ đơn, into + danh từ",
+       "points": [
+        "theater: rạp",
+        "into: vào trong"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "sneak + đồ + in",
+     "note": "Lén đem vào.",
+     "example": {
+      "en": "She sneaked some candy in.",
+      "vi": "Cô ấy lén đem kẹo vào.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "candy: kẹo",
+        "some: một ít"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "sneak in + việc ngắn",
+     "note": "Tranh thủ làm.",
+     "example": {
+      "en": "I snuck in a quick nap.",
+      "vi": "Tôi tranh thủ ngủ một chút.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "nap: giấc ngủ ngắn",
+        "quick: nhanh"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Có nơi chốn phía sau thì dùng into.",
+    "Hay gặp nhất là đồ ăn vặt vào rạp phim.",
+    "Nghe tinh nghịch: a nap, a workout, one more cookie."
+   ],
+   "commonMistakes": [
+    "Nói “sneak in the theater” khi nói lẻn vào. Đúng là sneak into the theater."
+   ],
+   "contrasts": [
+    {
+     "phrase": "sneak peek",
+     "difference": "Sneak peek là xem trước một chút."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "slip in",
+     "nuance": "Lẻn vào."
+    },
+    {
+     "phrase": "smuggle in",
+     "nuance": "Tuồn vào."
+    },
+    {
+     "phrase": "squeeze in",
+     "nuance": "Tranh thủ chen vào."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "sneak out",
+     "nuance": "Lẻn ra."
+    },
+    {
+     "phrase": "declare",
+     "nuance": "Khai báo."
+    },
+    {
+     "phrase": "skip",
+     "nuance": "Bỏ qua."
+    }
+   ],
+   "collocations": [
+    "sneak in through the back",
+    "sneak in some snacks",
+    "sneak in a nap",
+    "sneak into a concert"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "sneaks in",
+    "sneaked in",
+    "snuck in",
+    "sneaking in",
+    "sneak into",
+    "snuck into",
+    "sneaked into",
+    "sneaks into",
+    "sneaking into",
+    "sneaked some candy in",
+    "sneaks it in",
+    "sneak it in",
+    "snuck it in",
+    "sneak a horse in",
+    "sneak food in"
+   ],
+   "grammarNote": "Sneak, sneaked hoặc snuck. Có nơi chốn thì đổi in thành into."
+  },
+  "examples": [
+   {
+    "en": "I snuck into the gym, took one towel, and felt healthy all week.",
+    "vi": "Tôi lẻn vào phòng gym, lấy một cái khăn, và thấy khoẻ mạnh cả tuần.",
+    "grammar": {
+     "structure": "Quá khứ đơn, liệt kê động từ",
+     "points": [
+      "towel: khăn",
+      "healthy: khoẻ mạnh"
+     ]
+    }
+   },
+   {
+    "en": "Dad sneaked in a lasagna under his hat. The movie smelled great.",
+    "vi": "Bố giấu một khay lasagna dưới nón đem vào. Bộ phim thơm lừng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, under + danh từ",
+     "points": [
+      "hat: cái nón",
+      "movie: phim"
+     ]
+    }
+   },
+   {
+    "en": "Between two meetings, I snuck in lunch, a nap, and a small divorce.",
+    "vi": "Giữa hai cuộc họp, tôi tranh thủ ăn trưa, chợp mắt, và ly hôn nho nhỏ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, between + danh từ",
+     "points": [
+      "lunch: bữa trưa",
+      "meetings: cuộc họp"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The raccoon sneaks in through the cat door with a fake mustache.",
+    "vi": "Con gấu mèo lẻn vào bằng cửa dành cho mèo với bộ ria giả.",
+    "grammar": {
+     "structure": "Hiện tại đơn, through + danh từ",
+     "points": [
+      "raccoon: gấu mèo",
+      "mustache: ria mép"
+     ]
+    }
+   },
+   {
+    "en": "Mom sneaks in vegetables by telling us they are green fries.",
+    "vi": "Mẹ lén cho rau vào bằng cách nói với tụi tôi đó là khoai chiên xanh.",
+    "grammar": {
+     "structure": "Hiện tại đơn, by + V-ing",
+     "points": [
+      "vegetables: rau củ",
+      "fries: khoai tây chiên"
+     ]
+    }
+   },
+   {
+    "en": "How did you sneak a horse in, and why is he in first class?",
+    "vi": "Làm sao bạn lén đem con ngựa vào được, và sao nó ngồi hạng nhất?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, câu hỏi why",
+     "points": [
+      "horse: con ngựa",
+      "class: hạng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you sneak in any snacks?",
+      "vi": "Bạn có lén đem đồ ăn vặt vào không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Just a few. Look in my jacket.",
+      "vi": "Chút xíu thôi. Coi trong áo khoác tôi nè."
+     },
+     {
+      "speaker": "A",
+      "en": "Is this soup?",
+      "vi": "Súp hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "Careful. It's hot.",
+      "vi": "Cẩn thận. Nóng đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Trong rạp phim",
+     "points": [
+      "snacks: đồ ăn vặt",
+      "jacket: áo khoác"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "They entered the concert without paying.",
+     "hint": "Dùng They, the concert without paying.",
+     "sampleAnswer": "They snuck into the concert without paying."
+    },
+    {
+     "prompt": "He secretly brought his dog to the hotel.",
+     "hint": "Dùng He, his dog.",
+     "sampleAnswer": "He snuck in his dog."
+    },
+    {
+     "prompt": "I found time for a short walk before dinner.",
+     "hint": "Dùng I, a short walk before dinner.",
+     "sampleAnswer": "I snuck in a short walk before dinner."
+    }
+   ],
+   "sampleSentences": [
+    "Come on, let's sneak in through the back door.",
+    "I always try to sneak in one more chapter before bed."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

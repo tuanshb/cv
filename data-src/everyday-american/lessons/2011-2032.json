@@ -1,0 +1,2709 @@
+[
+ {
+  "id": 2011,
+  "phrase": "match up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/mætʃ ʌp/",
+   "ipaTokens": [
+    {
+     "word": "match",
+     "ipa": "mætʃ"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Trùng khớp, ăn khớp nhau",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ghép đôi, kết nối cho phù hợp",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tương xứng, đáp ứng kỳ vọng",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đặt cạnh cái cũ mà đo, cái mới vẫn thấp hơn.",
+   "usagePatterns": [
+    {
+     "pattern": "A and B + match up",
+     "note": "Khớp nhau.",
+     "example": {
+      "en": "Their stories don't match up.",
+      "vi": "Lời kể của họ không khớp nhau.",
+      "grammar": {
+       "structure": "Hiện tại đơn phủ định",
+       "points": [
+        "stories: câu chuyện",
+        "their: của họ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "match up A with B",
+     "note": "Ghép A với B.",
+     "example": {
+      "en": "They match up students with tutors.",
+      "vi": "Họ ghép học sinh với gia sư.",
+      "grammar": {
+       "structure": "Hiện tại đơn, with + danh từ",
+       "points": [
+        "students: học sinh",
+        "tutors: gia sư"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "match up to + kỳ vọng",
+     "note": "Xứng với.",
+     "example": {
+      "en": "The hotel didn't match up to the photos.",
+      "vi": "Khách sạn không được như trong hình.",
+      "grammar": {
+       "structure": "Quá khứ đơn phủ định, to + danh từ",
+       "points": [
+        "hotel: khách sạn",
+        "photos: hình chụp"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay dùng ở thể phủ định, khi thấy có gì mờ ám.",
+    "Cũng dùng khi ghép cặp thi đấu.",
+    "Người Mỹ hay nói measure up, live up to hơn."
+   ],
+   "commonMistakes": [
+    "Nói “match up to students and tutors” khi ghép cặp. Đúng là match up students with tutors."
+   ],
+   "contrasts": [
+    {
+     "phrase": "make up",
+     "difference": "Make up là bịa ra, làm hoà, trang điểm."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "line up",
+     "nuance": "Khớp nhau."
+    },
+    {
+     "phrase": "pair up",
+     "nuance": "Ghép cặp."
+    },
+    {
+     "phrase": "measure up",
+     "nuance": "Xứng tầm."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "conflict",
+     "nuance": "Mâu thuẫn."
+    },
+    {
+     "phrase": "separate",
+     "nuance": "Tách ra."
+    },
+    {
+     "phrase": "fall short",
+     "nuance": "Không đạt."
+    }
+   ],
+   "collocations": [
+    "the numbers match up",
+    "match up the socks",
+    "match up with a partner",
+    "match up to expectations"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "matches up",
+    "matched up",
+    "matching up",
+    "matched me up"
+   ],
+   "grammarNote": "Match, matched, matched. Ngôi thứ ba thêm es."
+  },
+  "examples": [
+   {
+    "en": "My two chins match up perfectly with my two breakfasts.",
+    "vi": "Hai cái cằm của tôi khớp hoàn hảo với hai bữa sáng của tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, trạng từ perfectly",
+     "points": [
+      "chins: cái cằm",
+      "breakfasts: bữa sáng"
+     ]
+    }
+   },
+   {
+    "en": "The dating app matched me up with a toaster. We're very happy.",
+    "vi": "Ứng dụng hẹn hò ghép tôi với một cái máy nướng bánh. Tụi tôi rất hạnh phúc.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "toaster: máy nướng bánh",
+      "happy: hạnh phúc"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa matches up his socks by smell. Stay in the hall.",
+    "vi": "Ông ghép vớ theo mùi. Đứng ngoài hành lang thôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, câu mệnh lệnh",
+     "points": [
+      "socks: đôi vớ",
+      "smell: mùi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The footprints match up with the duck's boots. Arrest him.",
+    "vi": "Dấu chân khớp với đôi ủng của con vịt. Bắt nó đi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, sở hữu cách",
+     "points": [
+      "footprints: dấu chân",
+      "boots: đôi ủng"
+     ]
+    }
+   },
+   {
+    "en": "My salad never matches up to the dream I had about fries.",
+    "vi": "Dĩa rau của tôi không bao giờ bằng giấc mơ khoai chiên của tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề quan hệ rút gọn",
+     "points": [
+      "dream: giấc mơ",
+      "fries: khoai tây chiên"
+     ]
+    }
+   },
+   {
+    "en": "Why don't the puzzle pieces match up, and why is one a cracker?",
+    "vi": "Sao mấy mảnh ghép không khớp nhau, và sao có một mảnh là bánh quy mặn?",
+    "grammar": {
+     "structure": "Câu hỏi phủ định với why",
+     "points": [
+      "puzzle: trò ghép hình",
+      "cracker: bánh quy mặn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "These receipts don't match up.",
+      "vi": "Mấy biên lai này không khớp nhau."
+     },
+     {
+      "speaker": "B",
+      "en": "What's missing?",
+      "vi": "Thiếu cái gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "Three hundred dollars and one pizza.",
+      "vi": "Ba trăm đô và một cái pizza."
+     },
+     {
+      "speaker": "B",
+      "en": "I can explain the pizza.",
+      "vi": "Cái pizza thì tôi giải thích được."
+     }
+    ],
+    "grammar": {
+     "structure": "Kiểm sổ",
+     "points": [
+      "receipts: biên lai",
+      "pizza: bánh pizza"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The dates in the two reports are not the same.",
+     "hint": "Dùng The dates in the two reports.",
+     "sampleAnswer": "The dates in the two reports don't match up."
+    },
+    {
+     "prompt": "Connect each word to its meaning.",
+     "hint": "Dùng, each word with its meaning.",
+     "sampleAnswer": "Match up each word with its meaning."
+    },
+    {
+     "prompt": "The sequel was not as good as the first film.",
+     "hint": "Dùng The sequel didn't, the first film.",
+     "sampleAnswer": "The sequel didn't match up to the first film."
+    }
+   ],
+   "sampleSentences": [
+    "Something's wrong, the totals don't match up.",
+    "We matched up new employees with mentors."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2014,
+  "phrase": "dry up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/draɪ ʌp/",
+   "ipaTokens": [
+    {
+     "word": "dry",
+     "ipa": "draɪ"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Khô cạn nước",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Cạn kiệt nguồn lực, tiền bạc",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tắc tiếng, quên lời khi nói",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Micro đã mở, cả hội trường chờ, miệng há mà không ra chữ.",
+   "usagePatterns": [
+    {
+     "pattern": "sông, hồ + dry up",
+     "note": "Cạn nước.",
+     "example": {
+      "en": "The river dried up last summer.",
+      "vi": "Con sông cạn khô hè năm ngoái.",
+      "grammar": {
+       "structure": "Quá khứ đơn, last + danh từ",
+       "points": [
+        "river: con sông",
+        "summer: mùa hè"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "nguồn tiền, việc + dry up",
+     "note": "Cạn dần.",
+     "example": {
+      "en": "The money dried up after a year.",
+      "vi": "Sau một năm thì tiền cạn.",
+      "grammar": {
+       "structure": "Quá khứ đơn, after + khoảng thời gian",
+       "points": [
+        "money: tiền",
+        "year: năm"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "người + dry up",
+     "note": "Tắc lời.",
+     "example": {
+      "en": "She dried up on stage.",
+      "vi": "Cô ấy tắc lời trên sân khấu.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + danh từ",
+       "points": [
+        "stage: sân khấu",
+        "on: trên"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho sông hồ, vũng nước, da, vết thương.",
+    "Chủ ngữ thường là funding, work, jobs, sales.",
+    "Nghiêng về tiếng Anh ở Anh. Người Mỹ hay nói freeze up, go blank."
+   ],
+   "commonMistakes": [
+    "Nói “the river was dried up by itself”. Tự nó cạn thì nói the river dried up."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dry off",
+     "difference": "Dry off là lau khô người sau khi tắm, bơi."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "run dry",
+     "nuance": "Cạn nước."
+    },
+    {
+     "phrase": "run out",
+     "nuance": "Hết sạch."
+    },
+    {
+     "phrase": "go blank",
+     "nuance": "Trống rỗng đầu óc."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fill up",
+     "nuance": "Đầy lên."
+    },
+    {
+     "phrase": "pour in",
+     "nuance": "Đổ về ào ào."
+    },
+    {
+     "phrase": "keep talking",
+     "nuance": "Nói liên tục."
+    }
+   ],
+   "collocations": [
+    "the lake dried up",
+    "the work dried up",
+    "funding dried up",
+    "dry up on stage"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "dries up",
+    "dried up",
+    "drying up"
+   ],
+   "grammarNote": "Dry đổi y thành i: dries, dried. V-ing giữ y: drying."
+  },
+  "examples": [
+   {
+    "en": "My houseplant dried up and left a one-star review.",
+    "vi": "Cây trong nhà của tôi héo khô rồi để lại đánh giá một sao.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "plant: cây",
+      "star: ngôi sao"
+     ]
+    }
+   },
+   {
+    "en": "The chocolate fountain dried up, and three uncles wept.",
+    "vi": "Đài phun sô-cô-la cạn, và ba ông chú khóc ròng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "fountain: đài phun",
+      "uncles: các chú"
+     ]
+    }
+   },
+   {
+    "en": "My brother's excuses never dry up. He has a well.",
+    "vi": "Lý do lý trấu của anh tôi không bao giờ cạn. Anh có cả cái giếng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, trạng từ never",
+     "points": [
+      "excuses: lời bào chữa",
+      "well: cái giếng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I dried up during my speech, so my dog finished it.",
+    "vi": "Tôi tắc lời giữa bài phát biểu, nên con chó nói nốt giùm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + kết quả",
+     "points": [
+      "speech: bài phát biểu",
+      "finished: hoàn tất"
+     ]
+    }
+   },
+   {
+    "en": "When jobs dried up in town, the scarecrows moved to Wall Street.",
+    "vi": "Khi việc làm trong thị trấn cạn dần, mấy con bù nhìn dọn tới phố Wall.",
+    "grammar": {
+     "structure": "Mệnh đề when, quá khứ đơn",
+     "points": [
+      "jobs: việc làm",
+      "scarecrows: bù nhìn"
+     ]
+    }
+   },
+   {
+    "en": "Did the pool dry up, or did Uncle Ray cannonball again?",
+    "vi": "Hồ bơi cạn nước, hay chú Ray lại nhảy bom xuống hồ?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "pool: hồ bơi",
+      "again: lại, lần nữa"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The pond dried up.",
+      "vi": "Cái ao cạn khô rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Oh no. Where did the ducks go?",
+      "vi": "Trời. Mấy con vịt đi đâu rồi?"
+     },
+     {
+      "speaker": "A",
+      "en": "Check your bathtub.",
+      "vi": "Coi bồn tắm nhà bạn đi."
+     },
+     {
+      "speaker": "B",
+      "en": "That explains the towels.",
+      "vi": "Hèn gì khăn tắm biến mất."
+     }
+    ],
+    "grammar": {
+     "structure": "Công viên",
+     "points": [
+      "pond: cái ao",
+      "ducks: con vịt"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "There is no water left in the well.",
+     "hint": "Dùng The well has.",
+     "sampleAnswer": "The well has dried up."
+    },
+    {
+     "prompt": "We stopped getting work in the winter.",
+     "hint": "Dùng Our work, in the winter.",
+     "sampleAnswer": "Our work dried up in the winter."
+    },
+    {
+     "prompt": "The actor forgot what to say in the second scene.",
+     "hint": "Dùng The actor, in the second scene.",
+     "sampleAnswer": "The actor dried up in the second scene."
+    }
+   ],
+   "sampleSentences": [
+    "The creek dries up every August.",
+    "Donations dried up after the news story."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2017,
+  "phrase": "live on",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/lɪv ɔn/",
+   "ipaTokens": [
+    {
+     "word": "live",
+     "ipa": "lɪv"
+    },
+    {
+     "word": "on",
+     "ipa": "ɔn"
+    }
+   ],
+   "stressNote": "Nhấn vào on."
+  },
+  "meanings": [
+   {
+    "vi": "Sống dựa vào một khoản tiền",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Chỉ ăn một loại thực phẩm để sống",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tiếp tục tồn tại, sống mãi",
+    "register": "trang trọng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Người đã khuất, bài hát vẫn vang lên mỗi mùa hè.",
+   "usagePatterns": [
+    {
+     "pattern": "live on + khoản tiền",
+     "note": "Sống bằng.",
+     "example": {
+      "en": "They live on one salary.",
+      "vi": "Họ sống bằng một đồng lương.",
+      "grammar": {
+       "structure": "Hiện tại đơn, số đếm + danh từ",
+       "points": [
+        "salary: tiền lương",
+        "one: một"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "live on + món ăn",
+     "note": "Sống nhờ món đó.",
+     "example": {
+      "en": "Pandas live on bamboo.",
+      "vi": "Gấu trúc sống bằng tre.",
+      "grammar": {
+       "structure": "Hiện tại đơn nói sự thật",
+       "points": [
+        "pandas: gấu trúc",
+        "bamboo: tre"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "ký ức, tên tuổi + live on",
+     "note": "Còn mãi.",
+     "example": {
+      "en": "Her music lives on.",
+      "vi": "Âm nhạc của bà ấy còn sống mãi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, ngôi thứ ba số ít",
+       "points": [
+        "music: âm nhạc",
+        "her: của bà ấy"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nói về ngân sách, không có ý chê như live off someone.",
+    "Dùng cho cả người lẫn con vật.",
+    "Trang trọng, hay gặp trong lời tưởng niệm."
+   ],
+   "commonMistakes": [
+    "Nói “live by one salary”. Đúng là live on one salary."
+   ],
+   "contrasts": [
+    {
+     "phrase": "live with",
+     "difference": "Live with là sống chung, hoặc chấp nhận chịu đựng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "get by on",
+     "nuance": "Xoay xở với."
+    },
+    {
+     "phrase": "survive on",
+     "nuance": "Sống nhờ món gì."
+    },
+    {
+     "phrase": "endure",
+     "nuance": "Trường tồn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "go broke",
+     "nuance": "Cháy túi."
+    },
+    {
+     "phrase": "eat everything",
+     "nuance": "Món nào cũng ăn."
+    },
+    {
+     "phrase": "be forgotten",
+     "nuance": "Bị lãng quên."
+    }
+   ],
+   "collocations": [
+    "enough to live on",
+    "live on a pension",
+    "live on fast food",
+    "his memory lives on"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "lives on",
+    "lived on",
+    "living on"
+   ],
+   "grammarNote": "Live, lived, lived. Đọc live là /lɪv/."
+  },
+  "examples": [
+   {
+    "en": "I live on coffee and the fear of my own calendar.",
+    "vi": "Tôi sống nhờ cà phê và nỗi sợ cuốn lịch của chính mình.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hai danh từ nối bằng and",
+     "points": [
+      "coffee: cà phê",
+      "calendar: cuốn lịch"
+     ]
+    }
+   },
+   {
+    "en": "My first pancake lives on as a coaster in the den.",
+    "vi": "Cái bánh kếp đầu tay của tôi vẫn sống mãi dưới dạng miếng lót ly.",
+    "grammar": {
+     "structure": "Hiện tại đơn, as + danh từ",
+     "points": [
+      "pancake: bánh kếp",
+      "coaster: miếng lót ly"
+     ]
+    }
+   },
+   {
+    "en": "Vampires can't live on ketchup. Ours tried. He's very rude now.",
+    "vi": "Ma cà rồng không sống bằng tương cà được. Con ở nhà tôi thử rồi. Giờ nó cộc lắm.",
+    "grammar": {
+     "structure": "Câu với can't, quá khứ đơn",
+     "points": [
+      "vampires: ma cà rồng",
+      "rude: thô lỗ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We lived on twenty dollars a week and one brave potato.",
+    "vi": "Tụi tôi sống bằng hai chục đô một tuần và một củ khoai tây gan dạ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, a + đơn vị thời gian",
+     "points": [
+      "week: tuần",
+      "potato: khoai tây"
+     ]
+    }
+   },
+   {
+    "en": "The legend of Dad's barbecue lives on at the fire department.",
+    "vi": "Huyền thoại món nướng của bố vẫn sống mãi ở đội cứu hoả.",
+    "grammar": {
+     "structure": "Hiện tại đơn, sở hữu cách",
+     "points": [
+      "legend: huyền thoại",
+      "department: sở, đội"
+     ]
+    }
+   },
+   {
+    "en": "How does your goldfish live on compliments and look so good?",
+    "vi": "Sao con cá vàng của bạn sống bằng lời khen mà đẹp quá vậy?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn với how",
+     "points": [
+      "goldfish: cá vàng",
+      "compliments: lời khen"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Can you live on a small budget?",
+      "vi": "Bạn sống với ngân sách ít ỏi được không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Sure. My cousin taught me.",
+      "vi": "Được chứ. Anh họ tôi dạy tôi mà."
+     },
+     {
+      "speaker": "A",
+      "en": "What's the secret?",
+      "vi": "Bí quyết là gì?"
+     },
+     {
+      "speaker": "B",
+      "en": "Eat at my cousin's house.",
+      "vi": "Ăn ở nhà anh họ."
+     }
+    ],
+    "grammar": {
+     "structure": "Chuyện tiền",
+     "points": [
+      "cousin: anh em họ",
+      "budget: ngân sách"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Their only money is his pension.",
+     "hint": "Dùng They, his pension.",
+     "sampleAnswer": "They live on his pension."
+    },
+    {
+     "prompt": "Koalas eat nothing but leaves.",
+     "hint": "Dùng Koalas, leaves.",
+     "sampleAnswer": "Koalas live on leaves."
+    },
+    {
+     "prompt": "People will always remember his words.",
+     "hint": "Dùng His words will.",
+     "sampleAnswer": "His words will live on."
+    }
+   ],
+   "sampleSentences": [
+    "It isn't much, but it's enough to live on.",
+    "She may be gone, but her recipes live on."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2018,
+  "phrase": "round up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/raʊnd ʌp/",
+   "ipaTokens": [
+    {
+     "word": "round",
+     "ipa": "raʊnd"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Làm tròn số lên",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tập hợp, gom lại một chỗ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Vây bắt, truy quét hàng loạt",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đèn xanh đỏ chớp, cả nhóm bị đưa lên xe.",
+   "usagePatterns": [
+    {
+     "pattern": "round up to + số chẵn",
+     "note": "Làm tròn lên.",
+     "example": {
+      "en": "Round up to the nearest dollar.",
+      "vi": "Làm tròn lên tới đồng đô la gần nhất.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, so sánh nhất",
+       "points": [
+        "nearest: gần nhất",
+        "dollar: đô la"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "round up + người, vật",
+     "note": "Gom lại.",
+     "example": {
+      "en": "I'll round up the kids for dinner.",
+      "vi": "Để tôi gom bọn nhỏ vô ăn tối.",
+      "grammar": {
+       "structure": "Tương lai với will",
+       "points": [
+        "kids: bọn trẻ",
+        "dinner: bữa tối"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "police + round up + nghi phạm",
+     "note": "Bắt hàng loạt.",
+     "example": {
+      "en": "Police rounded up five suspects.",
+      "vi": "Cảnh sát bắt gọn năm nghi phạm.",
+      "grammar": {
+       "structure": "Quá khứ đơn, số đếm + danh từ",
+       "points": [
+        "suspects: nghi phạm",
+        "police: cảnh sát"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ngược lại, làm tròn xuống là round down.",
+    "Gốc từ chuyện lùa bò của cao bồi.",
+    "Bắt nhiều người một lúc, không dùng cho một người."
+   ],
+   "commonMistakes": [
+    "Nói “round up until ten”. Đúng là round up to ten."
+   ],
+   "contrasts": [
+    {
+     "phrase": "wrap up",
+     "difference": "Wrap up là kết thúc, gói lại."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "gather",
+     "nuance": "Tập hợp."
+    },
+    {
+     "phrase": "raise to the next number",
+     "nuance": "Đưa lên số kế tiếp."
+    },
+    {
+     "phrase": "arrest",
+     "nuance": "Bắt giữ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "round down",
+     "nuance": "Làm tròn xuống."
+    },
+    {
+     "phrase": "scatter",
+     "nuance": "Tản ra."
+    },
+    {
+     "phrase": "release",
+     "nuance": "Thả ra."
+    }
+   ],
+   "collocations": [
+    "round up to ten",
+    "round up the cattle",
+    "round up some volunteers",
+    "round up the usual suspects"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "rounds up",
+    "rounded up",
+    "rounding up"
+   ],
+   "grammarNote": "Round, rounded, rounded."
+  },
+  "examples": [
+   {
+    "en": "I'm 36, but my knees round up to 80.",
+    "vi": "Tôi 36 tuổi, mà đầu gối tôi làm tròn lên 80.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "knees: đầu gối",
+      "but: nhưng"
+     ]
+    }
+   },
+   {
+    "en": "The cowboy rounded up the shopping carts and sang to them.",
+    "vi": "Anh cao bồi lùa hết xe đẩy siêu thị lại rồi hát cho chúng nghe.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "cowboy: cao bồi",
+      "carts: xe đẩy"
+     ]
+    }
+   },
+   {
+    "en": "Police rounded up nine garden gnomes. None of them would talk.",
+    "vi": "Cảnh sát bắt gọn chín chú lùn sân vườn. Không ai chịu khai.",
+    "grammar": {
+     "structure": "Quá khứ đơn, would phủ định với none",
+     "points": [
+      "garden: khu vườn",
+      "none: không ai"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I ate half a pie, so I rounded up and ate the pie.",
+    "vi": "Tôi ăn nửa cái bánh, nên tôi làm tròn lên và ăn hết cái bánh.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + kết quả",
+     "points": [
+      "half: một nửa",
+      "pie: bánh nướng"
+     ]
+    }
+   },
+   {
+    "en": "Mom rounds up the family with two words: \"Free pizza.\"",
+    "vi": "Mẹ gom cả nhà lại bằng hai chữ: “Pizza miễn phí.”",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "family: gia đình",
+      "words: từ, chữ"
+     ]
+    }
+   },
+   {
+    "en": "Can someone round up the penguins before they find the snow machine?",
+    "vi": "Ai đó lùa bầy chim cánh cụt lại trước khi tụi nó thấy máy làm tuyết được không?",
+    "grammar": {
+     "structure": "Câu hỏi với can, mệnh đề before",
+     "points": [
+      "penguins: chim cánh cụt",
+      "snow: tuyết"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The bill is nineteen dollars.",
+      "vi": "Hoá đơn mười chín đô."
+     },
+     {
+      "speaker": "B",
+      "en": "Let's round up.",
+      "vi": "Mình làm tròn lên đi."
+     },
+     {
+      "speaker": "A",
+      "en": "To twenty?",
+      "vi": "Lên hai mươi hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "To next month. I'm broke.",
+      "vi": "Lên tháng sau. Tôi hết tiền rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Tính tiền",
+     "points": [
+      "bill: hoá đơn",
+      "broke: hết tiền"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "If the total is 9.6, call it ten.",
+     "hint": "Dùng If the total is 9.6, to ten.",
+     "sampleAnswer": "If the total is 9.6, round up to ten."
+    },
+    {
+     "prompt": "Go find some friends to help us move.",
+     "hint": "Dùng, some friends to help us move.",
+     "sampleAnswer": "Round up some friends to help us move."
+    },
+    {
+     "prompt": "The dog brought all the sheep together.",
+     "hint": "Dùng The dog, all the sheep.",
+     "sampleAnswer": "The dog rounded up all the sheep."
+    }
+   ],
+   "sampleSentences": [
+    "I always round up when I leave a tip.",
+    "Let's round up everyone and take a picture."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2021,
+  "phrase": "throw in",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/θroʊ ɪn/",
+   "ipaTokens": [
+    {
+     "word": "throw",
+     "ipa": "θroʊ"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    }
+   ],
+   "stressNote": "Nhấn vào in."
+  },
+  "meanings": [
+   {
+    "vi": "Tặng kèm, thêm vào miễn phí",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Chêm vào, xen vào câu chuyện",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Giữa câu chuyện đang trôi, một câu đùa rơi vào.",
+   "usagePatterns": [
+    {
+     "pattern": "throw in + quà",
+     "note": "Tặng kèm.",
+     "example": {
+      "en": "They threw in a free case.",
+      "vi": "Họ tặng kèm một cái ốp miễn phí.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tính từ trước danh từ",
+       "points": [
+        "free: miễn phí",
+        "case: ốp, hộp"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "throw in + món + for free",
+     "note": "Khuyến mãi thêm.",
+     "example": {
+      "en": "I'll throw in the lamp for free.",
+      "vi": "Tôi cho thêm cái đèn luôn, khỏi tính tiền.",
+      "grammar": {
+       "structure": "Tương lai với will",
+       "points": [
+        "lamp: cái đèn",
+        "free: miễn phí"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "throw in + lời nói",
+     "note": "Chêm vào.",
+     "example": {
+      "en": "He always throws in a joke.",
+      "vi": "Anh ấy lúc nào cũng chêm một câu đùa.",
+      "grammar": {
+       "structure": "Hiện tại đơn, trạng từ always",
+       "points": [
+        "joke: câu đùa",
+        "always: luôn luôn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Người bán nói khi muốn chốt đơn.",
+    "Hay đi với a joke, a comment, a few words."
+   ],
+   "commonMistakes": [
+    "Nói “throw in for free a lamp”. Món tặng đứng trước: throw in a lamp for free."
+   ],
+   "contrasts": [
+    {
+     "phrase": "throw in the towel",
+     "difference": "Throw in the towel là bỏ cuộc."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "include",
+     "nuance": "Kèm theo."
+    },
+    {
+     "phrase": "add",
+     "nuance": "Thêm vào."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "charge extra for",
+     "nuance": "Tính thêm tiền."
+    },
+    {
+     "phrase": "leave out",
+     "nuance": "Bỏ ra ngoài."
+    }
+   ],
+   "collocations": [
+    "throw in a discount",
+    "throw in some extras",
+    "throw in a few jokes",
+    "throw in free shipping"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "throws in",
+    "threw in",
+    "thrown in",
+    "throwing in",
+    "throw it in",
+    "throw that in"
+   ],
+   "grammarNote": "Throw bất quy tắc: throw, threw, thrown."
+  },
+  "examples": [
+   {
+    "en": "Buy a couch today, and we'll throw in the man sleeping on it.",
+    "vi": "Hôm nay mua ghế sofa, tụi tôi tặng kèm luôn ông đang ngủ trên đó.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, tương lai với will",
+     "points": [
+      "couch: ghế sofa",
+      "sleeping: đang ngủ"
+     ]
+    }
+   },
+   {
+    "en": "The dentist threw in a balloon, so I forgave him.",
+    "vi": "Ông nha sĩ tặng kèm một trái bong bóng, nên tôi tha thứ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + kết quả",
+     "points": [
+      "balloon: bong bóng",
+      "dentist: nha sĩ"
+     ]
+    }
+   },
+   {
+    "en": "The old landlord threw in two ghosts and a warning about the attic.",
+    "vi": "Ông chủ nhà cũ tặng kèm hai con ma và một lời dặn về gác mái.",
+    "grammar": {
+     "structure": "Quá khứ đơn, số đếm + danh từ",
+     "points": [
+      "ghosts: con ma",
+      "attic: gác mái"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma throws in advice with every cookie. The cookies cost a lot.",
+    "vi": "Cái bánh quy nào bà cũng chêm thêm lời khuyên. Bánh đó mắc lắm.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "advice: lời khuyên",
+      "cost: có giá"
+     ]
+    }
+   },
+   {
+    "en": "My eulogy for the hamster was sad until I threw in a dance.",
+    "vi": "Bài điếu văn cho con hamster buồn lắm, tới khi tôi chêm một điệu nhảy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề until",
+     "points": [
+      "sad: buồn",
+      "dance: điệu nhảy"
+     ]
+    }
+   },
+   {
+    "en": "If I buy two horses, will you throw in a parking space?",
+    "vi": "Nếu tôi mua hai con ngựa, anh tặng kèm một chỗ đậu xe không?",
+    "grammar": {
+     "structure": "Câu điều kiện loại 1",
+     "points": [
+      "horses: con ngựa",
+      "space: chỗ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Người mua và người bán",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "If you buy it today, I'll throw in the tires.",
+      "vi": "Nếu anh mua hôm nay, tôi tặng kèm bánh xe."
+     },
+     {
+      "speaker": "B",
+      "en": "The tires are extra?",
+      "vi": "Bánh xe tính thêm tiền hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "So are the doors.",
+      "vi": "Cửa xe cũng vậy."
+     },
+     {
+      "speaker": "B",
+      "en": "What comes with the car?",
+      "vi": "Vậy xe bán kèm cái gì?"
+     }
+    ],
+    "grammar": {
+     "structure": "Bán xe cũ",
+     "points": [
+      "tires: bánh xe",
+      "doors: cửa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "They gave us breakfast at no extra cost.",
+     "hint": "Dùng They, breakfast for free.",
+     "sampleAnswer": "They threw in breakfast for free."
+    },
+    {
+     "prompt": "She added a comment about the weather.",
+     "hint": "Dùng She, a comment about the weather.",
+     "sampleAnswer": "She threw in a comment about the weather."
+    },
+    {
+     "prompt": "Will you include the chairs for free?",
+     "hint": "Dùng Will you, the chairs for free?",
+     "sampleAnswer": "Will you throw in the chairs for free?"
+    }
+   ],
+   "sampleSentences": [
+    "They threw in an extra battery when I bought the camera.",
+    "Can I just throw in one more idea?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2022,
+  "phrase": "touch up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tʌtʃ ʌp/",
+   "ipaTokens": [
+    {
+     "word": "touch",
+     "ipa": "tʌtʃ"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Dặm lại, tút lại, chỉnh sửa nhỏ",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cây cọ nhỏ chấm nhẹ lên vết xước, bức tường lại liền màu.",
+   "usagePatterns": [
+    {
+     "pattern": "touch up + sơn, son phấn",
+     "note": "Dặm lại.",
+     "example": {
+      "en": "She touched up her lipstick.",
+      "vi": "Cô ấy dặm lại son.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tính từ sở hữu",
+       "points": [
+        "lipstick: son môi",
+        "her: của cô ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "touch up + hình, bài viết",
+     "note": "Chỉnh sửa nhẹ.",
+     "example": {
+      "en": "I touched up the photo a bit.",
+      "vi": "Tôi chỉnh tấm hình lại chút xíu.",
+      "grammar": {
+       "structure": "Quá khứ đơn, trạng từ a bit",
+       "points": [
+        "photo: tấm hình",
+        "bit: chút xíu"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Chỉ sửa chỗ nhỏ cho đẹp hơn, không làm lại từ đầu."
+   ],
+   "commonMistakes": [
+    "Nói “touch up on the paint”. Không cần on: touch up the paint."
+   ],
+   "contrasts": [
+    {
+     "phrase": "touch on",
+     "difference": "Touch on là nhắc sơ qua một đề tài."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "fix up",
+     "nuance": "Sửa sang lại."
+    },
+    {
+     "phrase": "retouch",
+     "nuance": "Chỉnh sửa hình."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "redo",
+     "nuance": "Làm lại hết."
+    },
+    {
+     "phrase": "leave as is",
+     "nuance": "Để nguyên vậy."
+    }
+   ],
+   "collocations": [
+    "touch up the paint",
+    "touch up your makeup",
+    "touch up a photo",
+    "touch up your roots"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "touches up",
+    "touched up",
+    "touching up",
+    "touch it up"
+   ],
+   "grammarNote": "Touch, touched, touched. Ngôi thứ ba thêm es."
+  },
+  "examples": [
+   {
+    "en": "I touched up my passport photo, and now a lion is flying to Ohio.",
+    "vi": "Tôi chỉnh lại hình hộ chiếu, và giờ một con sư tử đang bay tới Ohio.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại tiếp diễn",
+     "points": [
+      "passport: hộ chiếu",
+      "lion: sư tử"
+     ]
+    }
+   },
+   {
+    "en": "The painter touched up the bridge and accidentally painted a goose.",
+    "vi": "Người thợ sơn dặm lại cây cầu và lỡ tay sơn luôn một con ngỗng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ accidentally",
+     "points": [
+      "bridge: cây cầu",
+      "goose: con ngỗng"
+     ]
+    }
+   },
+   {
+    "en": "Dad touches up his bald spot with a marker. It's not working.",
+    "vi": "Bố dặm chỗ hói bằng bút lông. Không ăn thua gì.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hiện tại tiếp diễn",
+     "points": [
+      "marker: bút lông",
+      "bald: hói"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My sister touched up the family portrait and removed me.",
+    "vi": "Chị tôi chỉnh lại bức chân dung gia đình và xoá tôi luôn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "portrait: chân dung",
+      "removed: đã xoá"
+     ]
+    }
+   },
+   {
+    "en": "I'm just touching up the cave painting. Humans, relax.",
+    "vi": "Tôi chỉ dặm lại bức tranh trong hang thôi mà. Loài người, bình tĩnh.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, trạng từ just",
+     "points": [
+      "cave: hang động",
+      "relax: thư giãn"
+     ]
+    }
+   },
+   {
+    "en": "Could you touch up my homework and also write it?",
+    "vi": "Bạn chỉnh giùm bài tập của tôi, rồi viết luôn được không?",
+    "grammar": {
+     "structure": "Câu hỏi lịch sự với could",
+     "points": [
+      "homework: bài tập về nhà",
+      "write: viết"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Give me a second to touch up my makeup.",
+      "vi": "Chờ tôi một giây dặm lại phấn."
+     },
+     {
+      "speaker": "B",
+      "en": "You said that an hour ago.",
+      "vi": "Một tiếng trước bạn cũng nói vậy."
+     },
+     {
+      "speaker": "A",
+      "en": "How do I look?",
+      "vi": "Trông tôi sao?"
+     },
+     {
+      "speaker": "B",
+      "en": "Like a zebra with a job interview.",
+      "vi": "Như con ngựa vằn đi phỏng vấn xin việc."
+     }
+    ],
+    "grammar": {
+     "structure": "Trước giờ chụp hình",
+     "points": [
+      "makeup: đồ trang điểm",
+      "zebra: ngựa vằn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The walls need a little fresh paint.",
+     "hint": "Dùng We need to, the walls.",
+     "sampleAnswer": "We need to touch up the walls."
+    },
+    {
+     "prompt": "He made small changes to his essay last night.",
+     "hint": "Dùng He, his essay last night.",
+     "sampleAnswer": "He touched up his essay last night."
+    },
+    {
+     "prompt": "Let me fix my hair before the picture.",
+     "hint": "Dùng Let me, my hair before the picture.",
+     "sampleAnswer": "Let me touch up my hair before the picture."
+    }
+   ],
+   "sampleSentences": [
+    "The paint is chipped, so I'll touch it up this weekend.",
+    "You don't need to touch up that picture, it's perfect."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2023,
+  "phrase": "go off",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡoʊ ɔf/",
+   "ipaTokens": [
+    {
+     "word": "go",
+     "ipa": "ɡoʊ"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào off."
+  },
+  "meanings": [
+   {
+    "vi": "Reo, đổ chuông",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Phát nổ, cướp cò",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Vụt tắt, mất nguồn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Căn phòng tối thui, tủ lạnh ngừng rung.",
+   "usagePatterns": [
+    {
+     "pattern": "alarm + go off",
+     "note": "Đổ chuông.",
+     "example": {
+      "en": "My alarm went off at six.",
+      "vi": "Chuông báo thức của tôi reo lúc sáu giờ.",
+      "grammar": {
+       "structure": "Quá khứ đơn, at + giờ",
+       "points": [
+        "alarm: báo thức",
+        "six: sáu giờ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "bomb, fireworks + go off",
+     "note": "Nổ.",
+     "example": {
+      "en": "Fireworks went off over the lake.",
+      "vi": "Pháo hoa nổ trên mặt hồ.",
+      "grammar": {
+       "structure": "Quá khứ đơn, over + danh từ",
+       "points": [
+        "fireworks: pháo hoa",
+        "lake: cái hồ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "lights, power + go off",
+     "note": "Tắt phụt.",
+     "example": {
+      "en": "The lights went off during dinner.",
+      "vi": "Đèn tắt phụt giữa bữa tối.",
+      "grammar": {
+       "structure": "Quá khứ đơn, during + danh từ",
+       "points": [
+        "lights: đèn",
+        "dinner: bữa tối"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nghe ngược đời: go off là bắt đầu kêu, không phải tắt.",
+    "Dùng cho bom, pháo, túi khí. Không cần tân ngữ.",
+    "Đèn thì tắt, chuông thì reo. Nhìn chủ ngữ mà đoán nghĩa."
+   ],
+   "commonMistakes": [
+    "Nói “my alarm went on at six”. Chuông reo thì nói went off."
+   ],
+   "contrasts": [
+    {
+     "phrase": "go out",
+     "difference": "Go out là đi chơi, hoặc lửa, đèn tắt."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "ring",
+     "nuance": "Reo."
+    },
+    {
+     "phrase": "explode",
+     "nuance": "Nổ."
+    },
+    {
+     "phrase": "shut off",
+     "nuance": "Tắt."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "stay silent",
+     "nuance": "Im re."
+    },
+    {
+     "phrase": "fail to explode",
+     "nuance": "Không nổ."
+    },
+    {
+     "phrase": "come back on",
+     "nuance": "Có điện lại, sáng lại."
+    }
+   ],
+   "collocations": [
+    "the alarm went off",
+    "fireworks go off",
+    "the lights went off",
+    "a car alarm going off"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "goes off",
+    "went off",
+    "gone off",
+    "going off"
+   ],
+   "grammarNote": "Go bất quy tắc: go, went, gone."
+  },
+  "examples": [
+   {
+    "en": "My alarm went off, so I went off to find a hammer.",
+    "vi": "Chuông reo, nên tôi đi tìm cái búa.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + kết quả",
+     "points": [
+      "hammer: cái búa",
+      "find: tìm"
+     ]
+    }
+   },
+   {
+    "en": "The smoke alarm goes off whenever Mom says she's trying a recipe.",
+    "vi": "Cứ mẹ nói đang thử công thức mới là chuông báo khói reo.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề whenever",
+     "points": [
+      "smoke: khói",
+      "recipe: công thức nấu ăn"
+     ]
+    }
+   },
+   {
+    "en": "When the lights went off, someone ate the entire wedding cake.",
+    "vi": "Khi đèn vụt tắt, có ai đó ăn hết cả cái bánh cưới.",
+    "grammar": {
+     "structure": "Mệnh đề when, quá khứ đơn",
+     "points": [
+      "cake: bánh kem",
+      "entire: toàn bộ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The confetti cannon went off at the library. Shush had no power.",
+    "vi": "Súng bắn kim tuyến nổ trong thư viện. Suỵt cũng vô ích.",
+    "grammar": {
+     "structure": "Quá khứ đơn, at + nơi chốn",
+     "points": [
+      "library: thư viện",
+      "power: quyền lực"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa's stomach went off during the prayer like a small motorcycle.",
+    "vi": "Bụng ông kêu giữa lúc cầu nguyện như chiếc xe máy nhỏ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, like + danh từ",
+     "points": [
+      "stomach: bao tử",
+      "prayer: lời cầu nguyện"
+     ]
+    }
+   },
+   {
+    "en": "Did a car alarm just go off, or is that your singing?",
+    "vi": "Chuông xe vừa kêu, hay đó là bạn đang hát?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "car: xe hơi",
+      "singing: tiếng hát"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Sorry I'm late. My alarm didn't go off.",
+      "vi": "Xin lỗi tôi trễ. Chuông báo thức không reo."
+     },
+     {
+      "speaker": "B",
+      "en": "It's three in the afternoon.",
+      "vi": "Ba giờ chiều rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "It's a very quiet clock.",
+      "vi": "Đồng hồ đó hiền lắm."
+     },
+     {
+      "speaker": "B",
+      "en": "It's Saturday. Go home.",
+      "vi": "Hôm nay thứ bảy. Về nhà đi."
+     }
+    ],
+    "grammar": {
+     "structure": "Đi trễ",
+     "points": [
+      "clock: đồng hồ",
+      "quiet: yên lặng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The fire alarm rang during the test.",
+     "hint": "Dùng The fire alarm, during the test.",
+     "sampleAnswer": "The fire alarm went off during the test."
+    },
+    {
+     "prompt": "The bomb exploded in an empty field.",
+     "hint": "Dùng The bomb, in an empty field.",
+     "sampleAnswer": "The bomb went off in an empty field."
+    },
+    {
+     "prompt": "We lost power in the middle of the movie.",
+     "hint": "Dùng The power, in the middle of the movie.",
+     "sampleAnswer": "The power went off in the middle of the movie."
+    }
+   ],
+   "sampleSentences": [
+    "Whose phone keeps going off?",
+    "Does your alarm go off on weekends too?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2026,
+  "phrase": "boot up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/but ʌp/",
+   "ipaTokens": [
+    {
+     "word": "boot",
+     "ipa": "but"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Khởi động máy tính, thiết bị",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bấm nút nguồn, màn hình đen sáng dần lên với cái logo.",
+   "usagePatterns": [
+    {
+     "pattern": "boot up + máy",
+     "note": "Bật máy lên.",
+     "example": {
+      "en": "Boot up the laptop and wait.",
+      "vi": "Bật máy tính xách tay lên rồi chờ.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "laptop: máy tính xách tay",
+        "wait: chờ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "máy + boot up",
+     "note": "Tự khởi động.",
+     "example": {
+      "en": "My computer takes forever to boot up.",
+      "vi": "Máy tính của tôi khởi động lâu ơi là lâu.",
+      "grammar": {
+       "structure": "Take + thời gian + to + động từ",
+       "points": [
+        "computer: máy tính",
+        "forever: mãi mãi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Khởi động lại là reboot, restart."
+   ],
+   "commonMistakes": [
+    "Nói “boot up the light”. Đèn thì nói turn on the light."
+   ],
+   "contrasts": [
+    {
+     "phrase": "boot out",
+     "difference": "Boot someone out là tống cổ ai ra ngoài."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "start up",
+     "nuance": "Khởi động."
+    },
+    {
+     "phrase": "turn on",
+     "nuance": "Bật lên."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "shut down",
+     "nuance": "Tắt máy."
+    },
+    {
+     "phrase": "crash",
+     "nuance": "Bị sập, treo máy."
+    }
+   ],
+   "collocations": [
+    "boot up the computer",
+    "boot up slowly",
+    "wait for it to boot up",
+    "boot up the system"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "boots up",
+    "booted up",
+    "booting up"
+   ],
+   "grammarNote": "Boot, booted, booted."
+  },
+  "examples": [
+   {
+    "en": "My brain boots up around noon and crashes after lunch.",
+    "vi": "Não tôi khởi động tầm trưa, rồi sập sau bữa trưa.",
+    "grammar": {
+     "structure": "Hiện tại đơn, around + thời điểm",
+     "points": [
+      "brain: bộ não",
+      "lunch: bữa trưa"
+     ]
+    }
+   },
+   {
+    "en": "The robot booted up and immediately asked for a day off.",
+    "vi": "Con robot vừa khởi động xong đã xin nghỉ phép ngay.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ immediately",
+     "points": [
+      "robot: người máy",
+      "day: ngày"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa's computer boots up with a crank and a small prayer.",
+    "vi": "Máy tính của ông khởi động bằng tay quay và một lời cầu nguyện nho nhỏ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "crank: tay quay",
+      "small: nhỏ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I boot up my laptop, make soup, raise a child, then log in.",
+    "vi": "Tôi bật máy tính, nấu súp, nuôi lớn một đứa con, rồi mới đăng nhập.",
+    "grammar": {
+     "structure": "Hiện tại đơn, liệt kê động từ",
+     "points": [
+      "soup: súp",
+      "child: đứa con"
+     ]
+    }
+   },
+   {
+    "en": "The smart fridge booted up and judged my cheese drawer.",
+    "vi": "Tủ lạnh thông minh khởi động xong là chê ngăn phô mai của tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "fridge: tủ lạnh",
+      "drawer: ngăn kéo"
+     ]
+    }
+   },
+   {
+    "en": "Is your husband frozen, or is he still booting up?",
+    "vi": "Chồng bạn bị treo, hay anh ấy còn đang khởi động?",
+    "grammar": {
+     "structure": "Câu hỏi tiếp diễn, trạng từ still",
+     "points": [
+      "husband: chồng",
+      "frozen: đông cứng, bị treo"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Is your computer ready?",
+      "vi": "Máy tính của bạn xong chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "It's still booting up.",
+      "vi": "Nó còn đang khởi động."
+     },
+     {
+      "speaker": "A",
+      "en": "The screen has been on for an hour.",
+      "vi": "Màn hình sáng cả tiếng rồi mà."
+     },
+     {
+      "speaker": "B",
+      "en": "Not the computer. Me.",
+      "vi": "Không phải máy tính. Tôi nè."
+     }
+    ],
+    "grammar": {
+     "structure": "Sáng thứ hai",
+     "points": [
+      "screen: màn hình",
+      "ready: sẵn sàng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Turn on the computer before the meeting.",
+     "hint": "Dùng, the computer before the meeting.",
+     "sampleAnswer": "Boot up the computer before the meeting."
+    },
+    {
+     "prompt": "The old machine starts very slowly.",
+     "hint": "Dùng The old machine, very slowly.",
+     "sampleAnswer": "The old machine boots up very slowly."
+    },
+    {
+     "prompt": "I started the tablet, but the screen stayed black.",
+     "hint": "Dùng I, the tablet, but the screen stayed black.",
+     "sampleAnswer": "I booted up the tablet, but the screen stayed black."
+    }
+   ],
+   "sampleSentences": [
+    "Give it a minute to boot up.",
+    "The system won't boot up after the update."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2031,
+  "phrase": "sync up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/sɪŋk ʌp/",
+   "ipaTokens": [
+    {
+     "word": "sync",
+     "ipa": "sɪŋk"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Trao đổi, họp nhanh cập nhật tiến độ",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Đồng bộ hóa dữ liệu",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hai thiết bị nằm cạnh nhau, vòng tròn xoay, danh sách giống hệt.",
+   "usagePatterns": [
+    {
+     "pattern": "sync up with + người",
+     "note": "Trao đổi nhanh với.",
+     "example": {
+      "en": "Let's sync up with the team.",
+      "vi": "Mình trao đổi nhanh với nhóm đi.",
+      "grammar": {
+       "structure": "Let's + động từ, with + danh từ",
+       "points": [
+        "team: nhóm",
+        "with: với"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "sync up A with B",
+     "note": "Đồng bộ A với B.",
+     "example": {
+      "en": "I synced up my phone with my laptop.",
+      "vi": "Tôi đồng bộ điện thoại với máy tính.",
+      "grammar": {
+       "structure": "Quá khứ đơn, with + danh từ",
+       "points": [
+        "phone: điện thoại",
+        "laptop: máy tính xách tay"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Tiếng công sở, nhất là công ty công nghệ.",
+    "Cũng dùng khi tiếng và hình khớp nhau trong phim."
+   ],
+   "commonMistakes": [
+    "Nói “sync up to my boss” khi muốn nói trao đổi. Đúng là sync up with my boss."
+   ],
+   "contrasts": [
+    {
+     "phrase": "link up",
+     "difference": "Link up là gặp nhau, kết nối với nhau."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "catch up with",
+     "nuance": "Cập nhật với ai."
+    },
+    {
+     "phrase": "synchronize",
+     "nuance": "Đồng bộ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "work separately",
+     "nuance": "Làm riêng lẻ."
+    },
+    {
+     "phrase": "get out of sync",
+     "nuance": "Bị lệch nhau."
+    }
+   ],
+   "collocations": [
+    "sync up with the team",
+    "sync up our calendars",
+    "sync up later today",
+    "sync up your devices"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "syncs up",
+    "synced up",
+    "syncing up"
+   ],
+   "grammarNote": "Sync, synced, synced. Đọc giống sink."
+  },
+  "examples": [
+   {
+    "en": "I synced up my watch with my fridge. Now lunch is always.",
+    "vi": "Tôi đồng bộ đồng hồ với tủ lạnh. Giờ lúc nào cũng là giờ ăn trưa.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "watch: đồng hồ",
+      "lunch: bữa trưa"
+     ]
+    }
+   },
+   {
+    "en": "The owls sync up at midnight and mostly say \"who.\"",
+    "vi": "Bầy cú họp nhanh lúc nửa đêm và chủ yếu hỏi “ai”.",
+    "grammar": {
+     "structure": "Hiện tại đơn, at + thời điểm",
+     "points": [
+      "owls: con cú",
+      "mostly: chủ yếu"
+     ]
+    }
+   },
+   {
+    "en": "Our yawns synced up, and the plane fell asleep.",
+    "vi": "Mấy cái ngáp của tụi tôi khớp nhịp, và cả máy bay ngủ khò.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "plane: máy bay",
+      "asleep: ngủ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My smartwatch synced up with a horse. I ran forty miles today.",
+    "vi": "Đồng hồ thông minh của tôi đồng bộ với một con ngựa. Hôm nay tôi chạy sáu chục cây số.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "horse: con ngựa",
+      "miles: dặm"
+     ]
+    }
+   },
+   {
+    "en": "The twins sync up their sneezes to scare the mailman.",
+    "vi": "Hai đứa sinh đôi hắt hơi cùng lúc để doạ ông đưa thư.",
+    "grammar": {
+     "structure": "Hiện tại đơn, to + động từ chỉ mục đích",
+     "points": [
+      "twins: cặp sinh đôi",
+      "scare: làm sợ"
+     ]
+    }
+   },
+   {
+    "en": "Can we sync up before the meeting about syncing up?",
+    "vi": "Mình trao đổi nhanh trước buổi họp về việc trao đổi nhanh được không?",
+    "grammar": {
+     "structure": "Câu hỏi với can, about + V-ing",
+     "points": [
+      "meeting: cuộc họp",
+      "before: trước"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Do you have five minutes to sync up?",
+      "vi": "Bạn rảnh năm phút trao đổi nhanh không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Sure. What's new with the project?",
+      "vi": "Được. Dự án có gì mới?"
+     },
+     {
+      "speaker": "A",
+      "en": "Nothing. You?",
+      "vi": "Không có gì. Còn bạn?"
+     },
+     {
+      "speaker": "B",
+      "en": "Nothing. Great meeting.",
+      "vi": "Không có gì. Họp hay ghê."
+     }
+    ],
+    "grammar": {
+     "structure": "Trên hành lang",
+     "points": [
+      "five: năm",
+      "project: dự án"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Let's talk quickly about our progress after lunch.",
+     "hint": "Dùng Let's, after lunch.",
+     "sampleAnswer": "Let's sync up after lunch."
+    },
+    {
+     "prompt": "The phone and the tablet have the same photos now.",
+     "hint": "Dùng The phone, with the tablet.",
+     "sampleAnswer": "The phone synced up with the tablet."
+    },
+    {
+     "prompt": "I need to talk with Dana about the schedule.",
+     "hint": "Dùng I need to, Dana about the schedule.",
+     "sampleAnswer": "I need to sync up with Dana about the schedule."
+    }
+   ],
+   "sampleSentences": [
+    "We sync up every Monday morning.",
+    "My calendar won't sync up with my phone."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2032,
+  "phrase": "pop up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pɑp ʌp/",
+   "ipaTokens": [
+    {
+     "word": "pop",
+     "ipa": "pɑp"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Bất ngờ xuất hiện, phát sinh đột xuất",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tự động bật lên trên màn hình",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đang đọc dở, một ô vuông nhảy ra che hết chữ.",
+   "usagePatterns": [
+    {
+     "pattern": "something + pop up",
+     "note": "Có việc đột xuất.",
+     "example": {
+      "en": "Something popped up at work.",
+      "vi": "Ở chỗ làm có việc đột xuất.",
+      "grammar": {
+       "structure": "Quá khứ đơn, at + danh từ",
+       "points": [
+        "something: việc gì đó",
+        "work: chỗ làm"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pop up + nơi chốn",
+     "note": "Mọc lên.",
+     "example": {
+      "en": "New cafes keep popping up downtown.",
+      "vi": "Quán cà phê mới cứ mọc lên ở trung tâm.",
+      "grammar": {
+       "structure": "Keep + V-ing",
+       "points": [
+        "new: mới",
+        "downtown: khu trung tâm"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "cửa sổ, quảng cáo + pop up",
+     "note": "Bật ra.",
+     "example": {
+      "en": "An ad popped up on my screen.",
+      "vi": "Một quảng cáo bật lên trên màn hình.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + danh từ",
+       "points": [
+        "ad: quảng cáo",
+        "screen: màn hình"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nhanh, nhẹ, không báo trước.",
+    "Danh từ pop-up là cửa sổ bật lên, hoặc cửa hàng mở tạm."
+   ],
+   "commonMistakes": [
+    "Nói “an ad was popped up”. Không dùng bị động: an ad popped up."
+   ],
+   "contrasts": [
+    {
+     "phrase": "pop in",
+     "difference": "Pop in là tạt vào chốc lát."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "come up",
+     "nuance": "Phát sinh."
+    },
+    {
+     "phrase": "appear",
+     "nuance": "Hiện ra."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "disappear",
+     "nuance": "Biến mất."
+    },
+    {
+     "phrase": "close",
+     "nuance": "Đóng lại."
+    }
+   ],
+   "collocations": [
+    "pop up out of nowhere",
+    "a message popped up",
+    "ads keep popping up",
+    "pop up on my phone"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "pops up",
+    "popped up",
+    "popping up"
+   ],
+   "grammarNote": "Pop gấp đôi p: popped, popping."
+  },
+  "examples": [
+   {
+    "en": "A gopher popped up at the wedding and caught the bouquet.",
+    "vi": "Một con chuột túi má trồi lên giữa đám cưới và chụp được bó hoa.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "bouquet: bó hoa",
+      "caught: đã bắt được"
+     ]
+    }
+   },
+   {
+    "en": "My ex pops up everywhere, even in this bowl of cereal.",
+    "vi": "Người yêu cũ của tôi xuất hiện khắp nơi, kể cả trong tô ngũ cốc này.",
+    "grammar": {
+     "structure": "Hiện tại đơn, trạng từ even",
+     "points": [
+      "bowl: cái tô",
+      "everywhere: khắp nơi"
+     ]
+    }
+   },
+   {
+    "en": "A window popped up and asked if I was a robot. I hesitated.",
+    "vi": "Một cửa sổ bật lên hỏi tôi có phải robot không. Tôi do dự.",
+    "grammar": {
+     "structure": "Quá khứ đơn, câu tường thuật với if",
+     "points": [
+      "window: cửa sổ",
+      "robot: người máy"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The toast popped up so fast that the dog filed a complaint.",
+    "vi": "Bánh mì nướng bật lên nhanh tới mức con chó nộp đơn khiếu nại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + trạng từ + that",
+     "points": [
+      "toast: bánh mì nướng",
+      "complaint: lời khiếu nại"
+     ]
+    }
+   },
+   {
+    "en": "Every time I diet, a bakery pops up next to my house.",
+    "vi": "Cứ mỗi lần tôi ăn kiêng là một tiệm bánh mọc lên cạnh nhà.",
+    "grammar": {
+     "structure": "Hiện tại đơn, cụm every time",
+     "points": [
+      "bakery: tiệm bánh",
+      "diet: ăn kiêng"
+     ]
+    }
+   },
+   {
+    "en": "Why do mushrooms pop up in our yard wearing tiny hats?",
+    "vi": "Sao nấm mọc lên trong sân nhà mình lại đội nón tí hon vậy?",
+    "grammar": {
+     "structure": "Câu hỏi why, cụm V-ing",
+     "points": [
+      "mushrooms: cây nấm",
+      "hats: cái nón"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I can't make dinner. Something popped up.",
+      "vi": "Tôi không tới ăn tối được. Có việc đột xuất."
+     },
+     {
+      "speaker": "B",
+      "en": "What was it?",
+      "vi": "Việc gì vậy?"
+     },
+     {
+      "speaker": "A",
+      "en": "The next episode.",
+      "vi": "Tập phim kế tiếp."
+     },
+     {
+      "speaker": "B",
+      "en": "That's a terrible excuse. Which show?",
+      "vi": "Cái cớ dở quá. Phim nào vậy?"
+     }
+    ],
+    "grammar": {
+     "structure": "Nhắn tin",
+     "points": [
+      "dinner: bữa tối",
+      "excuse: cái cớ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "An error message suddenly appeared.",
+     "hint": "Dùng An error message.",
+     "sampleAnswer": "An error message popped up."
+    },
+    {
+     "prompt": "A problem came up at the last minute.",
+     "hint": "Dùng A problem, at the last minute.",
+     "sampleAnswer": "A problem popped up at the last minute."
+    },
+    {
+     "prompt": "Food trucks are suddenly appearing all over town.",
+     "hint": "Dùng Food trucks are, all over town.",
+     "sampleAnswer": "Food trucks are popping up all over town."
+    }
+   ],
+   "sampleSentences": [
+    "Sorry, your name just popped up in my contacts.",
+    "If anything pops up, call me."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

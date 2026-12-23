@@ -79,6 +79,7 @@ SPOKEN = [
     (r"(?i)\btear(s?) up (?=at\b|when|every)", r"teer\1 up "),
     (r"\blives (?=in\b|here\b|alone\b|downtown\b|longer\b)", "livs "),
     (r"\b(friends|parents|freshmen|rather) live\b", r"\1 liv"),
+    (r"(?i)\blive(s?) (on|off)\b(?! (?:TV|air|stage))", r"liv\1 \2"),
     (r"(?i)\babuse (?=the |your |my |a |animals|painkillers)", "abuze "),
     (r"^number \+ ", ""),
 ]

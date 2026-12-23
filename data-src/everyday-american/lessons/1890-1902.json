@@ -1,0 +1,1935 @@
+[
+ {
+  "id": 1890,
+  "phrase": "bottle up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈbɑtəl ʌp/",
+   "ipaTokens": [
+    {
+     "word": "bottle",
+     "ipa": "ˈbɑtəl"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của bottle."
+  },
+  "meanings": [
+   {
+    "vi": "Kìm nén, dồn nén cảm xúc",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Chai nước ngọt bị lắc hoài mà nắp vẫn vặn chặt.",
+   "usagePatterns": [
+    {
+     "pattern": "bottle up + cảm xúc",
+     "note": "Giữ trong lòng.",
+     "example": {
+      "en": "Don't bottle up your feelings.",
+      "vi": "Đừng dồn nén cảm xúc.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định",
+       "points": [
+        "feelings: cảm xúc",
+        "your: của bạn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "keep + cảm xúc + bottled up",
+     "note": "Cứ giữ trong lòng.",
+     "example": {
+      "en": "He keeps everything bottled up.",
+      "vi": "Chuyện gì anh ấy cũng giữ trong lòng.",
+      "grammar": {
+       "structure": "Keep + tân ngữ + V3",
+       "points": [
+        "everything: mọi chuyện",
+        "keeps: giữ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Đi với feelings, anger, emotions. Hàm ý không tốt cho sức khoẻ."
+   ],
+   "commonMistakes": [
+    "Nói “bottle up it”. Đại từ đứng giữa: bottle it up."
+   ],
+   "contrasts": [
+    {
+     "phrase": "bottled",
+     "difference": "Bottled water chỉ là nước đóng chai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "hold in",
+     "nuance": "Nén lại."
+    },
+    {
+     "phrase": "keep inside",
+     "nuance": "Giữ trong lòng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "let out",
+     "nuance": "Xả ra."
+    },
+    {
+     "phrase": "open up",
+     "nuance": "Mở lòng."
+    }
+   ],
+   "collocations": [
+    "bottle up your feelings",
+    "bottle up anger",
+    "keep it all bottled up",
+    "stop bottling things up"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "bottles up",
+    "bottled up",
+    "bottling up",
+    "bottle it up",
+    "bottles it up",
+    "bottled it up",
+    "bottle things up",
+    "bottling things up",
+    "bottling it up",
+    "bottle everything up",
+    "bottles everything up"
+   ],
+   "grammarNote": "Bottle, bottled, bottled. V-ing bỏ e: bottling."
+  },
+  "examples": [
+   {
+    "en": "Dad bottled up his feelings for years, then a dog movie opened the lid.",
+    "vi": "Bố dồn nén cảm xúc bao năm, rồi một bộ phim về chó mở tung cái nắp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ then",
+     "points": [
+      "feelings: cảm xúc",
+      "lid: cái nắp"
+     ]
+    }
+   },
+   {
+    "en": "The ketchup never bottles things up. It just takes a hard hit.",
+    "vi": "Tương cà chẳng bao giờ giữ trong lòng. Chỉ cần vỗ mạnh một cái.",
+    "grammar": {
+     "structure": "Hiện tại đơn, trạng từ never",
+     "points": [
+      "ketchup: tương cà",
+      "hit: cú đánh"
+     ]
+    }
+   },
+   {
+    "en": "I bottled up my anger, labeled it, and now it's a hot sauce.",
+    "vi": "Tôi nén cơn giận lại, dán nhãn, và giờ nó thành tương ớt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, liệt kê động từ",
+     "points": [
+      "anger: cơn giận",
+      "sauce: nước xốt"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma bottles up nothing. The neighbors know about my foot.",
+    "vi": "Bà chẳng giữ gì trong lòng. Hàng xóm biết hết chuyện bàn chân tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn",
+     "points": [
+      "neighbors: hàng xóm",
+      "foot: bàn chân"
+     ]
+    }
+   },
+   {
+    "en": "Stop bottling it up. You're sad about the sandwich, and that's okay.",
+    "vi": "Đừng giữ trong lòng nữa. Bạn buồn vì cái bánh mì, và vậy cũng không sao.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh với stop + V-ing",
+     "points": [
+      "sad: buồn",
+      "sandwich: bánh mì kẹp"
+     ]
+    }
+   },
+   {
+    "en": "Is it healthy to bottle up a yawn, or will I explode?",
+    "vi": "Nén cái ngáp lại có lành mạnh không, hay tôi sẽ nổ tung?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, tương lai với will",
+     "points": [
+      "yawn: cái ngáp",
+      "healthy: lành mạnh"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Don't bottle it up. Talk to me.",
+      "vi": "Đừng giữ trong lòng. Nói với tôi đi."
+     },
+     {
+      "speaker": "B",
+      "en": "Okay. I hate your soup.",
+      "vi": "Được. Tôi ghét món súp của bạn."
+     },
+     {
+      "speaker": "A",
+      "en": "Since when?",
+      "vi": "Từ khi nào?"
+     },
+     {
+      "speaker": "B",
+      "en": "Since the first spoon. Wow, I feel great.",
+      "vi": "Từ muỗng đầu tiên. Oa, nhẹ cả người."
+     }
+    ],
+    "grammar": {
+     "structure": "Tâm sự",
+     "points": [
+      "soup: súp",
+      "feelings: cảm xúc"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "It's bad to hide your anger inside.",
+     "hint": "Dùng It's bad to, your anger.",
+     "sampleAnswer": "It's bad to bottle up your anger."
+    },
+    {
+     "prompt": "She never talks about how she feels.",
+     "hint": "Dùng She, her feelings.",
+     "sampleAnswer": "She bottles up her feelings."
+    },
+    {
+     "prompt": "Tell somebody about your problems. Don't keep them inside.",
+     "hint": "Dùng Tell somebody about your problems. Don't, everything đứng giữa.",
+     "sampleAnswer": "Tell somebody about your problems. Don't bottle everything up."
+    }
+   ],
+   "sampleSentences": [
+    "I bottled it up for months before I told her.",
+    "All that bottled up stress made him sick."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1893,
+  "phrase": "tear up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tɛr ʌp/",
+   "ipaTokens": [
+    {
+     "word": "tear",
+     "ipa": "tɛr"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nghĩa xé đọc vần với chair. Nghĩa rưng rưng đọc vần với near."
+  },
+  "meanings": [
+   {
+    "vi": "Xé nát, hủy bỏ hợp đồng",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Rưng rưng, rơm rớm nước mắt",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Mắt long lanh, giọng nghẹn lại, chưa rơi giọt nào.",
+   "usagePatterns": [
+    {
+     "pattern": "tear up + giấy tờ",
+     "note": "Xé nát.",
+     "example": {
+      "en": "She tore up the letter.",
+      "vi": "Cô ấy xé nát lá thư.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "letter: lá thư",
+        "she: cô ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "tear + vật + up",
+     "note": "Xé, phá nát.",
+     "example": {
+      "en": "The puppy tore the pillow up.",
+      "vi": "Con chó con xé nát cái gối.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "pillow: cái gối",
+        "puppy: chó con"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "tear up at, when",
+     "note": "Rưng rưng khi.",
+     "example": {
+      "en": "I tear up at weddings.",
+      "vi": "Cứ đi đám cưới là tôi rưng rưng.",
+      "grammar": {
+       "structure": "Hiện tại đơn, at + sự kiện",
+       "points": [
+        "weddings: đám cưới",
+        "at: ở, tại"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nghĩa bóng: huỷ một thoả thuận, hợp đồng.",
+    "Đọc giống từ tear là nước mắt. Quá khứ nghĩa này là teared up, không phải tore up."
+   ],
+   "commonMistakes": [
+    "Nói “she tore up at the wedding” khi muốn nói rưng rưng. Đúng là she teared up."
+   ],
+   "contrasts": [
+    {
+     "phrase": "tear down",
+     "difference": "Tear down là phá sập."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "rip up",
+     "nuance": "Xé nát."
+    },
+    {
+     "phrase": "get misty-eyed",
+     "nuance": "Mắt ướt."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "tape together",
+     "nuance": "Dán lại."
+    },
+    {
+     "phrase": "laugh",
+     "nuance": "Cười."
+    }
+   ],
+   "collocations": [
+    "tear up a contract",
+    "tear up the letter",
+    "tear up at the end",
+    "teared up a little"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "tears up",
+    "tore up",
+    "torn up",
+    "tearing up",
+    "teared up",
+    "tore the pillow up",
+    "tore it up",
+    "tore them up"
+   ],
+   "grammarNote": "Nghĩa xé: tear, tore, torn. Nghĩa rưng rưng: tear, teared, teared."
+  },
+  "examples": [
+   {
+    "en": "The raccoon tore up my to-do list. Honestly, he saved my weekend.",
+    "vi": "Con gấu mèo xé nát danh sách việc của tôi. Thiệt tình, nó cứu cuối tuần của tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, sở hữu với my",
+     "points": [
+      "list: danh sách",
+      "weekend: cuối tuần"
+     ]
+    }
+   },
+   {
+    "en": "Dad teared up when the grill passed its inspection.",
+    "vi": "Bố rưng rưng khi cái bếp nướng qua được kiểm định.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề when",
+     "points": [
+      "grill: bếp nướng",
+      "inspection: kiểm định"
+     ]
+    }
+   },
+   {
+    "en": "We tore up the contract, and the goat ate the evidence.",
+    "vi": "Tụi tôi xé hợp đồng, và con dê ăn luôn bằng chứng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "contract: hợp đồng",
+      "goat: con dê"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My tough uncle tears up when a cartoon fish waves goodbye.",
+    "vi": "Ông chú cứng rắn của tôi rưng rưng khi con cá hoạt hình vẫy chào.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề when",
+     "points": [
+      "tough: cứng rắn",
+      "fish: con cá"
+     ]
+    }
+   },
+   {
+    "en": "She teared up a little, then blamed the onion in another city.",
+    "vi": "Cô ấy hơi rưng rưng, rồi đổ tại củ hành ở thành phố khác.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ then",
+     "points": [
+      "onion: củ hành",
+      "city: thành phố"
+     ]
+    }
+   },
+   {
+    "en": "Who tore up the carpet, and why is the cat whistling?",
+    "vi": "Ai xé nát tấm thảm, và sao con mèo lại huýt sáo?",
+    "grammar": {
+     "structure": "Câu hỏi với who, câu hỏi why",
+     "points": [
+      "carpet: tấm thảm",
+      "whistling: huýt sáo"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Are you okay? You teared up.",
+      "vi": "Anh ổn không? Anh rưng rưng kìa."
+     },
+     {
+      "speaker": "B",
+      "en": "It's just so beautiful.",
+      "vi": "Tại nó đẹp quá."
+     },
+     {
+      "speaker": "A",
+      "en": "The movie hasn't started yet.",
+      "vi": "Phim chưa chiếu mà."
+     },
+     {
+      "speaker": "B",
+      "en": "I mean the popcorn.",
+      "vi": "Anh nói bịch bắp rang."
+     }
+    ],
+    "grammar": {
+     "structure": "Xem phim",
+     "points": [
+      "movie: phim",
+      "popcorn: bắp rang"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He ripped the photo into small pieces.",
+     "hint": "Dùng He, the photo.",
+     "sampleAnswer": "He tore up the photo."
+    },
+    {
+     "prompt": "Her eyes got wet when she heard the song.",
+     "hint": "Dùng She, when she heard the song.",
+     "sampleAnswer": "She teared up when she heard the song."
+    },
+    {
+     "prompt": "They canceled the agreement last week.",
+     "hint": "Dùng They, the agreement last week.",
+     "sampleAnswer": "They tore up the agreement last week."
+    }
+   ],
+   "sampleSentences": [
+    "I teared up when my son said thank you.",
+    "He got angry and tore up the ticket."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1895,
+  "phrase": "burst out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/bɜrst aʊt/",
+   "ipaTokens": [
+    {
+     "word": "burst",
+     "ipa": "bɜrst"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Bất chợt bật cười, òa khóc",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Thốt lên, buột miệng la lớn",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Lao ra, ùa ra đột ngột",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Chuông reo, cánh cửa bật mở, lũ trẻ chạy ào ra sân.",
+   "usagePatterns": [
+    {
+     "pattern": "burst out laughing, crying",
+     "note": "Bật cười, oà khóc.",
+     "example": {
+      "en": "We all burst out laughing.",
+      "vi": "Tất cả tụi tôi bật cười.",
+      "grammar": {
+       "structure": "Burst out + V-ing",
+       "points": [
+        "laughing: cười",
+        "all: tất cả"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "burst out with + lời nói",
+     "note": "Buột miệng nói.",
+     "example": {
+      "en": "He burst out with the answer.",
+      "vi": "Cậu ấy buột miệng nói ra đáp án.",
+      "grammar": {
+       "structure": "Quá khứ đơn, with + danh từ",
+       "points": [
+        "answer: đáp án",
+        "he: cậu ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "burst out of + nơi",
+     "note": "Lao ra khỏi.",
+     "example": {
+      "en": "The kids burst out of the school.",
+      "vi": "Bọn trẻ ùa ra khỏi trường.",
+      "grammar": {
+       "structure": "Quá khứ đơn, of + danh từ",
+       "points": [
+        "kids: bọn trẻ",
+        "school: trường học"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Cũng nói burst into laughter, burst into tears.",
+    "Hay đi sau lời trích trong ngoặc kép.",
+    "Có nơi chốn thì thêm of."
+   ],
+   "commonMistakes": [
+    "Nói “burst out to laugh”. Đúng là burst out laughing."
+   ],
+   "contrasts": [
+    {
+     "phrase": "burst in",
+     "difference": "Burst in là xông vào phòng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "break out",
+     "nuance": "Bật ra."
+    },
+    {
+     "phrase": "blurt out",
+     "nuance": "Buột miệng nói."
+    },
+    {
+     "phrase": "rush out",
+     "nuance": "Lao ra."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "hold back",
+     "nuance": "Nén lại."
+    },
+    {
+     "phrase": "keep quiet",
+     "nuance": "Im lặng."
+    },
+    {
+     "phrase": "sneak out",
+     "nuance": "Lẻn ra."
+    }
+   ],
+   "collocations": [
+    "burst out laughing",
+    "burst out crying",
+    "burst out of the room",
+    "burst out singing"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "bursts out",
+    "bursting out"
+   ],
+   "grammarNote": "Burst không đổi: burst, burst, burst."
+  },
+  "examples": [
+   {
+    "en": "The whole jury burst out laughing at the banana's alibi.",
+    "vi": "Cả bồi thẩm đoàn bật cười trước chứng cứ ngoại phạm của trái chuối.",
+    "grammar": {
+     "structure": "Burst out + V-ing, sở hữu cách",
+     "points": [
+      "jury: bồi thẩm đoàn",
+      "banana: chuối"
+     ]
+    }
+   },
+   {
+    "en": "My toes burst out of my socks. They want to see the world.",
+    "vi": "Mấy ngón chân lao ra khỏi vớ. Tụi nó muốn ngắm thế giới.",
+    "grammar": {
+     "structure": "Quá khứ đơn, want to + động từ",
+     "points": [
+      "toes: ngón chân",
+      "socks: vớ"
+     ]
+    }
+   },
+   {
+    "en": "\"It was the hamster!\" Dad burst out, before we asked anything.",
+    "vi": "“Thủ phạm là con hamster!”, bố buột miệng, khi tụi tôi chưa hỏi gì.",
+    "grammar": {
+     "structure": "Quá khứ đơn, before + mệnh đề",
+     "points": [
+      "hamster: chuột hamster",
+      "asked: đã hỏi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Twenty clowns burst out of the tiny car and paid for parking.",
+    "vi": "Hai mươi chú hề ùa ra khỏi chiếc xe tí hon rồi trả tiền đậu xe.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "clowns: chú hề",
+      "parking: đậu xe"
+     ]
+    }
+   },
+   {
+    "en": "Grandma bursts out singing whenever the microwave beeps.",
+    "vi": "Cứ lò vi sóng kêu là bà cất tiếng hát.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề whenever",
+     "points": [
+      "microwave: lò vi sóng",
+      "singing: hát"
+     ]
+    }
+   },
+   {
+    "en": "Did the bride burst out crying, or did she try the fruitcake?",
+    "vi": "Cô dâu oà khóc, hay cô ấy vừa nếm bánh trái cây?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "bride: cô dâu",
+      "crying: khóc"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You can't burst out laughing in a library!",
+      "vi": "Bạn không được bật cười trong thư viện!"
+     },
+     {
+      "speaker": "B",
+      "en": "Sorry. I remembered a joke.",
+      "vi": "Xin lỗi. Tôi nhớ ra một câu đùa."
+     },
+     {
+      "speaker": "A",
+      "en": "Tell me, but quietly.",
+      "vi": "Kể tôi nghe, mà nhỏ thôi."
+     },
+     {
+      "speaker": "B",
+      "en": "It's about how you dance.",
+      "vi": "Nó nói về kiểu nhảy của bạn."
+     }
+    ],
+    "grammar": {
+     "structure": "Trong thư viện",
+     "points": [
+      "library: thư viện",
+      "joke: câu đùa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Suddenly the baby started to cry.",
+     "hint": "Dùng Suddenly the baby.",
+     "sampleAnswer": "Suddenly the baby burst out crying."
+    },
+    {
+     "prompt": "\"I love you!\" he said suddenly.",
+     "hint": "Dùng \"I love you!\" he.",
+     "sampleAnswer": "\"I love you!\" he burst out."
+    },
+    {
+     "prompt": "A dog ran out of the bushes.",
+     "hint": "Dùng A dog, the bushes.",
+     "sampleAnswer": "A dog burst out of the bushes."
+    }
+   ],
+   "sampleSentences": [
+    "I saw his face and burst out laughing.",
+    "Everyone burst out singing at midnight."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1897,
+  "phrase": "pump up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pʌmp ʌp/",
+   "ipaTokens": [
+    {
+     "word": "pump",
+     "ipa": "pʌmp"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Bơm căng, làm phồng",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Khuấy động, tiếp thêm hào hứng",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Tăng mức độ, số lượng, âm lượng",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ngón tay vặn nút loa lên hết cỡ.",
+   "usagePatterns": [
+    {
+     "pattern": "pump up + bánh xe, bóng",
+     "note": "Bơm hơi.",
+     "example": {
+      "en": "I pumped up my bike tires.",
+      "vi": "Tôi bơm bánh xe đạp.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "tires: bánh xe",
+        "bike: xe đạp"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pump + người + up",
+     "note": "Làm ai hăng lên.",
+     "example": {
+      "en": "This song pumps me up.",
+      "vi": "Bài hát này làm tôi hăng lên.",
+      "grammar": {
+       "structure": "Hiện tại đơn, tân ngữ đứng giữa",
+       "points": [
+        "song: bài hát",
+        "me: tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pump up the volume",
+     "note": "Vặn to lên.",
+     "example": {
+      "en": "Pump up the volume! I love this song.",
+      "vi": "Vặn to lên! Tôi mê bài này.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, hiện tại đơn",
+       "points": [
+        "volume: âm lượng",
+        "love: mê"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho bánh xe, bóng, nệm hơi. Cũng dùng cho cơ bắp.",
+    "Tính từ: I'm so pumped up! Tôi hăng quá!",
+    "Hay gặp trong âm nhạc, quảng cáo, kinh doanh."
+   ],
+   "commonMistakes": [
+    "Nói “pump up me”. Đại từ đứng giữa: pump me up."
+   ],
+   "contrasts": [
+    {
+     "phrase": "pump in",
+     "difference": "Pump in là bơm vào bên trong, rót tiền vào."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "inflate",
+     "nuance": "Bơm phồng."
+    },
+    {
+     "phrase": "fire up",
+     "nuance": "Làm hăng lên."
+    },
+    {
+     "phrase": "boost",
+     "nuance": "Tăng lên."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "deflate",
+     "nuance": "Xì hơi."
+    },
+    {
+     "phrase": "discourage",
+     "nuance": "Làm nản lòng."
+    },
+    {
+     "phrase": "turn down",
+     "nuance": "Vặn nhỏ."
+    }
+   ],
+   "collocations": [
+    "pump up a tire",
+    "pump up the crowd",
+    "pump up the volume",
+    "get pumped up"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "pumps up",
+    "pumped up",
+    "pumping up",
+    "pump it up",
+    "pumped it up",
+    "pumps me up",
+    "pump me up",
+    "pump us up",
+    "pumped us up",
+    "pump them up",
+    "pumped them up",
+    "pumps us up",
+    "pump himself up",
+    "pumps himself up"
+   ],
+   "grammarNote": "Pump, pumped, pumped. Đại từ luôn đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "I pumped up the air mattress for an hour. It was a raincoat.",
+    "vi": "Tôi bơm cái nệm hơi suốt một tiếng. Nó là cái áo mưa.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + khoảng thời gian",
+     "points": [
+      "mattress: tấm nệm",
+      "raincoat: áo mưa"
+     ]
+    }
+   },
+   {
+    "en": "Dad pumps himself up for grocery shopping with drums and face paint.",
+    "vi": "Bố lấy khí thế đi siêu thị bằng tiếng trống và sơn mặt.",
+    "grammar": {
+     "structure": "Hiện tại đơn, đại từ phản thân",
+     "points": [
+      "shopping: mua sắm",
+      "paint: sơn"
+     ]
+    }
+   },
+   {
+    "en": "The coach's speech pumped us up so much that we missed the game.",
+    "vi": "Bài nói của huấn luyện viên làm tụi tôi hăng tới mức lỡ luôn trận đấu.",
+    "grammar": {
+     "structure": "So much + that, sở hữu cách",
+     "points": [
+      "speech: bài nói",
+      "game: trận đấu"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma pumped up the volume, and the gravy started to dance.",
+    "vi": "Bà vặn nhạc to lên, và nồi nước xốt bắt đầu nhảy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, start to + động từ",
+     "points": [
+      "volume: âm lượng",
+      "gravy: nước xốt"
+     ]
+    }
+   },
+   {
+    "en": "He pumped up his muscles by putting oranges in his sleeves.",
+    "vi": "Anh ấy làm cơ bắp to lên bằng cách nhét cam vào tay áo.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + V-ing",
+     "points": [
+      "muscles: cơ bắp",
+      "oranges: trái cam"
+     ]
+    }
+   },
+   {
+    "en": "Can you pump up my confidence, or at least this balloon?",
+    "vi": "Bạn bơm thêm tự tin cho tôi được không, hay ít ra bơm cái bong bóng này?",
+    "grammar": {
+     "structure": "Câu hỏi với can, or + cụm danh từ",
+     "points": [
+      "confidence: sự tự tin",
+      "balloon: bong bóng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Are you pumped up for the race?",
+      "vi": "Bạn hăng cho cuộc đua chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "So pumped up! What time does it start?",
+      "vi": "Hăng lắm! Mấy giờ bắt đầu?"
+     },
+     {
+      "speaker": "A",
+      "en": "Now. We're on the couch.",
+      "vi": "Ngay bây giờ. Mình đang ngồi ghế sofa."
+     },
+     {
+      "speaker": "B",
+      "en": "Right. Pass the chips!",
+      "vi": "Đúng rồi. Đưa bịch khoai đây!"
+     }
+    ],
+    "grammar": {
+     "structure": "Trước giờ chạy đua",
+     "points": [
+      "race: cuộc đua",
+      "couch: ghế sofa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Put more air in the ball, please.",
+     "hint": "Dùng, the ball, please.",
+     "sampleAnswer": "Pump up the ball, please."
+    },
+    {
+     "prompt": "The loud music made the crowd excited.",
+     "hint": "Dùng The loud music, the crowd.",
+     "sampleAnswer": "The loud music pumped up the crowd."
+    },
+    {
+     "prompt": "The store increased its prices before the holidays.",
+     "hint": "Dùng The store, its prices before the holidays.",
+     "sampleAnswer": "The store pumped up its prices before the holidays."
+    }
+   ],
+   "sampleSentences": [
+    "I need some coffee to pump me up.",
+    "We were all pumped up before the concert."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1898,
+  "phrase": "hype up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/haɪp ʌp/",
+   "ipaTokens": [
+    {
+     "word": "hype",
+     "ipa": "haɪp"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Cổ vũ, khích lệ tinh thần ai đó",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Thổi phồng, quảng bá rầm rộ",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Biển quảng cáo khắp phố cho một thứ chưa ai thấy.",
+   "usagePatterns": [
+    {
+     "pattern": "hype + người + up",
+     "note": "Cổ vũ ai.",
+     "example": {
+      "en": "My friends always hype me up.",
+      "vi": "Bạn bè lúc nào cũng cổ vũ tôi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, tân ngữ đứng giữa",
+       "points": [
+        "friends: bạn bè",
+        "always: luôn luôn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hype up + sản phẩm, phim",
+     "note": "Quảng cáo rầm rộ.",
+     "example": {
+      "en": "They hyped up the movie too much.",
+      "vi": "Họ thổi phồng bộ phim quá mức.",
+      "grammar": {
+       "structure": "Quá khứ đơn, too much",
+       "points": [
+        "movie: phim",
+        "much: nhiều"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Từ của giới trẻ. Hype man là người đứng cạnh hò reo cổ vũ.",
+    "Hay có ý: quảng cáo hơn thực tế."
+   ],
+   "commonMistakes": [
+    "Nói “hype up me”. Đại từ đứng giữa: hype me up."
+   ],
+   "contrasts": [
+    {
+     "phrase": "hyped",
+     "difference": "I'm so hyped là tôi háo hức quá."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "pump up",
+     "nuance": "Làm hăng lên."
+    },
+    {
+     "phrase": "talk up",
+     "nuance": "Khen, quảng cáo."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "bring down",
+     "nuance": "Làm tụt hứng."
+    },
+    {
+     "phrase": "play down",
+     "nuance": "Nói giảm đi."
+    }
+   ],
+   "collocations": [
+    "hype me up",
+    "hype up the crowd",
+    "hype up a new product",
+    "don't hype it up too much"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "hypes up",
+    "hyped up",
+    "hyping up",
+    "hype me up",
+    "hypes me up",
+    "hyped me up",
+    "hype it up",
+    "hyped it up",
+    "hype him up",
+    "hype her up",
+    "hyped him up",
+    "hype myself up",
+    "hypes himself up",
+    "hyping me up",
+    "hyped the soup up"
+   ],
+   "grammarNote": "Hype, hyped, hyped. V-ing bỏ e: hyping."
+  },
+  "examples": [
+   {
+    "en": "My dog hypes me up every time I open the front door.",
+    "vi": "Lần nào tôi mở cửa nhà, con chó cũng cổ vũ tôi nhiệt tình.",
+    "grammar": {
+     "structure": "Hiện tại đơn, every time + mệnh đề",
+     "points": [
+      "front: phía trước",
+      "door: cánh cửa"
+     ]
+    }
+   },
+   {
+    "en": "The waiter hyped up the soup. It was water with a rumor.",
+    "vi": "Anh phục vụ quảng cáo món súp dữ lắm. Nó là nước lã kèm tin đồn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "soup: súp",
+      "rumor: tin đồn"
+     ]
+    }
+   },
+   {
+    "en": "I hyped myself up in the mirror, and the mirror clapped slowly.",
+    "vi": "Tôi tự cổ vũ mình trước gương, và cái gương vỗ tay chậm rãi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, đại từ phản thân",
+     "points": [
+      "mirror: gương",
+      "slowly: chậm rãi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandpa hyped up his nap for a week, and it did not disappoint.",
+    "vi": "Ông quảng cáo giấc ngủ trưa suốt một tuần, và nó không làm ai thất vọng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, phủ định quá khứ",
+     "points": [
+      "nap: giấc ngủ trưa",
+      "week: tuần"
+     ]
+    }
+   },
+   {
+    "en": "They hyped up the comet, and it texted that it was tired.",
+    "vi": "Họ quảng cáo rầm rộ cái sao chổi, và nó nhắn là nó mệt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề that",
+     "points": [
+      "comet: sao chổi",
+      "tired: mệt"
+     ]
+    }
+   },
+   {
+    "en": "Can someone hype me up while I fold this fitted sheet?",
+    "vi": "Ai cổ vũ tôi trong lúc tôi gấp tấm ga bo chun này được không?",
+    "grammar": {
+     "structure": "Câu hỏi với can, while + mệnh đề",
+     "points": [
+      "fold: gấp",
+      "sheet: ga giường"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'm so nervous. Hype me up!",
+      "vi": "Tôi run quá. Cổ vũ tôi đi!"
+     },
+     {
+      "speaker": "B",
+      "en": "You're smart! You're ready!",
+      "vi": "Bạn thông minh! Bạn sẵn sàng rồi!"
+     },
+     {
+      "speaker": "A",
+      "en": "Yes! What else?",
+      "vi": "Đúng! Còn gì nữa?"
+     },
+     {
+      "speaker": "B",
+      "en": "Your shirt is inside out!",
+      "vi": "Áo bạn mặc trái kìa!"
+     }
+    ],
+    "grammar": {
+     "structure": "Trước buổi phỏng vấn",
+     "points": [
+      "interview: phỏng vấn",
+      "shirt: áo sơ mi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Her sister encouraged her before the show.",
+     "hint": "Dùng Her sister, her đứng giữa, before the show.",
+     "sampleAnswer": "Her sister hyped her up before the show."
+    },
+    {
+     "prompt": "The ads made the phone sound amazing.",
+     "hint": "Dùng The ads, the phone.",
+     "sampleAnswer": "The ads hyped up the phone."
+    },
+    {
+     "prompt": "Don't make the party sound so great.",
+     "hint": "Dùng Don't, the party so much.",
+     "sampleAnswer": "Don't hype up the party so much."
+    }
+   ],
+   "sampleSentences": [
+    "The DJ knows how to hype up a crowd.",
+    "People hyped it up, but it was just okay."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1901,
+  "phrase": "wear down",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/wɛr daʊn/",
+   "ipaTokens": [
+    {
+     "word": "wear",
+     "ipa": "wɛr"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào down."
+  },
+  "meanings": [
+   {
+    "vi": "Bị mòn, làm mòn dần",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Làm ai đó kiệt sức, khuất phục",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Năn nỉ lần thứ hai mươi, người kia thở dài gật đầu.",
+   "usagePatterns": [
+    {
+     "pattern": "wear down",
+     "note": "Mòn đi.",
+     "example": {
+      "en": "The heels of my boots wore down.",
+      "vi": "Đế giày ống của tôi mòn rồi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, of + danh từ",
+       "points": [
+        "boots: giày ống",
+        "heels: gót giày"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "wear + người + down",
+     "note": "Làm ai mệt, xiêu lòng.",
+     "example": {
+      "en": "The kids wore me down.",
+      "vi": "Bọn trẻ làm tôi xiêu lòng.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "kids: bọn trẻ",
+        "me: tôi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Mòn dần từ bề mặt, chưa hẳn hư. Hư hẳn là wear out.",
+    "Có thể do nài nỉ, căng thẳng, công việc kéo dài."
+   ],
+   "commonMistakes": [
+    "Viết “weared down”. Đúng là wore down, worn down."
+   ],
+   "contrasts": [
+    {
+     "phrase": "wear off",
+     "difference": "Wear off là hết tác dụng dần."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "grind down",
+     "nuance": "Mài mòn."
+    },
+    {
+     "phrase": "exhaust",
+     "nuance": "Làm kiệt sức."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "build up",
+     "nuance": "Bồi đắp thêm."
+    },
+    {
+     "phrase": "perk up",
+     "nuance": "Làm tỉnh táo."
+    }
+   ],
+   "collocations": [
+    "wear down your teeth",
+    "worn down by stress",
+    "finally wore him down",
+    "wear down over time"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "wears down",
+    "wore down",
+    "worn down",
+    "wearing down",
+    "wear me down",
+    "wears me down",
+    "wore me down",
+    "wear him down",
+    "wore him down",
+    "wear you down",
+    "wear them down",
+    "wearing me down",
+    "wore us down",
+    "wore the judge down",
+    "wear her down"
+   ],
+   "grammarNote": "Wear bất quy tắc: wear, wore, worn."
+  },
+  "examples": [
+   {
+    "en": "My daughter wore me down. We now own a llama named Tax.",
+    "vi": "Con gái tôi nài nỉ tới khi tôi chịu thua. Giờ nhà có con lạc đà tên Thuế.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "daughter: con gái",
+      "llama: lạc đà không bướu"
+     ]
+    }
+   },
+   {
+    "en": "The path to the fridge is so worn down that it has a street name.",
+    "vi": "Lối đi tới tủ lạnh mòn tới mức có tên đường luôn.",
+    "grammar": {
+     "structure": "So + tính từ + that",
+     "points": [
+      "path: lối đi",
+      "fridge: tủ lạnh"
+     ]
+    }
+   },
+   {
+    "en": "One small duck wore the judge down with eye contact.",
+    "vi": "Một con vịt nhỏ làm ông thẩm phán chịu thua chỉ bằng ánh mắt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "duck: con vịt",
+      "judge: thẩm phán"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Mondays wear me down, and Tuesdays finish the paperwork.",
+    "vi": "Thứ hai làm tôi kiệt sức, còn thứ ba lo nốt giấy tờ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "Mondays: ngày thứ hai",
+      "paperwork: giấy tờ"
+     ]
+    }
+   },
+   {
+    "en": "My pencil wore down to a dot, but the dot can still draw.",
+    "vi": "Cây bút chì của tôi mòn còn một chấm, mà cái chấm đó vẫn vẽ được.",
+    "grammar": {
+     "structure": "Quá khứ đơn, câu với can",
+     "points": [
+      "pencil: bút chì",
+      "dot: dấu chấm"
+     ]
+    }
+   },
+   {
+    "en": "How long until these puppy eyes wear you down?",
+    "vi": "Bao lâu nữa thì đôi mắt cún con này làm bạn xiêu lòng?",
+    "grammar": {
+     "structure": "Câu hỏi how long, until + mệnh đề",
+     "points": [
+      "puppy: chó con",
+      "eyes: đôi mắt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You said no puppy. What happened?",
+      "vi": "Anh nói không nuôi chó mà. Chuyện gì vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "I got worn down by the kids.",
+      "vi": "Bọn trẻ nài nỉ làm anh xiêu lòng."
+     },
+     {
+      "speaker": "A",
+      "en": "The kids are at camp.",
+      "vi": "Bọn trẻ đang đi trại hè mà."
+     },
+     {
+      "speaker": "B",
+      "en": "Fine. The puppy wore me down.",
+      "vi": "Thôi được. Con chó con làm anh xiêu lòng."
+     }
+    ],
+    "grammar": {
+     "structure": "Mua chó",
+     "points": [
+      "puppy: chó con",
+      "leash: dây dắt chó"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The steps have become thinner over the years.",
+     "hint": "Dùng The steps have, over the years.",
+     "sampleAnswer": "The steps have worn down over the years."
+    },
+    {
+     "prompt": "All this stress is making her exhausted.",
+     "hint": "Dùng All this stress is, her đứng giữa.",
+     "sampleAnswer": "All this stress is wearing her down."
+    },
+    {
+     "prompt": "He asked again and again until I said yes.",
+     "hint": "Dùng He, me đứng giữa, until I said yes.",
+     "sampleAnswer": "He wore me down until I said yes."
+    }
+   ],
+   "sampleSentences": [
+    "Grinding your teeth wears them down.",
+    "Don't let the bad news wear you down."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1902,
+  "phrase": "drag down",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/dræɡ daʊn/",
+   "ipaTokens": [
+    {
+     "word": "drag",
+     "ipa": "dræɡ"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào down."
+  },
+  "meanings": [
+   {
+    "vi": "Kéo tụt xuống, làm sa sút",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Làm ai đó kiệt sức, suy sụp",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Kéo, lôi xuống dưới",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cái va li nặng lôi xuống từng bậc thang.",
+   "usagePatterns": [
+    {
+     "pattern": "drag down + điểm số, đội",
+     "note": "Kéo tụt.",
+     "example": {
+      "en": "One bad test dragged down my grade.",
+      "vi": "Một bài kiểm tra tệ kéo tụt điểm của tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "grade: điểm số",
+        "test: bài kiểm tra"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "drag + người + down",
+     "note": "Làm ai nặng nề.",
+     "example": {
+      "en": "Don't let him drag you down.",
+      "vi": "Đừng để anh ta làm bạn suy sụp.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định, let + người",
+       "points": [
+        "him: anh ta",
+        "you: bạn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "drag + vật + down + nơi",
+     "note": "Lôi xuống.",
+     "example": {
+      "en": "We dragged the couch down the stairs.",
+      "vi": "Tụi tôi lôi cái sofa xuống cầu thang.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "couch: ghế sofa",
+        "stairs: cầu thang"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Chủ ngữ là một phần yếu làm hại cả tổng thể.",
+    "Hay nói về bạn xấu, tin buồn, công việc.",
+    "Nghĩa đen, vật nặng hoặc người không chịu đi."
+   ],
+   "commonMistakes": [
+    "Nói “drag down me”. Đại từ đứng giữa: drag me down."
+   ],
+   "contrasts": [
+    {
+     "phrase": "drag on",
+     "difference": "Drag on là kéo dài lê thê."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "pull down",
+     "nuance": "Kéo xuống."
+    },
+    {
+     "phrase": "depress",
+     "nuance": "Làm suy sụp."
+    },
+    {
+     "phrase": "haul down",
+     "nuance": "Lôi xuống."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "lift up",
+     "nuance": "Nâng lên."
+    },
+    {
+     "phrase": "cheer up",
+     "nuance": "Làm vui lên."
+    },
+    {
+     "phrase": "carry up",
+     "nuance": "Khiêng lên."
+    }
+   ],
+   "collocations": [
+    "drag down the team",
+    "drag you down",
+    "drag down the average",
+    "drag it down the stairs"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "drags down",
+    "dragged down",
+    "dragging down",
+    "drag me down",
+    "drags me down",
+    "dragged me down",
+    "drag you down",
+    "drag us down",
+    "drags us down",
+    "dragging us down",
+    "dragged us down",
+    "drag it down",
+    "dragged it down",
+    "dragged the couch down",
+    "dragging you down",
+    "drag him down",
+    "dragged the tuba down",
+    "dragging her down",
+    "dragged the heavy box down"
+   ],
+   "grammarNote": "Gấp đôi g: dragged, dragging."
+  },
+  "examples": [
+   {
+    "en": "My left foot is dragging down the whole dance team.",
+    "vi": "Bàn chân trái của tôi đang kéo tụt cả đội nhảy.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn",
+     "points": [
+      "foot: bàn chân",
+      "team: đội"
+     ]
+    }
+   },
+   {
+    "en": "Gravity drags me down, and so does the word \"potluck.\"",
+    "vi": "Trọng lực kéo tôi xuống, và chữ “tiệc góp món” cũng vậy.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so + trợ động từ + chủ ngữ",
+     "points": [
+      "gravity: trọng lực",
+      "word: chữ"
+     ]
+    }
+   },
+   {
+    "en": "He dragged the tuba down nine floors to play one note.",
+    "vi": "Anh ấy lôi cây kèn tuba xuống chín tầng lầu để thổi đúng một nốt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+     "points": [
+      "floors: tầng lầu",
+      "note: nốt nhạc"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The office fish is sad, and it's dragging us down.",
+    "vi": "Con cá ở văn phòng buồn, và nó làm tụi tôi buồn theo.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hiện tại tiếp diễn",
+     "points": [
+      "fish: con cá",
+      "sad: buồn"
+     ]
+    }
+   },
+   {
+    "en": "One raisin dragged down an entire tray of cookies.",
+    "vi": "Một hạt nho khô kéo tụt danh tiếng của cả khay bánh quy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, of + danh từ",
+     "points": [
+      "tray: cái khay",
+      "cookies: bánh quy"
+     ]
+    }
+   },
+   {
+    "en": "Is your job dragging you down, or is that just the backpack?",
+    "vi": "Công việc làm bạn nặng nề, hay chỉ là do cái ba lô?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, or + câu hỏi",
+     "points": [
+      "job: công việc",
+      "backpack: ba lô"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'm sorry. I'm dragging down our score.",
+      "vi": "Xin lỗi. Tôi đang kéo tụt điểm của đội."
+     },
+     {
+      "speaker": "B",
+      "en": "It's okay. Just hit one pin.",
+      "vi": "Không sao. Trúng một chai là được."
+     },
+     {
+      "speaker": "A",
+      "en": "I hit the snack bar.",
+      "vi": "Tôi trúng quầy đồ ăn vặt rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "How many points is that?",
+      "vi": "Vậy được mấy điểm?"
+     }
+    ],
+    "grammar": {
+     "structure": "Chơi bowling",
+     "points": [
+      "score: điểm",
+      "ball: quả bóng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The bad reviews are hurting our sales.",
+     "hint": "Dùng The bad reviews are, our sales.",
+     "sampleAnswer": "The bad reviews are dragging down our sales."
+    },
+    {
+     "prompt": "Her sadness was making her weaker every day.",
+     "hint": "Dùng Her sadness was, her đứng giữa.",
+     "sampleAnswer": "Her sadness was dragging her down."
+    },
+    {
+     "prompt": "They pulled the heavy box to the basement.",
+     "hint": "Dùng They, the heavy box, to the basement.",
+     "sampleAnswer": "They dragged the heavy box down to the basement."
+    }
+   ],
+   "sampleSentences": [
+    "Negative people can drag you down.",
+    "Low prices dragged down profits last year."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

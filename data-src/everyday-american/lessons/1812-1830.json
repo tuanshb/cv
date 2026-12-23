@@ -1,0 +1,2408 @@
+[
+ {
+  "id": 1812,
+  "phrase": "leave off",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/liv ɔf/",
+   "ipaTokens": [
+    {
+     "word": "leave",
+     "ipa": "liv"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào off."
+  },
+  "meanings": [
+   {
+    "vi": "Dừng lại, tạm ngừng việc đang làm",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bỏ sót, bỏ qua khỏi danh sách",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Danh sách dài ngoằng mà dò hoài không thấy tên mình.",
+   "usagePatterns": [
+    {
+     "pattern": "where + người + left off",
+     "note": "Chỗ đang dừng.",
+     "example": {
+      "en": "Let's start where we left off.",
+      "vi": "Mình bắt đầu từ chỗ lần trước dừng nhé.",
+      "grammar": {
+       "structure": "Mệnh đề where, quá khứ đơn",
+       "points": [
+        "start: bắt đầu",
+        "where: chỗ mà"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pick up where we left off",
+     "note": "Tiếp tục như cũ.",
+     "example": {
+      "en": "We picked up right where we left off.",
+      "vi": "Tụi tôi nối lại y như chưa hề xa cách.",
+      "grammar": {
+       "structure": "Quá khứ đơn, mệnh đề where",
+       "points": [
+        "right: ngay",
+        "picked: đã nối lại"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "leave + người + off the list",
+     "note": "Bỏ sót ai.",
+     "example": {
+      "en": "You left me off the list.",
+      "vi": "Bạn bỏ sót tôi trong danh sách rồi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "list: danh sách",
+        "me: tôi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Gần như luôn đi trong cụm where I, we left off.",
+    "Có thể vô tình hoặc cố ý."
+   ],
+   "commonMistakes": [
+    "Nói “leave off the list me”. Đại từ đứng giữa: leave me off the list."
+   ],
+   "contrasts": [
+    {
+     "phrase": "leave out",
+     "difference": "Leave out là bỏ ra ngoài, loại ra nói chung."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "stop",
+     "nuance": "Dừng."
+    },
+    {
+     "phrase": "omit",
+     "nuance": "Bỏ sót."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "resume",
+     "nuance": "Tiếp tục lại."
+    },
+    {
+     "phrase": "include",
+     "nuance": "Đưa vào."
+    }
+   ],
+   "collocations": [
+    "where we left off",
+    "pick up where I left off",
+    "left off the list",
+    "leave my name off"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "leaves off",
+    "left off",
+    "leaving off",
+    "left me off",
+    "leave me off",
+    "left him off",
+    "left her off",
+    "left them off",
+    "left my name off",
+    "leave my name off",
+    "left us off",
+    "left the turkey off",
+    "leave the onions off",
+    "left the groom off",
+    "leave you off",
+    "left you off",
+    "left it off"
+   ],
+   "grammarNote": "Leave bất quy tắc: leave, left, left."
+  },
+  "examples": [
+   {
+    "en": "I picked up my diet right where I left off: at the pie.",
+    "vi": "Tôi tiếp tục ăn kiêng đúng chỗ đang dừng: ngay cái bánh nướng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề where",
+     "points": [
+      "diet: chế độ ăn",
+      "right: ngay"
+     ]
+    }
+   },
+   {
+    "en": "They left the groom off the guest list, so he came as a waiter.",
+    "vi": "Họ bỏ sót chú rể trong danh sách khách, nên anh ta vào làm phục vụ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "groom: chú rể",
+      "waiter: phục vụ"
+     ]
+    }
+   },
+   {
+    "en": "The mosquito left off at my elbow and continued at breakfast.",
+    "vi": "Con muỗi dừng lại ở khuỷu tay tôi, rồi sáng ra làm tiếp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, at + vị trí",
+     "points": [
+      "elbow: khuỷu tay",
+      "breakfast: bữa sáng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Where did we leave off? You were yelling about soup.",
+    "vi": "Mình đang nói tới đâu rồi? Bạn đang la hét về món súp.",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, quá khứ tiếp diễn",
+     "points": [
+      "soup: súp",
+      "yelling: la hét"
+     ]
+    }
+   },
+   {
+    "en": "Leave the onions off my burger, and off my street if possible.",
+    "vi": "Đừng bỏ hành vào burger của tôi, và đừng để hành trên phố tôi luôn nếu được.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, if possible",
+     "points": [
+      "onions: hành tây",
+      "street: con phố"
+     ]
+    }
+   },
+   {
+    "en": "Santa left me off the good list. He sent a chart.",
+    "vi": "Ông già Noel không ghi tôi vào danh sách ngoan. Ông gửi kèm biểu đồ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+     "points": [
+      "chart: biểu đồ",
+      "list: danh sách"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "So, where did I leave off?",
+      "vi": "Vậy, tôi kể tới đâu rồi?"
+     },
+     {
+      "speaker": "B",
+      "en": "You were in the woods, and the bear was behind you.",
+      "vi": "Bạn ở trong rừng, và con gấu ở sau lưng."
+     },
+     {
+      "speaker": "A",
+      "en": "Right. Then we got married.",
+      "vi": "Đúng rồi. Rồi tụi tôi cưới nhau."
+     },
+     {
+      "speaker": "B",
+      "en": "You left something off that story.",
+      "vi": "Bạn bỏ sót gì đó rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Kể chuyện dở dang",
+     "points": [
+      "story: câu chuyện",
+      "bear: con gấu"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Let's continue from the place we stopped yesterday.",
+     "hint": "Dùng Let's continue from where we, yesterday.",
+     "sampleAnswer": "Let's continue from where we left off yesterday."
+    },
+    {
+     "prompt": "My name isn't on the list by mistake.",
+     "hint": "Dùng Someone, my name đứng giữa, the list by mistake.",
+     "sampleAnswer": "Someone left my name off the list by mistake."
+    },
+    {
+     "prompt": "This is the page where I stopped reading.",
+     "hint": "Dùng This is where I.",
+     "sampleAnswer": "This is where I left off."
+    }
+   ],
+   "sampleSentences": [
+    "Can you remember where we left off?",
+    "Don't leave me off the invitation!"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1814,
+  "phrase": "pull together",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pʊl təˈɡɛðɚ/",
+   "ipaTokens": [
+    {
+     "word": "pull",
+     "ipa": "pʊl"
+    },
+    {
+     "word": "together",
+     "ipa": "təˈɡɛðɚ"
+    }
+   ],
+   "stressNote": "Nhấn vào âm giữa của together."
+  },
+  "meanings": [
+   {
+    "vi": "Chung sức, đồng lòng, hợp lực",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Gom góp, tổng hợp lại cho hoàn chỉnh",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Mấy mảnh rời rạc trên bàn dần ghép thành một bức.",
+   "usagePatterns": [
+    {
+     "pattern": "pull together",
+     "note": "Đồng lòng.",
+     "example": {
+      "en": "The whole town pulled together after the fire.",
+      "vi": "Cả thị trấn đồng lòng sau vụ cháy.",
+      "grammar": {
+       "structure": "Quá khứ đơn, after + danh từ",
+       "points": [
+        "town: thị trấn",
+        "fire: vụ cháy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pull together + báo cáo, bữa ăn",
+     "note": "Gom lại thành.",
+     "example": {
+      "en": "I pulled together a quick dinner.",
+      "vi": "Tôi gom góp nấu một bữa tối nhanh.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "dinner: bữa tối",
+        "quick: nhanh"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Thường nói về lúc khó khăn.",
+    "Pull yourself together lại là lấy lại bình tĩnh."
+   ],
+   "commonMistakes": [
+    "Nói “pull together ourselves” khi muốn nói hợp lực. Chỉ cần pull together."
+   ],
+   "contrasts": [
+    {
+     "phrase": "get together",
+     "difference": "Get together là tụ họp gặp nhau."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "work together",
+     "nuance": "Cùng nhau làm."
+    },
+    {
+     "phrase": "put together",
+     "nuance": "Ghép lại, chuẩn bị."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fall apart",
+     "nuance": "Tan rã."
+    },
+    {
+     "phrase": "take apart",
+     "nuance": "Tháo rời ra."
+    }
+   ],
+   "collocations": [
+    "pull together as a team",
+    "pull together a report",
+    "pulled together to help",
+    "pull yourself together"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "pulls together",
+    "pulled together",
+    "pulling together",
+    "pull yourself together",
+    "pull it together",
+    "pulled it together",
+    "pull myself together",
+    "pulled himself together"
+   ],
+   "grammarNote": "Pull, pulled, pulled. Nghĩa đầu không có tân ngữ."
+  },
+  "examples": [
+   {
+    "en": "The team pulled together and finally opened the pickle jar.",
+    "vi": "Cả đội đồng lòng và cuối cùng cũng mở được hũ dưa chuột muối.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ finally",
+     "points": [
+      "jar: cái hũ",
+      "team: đội"
+     ]
+    }
+   },
+   {
+    "en": "I pulled together an outfit from the floor, and people clapped.",
+    "vi": "Tôi gom một bộ đồ từ dưới sàn, và người ta vỗ tay.",
+    "grammar": {
+     "structure": "Quá khứ đơn, from + danh từ",
+     "points": [
+      "outfit: bộ đồ",
+      "floor: sàn nhà"
+     ]
+    }
+   },
+   {
+    "en": "\"Pull yourself together,\" Mom told the lasagna.",
+    "vi": "“Bình tĩnh lại coi”, mẹ nói với dĩa lasagna đang rã ra.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, đại từ phản thân",
+     "points": [
+      "yourself: chính bạn",
+      "lasagna: mì lasagna"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "When the lights went out, the family pulled together around one phone.",
+    "vi": "Khi cúp điện, cả nhà quây lại bên nhau quanh một cái điện thoại.",
+    "grammar": {
+     "structure": "Mệnh đề when, quá khứ đơn",
+     "points": [
+      "lights: đèn",
+      "phone: điện thoại"
+     ]
+    }
+   },
+   {
+    "en": "Grandma pulled together a feast from crackers and pure confidence.",
+    "vi": "Bà gom góp thành một bữa tiệc từ bánh quy giòn và sự tự tin.",
+    "grammar": {
+     "structure": "Quá khứ đơn, from + danh từ",
+     "points": [
+      "feast: bữa tiệc",
+      "confidence: sự tự tin"
+     ]
+    }
+   },
+   {
+    "en": "Can these shoelaces pull together, or should I hire tape?",
+    "vi": "Mấy sợi dây giày này đoàn kết được không, hay tôi thuê băng keo?",
+    "grammar": {
+     "structure": "Câu hỏi với can, or + câu hỏi",
+     "points": [
+      "shoelaces: dây giày",
+      "tape: băng keo"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Can you pull together some slides?",
+      "vi": "Bạn gom vài trang trình chiếu được không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Sure. When do you need them?",
+      "vi": "Được. Khi nào bạn cần?"
+     },
+     {
+      "speaker": "A",
+      "en": "Two minutes ago.",
+      "vi": "Hai phút trước."
+     },
+     {
+      "speaker": "B",
+      "en": "Then I pulled together one slide. It says \"Sorry.\"",
+      "vi": "Vậy tôi gom được một trang. Nó ghi “Xin lỗi”."
+     }
+    ],
+    "grammar": {
+     "structure": "Bài thuyết trình",
+     "points": [
+      "slides: trang trình chiếu",
+      "minutes: phút"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Our family worked as a team during the storm.",
+     "hint": "Dùng Our family, during the storm.",
+     "sampleAnswer": "Our family pulled together during the storm."
+    },
+    {
+     "prompt": "She collected the facts and made a report.",
+     "hint": "Dùng She, a report from the facts.",
+     "sampleAnswer": "She pulled together a report from the facts."
+    },
+    {
+     "prompt": "Stop crying and calm down!",
+     "hint": "Dùng Stop crying and, yourself đứng giữa.",
+     "sampleAnswer": "Stop crying and pull yourself together!"
+    }
+   ],
+   "sampleSentences": [
+    "We can do this if we pull together.",
+    "It took a week to pull together all the numbers."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1815,
+  "phrase": "put in",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pʊt ɪn/",
+   "ipaTokens": [
+    {
+     "word": "put",
+     "ipa": "pʊt"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    }
+   ],
+   "stressNote": "Nhấn vào in."
+  },
+  "meanings": [
+   {
+    "vi": "Bỏ ra, dành ra thời gian hay công sức",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Lắp đặt thiết bị, hệ thống",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Nộp đơn, đệ trình yêu cầu",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tờ đơn trượt qua khe quầy, người bên kia đóng dấu.",
+   "usagePatterns": [
+    {
+     "pattern": "put in + thời gian, công sức",
+     "note": "Bỏ ra.",
+     "example": {
+      "en": "She put in a lot of work.",
+      "vi": "Cô ấy bỏ ra rất nhiều công sức.",
+      "grammar": {
+       "structure": "Quá khứ đơn, a lot of + danh từ",
+       "points": [
+        "work: công sức",
+        "lot: nhiều"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "put in + thiết bị",
+     "note": "Lắp.",
+     "example": {
+      "en": "We put in a new kitchen sink.",
+      "vi": "Tụi tôi lắp bồn rửa mới trong bếp.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "sink: bồn rửa",
+        "kitchen: nhà bếp"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "put in for + điều muốn",
+     "note": "Xin.",
+     "example": {
+      "en": "He put in for a transfer.",
+      "vi": "Anh ấy nộp đơn xin thuyên chuyển.",
+      "grammar": {
+       "structure": "Quá khứ đơn, for + danh từ",
+       "points": [
+        "transfer: chuyển nơi làm",
+        "for: để xin"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay đi với hours, effort, time, work.",
+    "Dùng cho cửa sổ, hồ bơi, máy lạnh, sàn nhà.",
+    "Put in an order là đặt hàng. Put in a good word là nói tốt giùm."
+   ],
+   "commonMistakes": [
+    "Viết “putted in”. Put không đổi: put, put, put."
+   ],
+   "contrasts": [
+    {
+     "phrase": "put on",
+     "difference": "Put on là mặc vào, bật lên."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "devote",
+     "nuance": "Dành cho."
+    },
+    {
+     "phrase": "install",
+     "nuance": "Lắp đặt."
+    },
+    {
+     "phrase": "submit",
+     "nuance": "Nộp."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "slack off",
+     "nuance": "Lơ là, trốn việc."
+    },
+    {
+     "phrase": "take out",
+     "nuance": "Gỡ ra."
+    },
+    {
+     "phrase": "withdraw",
+     "nuance": "Rút lại."
+    }
+   ],
+   "collocations": [
+    "put in long hours",
+    "put in a new floor",
+    "put in a request",
+    "put in extra effort"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "puts in",
+    "putting in",
+    "put it in",
+    "put them in"
+   ],
+   "grammarNote": "Put không đổi: put, put, put. V-ing: putting."
+  },
+  "examples": [
+   {
+    "en": "I put in ten hours at work. Nine were in the elevator.",
+    "vi": "Tôi ở chỗ làm mười tiếng. Chín tiếng là trong thang máy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, in + danh từ",
+     "points": [
+      "hours: tiếng",
+      "elevator: thang máy"
+     ]
+    }
+   },
+   {
+    "en": "My neighbor put in a moat. Now the mail comes by swan.",
+    "vi": "Hàng xóm tôi đào một con hào. Giờ thư tới bằng thiên nga.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + phương tiện",
+     "points": [
+      "swan: thiên nga",
+      "mail: thư từ"
+     ]
+    }
+   },
+   {
+    "en": "The cat put in a request for more chicken and fewer guests.",
+    "vi": "Con mèo nộp đơn xin thêm thịt gà và bớt khách.",
+    "grammar": {
+     "structure": "Quá khứ đơn, fewer + danh từ",
+     "points": [
+      "request: yêu cầu",
+      "chicken: thịt gà"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad put in a skylight by accident, with his foot.",
+    "vi": "Bố lỡ lắp một cái cửa sổ trời, bằng bàn chân.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by accident",
+     "points": [
+      "skylight: cửa sổ trời",
+      "foot: bàn chân"
+     ]
+    }
+   },
+   {
+    "en": "If you put in the effort, the couch puts in the comfort.",
+    "vi": "Nếu bạn bỏ công sức, ghế sofa sẽ góp phần êm ái.",
+    "grammar": {
+     "structure": "Câu điều kiện, hiện tại đơn",
+     "points": [
+      "effort: công sức",
+      "comfort: sự thoải mái"
+     ]
+    }
+   },
+   {
+    "en": "Did you put in for vacation, or are those just loud sandals?",
+    "vi": "Bạn nộp đơn xin nghỉ rồi, hay chỉ là đôi dép quai màu mè?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "vacation: kỳ nghỉ",
+      "sandals: dép quai"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you put in for a raise?",
+      "vi": "Bạn nộp đơn xin tăng lương chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes. The boss sent it back.",
+      "vi": "Rồi. Sếp trả lại."
+     },
+     {
+      "speaker": "A",
+      "en": "With a note?",
+      "vi": "Có ghi chú gì không?"
+     },
+     {
+      "speaker": "B",
+      "en": "As a paper airplane.",
+      "vi": "Sếp xếp nó thành máy bay giấy."
+     }
+    ],
+    "grammar": {
+     "structure": "Xin tăng lương",
+     "points": [
+      "raise: tăng lương",
+      "airplane: máy bay"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She spends fifty hours a week at work.",
+     "hint": "Dùng She, fifty hours a week at work.",
+     "sampleAnswer": "She puts in fifty hours a week at work."
+    },
+    {
+     "prompt": "They installed new windows last summer.",
+     "hint": "Dùng They, new windows last summer.",
+     "sampleAnswer": "They put in new windows last summer."
+    },
+    {
+     "prompt": "I asked officially for a day off.",
+     "hint": "Dùng I, a request for a day off.",
+     "sampleAnswer": "I put in a request for a day off."
+    }
+   ],
+   "sampleSentences": [
+    "You'll get better if you put in the time.",
+    "We're putting in a pool this spring."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1816,
+  "phrase": "put into",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pʊt ˈɪntu/",
+   "ipaTokens": [
+    {
+     "word": "put",
+     "ipa": "pʊt"
+    },
+    {
+     "word": "into",
+     "ipa": "ˈɪntu"
+    }
+   ],
+   "stressNote": "Nhấn vào put."
+  },
+  "meanings": [
+   {
+    "vi": "Dồn công sức, thời gian, tiền bạc vào",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bỏ vào, đặt vào bên trong",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đưa vào thực tế, áp dụng",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Trang giấy ý tưởng bước ra thành việc làm thật.",
+   "usagePatterns": [
+    {
+     "pattern": "put + công sức + into + việc",
+     "note": "Dồn vào.",
+     "example": {
+      "en": "She put her heart into this cake.",
+      "vi": "Cô ấy dồn hết tâm huyết vào cái bánh này.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ + into",
+       "points": [
+        "heart: trái tim",
+        "cake: bánh kem"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "put + vật + into + chỗ",
+     "note": "Bỏ vào.",
+     "example": {
+      "en": "Put the milk into the fridge.",
+      "vi": "Bỏ sữa vào tủ lạnh đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, into + nơi chốn",
+       "points": [
+        "milk: sữa",
+        "fridge: tủ lạnh"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "put + ý tưởng + into practice",
+     "note": "Đem ra áp dụng.",
+     "example": {
+      "en": "Let's put this idea into practice.",
+      "vi": "Mình đem ý tưởng này ra làm thử đi.",
+      "grammar": {
+       "structure": "Câu rủ với let's",
+       "points": [
+        "idea: ý tưởng",
+        "practice: thực hành"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay đi với effort, energy, heart, money.",
+    "Nói put in cũng được.",
+    "Các cụm cố định: put into practice, put into action, put into words."
+   ],
+   "commonMistakes": [
+    "Nói “put into it effort”. Đúng là put effort into it."
+   ],
+   "contrasts": [
+    {
+     "phrase": "put in",
+     "difference": "Put in không có tân ngữ sau in, còn put into phải có."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "pour into",
+     "nuance": "Dồn, đổ vào."
+    },
+    {
+     "phrase": "place in",
+     "nuance": "Đặt vào."
+    },
+    {
+     "phrase": "apply",
+     "nuance": "Áp dụng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "hold back",
+     "nuance": "Giữ lại, không dốc sức."
+    },
+    {
+     "phrase": "take out of",
+     "nuance": "Lấy ra khỏi."
+    },
+    {
+     "phrase": "ignore",
+     "nuance": "Bỏ qua, phớt lờ."
+    }
+   ],
+   "collocations": [
+    "put effort into it",
+    "put money into the business",
+    "put it into words",
+    "put the plan into action"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "puts into",
+    "putting into",
+    "put her heart into",
+    "put effort into",
+    "put more effort into",
+    "put the milk into",
+    "put this idea into",
+    "put it into",
+    "put all my money into",
+    "puts his soul into",
+    "put six eggs into",
+    "put the plan into",
+    "put the cat into",
+    "putting pickles into",
+    "put the theory into",
+    "put my feelings into",
+    "put the cookies into",
+    "put that much work into",
+    "put so much work into",
+    "put your phone into"
+   ],
+   "grammarNote": "Put không đổi. Tân ngữ đứng giữa put và into."
+  },
+  "examples": [
+   {
+    "en": "Dad puts his soul into parallel parking. It takes a village.",
+    "vi": "Bố đậu xe song song bằng cả linh hồn. Phải cả làng phụ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, tân ngữ + into",
+     "points": [
+      "soul: linh hồn",
+      "village: ngôi làng"
+     ]
+    }
+   },
+   {
+    "en": "I put all my money into a food truck. It drove away.",
+    "vi": "Tôi dồn hết tiền vào một chiếc xe bán đồ ăn. Nó chạy mất.",
+    "grammar": {
+     "structure": "Quá khứ đơn, tân ngữ + into",
+     "points": [
+      "truck: xe tải",
+      "money: tiền"
+     ]
+    }
+   },
+   {
+    "en": "She put six eggs into the pan and got seven opinions.",
+    "vi": "Cô ấy bỏ sáu quả trứng vào chảo và nhận được bảy ý kiến.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "eggs: trứng",
+      "opinions: ý kiến"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We put the plan into action, and the action was mostly falling.",
+    "vi": "Tụi tôi đưa kế hoạch vào hành động, mà hành động chủ yếu là té.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "plan: kế hoạch",
+      "falling: té ngã"
+     ]
+    }
+   },
+   {
+    "en": "I can't put my feelings into words, so here is a drum.",
+    "vi": "Tôi không diễn tả cảm xúc thành lời được, nên đây là cái trống.",
+    "grammar": {
+     "structure": "Phủ định với can't, so + mệnh đề",
+     "points": [
+      "feelings: cảm xúc",
+      "drum: cái trống"
+     ]
+    }
+   },
+   {
+    "en": "Who keeps putting pickles into my rain boots?",
+    "vi": "Ai cứ bỏ dưa chuột muối vào ủng đi mưa của tôi vậy?",
+    "grammar": {
+     "structure": "Câu hỏi với who, keep + V-ing",
+     "points": [
+      "pickles: dưa chuột muối",
+      "boots: ủng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Mẹ và con",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You put so much work into this volcano!",
+      "vi": "Con bỏ nhiều công vô cái núi lửa này ghê!"
+     },
+     {
+      "speaker": "B",
+      "en": "Thanks. Stand back.",
+      "vi": "Cảm ơn mẹ. Mẹ đứng lùi ra."
+     },
+     {
+      "speaker": "A",
+      "en": "How much baking soda did you use?",
+      "vi": "Con dùng bao nhiêu thuốc muối?"
+     },
+     {
+      "speaker": "B",
+      "en": "What do you mean, how much? The store is empty.",
+      "vi": "Bao nhiêu là sao? Tiệm hết sạch rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Bài thủ công",
+     "points": [
+      "volcano: núi lửa",
+      "soda: thuốc muối nở"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He worked really hard on the garden.",
+     "hint": "Dùng He, a lot of effort, the garden.",
+     "sampleAnswer": "He put a lot of effort into the garden."
+    },
+    {
+     "prompt": "Place your phone in your bag, please.",
+     "hint": "Dùng, your phone, your bag, please.",
+     "sampleAnswer": "Put your phone into your bag, please."
+    },
+    {
+     "prompt": "Now we have to use the theory in real life.",
+     "hint": "Dùng Now we have to, the theory, practice.",
+     "sampleAnswer": "Now we have to put the theory into practice."
+    }
+   ],
+   "sampleSentences": [
+    "I put a lot of time into this project.",
+    "It's hard to put it into words."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1818,
+  "phrase": "stand in for",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/stænd ɪn fɔr/",
+   "ipaTokens": [
+    {
+     "word": "stand",
+     "ipa": "stænd"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    },
+    {
+     "word": "for",
+     "ipa": "fɔr"
+    }
+   ],
+   "stressNote": "Nhấn vào in."
+  },
+  "meanings": [
+   {
+    "vi": "Làm thay, thay thế tạm thời cho ai đó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Chỗ đứng có vạch phấn, người khác bước vào đứng đúng vạch đó.",
+   "usagePatterns": [
+    {
+     "pattern": "stand in for + người",
+     "note": "Thay cho ai.",
+     "example": {
+      "en": "Can you stand in for me on Friday?",
+      "vi": "Thứ sáu bạn làm thay tôi được không?",
+      "grammar": {
+       "structure": "Câu hỏi với can, for + người",
+       "points": [
+        "Friday: thứ sáu",
+        "me: tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "stand in for + người + as + vai trò",
+     "note": "Thay ai làm gì.",
+     "example": {
+      "en": "He stood in for the coach as our leader.",
+      "vi": "Anh ấy thay huấn luyện viên dẫn dắt tụi tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, as + vai trò",
+       "points": [
+        "coach: huấn luyện viên",
+        "leader: người dẫn dắt"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Chỉ tạm thời. Trong phim, stand-in là người đứng thế diễn viên lúc chỉnh đèn."
+   ],
+   "commonMistakes": [
+    "Nói “stand for me” khi nhờ làm thay. Phải có in: stand in for me."
+   ],
+   "contrasts": [
+    {
+     "phrase": "stand for",
+     "difference": "Stand for là viết tắt của, tượng trưng cho."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "fill in for",
+     "nuance": "Làm thay."
+    },
+    {
+     "phrase": "cover for",
+     "nuance": "Trực thay."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "show up",
+     "nuance": "Tự có mặt."
+    },
+    {
+     "phrase": "take back over",
+     "nuance": "Quay lại đảm nhận."
+    }
+   ],
+   "collocations": [
+    "stand in for a teacher",
+    "stand in for the boss",
+    "stood in for him",
+    "stand in for a sick actor"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "stands in for",
+    "stood in for",
+    "standing in for"
+   ],
+   "grammarNote": "Stand bất quy tắc: stand, stood, stood."
+  },
+  "examples": [
+   {
+    "en": "A mop stood in for the bride at the rehearsal. The groom cried anyway.",
+    "vi": "Cây lau nhà đứng thế cô dâu ở buổi tập. Chú rể vẫn khóc.",
+    "grammar": {
+     "structure": "Quá khứ đơn, at + sự kiện",
+     "points": [
+      "bride: cô dâu",
+      "mop: cây lau nhà"
+     ]
+    }
+   },
+   {
+    "en": "My twin stood in for me at the dentist, and now I owe her a tooth.",
+    "vi": "Em sinh đôi đi nha sĩ thay tôi, và giờ tôi nợ em một cái răng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "dentist: nha sĩ",
+      "tooth: răng"
+     ]
+    }
+   },
+   {
+    "en": "The weatherman was sick, so a frog stood in for him.",
+    "vi": "Anh dự báo thời tiết bị bệnh, nên một con ếch làm thay.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "frog: con ếch",
+      "sick: bệnh"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "In our school play, a baked potato stands in for the moon.",
+    "vi": "Trong vở kịch ở trường, một củ khoai nướng đóng thế mặt trăng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, in + danh từ",
+     "points": [
+      "potato: củ khoai tây",
+      "moon: mặt trăng"
+     ]
+    }
+   },
+   {
+    "en": "Uncle Ray is standing in for the clown. Nobody has noticed.",
+    "vi": "Chú Ray đang làm thay chú hề. Chưa ai nhận ra.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, hiện tại hoàn thành",
+     "points": [
+      "clown: chú hề",
+      "noticed: để ý thấy"
+     ]
+    }
+   },
+   {
+    "en": "Could a pillow stand in for me at Monday's meeting?",
+    "vi": "Cái gối họp thay tôi hôm thứ hai được không?",
+    "grammar": {
+     "structure": "Câu hỏi với could, sở hữu cách",
+     "points": [
+      "pillow: cái gối",
+      "meeting: cuộc họp"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Can you stand in for me at lunch?",
+      "vi": "Trưa nay bạn thay tôi được không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Sure. What do I have to do?",
+      "vi": "Được. Tôi phải làm gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "Eat with my mother-in-law.",
+      "vi": "Ăn trưa với mẹ vợ tôi."
+     },
+     {
+      "speaker": "B",
+      "en": "I just remembered my dentist.",
+      "vi": "Tôi mới nhớ ra có hẹn nha sĩ."
+     }
+    ],
+    "grammar": {
+     "structure": "Nhờ làm thay",
+     "points": [
+      "dentist: nha sĩ",
+      "lunch: bữa trưa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Our teacher was sick, so Mr. Lee took her place.",
+     "hint": "Dùng Our teacher was sick, so Mr. Lee, her.",
+     "sampleAnswer": "Our teacher was sick, so Mr. Lee stood in for her."
+    },
+    {
+     "prompt": "Who will do the captain's job today?",
+     "hint": "Dùng Who will, the captain today?",
+     "sampleAnswer": "Who will stand in for the captain today?"
+    },
+    {
+     "prompt": "I'm doing Anna's job this week.",
+     "hint": "Dùng I'm, Anna this week.",
+     "sampleAnswer": "I'm standing in for Anna this week."
+    }
+   ],
+   "sampleSentences": [
+    "Thanks for standing in for me last night.",
+    "Nobody can really stand in for her."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1823,
+  "phrase": "write up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/raɪt ʌp/",
+   "ipaTokens": [
+    {
+     "word": "write",
+     "ipa": "raɪt"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Viết thành bài hay báo cáo hoàn chỉnh",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Lập biên bản kỷ luật, cảnh cáo ai đó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tờ biên bản đẩy qua bàn, kèm cây bút chờ ký.",
+   "usagePatterns": [
+    {
+     "pattern": "write up + ghi chú, kết quả",
+     "note": "Viết hoàn chỉnh.",
+     "example": {
+      "en": "I need to write up my notes.",
+      "vi": "Tôi cần viết lại ghi chú cho hoàn chỉnh.",
+      "grammar": {
+       "structure": "Need to + động từ",
+       "points": [
+        "notes: ghi chú",
+        "need: cần"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "get written up for + lỗi",
+     "note": "Bị lập biên bản vì.",
+     "example": {
+      "en": "He got written up for being late.",
+      "vi": "Anh ấy bị lập biên bản vì đi trễ.",
+      "grammar": {
+       "structure": "Bị động với get, for + V-ing",
+       "points": [
+        "late: trễ",
+        "being: việc bị"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Danh từ write-up là bài viết, bài đánh giá.",
+    "Dùng ở chỗ làm, trường học, quân đội Mỹ."
+   ],
+   "commonMistakes": [
+    "Nói “wrote up him”. Đại từ đứng giữa: wrote him up."
+   ],
+   "contrasts": [
+    {
+     "phrase": "write down",
+     "difference": "Write down là ghi chép nhanh ra giấy."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "draft",
+     "nuance": "Soạn."
+    },
+    {
+     "phrase": "report",
+     "nuance": "Báo cáo lỗi của ai."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "jot down",
+     "nuance": "Ghi vội vài chữ."
+    },
+    {
+     "phrase": "let off",
+     "nuance": "Bỏ qua, tha cho."
+    }
+   ],
+   "collocations": [
+    "write up a report",
+    "write up the results",
+    "got written up at work",
+    "write him up"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "writes up",
+    "wrote up",
+    "written up",
+    "writing up",
+    "write it up",
+    "wrote it up",
+    "write him up",
+    "wrote him up",
+    "write me up",
+    "wrote me up",
+    "write her up",
+    "wrote her up",
+    "write you up",
+    "writing me up",
+    "wrote us up"
+   ],
+   "grammarNote": "Write bất quy tắc: write, wrote, written."
+  },
+  "examples": [
+   {
+    "en": "I wrote up the picnic as a crime scene. The ants signed it.",
+    "vi": "Tôi viết biên bản buổi dã ngoại như hiện trường vụ án. Bầy kiến ký tên.",
+    "grammar": {
+     "structure": "Quá khứ đơn, as + danh từ",
+     "points": [
+      "picnic: dã ngoại",
+      "ants: con kiến"
+     ]
+    }
+   },
+   {
+    "en": "The mall Santa got written up for giving honest advice.",
+    "vi": "Ông già Noel ở trung tâm mua sắm bị lập biên bản vì khuyên quá thật lòng.",
+    "grammar": {
+     "structure": "Bị động với get, for + V-ing",
+     "points": [
+      "honest: thật lòng",
+      "advice: lời khuyên"
+     ]
+    }
+   },
+   {
+    "en": "My smartwatch wrote me up for sitting. We don't talk now.",
+    "vi": "Đồng hồ thông minh lập biên bản tôi vì tội ngồi. Giờ tụi tôi không nói chuyện.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + V-ing",
+     "points": [
+      "sitting: ngồi",
+      "talk: nói chuyện"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She wrote up her dream and sent it to accounting.",
+    "vi": "Cô ấy viết giấc mơ thành báo cáo rồi gửi cho phòng kế toán.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "dream: giấc mơ",
+      "accounting: kế toán"
+     ]
+    }
+   },
+   {
+    "en": "The sheepdog writes up any sheep that walks backwards.",
+    "vi": "Con chó chăn cừu lập biên bản con cừu nào đi thụt lùi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề quan hệ that",
+     "points": [
+      "sheep: con cừu",
+      "backwards: thụt lùi"
+     ]
+    }
+   },
+   {
+    "en": "Who wrote up this recipe, and what is \"a feeling of salt\"?",
+    "vi": "Ai viết công thức này, và “một cảm giác muối” là sao?",
+    "grammar": {
+     "structure": "Câu hỏi với who, câu hỏi với what",
+     "points": [
+      "recipe: công thức",
+      "salt: muối"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "My boss wrote me up today.",
+      "vi": "Hôm nay sếp lập biên bản tôi."
+     },
+     {
+      "speaker": "B",
+      "en": "What for?",
+      "vi": "Vì tội gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "Sleeping at my desk.",
+      "vi": "Ngủ ở bàn làm việc."
+     },
+     {
+      "speaker": "B",
+      "en": "That's not so bad. I sleep in the elevator.",
+      "vi": "Vậy chưa tệ. Tôi ngủ trong thang máy."
+     }
+    ],
+    "grammar": {
+     "structure": "Bị cảnh cáo",
+     "points": [
+      "desk: bàn làm việc",
+      "elevator: thang máy"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Please make a full report about the meeting.",
+     "hint": "Dùng Please, a full report about the meeting.",
+     "sampleAnswer": "Please write up a full report about the meeting."
+    },
+    {
+     "prompt": "The manager gave her an official warning.",
+     "hint": "Dùng The manager, her đứng giữa.",
+     "sampleAnswer": "The manager wrote her up."
+    },
+    {
+     "prompt": "She's turning her research into a paper.",
+     "hint": "Dùng She's, her research.",
+     "sampleAnswer": "She's writing up her research."
+    }
+   ],
+   "sampleSentences": [
+    "I'll write it up and send it to you tonight.",
+    "You can't write me up for being five minutes late."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1824,
+  "phrase": "fill in for",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/fɪl ɪn fɔr/",
+   "ipaTokens": [
+    {
+     "word": "fill",
+     "ipa": "fɪl"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    },
+    {
+     "word": "for",
+     "ipa": "fɔr"
+    }
+   ],
+   "stressNote": "Nhấn vào in."
+  },
+  "meanings": [
+   {
+    "vi": "Làm thay, thay thế tạm thời cho ai đó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ô trống trên bảng phân ca được điền bằng tên người khác.",
+   "usagePatterns": [
+    {
+     "pattern": "fill in for + người",
+     "note": "Làm thay ai.",
+     "example": {
+      "en": "I'm filling in for Sam today.",
+      "vi": "Hôm nay tôi làm thay Sam.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn, for + người",
+       "points": [
+        "today: hôm nay",
+        "for: cho"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "fill in for + người + while",
+     "note": "Thay ai trong lúc.",
+     "example": {
+      "en": "She filled in for me while I was away.",
+      "vi": "Cô ấy làm thay tôi trong lúc tôi đi vắng.",
+      "grammar": {
+       "structure": "Quá khứ đơn, while + mệnh đề",
+       "points": [
+        "away: đi vắng",
+        "while: trong lúc"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Rất thông dụng ở chỗ làm, hơn stand in for."
+   ],
+   "commonMistakes": [
+    "Nói “fill in to Sam”. Đúng là fill in for Sam."
+   ],
+   "contrasts": [
+    {
+     "phrase": "fill in",
+     "difference": "Fill in the form là điền vào mẫu đơn. Fill me in là kể tôi nghe với."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "cover for",
+     "nuance": "Trực thay."
+    },
+    {
+     "phrase": "sub for",
+     "nuance": "Thay thế, dạy thay."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "replace for good",
+     "nuance": "Thay hẳn."
+    },
+    {
+     "phrase": "call in sick",
+     "nuance": "Báo bệnh, nghỉ."
+    }
+   ],
+   "collocations": [
+    "fill in for a coworker",
+    "fill in for the teacher",
+    "filling in for someone",
+    "fill in for me tomorrow"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "fills in for",
+    "filled in for",
+    "filling in for"
+   ],
+   "grammarNote": "Fill, filled, filled. Sau for là người vắng mặt."
+  },
+  "examples": [
+   {
+    "en": "The goose is filling in for our manager. Morale is up.",
+    "vi": "Con ngỗng đang làm thay quản lý của tụi tôi. Tinh thần lên cao.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, hiện tại đơn",
+     "points": [
+      "goose: con ngỗng",
+      "morale: tinh thần"
+     ]
+    }
+   },
+   {
+    "en": "I filled in for the drummer with two forks and a watermelon.",
+    "vi": "Tôi thay tay trống bằng hai cái nĩa và một trái dưa hấu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "drummer: tay trống",
+      "watermelon: dưa hấu"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa filled in for the scarecrow, and the crows invited him to dinner.",
+    "vi": "Ông làm thay bù nhìn, và bầy quạ mời ông ăn tối.",
+    "grammar": {
+     "structure": "Quá khứ đơn, invite + người + to",
+     "points": [
+      "crows: con quạ",
+      "dinner: bữa tối"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "While the baker was away, his cat filled in for him. Everything was fish.",
+    "vi": "Lúc ông thợ bánh đi vắng, con mèo làm thay. Món gì cũng là cá.",
+    "grammar": {
+     "structure": "While + mệnh đề, quá khứ đơn",
+     "points": [
+      "baker: thợ làm bánh",
+      "fish: cá"
+     ]
+    }
+   },
+   {
+    "en": "My good hair day filled in for my personality at the party.",
+    "vi": "Hôm đó tóc đẹp gánh thay tính cách của tôi ở bữa tiệc.",
+    "grammar": {
+     "structure": "Quá khứ đơn, at + sự kiện",
+     "points": [
+      "hair: tóc",
+      "personality: tính cách"
+     ]
+    }
+   },
+   {
+    "en": "Can someone fill in for me while I find my other shoe?",
+    "vi": "Ai làm thay tôi trong lúc tôi tìm chiếc giày kia được không?",
+    "grammar": {
+     "structure": "Câu hỏi với can, while + mệnh đề",
+     "points": [
+      "someone: ai đó",
+      "shoe: chiếc giày"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Bác sĩ và bệnh nhân",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Hi, I'm filling in for Dr. Bell.",
+      "vi": "Chào, tôi làm thay bác sĩ Bell."
+     },
+     {
+      "speaker": "B",
+      "en": "Are you a doctor too?",
+      "vi": "Anh cũng là bác sĩ hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "No, I water her plants.",
+      "vi": "Không, tôi tưới cây cho cô ấy."
+     },
+     {
+      "speaker": "B",
+      "en": "My leaves are fine, thanks.",
+      "vi": "Lá của tôi khoẻ, cảm ơn."
+     }
+    ],
+    "grammar": {
+     "structure": "Bác sĩ thay ca",
+     "points": [
+      "doctor: bác sĩ",
+      "plants: cây cảnh"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Ben is sick, so I'm doing his job.",
+     "hint": "Dùng Ben is sick, so I'm, him.",
+     "sampleAnswer": "Ben is sick, so I'm filling in for him."
+    },
+    {
+     "prompt": "Can you take my place on Sunday?",
+     "hint": "Dùng Can you, me on Sunday?",
+     "sampleAnswer": "Can you fill in for me on Sunday?"
+    },
+    {
+     "prompt": "A student did the secretary's job last week.",
+     "hint": "Dùng A student, the secretary last week.",
+     "sampleAnswer": "A student filled in for the secretary last week."
+    }
+   ],
+   "sampleSentences": [
+    "Who's filling in for you while you're on vacation?",
+    "I had to fill in for the cook."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1825,
+  "phrase": "get down to",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡɛt daʊn tu/",
+   "ipaTokens": [
+    {
+     "word": "get",
+     "ipa": "ɡɛt"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    },
+    {
+     "word": "to",
+     "ipa": "tu"
+    }
+   ],
+   "stressNote": "Nhấn vào down."
+  },
+  "meanings": [
+   {
+    "vi": "Bắt tay vào việc nghiêm túc, tập trung",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Dẹp chuyện tán gẫu, kéo ghế sát bàn, xắn tay áo.",
+   "usagePatterns": [
+    {
+     "pattern": "get down to business",
+     "note": "Vào việc chính.",
+     "example": {
+      "en": "Okay, let's get down to business.",
+      "vi": "Rồi, mình vào việc chính thôi.",
+      "grammar": {
+       "structure": "Câu rủ với let's",
+       "points": [
+        "business: công việc",
+        "okay: được rồi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "get down to + V-ing, danh từ",
+     "note": "Bắt tay vào.",
+     "example": {
+      "en": "I need to get down to studying.",
+      "vi": "Tôi phải bắt tay vào học thôi.",
+      "grammar": {
+       "structure": "Need to, sau to là V-ing",
+       "points": [
+        "studying: học bài",
+        "need: cần"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay nói sau lúc chào hỏi hoặc sau khi trì hoãn. To ở đây là giới từ."
+   ],
+   "commonMistakes": [
+    "Nói “get down to study”. Sau to là V-ing hoặc danh từ: get down to studying."
+   ],
+   "contrasts": [
+    {
+     "phrase": "get down",
+     "difference": "Get down là cúi xuống, xuống khỏi, hoặc làm ai buồn."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "knuckle down",
+     "nuance": "Tập trung làm nghiêm túc."
+    },
+    {
+     "phrase": "get started on",
+     "nuance": "Bắt đầu làm."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "put off",
+     "nuance": "Trì hoãn."
+    },
+    {
+     "phrase": "goof off",
+     "nuance": "Lười biếng, đùa giỡn."
+    }
+   ],
+   "collocations": [
+    "get down to business",
+    "get down to work",
+    "get down to the details",
+    "finally got down to writing"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "gets down to",
+    "got down to",
+    "getting down to",
+    "gotten down to"
+   ],
+   "grammarNote": "Get bất quy tắc: get, got, gotten."
+  },
+  "examples": [
+   {
+    "en": "The pigeons got down to business, and my sandwich was the business.",
+    "vi": "Bầy bồ câu vào việc chính, và cái bánh mì của tôi là việc chính.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "pigeons: bồ câu",
+      "sandwich: bánh mì kẹp"
+     ]
+    }
+   },
+   {
+    "en": "I'll get down to work right after I rename all my pencils.",
+    "vi": "Tôi sẽ bắt tay vào việc ngay sau khi đặt lại tên cho mấy cây bút chì.",
+    "grammar": {
+     "structure": "Tương lai với will, after + mệnh đề",
+     "points": [
+      "pencils: bút chì",
+      "rename: đặt lại tên"
+     ]
+    }
+   },
+   {
+    "en": "Grandma took out her teeth and got down to serious bingo.",
+    "vi": "Bà tháo răng giả ra rồi bắt đầu chơi bingo thật nghiêm túc.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "teeth: răng",
+      "serious: nghiêm túc"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "After two hours of snacks, the committee got down to dessert.",
+    "vi": "Sau hai tiếng ăn vặt, uỷ ban nghiêm túc bắt tay vào món tráng miệng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, after + danh từ",
+     "points": [
+      "committee: uỷ ban",
+      "dessert: món tráng miệng"
+     ]
+    }
+   },
+   {
+    "en": "The baby looked at the wall, held the crayon, and got down to work.",
+    "vi": "Em bé nhìn bức tường, cầm bút sáp, rồi bắt tay vào việc.",
+    "grammar": {
+     "structure": "Quá khứ đơn, liệt kê động từ",
+     "points": [
+      "crayon: bút sáp",
+      "wall: bức tường"
+     ]
+    }
+   },
+   {
+    "en": "When do we get down to business, and is there parking?",
+    "vi": "Khi nào mình vào việc chính, và có chỗ đậu xe không?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, câu hỏi với is there",
+     "points": [
+      "business: công việc",
+      "parking: chỗ đậu xe"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Let's get down to business.",
+      "vi": "Mình vào việc chính thôi."
+     },
+     {
+      "speaker": "B",
+      "en": "Yes. First, who brought the bagels?",
+      "vi": "Ừ. Đầu tiên, ai đem bánh vòng tới?"
+     },
+     {
+      "speaker": "A",
+      "en": "I meant the budget.",
+      "vi": "Ý tôi là ngân sách."
+     },
+     {
+      "speaker": "B",
+      "en": "How much of it is for bagels?",
+      "vi": "Trong đó bao nhiêu là cho bánh vòng?"
+     }
+    ],
+    "grammar": {
+     "structure": "Bắt đầu họp",
+     "points": [
+      "budget: ngân sách",
+      "bagels: bánh vòng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Stop talking and start working.",
+     "hint": "Dùng Stop talking and, work.",
+     "sampleAnswer": "Stop talking and get down to work."
+    },
+    {
+     "prompt": "After lunch, we started writing seriously.",
+     "hint": "Dùng After lunch, we, writing.",
+     "sampleAnswer": "After lunch, we got down to writing."
+    },
+    {
+     "prompt": "It's time to talk about the important details.",
+     "hint": "Dùng It's time to, the details.",
+     "sampleAnswer": "It's time to get down to the details."
+    }
+   ],
+   "sampleSentences": [
+    "We chatted a bit and then got down to business.",
+    "I just can't get down to work today."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1830,
+  "phrase": "think through",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/θɪŋk θru/",
+   "ipaTokens": [
+    {
+     "word": "think",
+     "ipa": "θɪŋk"
+    },
+    {
+     "word": "through",
+     "ipa": "θru"
+    }
+   ],
+   "stressNote": "Nhấn vào through."
+  },
+  "meanings": [
+   {
+    "vi": "Suy nghĩ thấu đáo, tính kỹ mọi khía cạnh",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đi trong đầu từ đầu tới cuối: nếu vậy thì sao, rồi sau đó thì sao.",
+   "usagePatterns": [
+    {
+     "pattern": "think + việc + through",
+     "note": "Nghĩ cho kỹ.",
+     "example": {
+      "en": "You need to think this through.",
+      "vi": "Bạn cần nghĩ kỹ chuyện này.",
+      "grammar": {
+       "structure": "Need to, tân ngữ đứng giữa",
+       "points": [
+        "this: chuyện này",
+        "need: cần"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "not think it through",
+     "note": "Chưa tính kỹ.",
+     "example": {
+      "en": "I didn't think it through.",
+      "vi": "Tôi đã không tính kỹ.",
+      "grammar": {
+       "structure": "Phủ định quá khứ đơn",
+       "points": [
+        "it: việc đó",
+        "didn't: đã không"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nhấn mạnh việc tính tới hậu quả."
+   ],
+   "commonMistakes": [
+    "Nói “think through it”. Đại từ đứng giữa: think it through."
+   ],
+   "contrasts": [
+    {
+     "phrase": "think over",
+     "difference": "Think over là cân nhắc thêm một thời gian rồi quyết định."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "consider carefully",
+     "nuance": "Cân nhắc kỹ."
+    },
+    {
+     "phrase": "work through",
+     "nuance": "Lần ra từng bước."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "rush into",
+     "nuance": "Vội vàng lao vào."
+    },
+    {
+     "phrase": "act on impulse",
+     "nuance": "Làm theo bốc đồng."
+    }
+   ],
+   "collocations": [
+    "think it through",
+    "think things through",
+    "didn't think it through",
+    "a well thought-through plan"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "thinks through",
+    "thought through",
+    "thinking through",
+    "think it through",
+    "thought it through",
+    "thinks it through",
+    "thinking it through",
+    "think this through",
+    "thought this through",
+    "think things through",
+    "thinks things through",
+    "think that through",
+    "thought that through",
+    "thinking things through"
+   ],
+   "grammarNote": "Think bất quy tắc: think, thought, thought."
+  },
+  "examples": [
+   {
+    "en": "I bought a trampoline for the attic. I didn't think it through.",
+    "vi": "Tôi mua bạt nhún cho gác mái. Tôi đã không tính kỹ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, phủ định quá khứ",
+     "points": [
+      "attic: gác mái",
+      "trampoline: bạt nhún"
+     ]
+    }
+   },
+   {
+    "en": "The spider thought it through and built the web near the snack bar.",
+    "vi": "Con nhện tính thật kỹ rồi giăng lưới gần quầy đồ ăn vặt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "spider: con nhện",
+      "web: mạng nhện"
+     ]
+    }
+   },
+   {
+    "en": "Whoever invented white couches didn't think it through.",
+    "vi": "Người nào phát minh ra ghế sofa trắng chắc chưa tính kỹ.",
+    "grammar": {
+     "structure": "Mệnh đề whoever, phủ định quá khứ",
+     "points": [
+      "invented: đã phát minh",
+      "white: trắng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad thinks things through in the shower, so decisions cost us hot water.",
+    "vi": "Bố suy nghĩ thấu đáo trong lúc tắm, nên mỗi quyết định tốn hết nước nóng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so + mệnh đề",
+     "points": [
+      "shower: vòi sen",
+      "decisions: quyết định"
+     ]
+    }
+   },
+   {
+    "en": "Think it through, Romeo. That balcony is made of crackers.",
+    "vi": "Nghĩ cho kỹ đi, Romeo. Cái ban công đó làm bằng bánh quy giòn.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, made of",
+     "points": [
+      "balcony: ban công",
+      "crackers: bánh quy giòn"
+     ]
+    }
+   },
+   {
+    "en": "Did you think this through, or is the cake really ham?",
+    "vi": "Bạn tính kỹ chưa, hay cái bánh cưới này làm bằng giăm bông thật?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "cake: bánh kem",
+      "ham: giăm bông"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "We made it! We're at the top of the tree!",
+      "vi": "Tới rồi! Mình ở trên ngọn cây rồi!"
+     },
+     {
+      "speaker": "B",
+      "en": "Great. Now throw down the ladder.",
+      "vi": "Tuyệt. Giờ ném cái thang xuống đi."
+     },
+     {
+      "speaker": "A",
+      "en": "Done!",
+      "vi": "Xong!"
+     },
+     {
+      "speaker": "B",
+      "en": "We didn't think this through.",
+      "vi": "Mình tính chưa kỹ rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Trên cây",
+     "points": [
+      "ladder: cái thang",
+      "tree: cái cây"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Consider all the results before you quit your job.",
+     "hint": "Dùng, it, before you quit your job.",
+     "sampleAnswer": "Think it through before you quit your job."
+    },
+    {
+     "prompt": "She planned every part of the move carefully.",
+     "hint": "Dùng She, every part of the move.",
+     "sampleAnswer": "She thought through every part of the move."
+    },
+    {
+     "prompt": "He never considers the consequences.",
+     "hint": "Dùng He never, things đứng giữa.",
+     "sampleAnswer": "He never thinks things through."
+    }
+   ],
+   "sampleSentences": [
+    "Take a day and think it through.",
+    "Have you really thought this through?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

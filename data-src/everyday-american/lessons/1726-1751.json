@@ -1,0 +1,2427 @@
+[
+ {
+  "id": 1726,
+  "phrase": "stand for",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/stænd fɔr/",
+   "ipaTokens": [
+    {
+     "word": "stand",
+     "ipa": "stænd"
+    },
+    {
+     "word": "for",
+     "ipa": "fɔr"
+    }
+   ],
+   "stressNote": "Nhấn vào stand."
+  },
+  "meanings": [
+   {
+    "vi": "Là chữ viết tắt của",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đại diện, tượng trưng cho",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Chấp nhận, chịu đựng",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đập tay xuống bàn: “Đủ rồi, không có chuyện đó nữa!”",
+   "usagePatterns": [
+    {
+     "pattern": "stand for + cụm đầy đủ",
+     "note": "Viết tắt của.",
+     "example": {
+      "en": "What does this letter stand for?",
+      "vi": "Chữ cái này viết tắt cho từ gì?",
+      "grammar": {
+       "structure": "Câu hỏi hiện tại đơn",
+       "points": [
+        "letter: chữ cái",
+        "this: này"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "stand for + giá trị",
+     "note": "Tượng trưng cho.",
+     "example": {
+      "en": "The dove stands for peace.",
+      "vi": "Chim bồ câu tượng trưng cho hoà bình.",
+      "grammar": {
+       "structure": "Hiện tại đơn, ngôi thứ ba số ít",
+       "points": [
+        "dove: chim bồ câu",
+        "peace: hoà bình"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "won't stand for + điều gì",
+     "note": "Không chấp nhận.",
+     "example": {
+      "en": "I won't stand for this kind of behavior.",
+      "vi": "Tôi không chấp nhận kiểu cư xử này.",
+      "grammar": {
+       "structure": "Phủ định với won't",
+       "points": [
+        "behavior: cách cư xử",
+        "kind: kiểu"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Câu hỏi rất tiện khi gặp chữ viết tắt lạ.",
+    "Dùng cho biểu tượng, màu sắc, tổ chức, con người.",
+    "Nghĩa này gần như luôn ở câu phủ định."
+   ],
+   "commonMistakes": [
+    "Nói “What is it stand for?”. Đúng là What does it stand for?"
+   ],
+   "contrasts": [
+    {
+     "phrase": "stand up for",
+     "difference": "Stand up for là bênh vực ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "be short for",
+     "nuance": "Viết tắt của."
+    },
+    {
+     "phrase": "represent",
+     "nuance": "Đại diện cho."
+    },
+    {
+     "phrase": "tolerate",
+     "nuance": "Chịu đựng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "spell out",
+     "nuance": "Viết đầy đủ ra."
+    },
+    {
+     "phrase": "oppose",
+     "nuance": "Chống lại."
+    },
+    {
+     "phrase": "refuse",
+     "nuance": "Từ chối, không chịu."
+    }
+   ],
+   "collocations": [
+    "what does it stand for",
+    "stand for freedom",
+    "everything we stand for",
+    "I won't stand for it"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "stands for",
+    "stood for",
+    "standing for"
+   ],
+   "grammarNote": "Stand bất quy tắc: stand, stood, stood."
+  },
+  "examples": [
+   {
+    "en": "The X on my map stands for \"excuse me, I'm lost.\"",
+    "vi": "Chữ X trên bản đồ của tôi nghĩa là “xin lỗi, tôi lạc đường”.",
+    "grammar": {
+     "structure": "Hiện tại đơn, lời trích",
+     "points": [
+      "map: bản đồ",
+      "lost: lạc đường"
+     ]
+    }
+   },
+   {
+    "en": "Our flag stands for freedom, honor, and lunch at eleven.",
+    "vi": "Lá cờ của tụi tôi tượng trưng cho tự do, danh dự, và ăn trưa lúc mười một giờ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, liệt kê danh từ",
+     "points": [
+      "flag: lá cờ",
+      "honor: danh dự"
+     ]
+    }
+   },
+   {
+    "en": "Mom won't stand for shoes on the couch, even on the wedding cake people.",
+    "vi": "Mẹ không chấp nhận mang giày lên ghế sofa, kể cả cô dâu chú rể trên bánh cưới.",
+    "grammar": {
+     "structure": "Phủ định với won't, even + cụm giới từ",
+     "points": [
+      "shoes: giày",
+      "couch: ghế sofa"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My uncle stands for nothing. He brought his own chair.",
+    "vi": "Chú tôi không vì cái gì mà đứng dậy. Chú tự đem ghế theo.",
+    "grammar": {
+     "structure": "Hiện tại đơn, quá khứ đơn",
+     "points": [
+      "nothing: không gì",
+      "chair: cái ghế"
+     ]
+    }
+   },
+   {
+    "en": "The B on his cape stands for \"borrowed.\"",
+    "vi": "Chữ B trên áo choàng của anh ấy là viết tắt của “đồ mượn”.",
+    "grammar": {
+     "structure": "Hiện tại đơn, on + danh từ",
+     "points": [
+      "cape: áo choàng",
+      "borrowed: được mượn"
+     ]
+    }
+   },
+   {
+    "en": "What does the pigeon stand for, and why on my car?",
+    "vi": "Con bồ câu tượng trưng cho cái gì, và sao lại đứng trên xe tôi?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, on + danh từ",
+     "points": [
+      "pigeon: bồ câu",
+      "car: xe hơi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Our team is called ZZZ.",
+      "vi": "Đội mình tên là ZZZ."
+     },
+     {
+      "speaker": "B",
+      "en": "What does that stand for?",
+      "vi": "Viết tắt của gì vậy?"
+     },
+     {
+      "speaker": "A",
+      "en": "Nothing. We just like to sleep.",
+      "vi": "Không gì hết. Tụi tôi chỉ thích ngủ."
+     },
+     {
+      "speaker": "B",
+      "en": "Where do I sign up?",
+      "vi": "Đăng ký ở đâu vậy?"
+     }
+    ],
+    "grammar": {
+     "structure": "Tên đội mới",
+     "points": [
+      "team: đội",
+      "sleep: ngủ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The letter V is short for \"victory.\"",
+     "hint": "Dùng The letter V.",
+     "sampleAnswer": "The letter V stands for \"victory.\""
+    },
+    {
+     "prompt": "The color green represents hope.",
+     "hint": "Dùng The color green.",
+     "sampleAnswer": "The color green stands for hope."
+    },
+    {
+     "prompt": "Our coach doesn't accept cheating.",
+     "hint": "Dùng Our coach won't.",
+     "sampleAnswer": "Our coach won't stand for cheating."
+    }
+   ],
+   "sampleSentences": [
+    "What do these letters stand for?",
+    "That's not what our company stands for."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1727,
+  "phrase": "tell on",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tɛl ɑn/",
+   "ipaTokens": [
+    {
+     "word": "tell",
+     "ipa": "tɛl"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào tell."
+  },
+  "meanings": [
+   {
+    "vi": "Mách lẻo, tố cáo",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Gây ảnh hưởng xấu, làm hao tổn",
+    "register": "trang trọng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Quầng mắt thâm dần sau ba tuần trực đêm.",
+   "usagePatterns": [
+    {
+     "pattern": "tell on + người",
+     "note": "Mách tội ai.",
+     "example": {
+      "en": "Please don't tell on me.",
+      "vi": "Làm ơn đừng mách tôi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định",
+       "points": [
+        "please: làm ơn",
+        "me: tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "start to tell on + người",
+     "note": "Bắt đầu làm ai xuống sức.",
+     "example": {
+      "en": "The long hours are starting to tell on him.",
+      "vi": "Làm nhiều giờ quá bắt đầu làm anh ấy xuống sức.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn, start to + động từ",
+       "points": [
+        "hours: giờ",
+        "long: dài"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Từ của con nít, anh chị em trong nhà, học sinh.",
+    "Ít gặp, chủ yếu trong sách báo. Hằng ngày người Mỹ nói take a toll on."
+   ],
+   "commonMistakes": [
+    "Nói “tell me on mom”. Đúng là tell on me to Mom."
+   ],
+   "contrasts": [
+    {
+     "phrase": "tell off",
+     "difference": "Tell off là la mắng ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "rat out",
+     "nuance": "Tố giác, bán đứng."
+    },
+    {
+     "phrase": "take a toll on",
+     "nuance": "Gây hao tổn cho."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "cover for",
+     "nuance": "Che giấu giùm."
+    },
+    {
+     "phrase": "do someone good",
+     "nuance": "Có lợi cho ai."
+    }
+   ],
+   "collocations": [
+    "don't tell on me",
+    "I'm telling on you",
+    "told on his brother",
+    "the stress told on her"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "tells on",
+    "told on",
+    "telling on"
+   ],
+   "grammarNote": "Tell bất quy tắc: tell, told, told."
+  },
+  "examples": [
+   {
+    "en": "My diet is safe until the cookie crumbs tell on me.",
+    "vi": "Chế độ ăn kiêng của tôi vẫn ổn, tới khi vụn bánh mách tội tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, until + mệnh đề",
+     "points": [
+      "crumbs: vụn bánh",
+      "diet: chế độ ăn"
+     ]
+    }
+   },
+   {
+    "en": "The parrot told on everyone, including himself.",
+    "vi": "Con vẹt mách tội tất cả mọi người, kể cả chính nó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, including + đại từ",
+     "points": [
+      "parrot: con vẹt",
+      "including: kể cả"
+     ]
+    }
+   },
+   {
+    "en": "I'm telling on you to Grandma, and she has a slipper.",
+    "vi": "Tôi mách bà cho coi, mà bà có chiếc dép đó.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn nói dự định, and + mệnh đề",
+     "points": [
+      "slipper: chiếc dép",
+      "grandma: bà"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Twelve years as a mattress started to tell on him.",
+    "vi": "Mười hai năm làm tấm nệm bắt đầu làm nó xuống sức.",
+    "grammar": {
+     "structure": "Quá khứ đơn, start to + động từ",
+     "points": [
+      "mattress: tấm nệm",
+      "twelve: mười hai"
+     ]
+    }
+   },
+   {
+    "en": "Dad's purple tongue told on him. That grape juice was mine.",
+    "vi": "Cái lưỡi tím của bố tố cáo bố. Nước nho đó là của tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, đại từ sở hữu",
+     "points": [
+      "tongue: cái lưỡi",
+      "purple: màu tím"
+     ]
+    }
+   },
+   {
+    "en": "Will the goldfish tell on us, or has he already forgotten?",
+    "vi": "Con cá vàng có mách tụi mình không, hay nó quên rồi?",
+    "grammar": {
+     "structure": "Câu hỏi với will, hiện tại hoàn thành",
+     "points": [
+      "goldfish: cá vàng",
+      "forgotten: đã quên"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Don't tell on me, okay?",
+      "vi": "Đừng mách anh nha?"
+     },
+     {
+      "speaker": "B",
+      "en": "What do I get?",
+      "vi": "Em được gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "Half my candy.",
+      "vi": "Nửa bịch kẹo của anh."
+     },
+     {
+      "speaker": "B",
+      "en": "Dad already knows. But thanks.",
+      "vi": "Bố biết rồi. Mà cảm ơn anh nha."
+     }
+    ],
+    "grammar": {
+     "structure": "Vỡ cửa sổ",
+     "points": [
+      "window: cửa sổ",
+      "candy: kẹo"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She told the teacher what her classmate did.",
+     "hint": "Dùng She, her classmate, quá khứ.",
+     "sampleAnswer": "She told on her classmate."
+    },
+    {
+     "prompt": "I'll tell Mom what you did!",
+     "hint": "Dùng I'm, you, dùng tiếp diễn.",
+     "sampleAnswer": "I'm telling on you!"
+    },
+    {
+     "prompt": "The hard work slowly hurt his health.",
+     "hint": "Dùng The hard work slowly, his health.",
+     "sampleAnswer": "The hard work slowly told on his health."
+    }
+   ],
+   "sampleSentences": [
+    "He never told on his friends.",
+    "If you hit me, I'll tell on you."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1734,
+  "phrase": "split up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/splɪt ʌp/",
+   "ipaTokens": [
+    {
+     "word": "split",
+     "ipa": "splɪt"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Chia tay, ly thân, tan rã",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tách ra, chia nhóm, phân chia",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ngã ba đường mòn, nửa nhóm quẹo trái, nửa nhóm quẹo phải.",
+   "usagePatterns": [
+    {
+     "pattern": "split up (with + người)",
+     "note": "Chia tay.",
+     "example": {
+      "en": "They split up after ten years.",
+      "vi": "Họ chia tay sau mười năm.",
+      "grammar": {
+       "structure": "Quá khứ đơn, after + thời gian",
+       "points": [
+        "years: năm",
+        "after: sau"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "split up",
+     "note": "Tách ra.",
+     "example": {
+      "en": "Let's split up and look for the dog.",
+      "vi": "Mình chia ra đi tìm con chó đi.",
+      "grammar": {
+       "structure": "Câu rủ với let's",
+       "points": [
+        "dog: con chó",
+        "look: tìm"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "split up + vật, nhóm",
+     "note": "Chia nhỏ ra.",
+     "example": {
+      "en": "The teacher split up the class.",
+      "vi": "Cô giáo chia lớp thành nhóm.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "class: lớp",
+        "teacher: cô giáo"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho cặp đôi và cả ban nhạc, nhóm.",
+    "Câu Let's split up là câu nổi tiếng trong phim ma."
+   ],
+   "commonMistakes": [
+    "Viết “splitted up”. Split không đổi: split, split, split."
+   ],
+   "contrasts": [
+    {
+     "phrase": "split the bill",
+     "difference": "Split the bill là chia tiền hoá đơn."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "break up",
+     "nuance": "Chia tay."
+    },
+    {
+     "phrase": "divide up",
+     "nuance": "Chia ra."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "get back together",
+     "nuance": "Quay lại với nhau."
+    },
+    {
+     "phrase": "stick together",
+     "nuance": "Đi chung với nhau."
+    }
+   ],
+   "collocations": [
+    "split up with her boyfriend",
+    "let's split up",
+    "split up into groups",
+    "the band split up"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "splits up",
+    "splitting up",
+    "split it up",
+    "split us up",
+    "split them up",
+    "split the class up",
+    "split you up",
+    "splits us up",
+    "split the work up"
+   ],
+   "grammarNote": "Split không đổi ở quá khứ. V-ing: splitting."
+  },
+  "examples": [
+   {
+    "en": "My left and right socks split up. The dryer kept the kids.",
+    "vi": "Chiếc vớ trái và phải chia tay. Máy sấy giành nuôi con.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "socks: chiếc vớ",
+      "dryer: máy sấy"
+     ]
+    }
+   },
+   {
+    "en": "\"Let's split up,\" said the tomato, and the salad was ready.",
+    "vi": "“Mình chia ra đi”, trái cà chua nói, thế là có dĩa rau trộn.",
+    "grammar": {
+     "structure": "Lời nói trực tiếp, quá khứ đơn",
+     "points": [
+      "tomato: cà chua",
+      "salad: rau trộn"
+     ]
+    }
+   },
+   {
+    "en": "The barbershop quartet split up over one mustache.",
+    "vi": "Nhóm tứ ca tan rã chỉ vì một bộ ria.",
+    "grammar": {
+     "structure": "Quá khứ đơn, over + nguyên nhân",
+     "points": [
+      "mustache: ria mép",
+      "quartet: nhóm bốn người"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We split up in the haunted house, and the ghost chose snacks.",
+    "vi": "Tụi tôi chia ra trong nhà ma, và con ma chọn đi theo đồ ăn vặt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, and + mệnh đề",
+     "points": [
+      "haunted: bị ma ám",
+      "snacks: đồ ăn vặt"
+     ]
+    }
+   },
+   {
+    "en": "The amoeba splits up every Tuesday and calls it a birthday.",
+    "vi": "Con trùng biến hình thứ ba nào cũng tách đôi, và gọi đó là sinh nhật.",
+    "grammar": {
+     "structure": "Hiện tại đơn, call + tân ngữ + danh từ",
+     "points": [
+      "Tuesday: thứ ba",
+      "birthday: sinh nhật"
+     ]
+    }
+   },
+   {
+    "en": "Should we split up the pizza, or just meet in the middle?",
+    "vi": "Mình chia cái pizza ra, hay cứ ăn từ hai đầu vô giữa?",
+    "grammar": {
+     "structure": "Câu hỏi với should, or + động từ",
+     "points": [
+      "pizza: bánh pizza",
+      "middle: ở giữa"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn trong siêu thị",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Let's split up. You get milk, I get bread.",
+      "vi": "Chia ra đi. Bạn lấy sữa, tôi lấy bánh mì."
+     },
+     {
+      "speaker": "B",
+      "en": "Okay. Meet you here.",
+      "vi": "Được. Gặp lại ở đây."
+     },
+     {
+      "speaker": "A",
+      "en": "It's been two hours! Where were you?",
+      "vi": "Hai tiếng rồi! Bạn ở đâu vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "They had free cheese.",
+      "vi": "Người ta cho ăn thử phô mai."
+     }
+    ],
+    "grammar": {
+     "structure": "Mua đồ",
+     "points": [
+      "milk: sữa",
+      "bread: bánh mì"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Her parents separated when she was ten.",
+     "hint": "Dùng Her parents, when she was ten.",
+     "sampleAnswer": "Her parents split up when she was ten."
+    },
+    {
+     "prompt": "Divide into three teams, please.",
+     "hint": "Dùng, into three teams, please.",
+     "sampleAnswer": "Split up into three teams, please."
+    },
+    {
+     "prompt": "The band isn't together anymore.",
+     "hint": "Dùng The band, last year.",
+     "sampleAnswer": "The band split up last year."
+    }
+   ],
+   "sampleSentences": [
+    "Did you hear that Tom and Amy split up?",
+    "We'll finish faster if we split up the work."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1735,
+  "phrase": "drift apart",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/drɪft əˈpɑrt/",
+   "ipaTokens": [
+    {
+     "word": "drift",
+     "ipa": "drɪft"
+    },
+    {
+     "word": "apart",
+     "ipa": "əˈpɑrt"
+    }
+   ],
+   "stressNote": "Nhấn vào âm sau của apart."
+  },
+  "meanings": [
+   {
+    "vi": "Dần xa cách, lạnh nhạt dần",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hai chiếc thuyền buộc lỏng, mỗi con sóng lại đẩy ra xa thêm chút.",
+   "usagePatterns": [
+    {
+     "pattern": "drift apart",
+     "note": "Dần xa nhau.",
+     "example": {
+      "en": "We drifted apart after college.",
+      "vi": "Sau đại học tụi tôi dần xa nhau.",
+      "grammar": {
+       "structure": "Quá khứ đơn, after + danh từ",
+       "points": [
+        "college: đại học",
+        "after: sau"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "drift apart from + người",
+     "note": "Dần xa ai.",
+     "example": {
+      "en": "She drifted apart from her old friends.",
+      "vi": "Cô ấy dần xa cách mấy người bạn cũ.",
+      "grammar": {
+       "structure": "Quá khứ đơn, from + người",
+       "points": [
+        "friends: bạn bè",
+        "old: cũ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Không cãi vã, chỉ là ít gặp dần. Nghe hơi buồn."
+   ],
+   "commonMistakes": [
+    "Nói “we drifted apart each other”. Phải có from: drifted apart from each other."
+   ],
+   "contrasts": [
+    {
+     "phrase": "fall apart",
+     "difference": "Fall apart là tan nát, sụp đổ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "grow apart",
+     "nuance": "Dần khác nhau, xa nhau."
+    },
+    {
+     "phrase": "lose touch",
+     "nuance": "Mất liên lạc."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "grow closer",
+     "nuance": "Càng ngày càng thân."
+    },
+    {
+     "phrase": "keep in touch",
+     "nuance": "Giữ liên lạc."
+    }
+   ],
+   "collocations": [
+    "slowly drifted apart",
+    "friends who drift apart",
+    "drift apart over the years",
+    "start to drift apart"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "drifts apart",
+    "drifted apart",
+    "drifting apart"
+   ],
+   "grammarNote": "Drift, drifted, drifted. Chủ ngữ thường là we, they."
+  },
+  "examples": [
+   {
+    "en": "My front teeth are drifting apart. They blame popcorn.",
+    "vi": "Hai cái răng cửa của tôi đang dần xa nhau. Tụi nó đổ tại bắp rang.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, hiện tại đơn",
+     "points": [
+      "teeth: răng",
+      "popcorn: bắp rang"
+     ]
+    }
+   },
+   {
+    "en": "The two icebergs drifted apart, but they still wave.",
+    "vi": "Hai tảng băng dần trôi xa nhau, mà tụi nó vẫn vẫy tay chào.",
+    "grammar": {
+     "structure": "Quá khứ đơn, but + mệnh đề",
+     "points": [
+      "icebergs: tảng băng",
+      "wave: vẫy tay"
+     ]
+    }
+   },
+   {
+    "en": "Dad and his belt drifted apart around Thanksgiving.",
+    "vi": "Bố và sợi dây nịt dần xa cách vào khoảng lễ Tạ ơn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, around + thời gian",
+     "points": [
+      "belt: dây nịt",
+      "around: khoảng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The sofa cushions drift apart every time Uncle Joe sits down.",
+    "vi": "Mỗi lần chú Joe ngồi xuống là mấy tấm nệm sofa lại xa nhau.",
+    "grammar": {
+     "structure": "Hiện tại đơn, every time + mệnh đề",
+     "points": [
+      "cushions: tấm nệm",
+      "sofa: ghế sofa"
+     ]
+    }
+   },
+   {
+    "en": "My twin and I drifted apart. I moved to the top bunk.",
+    "vi": "Tôi và đứa sinh đôi dần xa cách. Tôi dọn lên giường tầng trên.",
+    "grammar": {
+     "structure": "Quá khứ đơn",
+     "points": [
+      "twin: anh em sinh đôi",
+      "bunk: giường tầng"
+     ]
+    }
+   },
+   {
+    "en": "Did we drift apart, or did you just change your shampoo?",
+    "vi": "Mình dần xa cách, hay chỉ là bạn đổi dầu gội?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "shampoo: dầu gội",
+      "change: đổi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng trên hồ",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I feel like we're drifting apart.",
+      "vi": "Em thấy mình đang xa nhau dần."
+     },
+     {
+      "speaker": "B",
+      "en": "Really? I feel very close to you.",
+      "vi": "Vậy hả? Anh thấy gần em lắm mà."
+     },
+     {
+      "speaker": "A",
+      "en": "You're on the other side of the lake.",
+      "vi": "Anh đang ở bờ bên kia hồ."
+     },
+     {
+      "speaker": "B",
+      "en": "I lost my paddle.",
+      "vi": "Anh mất mái chèo rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Mỗi người một phao",
+     "points": [
+      "lake: cái hồ",
+      "paddle: mái chèo"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Slowly, my cousin and I stopped being close.",
+     "hint": "Dùng Slowly, my cousin and I.",
+     "sampleAnswer": "Slowly, my cousin and I drifted apart."
+    },
+    {
+     "prompt": "Many couples become less close when they stop talking.",
+     "hint": "Dùng Many couples, when they stop talking.",
+     "sampleAnswer": "Many couples drift apart when they stop talking."
+    },
+    {
+     "prompt": "I don't want us to become strangers.",
+     "hint": "Dùng I don't want us to.",
+     "sampleAnswer": "I don't want us to drift apart."
+    }
+   ],
+   "sampleSentences": [
+    "We used to be close, but we drifted apart.",
+    "Call your brother. Don't drift apart."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1738,
+  "phrase": "shut out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ʃʌt aʊt/",
+   "ipaTokens": [
+    {
+     "word": "shut",
+     "ipa": "ʃʌt"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Nhốt ngoài, ngăn không cho vào",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Cô lập, loại trừ ai đó",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Gạt bỏ cảm xúc, suy nghĩ",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Nhắm mắt, đeo tai nghe, thế giới ngoài kia tắt tiếng.",
+   "usagePatterns": [
+    {
+     "pattern": "shut + ánh sáng, tiếng ồn + out",
+     "note": "Chặn lại.",
+     "example": {
+      "en": "Thick curtains shut out the light.",
+      "vi": "Màn dày chặn hết ánh sáng.",
+      "grammar": {
+       "structure": "Hiện tại đơn, chủ ngữ số nhiều",
+       "points": [
+        "curtains: màn cửa",
+        "light: ánh sáng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "shut + người + out",
+     "note": "Gạt ai ra ngoài.",
+     "example": {
+      "en": "Don't shut me out. Talk to me.",
+      "vi": "Đừng gạt tôi ra. Nói chuyện với tôi đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định",
+       "points": [
+        "talk: nói chuyện",
+        "me: tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "shut out + ký ức, nỗi lo",
+     "note": "Gạt đi.",
+     "example": {
+      "en": "He tried to shut out the bad memories.",
+      "vi": "Anh ấy cố gạt đi mấy ký ức buồn.",
+      "grammar": {
+       "structure": "Quá khứ đơn, try to + động từ",
+       "points": [
+        "memories: ký ức",
+        "bad: tệ, xấu"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho ánh sáng, tiếng ồn, gió, người.",
+    "Rất hay gặp khi người thân giấu chuyện buồn, không chịu chia sẻ.",
+    "Cũng nói block out."
+   ],
+   "commonMistakes": [
+    "Nói “shut out me”. Đại từ đứng giữa: shut me out."
+   ],
+   "contrasts": [
+    {
+     "phrase": "shut down",
+     "difference": "Shut down là ngừng hoạt động, hoặc im bặt không nói gì."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "keep out",
+     "nuance": "Không cho vào."
+    },
+    {
+     "phrase": "exclude",
+     "nuance": "Loại ra."
+    },
+    {
+     "phrase": "block out",
+     "nuance": "Chặn khỏi đầu."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "let in",
+     "nuance": "Cho vào."
+    },
+    {
+     "phrase": "include",
+     "nuance": "Cho tham gia."
+    },
+    {
+     "phrase": "dwell on",
+     "nuance": "Nghĩ mãi về."
+    }
+   ],
+   "collocations": [
+    "shut out the noise",
+    "don't shut me out",
+    "shut everyone out",
+    "shut out the world"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "shuts out",
+    "shutting out",
+    "shut me out",
+    "shut us out",
+    "shut it out",
+    "shut him out",
+    "shut her out",
+    "shut everyone out",
+    "shut them out",
+    "shutting me out",
+    "shutting us out",
+    "shut the noise out",
+    "shut you out",
+    "shuts me out",
+    "shut the world out",
+    "shutting everyone out"
+   ],
+   "grammarNote": "Shut không đổi: shut, shut, shut."
+  },
+  "examples": [
+   {
+    "en": "My earplugs shut out the snoring, the alarm, and April.",
+    "vi": "Nút bịt tai chặn được tiếng ngáy, báo thức, và cả tháng tư.",
+    "grammar": {
+     "structure": "Hiện tại đơn, liệt kê danh từ",
+     "points": [
+      "earplugs: nút bịt tai",
+      "snoring: tiếng ngáy"
+     ]
+    }
+   },
+   {
+    "en": "The cat shut me out of the house and changed the locks.",
+    "vi": "Con mèo nhốt tôi ngoài nhà rồi thay luôn ổ khoá.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "locks: ổ khoá",
+      "house: ngôi nhà"
+     ]
+    }
+   },
+   {
+    "en": "The clams shut everyone out. It's kind of their thing.",
+    "vi": "Mấy con nghêu gạt hết mọi người. Bản tính tụi nó vậy mà.",
+    "grammar": {
+     "structure": "Hiện tại đơn, kind of + danh từ",
+     "points": [
+      "clams: con nghêu",
+      "everyone: mọi người"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad's tent shuts out nothing. We met four raccoons and a bus.",
+    "vi": "Cái lều của bố chẳng chặn được gì. Tụi tôi gặp bốn con gấu mèo và một chiếc xe buýt.",
+    "grammar": {
+     "structure": "Hiện tại đơn, quá khứ đơn",
+     "points": [
+      "tent: cái lều",
+      "raccoons: gấu mèo"
+     ]
+    }
+   },
+   {
+    "en": "I try to shut out the thought of nachos, but it has cheese.",
+    "vi": "Tôi cố gạt ý nghĩ về bánh nachos đi, mà nó có phô mai.",
+    "grammar": {
+     "structure": "Hiện tại đơn, try to + động từ",
+     "points": [
+      "thought: ý nghĩ",
+      "cheese: phô mai"
+     ]
+    }
+   },
+   {
+    "en": "Did you shut out the noise, or did the band finally eat?",
+    "vi": "Bạn chặn được tiếng ồn rồi, hay ban nhạc cuối cùng cũng đi ăn?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, trạng từ finally",
+     "points": [
+      "noise: tiếng ồn",
+      "band: ban nhạc"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Please don't shut me out.",
+      "vi": "Anh đừng gạt em ra ngoài mà."
+     },
+     {
+      "speaker": "B",
+      "en": "I need to be alone right now.",
+      "vi": "Bây giờ anh cần ở một mình."
+     },
+     {
+      "speaker": "A",
+      "en": "Is it about work?",
+      "vi": "Chuyện công việc hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "It's about this cake. There's only one.",
+      "vi": "Chuyện cái bánh này. Có một cái thôi."
+     }
+    ],
+    "grammar": {
+     "structure": "Trước cửa phòng tắm",
+     "points": [
+      "bathroom: phòng tắm",
+      "cake: bánh kem"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Close the window to stop the noise.",
+     "hint": "Dùng Close the window to, the noise.",
+     "sampleAnswer": "Close the window to shut out the noise."
+    },
+    {
+     "prompt": "When she's sad, she doesn't let anyone in.",
+     "hint": "Dùng When she's sad, she, với everyone.",
+     "sampleAnswer": "When she's sad, she shuts everyone out."
+    },
+    {
+     "prompt": "I can't stop thinking about that day.",
+     "hint": "Dùng I can't, the memory of that day.",
+     "sampleAnswer": "I can't shut out the memory of that day."
+    }
+   ],
+   "sampleSentences": [
+    "The trees shut out most of the wind.",
+    "I felt shut out of the group."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1744,
+  "phrase": "care for",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ý kiến, đồng ý / từ chối",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/kɛr fɔr/",
+   "ipaTokens": [
+    {
+     "word": "care",
+     "ipa": "kɛr"
+    },
+    {
+     "word": "for",
+     "ipa": "fɔr"
+    }
+   ],
+   "stressNote": "Nhấn vào care."
+  },
+  "meanings": [
+   {
+    "vi": "Chăm sóc, trông nom",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Thích, muốn",
+    "register": "trang trọng",
+    "note": null
+   },
+   {
+    "vi": "Yêu thương, có cảm tình với ai",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tin nhắn “về tới nhà chưa?” lúc nửa đêm.",
+   "usagePatterns": [
+    {
+     "pattern": "care for + người, vật",
+     "note": "Chăm sóc.",
+     "example": {
+      "en": "She cares for her sick mother.",
+      "vi": "Cô ấy chăm sóc người mẹ bệnh.",
+      "grammar": {
+       "structure": "Hiện tại đơn, ngôi thứ ba số ít",
+       "points": [
+        "sick: bệnh",
+        "mother: mẹ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "Would you care for + món?",
+     "note": "Mời lịch sự.",
+     "example": {
+      "en": "Would you care for some tea?",
+      "vi": "Bạn dùng chút trà nhé?",
+      "grammar": {
+       "structure": "Câu mời lịch sự với would",
+       "points": [
+        "tea: trà",
+        "some: một chút"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "care for + người",
+     "note": "Có tình cảm với ai.",
+     "example": {
+      "en": "I really care for you.",
+      "vi": "Anh thật sự quý em.",
+      "grammar": {
+       "structure": "Hiện tại đơn, trạng từ really",
+       "points": [
+        "really: thật sự",
+        "you: em, bạn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Trang trọng hơn take care of một chút.",
+    "Câu phủ định là cách chê nhẹ nhàng, lịch sự.",
+    "Nhẹ hơn love, dùng khi mới bày tỏ hoặc nói một cách kín đáo."
+   ],
+   "commonMistakes": [
+    "Nói “I don't care of spicy food”. Đúng là care for."
+   ],
+   "contrasts": [
+    {
+     "phrase": "care about",
+     "difference": "Care about là quan tâm, coi trọng điều gì."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "look after",
+     "nuance": "Trông nom."
+    },
+    {
+     "phrase": "like",
+     "nuance": "Thích."
+    },
+    {
+     "phrase": "be fond of",
+     "nuance": "Quý mến."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "neglect",
+     "nuance": "Bỏ bê."
+    },
+    {
+     "phrase": "dislike",
+     "nuance": "Không thích."
+    },
+    {
+     "phrase": "hate",
+     "nuance": "Ghét."
+    }
+   ],
+   "collocations": [
+    "care for the elderly",
+    "would you care for a drink",
+    "don't really care for it",
+    "care for him deeply"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "cares for",
+    "cared for",
+    "caring for"
+   ],
+   "grammarNote": "Care, cared, cared. Không tách: care for him."
+  },
+  "examples": [
+   {
+    "en": "\"Would you care for a dance?\" asked the shrimp. We were at dinner.",
+    "vi": "“Bạn nhảy một điệu nhé?”, con tôm hỏi. Lúc đó tụi tôi đang ăn tối.",
+    "grammar": {
+     "structure": "Câu mời với would, quá khứ đơn",
+     "points": [
+      "shrimp: con tôm",
+      "dance: điệu nhảy"
+     ]
+    }
+   },
+   {
+    "en": "My fern doesn't care for jazz. It dropped a leaf on purpose.",
+    "vi": "Cây dương xỉ của tôi không thích nhạc jazz. Nó cố tình rụng một chiếc lá.",
+    "grammar": {
+     "structure": "Phủ định hiện tại đơn, on purpose",
+     "points": [
+      "leaf: chiếc lá",
+      "purpose: mục đích"
+     ]
+    }
+   },
+   {
+    "en": "Grandma cares for nine cats, or the other way around.",
+    "vi": "Bà chăm sóc chín con mèo, hoặc ngược lại.",
+    "grammar": {
+     "structure": "Hiện tại đơn, lựa chọn với or",
+     "points": [
+      "cats: con mèo",
+      "around: xung quanh"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The robot said he cared for me. Then he updated and forgot.",
+    "vi": "Con robot nói nó quý tôi. Rồi nó cập nhật và quên mất.",
+    "grammar": {
+     "structure": "Quá khứ đơn, tường thuật",
+     "points": [
+      "robot: robot",
+      "forgot: đã quên"
+     ]
+    }
+   },
+   {
+    "en": "I don't care for camping. The ground is full of outdoors.",
+    "vi": "Tôi không thích cắm trại lắm. Dưới đất toàn là ngoài trời.",
+    "grammar": {
+     "structure": "Phủ định hiện tại đơn, full of",
+     "points": [
+      "camping: cắm trại",
+      "ground: mặt đất"
+     ]
+    }
+   },
+   {
+    "en": "Who will care for my rock while I'm on vacation?",
+    "vi": "Ai sẽ chăm cục đá của tôi khi tôi đi nghỉ?",
+    "grammar": {
+     "structure": "Câu hỏi với will, while + mệnh đề",
+     "points": [
+      "rock: cục đá",
+      "vacation: kỳ nghỉ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Phục vụ và khách",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Would you care for some dessert?",
+      "vi": "Anh dùng tráng miệng nhé?"
+     },
+     {
+      "speaker": "B",
+      "en": "No, thank you. I'm full.",
+      "vi": "Thôi, cảm ơn. Tôi no rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "It's chocolate cake, sir.",
+      "vi": "Là bánh sô cô la đó anh."
+     },
+     {
+      "speaker": "B",
+      "en": "Why am I already holding a spoon?",
+      "vi": "Sao tay tôi cầm sẵn cái muỗng rồi vậy?"
+     }
+    ],
+    "grammar": {
+     "structure": "Nhà hàng sang",
+     "points": [
+      "dessert: món tráng miệng",
+      "spoon: cái muỗng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Nurses look after patients day and night.",
+     "hint": "Dùng Nurses, patients day and night.",
+     "sampleAnswer": "Nurses care for patients day and night."
+    },
+    {
+     "prompt": "I don't really like that color.",
+     "hint": "Dùng I don't really, that color.",
+     "sampleAnswer": "I don't really care for that color."
+    },
+    {
+     "prompt": "He has warm feelings for you.",
+     "hint": "Dùng He really, you.",
+     "sampleAnswer": "He really cares for you."
+    }
+   ],
+   "sampleSentences": [
+    "Would you care for another cup of coffee?",
+    "He cared for his wife until the end."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1745,
+  "phrase": "take after",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Nói về người khác",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/teɪk ˈæftɚ/",
+   "ipaTokens": [
+    {
+     "word": "take",
+     "ipa": "teɪk"
+    },
+    {
+     "word": "after",
+     "ipa": "ˈæftɚ"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của after."
+  },
+  "meanings": [
+   {
+    "vi": "Giống ai đó về ngoại hình, tính cách",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đặt hai tấm hình cạnh nhau: cùng cái mũi, cùng kiểu cười.",
+   "usagePatterns": [
+    {
+     "pattern": "take after + người thân",
+     "note": "Giống ai trong nhà.",
+     "example": {
+      "en": "She takes after her mother.",
+      "vi": "Cô ấy giống mẹ.",
+      "grammar": {
+       "structure": "Hiện tại đơn, ngôi thứ ba số ít",
+       "points": [
+        "mother: mẹ",
+        "her: của cô ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "take after + người + in + điểm giống",
+     "note": "Giống ở điểm gì.",
+     "example": {
+      "en": "He takes after his dad in many ways.",
+      "vi": "Anh ấy giống bố ở nhiều điểm.",
+      "grammar": {
+       "structure": "Hiện tại đơn, in + danh từ",
+       "points": [
+        "ways: cách, điểm",
+        "many: nhiều"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Chỉ dùng cho người có họ hàng, thường là đời trên."
+   ],
+   "commonMistakes": [
+    "Nói “I'm taking after my dad”. Không dùng tiếp diễn: I take after my dad."
+   ],
+   "contrasts": [
+    {
+     "phrase": "look after",
+     "difference": "Look after là chăm sóc."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "look like",
+     "nuance": "Trông giống."
+    },
+    {
+     "phrase": "be just like",
+     "nuance": "Y hệt."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "be nothing like",
+     "nuance": "Chẳng giống chút nào."
+    },
+    {
+     "phrase": "be the opposite of",
+     "nuance": "Trái ngược với."
+    }
+   ],
+   "collocations": [
+    "takes after his father",
+    "who do you take after",
+    "take after my mom",
+    "doesn't take after anyone"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "takes after",
+    "took after"
+   ],
+   "grammarNote": "Take bất quy tắc: take, took, taken. Hay dùng hiện tại đơn."
+  },
+  "examples": [
+   {
+    "en": "I take after my dad. We both lost our hair, and he found mine.",
+    "vi": "Tôi giống bố. Hai bố con đều mất tóc, và bố nhặt được tóc của tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, quá khứ đơn",
+     "points": [
+      "hair: tóc",
+      "both: cả hai"
+     ]
+    }
+   },
+   {
+    "en": "The egg takes after his mother, but the omelet takes after nobody.",
+    "vi": "Quả trứng giống mẹ nó, mà trứng chiên thì chẳng giống ai.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "egg: quả trứng",
+      "omelet: trứng chiên"
+     ]
+    }
+   },
+   {
+    "en": "My sister takes after Grandma. She also bites the mailman.",
+    "vi": "Chị tôi giống bà. Chị cũng cắn ông đưa thư.",
+    "grammar": {
+     "structure": "Hiện tại đơn, trạng từ also",
+     "points": [
+      "bites: cắn",
+      "mailman: người đưa thư"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Our puppy takes after the couch. Same color, same energy.",
+    "vi": "Con chó con nhà tôi giống cái ghế sofa. Cùng màu, cùng năng lượng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, cụm danh từ",
+     "points": [
+      "puppy: chó con",
+      "energy: năng lượng"
+     ]
+    }
+   },
+   {
+    "en": "The twins take after different uncles, and one is a trumpet.",
+    "vi": "Hai đứa sinh đôi giống hai ông chú khác nhau, mà một chú là cây kèn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, and + mệnh đề",
+     "points": [
+      "twins: cặp sinh đôi",
+      "trumpet: kèn"
+     ]
+    }
+   },
+   {
+    "en": "Who does the baby take after, and why does he have a beard?",
+    "vi": "Em bé giống ai, và sao nó có râu?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, câu hỏi why",
+     "points": [
+      "baby: em bé",
+      "beard: bộ râu"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Your baby takes after you!",
+      "vi": "Em bé giống bạn ghê!"
+     },
+     {
+      "speaker": "B",
+      "en": "The eyes? The smile?",
+      "vi": "Đôi mắt hả? Nụ cười hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "He's asleep with a sandwich.",
+      "vi": "Nó ngủ mà tay còn cầm bánh mì."
+     },
+     {
+      "speaker": "B",
+      "en": "That's my boy.",
+      "vi": "Đúng là con trai tôi."
+     }
+    ],
+    "grammar": {
+     "structure": "Khen em bé",
+     "points": [
+      "baby: em bé",
+      "asleep: đang ngủ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "You're a lot like your grandfather.",
+     "hint": "Dùng You really, your grandfather.",
+     "sampleAnswer": "You really take after your grandfather."
+    },
+    {
+     "prompt": "My brother is tall, just like our mom.",
+     "hint": "Dùng My brother is tall. He, our mom.",
+     "sampleAnswer": "My brother is tall. He takes after our mom."
+    },
+    {
+     "prompt": "Which parent are you more like?",
+     "hint": "Dùng Which parent do you.",
+     "sampleAnswer": "Which parent do you take after?"
+    }
+   ],
+   "sampleSentences": [
+    "I take after my mom. We both talk a lot.",
+    "He doesn't take after anyone in the family."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1748,
+  "phrase": "stand by",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/stænd baɪ/",
+   "ipaTokens": [
+    {
+     "word": "stand",
+     "ipa": "stænd"
+    },
+    {
+     "word": "by",
+     "ipa": "baɪ"
+    }
+   ],
+   "stressNote": "Nhấn vào by."
+  },
+  "meanings": [
+   {
+    "vi": "Ở trạng thái sẵn sàng, chế độ chờ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ủng hộ, sát cánh bên ai đó",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Giữ vững lập trường, lời hứa",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bị hỏi dồn, vẫn gật đầu: “Tôi nói sao thì vẫn vậy.”",
+   "usagePatterns": [
+    {
+     "pattern": "stand by (for + việc)",
+     "note": "Sẵn sàng chờ.",
+     "example": {
+      "en": "Please stand by for an important message.",
+      "vi": "Xin chờ nghe thông báo quan trọng.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh với please",
+       "points": [
+        "message: thông báo",
+        "important: quan trọng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "stand by + người",
+     "note": "Ở bên ai lúc khó.",
+     "example": {
+      "en": "His wife stood by him.",
+      "vi": "Vợ anh ấy luôn sát cánh bên anh ấy.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "wife: vợ",
+        "him: anh ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "stand by + lời nói, quyết định",
+     "note": "Giữ nguyên.",
+     "example": {
+      "en": "I stand by what I said.",
+      "vi": "Tôi giữ nguyên lời tôi nói.",
+      "grammar": {
+       "structure": "Hiện tại đơn, mệnh đề what",
+       "points": [
+        "said: đã nói",
+        "what: điều mà"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay nghe trên loa, truyền hình, bộ đàm.",
+    "Nói về lòng trung thành khi khó khăn.",
+    "Dùng khi bị phản đối mà không đổi ý."
+   ],
+   "commonMistakes": [
+    "Nói “stand by with you” khi muốn nói ủng hộ. Chỉ cần stand by you."
+   ],
+   "contrasts": [
+    {
+     "phrase": "stand down",
+     "difference": "Stand down là rút lui, thôi nhiệm vụ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "be on call",
+     "nuance": "Trực sẵn."
+    },
+    {
+     "phrase": "support",
+     "nuance": "Ủng hộ."
+    },
+    {
+     "phrase": "stick to",
+     "nuance": "Giữ đúng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "spring into action",
+     "nuance": "Lao vào hành động."
+    },
+    {
+     "phrase": "abandon",
+     "nuance": "Bỏ rơi."
+    },
+    {
+     "phrase": "take back",
+     "nuance": "Rút lại lời."
+    }
+   ],
+   "collocations": [
+    "please stand by",
+    "stand by your friends",
+    "stand by my decision",
+    "stood by him"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "stands by",
+    "stood by",
+    "standing by"
+   ],
+   "grammarNote": "Stand bất quy tắc: stand, stood, stood."
+  },
+  "examples": [
+   {
+    "en": "Stand by for my dance. The ambulance is standing by too.",
+    "vi": "Xin chờ xem điệu nhảy của tôi. Xe cứu thương cũng đang chờ sẵn.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, hiện tại tiếp diễn",
+     "points": [
+      "dance: điệu nhảy",
+      "ambulance: xe cứu thương"
+     ]
+    }
+   },
+   {
+    "en": "I stand by my haircut. It won't let me sit.",
+    "vi": "Tôi vẫn bảo vệ kiểu tóc của mình. Nó đâu cho tôi ngồi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, phủ định với won't",
+     "points": [
+      "haircut: kiểu tóc",
+      "sit: ngồi"
+     ]
+    }
+   },
+   {
+    "en": "The fork stood by the spoon through every soup.",
+    "vi": "Cái nĩa sát cánh bên cái muỗng qua mọi tô súp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, through + danh từ",
+     "points": [
+      "fork: cái nĩa",
+      "spoon: cái muỗng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandpa stands by his promise to never fix the sink.",
+    "vi": "Ông giữ đúng lời hứa là không bao giờ sửa bồn rửa.",
+    "grammar": {
+     "structure": "Hiện tại đơn, to never + động từ",
+     "points": [
+      "promise: lời hứa",
+      "sink: bồn rửa"
+     ]
+    }
+   },
+   {
+    "en": "My lazy cousin has been standing by since 2 p.m. yesterday.",
+    "vi": "Đứa em họ lười của tôi đứng chờ sẵn từ hai giờ chiều hôm qua.",
+    "grammar": {
+     "structure": "Hiện tại hoàn thành tiếp diễn, since + thời điểm",
+     "points": [
+      "lazy: lười",
+      "yesterday: hôm qua"
+     ]
+    }
+   },
+   {
+    "en": "Will you stand by me when the geese come back?",
+    "vi": "Bạn có sát cánh bên tôi khi lũ ngỗng quay lại không?",
+    "grammar": {
+     "structure": "Câu hỏi với will, mệnh đề when",
+     "points": [
+      "geese: con ngỗng",
+      "back: trở lại"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Do you regret buying the tank?",
+      "vi": "Anh có hối hận vì mua xe tăng không?"
+     },
+     {
+      "speaker": "B",
+      "en": "No. I stand by my decision.",
+      "vi": "Không. Anh giữ vững quyết định."
+     },
+     {
+      "speaker": "A",
+      "en": "It's on my roses.",
+      "vi": "Nó đang đè lên hoa hồng của em."
+     },
+     {
+      "speaker": "B",
+      "en": "I'll stand by over there.",
+      "vi": "Anh ra đằng kia đứng chờ lệnh."
+     }
+    ],
+    "grammar": {
+     "structure": "Quyết định mua đồ",
+     "points": [
+      "tank: xe tăng",
+      "lawn: bãi cỏ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Good friends support you in hard times.",
+     "hint": "Dùng Good friends, you in hard times.",
+     "sampleAnswer": "Good friends stand by you in hard times."
+    },
+    {
+     "prompt": "I haven't changed my mind about my answer.",
+     "hint": "Dùng I, my answer.",
+     "sampleAnswer": "I stand by my answer."
+    },
+    {
+     "prompt": "The doctors are ready and waiting.",
+     "hint": "Dùng The doctors are.",
+     "sampleAnswer": "The doctors are standing by."
+    }
+   ],
+   "sampleSentences": [
+    "No matter what happens, I'll stand by you.",
+    "Our operators are standing by to take your call."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1751,
+  "phrase": "lash out (at)",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/læʃ aʊt æt/",
+   "ipaTokens": [
+    {
+     "word": "lash",
+     "ipa": "læʃ"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    },
+    {
+     "word": "at",
+     "ipa": "æt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Chỉ trích gay gắt, mắng xối xả",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đột ngột tấn công, vung tay đánh",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Con mèo đang nằm im, thình lình vung móng.",
+   "usagePatterns": [
+    {
+     "pattern": "lash out at + người",
+     "note": "Nổi nóng mắng ai.",
+     "example": {
+      "en": "He lashed out at his boss.",
+      "vi": "Anh ấy nổi nóng với sếp.",
+      "grammar": {
+       "structure": "Quá khứ đơn, at + người",
+       "points": [
+        "boss: sếp",
+        "his: của anh ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "lash out (with + vật)",
+     "note": "Vung ra đánh.",
+     "example": {
+      "en": "The cat lashed out with its claws.",
+      "vi": "Con mèo bất ngờ vung móng cào.",
+      "grammar": {
+       "structure": "Quá khứ đơn, with + danh từ",
+       "points": [
+        "claws: móng vuốt",
+        "cat: con mèo"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Thường do căng thẳng, tổn thương, chứ không hẳn ghét người kia.",
+    "Dùng cho thú bị dồn, người mất bình tĩnh."
+   ],
+   "commonMistakes": [
+    "Nói “lash out him”. Phải có at: lash out at him."
+   ],
+   "contrasts": [
+    {
+     "phrase": "lash down",
+     "difference": "Lash down là cột chặt bằng dây."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "snap at",
+     "nuance": "Gắt gỏng với ai."
+    },
+    {
+     "phrase": "strike out",
+     "nuance": "Vung đòn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "keep your cool",
+     "nuance": "Giữ bình tĩnh."
+    },
+    {
+     "phrase": "hold back",
+     "nuance": "Kiềm lại."
+    }
+   ],
+   "collocations": [
+    "lash out at others",
+    "lashed out in anger",
+    "lash out at the people you love",
+    "stop lashing out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "lashes out",
+    "lashed out",
+    "lashing out"
+   ],
+   "grammarNote": "Lash, lashed, lashed. Có người phía sau thì thêm at."
+  },
+  "examples": [
+   {
+    "en": "The printer lashed out at me with forty blank pages.",
+    "vi": "Cái máy in nổi điên phun vô tôi bốn mươi tờ giấy trắng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "printer: máy in",
+      "blank: trống, trắng"
+     ]
+    }
+   },
+   {
+    "en": "Grandma lashed out at the weatherman, and he wore a coat after that.",
+    "vi": "Bà mắng xối xả anh dự báo thời tiết, từ đó anh ta mặc áo khoác.",
+    "grammar": {
+     "structure": "Quá khứ đơn, after + đại từ",
+     "points": [
+      "weatherman: người dự báo thời tiết",
+      "coat: áo khoác"
+     ]
+    }
+   },
+   {
+    "en": "My houseplant lashed out. All right, I walked into it.",
+    "vi": "Chậu cây tấn công tôi. Thôi được, tôi tự đâm đầu vô nó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, into + danh từ",
+     "points": [
+      "houseplant: cây trong nhà",
+      "walked: đã đi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Hungry Dad lashes out at slow toast.",
+    "vi": "Bố mà đói là mắng luôn cả bánh mì nướng chậm.",
+    "grammar": {
+     "structure": "Hiện tại đơn, tính từ trước danh từ",
+     "points": [
+      "hungry: đói",
+      "slow: chậm"
+     ]
+    }
+   },
+   {
+    "en": "The kitten lashed out at a ribbon and lost.",
+    "vi": "Con mèo con tấn công sợi dây nơ, và thua.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "kitten: mèo con",
+      "ribbon: dây nơ"
+     ]
+    }
+   },
+   {
+    "en": "Why does the goose lash out at bikes and never at cars?",
+    "vi": "Sao con ngỗng tấn công xe đạp mà không bao giờ đụng tới xe hơi?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, never + cụm giới từ",
+     "points": [
+      "goose: con ngỗng",
+      "bikes: xe đạp"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Sorry I lashed out at you.",
+      "vi": "Xin lỗi vì tôi nổi nóng với bạn."
+     },
+     {
+      "speaker": "B",
+      "en": "It's fine. You were hungry.",
+      "vi": "Không sao. Lúc đó bạn đói mà."
+     },
+     {
+      "speaker": "A",
+      "en": "I also yelled at the stapler.",
+      "vi": "Tôi còn la cả cái đồ bấm giấy."
+     },
+     {
+      "speaker": "B",
+      "en": "It told me.",
+      "vi": "Nó có kể với tôi."
+     }
+    ],
+    "grammar": {
+     "structure": "Sau cơn giận",
+     "points": [
+      "lunch: bữa trưa",
+      "stapler: đồ bấm giấy"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She got angry and shouted at her sister.",
+     "hint": "Dùng She, her sister.",
+     "sampleAnswer": "She lashed out at her sister."
+    },
+    {
+     "prompt": "A scared dog may suddenly attack.",
+     "hint": "Dùng A scared dog may.",
+     "sampleAnswer": "A scared dog may lash out."
+    },
+    {
+     "prompt": "When he's stressed, he yells at everyone.",
+     "hint": "Dùng When he's stressed, he, everyone.",
+     "sampleAnswer": "When he's stressed, he lashes out at everyone."
+    }
+   ],
+   "sampleSentences": [
+    "I didn't mean to lash out at you.",
+    "Kids sometimes lash out when they're tired."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

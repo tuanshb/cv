@@ -1,0 +1,2351 @@
+[
+ {
+  "id": 1690,
+  "phrase": "talk into",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tɔk ˈɪntu/",
+   "ipaTokens": [
+    {
+     "word": "talk",
+     "ipa": "tɔk"
+    },
+    {
+     "word": "into",
+     "ipa": "ˈɪntu"
+    }
+   ],
+   "stressNote": "Nhấn vào talk và âm đầu của into."
+  },
+  "meanings": [
+   {
+    "vi": "Thuyết phục ai đó làm việc gì",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ban đầu lắc đầu, nghe bạn nói một hồi thì xách giày đi theo.",
+   "usagePatterns": [
+    {
+     "pattern": "talk + người + into + V-ing",
+     "note": "Dụ ai làm gì.",
+     "example": {
+      "en": "She talked me into joining the choir.",
+      "vi": "Cô ấy dụ tôi vô dàn hợp xướng.",
+      "grammar": {
+       "structure": "Quá khứ đơn, into + V-ing",
+       "points": [
+        "choir: dàn hợp xướng",
+        "joining: tham gia"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "talk + người + into it",
+     "note": "Thuyết phục được ai.",
+     "example": {
+      "en": "I didn't want a dog, but he talked me into it.",
+      "vi": "Tôi đâu muốn nuôi chó, mà anh ấy thuyết phục được tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, but + mệnh đề",
+       "points": [
+        "dog: con chó",
+        "want: muốn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ngụ ý lúc đầu người kia không muốn."
+   ],
+   "commonMistakes": [
+    "Nói “talk me into join”. Sau into phải là V-ing: into joining."
+   ],
+   "contrasts": [
+    {
+     "phrase": "talk to",
+     "difference": "Talk to là nói chuyện với ai, không có ý thuyết phục."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "persuade",
+     "nuance": "Thuyết phục."
+    },
+    {
+     "phrase": "convince",
+     "nuance": "Làm cho tin, thuyết phục."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "talk out of",
+     "nuance": "Can ai đừng làm."
+    },
+    {
+     "phrase": "discourage",
+     "nuance": "Làm nản lòng."
+    }
+   ],
+   "collocations": [
+    "talked me into it",
+    "let him talk you into it",
+    "talk her into coming",
+    "easily talked into things"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "talk me into",
+    "talked me into",
+    "talk you into",
+    "talked him into",
+    "talk him into",
+    "talked her into",
+    "talk her into",
+    "talked us into",
+    "talked into",
+    "talks me into",
+    "talked himself into",
+    "talk them into",
+    "talked Dad into",
+    "talking me into",
+    "talk your sister into",
+    "talks him into",
+    "talked Grandma into",
+    "talked my brother into",
+    "talk my parents into"
+   ],
+   "grammarNote": "Người đứng giữa talk và into."
+  },
+  "examples": [
+   {
+    "en": "The salesman talked Grandma into a jet ski. She lives in Kansas.",
+    "vi": "Người bán hàng dụ bà mua xe trượt nước. Bà sống ở Kansas.",
+    "grammar": {
+     "structure": "Quá khứ đơn, into + danh từ",
+     "points": [
+      "jet: phản lực",
+      "salesman: người bán hàng"
+     ]
+    }
+   },
+   {
+    "en": "My stomach talked him into a second pizza. \"Him\" is my wallet.",
+    "vi": "Cái bụng dụ được anh ấy mua cái pizza thứ hai. “Anh ấy” là cái ví của tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "stomach: cái bụng",
+      "second: thứ hai"
+     ]
+    }
+   },
+   {
+    "en": "The snake can talk you into anything, mostly apples.",
+    "vi": "Con rắn dụ bạn làm gì cũng được, chủ yếu là ăn táo.",
+    "grammar": {
+     "structure": "can + động từ, trạng từ mostly",
+     "points": [
+      "snake: con rắn",
+      "apples: táo"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I talked Dad into yoga. We're still talking him out of the knot.",
+    "vi": "Tôi dụ được bố tập yoga. Giờ tụi tôi còn đang gỡ bố ra khỏi thế bện dây.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại tiếp diễn",
+     "points": [
+      "yoga: môn yoga",
+      "knot: nút thắt"
+     ]
+    }
+   },
+   {
+    "en": "The parrot talked us into buying a second parrot. Then they laughed.",
+    "vi": "Con vẹt dụ tụi tôi mua thêm con vẹt nữa. Rồi tụi nó cười.",
+    "grammar": {
+     "structure": "Quá khứ đơn, into + V-ing",
+     "points": [
+      "parrot: con vẹt",
+      "laughed: đã cười"
+     ]
+    }
+   },
+   {
+    "en": "How did you talk me into a tent when there's a hotel behind us?",
+    "vi": "Sao bạn dụ được tôi ngủ lều khi có khách sạn ngay sau lưng?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, mệnh đề when",
+     "points": [
+      "tent: cái lều",
+      "behind: phía sau"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I can't believe you talked me into this.",
+      "vi": "Không tin nổi là bạn dụ được tôi vụ này."
+     },
+     {
+      "speaker": "B",
+      "en": "Relax. It's just skydiving.",
+      "vi": "Bình tĩnh. Nhảy dù thôi mà."
+     },
+     {
+      "speaker": "A",
+      "en": "You said brunch!",
+      "vi": "Bạn nói đi ăn sáng muộn mà!"
+     },
+     {
+      "speaker": "B",
+      "en": "There's a sandwich in the parachute.",
+      "vi": "Trong cái dù có bánh mì đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Trên máy bay nhỏ",
+     "points": [
+      "plane: máy bay",
+      "parachute: cái dù"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I convinced my parents to buy a pool.",
+     "hint": "Dùng I, my parents, buying a pool.",
+     "sampleAnswer": "I talked my parents into buying a pool."
+    },
+    {
+     "prompt": "He persuaded her to stay one more day.",
+     "hint": "Dùng He, her, staying one more day.",
+     "sampleAnswer": "He talked her into staying one more day."
+    },
+    {
+     "prompt": "Don't let anyone persuade you to sign that.",
+     "hint": "Dùng Don't let anyone, signing that.",
+     "sampleAnswer": "Don't let anyone talk you into signing that."
+    }
+   ],
+   "sampleSentences": [
+    "Okay, you talked me into it.",
+    "Can you talk your sister into helping us?"
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1691,
+  "phrase": "talk out of",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ý kiến, đồng ý / từ chối",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tɔk aʊt əv/",
+   "ipaTokens": [
+    {
+     "word": "talk",
+     "ipa": "tɔk"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    },
+    {
+     "word": "of",
+     "ipa": "əv"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Thuyết phục, can ngăn ai không làm gì",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tay bạn đã cầm kéo định tự cắt tóc, mình giữ lại, nói nhẹ nhàng.",
+   "usagePatterns": [
+    {
+     "pattern": "talk + người + out of + V-ing",
+     "note": "Can ai đừng làm gì.",
+     "example": {
+      "en": "I talked him out of quitting.",
+      "vi": "Tôi can được anh ấy đừng nghỉ việc.",
+      "grammar": {
+       "structure": "Quá khứ đơn, out of + V-ing",
+       "points": [
+        "quitting: nghỉ việc",
+        "talked: đã nói"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "try to talk + người + out of it",
+     "note": "Cố can.",
+     "example": {
+      "en": "Don't try to talk me out of it.",
+      "vi": "Đừng cố can tôi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định, try to + động từ",
+       "points": [
+        "try: cố",
+        "me: tôi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ngụ ý người kia đã muốn hoặc sắp làm."
+   ],
+   "commonMistakes": [
+    "Nói “talk him out from quitting”. Đúng là out of quitting."
+   ],
+   "contrasts": [
+    {
+     "phrase": "talk through",
+     "difference": "Talk through là giải thích từng bước."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "dissuade",
+     "nuance": "Can ngăn."
+    },
+    {
+     "phrase": "convince someone not to",
+     "nuance": "Thuyết phục ai đừng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "talk into",
+     "nuance": "Dụ ai làm."
+    },
+    {
+     "phrase": "encourage",
+     "nuance": "Khuyến khích."
+    }
+   ],
+   "collocations": [
+    "talk me out of it",
+    "talked her out of moving",
+    "tried to talk him out of it",
+    "can't talk her out of it"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "talk me out of",
+    "talked me out of",
+    "talk him out of",
+    "talked him out of",
+    "talk her out of",
+    "talked her out of",
+    "talk you out of",
+    "talked us out of",
+    "talks me out of",
+    "talked himself out of",
+    "talk Dad out of",
+    "talked Dad out of",
+    "talk them out of",
+    "talking me out of",
+    "talked my sister out of",
+    "talked my cat out of",
+    "talked the bride out of",
+    "talked Grandpa out of",
+    "talked my son out of"
+   ],
+   "grammarNote": "Người đứng giữa talk và out of."
+  },
+  "examples": [
+   {
+    "en": "We talked Grandpa out of a tattoo. The tattoo was our faces.",
+    "vi": "Tụi tôi can được ông đừng xăm. Hình xăm là mặt tụi tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, out of + danh từ",
+     "points": [
+      "tattoo: hình xăm",
+      "faces: gương mặt"
+     ]
+    }
+   },
+   {
+    "en": "I talked my cat out of the tree with one can of tuna and a speech.",
+    "vi": "Tôi thuyết phục con mèo xuống khỏi cây bằng một lon cá ngừ và một bài diễn văn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "tuna: cá ngừ",
+      "speech: bài diễn văn"
+     ]
+    }
+   },
+   {
+    "en": "The lawyer talked himself out of a job by winning everything.",
+    "vi": "Ông luật sư tự nói tới mất việc vì vụ nào cũng thắng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + V-ing",
+     "points": [
+      "lawyer: luật sư",
+      "winning: thắng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Nobody could talk Dad out of the pink car, so we wear pink now.",
+    "vi": "Không ai can nổi bố đừng mua xe hồng, nên giờ tụi tôi mặc đồ hồng.",
+    "grammar": {
+     "structure": "Quá khứ với could, so + mệnh đề",
+     "points": [
+      "pink: màu hồng",
+      "wear: mặc"
+     ]
+    }
+   },
+   {
+    "en": "My pillow talks me out of jogging every single day.",
+    "vi": "Ngày nào cái gối cũng can tôi đừng chạy bộ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, out of + V-ing",
+     "points": [
+      "pillow: cái gối",
+      "jogging: chạy bộ"
+     ]
+    }
+   },
+   {
+    "en": "Can you talk the goose out of my car? He says it's his.",
+    "vi": "Bạn thuyết phục con ngỗng ra khỏi xe tôi được không? Nó nói xe của nó.",
+    "grammar": {
+     "structure": "Câu hỏi với can, hiện tại đơn",
+     "points": [
+      "goose: con ngỗng",
+      "car: xe hơi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I talked my sister out of naming her baby \"Ketchup.\"",
+      "vi": "Tôi can được chị tôi đừng đặt tên con là “Tương Cà”."
+     },
+     {
+      "speaker": "B",
+      "en": "Thank goodness.",
+      "vi": "May quá."
+     },
+     {
+      "speaker": "A",
+      "en": "But she's having twins.",
+      "vi": "Mà chị ấy sinh đôi."
+     },
+     {
+      "speaker": "B",
+      "en": "Please don't say \"Mustard.\"",
+      "vi": "Làm ơn đừng nói là “Mù Tạt” nha."
+     }
+    ],
+    "grammar": {
+     "structure": "Đặt tên con",
+     "points": [
+      "baby: em bé",
+      "twins: cặp sinh đôi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She convinced me not to buy the boat.",
+     "hint": "Dùng She, me, buying the boat.",
+     "sampleAnswer": "She talked me out of buying the boat."
+    },
+    {
+     "prompt": "My son wanted to leave school, but I convinced him not to.",
+     "hint": "Dùng I, my son, leaving school.",
+     "sampleAnswer": "I talked my son out of leaving school."
+    },
+    {
+     "prompt": "You can't change her mind about moving.",
+     "hint": "Dùng You can't, her, moving.",
+     "sampleAnswer": "You can't talk her out of moving."
+    }
+   ],
+   "sampleSentences": [
+    "I almost went, but he talked me out of it.",
+    "Don't let them talk you out of your dream."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1692,
+  "phrase": "talk back",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tɔk bæk/",
+   "ipaTokens": [
+    {
+     "word": "talk",
+     "ipa": "tɔk"
+    },
+    {
+     "word": "back",
+     "ipa": "bæk"
+    }
+   ],
+   "stressNote": "Nhấn vào back."
+  },
+  "meanings": [
+   {
+    "vi": "Cãi lại, trả treo thiếu lễ phép",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Mẹ nói một câu, đứa con khoanh tay đáp liền ba câu.",
+   "usagePatterns": [
+    {
+     "pattern": "talk back (to + người)",
+     "note": "Cãi lại ai.",
+     "example": {
+      "en": "Don't talk back to your mother!",
+      "vi": "Không được cãi lại mẹ!",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định, to + người",
+       "points": [
+        "mother: mẹ",
+        "your: của con"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Người lớn nói về trẻ con, thầy cô nói về học trò. Người lớn với nhau thì nghe hơi kẻ cả."
+   ],
+   "commonMistakes": [
+    "Nói “talk back me”. Phải có to: talk back to me."
+   ],
+   "contrasts": [
+    {
+     "phrase": "talk to",
+     "difference": "Talk to là nói chuyện bình thường với ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "sass",
+     "nuance": "Trả treo."
+    },
+    {
+     "phrase": "mouth off",
+     "nuance": "Ăn nói hỗn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "obey",
+     "nuance": "Vâng lời."
+    },
+    {
+     "phrase": "show respect",
+     "nuance": "Tỏ ra tôn trọng."
+    }
+   ],
+   "collocations": [
+    "don't talk back",
+    "talk back to the teacher",
+    "stop talking back",
+    "always talking back"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "talks back",
+    "talked back",
+    "talking back"
+   ],
+   "grammarNote": "Talk, talked, talked. Danh từ là back talk."
+  },
+  "examples": [
+   {
+    "en": "I told my GPS to be quiet, and it talked back.",
+    "vi": "Tôi bảo máy chỉ đường im đi, và nó cãi lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, tell + tân ngữ + to",
+     "points": [
+      "quiet: im lặng",
+      "told: đã bảo"
+     ]
+    }
+   },
+   {
+    "en": "The echo talked back to Dad for an hour. Dad lost.",
+    "vi": "Tiếng vang cãi lại bố suốt một tiếng. Bố thua.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + thời gian",
+     "points": [
+      "echo: tiếng vang",
+      "hour: tiếng đồng hồ"
+     ]
+    }
+   },
+   {
+    "en": "My plants are polite. They never talk back or do laundry.",
+    "vi": "Mấy cái cây của tôi lễ phép lắm. Tụi nó không bao giờ cãi, cũng không giặt đồ.",
+    "grammar": {
+     "structure": "Hiện tại đơn với never",
+     "points": [
+      "plants: cái cây",
+      "laundry: việc giặt đồ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma's parrot talks back in three languages, all of them rude.",
+    "vi": "Con vẹt của bà cãi lại bằng ba thứ tiếng, thứ nào cũng hỗn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, in + ngôn ngữ",
+     "points": [
+      "languages: ngôn ngữ",
+      "rude: hỗn, thô lỗ"
+     ]
+    }
+   },
+   {
+    "en": "The soup talked back, so the chef added more salt.",
+    "vi": "Nồi súp cãi lại, nên ông đầu bếp nêm thêm muối.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "salt: muối",
+      "added: đã thêm"
+     ]
+    }
+   },
+   {
+    "en": "Did that toast just talk back, or do I need more sleep?",
+    "vi": "Lát bánh mì đó vừa cãi lại, hay là tôi thiếu ngủ?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, câu hỏi hiện tại đơn",
+     "points": [
+      "toast: bánh mì nướng",
+      "sleep: giấc ngủ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The smart speaker talked back to me.",
+      "vi": "Cái loa thông minh cãi lại anh."
+     },
+     {
+      "speaker": "B",
+      "en": "What did it say?",
+      "vi": "Nó nói gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "\"Take out the trash yourself.\"",
+      "vi": "“Tự đi mà đổ rác.”"
+     },
+     {
+      "speaker": "B",
+      "en": "I like this speaker.",
+      "vi": "Em thích cái loa này rồi đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Loa thông minh",
+     "points": [
+      "speaker: cái loa",
+      "trash: rác"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The boy answered his teacher rudely.",
+     "hint": "Dùng The boy, his teacher.",
+     "sampleAnswer": "The boy talked back to his teacher."
+    },
+    {
+     "prompt": "When I was a kid, I never argued with my dad.",
+     "hint": "Dùng When I was a kid, I never, my dad.",
+     "sampleAnswer": "When I was a kid, I never talked back to my dad."
+    },
+    {
+     "prompt": "She got in trouble because she was rude to the coach.",
+     "hint": "Dùng She got in trouble for, the coach.",
+     "sampleAnswer": "She got in trouble for talking back to the coach."
+    }
+   ],
+   "sampleSentences": [
+    "If you talk back again, no dessert.",
+    "My kids never talk back to their grandmother."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1695,
+  "phrase": "butt in",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/bʌt ɪn/",
+   "ipaTokens": [
+    {
+     "word": "butt",
+     "ipa": "bʌt"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    }
+   ],
+   "stressNote": "Nhấn vào in."
+  },
+  "meanings": [
+   {
+    "vi": "Chen ngang, xía vào chuyện người khác",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hai người đang thì thầm, một cái đầu thò vào giữa: “Theo tôi thì…”",
+   "usagePatterns": [
+    {
+     "pattern": "butt in",
+     "note": "Chen vào, xía vào.",
+     "example": {
+      "en": "Sorry to butt in, but your car is moving.",
+      "vi": "Xin lỗi chen ngang, mà xe bạn đang trôi kìa.",
+      "grammar": {
+       "structure": "Cụm mở đầu xin lỗi, hiện tại tiếp diễn",
+       "points": [
+        "car: xe hơi",
+        "moving: di chuyển"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "butt in on + chuyện",
+     "note": "Xía vô chuyện gì.",
+     "example": {
+      "en": "He butts in on every conversation.",
+      "vi": "Cuộc nói chuyện nào anh ấy cũng xía vô.",
+      "grammar": {
+       "structure": "Hiện tại đơn, on + danh từ",
+       "points": [
+        "conversation: cuộc nói chuyện",
+        "every: mọi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Mang ý chê. Muốn lịch sự thì nói jump in hoặc Sorry to interrupt."
+   ],
+   "commonMistakes": [
+    "Viết “but in”. Đúng là butt in, hai chữ t."
+   ],
+   "contrasts": [
+    {
+     "phrase": "butt out",
+     "difference": "Butt out! nghĩa là đừng có xía vô."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "interrupt",
+     "nuance": "Ngắt lời."
+    },
+    {
+     "phrase": "stick your nose in",
+     "nuance": "Chõ mũi vào."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "butt out",
+     "nuance": "Đừng xía vô."
+    },
+    {
+     "phrase": "mind your own business",
+     "nuance": "Lo chuyện của mình."
+    }
+   ],
+   "collocations": [
+    "sorry to butt in",
+    "stop butting in",
+    "always butting in",
+    "butt in on our conversation"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "butts in",
+    "butted in",
+    "butting in"
+   ],
+   "grammarNote": "Butt, butted, butted. Dùng on trước cuộc nói chuyện."
+  },
+  "examples": [
+   {
+    "en": "The goat butted in on our picnic, headfirst.",
+    "vi": "Con dê chen ngang buổi dã ngoại của tụi tôi, bằng cái đầu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, on + danh từ",
+     "points": [
+      "goat: con dê",
+      "picnic: dã ngoại"
+     ]
+    }
+   },
+   {
+    "en": "Sorry to butt in, said the ghost, but that's my chair.",
+    "vi": "Xin lỗi chen ngang, con ma nói, mà đó là ghế của tôi.",
+    "grammar": {
+     "structure": "Lời nói trực tiếp, hiện tại đơn",
+     "points": [
+      "ghost: con ma",
+      "chair: cái ghế"
+     ]
+    }
+   },
+   {
+    "en": "My mother butts in on my dreams with laundry tips.",
+    "vi": "Mẹ tôi xía vô cả giấc mơ của tôi để chỉ mẹo giặt đồ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "dreams: giấc mơ",
+      "tips: mẹo"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The cuckoo clock butted in twelve times during the kiss.",
+    "vi": "Đồng hồ cúc cu chen ngang mười hai lần giữa nụ hôn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, during + danh từ",
+     "points": [
+      "clock: đồng hồ",
+      "kiss: nụ hôn"
+     ]
+    }
+   },
+   {
+    "en": "Our neighbor butted in with advice about a cake he hadn't seen.",
+    "vi": "Ông hàng xóm chen vô góp ý về cái bánh mà ông chưa hề thấy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, quá khứ hoàn thành",
+     "points": [
+      "advice: lời khuyên",
+      "seen: đã thấy"
+     ]
+    }
+   },
+   {
+    "en": "May I butt in, or is this duel only for two?",
+    "vi": "Cho tôi chen vô, hay trận đấu tay đôi này chỉ dành cho hai người?",
+    "grammar": {
+     "structure": "Câu hỏi với may, or + câu hỏi",
+     "points": [
+      "duel: trận đấu tay đôi",
+      "two: hai"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người lạ trên xe buýt",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Sorry to butt in, but add garlic.",
+      "vi": "Xin lỗi chen ngang, mà cho thêm tỏi đi."
+     },
+     {
+      "speaker": "B",
+      "en": "This is a private phone call!",
+      "vi": "Đây là cuộc gọi riêng tư!"
+     },
+     {
+      "speaker": "A",
+      "en": "I know. Your recipe worries me.",
+      "vi": "Tôi biết. Mà công thức của bạn làm tôi lo."
+     },
+     {
+      "speaker": "B",
+      "en": "How much garlic?",
+      "vi": "Bao nhiêu tỏi?"
+     }
+    ],
+    "grammar": {
+     "structure": "Nghe lén điện thoại",
+     "points": [
+      "phone: điện thoại",
+      "recipe: công thức nấu ăn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "We were talking, and she interrupted us.",
+     "hint": "Dùng We were talking, and she.",
+     "sampleAnswer": "We were talking, and she butted in."
+    },
+    {
+     "prompt": "Please don't interrupt when I'm on the phone.",
+     "hint": "Dùng Please don't, when I'm on the phone.",
+     "sampleAnswer": "Please don't butt in when I'm on the phone."
+    },
+    {
+     "prompt": "My uncle keeps getting involved in our plans.",
+     "hint": "Dùng My uncle keeps, on our plans.",
+     "sampleAnswer": "My uncle keeps butting in on our plans."
+    }
+   ],
+   "sampleSentences": [
+    "I hate it when people butt in.",
+    "Nobody asked you to butt in."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1698,
+  "phrase": "hear out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/hir aʊt/",
+   "ipaTokens": [
+    {
+     "word": "hear",
+     "ipa": "hir"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Lắng nghe ai đó nói cho đến hết",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bàn tay giơ lên xin im lặng, mắt nhìn thẳng, chờ người kia nói xong.",
+   "usagePatterns": [
+    {
+     "pattern": "hear + người + out",
+     "note": "Nghe ai nói cho hết.",
+     "example": {
+      "en": "Just hear me out.",
+      "vi": "Nghe tôi nói hết đã.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, tân ngữ đứng giữa",
+       "points": [
+        "just: chỉ, cứ",
+        "hear: nghe"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "hear out + kế hoạch, ý kiến",
+     "note": "Nghe hết ý gì.",
+     "example": {
+      "en": "Let's hear out her plan before we vote.",
+      "vi": "Nghe hết kế hoạch của cô ấy rồi hãy bỏ phiếu.",
+      "grammar": {
+       "structure": "Câu rủ với let's, before + mệnh đề",
+       "points": [
+        "plan: kế hoạch",
+        "vote: bỏ phiếu"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hear me out hay đứng đầu một ý tưởng nghe hơi điên."
+   ],
+   "commonMistakes": [
+    "Nói “hear out me”. Đại từ đứng giữa: hear me out."
+   ],
+   "contrasts": [
+    {
+     "phrase": "hear of",
+     "difference": "Hear of là nghe nói tới, biết tới."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "listen to the end",
+     "nuance": "Nghe tới cùng."
+    },
+    {
+     "phrase": "let someone finish",
+     "nuance": "Để ai nói cho xong."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "cut someone off",
+     "nuance": "Cắt lời."
+    },
+    {
+     "phrase": "ignore",
+     "nuance": "Phớt lờ."
+    }
+   ],
+   "collocations": [
+    "hear me out",
+    "just hear her out",
+    "at least hear him out",
+    "please hear me out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "hear me out",
+    "hear him out",
+    "hear her out",
+    "hear them out",
+    "heard me out",
+    "heard him out",
+    "hear us out",
+    "heard her out",
+    "hearing me out",
+    "hear you out",
+    "heard us out",
+    "heard them out",
+    "heard the duck out",
+    "hears me out",
+    "hear Dad out",
+    "hearing him out",
+    "hears everyone out",
+    "heard out",
+    "hear the man out",
+    "heard the whole band out"
+   ],
+   "grammarNote": "Hear bất quy tắc: hear, heard, heard."
+  },
+  "examples": [
+   {
+    "en": "Hear me out: a hat for the hat.",
+    "vi": "Nghe tôi nói hết đã: một cái mũ cho cái mũ.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, cụm danh từ",
+     "points": [
+      "hat: cái mũ",
+      "for: dành cho"
+     ]
+    }
+   },
+   {
+    "en": "The judge heard the duck out, and then he heard the soup side.",
+    "vi": "Ông toà nghe con vịt nói hết, rồi nghe tới phe súp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, and then + mệnh đề",
+     "points": [
+      "judge: quan toà",
+      "side: phe"
+     ]
+    }
+   },
+   {
+    "en": "My cat hears me out, blinks twice, and pushes the glass.",
+    "vi": "Con mèo nghe tôi nói hết, chớp mắt hai cái, rồi đẩy cái ly.",
+    "grammar": {
+     "structure": "Hiện tại đơn, chuỗi động từ",
+     "points": [
+      "blinks: chớp mắt",
+      "pushes: đẩy"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandpa asked us to hear him out. We brought tents.",
+    "vi": "Ông xin tụi tôi nghe ông nói hết. Tụi tôi đem theo lều.",
+    "grammar": {
+     "structure": "Quá khứ đơn, ask + tân ngữ + to",
+     "points": [
+      "tents: cái lều",
+      "brought: đã mang"
+     ]
+    }
+   },
+   {
+    "en": "The fridge heard me out at 2 a.m. and offered cheese.",
+    "vi": "Cái tủ lạnh nghe tôi tâm sự hết lúc hai giờ sáng, rồi mời tôi phô mai.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "fridge: tủ lạnh",
+      "cheese: phô mai"
+     ]
+    }
+   },
+   {
+    "en": "Will you hear me out if I explain with puppets?",
+    "vi": "Bạn có nghe tôi nói hết không nếu tôi giải thích bằng con rối?",
+    "grammar": {
+     "structure": "Câu hỏi với will, mệnh đề if",
+     "points": [
+      "explain: giải thích",
+      "puppets: con rối"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Hear me out. A mail service.",
+      "vi": "Nghe anh nói hết đã. Dịch vụ giao thư."
+     },
+     {
+      "speaker": "B",
+      "en": "Okay...",
+      "vi": "Ờ..."
+     },
+     {
+      "speaker": "A",
+      "en": "With snails.",
+      "vi": "Bằng ốc sên."
+     },
+     {
+      "speaker": "B",
+      "en": "I heard you out. No.",
+      "vi": "Em nghe hết rồi. Không."
+     }
+    ],
+    "grammar": {
+     "structure": "Ý tưởng làm ăn",
+     "points": [
+      "snails: ốc sên",
+      "mail: thư"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Let me finish before you say no.",
+     "hint": "Dùng, before you say no.",
+     "sampleAnswer": "Hear me out before you say no."
+    },
+    {
+     "prompt": "The manager listened to every worker until the end.",
+     "hint": "Dùng The manager, every worker, quá khứ.",
+     "sampleAnswer": "The manager heard every worker out."
+    },
+    {
+     "prompt": "You don't have to agree, but listen to all of what he says.",
+     "hint": "Dùng You don't have to agree, but, him.",
+     "sampleAnswer": "You don't have to agree, but hear him out."
+    }
+   ],
+   "sampleSentences": [
+    "I know it sounds crazy, but hear me out.",
+    "Thank you for hearing me out."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1701,
+  "phrase": "stick up for",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/stɪk ʌp fɔr/",
+   "ipaTokens": [
+    {
+     "word": "stick",
+     "ipa": "stɪk"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    },
+    {
+     "word": "for",
+     "ipa": "fɔr"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Bênh vực, bảo vệ, đứng về phía ai đó",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cả bàn chê đứa em, người anh đặt đũa xuống lên tiếng.",
+   "usagePatterns": [
+    {
+     "pattern": "stick up for + người",
+     "note": "Bênh ai.",
+     "example": {
+      "en": "Thanks for sticking up for me.",
+      "vi": "Cảm ơn đã bênh tôi.",
+      "grammar": {
+       "structure": "for + V-ing",
+       "points": [
+        "thanks: cảm ơn",
+        "me: tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "stick up for yourself",
+     "note": "Tự bênh vực mình.",
+     "example": {
+      "en": "Learn to stick up for yourself.",
+      "vi": "Hãy học cách tự bênh vực mình.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, learn to + động từ",
+       "points": [
+        "learn: học",
+        "yourself: chính bạn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Thân mật hơn stand up for. Trẻ con, bạn bè hay dùng."
+   ],
+   "commonMistakes": [
+    "Nói “stick up to me” khi muốn nói bênh. Đúng là stick up for me."
+   ],
+   "contrasts": [
+    {
+     "phrase": "stick up",
+     "difference": "Stick up một mình là dựng đứng lên, như tóc, hoặc cướp có vũ khí."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "stand up for",
+     "nuance": "Bênh vực."
+    },
+    {
+     "phrase": "defend",
+     "nuance": "Bảo vệ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "turn on someone",
+     "nuance": "Quay sang chống ai."
+    },
+    {
+     "phrase": "let someone down",
+     "nuance": "Làm ai thất vọng."
+    }
+   ],
+   "collocations": [
+    "stick up for yourself",
+    "stuck up for me",
+    "stick up for your friends",
+    "always sticks up for him"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "sticks up for",
+    "stuck up for",
+    "sticking up for"
+   ],
+   "grammarNote": "Stick bất quy tắc: stick, stuck, stuck."
+  },
+  "examples": [
+   {
+    "en": "My hair sticks up for me, mostly in the back.",
+    "vi": "Tóc tôi đứng lên bênh tôi, chủ yếu là đám phía sau.",
+    "grammar": {
+     "structure": "Hiện tại đơn, trạng từ mostly",
+     "points": [
+      "hair: tóc",
+      "back: phía sau"
+     ]
+    }
+   },
+   {
+    "en": "The glue bottle always sticks up for his friends.",
+    "vi": "Chai keo dán lúc nào cũng đứng về phía bạn bè.",
+    "grammar": {
+     "structure": "Hiện tại đơn với always",
+     "points": [
+      "glue: keo",
+      "bottle: cái chai"
+     ]
+    }
+   },
+   {
+    "en": "Nobody stuck up for the raisin cookies, not even the raisins.",
+    "vi": "Chẳng ai bênh bánh quy nho khô, kể cả mấy trái nho khô.",
+    "grammar": {
+     "structure": "Quá khứ đơn, not even + danh từ",
+     "points": [
+      "raisin: nho khô",
+      "cookies: bánh quy"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad stuck up for pineapple pizza and slept on the porch.",
+    "vi": "Bố bênh pizza dứa, và phải ngủ ngoài hiên.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "pineapple: dứa, thơm",
+      "porch: hiên nhà"
+     ]
+    }
+   },
+   {
+    "en": "The cactus sticks up for himself. We respect that.",
+    "vi": "Cây xương rồng tự biết bênh mình. Tụi tôi nể điều đó.",
+    "grammar": {
+     "structure": "Hiện tại đơn, đại từ phản thân",
+     "points": [
+      "cactus: xương rồng",
+      "respect: tôn trọng"
+     ]
+    }
+   },
+   {
+    "en": "Will you stick up for me if my mom finds the llama?",
+    "vi": "Bạn có bênh tôi không nếu mẹ tôi phát hiện con lạc đà?",
+    "grammar": {
+     "structure": "Câu hỏi với will, mệnh đề if",
+     "points": [
+      "mom: mẹ",
+      "finds: tìm thấy"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you stick up for me?",
+      "vi": "Anh có bênh em không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Of course! I told Mom you didn't break the vase.",
+      "vi": "Có chứ! Anh nói với mẹ em không làm bể cái bình."
+     },
+     {
+      "speaker": "A",
+      "en": "Thank you!",
+      "vi": "Cảm ơn anh!"
+     },
+     {
+      "speaker": "B",
+      "en": "I said you broke the TV.",
+      "vi": "Anh nói em làm bể cái tivi."
+     }
+    ],
+    "grammar": {
+     "structure": "Vụ cái bình vỡ",
+     "points": [
+      "vase: cái bình",
+      "dog: con chó"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "When the kids laughed at me, my brother defended me.",
+     "hint": "Dùng When the kids laughed at me, my brother.",
+     "sampleAnswer": "When the kids laughed at me, my brother stuck up for me."
+    },
+    {
+     "prompt": "Real friends defend each other.",
+     "hint": "Dùng Real friends, each other.",
+     "sampleAnswer": "Real friends stick up for each other."
+    },
+    {
+     "prompt": "I was the only person on her side at the meeting.",
+     "hint": "Dùng I was the only person who, her at the meeting.",
+     "sampleAnswer": "I was the only person who stuck up for her at the meeting."
+    }
+   ],
+   "sampleSentences": [
+    "You should stick up for your little sister.",
+    "Nobody stuck up for the new kid."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1704,
+  "phrase": "blurt out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/blɝt aʊt/",
+   "ipaTokens": [
+    {
+     "word": "blurt",
+     "ipa": "blɝt"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Buột miệng nói ra, lỡ lời nói hớ",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tay bịt miệng, mắt mở to, mà câu nói đã bay ra rồi.",
+   "usagePatterns": [
+    {
+     "pattern": "blurt out + điều gì",
+     "note": "Buột miệng nói ra.",
+     "example": {
+      "en": "He blurted out the secret at dinner.",
+      "vi": "Anh ấy buột miệng nói ra bí mật trong bữa tối.",
+      "grammar": {
+       "structure": "Quá khứ đơn, at + danh từ",
+       "points": [
+        "secret: bí mật",
+        "dinner: bữa tối"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "blurt it out",
+     "note": "Lỡ nói ra.",
+     "example": {
+      "en": "I didn't mean to blurt it out.",
+      "vi": "Tôi đâu cố ý nói ra.",
+      "grammar": {
+       "structure": "Phủ định quá khứ, mean to + động từ",
+       "points": [
+        "mean: cố ý",
+        "didn't: đã không"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nói ra bất ngờ, chưa kịp nghĩ. Thường kèm hối hận."
+   ],
+   "commonMistakes": [
+    "Nói “blurt out it”. Đại từ đứng giữa: blurt it out."
+   ],
+   "contrasts": [
+    {
+     "phrase": "shout out",
+     "difference": "Shout out là hét lên, có chủ ý."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "let slip",
+     "nuance": "Lỡ để lộ."
+    },
+    {
+     "phrase": "spill the beans",
+     "nuance": "Nói lộ bí mật."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "keep quiet",
+     "nuance": "Giữ im lặng."
+    },
+    {
+     "phrase": "bite your tongue",
+     "nuance": "Cố nhịn không nói."
+    }
+   ],
+   "collocations": [
+    "blurted out the answer",
+    "blurt it out",
+    "blurted out the truth",
+    "suddenly blurted out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "blurted out",
+    "blurts out",
+    "blurting out",
+    "blurt it out",
+    "blurted it out",
+    "blurting it out",
+    "blurt things out",
+    "blurts things out"
+   ],
+   "grammarNote": "Blurt, blurted, blurted. Tách được: blurt it out."
+  },
+  "examples": [
+   {
+    "en": "I blurted out \"I love you\" to the drive-through speaker.",
+    "vi": "Tôi buột miệng nói “anh yêu em” với cái loa đặt đồ ăn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + danh từ",
+     "points": [
+      "speaker: cái loa",
+      "love: yêu"
+     ]
+    }
+   },
+   {
+    "en": "The spy blurted out his password and then his other password.",
+    "vi": "Tên điệp viên buột miệng nói ra mật khẩu, rồi nói luôn mật khẩu kia.",
+    "grammar": {
+     "structure": "Quá khứ đơn, and then + danh từ",
+     "points": [
+      "spy: điệp viên",
+      "password: mật khẩu"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa blurted out the ending, and it was a cookbook.",
+    "vi": "Ông buột miệng kể đoạn kết, mà đó là sách nấu ăn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, and + mệnh đề",
+     "points": [
+      "ending: đoạn kết",
+      "cookbook: sách nấu ăn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The groom blurted out \"maybe\" and tried to cough over it.",
+    "vi": "Chú rể buột miệng nói “chắc vậy”, rồi cố ho để lấp đi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, try to + động từ",
+     "points": [
+      "groom: chú rể",
+      "cough: ho"
+     ]
+    }
+   },
+   {
+    "en": "My parrot blurts out our Christmas gifts every November.",
+    "vi": "Tháng mười một nào con vẹt cũng buột miệng nói ra quà Giáng sinh.",
+    "grammar": {
+     "structure": "Hiện tại đơn, every + danh từ",
+     "points": [
+      "gifts: món quà",
+      "November: tháng mười một"
+     ]
+    }
+   },
+   {
+    "en": "Why did you blurt out \"it's a toupee\" at his haircut?",
+    "vi": "Sao bạn buột miệng nói “tóc giả đó” ngay lúc ông ấy cắt tóc?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, at + danh từ",
+     "points": [
+      "toupee: tóc giả",
+      "haircut: lần cắt tóc"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did you tell Mom about the surprise party?",
+      "vi": "Anh có nói với mẹ vụ tiệc bất ngờ không?"
+     },
+     {
+      "speaker": "B",
+      "en": "No! I only blurted out one word.",
+      "vi": "Không! Anh chỉ buột miệng nói một chữ."
+     },
+     {
+      "speaker": "A",
+      "en": "Which word?",
+      "vi": "Chữ gì?"
+     },
+     {
+      "speaker": "B",
+      "en": "\"Surprise.\"",
+      "vi": "“Bất ngờ.”"
+     }
+    ],
+    "grammar": {
+     "structure": "Tiệc bất ngờ",
+     "points": [
+      "surprise: điều bất ngờ",
+      "cake: bánh kem"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She said the answer before the teacher asked.",
+     "hint": "Dùng She, the answer before the teacher asked.",
+     "sampleAnswer": "She blurted out the answer before the teacher asked."
+    },
+    {
+     "prompt": "I was nervous, and I suddenly told the truth.",
+     "hint": "Dùng I was nervous, and I, the truth.",
+     "sampleAnswer": "I was nervous, and I blurted out the truth."
+    },
+    {
+     "prompt": "Think first. Don't just say it without thinking.",
+     "hint": "Dùng Think first. Don't just, dùng it.",
+     "sampleAnswer": "Think first. Don't just blurt it out."
+    }
+   ],
+   "sampleSentences": [
+    "Sorry, I just blurted it out.",
+    "Kids blurt out the funniest things."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1706,
+  "phrase": "pass on",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pæs ɑn/",
+   "ipaTokens": [
+    {
+     "word": "pass",
+     "ipa": "pæs"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào on."
+  },
+  "meanings": [
+   {
+    "vi": "Chuyển giao, truyền lại, chuyển lời",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Từ chối lịch sự, bỏ qua",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Qua đời, mất",
+    "register": "trang trọng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tấm hình trên bàn thờ, giọng kể nhỏ lại.",
+   "usagePatterns": [
+    {
+     "pattern": "pass on + lời nhắn, đồ vật (to + người)",
+     "note": "Chuyển lại.",
+     "example": {
+      "en": "I'll pass on your message to her.",
+      "vi": "Tôi sẽ chuyển lời của bạn tới cô ấy.",
+      "grammar": {
+       "structure": "Tương lai với will, to + người",
+       "points": [
+        "message: lời nhắn",
+        "her: cô ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pass on + lời mời, món gì",
+     "note": "Từ chối.",
+     "example": {
+      "en": "I think I'll pass on dessert.",
+      "vi": "Chắc tôi không ăn tráng miệng đâu.",
+      "grammar": {
+       "structure": "Hiện tại đơn, tương lai với will",
+       "points": [
+        "dessert: món tráng miệng",
+        "think: nghĩ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pass on",
+     "note": "Qua đời.",
+     "example": {
+      "en": "Her grandfather passed on last winter.",
+      "vi": "Ông của cô ấy mất mùa đông năm ngoái.",
+      "grammar": {
+       "structure": "Quá khứ đơn, last + thời gian",
+       "points": [
+        "grandfather: ông",
+        "winter: mùa đông"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dùng cho lời nhắn, bệnh, đồ gia truyền, kiến thức.",
+    "Nói gọn: I'll pass. Lịch sự hơn No, thanks khi không hứng thú.",
+    "Cách nói nhẹ nhàng. Pass away còn phổ biến hơn."
+   ],
+   "commonMistakes": [
+    "Nói “pass on it” khi muốn chuyển đồ. Chuyển thì pass it on, từ chối mới là pass on it."
+   ],
+   "contrasts": [
+    {
+     "phrase": "pass out",
+     "difference": "Pass out là ngất xỉu."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "hand down",
+     "nuance": "Truyền lại."
+    },
+    {
+     "phrase": "turn down",
+     "nuance": "Từ chối."
+    },
+    {
+     "phrase": "pass away",
+     "nuance": "Qua đời."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "keep to yourself",
+     "nuance": "Giữ cho riêng mình."
+    },
+    {
+     "phrase": "accept",
+     "nuance": "Nhận lời."
+    },
+    {
+     "phrase": "live",
+     "nuance": "Sống."
+    }
+   ],
+   "collocations": [
+    "pass on a message",
+    "pass it on",
+    "I'll pass on that",
+    "pass on the opportunity"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "passed on",
+    "passes on",
+    "passing on",
+    "pass it on",
+    "passed it on",
+    "pass them on",
+    "pass that on",
+    "passing it on",
+    "pass the news on",
+    "passes it on"
+   ],
+   "grammarNote": "Pass, passed, passed. Chuyển thì tách được, từ chối thì không."
+  },
+  "examples": [
+   {
+    "en": "Dad passed on his nose to all of us. One of us was adopted.",
+    "vi": "Bố truyền cái mũi lại cho cả đám tụi tôi. Trong đó có một đứa con nuôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, bị động quá khứ",
+     "points": [
+      "nose: cái mũi",
+      "adopted: được nhận nuôi"
+     ]
+    }
+   },
+   {
+    "en": "I'll pass on the mystery soup. It passed on first.",
+    "vi": "Tôi xin phép bỏ qua món súp bí ẩn. Nó qua đời trước rồi.",
+    "grammar": {
+     "structure": "Tương lai với will, quá khứ đơn",
+     "points": [
+      "mystery: điều bí ẩn",
+      "first: trước tiên"
+     ]
+    }
+   },
+   {
+    "en": "The whisper was \"nice hat.\" By the time it passed on, it was \"ice cat.\"",
+    "vi": "Lời thì thầm là “mũ đẹp”. Truyền tới cuối thì thành “mèo đá”.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by the time + mệnh đề",
+     "points": [
+      "whisper: lời thì thầm",
+      "ice: đá lạnh"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma passed on her secret recipe. It's a phone number for pizza.",
+    "vi": "Bà truyền lại công thức bí mật. Đó là số điện thoại tiệm pizza.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "recipe: công thức nấu ăn",
+      "number: con số"
+     ]
+    }
+   },
+   {
+    "en": "The vampire passed on garlic bread, then on the sunny table.",
+    "vi": "Con ma cà rồng từ chối bánh mì tỏi, rồi từ chối luôn cái bàn có nắng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, then + cụm giới từ",
+     "points": [
+      "garlic: tỏi",
+      "sunny: có nắng"
+     ]
+    }
+   },
+   {
+    "en": "Can you pass on this yawn to the gentleman in row five?",
+    "vi": "Bạn chuyền cái ngáp này cho ông ngồi hàng số năm được không?",
+    "grammar": {
+     "structure": "Câu hỏi với can, to + người nhận",
+     "points": [
+      "yawn: cái ngáp",
+      "row: hàng ghế"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Karaoke tonight?",
+      "vi": "Tối nay karaoke không?"
+     },
+     {
+      "speaker": "B",
+      "en": "I'll pass on that.",
+      "vi": "Tôi xin kiếu."
+     },
+     {
+      "speaker": "A",
+      "en": "Then pass on the invitation to Mark.",
+      "vi": "Vậy chuyển lời mời cho Mark đi."
+     },
+     {
+      "speaker": "B",
+      "en": "I like Mark. I can't do that to him.",
+      "vi": "Tôi quý Mark. Không nỡ làm vậy với anh ấy."
+     }
+    ],
+    "grammar": {
+     "structure": "Rủ đi chơi",
+     "points": [
+      "karaoke: hát karaoke",
+      "invitation: lời mời"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Tell the team what the boss said.",
+     "hint": "Dùng, what the boss said to the team.",
+     "sampleAnswer": "Pass on what the boss said to the team."
+    },
+    {
+     "prompt": "No, thank you. I don't want any cake.",
+     "hint": "Dùng I'll, the cake.",
+     "sampleAnswer": "I'll pass on the cake."
+    },
+    {
+     "prompt": "My uncle died peacefully in his sleep.",
+     "hint": "Dùng My uncle, peacefully in his sleep.",
+     "sampleAnswer": "My uncle passed on peacefully in his sleep."
+    }
+   ],
+   "sampleSentences": [
+    "Please pass this on to anyone who needs it.",
+    "I'm tired, so I'll pass on the movie."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1707,
+  "phrase": "spell out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/spɛl aʊt/",
+   "ipaTokens": [
+    {
+     "word": "spell",
+     "ipa": "spɛl"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Giải thích cặn kẽ, nói rõ từng chi tiết",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đánh vần, viết đầy đủ từng chữ cái",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bút dò từng chữ một trên vạch kẻ, không viết tắt chữ nào.",
+   "usagePatterns": [
+    {
+     "pattern": "spell out + điều gì",
+     "note": "Nói rõ.",
+     "example": {
+      "en": "The contract spells out the rules.",
+      "vi": "Hợp đồng ghi rõ các quy định.",
+      "grammar": {
+       "structure": "Hiện tại đơn, chủ ngữ là đồ vật",
+       "points": [
+        "contract: hợp đồng",
+        "rules: quy định"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "Do I have to spell it out?",
+     "note": "Phải nói trắng ra hả?",
+     "example": {
+      "en": "He likes you! Do I have to spell it out?",
+      "vi": "Anh ấy thích bạn đó! Phải nói trắng ra hả?",
+      "grammar": {
+       "structure": "Hiện tại đơn, câu hỏi với have to",
+       "points": [
+        "likes: thích",
+        "have: phải"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "spell out + từ, số",
+     "note": "Viết đầy đủ ra.",
+     "example": {
+      "en": "Please spell out your full name.",
+      "vi": "Làm ơn viết đầy đủ họ tên.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh với please",
+       "points": [
+        "full: đầy đủ",
+        "name: tên"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Câu Do I have to spell it out? hơi bực mình hoặc trêu chọc.",
+    "Dùng khi không được viết tắt, hoặc đọc từng chữ cái qua điện thoại."
+   ],
+   "commonMistakes": [
+    "Nói “spell out it”. Đại từ đứng giữa: spell it out."
+   ],
+   "contrasts": [
+    {
+     "phrase": "spell trouble",
+     "difference": "Spell trouble là báo hiệu rắc rối."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "explain clearly",
+     "nuance": "Giải thích rõ."
+    },
+    {
+     "phrase": "write in full",
+     "nuance": "Viết đầy đủ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "hint at",
+     "nuance": "Nói bóng gió."
+    },
+    {
+     "phrase": "abbreviate",
+     "nuance": "Viết tắt."
+    }
+   ],
+   "collocations": [
+    "spell it out for me",
+    "spell out the details",
+    "do I have to spell it out",
+    "spell out the number"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "spells out",
+    "spelled out",
+    "spelling out",
+    "spell it out",
+    "spelled it out",
+    "spell that out",
+    "spelling it out",
+    "spells it out",
+    "spell everything out",
+    "spell things out"
+   ],
+   "grammarNote": "Spell, spelled, spelled. Tách được: spell it out."
+  },
+  "examples": [
+   {
+    "en": "Dad spelled out \"W-A-L-K,\" and the dog spelled out \"F-I-N-A-L-L-Y.\"",
+    "vi": "Bố đánh vần chữ “đi dạo”, và con chó đánh vần chữ “cuối cùng cũng chịu”.",
+    "grammar": {
+     "structure": "Quá khứ đơn, and + mệnh đề",
+     "points": [
+      "dog: con chó",
+      "finally: cuối cùng"
+     ]
+    }
+   },
+   {
+    "en": "The alphabet soup spelled out \"help,\" so I ate faster.",
+    "vi": "Tô súp chữ cái xếp thành chữ “cứu”, nên tôi ăn lẹ hơn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so sánh hơn của trạng từ",
+     "points": [
+      "alphabet: bảng chữ cái",
+      "faster: nhanh hơn"
+     ]
+    }
+   },
+   {
+    "en": "My wife spelled out the plan with salt shakers and one sad pea.",
+    "vi": "Vợ tôi giải thích cặn kẽ kế hoạch bằng mấy lọ muối và một hạt đậu buồn thiu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "salt: muối",
+      "pea: hạt đậu"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The cheerleaders spelled out our loss, one letter at a time.",
+    "vi": "Đội cổ vũ đánh vần trận thua của tụi tôi, từng chữ cái một.",
+    "grammar": {
+     "structure": "Quá khứ đơn, one at a time",
+     "points": [
+      "loss: trận thua",
+      "letter: chữ cái"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa's tattoo spells out \"Mom\" but forgot one letter.",
+    "vi": "Hình xăm của ông viết chữ “Mẹ” mà thiếu mất một chữ cái.",
+    "grammar": {
+     "structure": "Hiện tại đơn, quá khứ đơn",
+     "points": [
+      "tattoo: hình xăm",
+      "forgot: đã quên"
+     ]
+    }
+   },
+   {
+    "en": "Do I have to spell it out? The baby is driving.",
+    "vi": "Phải nói trắng ra hả? Em bé đang lái xe kìa.",
+    "grammar": {
+     "structure": "Câu hỏi với have to, hiện tại tiếp diễn",
+     "points": [
+      "baby: em bé",
+      "driving: đang lái xe"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "My birthday is Friday. I like shiny, round things.",
+      "vi": "Thứ sáu là sinh nhật em. Em thích đồ tròn, lấp lánh."
+     },
+     {
+      "speaker": "B",
+      "en": "Can you spell it out for me?",
+      "vi": "Em nói rõ ra được không?"
+     },
+     {
+      "speaker": "A",
+      "en": "A gift! For my finger!",
+      "vi": "Món quà! Đeo ngón tay!"
+     },
+     {
+      "speaker": "B",
+      "en": "Got it. A shiny bowling ball.",
+      "vi": "Hiểu rồi. Trái bowling lấp lánh."
+     }
+    ],
+    "grammar": {
+     "structure": "Gợi ý quà",
+     "points": [
+      "gift: món quà",
+      "ring: cái nhẫn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The email explains every step clearly.",
+     "hint": "Dùng The email, every step.",
+     "sampleAnswer": "The email spells out every step."
+    },
+    {
+     "prompt": "Don't use short forms. Write the whole word.",
+     "hint": "Dùng Don't use short forms, the whole word.",
+     "sampleAnswer": "Don't use short forms. Spell out the whole word."
+    },
+    {
+     "prompt": "I don't understand. Please explain it in detail.",
+     "hint": "Dùng I don't understand. Please, dùng it, for me.",
+     "sampleAnswer": "I don't understand. Please spell it out for me."
+    }
+   ],
+   "sampleSentences": [
+    "Let me spell it out so there's no confusion.",
+    "In formal writing, spell out small numbers."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

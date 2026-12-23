@@ -1,0 +1,2634 @@
+[
+ {
+  "id": 156,
+  "phrase": "hyped",
+  "level": "C",
+  "type": "slang",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/haɪpt/",
+   "ipaTokens": [
+    {
+     "word": "hyped",
+     "ipa": "haɪpt"
+    }
+   ],
+   "stressNote": "Chữ y đọc là /aɪ/."
+  },
+  "meanings": [
+   {
+    "vi": "Cực kỳ hào hứng, phấn khích",
+    "register": "tiếng lóng",
+    "note": null
+   },
+   {
+    "vi": "Được quảng bá rầm rộ, thổi phồng",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Áp phích khắp phố, tới lúc mở hộp ra thì cũng bình thường.",
+   "usagePatterns": [
+    {
+     "pattern": "be hyped for, about + sự kiện",
+     "note": "Háo hức vì.",
+     "example": {
+      "en": "I'm so hyped for the game tonight!",
+      "vi": "Tôi háo hức trận đấu tối nay quá!",
+      "grammar": {
+       "structure": "Hiện tại đơn với be, for + danh từ",
+       "points": [
+        "game: trận đấu",
+        "tonight: tối nay"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "the most hyped + sản phẩm",
+     "note": "Được quảng cáo dữ.",
+     "example": {
+      "en": "It was the most hyped phone of the year.",
+      "vi": "Đó là chiếc điện thoại được quảng bá rầm rộ nhất năm.",
+      "grammar": {
+       "structure": "So sánh nhất",
+       "points": [
+        "phone: điện thoại",
+        "year: năm"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Tiếng của giới trẻ, gần nghĩa với stoked.",
+    "Thường ngầm ý chưa chắc hay như lời đồn. Xem xong mới biết thật giả."
+   ],
+   "commonMistakes": [
+    "Nói “I'm hype for it” trong văn viết. Chuẩn là I'm hyped for it."
+   ],
+   "contrasts": [
+    {
+     "phrase": "hyper",
+     "difference": "Hyper là hiếu động quá mức, không ngồi yên được."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "pumped",
+     "nuance": "Hào hứng."
+    },
+    {
+     "phrase": "talked up",
+     "nuance": "Được tâng bốc."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "bummed",
+     "nuance": "Buồn, thất vọng."
+    },
+    {
+     "phrase": "underrated",
+     "nuance": "Bị đánh giá thấp."
+    }
+   ],
+   "collocations": [
+    "so hyped",
+    "hyped for the show",
+    "get hyped",
+    "a hyped movie"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Từ động từ hype, thêm d thành hyped."
+  },
+  "examples": [
+   {
+    "en": "The dog is hyped for the vet because Dad told him it's a buffet.",
+    "vi": "Con chó háo hức đi thú y vì bố bảo đó là tiệc buffet.",
+    "grammar": {
+     "structure": "Hiện tại đơn với be, because + mệnh đề",
+     "points": [
+      "vet: bác sĩ thú y",
+      "buffet: tiệc tự chọn"
+     ]
+    }
+   },
+   {
+    "en": "The restaurant's most hyped dish was a single brave pea.",
+    "vi": "Món được quảng cáo rầm rộ nhất của nhà hàng là đúng một hột đậu gan dạ.",
+    "grammar": {
+     "structure": "So sánh nhất, sở hữu cách",
+     "points": [
+      "dish: món ăn",
+      "pea: hột đậu"
+     ]
+    }
+   },
+   {
+    "en": "I got so hyped at bingo that they sent me outside.",
+    "vi": "Tôi phấn khích ở buổi bingo tới mức bị mời ra ngoài.",
+    "grammar": {
+     "structure": "Get + tính từ, so + tính từ + that",
+     "points": [
+      "outside: bên ngoài",
+      "sent: đã đưa đi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My nap was hyped for days, and it did not disappoint.",
+    "vi": "Giấc ngủ trưa của tôi được quảng bá suốt mấy ngày, và nó không làm ai thất vọng.",
+    "grammar": {
+     "structure": "Bị động quá khứ đơn, for + khoảng thời gian",
+     "points": [
+      "nap: giấc ngủ trưa",
+      "days: ngày"
+     ]
+    }
+   },
+   {
+    "en": "The sloths were hyped. It took them an hour to clap.",
+    "vi": "Mấy con lười phấn khích lắm. Tụi nó mất một tiếng để vỗ tay.",
+    "grammar": {
+     "structure": "Quá khứ đơn với be, take + thời gian + to + động từ",
+     "points": [
+      "hour: tiếng đồng hồ",
+      "clap: vỗ tay"
+     ]
+    }
+   },
+   {
+    "en": "Why is everybody so hyped about a sandwich with a name?",
+    "vi": "Sao ai cũng phấn khích vì một cái sandwich có tên riêng vậy?",
+    "grammar": {
+     "structure": "Câu hỏi why, with + danh từ",
+     "points": [
+      "sandwich: bánh sandwich",
+      "name: cái tên"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'm so hyped for this movie!",
+      "vi": "Tôi háo hức xem phim này quá!"
+     },
+     {
+      "speaker": "B",
+      "en": "We've been in line for six hours.",
+      "vi": "Mình xếp hàng sáu tiếng rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "It'll be worth it.",
+      "vi": "Đáng mà."
+     },
+     {
+      "speaker": "B",
+      "en": "This is the line for the restroom.",
+      "vi": "Đây là hàng chờ nhà vệ sinh."
+     }
+    ],
+    "grammar": {
+     "structure": "Xếp hàng xem phim",
+     "points": [
+      "movie: phim",
+      "line: hàng người"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The kids are really excited about the zoo.",
+     "hint": "Dùng The kids are, the zoo.",
+     "sampleAnswer": "The kids are hyped about the zoo."
+    },
+    {
+     "prompt": "Everyone advertised that game for months.",
+     "hint": "Dùng That game was, for months.",
+     "sampleAnswer": "That game was hyped for months."
+    },
+    {
+     "prompt": "Let's get excited for the final match!",
+     "hint": "Dùng Let's get, the final match!",
+     "sampleAnswer": "Let's get hyped for the final match!"
+    }
+   ],
+   "sampleSentences": [
+    "I'm hyped to finally see you this weekend.",
+    "The show was so hyped that I expected more."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 157,
+  "phrase": "fall through",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/fɔl θru/",
+   "ipaTokens": [
+    {
+     "word": "fall",
+     "ipa": "fɔl"
+    },
+    {
+     "word": "through",
+     "ipa": "θru"
+    }
+   ],
+   "stressNote": "Nhấn vào through."
+  },
+  "meanings": [
+   {
+    "vi": "Đổ bể, không thành, thất bại",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Rơi, sụt lọt xuyên qua",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tấm ván mục gãy đôi, một chân thọt xuống dưới sàn.",
+   "usagePatterns": [
+    {
+     "pattern": "kế hoạch, thương vụ + fall through",
+     "note": "Không thành.",
+     "example": {
+      "en": "Our plans fell through at the last minute.",
+      "vi": "Kế hoạch của tụi tôi đổ bể vào phút chót.",
+      "grammar": {
+       "structure": "Quá khứ đơn, at + thời điểm",
+       "points": [
+        "plans: kế hoạch",
+        "last: cuối"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "fall through + vật",
+     "note": "Rơi xuyên qua.",
+     "example": {
+      "en": "He fell through the ice.",
+      "vi": "Anh ấy bị sụt xuống lớp băng.",
+      "grammar": {
+       "structure": "Quá khứ đơn, through + danh từ",
+       "points": [
+        "ice: băng",
+        "through: xuyên qua"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Chủ ngữ là plan, deal, trip, sale. Không nói về người.",
+    "Nghĩa đen, có danh từ đi theo sau."
+   ],
+   "commonMistakes": [
+    "Nói “our plans were fallen through”. Không dùng bị động: our plans fell through."
+   ],
+   "contrasts": [
+    {
+     "phrase": "fall for",
+     "difference": "Fall for là phải lòng, hoặc bị lừa."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "collapse",
+     "nuance": "Sụp đổ."
+    },
+    {
+     "phrase": "drop through",
+     "nuance": "Rớt xuyên qua."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "work out",
+     "nuance": "Suôn sẻ."
+    },
+    {
+     "phrase": "stay on top of",
+     "nuance": "Nằm yên phía trên."
+    }
+   ],
+   "collocations": [
+    "the deal fell through",
+    "plans fall through",
+    "the sale fell through",
+    "fall through the ice"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "falls through",
+    "fell through",
+    "fallen through",
+    "falling through"
+   ],
+   "grammarNote": "Fall bất quy tắc: fall, fell, fallen."
+  },
+  "examples": [
+   {
+    "en": "Our plan to leave early fell through when Grandma found the karaoke machine.",
+    "vi": "Kế hoạch về sớm đổ bể khi bà tìm thấy dàn karaoke.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề when",
+     "points": [
+      "plan: kế hoạch",
+      "machine: máy"
+     ]
+    }
+   },
+   {
+    "en": "The deal fell through because one lawyer was three raccoons.",
+    "vi": "Thương vụ đổ bể vì một ông luật sư thật ra là ba con gấu mèo.",
+    "grammar": {
+     "structure": "Quá khứ đơn, because + mệnh đề",
+     "points": [
+      "deal: thương vụ",
+      "raccoons: gấu mèo"
+     ]
+    }
+   },
+   {
+    "en": "My keys fell through the hole in my pocket and started a new life.",
+    "vi": "Chìa khoá rớt qua lỗ thủng trong túi tôi và bắt đầu cuộc đời mới.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "keys: chìa khoá",
+      "pocket: túi áo"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "If the wedding falls through, can we still have the shrimp?",
+    "vi": "Nếu đám cưới không thành, mình vẫn ăn món tôm được chứ?",
+    "grammar": {
+     "structure": "Mệnh đề if, câu hỏi với can",
+     "points": [
+      "wedding: đám cưới",
+      "shrimp: con tôm"
+     ]
+    }
+   },
+   {
+    "en": "Uncle Bill fell through the hammock and into family history.",
+    "vi": "Chú Bill rớt xuyên qua võng, đi thẳng vào lịch sử gia đình.",
+    "grammar": {
+     "structure": "Quá khứ đơn, into + danh từ",
+     "points": [
+      "hammock: cái võng",
+      "history: lịch sử"
+     ]
+    }
+   },
+   {
+    "en": "Did your diet fall through, or is that a salad cake?",
+    "vi": "Kế hoạch ăn kiêng của bạn đổ bể, hay đó là bánh kem rau trộn?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "diet: chế độ ăn",
+      "salad: rau trộn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did your camping trip fall through?",
+      "vi": "Chuyến cắm trại của bạn không thành hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes. We forgot the tent.",
+      "vi": "Ừ. Tụi tôi quên cái lều."
+     },
+     {
+      "speaker": "A",
+      "en": "You could buy a new one.",
+      "vi": "Mua cái mới cũng được mà."
+     },
+     {
+      "speaker": "B",
+      "en": "We forgot it on the last trip.",
+      "vi": "Quên từ chuyến đi lần trước."
+     }
+    ],
+    "grammar": {
+     "structure": "Cuối tuần",
+     "points": [
+      "camping: cắm trại",
+      "tent: cái lều"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The sale of the house didn't happen.",
+     "hint": "Dùng The sale of the house.",
+     "sampleAnswer": "The sale of the house fell through."
+    },
+    {
+     "prompt": "If this job doesn't work out, I'll move home.",
+     "hint": "Dùng If this job, I'll move home.",
+     "sampleAnswer": "If this job falls through, I'll move home."
+    },
+    {
+     "prompt": "His foot went down between the boards.",
+     "hint": "Dùng His foot, the rotten floor.",
+     "sampleAnswer": "His foot fell through the rotten floor."
+    }
+   ],
+   "sampleSentences": [
+    "The trip fell through because of the storm.",
+    "We had a buyer, but the deal fell through."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 158,
+  "phrase": "make no bones about it",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/meɪk noʊ boʊnz əˈbaʊt ɪt/",
+   "ipaTokens": [
+    {
+     "word": "make",
+     "ipa": "meɪk"
+    },
+    {
+     "word": "no",
+     "ipa": "noʊ"
+    },
+    {
+     "word": "bones",
+     "ipa": "boʊnz"
+    },
+    {
+     "word": "about",
+     "ipa": "əˈbaʊt"
+    },
+    {
+     "word": "it",
+     "ipa": "ɪt"
+    }
+   ],
+   "stressNote": "Nhấn vào bones."
+  },
+  "meanings": [
+   {
+    "vi": "Nói thẳng, không giấu giếm, không vòng vo",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đặt tách trà xuống, nhìn thẳng vào mắt rồi nói một mạch.",
+   "usagePatterns": [
+    {
+     "pattern": "make no bones about it, + câu nói",
+     "note": "Nói thẳng nha.",
+     "example": {
+      "en": "Make no bones about it, this is hard.",
+      "vi": "Nói thẳng ra là việc này khó.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, hiện tại đơn với be",
+       "points": [
+        "hard: khó",
+        "this: việc này"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "make no bones about + V-ing",
+     "note": "Không giấu chuyện.",
+     "example": {
+      "en": "She makes no bones about wanting his job.",
+      "vi": "Cô ấy không giấu chuyện muốn có vị trí của anh ta.",
+      "grammar": {
+       "structure": "Hiện tại đơn, about + V-ing",
+       "points": [
+        "job: công việc",
+        "wanting: muốn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hơi văn vẻ, hay gặp ở lời phát biểu, bài báo."
+   ],
+   "commonMistakes": [
+    "Nói “make no bone about it”. Luôn là số nhiều bones."
+   ],
+   "contrasts": [
+    {
+     "phrase": "bone up on",
+     "difference": "Bone up on là ôn lại, học gấp một đề tài."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "be frank",
+     "nuance": "Thẳng thắn."
+    },
+    {
+     "phrase": "come right out and say it",
+     "nuance": "Nói toạc ra."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "beat around the bush",
+     "nuance": "Vòng vo tam quốc."
+    },
+    {
+     "phrase": "hide the truth",
+     "nuance": "Che giấu sự thật."
+    }
+   ],
+   "collocations": [
+    "make no bones about it",
+    "makes no bones about her feelings",
+    "made no bones about the cost",
+    "make no bones about wanting more"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "makes no bones about it",
+    "made no bones about it",
+    "make no bones about",
+    "makes no bones about",
+    "made no bones about",
+    "making no bones about"
+   ],
+   "grammarNote": "Make bất quy tắc: make, made, made."
+  },
+  "examples": [
+   {
+    "en": "Make no bones about it, that chicken was all bones.",
+    "vi": "Nói thẳng nha, con gà đó toàn xương.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, quá khứ đơn với be",
+     "points": [
+      "chicken: con gà",
+      "bones: xương"
+     ]
+    }
+   },
+   {
+    "en": "The dog makes no bones about his feelings for the mailman.",
+    "vi": "Con chó không giấu cảm xúc của nó với ông đưa thư.",
+    "grammar": {
+     "structure": "Hiện tại đơn, for + danh từ",
+     "points": [
+      "feelings: cảm xúc",
+      "mailman: ông đưa thư"
+     ]
+    }
+   },
+   {
+    "en": "Grandma made no bones about it: the wedding cake needed gravy.",
+    "vi": "Bà nói thẳng: bánh cưới thiếu nước sốt thịt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, need + danh từ",
+     "points": [
+      "gravy: nước sốt thịt",
+      "wedding: đám cưới"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My mirror makes no bones about Mondays. It just sighs.",
+    "vi": "Cái gương của tôi không giấu chuyện ngày thứ hai. Nó chỉ thở dài.",
+    "grammar": {
+     "structure": "Hiện tại đơn, trạng từ just",
+     "points": [
+      "mirror: cái gương",
+      "sighs: thở dài"
+     ]
+    }
+   },
+   {
+    "en": "He made no bones about eating my lunch. He wrote a review.",
+    "vi": "Anh ấy không giấu chuyện ăn bữa trưa của tôi. Ảnh còn viết đánh giá.",
+    "grammar": {
+     "structure": "Quá khứ đơn, about + V-ing",
+     "points": [
+      "lunch: bữa trưa",
+      "review: bài đánh giá"
+     ]
+    }
+   },
+   {
+    "en": "Did the skeleton make no bones about it, or was he hiding something?",
+    "vi": "Bộ xương nói thẳng ra, hay nó giấu gì đó?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, quá khứ tiếp diễn",
+     "points": [
+      "skeleton: bộ xương",
+      "hiding: đang giấu"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How was my speech? Make no bones about it.",
+      "vi": "Bài phát biểu của tôi sao? Cứ nói thẳng."
+     },
+     {
+      "speaker": "B",
+      "en": "It was too long.",
+      "vi": "Dài quá."
+     },
+     {
+      "speaker": "A",
+      "en": "How long is too long?",
+      "vi": "Dài quá là dài cỡ nào?"
+     },
+     {
+      "speaker": "B",
+      "en": "The boss retired.",
+      "vi": "Sếp nghỉ hưu luôn rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Sau buổi thuyết trình",
+     "points": [
+      "speech: bài phát biểu",
+      "boss: sếp"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He speaks openly about hating his job.",
+     "hint": "Dùng He, hating his job.",
+     "sampleAnswer": "He makes no bones about hating his job."
+    },
+    {
+     "prompt": "To be frank, we need more money.",
+     "hint": "Dùng, we need more money.",
+     "sampleAnswer": "Make no bones about it, we need more money."
+    },
+    {
+     "prompt": "She said openly that she was angry.",
+     "hint": "Dùng She, being angry.",
+     "sampleAnswer": "She made no bones about being angry."
+    }
+   ],
+   "sampleSentences": [
+    "Make no bones about it, the next few months will be tough.",
+    "My dad makes no bones about disliking my music."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 159,
+  "phrase": "kowtow",
+  "level": "C",
+  "type": "other",
+  "situations": [
+   "Công việc & học tập",
+   "Nói về người khác"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈkaʊˌtaʊ/",
+   "ipaTokens": [
+    {
+     "word": "kowtow",
+     "ipa": "ˈkaʊˌtaʊ"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu."
+  },
+  "meanings": [
+   {
+    "vi": "Khúm núm, quỵ lụy, luồn cúi",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Khấu đầu, quỳ lạy sát đất",
+    "register": "trang trọng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Trán chạm nền gạch trước ngai vàng.",
+   "usagePatterns": [
+    {
+     "pattern": "kowtow to + người có quyền",
+     "note": "Khúm núm trước.",
+     "example": {
+      "en": "I won't kowtow to anyone.",
+      "vi": "Tôi không khúm núm trước ai hết.",
+      "grammar": {
+       "structure": "Tương lai phủ định với won't",
+       "points": [
+        "anyone: bất kỳ ai",
+        "won't: sẽ không"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "kowtow before + vua, bàn thờ",
+     "note": "Quỳ lạy trước.",
+     "example": {
+      "en": "Visitors kowtowed before the emperor.",
+      "vi": "Khách tới phải khấu đầu trước hoàng đế.",
+      "grammar": {
+       "structure": "Quá khứ đơn, before + danh từ",
+       "points": [
+        "visitors: khách",
+        "emperor: hoàng đế"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ý chê, nói về việc chiều theo người có quyền tới mất tự trọng.",
+    "Nghĩa gốc trong nghi lễ Trung Hoa xưa. Từ này mượn từ tiếng Quảng Đông."
+   ],
+   "commonMistakes": [
+    "Nói “kowtow the boss”. Phải có to: kowtow to the boss."
+   ],
+   "contrasts": [
+    {
+     "phrase": "cowboy",
+     "difference": "Cowboy là cao bồi, chỉ giống âm đầu."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "suck up",
+     "nuance": "Nịnh bợ."
+    },
+    {
+     "phrase": "bow down",
+     "nuance": "Cúi lạy."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "stand up for yourself",
+     "nuance": "Tự bảo vệ mình."
+    },
+    {
+     "phrase": "stand tall",
+     "nuance": "Đứng thẳng hiên ngang."
+    }
+   ],
+   "collocations": [
+    "kowtow to the boss",
+    "refuse to kowtow",
+    "kowtow to big companies",
+    "kowtow before the king"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "kowtows",
+    "kowtowed",
+    "kowtowing"
+   ],
+   "grammarNote": "Kowtow, kowtowed, kowtowed."
+  },
+  "examples": [
+   {
+    "en": "I kowtow to no one, except the lady at the bakery.",
+    "vi": "Tôi không khúm núm trước ai, trừ cô bán ở tiệm bánh.",
+    "grammar": {
+     "structure": "Hiện tại đơn, except + danh từ",
+     "points": [
+      "bakery: tiệm bánh",
+      "lady: quý cô"
+     ]
+    }
+   },
+   {
+    "en": "The whole family kowtows to a cat who weighs eight pounds.",
+    "vi": "Cả nhà quỵ luỵ một con mèo chưa tới bốn ký.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề quan hệ who",
+     "points": [
+      "cat: con mèo",
+      "pounds: cân Anh"
+     ]
+    }
+   },
+   {
+    "en": "He kowtowed before the king, and his pants gave up.",
+    "vi": "Anh ta khấu đầu trước nhà vua, và cái quần bỏ cuộc.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "king: nhà vua",
+      "pants: cái quần"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My plants kowtow to the sun and ignore me completely.",
+    "vi": "Mấy chậu cây khúm núm trước mặt trời và lơ tôi hoàn toàn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, trạng từ completely",
+     "points": [
+      "sun: mặt trời",
+      "ignore: phớt lờ"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa kowtowed to the printer, and it printed one page.",
+    "vi": "Ông quỳ lạy cái máy in, và nó in được một trang.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "printer: máy in",
+      "page: trang"
+     ]
+    }
+   },
+   {
+    "en": "Do we have to kowtow to the new intern, or is that just a tall hat?",
+    "vi": "Mình phải khúm núm trước thực tập sinh mới, hay chỉ là cái nón cao?",
+    "grammar": {
+     "structure": "Have to + động từ, or + câu hỏi",
+     "points": [
+      "intern: thực tập sinh",
+      "tall: cao"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I refuse to kowtow to the new boss.",
+      "vi": "Tôi không chịu khúm núm trước sếp mới đâu."
+     },
+     {
+      "speaker": "B",
+      "en": "Good for you!",
+      "vi": "Giỏi lắm!"
+     },
+     {
+      "speaker": "A",
+      "en": "Why are you holding his coffee?",
+      "vi": "Sao bạn cầm cà phê của ông ấy?"
+     },
+     {
+      "speaker": "B",
+      "en": "It's for his dog.",
+      "vi": "Cho con chó của ổng mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Sếp mới tới",
+     "points": [
+      "coffee: cà phê",
+      "dog: con chó"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She refused to act weak in front of rich clients.",
+     "hint": "Dùng She refused to, rich clients.",
+     "sampleAnswer": "She refused to kowtow to rich clients."
+    },
+    {
+     "prompt": "The mayor always obeys the big companies.",
+     "hint": "Dùng The mayor, the big companies.",
+     "sampleAnswer": "The mayor kowtows to the big companies."
+    },
+    {
+     "prompt": "The servants bowed to the ground before the queen.",
+     "hint": "Dùng The servants, before the queen.",
+     "sampleAnswer": "The servants kowtowed before the queen."
+    }
+   ],
+   "sampleSentences": [
+    "He got promoted by kowtowing to the right people.",
+    "We won't kowtow to their demands."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 160,
+  "phrase": "call off",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/kɔl ɔf/",
+   "ipaTokens": [
+    {
+     "word": "call",
+     "ipa": "kɔl"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào off."
+  },
+  "meanings": [
+   {
+    "vi": "Hủy bỏ kế hoạch, sự kiện",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ra lệnh dừng lại, gọi rút lui",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Một tiếng huýt sáo, con chó đang gầm gừ lùi lại ngồi xuống.",
+   "usagePatterns": [
+    {
+     "pattern": "call off + sự kiện",
+     "note": "Huỷ.",
+     "example": {
+      "en": "They called off the wedding.",
+      "vi": "Họ huỷ đám cưới.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "wedding: đám cưới",
+        "they: họ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "bị động: be called off",
+     "note": "Bị huỷ.",
+     "example": {
+      "en": "The game was called off because of rain.",
+      "vi": "Trận đấu bị huỷ vì mưa.",
+      "grammar": {
+       "structure": "Bị động quá khứ đơn, because of + danh từ",
+       "points": [
+        "game: trận đấu",
+        "rain: mưa"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "call off + chó, cuộc tìm kiếm",
+     "note": "Gọi dừng.",
+     "example": {
+      "en": "Call off your dog!",
+      "vi": "Gọi con chó của bạn lại đi!",
+      "grammar": {
+       "structure": "Câu mệnh lệnh",
+       "points": [
+        "dog: con chó",
+        "your: của bạn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Thân mật hơn cancel. Dời ngày thì là postpone.",
+    "Hay đi với the dogs, the search, the attack."
+   ],
+   "commonMistakes": [
+    "Nói “called off it”. Đại từ đứng giữa: called it off."
+   ],
+   "contrasts": [
+    {
+     "phrase": "call out",
+     "difference": "Call out là gọi to, hoặc vạch trần ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "cancel",
+     "nuance": "Huỷ."
+    },
+    {
+     "phrase": "stop",
+     "nuance": "Dừng lại."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "go ahead with",
+     "nuance": "Vẫn tiến hành."
+    },
+    {
+     "phrase": "send in",
+     "nuance": "Cho xông vào."
+    }
+   ],
+   "collocations": [
+    "call off the meeting",
+    "call off the wedding",
+    "call off the search",
+    "call it off"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "calls off",
+    "called off",
+    "calling off",
+    "call it off",
+    "called it off",
+    "calls it off"
+   ],
+   "grammarNote": "Call, called, called."
+  },
+  "examples": [
+   {
+    "en": "We called off the picnic because the ants sent a schedule.",
+    "vi": "Tụi tôi huỷ buổi dã ngoại vì bầy kiến gửi lịch trình tới.",
+    "grammar": {
+     "structure": "Quá khứ đơn, because + mệnh đề",
+     "points": [
+      "ants: con kiến",
+      "schedule: lịch trình"
+     ]
+    }
+   },
+   {
+    "en": "The search for my glasses was called off. They were on my face.",
+    "vi": "Cuộc tìm kiếm mắt kính bị huỷ. Nó ở trên mặt tôi.",
+    "grammar": {
+     "structure": "Bị động quá khứ đơn, quá khứ đơn với be",
+     "points": [
+      "glasses: mắt kính",
+      "face: khuôn mặt"
+     ]
+    }
+   },
+   {
+    "en": "Please call off your grandmother. She has me in a sweater.",
+    "vi": "Làm ơn gọi bà của bạn lại. Bà nhốt tôi trong cái áo len rồi.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, hiện tại đơn",
+     "points": [
+      "grandmother: bà",
+      "sweater: áo len"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The duel was called off when both men forgot their capes.",
+    "vi": "Trận đấu tay đôi bị huỷ khi cả hai ông quên áo choàng.",
+    "grammar": {
+     "structure": "Bị động quá khứ đơn, mệnh đề when",
+     "points": [
+      "capes: áo choàng",
+      "both: cả hai"
+     ]
+    }
+   },
+   {
+    "en": "Mom calls off bedtime once a year, and we call it Freedom Day.",
+    "vi": "Mỗi năm mẹ huỷ giờ đi ngủ một lần, và tụi tôi gọi đó là Ngày Tự Do.",
+    "grammar": {
+     "structure": "Hiện tại đơn, call + tân ngữ + danh từ",
+     "points": [
+      "bedtime: giờ đi ngủ",
+      "freedom: tự do"
+     ]
+    }
+   },
+   {
+    "en": "Can we call off Monday, or do we need a manager?",
+    "vi": "Mình huỷ ngày thứ hai được không, hay phải có quản lý ký?",
+    "grammar": {
+     "structure": "Câu hỏi với can, or + câu hỏi",
+     "points": [
+      "Monday: thứ hai",
+      "manager: quản lý"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "They called off the meeting because of the snow.",
+      "vi": "Họ huỷ cuộc họp vì tuyết rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "But it's an online meeting.",
+      "vi": "Nhưng họp trên mạng mà."
+     },
+     {
+      "speaker": "A",
+      "en": "I know.",
+      "vi": "Tôi biết."
+     },
+     {
+      "speaker": "B",
+      "en": "Great. I love snow.",
+      "vi": "Tuyệt. Tôi yêu tuyết."
+     }
+    ],
+    "grammar": {
+     "structure": "Trước cuộc họp",
+     "points": [
+      "snow: tuyết",
+      "online: trên mạng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The school canceled the trip.",
+     "hint": "Dùng The school, the trip.",
+     "sampleAnswer": "The school called off the trip."
+    },
+    {
+     "prompt": "The police stopped looking for the boat.",
+     "hint": "Dùng The police, the search.",
+     "sampleAnswer": "The police called off the search."
+    },
+    {
+     "prompt": "The concert was canceled two hours before the start.",
+     "hint": "Dùng The concert was, two hours before the start.",
+     "sampleAnswer": "The concert was called off two hours before the start."
+    }
+   ],
+   "sampleSentences": [
+    "It's raining, so let's call it off.",
+    "She called off the engagement a week ago."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 161,
+  "phrase": "in for a bumpy ride",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɪn fɔr ə ˈbʌmpi raɪd/",
+   "ipaTokens": [
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    },
+    {
+     "word": "for",
+     "ipa": "fɔr"
+    },
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "bumpy",
+     "ipa": "ˈbʌmpi"
+    },
+    {
+     "word": "ride",
+     "ipa": "raɪd"
+    }
+   ],
+   "stressNote": "Nhấn vào bumpy và ride."
+  },
+  "meanings": [
+   {
+    "vi": "Sắp gặp nhiều khó khăn, trắc trở",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Con đường đất đầy ổ gà phía trước, ai cũng nắm chặt tay vịn.",
+   "usagePatterns": [
+    {
+     "pattern": "be in for a bumpy ride",
+     "note": "Sắp vất vả đây.",
+     "example": {
+      "en": "We're in for a bumpy ride this year.",
+      "vi": "Năm nay mình sắp vất vả đây.",
+      "grammar": {
+       "structure": "Hiện tại đơn với be",
+       "points": [
+        "year: năm",
+        "this: này"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "buckle up, we're in for a bumpy ride",
+     "note": "Chuẩn bị tinh thần.",
+     "example": {
+      "en": "Buckle up, we're in for a bumpy ride.",
+      "vi": "Thắt dây an toàn đi, sắp sóng gió rồi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, hiện tại đơn với be",
+       "points": [
+        "buckle: cài khoá",
+        "up: lên"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay dùng cho kinh tế, dự án, mối quan hệ. Nghĩa đen là xe sắp xóc."
+   ],
+   "commonMistakes": [
+    "Nói “in for a bumpy road”. Câu quen thuộc là in for a bumpy ride."
+   ],
+   "contrasts": [
+    {
+     "phrase": "go along for the ride",
+     "difference": "Go along for the ride là đi theo cho vui."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "have trouble ahead",
+     "nuance": "Sắp gặp rắc rối."
+    },
+    {
+     "phrase": "face hard times",
+     "nuance": "Đối mặt lúc khó khăn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "have smooth sailing",
+     "nuance": "Thuận buồm xuôi gió."
+    },
+    {
+     "phrase": "have it easy",
+     "nuance": "Nhàn hạ."
+    }
+   ],
+   "collocations": [
+    "in for a bumpy ride",
+    "the economy is in for a bumpy ride",
+    "we're all in for a bumpy ride",
+    "in for a bumpy ride ahead"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Dùng sau be: I'm, she's, we're in for a bumpy ride."
+  },
+  "examples": [
+   {
+    "en": "The camel has hiccups. We're in for a bumpy ride.",
+    "vi": "Con lạc đà bị nấc cụt. Tụi mình sắp xóc nảy đây.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hiện tại đơn với be",
+     "points": [
+      "camel: lạc đà",
+      "hiccups: nấc cụt"
+     ]
+    }
+   },
+   {
+    "en": "My stomach was in for a bumpy ride after the gas station sushi.",
+    "vi": "Bao tử tôi sắp gặp sóng gió sau món sushi ở trạm xăng.",
+    "grammar": {
+     "structure": "Quá khứ đơn với be, after + danh từ",
+     "points": [
+      "stomach: bao tử",
+      "gas: xăng"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa bought a unicycle. The whole street is in for a bumpy ride.",
+    "vi": "Ông mua xe đạp một bánh. Cả con đường sắp gặp sóng gió.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn với be",
+     "points": [
+      "street: con đường",
+      "whole: cả"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "When the pilot asked us for a map, I knew we were in for a bumpy ride.",
+    "vi": "Khi phi công hỏi mượn bản đồ, tôi biết chuyến này trắc trở rồi.",
+    "grammar": {
+     "structure": "Mệnh đề when, quá khứ đơn",
+     "points": [
+      "pilot: phi công",
+      "map: bản đồ"
+     ]
+    }
+   },
+   {
+    "en": "If the baby skipped his nap, you're in for a bumpy ride.",
+    "vi": "Nếu em bé bỏ giấc trưa thì bạn sắp khổ rồi.",
+    "grammar": {
+     "structure": "Mệnh đề if, hiện tại đơn với be",
+     "points": [
+      "nap: giấc ngủ trưa",
+      "skipped: đã bỏ qua"
+     ]
+    }
+   },
+   {
+    "en": "Are we in for a bumpy ride, or does the bus always scream?",
+    "vi": "Mình sắp gặp sóng gió, hay xe buýt lúc nào cũng la hét vậy?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "bus: xe buýt",
+      "scream: la hét"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "New boss, no budget, no plan.",
+      "vi": "Sếp mới, không ngân sách, không kế hoạch."
+     },
+     {
+      "speaker": "B",
+      "en": "We're in for a bumpy ride.",
+      "vi": "Mình sắp sóng gió rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "At least we have cookies.",
+      "vi": "Ít ra còn có bánh quy."
+     },
+     {
+      "speaker": "B",
+      "en": "I ate them.",
+      "vi": "Tôi ăn hết rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Dự án mới",
+     "points": [
+      "budget: ngân sách",
+      "plan: kế hoạch"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The next few months will be difficult for the company.",
+     "hint": "Dùng The company is.",
+     "sampleAnswer": "The company is in for a bumpy ride."
+    },
+    {
+     "prompt": "Their marriage is going to have problems.",
+     "hint": "Dùng Their marriage is.",
+     "sampleAnswer": "Their marriage is in for a bumpy ride."
+    },
+    {
+     "prompt": "If prices keep rising, things will be hard for us.",
+     "hint": "Dùng If prices keep rising, we're.",
+     "sampleAnswer": "If prices keep rising, we're in for a bumpy ride."
+    }
+   ],
+   "sampleSentences": [
+    "Hold on tight, we're in for a bumpy ride.",
+    "Investors are in for a bumpy ride this winter."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 162,
+  "phrase": "call out",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Xin lỗi, cãi nhau, làm hoà",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/kɔl aʊt/",
+   "ipaTokens": [
+    {
+     "word": "call",
+     "ipa": "kɔl"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Chỉ trích, vạch trần công khai",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Hét to, gọi to, đọc to",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Gọi báo nghỉ làm đột xuất",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Sáu giờ sáng, giọng khàn khàn bên kia đầu dây xin nghỉ.",
+   "usagePatterns": [
+    {
+     "pattern": "call + người + out for, on + việc",
+     "note": "Vạch mặt vì.",
+     "example": {
+      "en": "She called him out for lying.",
+      "vi": "Cô ấy vạch mặt anh ta vì nói dối.",
+      "grammar": {
+       "structure": "Quá khứ đơn, for + V-ing",
+       "points": [
+        "lying: nói dối",
+        "him: anh ta"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "call out + tên, câu trả lời",
+     "note": "Gọi to.",
+     "example": {
+      "en": "The nurse called out my name.",
+      "vi": "Cô y tá gọi to tên tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tính từ sở hữu",
+       "points": [
+        "nurse: y tá",
+        "name: tên"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "call out sick",
+     "note": "Báo nghỉ ốm.",
+     "example": {
+      "en": "Two people called out sick today.",
+      "vi": "Hôm nay có hai người báo nghỉ ốm.",
+      "grammar": {
+       "structure": "Quá khứ đơn, số đếm + danh từ",
+       "points": [
+        "people: người",
+        "sick: ốm"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nói trước mặt người khác hoặc trên mạng.",
+    "Thêm to khi gọi ai: call out to someone.",
+    "Hay gặp ở miền Đông nước Mỹ. Nơi khác nói call in sick."
+   ],
+   "commonMistakes": [
+    "Nói “called out him”. Đại từ đứng giữa: called him out."
+   ],
+   "contrasts": [
+    {
+     "phrase": "call off",
+     "difference": "Call off là huỷ bỏ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "criticize",
+     "nuance": "Chỉ trích."
+    },
+    {
+     "phrase": "shout",
+     "nuance": "Hét to."
+    },
+    {
+     "phrase": "call in sick",
+     "nuance": "Báo nghỉ ốm."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "let slide",
+     "nuance": "Bỏ qua cho."
+    },
+    {
+     "phrase": "whisper",
+     "nuance": "Thì thầm."
+    },
+    {
+     "phrase": "show up for work",
+     "nuance": "Đi làm."
+    }
+   ],
+   "collocations": [
+    "call someone out",
+    "call out his name",
+    "call out sick",
+    "call out for help"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "calls out",
+    "called out",
+    "calling out",
+    "called him out",
+    "call him out",
+    "call her out",
+    "called her out",
+    "called me out",
+    "call me out",
+    "call them out",
+    "called them out",
+    "calls me out"
+   ],
+   "grammarNote": "Call, called, called."
+  },
+  "examples": [
+   {
+    "en": "My scale called me out in front of the whole bathroom.",
+    "vi": "Cái cân vạch mặt tôi trước cả phòng tắm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, in front of + danh từ",
+     "points": [
+      "scale: cái cân",
+      "bathroom: phòng tắm"
+     ]
+    }
+   },
+   {
+    "en": "The barista called out \"Banana Steve,\" and four men stood up.",
+    "vi": "Anh pha cà phê gọi to “Steve Chuối”, và bốn ông đứng dậy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "men: đàn ông",
+      "stood: đã đứng"
+     ]
+    }
+   },
+   {
+    "en": "Even the office ghost called out today. He said he felt alive.",
+    "vi": "Đến con ma văn phòng hôm nay cũng xin nghỉ. Nó nói thấy mình như sống lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, câu tường thuật",
+     "points": [
+      "ghost: con ma",
+      "alive: còn sống"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma calls out bingo numbers in her sleep, and Grandpa wins.",
+    "vi": "Bà đọc to số bingo trong lúc ngủ, và ông thắng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, in + danh từ",
+     "points": [
+      "numbers: con số",
+      "sleep: giấc ngủ"
+     ]
+    }
+   },
+   {
+    "en": "The parrot called out our dad for singing the wrong words.",
+    "vi": "Con vẹt vạch mặt bố tụi tôi vì hát sai lời.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + V-ing",
+     "points": [
+      "parrot: con vẹt",
+      "wrong: sai"
+     ]
+    }
+   },
+   {
+    "en": "Who called out my secret nickname, and how did the horse know?",
+    "vi": "Ai gọi to biệt danh bí mật của tôi vậy, và sao con ngựa biết?",
+    "grammar": {
+     "structure": "Câu hỏi với who, câu hỏi với how",
+     "points": [
+      "secret: bí mật",
+      "horse: con ngựa"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did Mike call out sick today?",
+      "vi": "Hôm nay Mike báo nghỉ ốm hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes. He sounded awful.",
+      "vi": "Ừ. Nghe giọng tệ lắm."
+     },
+     {
+      "speaker": "A",
+      "en": "He just posted a fishing photo.",
+      "vi": "Ảnh vừa đăng hình đi câu cá."
+     },
+     {
+      "speaker": "B",
+      "en": "The fish looks awful too.",
+      "vi": "Con cá trông cũng tệ lắm."
+     }
+    ],
+    "grammar": {
+     "structure": "Văn phòng",
+     "points": [
+      "fishing: câu cá",
+      "photo: tấm hình"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The article publicly criticized the company for its prices.",
+     "hint": "Dùng The article, the company for its prices.",
+     "sampleAnswer": "The article called out the company for its prices."
+    },
+    {
+     "prompt": "Someone shouted my name in the crowd.",
+     "hint": "Dùng Someone, my name in the crowd.",
+     "sampleAnswer": "Someone called out my name in the crowd."
+    },
+    {
+     "prompt": "He phoned to say he couldn't work on Friday.",
+     "hint": "Dùng He, on Friday.",
+     "sampleAnswer": "He called out sick on Friday."
+    }
+   ],
+   "sampleSentences": [
+    "Thanks for calling me out, I needed to hear it.",
+    "If you know the answer, just call it out."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 163,
+  "phrase": "ball is in your court",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/bɔl ɪz ɪn jɔr kɔrt/",
+   "ipaTokens": [
+    {
+     "word": "ball",
+     "ipa": "bɔl"
+    },
+    {
+     "word": "is",
+     "ipa": "ɪz"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    },
+    {
+     "word": "your",
+     "ipa": "jɔr"
+    },
+    {
+     "word": "court",
+     "ipa": "kɔrt"
+    }
+   ],
+   "stressNote": "Nhấn vào ball và court."
+  },
+  "meanings": [
+   {
+    "vi": "Quyền quyết định ở bạn, đến lượt bạn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Trái banh vừa nảy sang nửa sân bên kia lưới, ai cũng nhìn người đó.",
+   "usagePatterns": [
+    {
+     "pattern": "the ball is in your court",
+     "note": "Tới lượt bạn.",
+     "example": {
+      "en": "I made an offer. The ball is in your court.",
+      "vi": "Tôi ra giá rồi. Quyền quyết định ở bạn.",
+      "grammar": {
+       "structure": "Quá khứ đơn, hiện tại đơn với be",
+       "points": [
+        "offer: lời đề nghị",
+        "made: đã đưa ra"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "the ball is in + his, their + court",
+     "note": "Tuỳ họ.",
+     "example": {
+      "en": "We called them, so the ball is in their court.",
+      "vi": "Tụi tôi gọi họ rồi, giờ tuỳ họ thôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, so + kết quả",
+       "points": [
+        "called: đã gọi",
+        "them: họ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Gốc từ quần vợt. Dùng khi mình đã làm xong phần mình."
+   ],
+   "commonMistakes": [
+    "Nói “the ball is on your court”. Đúng là in your court."
+   ],
+   "contrasts": [
+    {
+     "phrase": "play ball",
+     "difference": "Play ball là chịu hợp tác."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "it's up to you",
+     "nuance": "Tuỳ bạn."
+    },
+    {
+     "phrase": "it's your move",
+     "nuance": "Tới lượt bạn đi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "it's out of your hands",
+     "nuance": "Ngoài tầm tay bạn."
+    },
+    {
+     "phrase": "I'll decide for you",
+     "nuance": "Để tôi quyết giùm."
+    }
+   ],
+   "collocations": [
+    "the ball is in your court now",
+    "the ball is in their court",
+    "the ball is in his court",
+    "leave the ball in your court"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "ball is in their court",
+    "ball is in his court",
+    "ball is in her court",
+    "ball is in my court",
+    "ball is in our court",
+    "ball was in his court",
+    "ball in your court",
+    "ball's in your court",
+    "ball is in Mom's court",
+    "ball is in the dog's court"
+   ],
+   "grammarNote": "Đổi your theo người: his, her, their court."
+  },
+  "examples": [
+   {
+    "en": "I texted \"hey\" in March. The ball is in her court.",
+    "vi": "Hồi tháng ba tôi nhắn “chào em”. Giờ tuỳ cô ấy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn với be",
+     "points": [
+      "March: tháng ba",
+      "texted: đã nhắn tin"
+     ]
+    }
+   },
+   {
+    "en": "The dog ate the tennis ball, so the ball is in the dog's court.",
+    "vi": "Con chó nuốt trái banh quần vợt, nên giờ tuỳ con chó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + kết quả",
+     "points": [
+      "tennis: quần vợt",
+      "dog: con chó"
+     ]
+    }
+   },
+   {
+    "en": "We offered the raccoon half the pizza. The ball is in his court.",
+    "vi": "Tụi tôi đề nghị chia cho con gấu mèo nửa cái pizza. Quyền quyết định ở nó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, offer + người + vật",
+     "points": [
+      "half: một nửa",
+      "raccoon: gấu mèo"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I apologized to the vending machine. The ball is in your court, machine.",
+    "vi": "Tôi xin lỗi máy bán hàng rồi. Giờ tuỳ mày đó, máy ơi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn với be",
+     "points": [
+      "machine: máy",
+      "apologized: đã xin lỗi"
+     ]
+    }
+   },
+   {
+    "en": "Santa saw my list and went quiet. The ball is in his court.",
+    "vi": "Ông già Noel xem danh sách của tôi xong thì im re. Giờ tuỳ ông.",
+    "grammar": {
+     "structure": "Quá khứ đơn, go + tính từ",
+     "points": [
+      "list: danh sách",
+      "quiet: im lặng"
+     ]
+    }
+   },
+   {
+    "en": "If the ball is in my court, why is the judge holding a racket?",
+    "vi": "Nếu quyền quyết định ở tôi, sao ông thẩm phán lại cầm vợt?",
+    "grammar": {
+     "structure": "Mệnh đề if, câu hỏi why",
+     "points": [
+      "judge: thẩm phán",
+      "racket: cây vợt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I asked her on a date. The ball is in her court.",
+      "vi": "Tôi rủ cô ấy đi hẹn hò rồi. Giờ tuỳ cô ấy."
+     },
+     {
+      "speaker": "B",
+      "en": "What did she say?",
+      "vi": "Cô ấy nói gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "She said to open wide.",
+      "vi": "Cô ấy bảo há miệng to ra."
+     },
+     {
+      "speaker": "B",
+      "en": "Stop dating your dentist.",
+      "vi": "Đừng tán nha sĩ nữa."
+     }
+    ],
+    "grammar": {
+     "structure": "Chuyện tình cảm",
+     "points": [
+      "date: buổi hẹn",
+      "dentist: nha sĩ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I've done my part, and now you have to decide.",
+     "hint": "Dùng I've done my part, and now the.",
+     "sampleAnswer": "I've done my part, and now the ball is in your court."
+    },
+    {
+     "prompt": "We sent the contract, so they must act next.",
+     "hint": "Dùng We sent the contract, so the.",
+     "sampleAnswer": "We sent the contract, so the ball is in their court."
+    },
+    {
+     "prompt": "It's his turn to make a decision.",
+     "hint": "Dùng The.",
+     "sampleAnswer": "The ball is in his court."
+    }
+   ],
+   "sampleSentences": [
+    "You know how I feel, so the ball is in your court.",
+    "We gave them our best price, and now the ball is in their court."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 164,
+  "phrase": "no less than",
+  "level": "C",
+  "type": "collocation",
+  "situations": [
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/noʊ lɛs ðæn/",
+   "ipaTokens": [
+    {
+     "word": "no",
+     "ipa": "noʊ"
+    },
+    {
+     "word": "less",
+     "ipa": "lɛs"
+    },
+    {
+     "word": "than",
+     "ipa": "ðæn"
+    }
+   ],
+   "stressNote": "Nhấn vào less."
+  },
+  "meanings": [
+   {
+    "vi": "Có tới, tận",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Không ít hơn, tối thiểu",
+    "register": "trang trọng",
+    "note": null
+   },
+   {
+    "vi": "Đích thân, không kém gì",
+    "register": "trang trọng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cửa mở, người bước vào là nhân vật ai cũng chỉ thấy trên báo.",
+   "usagePatterns": [
+    {
+     "pattern": "no less than + con số",
+     "note": "Có tới.",
+     "example": {
+      "en": "He owns no less than forty hats.",
+      "vi": "Anh ấy có tới bốn mươi cái nón.",
+      "grammar": {
+       "structure": "Hiện tại đơn, số đếm + danh từ",
+       "points": [
+        "hats: cái nón",
+        "owns: sở hữu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "no less than + mức tối thiểu",
+     "note": "Ít nhất.",
+     "example": {
+      "en": "You need no less than eight hours of sleep.",
+      "vi": "Bạn cần ngủ ít nhất tám tiếng.",
+      "grammar": {
+       "structure": "Hiện tại đơn, số đếm + danh từ",
+       "points": [
+        "hours: giờ",
+        "sleep: giấc ngủ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "no less than + nhân vật",
+     "note": "Đích thân.",
+     "example": {
+      "en": "She got a letter from no less than the president.",
+      "vi": "Cô ấy nhận được thư của đích thân tổng thống.",
+      "grammar": {
+       "structure": "Quá khứ đơn, from + danh từ",
+       "points": [
+        "letter: lá thư",
+        "president: tổng thống"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Tỏ ý ngạc nhiên vì nhiều.",
+    "Hợp đồng, quy định. Với danh từ đếm được, văn viết kỹ dùng no fewer than.",
+    "Nhấn mạnh người đó rất quan trọng."
+   ],
+   "commonMistakes": [
+    "Nói “not less than forty” khi muốn tỏ ý ngạc nhiên. Muốn nói có tới thì dùng no less than."
+   ],
+   "contrasts": [
+    {
+     "phrase": "more or less",
+     "difference": "More or less là gần như, xấp xỉ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "as many as",
+     "nuance": "Có tới."
+    },
+    {
+     "phrase": "at least",
+     "nuance": "Ít nhất."
+    },
+    {
+     "phrase": "none other than",
+     "nuance": "Không ai khác ngoài."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "only",
+     "nuance": "Chỉ có."
+    },
+    {
+     "phrase": "at most",
+     "nuance": "Nhiều nhất."
+    },
+    {
+     "phrase": "just some",
+     "nuance": "Chỉ là một ai đó thôi."
+    }
+   ],
+   "collocations": [
+    "no less than ten times",
+    "no less than a week",
+    "no less than the mayor",
+    "no less than half"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Không đổi dạng, đứng ngay trước con số hoặc danh từ."
+  },
+  "examples": [
+   {
+    "en": "My aunt has no less than six opinions about my one sandal.",
+    "vi": "Dì tôi có tới sáu ý kiến về một chiếc dép của tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, số đếm + danh từ",
+     "points": [
+      "opinions: ý kiến",
+      "sandal: chiếc dép"
+     ]
+    }
+   },
+   {
+    "en": "The contract says I must hug the llama no less than twice a day.",
+    "vi": "Hợp đồng ghi tôi phải ôm con lạc đà không bướu ít nhất hai lần một ngày.",
+    "grammar": {
+     "structure": "Must + động từ, a + đơn vị thời gian",
+     "points": [
+      "hug: ôm",
+      "twice: hai lần"
+     ]
+    }
+   },
+   {
+    "en": "My lost sock was found by no less than the mayor.",
+    "vi": "Chiếc vớ bị mất của tôi được đích thân thị trưởng tìm ra.",
+    "grammar": {
+     "structure": "Bị động quá khứ đơn, by + người",
+     "points": [
+      "sock: chiếc vớ",
+      "mayor: thị trưởng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad told the same joke no less than nine times at the funeral.",
+    "vi": "Bố kể cùng một chuyện cười tới chín lần ở đám tang.",
+    "grammar": {
+     "structure": "Quá khứ đơn, số đếm + times",
+     "points": [
+      "joke: chuyện cười",
+      "funeral: đám tang"
+     ]
+    }
+   },
+   {
+    "en": "It took no less than a crane to get Grandpa off the trampoline.",
+    "vi": "Phải dùng tới cần cẩu mới đưa được ông ra khỏi tấm bạt nhún.",
+    "grammar": {
+     "structure": "Take + vật + to + động từ",
+     "points": [
+      "crane: cần cẩu",
+      "trampoline: bạt nhún"
+     ]
+    }
+   },
+   {
+    "en": "Why are there no less than five geese in the baby's bath?",
+    "vi": "Sao có tới năm con ngỗng trong bồn tắm của em bé vậy?",
+    "grammar": {
+     "structure": "Câu hỏi why, there + be",
+     "points": [
+      "geese: con ngỗng",
+      "bath: bồn tắm"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I took no less than 900 photos in Paris.",
+      "vi": "Ở Paris tôi chụp tới 900 tấm hình."
+     },
+     {
+      "speaker": "B",
+      "en": "Of the tower?",
+      "vi": "Chụp cái tháp hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "Of one pigeon.",
+      "vi": "Chụp một con bồ câu."
+     },
+     {
+      "speaker": "B",
+      "en": "Let me see him.",
+      "vi": "Cho tôi coi nó đi."
+     }
+    ],
+    "grammar": {
+     "structure": "Sau kỳ nghỉ",
+     "points": [
+      "photos: tấm hình",
+      "pigeon: bồ câu"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "There were as many as twenty cakes on the table.",
+     "hint": "Dùng There were, cakes on the table.",
+     "sampleAnswer": "There were no less than twenty cakes on the table."
+    },
+    {
+     "prompt": "You must arrive at least one hour early.",
+     "hint": "Dùng You must arrive, one hour early.",
+     "sampleAnswer": "You must arrive no less than one hour early."
+    },
+    {
+     "prompt": "The queen herself opened the show.",
+     "hint": "Dùng The show was opened by, the queen.",
+     "sampleAnswer": "The show was opened by no less than the queen."
+    }
+   ],
+   "sampleSentences": [
+    "She has called me no less than ten times.",
+    "Your answer should be no less than two pages long."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 165,
+  "phrase": "flimsy",
+  "level": "C",
+  "type": "other",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈflɪmzi/",
+   "ipaTokens": [
+    {
+     "word": "flimsy",
+     "ipa": "ˈflɪmzi"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu, chữ s đọc là /z/."
+  },
+  "meanings": [
+   {
+    "vi": "Mỏng manh, ọp ẹp, dễ hỏng",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Yếu ớt, thiếu thuyết phục",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Lời giải thích mới nghe đã thấy lỗ hổng.",
+   "usagePatterns": [
+    {
+     "pattern": "flimsy + đồ vật",
+     "note": "Ọp ẹp.",
+     "example": {
+      "en": "Don't sit on that flimsy chair.",
+      "vi": "Đừng ngồi lên cái ghế ọp ẹp đó.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định, tính từ trước danh từ",
+       "points": [
+        "chair: cái ghế",
+        "sit: ngồi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "flimsy + excuse, evidence",
+     "note": "Thiếu thuyết phục.",
+     "example": {
+      "en": "That's a flimsy excuse.",
+      "vi": "Cái cớ đó yếu xìu.",
+      "grammar": {
+       "structure": "Hiện tại đơn với be, tính từ trước danh từ",
+       "points": [
+        "excuse: cái cớ",
+        "that: đó"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Cả vải mỏng dính cũng nói được: a flimsy dress.",
+    "Hay đi với excuse, evidence, argument."
+   ],
+   "commonMistakes": [
+    "Nói “a flimsy man” khi muốn nói người ốm yếu. Người thì dùng weak, frail."
+   ],
+   "contrasts": [
+    {
+     "phrase": "clumsy",
+     "difference": "Clumsy là vụng về, chỉ giống phần đuôi."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "fragile",
+     "nuance": "Dễ vỡ."
+    },
+    {
+     "phrase": "weak",
+     "nuance": "Yếu."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "sturdy",
+     "nuance": "Chắc chắn."
+    },
+    {
+     "phrase": "convincing",
+     "nuance": "Thuyết phục."
+    }
+   ],
+   "collocations": [
+    "a flimsy excuse",
+    "flimsy evidence",
+    "a flimsy tent",
+    "flimsy plastic"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "flimsier",
+    "flimsiest"
+   ],
+   "grammarNote": "So sánh: flimsier, flimsiest."
+  },
+  "examples": [
+   {
+    "en": "Our flimsy tent lost a fight with a butterfly.",
+    "vi": "Cái lều ọp ẹp của tụi tôi đánh thua một con bướm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "tent: cái lều",
+      "butterfly: con bướm"
+     ]
+    }
+   },
+   {
+    "en": "His alibi was flimsy: he said he was a lamp that night.",
+    "vi": "Chứng cứ ngoại phạm của anh ta yếu xìu: tối đó anh ta nói mình là cái đèn.",
+    "grammar": {
+     "structure": "Quá khứ đơn với be, câu tường thuật",
+     "points": [
+      "lamp: cái đèn",
+      "night: đêm"
+     ]
+    }
+   },
+   {
+    "en": "This is the flimsiest bridge I've ever apologized to.",
+    "vi": "Đây là cây cầu ọp ẹp nhất mà tôi từng xin lỗi.",
+    "grammar": {
+     "structure": "So sánh nhất, hiện tại hoàn thành với ever",
+     "points": [
+      "bridge: cây cầu",
+      "ever: từng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad's flimsy diet fell apart when someone said \"gravy.\"",
+    "vi": "Chế độ ăn kiêng mong manh của bố tan vỡ khi có người nói “nước sốt”.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề when",
+     "points": [
+      "diet: chế độ ăn",
+      "gravy: nước sốt thịt"
+     ]
+    }
+   },
+   {
+    "en": "The flimsy umbrella turned into a flower and flew to Canada.",
+    "vi": "Cây dù mỏng manh biến thành bông hoa rồi bay sang Canada.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "umbrella: cây dù",
+      "flower: bông hoa"
+     ]
+    }
+   },
+   {
+    "en": "Is this door flimsy, or did I just walk through a wall?",
+    "vi": "Cánh cửa này ọp ẹp, hay tôi vừa đi xuyên tường?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "door: cánh cửa",
+      "wall: bức tường"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai bố con",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The dog ate my homework.",
+      "vi": "Con chó ăn bài tập của con rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "That's a flimsy excuse. We don't have a dog.",
+      "vi": "Cớ gì yếu xìu. Nhà mình đâu có chó."
+     },
+     {
+      "speaker": "A",
+      "en": "Not anymore. It was bad homework.",
+      "vi": "Giờ thì hết rồi. Bài đó dở lắm."
+     },
+     {
+      "speaker": "B",
+      "en": "Get your shoes. We're finding the dog.",
+      "vi": "Mang giày vô. Đi tìm con chó."
+     }
+    ],
+    "grammar": {
+     "structure": "Bài tập về nhà",
+     "points": [
+      "homework: bài tập",
+      "dog: con chó"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The box broke because it was made of thin, weak paper.",
+     "hint": "Dùng The, box broke.",
+     "sampleAnswer": "The flimsy box broke."
+    },
+    {
+     "prompt": "The police don't have strong evidence.",
+     "hint": "Dùng The police have only, evidence.",
+     "sampleAnswer": "The police have only flimsy evidence."
+    },
+    {
+     "prompt": "These shelves aren't strong enough for books.",
+     "hint": "Dùng These shelves are too, for books.",
+     "sampleAnswer": "These shelves are too flimsy for books."
+    }
+   ],
+   "sampleSentences": [
+    "The walls are so flimsy that I can hear my neighbor sneeze.",
+    "She gave me some flimsy reason for being late."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

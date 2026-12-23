@@ -156,6 +156,7 @@ const WEAK: Record<string, string> = {
   your: 'jər',
   here: 'hɪr',
   't-shirt': 'tiʃɜrt', // từ điển CMU ghi nhầm âm sh thành s
+  gibberish: 'dʒɪbərɪʃ', // từ điển CMU chỉ có cách đọc g cứng, ít người Mỹ dùng
   you: 'jə',
   can: 'kən',
   at: 'ət',
@@ -252,6 +253,10 @@ for (const w of [
   // "weird someone out" dùng weird như động từ
   'weirds',
   'snuck',
+  'ands',
+  'se',
+  'cozying',
+  'cozied',
   'weirded',
   'weirding',
 ])
@@ -264,6 +269,7 @@ const viWords = new Set(
     .map((w) => toneless(w.split('/')[0] ?? '')),
 )
 for (const w of ['phượt', 'trừu', 'ing', 'ừm', 'nguôi', 'ngoai', 'cược', 'cún', 'nghía', 'điềm', 'sạc', 'xịn', 'tàm', 'ê-kíp', 'mẩu', 'rôn', 'sô-cô-la', 'catalô', 'ắc-quy', 'chỏi', 'cốc-tai', 'đô-la', 'vin', 'ga-ra', 'ghi-ta', 'axit', 'vét-tông', 'ki-lô-mét', 'rô-bốt', 'mô-tơ', 'trỗi', 'sa-lát', 'vắc-xin', 'tuýp', 'wi-fi', 'la-de', 'nấn', 'cacbon', 'vi-rút', 'virút', 'mô-đun', 'ra-đa', 'niken', 'ô-xy', 'vali', 'canxi', 'calo']) viWords.add(toneless(w))
+for (const w of ['súa', 'lóa', 'dẩu', 'rỏi']) viWords.add(toneless(w))
 
 /** "hoà" và "hòa" đều đúng: đưa dấu thanh về cuối để so như nhau. */
 function toneless(word: string): string {

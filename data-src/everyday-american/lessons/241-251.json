@@ -1,0 +1,2842 @@
+[
+ {
+  "id": 241,
+  "phrase": "all that jazz",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɔl ðæt dʒæz/",
+   "ipaTokens": [
+    {
+     "word": "all",
+     "ipa": "ɔl"
+    },
+    {
+     "word": "that",
+     "ipa": "ðæt"
+    },
+    {
+     "word": "jazz",
+     "ipa": "dʒæz"
+    }
+   ],
+   "stressNote": "Nhấn vào all và jazz."
+  },
+  "meanings": [
+   {
+    "vi": "Những thứ tương tự, đại loại thế",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Kể hai món rồi phẩy tay một cái cho phần còn lại.",
+   "usagePatterns": [
+    {
+     "pattern": "A, B, and all that jazz",
+     "note": "Và mấy thứ kiểu vậy.",
+     "example": {
+      "en": "We did taxes, bills, and all that jazz.",
+      "vi": "Tụi tôi lo thuế, hoá đơn và mấy thứ kiểu vậy.",
+      "grammar": {
+       "structure": "Quá khứ đơn, liệt kê danh từ",
+       "points": [
+        "bills: hoá đơn",
+        "taxes: thuế"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Vui, hơi xưa. Cũng là tên một bài hát trong vở nhạc kịch Chicago."
+   ],
+   "commonMistakes": [
+    "Nói “and all the jazz”. Đúng là and all that jazz."
+   ],
+   "contrasts": [
+    {
+     "phrase": "jazz up",
+     "difference": "Jazz up là làm cho sinh động hơn."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "and so on",
+     "nuance": "Vân vân."
+    },
+    {
+     "phrase": "and stuff like that",
+     "nuance": "Và mấy thứ như vậy."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "nothing else",
+     "nuance": "Không gì khác."
+    },
+    {
+     "phrase": "just that",
+     "nuance": "Chỉ vậy thôi."
+    }
+   ],
+   "collocations": [
+    "and all that jazz",
+    "love, marriage, and all that jazz",
+    "rules and all that jazz",
+    "happy birthday and all that jazz"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Đứng cuối phần liệt kê, sau and."
+  },
+  "examples": [
+   {
+    "en": "He promised love, honor, and all that jazz. Then he saw the dishes.",
+    "vi": "Anh ấy hứa yêu thương, tôn trọng và đại loại thế. Rồi anh thấy đống chén.",
+    "grammar": {
+     "structure": "Quá khứ đơn, liệt kê danh từ",
+     "points": [
+      "honor: sự tôn trọng",
+      "dishes: chén dĩa"
+     ]
+    }
+   },
+   {
+    "en": "The robot learned hugs, eye contact, and all that jazz from a mop.",
+    "vi": "Con người máy học ôm, nhìn vào mắt và mấy thứ kiểu vậy từ cây lau nhà.",
+    "grammar": {
+     "structure": "Quá khứ đơn, from + danh từ",
+     "points": [
+      "robot: người máy",
+      "mop: cây lau nhà"
+     ]
+    }
+   },
+   {
+    "en": "Dad packed snacks, maps, and all that jazz, but forgot my brother.",
+    "vi": "Bố đem đồ ăn vặt, bản đồ, đủ thứ, nhưng quên anh tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, but + động từ",
+     "points": [
+      "snacks: đồ ăn vặt",
+      "maps: bản đồ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My cat wants respect, tuna, and all that jazz by Friday.",
+    "vi": "Con mèo của tôi đòi tôn trọng, cá ngừ và đại loại thế trước thứ sáu.",
+    "grammar": {
+     "structure": "Hiện tại đơn, by + thời gian",
+     "points": [
+      "respect: sự tôn trọng",
+      "tuna: cá ngừ"
+     ]
+    }
+   },
+   {
+    "en": "The trumpet teacher covers scales, breathing, and all that jazz.",
+    "vi": "Thầy dạy kèn dạy gam, cách thở và đủ thứ nhạc jazz đó.",
+    "grammar": {
+     "structure": "Hiện tại đơn, liệt kê danh từ",
+     "points": [
+      "trumpet: kèn",
+      "breathing: cách thở"
+     ]
+    }
+   },
+   {
+    "en": "Do I need a license, insurance, and all that jazz for a llama?",
+    "vi": "Nuôi lạc đà có cần giấy phép, bảo hiểm và mấy thứ kiểu vậy không?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, for + danh từ",
+     "points": [
+      "license: giấy phép",
+      "insurance: bảo hiểm"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "We've got the flowers, music, and all that jazz.",
+      "vi": "Tụi mình có hoa, nhạc và đủ thứ rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "What about a groom?",
+      "vi": "Còn chú rể thì sao?"
+     },
+     {
+      "speaker": "A",
+      "en": "That's under \"all that jazz.\"",
+      "vi": "Nằm trong mục “đủ thứ” đó."
+     },
+     {
+      "speaker": "B",
+      "en": "You should move him up.",
+      "vi": "Bạn nên đưa ổng lên trên."
+     }
+    ],
+    "grammar": {
+     "structure": "Chuyện đám cưới",
+     "points": [
+      "flowers: hoa",
+      "groom: chú rể"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She likes hiking, camping, and similar things.",
+     "hint": "Dùng She likes hiking, camping.",
+     "sampleAnswer": "She likes hiking, camping, and all that jazz."
+    },
+    {
+     "prompt": "The meeting covered budgets, schedules, and so on.",
+     "hint": "Dùng The meeting covered budgets, schedules.",
+     "sampleAnswer": "The meeting covered budgets, schedules, and all that jazz."
+    },
+    {
+     "prompt": "Congratulations, good luck, and the usual things.",
+     "hint": "Dùng Congratulations, good luck.",
+     "sampleAnswer": "Congratulations, good luck, and all that jazz."
+    }
+   ],
+   "sampleSentences": [
+    "The hotel has a pool, a gym, a spa, and all that jazz.",
+    "I don't care about fame, money, and all that jazz."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 242,
+  "phrase": "let someone dangle",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/lɛt ˈsʌmˌwʌn ˈdæŋɡəl/",
+   "ipaTokens": [
+    {
+     "word": "let",
+     "ipa": "lɛt"
+    },
+    {
+     "word": "someone",
+     "ipa": "ˈsʌmˌwʌn"
+    },
+    {
+     "word": "dangle",
+     "ipa": "ˈdæŋɡəl"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của dangle."
+  },
+  "meanings": [
+   {
+    "vi": "Để ai đó chờ đợi lấp lửng, mập mờ",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Người treo lơ lửng trên sợi dây, bên trên không ai kéo cũng không ai thả.",
+   "usagePatterns": [
+    {
+     "pattern": "let + ai + dangle",
+     "note": "Để ai chờ lấp lửng.",
+     "example": {
+      "en": "They let him dangle for weeks.",
+      "vi": "Họ để anh ấy chờ lấp lửng mấy tuần.",
+      "grammar": {
+       "structure": "Let + người + động từ, for + thời gian",
+       "points": [
+        "weeks: tuần",
+        "him: anh ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "leave + ai + dangling",
+     "note": "Bỏ ai lơ lửng.",
+     "example": {
+      "en": "Don't leave me dangling.",
+      "vi": "Đừng để tôi chờ lấp lửng.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định, leave + tân ngữ + V-ing",
+       "points": [
+        "leave: để",
+        "me: tôi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ngụ ý người kia cố tình không trả lời."
+   ],
+   "commonMistakes": [
+    "Nói “let him to dangle”. Sau let không có to: let him dangle."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dangle a carrot",
+     "difference": "Dangle something in front of someone là nhử ai bằng thứ gì."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "leave someone hanging",
+     "nuance": "Bỏ ai chờ."
+    },
+    {
+     "phrase": "keep someone guessing",
+     "nuance": "Làm ai cứ phải đoán."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "give someone a straight answer",
+     "nuance": "Trả lời thẳng."
+    },
+    {
+     "phrase": "put someone out of their misery",
+     "nuance": "Nói luôn cho ai khỏi khổ."
+    }
+   ],
+   "collocations": [
+    "let him dangle",
+    "let me dangle",
+    "leave me dangling",
+    "let the applicants dangle"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "let him dangle",
+    "let her dangle",
+    "let me dangle",
+    "let us dangle",
+    "let them dangle",
+    "leave me dangling",
+    "left me dangling",
+    "left us dangling",
+    "lets me dangle",
+    "let my date dangle",
+    "let the applicants dangle",
+    "letting me dangle",
+    "let you dangle",
+    "leaving me dangling",
+    "dangling",
+    "let the buyers dangle"
+   ],
+   "grammarNote": "Let không đổi ở quá khứ. Leave thì đi với dangling."
+  },
+  "examples": [
+   {
+    "en": "The dentist asked a question, then let me dangle with a full mouth.",
+    "vi": "Nha sĩ hỏi một câu, rồi để tôi chờ với cái miệng đầy đồ nghề.",
+    "grammar": {
+     "structure": "Quá khứ đơn, let + người + động từ",
+     "points": [
+      "dentist: nha sĩ",
+      "mouth: cái miệng"
+     ]
+    }
+   },
+   {
+    "en": "My soulmate texted \"we need to,\" and let me dangle until spring.",
+    "vi": "Người yêu nhắn “mình cần phải”, rồi để tôi chờ lấp lửng tới mùa xuân.",
+    "grammar": {
+     "structure": "Quá khứ đơn, until + danh từ",
+     "points": [
+      "texted: đã nhắn tin",
+      "spring: mùa xuân"
+     ]
+    }
+   },
+   {
+    "en": "The spider lets me dangle, which is unusual in our relationship.",
+    "vi": "Con nhện để tôi chờ lấp lửng, chuyện hiếm gặp trong mối quan hệ này.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề quan hệ which",
+     "points": [
+      "spider: con nhện",
+      "relationship: mối quan hệ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The bank let us dangle for a month, then approved the wrong Bob.",
+    "vi": "Ngân hàng để tụi tôi chờ cả tháng, rồi duyệt nhầm ông Bob khác.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + thời gian",
+     "points": [
+      "bank: ngân hàng",
+      "approved: đã duyệt"
+     ]
+    }
+   },
+   {
+    "en": "The mystery novel left me dangling. Someone ate the last page.",
+    "vi": "Cuốn truyện trinh thám bỏ tôi lơ lửng. Có người ăn mất trang cuối.",
+    "grammar": {
+     "structure": "Quá khứ đơn, leave + tân ngữ + V-ing",
+     "points": [
+      "mystery: trinh thám",
+      "page: trang"
+     ]
+    }
+   },
+   {
+    "en": "Will you marry me, or will you let me dangle from this balloon?",
+    "vi": "Em có lấy anh không, hay để anh lơ lửng trên khinh khí cầu này?",
+    "grammar": {
+     "structure": "Câu hỏi với will, or + câu hỏi",
+     "points": [
+      "marry: cưới",
+      "balloon: khinh khí cầu"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did the boss decide on your promotion?",
+      "vi": "Sếp quyết vụ thăng chức của bạn chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "No, she's letting me dangle.",
+      "vi": "Chưa, bà ấy cứ để tôi chờ lấp lửng."
+     },
+     {
+      "speaker": "A",
+      "en": "That's cruel.",
+      "vi": "Ác ghê."
+     },
+     {
+      "speaker": "B",
+      "en": "Well, we do wash windows. I have a harness.",
+      "vi": "Thì tụi mình lau kính mà. Tôi có dây đai."
+     }
+    ],
+    "grammar": {
+     "structure": "Chờ kết quả",
+     "points": [
+      "boss: sếp",
+      "harness: dây đai an toàn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The company made her wait for an answer for a month.",
+     "hint": "Dùng The company, for a month.",
+     "sampleAnswer": "The company let her dangle for a month."
+    },
+    {
+     "prompt": "Tell me now and don't make me wait.",
+     "hint": "Dùng Tell me now and don't.",
+     "sampleAnswer": "Tell me now and don't let me dangle."
+    },
+    {
+     "prompt": "He never replied, so we didn't know what to do.",
+     "hint": "Dùng He never replied and.",
+     "sampleAnswer": "He never replied and left us dangling."
+    }
+   ],
+   "sampleSentences": [
+    "If you're not interested, tell him, don't just let him dangle.",
+    "The seller let the buyers dangle while he looked for a better offer."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 243,
+  "phrase": "a dump",
+  "level": "C",
+  "type": "slang",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ə dʌmp/",
+   "ipaTokens": [
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "dump",
+     "ipa": "dʌmp"
+    }
+   ],
+   "stressNote": "Nhấn vào dump."
+  },
+  "meanings": [
+   {
+    "vi": "Nơi bẩn thỉu tồi tàn, bãi rác",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Bài đăng gom nhiều ảnh đời thường",
+    "register": "tiếng lóng",
+    "note": null
+   },
+   {
+    "vi": "Đi vệ sinh nặng",
+    "register": "thô tục nhẹ",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cửa nhà tắm khoá, quạt hút chạy hết cỡ, ai cũng né hành lang.",
+   "usagePatterns": [
+    {
+     "pattern": "nơi chốn + be a dump",
+     "note": "Tồi tàn.",
+     "example": {
+      "en": "This motel is a dump.",
+      "vi": "Cái nhà nghỉ này tồi tàn quá.",
+      "grammar": {
+       "structure": "Hiện tại đơn với be",
+       "points": [
+        "motel: nhà nghỉ",
+        "this: này"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "take + đồ + to the dump",
+     "note": "Chở ra bãi rác.",
+     "example": {
+      "en": "We drove the old sofa to the dump.",
+      "vi": "Tụi tôi chở cái sofa cũ ra bãi rác.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + danh từ",
+       "points": [
+        "sofa: ghế sofa",
+        "drove: đã lái xe"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a photo dump",
+     "note": "Bài đăng gom ảnh.",
+     "example": {
+      "en": "Here's a photo dump from June.",
+      "vi": "Đây là loạt ảnh gom lại của tháng sáu.",
+      "grammar": {
+       "structure": "Here is + danh từ, from + danh từ",
+       "points": [
+        "photo: ảnh",
+        "June: tháng sáu"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Chê nhà người ta là dump thì rất bất lịch sự.",
+    "Tiếng lóng mạng xã hội, thường viết caption là tên tháng.",
+    "Thô, đi với take: take a dump. Chỉ nói với bạn rất thân."
+   ],
+   "commonMistakes": [
+    "Nói “take a dumb”. Đúng là dump, có âm p ở cuối."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dumb",
+     "difference": "Dumb là ngu ngốc, đọc không có âm p."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "a hole",
+     "nuance": "Chỗ tồi tàn."
+    },
+    {
+     "phrase": "a carousel post",
+     "nuance": "Bài đăng nhiều ảnh."
+    },
+    {
+     "phrase": "go number two",
+     "nuance": "Đi nặng, nhẹ nhàng hơn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a palace",
+     "nuance": "Cung điện."
+    },
+    {
+     "phrase": "a single photo",
+     "nuance": "Một ảnh duy nhất."
+    },
+    {
+     "phrase": "go number one",
+     "nuance": "Đi tiểu."
+    }
+   ],
+   "collocations": [
+    "a total dump",
+    "take it to the dump",
+    "a photo dump",
+    "take a dump"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "the dump",
+    "photo dump",
+    "total dump",
+    "dumps",
+    "summer dump",
+    "dump"
+   ],
+   "grammarNote": "Danh từ đếm được: a dump, dumps."
+  },
+  "examples": [
+   {
+    "en": "The castle is a dump, but the ghosts keep the rent low.",
+    "vi": "Toà lâu đài tồi tàn lắm, nhưng nhờ ma mà tiền thuê rẻ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, keep + tân ngữ + tính từ",
+     "points": [
+      "castle: lâu đài",
+      "rent: tiền thuê"
+     ]
+    }
+   },
+   {
+    "en": "Grandma's photo dump was forty pictures of her own thumb.",
+    "vi": "Loạt ảnh của bà là bốn mươi tấm chụp ngón tay cái của bà.",
+    "grammar": {
+     "structure": "Quá khứ đơn với be, sở hữu cách",
+     "points": [
+      "pictures: tấm hình",
+      "thumb: ngón cái"
+     ]
+    }
+   },
+   {
+    "en": "My dog took a dump on the red carpet. The crowd clapped.",
+    "vi": "Con chó của tôi đi nặng ngay trên thảm đỏ. Đám đông vỗ tay.",
+    "grammar": {
+     "structure": "Quá khứ đơn, on + danh từ",
+     "points": [
+      "carpet: tấm thảm",
+      "crowd: đám đông"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We went to the dump with one chair and came home with six.",
+    "vi": "Tụi tôi ra bãi rác với một cái ghế và về nhà với sáu cái.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "chair: cái ghế",
+      "home: nhà"
+     ]
+    }
+   },
+   {
+    "en": "\"This place is a dump,\" said the raccoon. \"I'll take it.\"",
+    "vi": "“Chỗ này là bãi rác”, con gấu mèo nói. “Tôi lấy.”",
+    "grammar": {
+     "structure": "Câu trực tiếp, tương lai với will",
+     "points": [
+      "raccoon: gấu mèo",
+      "place: chỗ"
+     ]
+    }
+   },
+   {
+    "en": "Is this a photo dump, or did your camera fall down the stairs?",
+    "vi": "Đây là loạt ảnh đời thường, hay máy ảnh của bạn té cầu thang?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "camera: máy ảnh",
+      "stairs: cầu thang"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "This apartment is a dump.",
+      "vi": "Căn hộ này tồi tàn quá."
+     },
+     {
+      "speaker": "B",
+      "en": "But it has a skylight.",
+      "vi": "Nhưng nó có giếng trời mà."
+     },
+     {
+      "speaker": "A",
+      "en": "That's a hole in the ceiling.",
+      "vi": "Đó là cái lỗ trên trần nhà."
+     },
+     {
+      "speaker": "B",
+      "en": "With a view!",
+      "vi": "Có ngắm cảnh luôn!"
+     }
+    ],
+    "grammar": {
+     "structure": "Đi coi nhà thuê",
+     "points": [
+      "apartment: căn hộ",
+      "ceiling: trần nhà"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The restaurant is dirty and falling apart.",
+     "hint": "Dùng The restaurant is a total.",
+     "sampleAnswer": "The restaurant is a total dump."
+    },
+    {
+     "prompt": "She posted twenty random pictures from her trip.",
+     "hint": "Dùng She posted, of her trip.",
+     "sampleAnswer": "She posted a photo dump of her trip."
+    },
+    {
+     "prompt": "Throw that broken fridge away at the garbage site.",
+     "hint": "Dùng Take that broken fridge to.",
+     "sampleAnswer": "Take that broken fridge to the dump."
+    }
+   ],
+   "sampleSentences": [
+    "Their first house was a dump, but they fixed it up.",
+    "My September photo dump is mostly coffee and clouds."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 244,
+  "phrase": "the lowest common denominator",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ðə ˈloʊəst ˈkɑmən dɪˈnɑməˌneɪtər/",
+   "ipaTokens": [
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "lowest",
+     "ipa": "ˈloʊəst"
+    },
+    {
+     "word": "common",
+     "ipa": "ˈkɑmən"
+    },
+    {
+     "word": "denominator",
+     "ipa": "dɪˈnɑməˌneɪtər"
+    }
+   ],
+   "stressNote": "Nhấn vào lowest, common và âm hai của denominator."
+  },
+  "meanings": [
+   {
+    "vi": "Tiêu chuẩn thấp nhất, thị hiếu dễ dãi",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Mẫu số chung nhỏ nhất",
+    "register": "tiếng lóng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hai phân số khác mẫu, tìm con số nhỏ nhất chia hết cho cả hai mẫu.",
+   "usagePatterns": [
+    {
+     "pattern": "appeal to the lowest common denominator",
+     "note": "Chiều thị hiếu dễ dãi.",
+     "example": {
+      "en": "The show appeals to the lowest common denominator.",
+      "vi": "Chương trình đó chiều thị hiếu dễ dãi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, to + danh từ",
+       "points": [
+        "show: chương trình",
+        "appeals: hấp dẫn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "the lowest common denominator of + phân số",
+     "note": "Mẫu số chung nhỏ nhất.",
+     "example": {
+      "en": "Find the lowest common denominator of these fractions.",
+      "vi": "Tìm mẫu số chung nhỏ nhất của mấy phân số này.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, of + danh từ",
+       "points": [
+        "fractions: phân số",
+        "find: tìm"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Có ý chê, nghe hơi trịch thượng.",
+    "Trong lớp toán ở Mỹ cũng nói least common denominator."
+   ],
+   "commonMistakes": [
+    "Nói “the low common denominator”. Phải là so sánh nhất: lowest."
+   ],
+   "contrasts": [
+    {
+     "phrase": "common ground",
+     "difference": "Common ground là điểm chung giữa hai bên."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "mass taste",
+     "nuance": "Thị hiếu số đông."
+    },
+    {
+     "phrase": "least common denominator",
+     "nuance": "Mẫu số chung nhỏ nhất."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "high standards",
+     "nuance": "Tiêu chuẩn cao."
+    },
+    {
+     "phrase": "numerator",
+     "nuance": "Tử số."
+    }
+   ],
+   "collocations": [
+    "appeal to the lowest common denominator",
+    "aim for the lowest common denominator",
+    "find the lowest common denominator",
+    "humor for the lowest common denominator"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "lowest common denominator"
+   ],
+   "grammarNote": "Luôn dùng số ít với the."
+  },
+  "examples": [
+   {
+    "en": "Our family movie night serves the lowest common denominator, the dog.",
+    "vi": "Tối xem phim nhà tôi chiều theo thị hiếu dễ dãi nhất, là con chó.",
+    "grammar": {
+     "structure": "Hiện tại đơn, cụm đồng vị",
+     "points": [
+      "movie: phim",
+      "dog: con chó"
+     ]
+    }
+   },
+   {
+    "en": "I forgot the lowest common denominator, so half my pizza is a mystery.",
+    "vi": "Tôi quên mẫu số chung nhỏ nhất, nên nửa cái pizza thành bí ẩn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + kết quả",
+     "points": [
+      "half: một nửa",
+      "mystery: điều bí ẩn"
+     ]
+    }
+   },
+   {
+    "en": "The comedian aimed for the lowest common denominator and hit my uncle.",
+    "vi": "Diễn viên hài nhắm vào thị hiếu dễ dãi và trúng ngay chú tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "comedian: diễn viên hài",
+      "uncle: chú"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Fart jokes are the lowest common denominator. I have a book of them.",
+    "vi": "Truyện cười về đánh rắm là loại dễ dãi nhất. Tôi có cả một cuốn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, of + đại từ",
+     "points": [
+      "jokes: truyện cười",
+      "book: cuốn sách"
+     ]
+    }
+   },
+   {
+    "en": "My math teacher married the lowest common denominator, a man named Twelve.",
+    "vi": "Cô giáo dạy toán của tôi cưới mẫu số chung nhỏ nhất, một ông tên Mười Hai.",
+    "grammar": {
+     "structure": "Quá khứ đơn, cụm đồng vị",
+     "points": [
+      "teacher: giáo viên",
+      "math: toán"
+     ]
+    }
+   },
+   {
+    "en": "Is this ad for the lowest common denominator, or just for pigeons?",
+    "vi": "Quảng cáo này dành cho thị hiếu dễ dãi, hay chỉ cho bồ câu?",
+    "grammar": {
+     "structure": "Câu hỏi với be, for + danh từ",
+     "points": [
+      "ad: quảng cáo",
+      "pigeons: bồ câu"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "TV just plays to the lowest common denominator now.",
+      "vi": "Ti vi giờ chỉ chiều thị hiếu dễ dãi."
+     },
+     {
+      "speaker": "B",
+      "en": "What are you watching?",
+      "vi": "Bạn đang coi gì vậy?"
+     },
+     {
+      "speaker": "A",
+      "en": "Goat wrestling, season nine.",
+      "vi": "Đấu vật dê, mùa chín."
+     },
+     {
+      "speaker": "B",
+      "en": "Move over.",
+      "vi": "Xích qua coi."
+     }
+    ],
+    "grammar": {
+     "structure": "Trước ti vi",
+     "points": [
+      "wrestling: đấu vật",
+      "season: mùa phim"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The magazine only prints easy gossip to please everyone.",
+     "hint": "Dùng The magazine appeals to.",
+     "sampleAnswer": "The magazine appeals to the lowest common denominator."
+    },
+    {
+     "prompt": "Before adding one third and one half, find the number six.",
+     "hint": "Dùng Six is, of one third and one half.",
+     "sampleAnswer": "Six is the lowest common denominator of one third and one half."
+    },
+    {
+     "prompt": "Good teachers don't lower the lesson for the laziest students.",
+     "hint": "Dùng Good teachers don't teach to.",
+     "sampleAnswer": "Good teachers don't teach to the lowest common denominator."
+    }
+   ],
+   "sampleSentences": [
+    "He refuses to write songs for the lowest common denominator.",
+    "You need the lowest common denominator before you can add them."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 245,
+  "phrase": "you're dead meat",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/jʊr dɛd mit/",
+   "ipaTokens": [
+    {
+     "word": "you're",
+     "ipa": "jʊr"
+    },
+    {
+     "word": "dead",
+     "ipa": "dɛd"
+    },
+    {
+     "word": "meat",
+     "ipa": "mit"
+    }
+   ],
+   "stressNote": "Nhấn vào dead và meat."
+  },
+  "meanings": [
+   {
+    "vi": "Chết chắc rồi, tiêu đời rồi",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Vừa làm bể bình hoa của mẹ thì nghe tiếng chìa khoá tra vô ổ.",
+   "usagePatterns": [
+    {
+     "pattern": "you're dead meat",
+     "note": "Bạn chết chắc.",
+     "example": {
+      "en": "If Mom finds out, you're dead meat.",
+      "vi": "Mẹ mà biết là con chết chắc.",
+      "grammar": {
+       "structure": "Mệnh đề if, hiện tại đơn với be",
+       "points": [
+        "Mom: mẹ",
+        "finds: phát hiện"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "ai + be dead meat",
+     "note": "Ai tiêu đời.",
+     "example": {
+      "en": "I'm late again. I'm dead meat.",
+      "vi": "Tôi lại trễ. Tiêu đời rồi.",
+      "grammar": {
+       "structure": "Hiện tại đơn với be",
+       "points": [
+        "late: trễ",
+        "again: lại"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Giữa bạn bè, anh em là doạ vui. Nói với người lạ là lời đe doạ thật."
+   ],
+   "commonMistakes": [
+    "Nói “you're a dead meat”. Không có a: you're dead meat."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dead weight",
+     "difference": "Dead weight là gánh nặng, người vô dụng trong nhóm."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "you're toast",
+     "nuance": "Bạn tiêu rồi."
+    },
+    {
+     "phrase": "you're done for",
+     "nuance": "Bạn xong đời."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "you're safe",
+     "nuance": "Bạn an toàn."
+    },
+    {
+     "phrase": "you're off the hook",
+     "nuance": "Bạn thoát rồi."
+    }
+   ],
+   "collocations": [
+    "you're dead meat",
+    "I'm dead meat",
+    "we're dead meat",
+    "he's dead meat when she gets home"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "I'm dead meat",
+    "we're dead meat",
+    "he's dead meat",
+    "she's dead meat",
+    "they're dead meat",
+    "dead meat"
+   ],
+   "grammarNote": "Đổi chủ ngữ: I'm, he's, we're dead meat."
+  },
+  "examples": [
+   {
+    "en": "You're dead meat, said the vegan, holding a very sharp carrot.",
+    "vi": "“Mày chết chắc”, người ăn chay nói, tay cầm củ cà rốt rất nhọn.",
+    "grammar": {
+     "structure": "Câu trực tiếp, cụm V-ing",
+     "points": [
+      "vegan: người ăn chay",
+      "carrot: cà rốt"
+     ]
+    }
+   },
+   {
+    "en": "I shrank her wedding dress to fit the hamster. I'm dead meat.",
+    "vi": "Tôi giặt làm áo cưới của cô ấy co lại vừa con chuột cảnh. Tiêu đời rồi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ",
+     "points": [
+      "dress: cái áo đầm",
+      "hamster: chuột cảnh"
+     ]
+    }
+   },
+   {
+    "en": "The turkey looked at the calendar and whispered, \"We're dead meat.\"",
+    "vi": "Con gà tây nhìn tờ lịch rồi thì thầm: “Tụi mình chết chắc.”",
+    "grammar": {
+     "structure": "Quá khứ đơn, câu trực tiếp",
+     "points": [
+      "turkey: gà tây",
+      "calendar: tờ lịch"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad taught Grandma to use emojis. He's dead meat, and so is my phone.",
+    "vi": "Bố dạy bà dùng biểu tượng cảm xúc. Bố tiêu rồi, điện thoại tôi cũng vậy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, đảo ngữ so is",
+     "points": [
+      "phone: điện thoại",
+      "taught: đã dạy"
+     ]
+    }
+   },
+   {
+    "en": "If the bees learn my address, I'm dead meat with honey on top.",
+    "vi": "Nếu bầy ong biết địa chỉ của tôi, tôi chết chắc, còn được rưới mật.",
+    "grammar": {
+     "structure": "Mệnh đề if, hiện tại đơn với be",
+     "points": [
+      "address: địa chỉ",
+      "honey: mật ong"
+     ]
+    }
+   },
+   {
+    "en": "Am I dead meat, or do you always sharpen pencils like that?",
+    "vi": "Tôi chết chắc rồi, hay lúc nào bạn cũng chuốt bút chì kiểu đó?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "pencils: bút chì",
+      "sharpen: chuốt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You broke Mom's lamp! You're dead meat.",
+      "vi": "Em làm bể đèn của mẹ! Em chết chắc."
+     },
+     {
+      "speaker": "B",
+      "en": "Help me with the tape.",
+      "vi": "Giúp em dán băng keo đi."
+     },
+     {
+      "speaker": "A",
+      "en": "Why would I help?",
+      "vi": "Sao anh phải giúp?"
+     },
+     {
+      "speaker": "B",
+      "en": "I told her you did it.",
+      "vi": "Em nói với mẹ là anh làm."
+     }
+    ],
+    "grammar": {
+     "structure": "Phòng khách",
+     "points": [
+      "lamp: cái đèn",
+      "tape: băng keo"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Dad will be furious when he sees the car.",
+     "hint": "Dùng When Dad sees the car, we're.",
+     "sampleAnswer": "When Dad sees the car, we're dead meat."
+    },
+    {
+     "prompt": "If you tell anyone, you'll be in big trouble.",
+     "hint": "Dùng If you tell anyone.",
+     "sampleAnswer": "If you tell anyone, you're dead meat."
+    },
+    {
+     "prompt": "I forgot our anniversary, so I'm in trouble.",
+     "hint": "Dùng I forgot our anniversary.",
+     "sampleAnswer": "I forgot our anniversary. I'm dead meat."
+    }
+   ],
+   "sampleSentences": [
+    "Touch my sandwich and you're dead meat.",
+    "The coach saw us leave early, so we're dead meat."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 246,
+  "phrase": "watered-down",
+  "level": "C",
+  "type": "collocation",
+  "situations": [
+   "Ý kiến, đồng ý / từ chối",
+   "Ăn uống, mua sắm, du lịch"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈwɔtərd daʊn/",
+   "ipaTokens": [
+    {
+     "word": "watered",
+     "ipa": "ˈwɔtərd"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của watered và down."
+  },
+  "meanings": [
+   {
+    "vi": "Bị làm giảm nhẹ, suy yếu, mất chất",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bị pha loãng, nhạt đi",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ly nước ngọt đá tan hết, màu nhạt thếch.",
+   "usagePatterns": [
+    {
+     "pattern": "a watered-down version of + cái gì",
+     "note": "Bản đã giảm nhẹ.",
+     "example": {
+      "en": "This is a watered-down version of the plan.",
+      "vi": "Đây là bản đã giảm nhẹ của kế hoạch.",
+      "grammar": {
+       "structure": "Hiện tại đơn với be, of + danh từ",
+       "points": [
+        "version: phiên bản",
+        "plan: kế hoạch"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "watered-down + đồ uống",
+     "note": "Bị pha loãng.",
+     "example": {
+      "en": "They serve watered-down juice.",
+      "vi": "Họ bán nước trái cây pha loãng.",
+      "grammar": {
+       "structure": "Hiện tại đơn, tính từ trước danh từ",
+       "points": [
+        "juice: nước trái cây",
+        "serve: phục vụ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Có ý chê: bớt mạnh, bớt hay so với bản gốc.",
+    "Đứng sau be thì thường viết rời: the soda is watered down."
+   ],
+   "commonMistakes": [
+    "Nói “a water-down drink”. Đúng là watered-down."
+   ],
+   "contrasts": [
+    {
+     "phrase": "water the plants",
+     "difference": "Water một mình là tưới cây."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "weakened",
+     "nuance": "Bị làm yếu đi."
+    },
+    {
+     "phrase": "diluted",
+     "nuance": "Bị pha loãng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "full strength",
+     "nuance": "Nguyên sức mạnh."
+    },
+    {
+     "phrase": "concentrated",
+     "nuance": "Đậm đặc."
+    }
+   ],
+   "collocations": [
+    "a watered-down version",
+    "watered-down coffee",
+    "watered-down rules",
+    "the drink was watered down"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "watered down",
+    "watering down",
+    "water down",
+    "watered it down"
+   ],
+   "grammarNote": "Có gạch nối khi đứng trước danh từ."
+  },
+  "examples": [
+   {
+    "en": "The pirate movie was watered down. The pirates asked nicely.",
+    "vi": "Bộ phim cướp biển bị giảm nhẹ. Bọn cướp hỏi xin rất lịch sự.",
+    "grammar": {
+     "structure": "Bị động quá khứ đơn, quá khứ đơn",
+     "points": [
+      "pirates: cướp biển",
+      "nicely: lịch sự"
+     ]
+    }
+   },
+   {
+    "en": "This coffee is so watered down that my fish moved in.",
+    "vi": "Cà phê này loãng tới mức con cá của tôi dọn vô ở.",
+    "grammar": {
+     "structure": "So + tính từ + that, quá khứ đơn",
+     "points": [
+      "coffee: cà phê",
+      "fish: con cá"
+     ]
+    }
+   },
+   {
+    "en": "I told Mom a watered-down version, without the tiger or the helicopter.",
+    "vi": "Tôi kể mẹ nghe bản giảm nhẹ, không có con cọp hay chiếc trực thăng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, without + danh từ",
+     "points": [
+      "tiger: con cọp",
+      "helicopter: trực thăng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The cheap gym sells watered-down water. We're still studying it.",
+    "vi": "Phòng gym rẻ tiền bán nước lọc pha loãng. Tụi tôi còn đang nghiên cứu.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hiện tại tiếp diễn",
+     "points": [
+      "cheap: rẻ",
+      "gym: phòng gym"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa gave a watered-down speech, mostly because of the sprinklers.",
+    "vi": "Ông đọc bài phát biểu bị nhạt đi, chủ yếu vì vòi tưới cỏ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, because of + danh từ",
+     "points": [
+      "speech: bài phát biểu",
+      "sprinklers: vòi tưới"
+     ]
+    }
+   },
+   {
+    "en": "Is the soup watered down, or did the snowman cook tonight?",
+    "vi": "Súp bị pha loãng, hay tối nay người tuyết nấu ăn?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "soup: súp",
+      "cook: nấu ăn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "This lemonade is really watered down.",
+      "vi": "Ly nước chanh này loãng ghê."
+     },
+     {
+      "speaker": "B",
+      "en": "Mine has a frog in it.",
+      "vi": "Ly tôi có con ếch."
+     },
+     {
+      "speaker": "A",
+      "en": "Did they fill it from the pond?",
+      "vi": "Họ múc nước ao hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "The sign does say \"fresh.\"",
+      "vi": "Bảng có ghi “tươi” mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Quán nước",
+     "points": [
+      "lemonade: nước chanh",
+      "pond: cái ao"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The final law was much weaker than the first draft.",
+     "hint": "Dùng The final law was, of the first draft.",
+     "sampleAnswer": "The final law was a watered-down version of the first draft."
+    },
+    {
+     "prompt": "The bar adds too much water to its drinks.",
+     "hint": "Dùng The bar sells.",
+     "sampleAnswer": "The bar sells watered-down drinks."
+    },
+    {
+     "prompt": "The editor made my article less strong.",
+     "hint": "Dùng My article was, by the editor.",
+     "sampleAnswer": "My article was watered down by the editor."
+    }
+   ],
+   "sampleSentences": [
+    "The remake feels like a watered-down copy of the original.",
+    "By the time I drank it, my iced tea was watered down."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 247,
+  "phrase": "deliver the goods",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/dɪˈlɪvər ðə ɡʊdz/",
+   "ipaTokens": [
+    {
+     "word": "deliver",
+     "ipa": "dɪˈlɪvər"
+    },
+    {
+     "word": "the",
+     "ipa": "ðə"
+    },
+    {
+     "word": "goods",
+     "ipa": "ɡʊdz"
+    }
+   ],
+   "stressNote": "Nhấn vào âm hai của deliver và goods."
+  },
+  "meanings": [
+   {
+    "vi": "Đáp ứng kỳ vọng, hoàn thành tốt nhiệm vụ",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Giao hàng",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Xe tải lùi vào kho, thùng hàng lần lượt chuyển xuống.",
+   "usagePatterns": [
+    {
+     "pattern": "ai, cái gì + deliver the goods",
+     "note": "Làm được như mong đợi.",
+     "example": {
+      "en": "The new chef really delivers the goods.",
+      "vi": "Đầu bếp mới làm đúng như mong đợi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, trạng từ really",
+       "points": [
+        "chef: đầu bếp",
+        "new: mới"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "fail to deliver the goods",
+     "note": "Không làm được.",
+     "example": {
+      "en": "The sequel failed to deliver the goods.",
+      "vi": "Phần phim tiếp theo không như mong đợi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, fail to + động từ",
+       "points": [
+        "sequel: phần tiếp theo",
+        "failed: đã thất bại"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "deliver the goods to + nơi",
+     "note": "Giao hàng tới.",
+     "example": {
+      "en": "They deliver the goods to our door.",
+      "vi": "Họ giao hàng tới tận cửa.",
+      "grammar": {
+       "structure": "Hiện tại đơn, to + danh từ",
+       "points": [
+        "door: cửa",
+        "our: của chúng tôi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dạng ngắn gọn chỉ còn deliver: he always delivers.",
+    "Goods là hàng hoá, luôn số nhiều."
+   ],
+   "commonMistakes": [
+    "Nói “deliver the good”. Goods luôn có s."
+   ],
+   "contrasts": [
+    {
+     "phrase": "the good",
+     "difference": "The good là điều tốt, cái thiện."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "come through",
+     "nuance": "Làm được việc khi cần."
+    },
+    {
+     "phrase": "drop off the order",
+     "nuance": "Giao đơn hàng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "let everyone down",
+     "nuance": "Làm mọi người thất vọng."
+    },
+    {
+     "phrase": "pick up the goods",
+     "nuance": "Tới lấy hàng."
+    }
+   ],
+   "collocations": [
+    "always deliver the goods",
+    "fail to deliver the goods",
+    "deliver the goods on time",
+    "can she deliver the goods"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "delivers the goods",
+    "delivered the goods",
+    "delivering the goods"
+   ],
+   "grammarNote": "Chia ở deliver: delivers, delivered, delivering."
+  },
+  "examples": [
+   {
+    "en": "The stork delivered the goods, and now nobody sleeps.",
+    "vi": "Con cò đã giao hàng, và giờ không ai ngủ được.",
+    "grammar": {
+     "structure": "Quá khứ đơn, đại từ nobody",
+     "points": [
+      "stork: con cò",
+      "sleeps: ngủ"
+     ]
+    }
+   },
+   {
+    "en": "Grandma promised a loud wedding toast, and she delivered the goods.",
+    "vi": "Bà hứa phát biểu thật to ở đám cưới, và bà làm đúng như vậy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "toast: lời chúc rượu",
+      "loud: to"
+     ]
+    }
+   },
+   {
+    "en": "The pizza guy delivered the goods, then stayed for the divorce.",
+    "vi": "Anh giao pizza giao hàng xong rồi ở lại coi vụ ly hôn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + danh từ",
+     "points": [
+      "stayed: đã ở lại",
+      "divorce: ly hôn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My alarm clock never delivers the goods. It snores with me.",
+    "vi": "Đồng hồ báo thức của tôi chẳng bao giờ được việc. Nó ngáy chung với tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, trạng từ never",
+     "points": [
+      "alarm: báo thức",
+      "snores: ngáy"
+     ]
+    }
+   },
+   {
+    "en": "The rain dancer delivered the goods. Sadly, it was an indoor show.",
+    "vi": "Người múa cầu mưa làm được việc. Tiếc là buổi diễn trong nhà.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ đầu câu",
+     "points": [
+      "dancer: vũ công",
+      "indoor: trong nhà"
+     ]
+    }
+   },
+   {
+    "en": "Can this blender deliver the goods, or is it just loud?",
+    "vi": "Cái máy xay này có được việc không, hay chỉ ồn thôi?",
+    "grammar": {
+     "structure": "Câu hỏi với can, or + câu hỏi",
+     "points": [
+      "blender: máy xay",
+      "just: chỉ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Our new goalie always delivers the goods.",
+      "vi": "Thủ môn mới của mình lúc nào cũng được việc."
+     },
+     {
+      "speaker": "B",
+      "en": "He saves every shot?",
+      "vi": "Cậu ấy bắt được mọi cú sút hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "No, he brings every snack.",
+      "vi": "Không, cậu ấy đem đủ loại đồ ăn vặt."
+     },
+     {
+      "speaker": "B",
+      "en": "Best player ever.",
+      "vi": "Cầu thủ số một."
+     }
+    ],
+    "grammar": {
+     "structure": "Trước trận đấu",
+     "points": [
+      "goalie: thủ môn",
+      "snack: đồ ăn vặt"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The singer gave the audience exactly what they wanted.",
+     "hint": "Dùng The singer.",
+     "sampleAnswer": "The singer delivered the goods."
+    },
+    {
+     "prompt": "He talks big, but he never does what he promises.",
+     "hint": "Dùng He talks big, but he never.",
+     "sampleAnswer": "He talks big, but he never delivers the goods."
+    },
+    {
+     "prompt": "The truck will bring the products on Monday.",
+     "hint": "Dùng The truck will, on Monday.",
+     "sampleAnswer": "The truck will deliver the goods on Monday."
+    }
+   ],
+   "sampleSentences": [
+    "Under pressure, she can always deliver the goods.",
+    "The driver needs a signature before he can deliver the goods."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 248,
+  "phrase": "dabble in",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈdæbəl ɪn/",
+   "ipaTokens": [
+    {
+     "word": "dabble",
+     "ipa": "ˈdæbəl"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của dabble."
+  },
+  "meanings": [
+   {
+    "vi": "Thử sức, tập tành cho vui",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Nhúng ngón chân xuống nước, khuấy vài cái, chưa hề bơi.",
+   "usagePatterns": [
+    {
+     "pattern": "dabble in + môn, lĩnh vực",
+     "note": "Tập tành.",
+     "example": {
+      "en": "I dabble in painting.",
+      "vi": "Tôi tập tành vẽ tranh cho vui.",
+      "grammar": {
+       "structure": "Hiện tại đơn, in + V-ing",
+       "points": [
+        "painting: việc vẽ tranh",
+        "in: trong"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nói về mình thì khiêm tốn. Nói về người khác có thể là chê không nghiêm túc."
+   ],
+   "commonMistakes": [
+    "Nói “dabble on photography”. Giới từ là in: dabble in photography."
+   ],
+   "contrasts": [
+    {
+     "phrase": "double",
+     "difference": "Double là gấp đôi, viết và đọc khác."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "play around with",
+     "nuance": "Vọc thử."
+    },
+    {
+     "phrase": "try your hand at",
+     "nuance": "Thử sức với."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "specialize in",
+     "nuance": "Chuyên về."
+    },
+    {
+     "phrase": "master",
+     "nuance": "Tinh thông."
+    }
+   ],
+   "collocations": [
+    "dabble in photography",
+    "dabble in stocks",
+    "dabbled in acting",
+    "dabble in magic"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "dabbles in",
+    "dabbled in",
+    "dabbling in"
+   ],
+   "grammarNote": "Dabble chia đều: dabbled, dabbling."
+  },
+  "examples": [
+   {
+    "en": "My dentist dabbles in jazz, so my fillings hum on Fridays.",
+    "vi": "Nha sĩ của tôi tập tành chơi jazz, nên răng trám của tôi ngân nga mỗi thứ sáu.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so + kết quả",
+     "points": [
+      "dentist: nha sĩ",
+      "hum: ngân nga"
+     ]
+    }
+   },
+   {
+    "en": "I dabbled in knitting. We don't talk about the eleven-armed sweater.",
+    "vi": "Tôi từng tập tành đan len. Đừng ai nhắc cái áo mười một tay.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn phủ định",
+     "points": [
+      "knitting: việc đan len",
+      "sweater: áo len"
+     ]
+    }
+   },
+   {
+    "en": "The cat dabbles in science, mostly gravity, mostly with my mugs.",
+    "vi": "Con mèo tập tành làm khoa học, chủ yếu về trọng lực, chủ yếu với ly của tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "science: khoa học",
+      "gravity: trọng lực"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Uncle Ray dabbled in magic until the rabbit filed a complaint.",
+    "vi": "Chú Ray tập tành ảo thuật cho tới khi con thỏ nộp đơn khiếu nại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề until",
+     "points": [
+      "rabbit: con thỏ",
+      "complaint: đơn khiếu nại"
+     ]
+    }
+   },
+   {
+    "en": "She dabbles in cooking the way storms dabble in roofs.",
+    "vi": "Cô ấy tập tành nấu ăn giống như bão tập tành với mái nhà.",
+    "grammar": {
+     "structure": "Hiện tại đơn, the way + mệnh đề",
+     "points": [
+      "storms: cơn bão",
+      "roofs: mái nhà"
+     ]
+    }
+   },
+   {
+    "en": "Do you dabble in haircuts, or was the dog always bald?",
+    "vi": "Bạn tập tành cắt tóc hả, hay con chó xưa giờ vẫn trọc?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, or + câu hỏi",
+     "points": [
+      "haircuts: việc cắt tóc",
+      "bald: trọc"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người mới quen",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "What are your hobbies?",
+      "vi": "Sở thích của bạn là gì?"
+     },
+     {
+      "speaker": "B",
+      "en": "I dabble in pottery.",
+      "vi": "Tôi tập tành làm gốm."
+     },
+     {
+      "speaker": "A",
+      "en": "Nice! And before that?",
+      "vi": "Hay quá! Còn trước đó?"
+     },
+     {
+      "speaker": "B",
+      "en": "Crime. The clay is calmer.",
+      "vi": "Phạm tội. Đất sét yên bình hơn."
+     }
+    ],
+    "grammar": {
+     "structure": "Bữa tiệc",
+     "points": [
+      "hobbies: sở thích",
+      "crime: tội phạm"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She takes photos sometimes, just for fun.",
+     "hint": "Dùng She, photography.",
+     "sampleAnswer": "She dabbles in photography."
+    },
+    {
+     "prompt": "In college, he tried acting for a short time.",
+     "hint": "Dùng In college, he.",
+     "sampleAnswer": "In college, he dabbled in acting."
+    },
+    {
+     "prompt": "I play with stocks a little, but it isn't my job.",
+     "hint": "Dùng I, but it isn't my job.",
+     "sampleAnswer": "I dabble in stocks, but it isn't my job."
+    }
+   ],
+   "sampleSentences": [
+    "My father dabbled in poetry when he was young.",
+    "He's been dabbling in web design since last year."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 249,
+  "phrase": "don't knock it 'til you try it",
+  "level": "C",
+  "type": "other",
+  "situations": [
+   "Ý kiến, đồng ý / từ chối",
+   "Khen, chê, an ủi, khuyên"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/doʊnt nɑk ɪt tɪl ju traɪ ɪt/",
+   "ipaTokens": [
+    {
+     "word": "don't",
+     "ipa": "doʊnt"
+    },
+    {
+     "word": "knock",
+     "ipa": "nɑk"
+    },
+    {
+     "word": "it",
+     "ipa": "ɪt"
+    },
+    {
+     "word": "til",
+     "ipa": "tɪl"
+    },
+    {
+     "word": "you",
+     "ipa": "ju"
+    },
+    {
+     "word": "try",
+     "ipa": "traɪ"
+    },
+    {
+     "word": "it",
+     "ipa": "ɪt"
+    }
+   ],
+   "stressNote": "Nhấn vào knock và try."
+  },
+  "meanings": [
+   {
+    "vi": "Đừng vội chê khi chưa thử",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đứa nhỏ nhăn mặt nhìn trái sầu riêng, chưa cắn miếng nào đã lắc đầu.",
+   "usagePatterns": [
+    {
+     "pattern": "don't knock it 'til you try it",
+     "note": "Đừng chê khi chưa thử.",
+     "example": {
+      "en": "Pineapple pizza? Don't knock it 'til you try it.",
+      "vi": "Pizza thơm hả? Chưa thử thì đừng chê.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định, mệnh đề until",
+       "points": [
+        "pineapple: trái thơm",
+        "try: thử"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "don't knock + thứ gì",
+     "note": "Đừng chê.",
+     "example": {
+      "en": "Don't knock my music.",
+      "vi": "Đừng chê nhạc của tôi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định",
+       "points": [
+        "music: âm nhạc",
+        "my: của tôi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Knock ở đây là chê bai. Cũng nói 'til you've tried it."
+   ],
+   "commonMistakes": [
+    "Hiểu knock là gõ cửa. Ở đây knock là chê."
+   ],
+   "contrasts": [
+    {
+     "phrase": "knock on wood",
+     "difference": "Knock on wood là gõ gỗ trừ xui."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "give it a chance",
+     "nuance": "Cho nó một cơ hội."
+    },
+    {
+     "phrase": "try it first",
+     "nuance": "Thử trước đã."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "trust me, skip it",
+     "nuance": "Tin tôi, bỏ qua đi."
+    },
+    {
+     "phrase": "it's not worth trying",
+     "nuance": "Không đáng thử."
+    }
+   ],
+   "collocations": [
+    "hey, don't knock it 'til you try it",
+    "don't knock it 'til you've tried it",
+    "don't knock my cooking"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "don't knock it 'til you've tried it",
+    "don't knock it until you try it",
+    "don't knock it until you've tried it",
+    "knock it 'til you try it",
+    "don't knock",
+    "knock it until you've tried it"
+   ],
+   "grammarNote": "'Til là dạng rút của until, viết until cũng đúng."
+  },
+  "examples": [
+   {
+    "en": "Ketchup on ice cream? Don't knock it 'til you try it alone.",
+    "vi": "Kem rưới tương cà? Đừng chê khi chưa thử một mình.",
+    "grammar": {
+     "structure": "Câu hỏi rút gọn, câu mệnh lệnh phủ định",
+     "points": [
+      "ketchup: tương cà",
+      "alone: một mình"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa sleeps in the bathtub. He says don't knock it 'til you try it.",
+    "vi": "Ông ngủ trong bồn tắm. Ông nói chưa thử thì đừng chê.",
+    "grammar": {
+     "structure": "Hiện tại đơn, in + danh từ",
+     "points": [
+      "bathtub: bồn tắm",
+      "sleeps: ngủ"
+     ]
+    }
+   },
+   {
+    "en": "\"Don't knock it 'til you try it,\" said the worm to the fancy chef.",
+    "vi": "“Chưa thử thì đừng chê”, con giun nói với ông đầu bếp sang trọng.",
+    "grammar": {
+     "structure": "Câu trực tiếp, quá khứ đơn",
+     "points": [
+      "worm: con giun",
+      "fancy: sang trọng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I wear my backpack to bed. Don't knock it 'til you try it.",
+    "vi": "Tôi đeo ba lô đi ngủ. Chưa thử thì đừng chê.",
+    "grammar": {
+     "structure": "Hiện tại đơn, câu mệnh lệnh phủ định",
+     "points": [
+      "backpack: ba lô",
+      "bed: giường"
+     ]
+    }
+   },
+   {
+    "en": "Marrying a clown has perks. Don't knock it 'til you try it, Linda.",
+    "vi": "Cưới chú hề có cái lợi. Chưa thử thì đừng chê, Linda.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ, câu mệnh lệnh phủ định",
+     "points": [
+      "clown: chú hề",
+      "perks: cái lợi"
+     ]
+    }
+   },
+   {
+    "en": "Is soup in a shoe really that bad, or should I not knock it until I try it?",
+    "vi": "Súp đựng trong giày tệ vậy sao, hay tôi chưa thử thì đừng chê?",
+    "grammar": {
+     "structure": "Câu hỏi với be, câu hỏi với should",
+     "points": [
+      "soup: súp",
+      "shoe: chiếc giày"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Are you eating a cricket?",
+      "vi": "Bạn đang ăn con dế hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "Don't knock it 'til you try it.",
+      "vi": "Chưa thử thì đừng chê."
+     },
+     {
+      "speaker": "A",
+      "en": "OK. Hey, it's crunchy!",
+      "vi": "Được. Ê, giòn ghê!"
+     },
+     {
+      "speaker": "B",
+      "en": "Yours was a button.",
+      "vi": "Cái bạn ăn là cái nút áo."
+     }
+    ],
+    "grammar": {
+     "structure": "Chợ đêm",
+     "points": [
+      "cricket: con dế",
+      "crunchy: giòn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "You haven't tasted it, so don't say it's bad.",
+     "hint": "Dùng You haven't tasted it, so.",
+     "sampleAnswer": "You haven't tasted it, so don't knock it 'til you try it."
+    },
+    {
+     "prompt": "Cold showers sound awful, but try one before you judge.",
+     "hint": "Dùng Cold showers sound awful, but.",
+     "sampleAnswer": "Cold showers sound awful, but don't knock it 'til you've tried it."
+    },
+    {
+     "prompt": "Stop criticizing my hobby.",
+     "hint": "Dùng Hey.",
+     "sampleAnswer": "Hey, don't knock my hobby."
+    }
+   ],
+   "sampleSentences": [
+    "Peanut butter on a burger is great, so don't knock it 'til you try it.",
+    "My dad always says don't knock it 'til you try it."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 250,
+  "phrase": "to be dense about something",
+  "level": "C",
+  "type": "slang",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Nói về người khác"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tu bi dɛns əˈbaʊt ˈsʌmθɪŋ/",
+   "ipaTokens": [
+    {
+     "word": "to",
+     "ipa": "tu"
+    },
+    {
+     "word": "be",
+     "ipa": "bi"
+    },
+    {
+     "word": "dense",
+     "ipa": "dɛns"
+    },
+    {
+     "word": "about",
+     "ipa": "əˈbaʊt"
+    },
+    {
+     "word": "something",
+     "ipa": "ˈsʌmθɪŋ"
+    }
+   ],
+   "stressNote": "Nhấn vào dense."
+  },
+  "meanings": [
+   {
+    "vi": "Chậm hiểu, chậm tiêu về điều gì đó",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Người ta nháy mắt ba lần, đá chân dưới gầm bàn, vẫn hỏi “gì vậy?”.",
+   "usagePatterns": [
+    {
+     "pattern": "be dense about + chuyện gì",
+     "note": "Chậm hiểu về.",
+     "example": {
+      "en": "He's so dense about love.",
+      "vi": "Anh ấy chậm hiểu chuyện tình cảm ghê.",
+      "grammar": {
+       "structure": "Hiện tại đơn với be, about + danh từ",
+       "points": [
+        "love: tình yêu",
+        "so: quá"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be so dense",
+     "note": "Chậm tiêu quá.",
+     "example": {
+      "en": "Sorry, I'm being dense.",
+      "vi": "Xin lỗi, tôi đang chậm hiểu quá.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn với be",
+       "points": [
+        "sorry: xin lỗi",
+        "being: đang"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Tự nói về mình thì nhẹ nhàng. Nói người khác thì khá nặng."
+   ],
+   "commonMistakes": [
+    "Nói “he is dense of it”. Giới từ là about: dense about it."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dense fog",
+     "difference": "Dense fog là sương mù dày đặc."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "slow to catch on",
+     "nuance": "Chậm hiểu."
+    },
+    {
+     "phrase": "clueless about",
+     "nuance": "Mù tịt về."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "sharp",
+     "nuance": "Nhạy bén."
+    },
+    {
+     "phrase": "quick to catch on",
+     "nuance": "Hiểu nhanh."
+    }
+   ],
+   "collocations": [
+    "dense about women",
+    "don't be so dense",
+    "I'm being dense",
+    "a little dense about money"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "be dense about",
+    "is dense about",
+    "are dense about",
+    "was dense about",
+    "dense about",
+    "being dense",
+    "so dense",
+    "be dense",
+    "bit dense"
+   ],
+   "grammarNote": "So sánh: denser, densest."
+  },
+  "examples": [
+   {
+    "en": "She sent him forty hearts. He's dense about hints, so he called a doctor.",
+    "vi": "Cô ấy gửi bốn mươi trái tim. Anh ta chậm hiểu, nên gọi bác sĩ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + kết quả",
+     "points": [
+      "hearts: trái tim",
+      "hints: ám chỉ"
+     ]
+    }
+   },
+   {
+    "en": "My dog is dense about doors. He bows to every window.",
+    "vi": "Con chó của tôi chậm hiểu về cửa. Nó cúi chào từng cái cửa sổ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, every + danh từ",
+     "points": [
+      "doors: cánh cửa",
+      "window: cửa sổ"
+     ]
+    }
+   },
+   {
+    "en": "Grandma's fruitcake is dense, and so am I for eating it.",
+    "vi": "Bánh trái cây của bà đặc quánh, còn tôi thì đần vì đã ăn nó.",
+    "grammar": {
+     "structure": "Hiện tại đơn với be, đảo ngữ so am I",
+     "points": [
+      "fruitcake: bánh trái cây",
+      "eating: việc ăn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I was dense about the surprise party until I sat on a guest.",
+    "vi": "Tôi chậm hiểu vụ tiệc bất ngờ cho tới khi ngồi lên một vị khách.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề until",
+     "points": [
+      "surprise: bất ngờ",
+      "guest: vị khách"
+     ]
+    }
+   },
+   {
+    "en": "The scarecrow is dense about jokes. It's all straw up there.",
+    "vi": "Con bù nhìn chậm hiểu chuyện cười. Trên đầu toàn là rơm.",
+    "grammar": {
+     "structure": "Hiện tại đơn với be, about + danh từ",
+     "points": [
+      "jokes: chuyện cười",
+      "straw: rơm"
+     ]
+    }
+   },
+   {
+    "en": "Am I being dense, or is this menu just a mirror?",
+    "vi": "Tôi chậm hiểu, hay cái thực đơn này chỉ là tấm gương?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn với be, or + câu hỏi",
+     "points": [
+      "menu: thực đơn",
+      "mirror: tấm gương"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The barista wrote her number on my cup.",
+      "vi": "Cô pha cà phê viết số điện thoại lên ly của tôi."
+     },
+     {
+      "speaker": "B",
+      "en": "Did you call her?",
+      "vi": "Bạn gọi chưa?"
+     },
+     {
+      "speaker": "A",
+      "en": "No, I told her my name isn't a number.",
+      "vi": "Chưa, tôi nói tên tôi đâu phải là số."
+     },
+     {
+      "speaker": "B",
+      "en": "How can you be so dense?",
+      "vi": "Sao bạn chậm tiêu dữ vậy?"
+     }
+    ],
+    "grammar": {
+     "structure": "Quán cà phê",
+     "points": [
+      "barista: người pha cà phê",
+      "cup: cái ly"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He never understands when people are flirting.",
+     "hint": "Dùng He, flirting.",
+     "sampleAnswer": "He is dense about flirting."
+    },
+    {
+     "prompt": "I'm sorry, I'm slow today. What did you mean?",
+     "hint": "Dùng I'm sorry, I'm. What did you mean?",
+     "sampleAnswer": "I'm sorry, I'm being dense. What did you mean?"
+    },
+    {
+     "prompt": "Don't be stupid, because the answer is obvious.",
+     "hint": "Dùng Don't, because the answer is obvious.",
+     "sampleAnswer": "Don't be so dense, because the answer is obvious."
+    }
+   ],
+   "sampleSentences": [
+    "I don't mean to be dense about it, but how does this app work?",
+    "My brother is a genius at math but dense about people."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 251,
+  "phrase": "bragging rights",
+  "level": "C",
+  "type": "collocation",
+  "situations": [
+   "Thành công, thất bại, may rủi",
+   "Đi chơi, hẹn hò, giải trí"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈbræɡɪŋ raɪts/",
+   "ipaTokens": [
+    {
+     "word": "bragging",
+     "ipa": "ˈbræɡɪŋ"
+    },
+    {
+     "word": "rights",
+     "ipa": "raɪts"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của bragging."
+  },
+  "meanings": [
+   {
+    "vi": "Quyền được khoe khoang, tự hào",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Thắng ván cờ xong, cả năm nhắc lại mỗi bữa cơm.",
+   "usagePatterns": [
+    {
+     "pattern": "get, have, win bragging rights",
+     "note": "Được quyền khoe.",
+     "example": {
+      "en": "The winner gets bragging rights.",
+      "vi": "Người thắng được quyền khoe.",
+      "grammar": {
+       "structure": "Hiện tại đơn",
+       "points": [
+        "winner: người thắng",
+        "gets: được"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "bragging rights over + ai",
+     "note": "Có quyền khoe với.",
+     "example": {
+      "en": "We have bragging rights over our neighbors.",
+      "vi": "Tụi tôi có quyền khoe với hàng xóm.",
+      "grammar": {
+       "structure": "Hiện tại đơn, over + danh từ",
+       "points": [
+        "neighbors: hàng xóm",
+        "have: có"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nói vui, thường khi phần thưởng chẳng có gì ngoài danh tiếng."
+   ],
+   "commonMistakes": [
+    "Nói “bragging right”. Luôn số nhiều: rights."
+   ],
+   "contrasts": [
+    {
+     "phrase": "right to brag",
+     "difference": "A right to brag cũng hiểu được nhưng ít gọn hơn."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "something to boast about",
+     "nuance": "Điều đáng khoe."
+    },
+    {
+     "phrase": "glory",
+     "nuance": "Vinh quang."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "shame",
+     "nuance": "Nỗi xấu hổ."
+    },
+    {
+     "phrase": "a quiet win",
+     "nuance": "Chiến thắng âm thầm."
+    }
+   ],
+   "collocations": [
+    "win bragging rights",
+    "family bragging rights",
+    "bragging rights for a year",
+    "play for bragging rights"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Luôn số nhiều, không có a."
+  },
+  "examples": [
+   {
+    "en": "I beat a toddler at chess. Bragging rights last forever.",
+    "vi": "Tôi thắng cờ một đứa bé. Quyền khoe khoang này tồn tại mãi mãi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "chess: cờ vua",
+      "forever: mãi mãi"
+     ]
+    }
+   },
+   {
+    "en": "The turtles raced for bragging rights. The winner arrives Thursday.",
+    "vi": "Mấy con rùa đua để giành quyền khoe. Thứ năm con thắng cuộc mới về.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn chỉ lịch trình",
+     "points": [
+      "turtles: con rùa",
+      "Thursday: thứ năm"
+     ]
+    }
+   },
+   {
+    "en": "My aunt has bragging rights for the longest voicemail in Ohio.",
+    "vi": "Dì tôi có quyền khoe hộp thư thoại dài nhất Ohio.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so sánh nhất",
+     "points": [
+      "aunt: dì",
+      "longest: dài nhất"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We ate ninety hot dogs for bragging rights and a free ambulance.",
+    "vi": "Tụi tôi ăn chín mươi cái xúc xích để được khoe và được xe cứu thương miễn phí.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + danh từ",
+     "points": [
+      "ambulance: xe cứu thương",
+      "free: miễn phí"
+     ]
+    }
+   },
+   {
+    "en": "The two ghosts still fight over bragging rights for the scariest cough.",
+    "vi": "Hai con ma vẫn giành nhau quyền khoe tiếng ho đáng sợ nhất.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so sánh nhất",
+     "points": [
+      "ghosts: con ma",
+      "cough: tiếng ho"
+     ]
+    }
+   },
+   {
+    "en": "What do I get besides bragging rights and this wet medal?",
+    "vi": "Tôi được gì ngoài quyền khoe và cái huy chương ướt này?",
+    "grammar": {
+     "structure": "Câu hỏi với what, besides + danh từ",
+     "points": [
+      "medal: huy chương",
+      "wet: ướt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I won! What's my prize?",
+      "vi": "Em thắng rồi! Phần thưởng là gì?"
+     },
+     {
+      "speaker": "B",
+      "en": "Bragging rights.",
+      "vi": "Quyền được khoe."
+     },
+     {
+      "speaker": "A",
+      "en": "Who can I tell?",
+      "vi": "Em khoe với ai được?"
+     },
+     {
+      "speaker": "B",
+      "en": "Nobody. You cheated at cards with your mom.",
+      "vi": "Không ai hết. Em chơi bài gian với mẹ mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Chơi bài",
+     "points": [
+      "cards: bài",
+      "prize: phần thưởng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The winning team can boast about it all year.",
+     "hint": "Dùng The winning team gets, for the year.",
+     "sampleAnswer": "The winning team gets bragging rights for the year."
+    },
+    {
+     "prompt": "There's no money, and we only play for pride.",
+     "hint": "Dùng There's no money, so we play for.",
+     "sampleAnswer": "There's no money, so we play for bragging rights."
+    },
+    {
+     "prompt": "She finished first, so she can show off to her brothers.",
+     "hint": "Dùng She finished first, so she has, over her brothers.",
+     "sampleAnswer": "She finished first, so she has bragging rights over her brothers."
+    }
+   ],
+   "sampleSentences": [
+    "Our school won the game and took home the bragging rights.",
+    "Being the first customer comes with bragging rights."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

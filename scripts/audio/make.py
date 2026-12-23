@@ -77,6 +77,7 @@ SPOKEN = [
     (r"\bflights use\b", "flights yooze"),
     (r"\bbest friend lives\b", "best friend livs"),
     (r"\bcorrespondent is live\b", "correspondent is lyve"),
+    (r"\bShe read from a selection\b", "She red from a selection"),
     (r"24/7", "twenty-four seven"),
     (r"\bmovie/game\b", "movie, or a game"),
     (r"\bsomething/somebody\b", "something, or somebody"),

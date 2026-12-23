@@ -255,6 +255,8 @@ for (const w of [
   'snuck',
   'ands',
   'se',
+  'cozying',
+  'cozied',
   'weirded',
   'weirding',
 ])

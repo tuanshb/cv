@@ -1,0 +1,1522 @@
+[
+ {
+  "id": 2001,
+  "word": "include",
+  "ipa": "ɪnˈkluːd",
+  "level": "A1",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “in-KLOOD”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "gồm có, tính cả",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hộp cơm mở nắp: cơm, trứng, rau, trái cây xếp gọn",
+     "prompt": "An open lunchbox with neat rice, egg, greens and fruit"
+    },
+    "examples": [
+     {
+      "collocation": "includes breakfast",
+      "collocationVi": "gồm cả bữa sáng, tính cả bữa sáng",
+      "en": "The room rate includes breakfast.",
+      "vi": "Giá phòng gồm cả bữa sáng.",
+      "grammar": {
+       "structure": "include + danh từ",
+       "points": [
+        "includes thêm s",
+        "breakfast không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "is tip included",
+      "collocationVi": "đã tính tiền boa chưa, có tính tiền boa chưa",
+      "en": "Is tip included in the bill?",
+      "vi": "Hóa đơn đã tính tiền boa chưa?",
+      "grammar": {
+       "structure": "be included in + danh từ",
+       "points": [
+        "is + V3 là bị động",
+        "câu hỏi ở nhà hàng"
+       ]
+      }
+     },
+     {
+      "collocation": "include me",
+      "collocationVi": "tính cả tôi, tính tôi vào",
+      "en": "Don't include me in your plans.",
+      "vi": "Đừng tính tôi vào kế hoạch của bạn.",
+      "grammar": {
+       "structure": "include + người + in",
+       "points": [
+        "don't + V",
+        "me là tân ngữ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Include kể một phần. Consist of kể đủ mọi thành phần."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "contain",
+      "nuance": "chứa",
+      "en": "The box contains old photos.",
+      "vi": "Cái hộp chứa ảnh cũ."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "exclude",
+      "nuance": "loại trừ",
+      "en": "The price excludes tax.",
+      "vi": "Giá này chưa gồm thuế."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Nhóm có bốn trẻ em.",
+      "hint": "the group, four children, hiện tại đơn",
+      "sampleAnswer": "The group includes four children.",
+      "alsoCorrect": [
+       "The group includes four kids."
+      ]
+     },
+     {
+      "promptVi": "Thuế đã được tính vào.",
+      "hint": "tax, bị động, hiện tại",
+      "sampleAnswer": "Tax is included.",
+      "alsoCorrect": [
+       "The tax is included."
+      ]
+     },
+     {
+      "promptVi": "Họ có mời cả bạn không?",
+      "hint": "did they, you",
+      "sampleAnswer": "Did they include you?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "including",
+    "partOfSpeech": "giới từ",
+    "meaningVi": "bao gồm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "includes",
+   "included"
+  ]
+ },
+ {
+  "id": 2002,
+  "word": "information",
+  "ipa": "ɪnfɔrˈmeɪʃən",
+  "level": "A1",
+  "topics": [
+   "Tin tức & truyền thông",
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “in-fer-MAY-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thông tin, tin tức",
+    "register": "trung tính",
+    "image": {
+     "alt": "Quầy chỉ dẫn ga tàu với bản đồ và tờ gấp",
+     "prompt": "A station help desk with maps and leaflets"
+    },
+    "examples": [
+     {
+      "collocation": "more information",
+      "collocationVi": "thêm thông tin",
+      "en": "For more information, visit our website.",
+      "vi": "Để biết thêm thông tin, hãy vào trang web của chúng tôi.",
+      "grammar": {
+       "structure": "more information",
+       "points": [
+        "không đếm được, không thêm s",
+        "for chỉ mục đích"
+       ]
+      }
+     },
+     {
+      "collocation": "piece of information",
+      "collocationVi": "mẩu thông tin, một mẩu thông tin",
+      "en": "That's a useful piece of information.",
+      "vi": "Đó là một mẩu thông tin có ích.",
+      "grammar": {
+       "structure": "a piece of information",
+       "points": [
+        "piece để đếm",
+        "a useful, không phải an"
+       ]
+      }
+     },
+     {
+      "collocation": "personal information",
+      "collocationVi": "thông tin cá nhân",
+      "en": "Never share personal information online.",
+      "vi": "Đừng bao giờ chia sẻ thông tin cá nhân trên mạng.",
+      "grammar": {
+       "structure": "personal information",
+       "points": [
+        "never + V là mệnh lệnh",
+        "online là trạng từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Không đếm được: không nói an information. Nói thân mật: info."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "details",
+      "nuance": "chi tiết",
+      "en": "Send me the details.",
+      "vi": "Gửi tôi các chi tiết nhé."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi cần chút thông tin.",
+      "hint": "need some, hiện tại đơn",
+      "sampleAnswer": "I need some information.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thông tin này sai.",
+      "hint": "this, wrong, hiện tại",
+      "sampleAnswer": "This information is wrong.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn tìm thấy thông tin đó ở đâu?",
+      "hint": "where, find that, quá khứ",
+      "sampleAnswer": "Where did you find that information?",
+      "alsoCorrect": [
+       "Where did you get that information?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "inform",
+    "partOfSpeech": "động từ",
+    "meaningVi": "thông báo"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2003,
+  "word": "intelligent",
+  "ipa": "ɪnˈtɛlədʒənt",
+  "level": "A2",
+  "topics": [
+   "Học tập & trường lớp",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “in-TEL-ih-junt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thông minh, khôn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con quạ dùng que khều đồ ăn ra khỏi ống",
+     "prompt": "A crow using a stick to fish food from a tube"
+    },
+    "examples": [
+     {
+      "collocation": "highly intelligent",
+      "collocationVi": "cực kỳ thông minh, rất thông minh",
+      "en": "Dolphins are highly intelligent.",
+      "vi": "Cá heo rất thông minh.",
+      "grammar": {
+       "structure": "highly intelligent",
+       "points": [
+        "are vì dolphins số nhiều",
+        "highly đứng trước tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "intelligent question",
+      "collocationVi": "câu hỏi thông minh, câu hỏi khôn",
+      "en": "That's an intelligent question.",
+      "vi": "Đó là một câu hỏi thông minh.",
+      "grammar": {
+       "structure": "an intelligent + danh từ",
+       "points": [
+        "an trước nguyên âm",
+        "that's + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "intelligent life",
+      "collocationVi": "sự sống có trí khôn, sự sống thông minh",
+      "en": "Is there intelligent life on other planets?",
+      "vi": "Có sự sống thông minh trên hành tinh khác không?",
+      "grammar": {
+       "structure": "intelligent life",
+       "points": [
+        "is there + không đếm được",
+        "other + số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Trang trọng hơn smart. Người Mỹ khen hằng ngày bằng smart."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "bright",
+      "nuance": "sáng dạ",
+      "en": "She's a bright kid.",
+      "vi": "Con bé sáng dạ lắm."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "stupid",
+      "nuance": "ngu ngốc",
+      "en": "I made a stupid mistake.",
+      "vi": "Tôi mắc một lỗi ngu ngốc."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Con chó của họ rất thông minh.",
+      "hint": "their dog, very, hiện tại",
+      "sampleAnswer": "Their dog is very intelligent.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó là một lựa chọn thông minh.",
+      "hint": "choice, quá khứ",
+      "sampleAnswer": "It was an intelligent choice.",
+      "alsoCorrect": [
+       "That was an intelligent choice."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy thông minh và tốt bụng.",
+      "hint": "and kind, hiện tại",
+      "sampleAnswer": "She's intelligent and kind.",
+      "alsoCorrect": [
+       "She is intelligent and kind."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "intelligence",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "trí thông minh"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2004,
+  "word": "international",
+  "ipa": "ɪntɝˈnæʃənɑːl",
+  "level": "A2",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Đi lại & du lịch"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “in-ter-NASH-uh-nul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "quốc tế",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hàng cờ nhiều nước tung bay trước tòa nhà kính",
+     "prompt": "A row of many nations' flags before a glass tower"
+    },
+    "examples": [
+     {
+      "collocation": "international flight",
+      "collocationVi": "chuyến bay quốc tế",
+      "en": "Arrive three hours early for an international flight.",
+      "vi": "Hãy đến sớm ba tiếng cho chuyến bay quốc tế.",
+      "grammar": {
+       "structure": "an international flight",
+       "points": [
+        "an trước nguyên âm",
+        "hour đọc bỏ h"
+       ]
+      }
+     },
+     {
+      "collocation": "international students",
+      "collocationVi": "sinh viên quốc tế, du học sinh",
+      "en": "The college has many international students.",
+      "vi": "Trường đại học có nhiều sinh viên quốc tế.",
+      "grammar": {
+       "structure": "international students",
+       "points": [
+        "many + số nhiều",
+        "has đi với số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "international news",
+      "collocationVi": "tin quốc tế",
+      "en": "He only reads international news.",
+      "vi": "Anh ấy chỉ đọc tin quốc tế.",
+      "grammar": {
+       "structure": "international news",
+       "points": [
+        "news không đếm được",
+        "reads thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Inter là giữa, nation là quốc gia: giữa các quốc gia."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "global",
+      "nuance": "toàn cầu",
+      "en": "It's a global problem.",
+      "vi": "Đó là vấn đề toàn cầu."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "domestic",
+      "nuance": "trong nước",
+      "en": "Domestic flights leave from here.",
+      "vi": "Chuyến bay trong nước khởi hành từ đây."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đây là sân bay quốc tế.",
+      "hint": "this, airport, hiện tại",
+      "sampleAnswer": "This is an international airport.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy học luật quốc tế.",
+      "hint": "study, law, hiện tại đơn",
+      "sampleAnswer": "She studies international law.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Các cuộc gọi quốc tế rất đắt.",
+      "hint": "calls, expensive, hiện tại",
+      "sampleAnswer": "International calls are expensive.",
+      "alsoCorrect": [
+       "International calls are very expensive."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "nation",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "quốc gia"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2005,
+  "word": "liquid",
+  "ipa": "ˈlɪkwəd",
+  "level": "B1",
+  "topics": [
+   "Khoa học & con số",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “LIK-wid”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "chất lỏng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bình thủy tinh rót dòng xanh dương xuống cốc đo",
+     "prompt": "A flask pouring a blue stream into a measuring cup"
+    },
+    "examples": [
+     {
+      "collocation": "drink plenty of liquids",
+      "collocationVi": "uống nhiều nước, uống nhiều chất lỏng",
+      "en": "Rest and drink plenty of liquids.",
+      "vi": "Hãy nghỉ ngơi và uống nhiều nước.",
+      "grammar": {
+       "structure": "plenty of + số nhiều",
+       "points": [
+        "lời khuyên khi bị ốm",
+        "liquids gồm nước, súp, trà"
+       ]
+      }
+     },
+     {
+      "collocation": "clear liquid",
+      "collocationVi": "chất lỏng trong suốt",
+      "en": "The bottle held a clear liquid.",
+      "vi": "Cái chai đựng một chất lỏng trong suốt.",
+      "grammar": {
+       "structure": "a clear liquid",
+       "points": [
+        "held là quá khứ của hold",
+        "clear là trong suốt"
+       ]
+      }
+     },
+     {
+      "collocation": "until the liquid",
+      "collocationVi": "cho tới khi chất lỏng, đến khi phần nước",
+      "en": "Stir until the liquid thickens.",
+      "vi": "Khuấy cho tới khi chất lỏng đặc lại.",
+      "grammar": {
+       "structure": "until + câu",
+       "points": [
+        "thickens thêm s",
+        "stir là khuấy"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Fluid gồm cả chất lỏng lẫn khí. Liquid chỉ là chất lỏng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "fluid",
+      "nuance": "chất lỏng",
+      "en": "The car is leaking fluid.",
+      "vi": "Xe đang rỉ chất lỏng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "solid",
+      "nuance": "chất rắn",
+      "en": "Ice is a solid.",
+      "vi": "Nước đá là chất rắn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Nước là một chất lỏng.",
+      "hint": "water, hiện tại",
+      "sampleAnswer": "Water is a liquid.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chất lỏng chuyển sang màu đỏ.",
+      "hint": "the, turn red, quá khứ",
+      "sampleAnswer": "The liquid turned red.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đừng mang chất lỏng qua an ninh.",
+      "hint": "bring, through security, số nhiều",
+      "sampleAnswer": "Don't bring liquids through security.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "lỏng, dạng lỏng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chai xà phòng nhấn vòi, giọt hồng nhỏ xuống tay",
+     "prompt": "A pump bottle dripping pink soap onto a palm"
+    },
+    "examples": [
+     {
+      "collocation": "liquid soap",
+      "collocationVi": "xà phòng nước, xà phòng lỏng",
+      "en": "We're out of liquid soap.",
+      "vi": "Nhà mình hết xà phòng nước rồi.",
+      "grammar": {
+       "structure": "liquid + danh từ",
+       "points": [
+        "be out of là hết",
+        "soap không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "liquid form",
+      "collocationVi": "dạng lỏng",
+      "en": "The medicine also comes in liquid form.",
+      "vi": "Thuốc này cũng có dạng lỏng.",
+      "grammar": {
+       "structure": "in liquid form",
+       "points": [
+        "come in là có dạng",
+        "also đứng trước động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "liquid diet",
+      "collocationVi": "chế độ ăn lỏng, chế độ ăn đồ lỏng",
+      "en": "He's on a liquid diet after surgery.",
+      "vi": "Sau phẫu thuật ông ấy theo chế độ ăn lỏng.",
+      "grammar": {
+       "structure": "be on a liquid diet",
+       "points": [
+        "be on a diet là ăn kiêng",
+        "after + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Liquid gold là lời khen vui cho thứ lỏng quý như dầu thơm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "runny",
+      "nuance": "lỏng",
+      "en": "I like my eggs runny.",
+      "vi": "Tôi thích trứng còn lòng đào."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "solid",
+      "nuance": "rắn",
+      "en": "The lake was frozen solid.",
+      "vi": "Mặt hồ đông cứng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Con bé thích thuốc dạng lỏng hơn.",
+      "hint": "prefer, medicine, hiện tại đơn",
+      "sampleAnswer": "She prefers liquid medicine.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thêm hai ounce sô-cô-la lỏng.",
+      "hint": "add two ounces of, chocolate",
+      "sampleAnswer": "Add two ounces of liquid chocolate.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Xà phòng nước dễ dùng hơn.",
+      "hint": "soap, easier to use, hiện tại",
+      "sampleAnswer": "Liquid soap is easier to use.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "liquids"
+  ]
+ },
+ {
+  "id": 2006,
+  "word": "literature",
+  "ipa": "ˈlɪtɝətʃɝ",
+  "level": "B1",
+  "topics": [
+   "Học tập & trường lớp",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “LIT-er-uh-chur”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "văn học, văn chương",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chồng tiểu thuyết cũ bên bút lông và nến",
+     "prompt": "Stacked old novels by a quill and candle"
+    },
+    "examples": [
+     {
+      "collocation": "American literature",
+      "collocationVi": "văn học Mỹ",
+      "en": "She teaches American literature.",
+      "vi": "Cô ấy dạy văn học Mỹ.",
+      "grammar": {
+       "structure": "tính từ quốc gia + literature",
+       "points": [
+        "không đếm được",
+        "teaches thêm es"
+       ]
+      }
+     },
+     {
+      "collocation": "work of literature",
+      "collocationVi": "tác phẩm văn học",
+      "en": "It's a great work of literature.",
+      "vi": "Đó là một tác phẩm văn học lớn.",
+      "grammar": {
+       "structure": "a work of literature",
+       "points": [
+        "work ở đây đếm được",
+        "great đứng trước work"
+       ]
+      }
+     },
+     {
+      "collocation": "classic literature",
+      "collocationVi": "văn học kinh điển",
+      "en": "Classic literature isn't always hard.",
+      "vi": "Văn học kinh điển không phải lúc nào cũng khó.",
+      "grammar": {
+       "structure": "classic literature",
+       "points": [
+        "isn't + always",
+        "literature số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Không đếm được: không nói a literature. Đếm thì dùng book, novel."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "fiction",
+      "nuance": "truyện hư cấu",
+      "en": "Her fiction sells well.",
+      "vi": "Truyện hư cấu của cô ấy bán chạy."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Anh ấy học văn học Pháp.",
+      "hint": "study French, quá khứ",
+      "sampleAnswer": "He studied French literature.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi yêu văn học.",
+      "hint": "love, hiện tại đơn",
+      "sampleAnswer": "I love literature.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Lớp văn học của chúng tôi gặp vào thứ Hai.",
+      "hint": "our, class, meet on Mondays, hiện tại đơn",
+      "sampleAnswer": "Our literature class meets on Mondays.",
+      "alsoCorrect": [
+       "Our literature class meets on Monday."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tài liệu nghiên cứu",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Nhà nghiên cứu giữa chồng bài báo khoa học đánh dấu màu",
+     "prompt": "A researcher amid journal papers with colored tabs"
+    },
+    "examples": [
+     {
+      "collocation": "medical literature",
+      "collocationVi": "tài liệu y khoa, y văn",
+      "en": "The disease is rare in the medical literature.",
+      "vi": "Bệnh này hiếm thấy trong tài liệu y khoa.",
+      "grammar": {
+       "structure": "the medical literature",
+       "points": [
+        "thường có the",
+        "in + nguồn"
+       ]
+      }
+     },
+     {
+      "collocation": "literature review",
+      "collocationVi": "phần tổng quan tài liệu, tổng quan tài liệu",
+      "en": "My literature review is ten pages long.",
+      "vi": "Phần tổng quan tài liệu của tôi dài mười trang.",
+      "grammar": {
+       "structure": "a literature review",
+       "points": [
+        "is + số + long",
+        "phần quen thuộc của luận văn"
+       ]
+      }
+     },
+     {
+      "collocation": "literature on",
+      "collocationVi": "tài liệu về, tài liệu nghiên cứu về",
+      "en": "There's a lot of literature on sleep.",
+      "vi": "Có rất nhiều tài liệu nghiên cứu về giấc ngủ.",
+      "grammar": {
+       "structure": "literature on + chủ đề",
+       "points": [
+        "there's + không đếm được",
+        "on là về"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Sales literature là tờ rơi, tài liệu giới thiệu sản phẩm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "research",
+      "nuance": "nghiên cứu",
+      "en": "The research is clear.",
+      "vi": "Các nghiên cứu cho thấy rõ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi tìm trong tài liệu nghiên cứu.",
+      "hint": "search the, quá khứ",
+      "sampleAnswer": "I searched the literature.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tài liệu về đề tài này còn ít.",
+      "hint": "there's little, on this topic",
+      "sampleAnswer": "There's little literature on this topic.",
+      "alsoCorrect": [
+       "There is little literature on this topic."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy biết rõ tài liệu khoa học.",
+      "hint": "know the scientific, well, hiện tại đơn",
+      "sampleAnswer": "She knows the scientific literature well.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "literary",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thuộc văn học"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2007,
+  "word": "pure",
+  "ipa": "ˈpjʊr",
+  "level": "B2",
+  "topics": [
+   "Từ khái niệm chung",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “pyoor”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hoàn toàn, thuần là",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai đồng xu rơi chồng khít lên nhau, người xem há hốc",
+     "prompt": "Two coins landing stacked as a viewer gapes"
+    },
+    "examples": [
+     {
+      "collocation": "pure luck",
+      "collocationVi": "hoàn toàn do may mắn, hoàn toàn là may mắn",
+      "en": "Winning was pure luck.",
+      "vi": "Thắng được hoàn toàn là may mắn.",
+      "grammar": {
+       "structure": "pure + danh từ",
+       "points": [
+        "V-ing làm chủ ngữ",
+        "luck không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "pure joy",
+      "collocationVi": "niềm vui thuần khiết, niềm vui trọn vẹn",
+      "en": "Her face showed pure joy.",
+      "vi": "Gương mặt cô ấy lộ niềm vui trọn vẹn.",
+      "grammar": {
+       "structure": "pure joy",
+       "points": [
+        "showed thêm ed",
+        "joy không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "by pure chance",
+      "collocationVi": "hoàn toàn tình cờ",
+      "en": "We met by pure chance.",
+      "vi": "Chúng tôi gặp nhau hoàn toàn tình cờ.",
+      "grammar": {
+       "structure": "by pure chance",
+       "points": [
+        "met là quá khứ của meet",
+        "by chance là tình cờ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Pure and simple cuối câu nghĩa là chỉ có vậy: It's greed, pure and simple."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "sheer",
+      "nuance": "hoàn toàn",
+      "en": "It was sheer madness.",
+      "vi": "Đó hoàn toàn là điên rồ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đó hoàn toàn là chuyện vớ vẩn.",
+      "hint": "nonsense, hiện tại",
+      "sampleAnswer": "That's pure nonsense.",
+      "alsoCorrect": [
+       "It's pure nonsense."
+      ]
+     },
+     {
+      "promptVi": "Hoàn toàn là trùng hợp.",
+      "hint": "it, coincidence, quá khứ",
+      "sampleAnswer": "It was pure coincidence.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cuối tuần đó hoàn toàn là niềm vui.",
+      "hint": "the weekend, fun, quá khứ",
+      "sampleAnswer": "The weekend was pure fun.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nguyên chất, tinh khiết",
+    "register": "trung tính",
+    "image": {
+     "alt": "Giọt nước suối trong vắt rơi từ tảng băng",
+     "prompt": "A crystal droplet falling from a glacier edge"
+    },
+    "examples": [
+     {
+      "collocation": "pure gold",
+      "collocationVi": "vàng nguyên chất, vàng ròng",
+      "en": "The ring is pure gold.",
+      "vi": "Chiếc nhẫn là vàng nguyên chất.",
+      "grammar": {
+       "structure": "pure + chất liệu",
+       "points": [
+        "gold không đếm được",
+        "is + chất liệu"
+       ]
+      }
+     },
+     {
+      "collocation": "pure maple syrup",
+      "collocationVi": "xi rô cây phong nguyên chất",
+      "en": "We only buy pure maple syrup.",
+      "vi": "Chúng tôi chỉ mua xi rô cây phong nguyên chất.",
+      "grammar": {
+       "structure": "pure maple syrup",
+       "points": [
+        "only đứng trước động từ",
+        "đặc sản vùng Vermont"
+       ]
+      }
+     },
+     {
+      "collocation": "pure mountain air",
+      "collocationVi": "không khí núi trong lành, không khí vùng núi tinh khiết",
+      "en": "Breathe in that pure mountain air.",
+      "vi": "Hít cái không khí núi trong lành ấy đi.",
+      "grammar": {
+       "structure": "pure + air",
+       "points": [
+        "breathe in là hít vào",
+        "air không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Purebred là chó mèo thuần chủng."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "mixed",
+      "nuance": "pha trộn",
+      "en": "It's a mixed fabric.",
+      "vi": "Đó là vải pha."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cái áo len này là len nguyên chất.",
+      "hint": "this sweater, wool, hiện tại",
+      "sampleAnswer": "This sweater is pure wool.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nước ở đây rất tinh khiết.",
+      "hint": "the water here, hiện tại",
+      "sampleAnswer": "The water here is pure.",
+      "alsoCorrect": [
+       "The water here is very pure."
+      ]
+     },
+     {
+      "promptVi": "Họ bán mật ong nguyên chất.",
+      "hint": "sell, honey, hiện tại đơn",
+      "sampleAnswer": "They sell pure honey.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "purify",
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm sạch, lọc"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "purer",
+   "purest"
+  ]
+ },
+ {
+  "id": 2008,
+  "word": "perspective",
+  "ipa": "pɝˈspɛktɪv",
+  "level": "B2",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “per-SPEK-tiv”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "góc nhìn, quan điểm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai người đứng hai phía con số vẽ dưới đất, chỉ khác nhau",
+     "prompt": "Two people pointing at a floor number from opposite ends"
+    },
+    "examples": [
+     {
+      "collocation": "from my perspective",
+      "collocationVi": "theo góc nhìn của tôi, từ góc nhìn của tôi",
+      "en": "From my perspective, it's a good deal.",
+      "vi": "Theo góc nhìn của tôi, đó là món hời.",
+      "grammar": {
+       "structure": "from + sở hữu + perspective",
+       "points": [
+        "có dấu phẩy khi đứng đầu",
+        "it's là it is"
+       ]
+      }
+     },
+     {
+      "collocation": "put things in perspective",
+      "collocationVi": "giúp nhìn mọi việc rõ hơn, cho góc nhìn đúng hơn",
+      "en": "The trip put things in perspective.",
+      "vi": "Chuyến đi giúp nhìn mọi việc rõ hơn.",
+      "grammar": {
+       "structure": "put things in perspective",
+       "points": [
+        "put quá khứ giữ nguyên",
+        "không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "fresh perspective",
+      "collocationVi": "góc nhìn mới, góc nhìn mới mẻ",
+      "en": "New hires bring a fresh perspective.",
+      "vi": "Nhân viên mới mang tới một góc nhìn mới mẻ.",
+      "grammar": {
+       "structure": "a fresh perspective",
+       "points": [
+        "bring không s vì số nhiều",
+        "hires là người mới tuyển"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Prospective là tương lai, tiềm năng: prospective buyers."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "point of view",
+      "nuance": "quan điểm",
+      "en": "I get your point of view.",
+      "vi": "Tôi hiểu quan điểm của bạn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Hãy thử nhìn từ góc nhìn của cô ấy.",
+      "hint": "try to see it from her",
+      "sampleAnswer": "Try to see it from her perspective.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đi du lịch thay đổi góc nhìn của tôi.",
+      "hint": "travel, change my, quá khứ",
+      "sampleAnswer": "Travel changed my perspective.",
+      "alsoCorrect": [
+       "Traveling changed my perspective."
+      ]
+     },
+     {
+      "promptVi": "Họ có những góc nhìn khác nhau.",
+      "hint": "have different, hiện tại đơn",
+      "sampleAnswer": "They have different perspectives.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "perspectives"
+  ]
+ },
+ {
+  "id": 2009,
+  "word": "diagnose",
+  "ipa": "daɪəgˈnoʊs",
+  "level": "C1",
+  "topics": [
+   "Sức khoẻ & cơ thể",
+   "Công nghệ & internet"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm cuối: “dy-ug-NOHSS”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "chẩn đoán, xác định bệnh",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bác sĩ soi phim chụp phổi dưới ánh đèn trắng",
+     "prompt": "A doctor holding a chest scan to a white light"
+    },
+    "examples": [
+     {
+      "collocation": "diagnosed with",
+      "collocationVi": "chẩn đoán mắc, chẩn đoán bị",
+      "en": "He was diagnosed with asthma at six.",
+      "vi": "Anh ấy được chẩn đoán mắc hen suyễn lúc sáu tuổi.",
+      "grammar": {
+       "structure": "be diagnosed with + bệnh",
+       "points": [
+        "was + V3",
+        "with, không phải of"
+       ]
+      }
+     },
+     {
+      "collocation": "diagnose the problem",
+      "collocationVi": "chẩn đoán ra vấn đề, chẩn đoán ra bệnh",
+      "en": "Three doctors couldn't diagnose the problem.",
+      "vi": "Ba bác sĩ không thể chẩn đoán ra vấn đề.",
+      "grammar": {
+       "structure": "diagnose + danh từ",
+       "points": [
+        "couldn't + V",
+        "the problem"
+       ]
+      }
+     },
+     {
+      "collocation": "hard to diagnose",
+      "collocationVi": "khó chẩn đoán",
+      "en": "The illness is hard to diagnose.",
+      "vi": "Căn bệnh này khó chẩn đoán.",
+      "grammar": {
+       "structure": "hard to + V",
+       "points": [
+        "is + tính từ + to V",
+        "illness số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Diagnose là động từ. Diagnosis là danh từ, số nhiều diagnoses."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bác sĩ chẩn đoán cô ấy bị cúm.",
+      "hint": "the doctor, her with the flu, quá khứ",
+      "sampleAnswer": "The doctor diagnosed her with the flu.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi được chẩn đoán hồi năm ngoái.",
+      "hint": "last year, bị động, quá khứ",
+      "sampleAnswer": "I was diagnosed last year.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn không thể tự chẩn đoán trên mạng.",
+      "hint": "can't, yourself online",
+      "sampleAnswer": "You can't diagnose yourself online.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "mổ xẻ, tìm nguyên nhân",
+    "register": "trung tính",
+    "image": {
+     "alt": "Thợ sửa cắm máy đọc lỗi vào xe, màn hình hiện mã",
+     "prompt": "A mechanic plugging a scanner into a car, codes glowing"
+    },
+    "examples": [
+     {
+      "collocation": "diagnose the noise",
+      "collocationVi": "tìm nguyên nhân tiếng ồn, tìm nguyên nhân tiếng động",
+      "en": "The mechanic diagnosed the noise in minutes.",
+      "vi": "Thợ máy tìm nguyên nhân tiếng ồn ra ngay trong vài phút.",
+      "grammar": {
+       "structure": "diagnose + sự cố",
+       "points": [
+        "diagnosed thêm d",
+        "in minutes là trong vài phút"
+       ]
+      }
+     },
+     {
+      "collocation": "diagnose what went wrong",
+      "collocationVi": "tìm nguyên nhân trục trặc, mổ xẻ xem sai ở đâu",
+      "en": "We need to diagnose what went wrong.",
+      "vi": "Chúng ta cần mổ xẻ xem sai ở đâu.",
+      "grammar": {
+       "structure": "diagnose + what + V",
+       "points": [
+        "went là quá khứ của go",
+        "what làm chủ ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "diagnosing a slow",
+      "collocationVi": "tìm nguyên nhân làm chậm, tìm nguyên nhân",
+      "en": "Diagnosing a slow computer takes time.",
+      "vi": "Tìm nguyên nhân máy tính chạy chậm mất thời gian.",
+      "grammar": {
+       "structure": "diagnosing + danh từ",
+       "points": [
+        "V-ing làm chủ ngữ",
+        "takes thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Chẩn đoán máy móc cũng dùng diagnose, như bác sĩ khám máy."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "pinpoint",
+      "nuance": "xác định chính xác",
+      "en": "We pinpointed the leak.",
+      "vi": "Chúng tôi xác định chính xác chỗ rò rỉ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Phần mềm tìm nguyên nhân lỗi.",
+      "hint": "the software, errors, hiện tại đơn",
+      "sampleAnswer": "The software diagnoses errors.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn đã tìm ra nguyên nhân chỗ rò rỉ chưa?",
+      "hint": "did you, the leak",
+      "sampleAnswer": "Did you diagnose the leak?",
+      "alsoCorrect": [
+       "Have you diagnosed the leak?"
+      ]
+     },
+     {
+      "promptVi": "Họ đang mổ xẻ vấn đề.",
+      "hint": "the issue, hiện tại tiếp diễn",
+      "sampleAnswer": "They're diagnosing the issue.",
+      "alsoCorrect": [
+       "They are diagnosing the issue."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "diagnosis",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "chẩn đoán"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "diagnoses",
+   "diagnosed",
+   "diagnosing"
+  ]
+ },
+ {
+  "id": 2010,
+  "word": "diagnosis",
+  "ipa": "daɪəgˈnoʊsəs",
+  "level": "C1",
+  "topics": [
+   "Sức khoẻ & cơ thể"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “dy-ug-NOH-sis”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "chẩn đoán, kết quả chẩn đoán",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bệnh nhân ngồi đối diện bác sĩ mở tập hồ sơ",
+     "prompt": "A patient facing a doctor opening a folder"
+    },
+    "examples": [
+     {
+      "collocation": "early diagnosis",
+      "collocationVi": "chẩn đoán sớm",
+      "en": "Early diagnosis can save your life.",
+      "vi": "Chẩn đoán sớm có thể cứu mạng bạn.",
+      "grammar": {
+       "structure": "early diagnosis",
+       "points": [
+        "can + V",
+        "không có the khi nói chung"
+       ]
+      }
+     },
+     {
+      "collocation": "diagnosis of",
+      "collocationVi": "chẩn đoán, kết quả chẩn đoán là",
+      "en": "She got a diagnosis of diabetes.",
+      "vi": "Cô ấy nhận kết quả chẩn đoán là tiểu đường.",
+      "grammar": {
+       "structure": "a diagnosis of + bệnh",
+       "points": [
+        "got là quá khứ của get",
+        "of + tên bệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "second opinion on the diagnosis",
+      "collocationVi": "ý kiến thứ hai về chẩn đoán",
+      "en": "Get a second opinion on the diagnosis.",
+      "vi": "Hãy xin ý kiến thứ hai về chẩn đoán đó.",
+      "grammar": {
+       "structure": "an opinion on + the diagnosis",
+       "points": [
+        "câu mệnh lệnh",
+        "second opinion là hỏi thêm bác sĩ khác"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Số nhiều đổi “is” thành “es”: diagnoses đọc cuối là “seez”."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chẩn đoán đó sai.",
+      "hint": "the, wrong, quá khứ",
+      "sampleAnswer": "The diagnosis was wrong.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi vẫn đang chờ kết quả chẩn đoán.",
+      "hint": "still, wait for a, hiện tại tiếp diễn",
+      "sampleAnswer": "We're still waiting for a diagnosis.",
+      "alsoCorrect": [
+       "We're still waiting for the diagnosis."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy sốc vì kết quả chẩn đoán.",
+      "hint": "shocked by the, quá khứ",
+      "sampleAnswer": "He was shocked by the diagnosis.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "diagnose",
+    "partOfSpeech": "động từ",
+    "meaningVi": "chẩn đoán"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "diagnoses"
+  ]
+ }
+]

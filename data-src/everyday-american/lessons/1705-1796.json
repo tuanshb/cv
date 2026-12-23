@@ -1,0 +1,2996 @@
+[
+ {
+  "id": 1705,
+  "phrase": "let on",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/lɛt ɑn/",
+   "ipaTokens": [
+    {
+     "word": "let",
+     "ipa": "lɛt"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào on."
+  },
+  "meanings": [
+   {
+    "vi": "Tiết lộ, để lộ bí mật",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Giả vờ, làm ra vẻ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Cho phép lên xe, lên tàu",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tài xế nhìn tấm vé, gật đầu, cửa xe mở ra.",
+   "usagePatterns": [
+    {
+     "pattern": "let on that, let on about",
+     "note": "Để lộ.",
+     "example": {
+      "en": "Don't let on that you know.",
+      "vi": "Đừng để lộ là bạn biết rồi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định, that + mệnh đề",
+       "points": [
+        "know: biết",
+        "don't: đừng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "let on to be, let on that",
+     "note": "Làm ra vẻ.",
+     "example": {
+      "en": "He lets on that he's rich.",
+      "vi": "Anh ấy làm ra vẻ giàu có.",
+      "grammar": {
+       "structure": "Hiện tại đơn, that + mệnh đề",
+       "points": [
+        "rich: giàu",
+        "lets: để, cho"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "let + ai + on + xe",
+     "note": "Cho ai lên xe.",
+     "example": {
+      "en": "The driver let us on the bus.",
+      "vi": "Tài xế cho tụi tôi lên xe buýt.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "driver: tài xế",
+        "bus: xe buýt"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay dùng ở câu phủ định: never let on, didn't let on.",
+    "Ít gặp hơn, nghe hơi quê, hơi cũ.",
+    "Nghĩa đen, người đứng giữa let và on."
+   ],
+   "commonMistakes": [
+    "Nói “let on me the secret”. Không có tân ngữ: let on about the secret."
+   ],
+   "contrasts": [
+    {
+     "phrase": "let down",
+     "difference": "Let down là làm thất vọng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "give it away",
+     "nuance": "Làm lộ ra."
+    },
+    {
+     "phrase": "pretend",
+     "nuance": "Giả vờ."
+    },
+    {
+     "phrase": "allow aboard",
+     "nuance": "Cho lên tàu xe."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "keep it quiet",
+     "nuance": "Giữ kín."
+    },
+    {
+     "phrase": "be upfront",
+     "nuance": "Thẳng thắn."
+    },
+    {
+     "phrase": "turn away",
+     "nuance": "Không cho vào."
+    }
+   ],
+   "collocations": [
+    "never let on",
+    "don't let on",
+    "didn't let on that he knew",
+    "let us on the train"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "lets on",
+    "letting on",
+    "let us on",
+    "let me on",
+    "let him on",
+    "let her on",
+    "let them on",
+    "let the dog on",
+    "let you on",
+    "let anyone on"
+   ],
+   "grammarNote": "Hai nghĩa đầu không tách. Nghĩa thứ ba có người đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "Grandma never let on that the famous pie came from a box.",
+    "vi": "Bà không bao giờ để lộ cái bánh nổi tiếng đó là bánh hộp.",
+    "grammar": {
+     "structure": "Quá khứ đơn, that + mệnh đề",
+     "points": [
+      "famous: nổi tiếng",
+      "box: cái hộp"
+     ]
+    }
+   },
+   {
+    "en": "The cat lets on that he's starving, with gravy on his chin.",
+    "vi": "Con mèo làm ra vẻ sắp chết đói, trong khi cằm còn dính nước sốt.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "gravy: nước sốt",
+      "chin: cằm"
+     ]
+    }
+   },
+   {
+    "en": "The pilot let me on the plane, but he kept my trombone.",
+    "vi": "Phi công cho tôi lên máy bay, mà giữ cây kèn của tôi lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, but + mệnh đề",
+     "points": [
+      "plane: máy bay",
+      "trombone: kèn trombone"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Nobody let on about the surprise party, so I went to Canada.",
+    "vi": "Không ai để lộ về bữa tiệc bất ngờ, nên tôi đi Canada.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "surprise: bất ngờ",
+      "party: bữa tiệc"
+     ]
+    }
+   },
+   {
+    "en": "Dad didn't let on that he was lost until we saw the ocean.",
+    "vi": "Bố không chịu lộ ra là bố lạc đường cho tới khi tụi tôi thấy biển.",
+    "grammar": {
+     "structure": "Quá khứ đơn phủ định, until + mệnh đề",
+     "points": [
+      "lost: lạc",
+      "ocean: đại dương"
+     ]
+    }
+   },
+   {
+    "en": "Will they let you on the train, or does the goose need a ticket?",
+    "vi": "Họ cho bạn lên tàu chứ, hay con ngỗng cần vé?",
+    "grammar": {
+     "structure": "Câu hỏi tương lai với will, or + câu hỏi",
+     "points": [
+      "goose: con ngỗng",
+      "ticket: vé"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai chị em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Don't let on about Dad's party.",
+      "vi": "Đừng để lộ vụ tiệc của bố nha."
+     },
+     {
+      "speaker": "B",
+      "en": "I won't let on. I'm a vault.",
+      "vi": "Em không để lộ đâu. Em kín như két sắt."
+     },
+     {
+      "speaker": "A",
+      "en": "Good. Why is Dad holding a balloon?",
+      "vi": "Tốt. Sao bố cầm bong bóng vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "He helped me with the decorations.",
+      "vi": "Bố phụ em trang trí mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Chuẩn bị tiệc bất ngờ cho bố",
+     "points": [
+      "decorations: đồ trang trí",
+      "balloon: bong bóng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She knew the truth but never showed it.",
+     "hint": "Dùng She knew the truth but never.",
+     "sampleAnswer": "She knew the truth but never let on."
+    },
+    {
+     "prompt": "He pretends that he can speak French.",
+     "hint": "Dùng He, that he can speak French.",
+     "sampleAnswer": "He lets on that he can speak French."
+    },
+    {
+     "prompt": "The guard allowed them to board the ship.",
+     "hint": "Dùng The guard, the ship.",
+     "sampleAnswer": "The guard let them on the ship."
+    }
+   ],
+   "sampleSentences": [
+    "He was hurt, but he didn't let on.",
+    "She knows more than she lets on."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1711,
+  "phrase": "ramble on",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Nói về người khác"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈræmbəl ɑn/",
+   "ipaTokens": [
+    {
+     "word": "ramble",
+     "ipa": "ˈræmbəl"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của ramble và vào on."
+  },
+  "meanings": [
+   {
+    "vi": "Nói hoặc viết lan man, dài dòng",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hỏi mấy giờ rồi, nghe kể luôn lịch sử cái đồng hồ.",
+   "usagePatterns": [
+    {
+     "pattern": "ramble on about + chuyện",
+     "note": "Nói lan man về.",
+     "example": {
+      "en": "He rambled on about his boat.",
+      "vi": "Anh ấy nói lan man về chiếc thuyền của mình.",
+      "grammar": {
+       "structure": "Quá khứ đơn, about + danh từ",
+       "points": [
+        "boat: chiếc thuyền",
+        "his: của anh ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "ramble on for + thời gian",
+     "note": "Nói dông dài suốt.",
+     "example": {
+      "en": "She rambled on for an hour.",
+      "vi": "Cô ấy nói dông dài cả tiếng.",
+      "grammar": {
+       "structure": "Quá khứ đơn, for + khoảng thời gian",
+       "points": [
+        "hour: giờ",
+        "for: trong khoảng"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hơi chê. Nói về mình để xin lỗi: sorry, I'm rambling on."
+   ],
+   "commonMistakes": [
+    "Nói “ramble on my story”. Cần about trước chủ đề."
+   ],
+   "contrasts": [
+    {
+     "phrase": "rumble",
+     "difference": "Rumble là kêu ầm ầm, viết gần giống."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "go on and on",
+     "nuance": "Nói hoài nói mãi."
+    },
+    {
+     "phrase": "drone on",
+     "nuance": "Nói đều đều chán ngắt."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "get to the point",
+     "nuance": "Vào thẳng vấn đề."
+    },
+    {
+     "phrase": "keep it short",
+     "nuance": "Nói ngắn gọn."
+    }
+   ],
+   "collocations": [
+    "ramble on about",
+    "ramble on for hours",
+    "sorry to ramble on",
+    "let him ramble on"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "rambles on",
+    "rambled on",
+    "rambling on"
+   ],
+   "grammarNote": "Không tách. Thêm about khi nêu chủ đề."
+  },
+  "examples": [
+   {
+    "en": "The GPS rambled on about its childhood, and we missed the exit.",
+    "vi": "Máy chỉ đường kể lan man chuyện hồi nhỏ, và tụi tôi lỡ lối ra.",
+    "grammar": {
+     "structure": "Quá khứ đơn, about + danh từ",
+     "points": [
+      "childhood: tuổi thơ",
+      "exit: lối ra"
+     ]
+    }
+   },
+   {
+    "en": "My uncle's voicemail rambled on until my phone retired.",
+    "vi": "Tin nhắn thoại của chú tôi dài tới mức điện thoại nghỉ hưu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, until + mệnh đề",
+     "points": [
+      "voicemail: tin nhắn thoại",
+      "retired: đã nghỉ hưu"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa rambles on about the price of butter, even at weddings.",
+    "vi": "Ông nói lan man về giá bơ, kể cả ở đám cưới.",
+    "grammar": {
+     "structure": "Hiện tại đơn, about + danh từ",
+     "points": [
+      "price: giá",
+      "butter: bơ"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The ghost rambled on for so long that we asked him to just haunt us.",
+    "vi": "Con ma nói dài tới mức tụi tôi xin nó cứ ám cho rồi.",
+    "grammar": {
+     "structure": "So + trạng từ + that, ask + tân ngữ + to",
+     "points": [
+      "ghost: con ma",
+      "haunt: ám"
+     ]
+    }
+   },
+   {
+    "en": "I rambled on in my love letter and accidentally applied for a job.",
+    "vi": "Tôi viết lan man trong thư tình rồi vô tình xin việc luôn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "letter: lá thư",
+      "accidentally: vô tình"
+     ]
+    }
+   },
+   {
+    "en": "Am I rambling on, or did everybody bring a pillow by chance?",
+    "vi": "Tôi nói lan man quá, hay mọi người tình cờ đem theo gối?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, or + câu hỏi",
+     "points": [
+      "pillow: cái gối",
+      "everybody: mọi người"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Sorry, I'm rambling on about my raccoon.",
+      "vi": "Xin lỗi, tôi cứ nói lan man về con gấu mèo."
+     },
+     {
+      "speaker": "B",
+      "en": "It's fine.",
+      "vi": "Không sao."
+     },
+     {
+      "speaker": "A",
+      "en": "Isn't this your floor?",
+      "vi": "Tầng của bạn đây mà?"
+     },
+     {
+      "speaker": "B",
+      "en": "It was, nine rides ago. What did he name the car?",
+      "vi": "Chín lượt trước thì phải. Nó đặt tên chiếc xe là gì?"
+     }
+    ],
+    "grammar": {
+     "structure": "Trong thang máy",
+     "points": [
+      "raccoon: gấu mèo",
+      "floor: tầng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The professor talked without end about old maps.",
+     "hint": "Dùng The professor, about old maps.",
+     "sampleAnswer": "The professor rambled on about old maps."
+    },
+    {
+     "prompt": "Sorry I talked so long about my trip.",
+     "hint": "Dùng Sorry I, about my trip.",
+     "sampleAnswer": "Sorry I rambled on about my trip."
+    },
+    {
+     "prompt": "His emails are always too long and unclear.",
+     "hint": "Dùng His emails always.",
+     "sampleAnswer": "His emails always ramble on."
+    }
+   ],
+   "sampleSentences": [
+    "He tends to ramble on when he's nervous.",
+    "I won't ramble on, so here's the short version."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1715,
+  "phrase": "brush off",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ý kiến, đồng ý / từ chối",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/brʌʃ ɔf/",
+   "ipaTokens": [
+    {
+     "word": "brush",
+     "ipa": "brʌʃ"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào brush và off."
+  },
+  "meanings": [
+   {
+    "vi": "Phớt lờ, gạt đi, từ chối lạnh nhạt",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Phủi sạch, chải sạch bụi bẩn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tay phủi mấy cái, vụn bánh rơi lả tả khỏi áo.",
+   "usagePatterns": [
+    {
+     "pattern": "brush off + ai, lời nói",
+     "note": "Gạt đi, phớt lờ.",
+     "example": {
+      "en": "He brushed off my question.",
+      "vi": "Anh ấy gạt câu hỏi của tôi đi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ trực tiếp",
+       "points": [
+        "question: câu hỏi",
+        "my: của tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "brush + vụn, bụi + off + chỗ",
+     "note": "Phủi khỏi.",
+     "example": {
+      "en": "Brush the crumbs off your shirt.",
+      "vi": "Phủi vụn bánh trên áo đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, off + danh từ",
+       "points": [
+        "crumbs: vụn bánh",
+        "shirt: áo"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Danh từ: the brush-off, bị cho ăn bơ.",
+    "Nghĩa đen, dùng tay hoặc bàn chải."
+   ],
+   "commonMistakes": [
+    "Nói “brush off it”. Đại từ đứng giữa: brush it off."
+   ],
+   "contrasts": [
+    {
+     "phrase": "brush up on",
+     "difference": "Brush up on là ôn lại."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "blow off",
+     "nuance": "Bơ ai, bỏ ngoài tai."
+    },
+    {
+     "phrase": "dust off",
+     "nuance": "Phủi bụi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "take seriously",
+     "nuance": "Coi trọng."
+    },
+    {
+     "phrase": "get dirty",
+     "nuance": "Làm dơ."
+    }
+   ],
+   "collocations": [
+    "brush it off",
+    "brush off criticism",
+    "brush me off",
+    "brush the snow off the car"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "brush it off",
+    "brushes off",
+    "brushed off",
+    "brushing off",
+    "brushed me off",
+    "brushed it off",
+    "brushes it off",
+    "brushed him off",
+    "brush me off",
+    "brush the crumbs off",
+    "brushed the snow off",
+    "brush the snow off",
+    "brush him off",
+    "brushing me off",
+    "brushing it off",
+    "brushed the dirt off",
+    "brushed the sand off",
+    "brush the dirt off"
+   ],
+   "grammarNote": "Tách được. Đại từ luôn đứng giữa: brush her off."
+  },
+  "examples": [
+   {
+    "en": "I tried to talk to the bakery cat, but he brushed me off with one paw.",
+    "vi": "Tôi thử bắt chuyện với con mèo tiệm bánh, mà nó gạt tôi bằng một chân.",
+    "grammar": {
+     "structure": "Quá khứ đơn, but + mệnh đề",
+     "points": [
+      "bakery: tiệm bánh",
+      "paw: bàn chân"
+     ]
+    }
+   },
+   {
+    "en": "Dad fell off the roof, brushed it off, and then brushed the dirt off too.",
+    "vi": "Bố té từ mái nhà, coi như không có gì, rồi phủi luôn bụi đất.",
+    "grammar": {
+     "structure": "Quá khứ đơn, chơi chữ hai nghĩa",
+     "points": [
+      "roof: mái nhà",
+      "dirt: bụi đất"
+     ]
+    }
+   },
+   {
+    "en": "The snowman gets nervous when you brush the snow off the porch.",
+    "vi": "Người tuyết lo lắng mỗi khi bạn quét tuyết ngoài hiên.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề when",
+     "points": [
+      "porch: hiên nhà",
+      "nervous: lo lắng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She brushed off the alarm clock, and it cried until noon.",
+    "vi": "Cô ấy phớt lờ đồng hồ báo thức, và nó khóc tới trưa.",
+    "grammar": {
+     "structure": "Quá khứ đơn, until + danh từ",
+     "points": [
+      "alarm: báo thức",
+      "noon: buổi trưa"
+     ]
+    }
+   },
+   {
+    "en": "My dentist never brushes off a compliment, but he flosses it.",
+    "vi": "Nha sĩ của tôi không bao giờ phớt lờ lời khen, ông còn xỉa răng cho nó.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "dentist: nha sĩ",
+      "compliment: lời khen"
+     ]
+    }
+   },
+   {
+    "en": "Are you brushing me off, or is that a bee on your nose?",
+    "vi": "Bạn đang xua tôi đi, hay có con ong trên mũi bạn?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, or + câu hỏi",
+     "points": [
+      "bee: con ong",
+      "nose: mũi"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I told Kate I like her, and she brushed me off.",
+      "vi": "Mình nói thích Kate, mà cô ấy gạt mình ra."
+     },
+     {
+      "speaker": "B",
+      "en": "What did she do?",
+      "vi": "Cô ấy làm gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "She brushed my shoulder and left.",
+      "vi": "Cô ấy phủi vai mình rồi đi."
+     },
+     {
+      "speaker": "B",
+      "en": "That's not a no. That's dandruff.",
+      "vi": "Đâu phải từ chối. Tại gàu đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Sau buổi tiệc",
+     "points": [
+      "dandruff: gàu",
+      "shoulder: vai"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The boss ignored her concerns.",
+     "hint": "Dùng The boss, her concerns.",
+     "sampleAnswer": "The boss brushed off her concerns."
+    },
+    {
+     "prompt": "I asked him for help, but he coldly ignored me.",
+     "hint": "Dùng I asked him for help, but he, me.",
+     "sampleAnswer": "I asked him for help, but he brushed me off."
+    },
+    {
+     "prompt": "Clean the sand from your feet.",
+     "hint": "Dùng Brush, your feet.",
+     "sampleAnswer": "Brush the sand off your feet."
+    }
+   ],
+   "sampleSentences": [
+    "Don't brush off a pain like that, see a doctor.",
+    "She brushed the snow off the windshield."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1717,
+  "phrase": "play down",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Chào hỏi & trò chuyện",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pleɪ daʊn/",
+   "ipaTokens": [
+    {
+     "word": "play",
+     "ipa": "pleɪ"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào down."
+  },
+  "meanings": [
+   {
+    "vi": "Nói giảm, xem nhẹ, hạ thấp tầm quan trọng",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tay bó bột mà miệng bảo trầy sơ thôi.",
+   "usagePatterns": [
+    {
+     "pattern": "play down + điều gì",
+     "note": "Nói giảm.",
+     "example": {
+      "en": "The company played down the problem.",
+      "vi": "Công ty nói giảm vấn đề đi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ trực tiếp",
+       "points": [
+        "company: công ty",
+        "problem: vấn đề"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "play it down",
+     "note": "Coi như chuyện nhỏ.",
+     "example": {
+      "en": "She won the prize but played it down.",
+      "vi": "Cô ấy đoạt giải mà coi như chuyện nhỏ.",
+      "grammar": {
+       "structure": "Quá khứ đơn, đại từ đứng giữa",
+       "points": [
+        "prize: giải thưởng",
+        "won: đã thắng"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay gặp trong tin tức. Nói về mình thì là khiêm tốn."
+   ],
+   "commonMistakes": [
+    "Nói “play down it”. Đại từ đứng giữa: play it down."
+   ],
+   "contrasts": [
+    {
+     "phrase": "play along",
+     "difference": "Play along là hùa theo."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "downplay",
+     "nuance": "Giảm nhẹ."
+    },
+    {
+     "phrase": "make light of",
+     "nuance": "Coi nhẹ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "play up",
+     "nuance": "Thổi phồng."
+    },
+    {
+     "phrase": "make a big deal of",
+     "nuance": "Làm lớn chuyện."
+    }
+   ],
+   "collocations": [
+    "play down the risk",
+    "play it down",
+    "tried to play down the news",
+    "play down rumors"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "plays down",
+    "played down",
+    "playing down",
+    "play it down",
+    "played it down",
+    "plays it down",
+    "playing it down"
+   ],
+   "grammarNote": "Tách được. Đại từ luôn đứng giữa."
+  },
+  "examples": [
+   {
+    "en": "Dad played down the fire by asking who wanted toast.",
+    "vi": "Bố nói giảm vụ cháy bằng cách hỏi ai muốn ăn bánh mì nướng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + V-ing",
+     "points": [
+      "fire: đám cháy",
+      "toast: bánh mì nướng"
+     ]
+    }
+   },
+   {
+    "en": "The iceberg played down its size, and the ship believed it.",
+    "vi": "Tảng băng nói giảm kích cỡ của nó, và con tàu tin thật.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "size: kích cỡ",
+      "ship: con tàu"
+     ]
+    }
+   },
+   {
+    "en": "Grandma plays down her muscles, but she opened our garage by hand.",
+    "vi": "Bà nói khiêm tốn về cơ bắp, mà bà mở cửa nhà xe bằng tay không.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "muscles: cơ bắp",
+      "garage: nhà để xe"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My roommate played down the snake by calling it a long friend.",
+    "vi": "Bạn cùng phòng nói giảm về con rắn bằng cách gọi nó là bạn dài.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + V-ing",
+     "points": [
+      "snake: con rắn",
+      "long: dài"
+     ]
+    }
+   },
+   {
+    "en": "The mechanic tried to play it down, but he was wearing black.",
+    "vi": "Ông thợ máy cố nói nhẹ đi, mà ông mặc đồ đen như đưa tang.",
+    "grammar": {
+     "structure": "Quá khứ đơn, try + to",
+     "points": [
+      "mechanic: thợ máy",
+      "black: màu đen"
+     ]
+    }
+   },
+   {
+    "en": "Are you playing down your birthday, or did you eat the cake alone?",
+    "vi": "Bạn đang nói nhẹ về sinh nhật, hay ăn cái bánh một mình rồi?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, or + câu hỏi",
+     "points": [
+      "birthday: sinh nhật",
+      "alone: một mình"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "There's a small scratch on the car.",
+      "vi": "Xe có vết trầy nhỏ."
+     },
+     {
+      "speaker": "B",
+      "en": "Are you playing it down?",
+      "vi": "Anh đang nói giảm hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "Maybe a little.",
+      "vi": "Chắc có chút xíu."
+     },
+     {
+      "speaker": "B",
+      "en": "Harold, you're carrying the bumper.",
+      "vi": "Harold, anh đang ôm cái cản xe kìa."
+     }
+    ],
+    "grammar": {
+     "structure": "Sau khi lái xe về",
+     "points": [
+      "bumper: cản xe",
+      "scratch: vết trầy"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The mayor made the danger sound small.",
+     "hint": "Dùng The mayor, the danger.",
+     "sampleAnswer": "The mayor played down the danger."
+    },
+    {
+     "prompt": "He's always modest about his success.",
+     "hint": "Dùng He always, his success.",
+     "sampleAnswer": "He always plays down his success."
+    },
+    {
+     "prompt": "Don't act like it's nothing, it's a big award.",
+     "hint": "Dùng Don't, it's a big award.",
+     "sampleAnswer": "Don't play it down, it's a big award."
+    }
+   ],
+   "sampleSentences": [
+    "The coach tried to play down the injury.",
+    "Officials are playing down reports of a delay."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1721,
+  "phrase": "come off",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Nói về người khác"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/kʌm ɔf/",
+   "ipaTokens": [
+    {
+     "word": "come",
+     "ipa": "kʌm"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào off."
+  },
+  "meanings": [
+   {
+    "vi": "Bong ra, rơi ra, tuột ra",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Thành công, diễn ra suôn sẻ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tạo ấn tượng, trông như thế nào",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Anh chỉ ngại thôi mà người ta tưởng anh khinh khỉnh.",
+   "usagePatterns": [
+    {
+     "pattern": "ai, vật + comes off",
+     "note": "Bong, tuột ra.",
+     "example": {
+      "en": "A button came off my coat.",
+      "vi": "Một cái nút áo khoác của tôi bị tuột.",
+      "grammar": {
+       "structure": "Quá khứ đơn, nội động từ",
+       "points": [
+        "button: nút áo",
+        "coat: áo khoác"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "come off well, as planned",
+     "note": "Diễn ra suôn sẻ.",
+     "example": {
+      "en": "The party came off as planned.",
+      "vi": "Bữa tiệc diễn ra đúng kế hoạch.",
+      "grammar": {
+       "structure": "Quá khứ đơn, as + quá khứ phân từ",
+       "points": [
+        "party: bữa tiệc",
+        "planned: đã lên kế hoạch"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "come off as + tính từ",
+     "note": "Tạo ấn tượng là.",
+     "example": {
+      "en": "He comes off as rude.",
+      "vi": "Anh ấy tạo ấn tượng là thô lỗ.",
+      "grammar": {
+       "structure": "Hiện tại đơn, as + tính từ",
+       "points": [
+        "rude: thô lỗ",
+        "as: như là"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nói về nút áo, sơn, nắp, vết bẩn.",
+    "Nói về kế hoạch, sự kiện, trò đùa.",
+    "Ấn tượng có thể sai với con người thật."
+   ],
+   "commonMistakes": [
+    "Nói “come off like rude”. Trước tính từ dùng as."
+   ],
+   "contrasts": [
+    {
+     "phrase": "come across",
+     "difference": "Come across là tình cờ gặp."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "fall off",
+     "nuance": "Rơi ra."
+    },
+    {
+     "phrase": "go smoothly",
+     "nuance": "Trôi chảy."
+    },
+    {
+     "phrase": "seem",
+     "nuance": "Có vẻ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "stay on",
+     "nuance": "Dính chắc."
+    },
+    {
+     "phrase": "fall through",
+     "nuance": "Đổ bể."
+    },
+    {
+     "phrase": "hide your true self",
+     "nuance": "Giấu con người thật."
+    }
+   ],
+   "collocations": [
+    "the paint is coming off",
+    "come off as rude",
+    "it came off well",
+    "the lid won't come off"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "comes off",
+    "came off",
+    "coming off"
+   ],
+   "grammarNote": "Nội động từ, không tách. Quá khứ came."
+  },
+  "examples": [
+   {
+    "en": "Grandpa's mustache came off in the soup, and nobody was surprised.",
+    "vi": "Bộ ria của ông rớt vô tô súp, và không ai ngạc nhiên.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "mustache: bộ ria",
+      "surprised: ngạc nhiên"
+     ]
+    }
+   },
+   {
+    "en": "I wanted to come off as mysterious, but I walked into a pole.",
+    "vi": "Tôi muốn trông bí ẩn, mà lại đâm vô cây cột.",
+    "grammar": {
+     "structure": "Quá khứ đơn, want + to",
+     "points": [
+      "mysterious: bí ẩn",
+      "pole: cây cột"
+     ]
+    }
+   },
+   {
+    "en": "The bank robbery came off perfectly, except it was a bakery.",
+    "vi": "Vụ cướp ngân hàng diễn ra hoàn hảo, trừ việc đó là tiệm bánh.",
+    "grammar": {
+     "structure": "Quá khứ đơn, except + mệnh đề",
+     "points": [
+      "robbery: vụ cướp",
+      "bakery: tiệm bánh"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The doorknob came off, so I live in the bathroom now.",
+    "vi": "Tay nắm cửa rớt ra, nên giờ tôi sống trong nhà tắm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "doorknob: tay nắm cửa",
+      "bathroom: nhà tắm"
+     ]
+    }
+   },
+   {
+    "en": "My cat comes off as wise, but he is afraid of cucumbers.",
+    "vi": "Con mèo nhà tôi trông thông thái, mà nó sợ dưa leo.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "wise: thông thái",
+      "cucumbers: dưa leo"
+     ]
+    }
+   },
+   {
+    "en": "Do I come off as calm, or can you hear my knees?",
+    "vi": "Trông tôi có bình tĩnh không, hay bạn nghe được đầu gối tôi run?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, or + câu hỏi",
+     "points": [
+      "calm: bình tĩnh",
+      "knees: đầu gối"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did I come off as confident?",
+      "vi": "Mình trông có tự tin không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Yes, until your wig came off.",
+      "vi": "Có, cho tới khi tóc giả rớt."
+     },
+     {
+      "speaker": "A",
+      "en": "Did she notice?",
+      "vi": "Cô ấy có để ý không?"
+     },
+     {
+      "speaker": "B",
+      "en": "She's wearing it.",
+      "vi": "Cô ấy đang đội nó kìa."
+     }
+    ],
+    "grammar": {
+     "structure": "Sau buổi hẹn đầu",
+     "points": [
+      "wig: tóc giả",
+      "confident: tự tin"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The label fell from the jar.",
+     "hint": "Dùng The label, the jar.",
+     "sampleAnswer": "The label came off the jar."
+    },
+    {
+     "prompt": "The show went well last night.",
+     "hint": "Dùng The show, well last night.",
+     "sampleAnswer": "The show came off well last night."
+    },
+    {
+     "prompt": "She seems cold when you first meet her.",
+     "hint": "Dùng She, as cold when you first meet her.",
+     "sampleAnswer": "She comes off as cold when you first meet her."
+    }
+   ],
+   "sampleSentences": [
+    "The wallpaper is coming off in the kitchen.",
+    "I didn't mean to come off as bossy."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1736,
+  "phrase": "lead on",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/lid ɑn/",
+   "ipaTokens": [
+    {
+     "word": "lead",
+     "ipa": "lid"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Lead ở đây vần với need. Nhấn vào on."
+  },
+  "meanings": [
+   {
+    "vi": "Thả thính, gieo hy vọng ảo",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Dẫn đường, đi trước",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Người cầm đèn đi trước, cả đoàn nối đuôi theo.",
+   "usagePatterns": [
+    {
+     "pattern": "lead + ai + on",
+     "note": "Gieo hy vọng cho ai.",
+     "example": {
+      "en": "He led her on for months.",
+      "vi": "Anh ấy gieo hy vọng cho cô ấy mấy tháng trời.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "months: tháng",
+        "her: cô ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "stop leading + ai + on",
+     "note": "Đừng thả thính nữa.",
+     "example": {
+      "en": "Stop leading him on.",
+      "vi": "Đừng gieo hy vọng cho anh ấy nữa.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, stop + V-ing",
+       "points": [
+        "stop: dừng lại",
+        "him: anh ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "lead on",
+     "note": "Dẫn đường đi.",
+     "example": {
+      "en": "You know the way, so lead on.",
+      "vi": "Bạn biết đường, vậy dẫn đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, so + mệnh đề",
+       "points": [
+        "way: đường đi",
+        "know: biết"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Có ý trách. Người bị dẫn dụ đứng giữa lead và on.",
+    "Thường nói vui, hơi kiểu cách, khi nhường ai đi trước."
+   ],
+   "commonMistakes": [
+    "Nói “lead on her”. Người đứng giữa: lead her on."
+   ],
+   "contrasts": [
+    {
+     "phrase": "lead to",
+     "difference": "Lead to là dẫn đến kết quả gì."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "string along",
+     "nuance": "Dắt mũi, cho hy vọng hão."
+    },
+    {
+     "phrase": "go ahead",
+     "nuance": "Đi trước đi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "be upfront with",
+     "nuance": "Thẳng thắn với."
+    },
+    {
+     "phrase": "follow behind",
+     "nuance": "Đi theo sau."
+    }
+   ],
+   "collocations": [
+    "lead him on",
+    "led me on",
+    "stop leading her on",
+    "lead on, captain"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "leads on",
+    "led on",
+    "leading on",
+    "lead me on",
+    "lead him on",
+    "lead her on",
+    "led me on",
+    "led him on",
+    "led her on",
+    "leading me on",
+    "leading him on",
+    "leading her on",
+    "lead anyone on",
+    "leads him on",
+    "leading the cat on",
+    "led us on",
+    "led the dog on",
+    "leads me on"
+   ],
+   "grammarNote": "Nghĩa một phải tách. Quá khứ led, đọc giống red."
+  },
+  "examples": [
+   {
+    "en": "The bakery window led me on, and the door said closed.",
+    "vi": "Cửa kính tiệm bánh gieo hy vọng cho tôi, còn cửa ra vào ghi đóng cửa.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "window: cửa sổ",
+      "closed: đóng cửa"
+     ]
+    }
+   },
+   {
+    "en": "Lead on, brave hamster, we trust your sense of direction.",
+    "vi": "Dẫn đường đi, hamster dũng cảm, tụi ta tin khả năng định hướng của ngươi.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, hiện tại đơn",
+     "points": [
+      "brave: dũng cảm",
+      "direction: phương hướng"
+     ]
+    }
+   },
+   {
+    "en": "My gym membership thinks I led it on.",
+    "vi": "Thẻ tập gym nghĩ là tôi thả thính nó.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề phụ quá khứ",
+     "points": [
+      "gym: phòng tập",
+      "membership: thẻ thành viên"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "You're leading the cat on with an empty can.",
+    "vi": "Bạn đang gieo hy vọng cho con mèo bằng cái hộp rỗng.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, with + danh từ",
+     "points": [
+      "empty: rỗng",
+      "can: cái hộp"
+     ]
+    }
+   },
+   {
+    "en": "Dad shouted, \"Lead on!\" and followed a parade for two towns.",
+    "vi": "Bố la “Dẫn đường đi!” rồi theo đoàn diễu hành qua hai thị trấn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "parade: đoàn diễu hành",
+      "towns: thị trấn"
+     ]
+    }
+   },
+   {
+    "en": "Did she lead you on, or did she only ask for the salt?",
+    "vi": "Cô ấy thả thính bạn, hay chỉ xin lọ muối?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "salt: muối",
+      "only: chỉ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The barista drew a heart in my coffee.",
+      "vi": "Anh pha cà phê vẽ trái tim trong ly mình."
+     },
+     {
+      "speaker": "B",
+      "en": "Everyone gets a heart.",
+      "vi": "Ai cũng được trái tim mà."
+     },
+     {
+      "speaker": "A",
+      "en": "So he's leading me on?",
+      "vi": "Vậy là ảnh thả thính mình hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "He's leading forty people on. Before nine.",
+      "vi": "Ảnh thả thính bốn chục người. Trước chín giờ sáng."
+     }
+    ],
+    "grammar": {
+     "structure": "Trong quán cà phê",
+     "points": [
+      "barista: người pha cà phê",
+      "heart: hình trái tim"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He made me believe he loved me, but he didn't.",
+     "hint": "Dùng He, but he never loved me.",
+     "sampleAnswer": "He led me on, but he never loved me."
+    },
+    {
+     "prompt": "Don't give her false hope if you're not interested.",
+     "hint": "Dùng Don't, if you're not interested.",
+     "sampleAnswer": "Don't lead her on if you're not interested."
+    },
+    {
+     "prompt": "Show us the way, and we'll follow.",
+     "hint": "Dùng một câu mệnh lệnh ngắn, rồi and we'll follow.",
+     "sampleAnswer": "Lead on, and we'll follow."
+    }
+   ],
+   "sampleSentences": [
+    "I never meant to lead you on.",
+    "She told him the truth so she wouldn't lead him on."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1737,
+  "phrase": "string along",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tình yêu, gia đình, bạn bè",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/strɪŋ əˈlɔŋ/",
+   "ipaTokens": [
+    {
+     "word": "string",
+     "ipa": "strɪŋ"
+    },
+    {
+     "word": "along",
+     "ipa": "əˈlɔŋ"
+    }
+   ],
+   "stressNote": "Nhấn vào string và âm sau của along."
+  },
+  "meanings": [
+   {
+    "vi": "Gieo hy vọng hão, dắt mũi ai đó",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Hùa theo, thuận theo",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Cả nhóm rủ đi, mình cũng xách nón đi cùng.",
+   "usagePatterns": [
+    {
+     "pattern": "string + ai + along",
+     "note": "Dắt mũi ai.",
+     "example": {
+      "en": "The company strung him along for a year.",
+      "vi": "Công ty dắt mũi anh ấy cả năm trời.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "year: năm",
+        "company: công ty"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "keep stringing + ai + along",
+     "note": "Cứ hứa hẹn hoài.",
+     "example": {
+      "en": "They keep stringing us along.",
+      "vi": "Họ cứ hứa hẹn hoài với tụi tôi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, keep + V-ing",
+       "points": [
+        "keep: tiếp tục",
+        "us: chúng tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "string along with + ai",
+     "note": "Đi theo, hùa theo.",
+     "example": {
+      "en": "I'll string along with you guys.",
+      "vi": "Tôi sẽ đi theo mấy bạn.",
+      "grammar": {
+       "structure": "Tương lai với will, with + danh từ",
+       "points": [
+        "guys: mấy bạn",
+        "you: bạn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Có ý trách. Nói về tình cảm, việc làm, hợp đồng.",
+    "Ít gặp hơn. Nay người ta hay nói tag along."
+   ],
+   "commonMistakes": [
+    "Nói “stringed me along”. Quá khứ là strung."
+   ],
+   "contrasts": [
+    {
+     "phrase": "no strings attached",
+     "difference": "No strings attached là không kèm điều kiện."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "lead on",
+     "nuance": "Gieo hy vọng ảo."
+    },
+    {
+     "phrase": "tag along",
+     "nuance": "Đi theo."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "be straight with",
+     "nuance": "Nói thật với."
+    },
+    {
+     "phrase": "go your own way",
+     "nuance": "Đi đường riêng."
+    }
+   ],
+   "collocations": [
+    "string me along",
+    "strung her along for years",
+    "stop stringing him along",
+    "string along with us"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "strings along",
+    "strung along",
+    "stringing along",
+    "string me along",
+    "string him along",
+    "string her along",
+    "strung me along",
+    "strung him along",
+    "strung her along",
+    "stringing me along",
+    "stringing him along",
+    "stringing us along",
+    "strung us along",
+    "strings me along",
+    "string us along",
+    "stringing you along",
+    "stringing her along",
+    "strings him along",
+    "string you along"
+   ],
+   "grammarNote": "Nghĩa một phải tách. Bất quy tắc: string, strung, strung."
+  },
+  "examples": [
+   {
+    "en": "The guitar shop strung me along for months about the strings.",
+    "vi": "Tiệm ghi-ta dắt mũi tôi mấy tháng trời về vụ dây đàn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, chơi chữ với strings",
+     "points": [
+      "shop: cửa tiệm",
+      "months: tháng"
+     ]
+    }
+   },
+   {
+    "en": "My diet strings me along with photos of old jeans.",
+    "vi": "Kế hoạch ăn kiêng dắt mũi tôi bằng hình cái quần jean cũ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "diet: chế độ ăn kiêng",
+      "photos: hình ảnh"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa strung along with the marching band and is now their tuba.",
+    "vi": "Ông đi theo dàn nhạc diễu hành và giờ là người thổi kèn tuba.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "band: ban nhạc",
+      "tuba: kèn tuba"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The kitten knew I was stringing her along, and she sent an invoice.",
+    "vi": "Con mèo con biết tôi đang dắt mũi nó, và nó gửi hoá đơn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, quá khứ tiếp diễn",
+     "points": [
+      "kitten: mèo con",
+      "invoice: hoá đơn"
+     ]
+    }
+   },
+   {
+    "en": "The plumber keeps stringing us along, and the fish love it.",
+    "vi": "Ông thợ ống nước cứ hứa hoài, còn mấy con cá thì thích lắm.",
+    "grammar": {
+     "structure": "Hiện tại đơn, keep + V-ing",
+     "points": [
+      "plumber: thợ ống nước",
+      "love: thích"
+     ]
+    }
+   },
+   {
+    "en": "Are they stringing you along, or is that yarn just very long?",
+    "vi": "Họ đang dắt mũi bạn, hay cuộn len đó dài quá?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, or + câu hỏi",
+     "points": [
+      "yarn: cuộn len",
+      "long: dài"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Rick says we'll marry when the moon is blue.",
+      "vi": "Rick nói tụi mình sẽ cưới khi mặt trăng màu xanh."
+     },
+     {
+      "speaker": "B",
+      "en": "He's stringing you along.",
+      "vi": "Anh ta đang dắt mũi bạn đó."
+     },
+     {
+      "speaker": "A",
+      "en": "He bought blue paint!",
+      "vi": "Ảnh mua sơn xanh rồi!"
+     },
+     {
+      "speaker": "B",
+      "en": "And a ladder? Okay, when's the wedding?",
+      "vi": "Còn cái thang? Rồi, chừng nào cưới?"
+     }
+    ],
+    "grammar": {
+     "structure": "Nói về bạn trai",
+     "points": [
+      "moon: mặt trăng",
+      "wedding: đám cưới"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She gave him false hope for two years.",
+     "hint": "Dùng She, for two years.",
+     "sampleAnswer": "She strung him along for two years."
+    },
+    {
+     "prompt": "The buyer keeps promising but never signs.",
+     "hint": "Dùng The buyer keeps, and never signs.",
+     "sampleAnswer": "The buyer keeps stringing us along and never signs."
+    },
+    {
+     "prompt": "If you're going to the lake, I'll come too.",
+     "hint": "Dùng If you're going to the lake, I'll.",
+     "sampleAnswer": "If you're going to the lake, I'll string along."
+    }
+   ],
+   "sampleSentences": [
+    "If he doesn't want the job done, he shouldn't string us along.",
+    "I think they're just stringing her along."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1750,
+  "phrase": "warm up to",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/wɔrm ʌp tu/",
+   "ipaTokens": [
+    {
+     "word": "warm",
+     "ipa": "wɔrm"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    },
+    {
+     "word": "to",
+     "ipa": "tu"
+    }
+   ],
+   "stressNote": "Nhấn vào warm và up."
+  },
+  "meanings": [
+   {
+    "vi": "Dần có thiện cảm, dần đón nhận",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Hôm đầu ngồi tận góc phòng, tuần sau đã tựa vai cười.",
+   "usagePatterns": [
+    {
+     "pattern": "warm up to + ai",
+     "note": "Dần thấy mến ai.",
+     "example": {
+      "en": "The kids warmed up to their new teacher.",
+      "vi": "Bọn trẻ dần mến cô giáo mới.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + danh từ",
+       "points": [
+        "teacher: giáo viên",
+        "new: mới"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "warm up to the idea",
+     "note": "Dần thấy ý đó hay.",
+     "example": {
+      "en": "Dad is warming up to the idea.",
+      "vi": "Bố đang dần chấp nhận ý đó.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn, to + danh từ",
+       "points": [
+        "idea: ý tưởng",
+        "dad: bố"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Lúc đầu e dè, sau mới thích. Dùng được ở mọi nơi."
+   ],
+   "commonMistakes": [
+    "Nói “warm up with him”. Đúng là warm up to him."
+   ],
+   "contrasts": [
+    {
+     "phrase": "warm up the soup",
+     "difference": "Warm up the soup là hâm nóng súp."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "take to",
+     "nuance": "Thấy mến."
+    },
+    {
+     "phrase": "grow fond of",
+     "nuance": "Dần yêu mến."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "give the cold shoulder",
+     "nuance": "Lạnh nhạt."
+    },
+    {
+     "phrase": "turn against",
+     "nuance": "Quay lưng lại."
+    }
+   ],
+   "collocations": [
+    "warm up to him",
+    "warm up to the idea",
+    "slowly warming up to her",
+    "take time to warm up to people"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "warms up to",
+    "warmed up to",
+    "warming up to"
+   ],
+   "grammarNote": "Không tách. Sau to là người hoặc ý tưởng."
+  },
+  "examples": [
+   {
+    "en": "The snowman warmed up to me, and that was a sad afternoon.",
+    "vi": "Người tuyết dần ấm áp với tôi, và đó là một buổi chiều buồn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, chơi chữ với warm",
+     "points": [
+      "sad: buồn",
+      "afternoon: buổi chiều"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa is warming up to the robot, it now has his old hat.",
+    "vi": "Ông đang dần mến con robot, giờ nó đội cái nón cũ của ông.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, hiện tại đơn",
+     "points": [
+      "robot: người máy",
+      "hat: cái nón"
+     ]
+    }
+   },
+   {
+    "en": "My cat warmed up to my boyfriend right after he moved out.",
+    "vi": "Con mèo dần mến bạn trai tôi ngay sau khi anh ấy dọn đi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, after + mệnh đề",
+     "points": [
+      "boyfriend: bạn trai",
+      "moved: đã dọn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The oven warms up to people quickly, but the fridge stays cold.",
+    "vi": "Cái lò thân với người ta lẹ lắm, còn tủ lạnh thì vẫn lạnh lùng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, but + mệnh đề",
+     "points": [
+      "oven: cái lò",
+      "fridge: tủ lạnh"
+     ]
+    }
+   },
+   {
+    "en": "I'm slowly warming up to kale, from across the room.",
+    "vi": "Tôi đang dần có thiện cảm với cải xoăn, từ phía bên kia phòng.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, trạng từ slowly",
+     "points": [
+      "kale: cải xoăn",
+      "slowly: chậm rãi"
+     ]
+    }
+   },
+   {
+    "en": "Is she warming up to you, or is she just stealing your blanket?",
+    "vi": "Cô ấy dần mến bạn, hay chỉ đang giành cái mền của bạn?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, or + câu hỏi",
+     "points": [
+      "stealing: đang lấy trộm",
+      "blanket: cái mền"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I think your dad is warming up to me.",
+      "vi": "Anh nghĩ bố em dần mến anh rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Really? What did he say?",
+      "vi": "Thiệt hả? Bố nói gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "He used my name!",
+      "vi": "Bố gọi tên anh!"
+     },
+     {
+      "speaker": "B",
+      "en": "Your name isn't Burger, honey. He was ordering.",
+      "vi": "Anh đâu có tên Burger, anh yêu. Bố đang gọi món mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Bố vợ tới chơi",
+     "points": [
+      "burger: bánh kẹp thịt",
+      "name: tên"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "At first she didn't like him, but now she's starting to.",
+     "hint": "Dùng At first she didn't like him, but now she's.",
+     "sampleAnswer": "At first she didn't like him, but now she's warming up to him."
+    },
+    {
+     "prompt": "It takes our dog a while to like strangers.",
+     "hint": "Dùng It takes our dog a while to, strangers.",
+     "sampleAnswer": "It takes our dog a while to warm up to strangers."
+    },
+    {
+     "prompt": "Little by little, my parents accepted the plan.",
+     "hint": "Dùng Little by little, my parents, the plan.",
+     "sampleAnswer": "Little by little, my parents warmed up to the plan."
+    }
+   ],
+   "sampleSentences": [
+    "Give him time, he'll warm up to you.",
+    "Voters are finally warming up to the new mayor."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1756,
+  "phrase": "break off",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/breɪk ɔf/",
+   "ipaTokens": [
+    {
+     "word": "break",
+     "ipa": "breɪk"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào break và off."
+  },
+  "meanings": [
+   {
+    "vi": "Cắt đứt, chấm dứt quan hệ, đàm phán",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đột ngột ngừng lại, bỏ lửng câu nói",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bẻ gãy, tách rời ra",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Thanh sô-cô-la kêu cái rắc, một miếng nhỏ rời ra.",
+   "usagePatterns": [
+    {
+     "pattern": "break off + quan hệ, đàm phán",
+     "note": "Chấm dứt.",
+     "example": {
+      "en": "They broke off the engagement.",
+      "vi": "Họ huỷ hôn ước.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ trực tiếp",
+       "points": [
+        "engagement: hôn ước",
+        "they: họ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "break off in the middle of",
+     "note": "Ngừng giữa chừng.",
+     "example": {
+      "en": "He broke off in the middle of a sentence.",
+      "vi": "Anh ấy ngừng lại giữa câu.",
+      "grammar": {
+       "structure": "Quá khứ đơn, cụm giới từ",
+       "points": [
+        "sentence: câu",
+        "middle: giữa"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "break off a piece",
+     "note": "Bẻ một miếng.",
+     "example": {
+      "en": "Break off a piece of bread for me.",
+      "vi": "Bẻ cho tôi một miếng bánh mì.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, for + tân ngữ",
+       "points": [
+        "piece: miếng",
+        "bread: bánh mì"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay đi với engagement, talks, relations.",
+    "Hay gặp trong truyện, văn viết.",
+    "Nghĩa đen. Vật cũng có thể tự gãy: the handle broke off."
+   ],
+   "commonMistakes": [
+    "Nói “break off with my boyfriend”. Chia tay ai thì nói break up with."
+   ],
+   "contrasts": [
+    {
+     "phrase": "break even",
+     "difference": "Break even là hoà vốn."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "call off",
+     "nuance": "Huỷ bỏ."
+    },
+    {
+     "phrase": "stop short",
+     "nuance": "Dừng đột ngột."
+    },
+    {
+     "phrase": "snap off",
+     "nuance": "Bẻ gãy."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "make up",
+     "nuance": "Làm lành."
+    },
+    {
+     "phrase": "carry on",
+     "nuance": "Nói tiếp, làm tiếp."
+    },
+    {
+     "phrase": "attach",
+     "nuance": "Gắn vào."
+    }
+   ],
+   "collocations": [
+    "break off the engagement",
+    "break off talks",
+    "break off a piece",
+    "broke off in mid-sentence"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "breaks off",
+    "broke off",
+    "breaking off",
+    "broken off",
+    "break it off",
+    "broke it off"
+   ],
+   "grammarNote": "Tách được ở nghĩa một và ba: break it off. Quá khứ broke."
+  },
+  "examples": [
+   {
+    "en": "I broke off a piece of Grandma's fruitcake, and the hammer broke too.",
+    "vi": "Tôi bẻ một miếng bánh trái cây của bà, và cây búa cũng gãy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "piece: miếng",
+      "hammer: cái búa"
+     ]
+    }
+   },
+   {
+    "en": "She broke off the engagement because he clapped when the plane landed.",
+    "vi": "Cô ấy huỷ hôn ước vì anh ta vỗ tay lúc máy bay hạ cánh.",
+    "grammar": {
+     "structure": "Quá khứ đơn, because + mệnh đề",
+     "points": [
+      "clapped: đã vỗ tay",
+      "landed: đã hạ cánh"
+     ]
+    }
+   },
+   {
+    "en": "The parrot broke off in the middle of our secret and asked for a crowd.",
+    "vi": "Con vẹt ngừng giữa chừng bí mật của tụi tôi và đòi thêm khán giả.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "secret: bí mật",
+      "crowd: đám đông"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The gingerbread man broke off peace talks and also his left leg.",
+    "vi": "Người bánh gừng chấm dứt hoà đàm và gãy luôn chân trái.",
+    "grammar": {
+     "structure": "Quá khứ đơn, chơi chữ hai nghĩa",
+     "points": [
+      "peace: hoà bình",
+      "leg: cái chân"
+     ]
+    }
+   },
+   {
+    "en": "The knob broke off, and Dad calls it a wireless stove now.",
+    "vi": "Cái núm gãy ra, và giờ bố gọi nó là bếp không dây.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "knob: cái núm",
+      "stove: cái bếp"
+     ]
+    }
+   },
+   {
+    "en": "Did he break it off, or did he just run out of stamps?",
+    "vi": "Anh ta chia tay thật, hay chỉ hết tem gửi thư?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "stamps: con tem",
+      "just: chỉ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I heard you broke off the engagement.",
+      "vi": "Mình nghe nói bạn huỷ hôn ước."
+     },
+     {
+      "speaker": "B",
+      "en": "Yes. It started with the chocolate.",
+      "vi": "Ừ. Bắt đầu từ thanh sô-cô-la."
+     },
+     {
+      "speaker": "A",
+      "en": "What happened?",
+      "vi": "Chuyện gì xảy ra?"
+     },
+     {
+      "speaker": "B",
+      "en": "I said break off a piece. He gave me the wrapper.",
+      "vi": "Mình nói bẻ cho mình một miếng. Ảnh đưa mình cái vỏ."
+     }
+    ],
+    "grammar": {
+     "structure": "Trong bếp",
+     "points": [
+      "antenna: cần bắt sóng",
+      "proposal: lời cầu hôn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The two countries ended their talks last night.",
+     "hint": "Dùng The two countries, their talks last night.",
+     "sampleAnswer": "The two countries broke off their talks last night."
+    },
+    {
+     "prompt": "She suddenly stopped speaking when he walked in.",
+     "hint": "Dùng She, when he walked in.",
+     "sampleAnswer": "She broke off when he walked in."
+    },
+    {
+     "prompt": "Snap a branch from that tree for the fire.",
+     "hint": "Dùng một câu mệnh lệnh, a branch from that tree for the fire.",
+     "sampleAnswer": "Break off a branch from that tree for the fire."
+    }
+   ],
+   "sampleSentences": [
+    "The handle broke off in my hand.",
+    "After two years together, she decided to break it off."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1787,
+  "phrase": "pencil in",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈpɛnsəl ɪn/",
+   "ipaTokens": [
+    {
+     "word": "pencil",
+     "ipa": "ˈpɛnsəl"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của pencil và vào in."
+  },
+  "meanings": [
+   {
+    "vi": "Lên lịch tạm thời, đặt lịch dự kiến",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ghi bằng bút chì vào ô lịch, để sẵn cục tẩy bên cạnh.",
+   "usagePatterns": [
+    {
+     "pattern": "pencil in + cuộc hẹn",
+     "note": "Tạm ghi lịch.",
+     "example": {
+      "en": "Let's pencil in lunch for Friday.",
+      "vi": "Tạm ghi lịch ăn trưa thứ sáu nha.",
+      "grammar": {
+       "structure": "Let's + động từ, for + ngày",
+       "points": [
+        "lunch: bữa trưa",
+        "Friday: thứ sáu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "pencil + ai + in for",
+     "note": "Tạm xếp cho ai lịch.",
+     "example": {
+      "en": "I'll pencil you in for noon.",
+      "vi": "Tôi sẽ tạm xếp bạn vào buổi trưa.",
+      "grammar": {
+       "structure": "Tương lai với will, tân ngữ đứng giữa",
+       "points": [
+        "noon: buổi trưa",
+        "you: bạn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Lịch có thể đổi. Dùng tốt ở công sở, phòng khám."
+   ],
+   "commonMistakes": [
+    "Nói “pencil in you”. Đại từ đứng giữa: pencil you in."
+   ],
+   "contrasts": [
+    {
+     "phrase": "pen a letter",
+     "difference": "Pen a letter là viết một lá thư."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "tentatively schedule",
+     "nuance": "Tạm lên lịch."
+    },
+    {
+     "phrase": "set a rough date",
+     "nuance": "Chọn ngày dự kiến."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "set in stone",
+     "nuance": "Chốt chắc chắn."
+    },
+    {
+     "phrase": "cancel",
+     "nuance": "Huỷ."
+    }
+   ],
+   "collocations": [
+    "pencil you in",
+    "pencil it in",
+    "pencil in a meeting",
+    "penciled in for Tuesday"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "pencils in",
+    "penciled in",
+    "penciling in",
+    "pencil you in",
+    "pencil it in",
+    "pencil me in",
+    "penciled me in",
+    "pencil him in",
+    "penciled it in",
+    "penciled us in",
+    "pencil us in",
+    "penciled him in",
+    "pencil her in"
+   ],
+   "grammarNote": "Tách được. Quá khứ kiểu Mỹ: penciled, một chữ l."
+  },
+  "examples": [
+   {
+    "en": "I penciled in a nap, and the nap wrote itself in pen.",
+    "vi": "Tôi tạm ghi lịch ngủ trưa, và giấc ngủ tự ghi lại bằng bút mực.",
+    "grammar": {
+     "structure": "Quá khứ đơn, đại từ phản thân",
+     "points": [
+      "nap: giấc ngủ ngắn",
+      "pen: bút mực"
+     ]
+    }
+   },
+   {
+    "en": "My dentist penciled me in for Tuesday with a very sharp pencil.",
+    "vi": "Nha sĩ tạm xếp tôi vào thứ ba bằng cây bút chì rất nhọn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + ngày",
+     "points": [
+      "dentist: nha sĩ",
+      "sharp: nhọn"
+     ]
+    }
+   },
+   {
+    "en": "The groom only penciled in the wedding, and the bride found the eraser.",
+    "vi": "Chú rể chỉ tạm ghi ngày cưới, và cô dâu tìm thấy cục tẩy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "groom: chú rể",
+      "eraser: cục tẩy"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My toddler penciled in a meeting on the living room wall.",
+    "vi": "Đứa nhỏ ghi lịch họp lên tường phòng khách.",
+    "grammar": {
+     "structure": "Quá khứ đơn, on + nơi chốn",
+     "points": [
+      "meeting: cuộc họp",
+      "wall: bức tường"
+     ]
+    }
+   },
+   {
+    "en": "Grandma can pencil you in between bingo and karate.",
+    "vi": "Bà có thể tạm xếp bạn vào giữa giờ bingo và karate.",
+    "grammar": {
+     "structure": "Can + động từ, between + danh từ",
+     "points": [
+      "between: giữa",
+      "karate: võ karate"
+     ]
+    }
+   },
+   {
+    "en": "Can you pencil me in, or is your calendar all hearts and ducks?",
+    "vi": "Bạn xếp tôi vào được không, hay lịch bạn toàn hình trái tim với vịt?",
+    "grammar": {
+     "structure": "Câu hỏi với can, or + câu hỏi",
+     "points": [
+      "calendar: lịch",
+      "ducks: con vịt"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai mẹ con",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "When can I see you, sweetheart?",
+      "vi": "Chừng nào mẹ gặp được con đây?"
+     },
+     {
+      "speaker": "B",
+      "en": "I'll pencil you in for dinner on Sunday.",
+      "vi": "Con tạm xếp mẹ vào bữa tối Chủ nhật nha."
+     },
+     {
+      "speaker": "A",
+      "en": "So busy! Fine.",
+      "vi": "Bận ghê! Được rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Great. Can you bring the dinner? And my laundry?",
+      "vi": "Hay quá. Mẹ đem bữa tối theo nha? Với đồ giặt của con?"
+     }
+    ],
+    "grammar": {
+     "structure": "Con dọn ra riêng",
+     "points": [
+      "dinner: bữa tối",
+      "laundry: đồ giặt"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Let's make a temporary plan to meet on Monday.",
+     "hint": "Dùng Let's, a meeting for Monday.",
+     "sampleAnswer": "Let's pencil in a meeting for Monday."
+    },
+    {
+     "prompt": "I'll put you on the schedule for three, but it may change.",
+     "hint": "Dùng I'll, for three, but it may change.",
+     "sampleAnswer": "I'll pencil you in for three, but it may change."
+    },
+    {
+     "prompt": "The launch is planned for May, but not confirmed.",
+     "hint": "Dùng The launch is, for May.",
+     "sampleAnswer": "The launch is penciled in for May."
+    }
+   ],
+   "sampleSentences": [
+    "We've penciled in the tenth, but nothing is final.",
+    "Pencil me in for Thursday, and I'll confirm tomorrow."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1796,
+  "phrase": "sign off (on)",
+  "level": "C",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Ý kiến, đồng ý / từ chối"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/saɪn ɔf ɑn/",
+   "ipaTokens": [
+    {
+     "word": "sign",
+     "ipa": "saɪn"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    },
+    {
+     "word": "on",
+     "ipa": "ɑn"
+    }
+   ],
+   "stressNote": "Nhấn vào sign và off."
+  },
+  "meanings": [
+   {
+    "vi": "Ký duyệt, chính thức phê duyệt",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Kết thúc công việc trong ngày",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Chào kết thúc thư hoặc chương trình",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Dòng cuối lá thư, một câu chào rồi tên người viết.",
+   "usagePatterns": [
+    {
+     "pattern": "sign off on + kế hoạch",
+     "note": "Phê duyệt.",
+     "example": {
+      "en": "The boss signed off on the budget.",
+      "vi": "Sếp đã duyệt ngân sách.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + danh từ",
+       "points": [
+        "budget: ngân sách",
+        "boss: sếp"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "sign off for the day",
+     "note": "Nghỉ, hết giờ làm.",
+     "example": {
+      "en": "I'm signing off for the day.",
+      "vi": "Tôi xin kết thúc công việc hôm nay.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn, for + danh từ",
+       "points": [
+        "day: ngày",
+        "off: tắt, nghỉ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "sign off with + lời chào",
+     "note": "Kết thúc bằng.",
+     "example": {
+      "en": "She signs off with \"Take care.\"",
+      "vi": "Cô ấy kết thúc bằng câu “Giữ sức khoẻ nhé”.",
+      "grammar": {
+       "structure": "Hiện tại đơn, with + danh từ",
+       "points": [
+        "care: sự chăm sóc",
+        "take: cầm, giữ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Phải có on trước thứ được duyệt.",
+    "Hay dùng khi làm từ xa, trên phòng chat.",
+    "Dùng cho thư, đài, tivi. Danh từ: sign-off."
+   ],
+   "commonMistakes": [
+    "Nói “sign off the plan” với người Mỹ. Họ nói sign off on the plan."
+   ],
+   "contrasts": [
+    {
+     "phrase": "sign up",
+     "difference": "Sign up là đăng ký."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "approve",
+     "nuance": "Phê duyệt."
+    },
+    {
+     "phrase": "log off",
+     "nuance": "Thoát, nghỉ máy."
+    },
+    {
+     "phrase": "say goodbye",
+     "nuance": "Chào tạm biệt."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "reject",
+     "nuance": "Bác bỏ."
+    },
+    {
+     "phrase": "log on",
+     "nuance": "Đăng nhập."
+    },
+    {
+     "phrase": "say hello",
+     "nuance": "Chào mở đầu."
+    }
+   ],
+   "collocations": [
+    "sign off on the plan",
+    "sign off for the night",
+    "sign off with love",
+    "signed off on the deal"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "sign off on",
+    "sign off",
+    "signs off",
+    "signed off",
+    "signing off"
+   ],
+   "grammarNote": "Không tách. Chỉ nghĩa phê duyệt mới cần on."
+  },
+  "examples": [
+   {
+    "en": "The cat signed off on the new couch with all ten claws.",
+    "vi": "Con mèo duyệt cái sofa mới bằng đủ mười móng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "couch: ghế sofa",
+      "claws: móng vuốt"
+     ]
+    }
+   },
+   {
+    "en": "Dad signs off every text with his full name and blood type.",
+    "vi": "Bố kết thúc mọi tin nhắn bằng họ tên đầy đủ và nhóm máu.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "text: tin nhắn",
+      "blood: máu"
+     ]
+    }
+   },
+   {
+    "en": "The rooster signed off at noon and left the sun in charge.",
+    "vi": "Con gà trống hết giờ làm lúc trưa và giao lại cho mặt trời.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "rooster: gà trống",
+      "charge: sự phụ trách"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Mom won't sign off on the trampoline until the roof is softer.",
+    "vi": "Mẹ không duyệt vụ bạt nhún cho tới khi mái nhà mềm hơn.",
+    "grammar": {
+     "structure": "Phủ định với won't, until + mệnh đề",
+     "points": [
+      "trampoline: bạt nhún",
+      "softer: mềm hơn"
+     ]
+    }
+   },
+   {
+    "en": "My uncle signed off the radio show with a sneeze, and it got an award.",
+    "vi": "Chú tôi kết thúc chương trình đài bằng cái hắt hơi, và nó được giải.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "sneeze: cái hắt hơi",
+      "award: giải thưởng"
+     ]
+    }
+   },
+   {
+    "en": "Did you sign off on this, or did the coffee mug leave that circle?",
+    "vi": "Bạn duyệt cái này rồi hả, hay cái ly để lại vòng tròn đó?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "mug: cái ly",
+      "circle: vòng tròn"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Did the boss sign off on our slides?",
+      "vi": "Sếp duyệt mấy trang trình chiếu của mình chưa?"
+     },
+     {
+      "speaker": "B",
+      "en": "She did!",
+      "vi": "Duyệt rồi!"
+     },
+     {
+      "speaker": "A",
+      "en": "Great, then I'm signing off for today.",
+      "vi": "Tốt, vậy tôi nghỉ hôm nay đây."
+     },
+     {
+      "speaker": "B",
+      "en": "Wait, don't stand up. We can see the pajamas.",
+      "vi": "Khoan, đừng đứng lên. Tụi tôi thấy đồ ngủ đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Gọi video cuối ngày",
+     "points": [
+      "slides: trang trình chiếu",
+      "pajamas: đồ ngủ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The director approved the final design.",
+     "hint": "Dùng The director, the final design.",
+     "sampleAnswer": "The director signed off on the final design."
+    },
+    {
+     "prompt": "I've finished work for tonight, goodbye everyone.",
+     "hint": "Dùng I'm, for tonight, goodbye everyone.",
+     "sampleAnswer": "I'm signing off for tonight, goodbye everyone."
+    },
+    {
+     "prompt": "He ended the letter with \"Yours truly.\"",
+     "hint": "Dùng He, with \"Yours truly.\"",
+     "sampleAnswer": "He signed off with \"Yours truly.\""
+    }
+   ],
+   "sampleSentences": [
+    "We can't start until legal signs off on it.",
+    "That's all for tonight, this is Dana signing off."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

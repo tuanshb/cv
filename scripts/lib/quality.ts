@@ -147,7 +147,7 @@ const ARPA: Record<string, string> = {
 }
 const WEAK: Record<string, string> = {
   // CMU chép nhầm nguyên âm, khác cả "swank"
-  swanky: 'swæŋki',
+  psyche: 'saɪk', swanky: 'swæŋki',
   to: 'tə',
   for: 'fər',
   of: 'əv',
@@ -261,7 +261,7 @@ for (const w of [
   'se',
   'cozying',
   'cozied',
-  'unturned', 'curveball', 'curveballs', 'darndest', 'spick', 'bootstrapper', 'bootstrappers', 'potahto', 'potayto', 'urbanite', 'urbanites', 'charley', 'vacay', 'vacays', 'cartoonesque', 'bougie', '2fer', '2fers', 'hubristic', 'wishy', 'wishy-washy',
+  'unturned', 'amped', 'curveball', 'curveballs', 'darndest', 'spick', 'bootstrapper', 'bootstrappers', 'potahto', 'potayto', 'urbanite', 'urbanites', 'charley', 'vacay', 'vacays', 'cartoonesque', 'bougie', '2fer', '2fers', 'hubristic', 'wishy', 'wishy-washy',
   'nitty',
   'nitty-gritty',
   'stuffer',
@@ -284,7 +284,7 @@ const viWords = new Set(
     .split('\n')
     .map((w) => toneless(w.split('/')[0] ?? '')),
 )
-for (const w of ['phượt', 'trừu', 'ing', 'ừm', 'nguôi', 'ngoai', 'cược', 'cún', 'nghía', 'điềm', 'sạc', 'xịn', 'tàm', 'ê-kíp', 'mẩu', 'rôn', 'sô-cô-la', 'catalô', 'ắc-quy', 'chỏi', 'cốc-tai', 'đô-la', 'vin', 'ga-ra', 'ghi-ta', 'axit', 'vét-tông', 'ki-lô-mét', 'rô-bốt', 'mô-tơ', 'trỗi', 'sa-lát', 'vắc-xin', 'tuýp', 'wi-fi', 'la-de', 'nấn', 'cacbon', 'vi-rút', 'virút', 'mô-đun', 'ra-đa', 'niken', 'ô-xy', 'vali', 'canxi', 'calo', 'mô-tô']) viWords.add(toneless(w))
+for (const w of ['phượt', 'trừu', 'ing', 'ừm', 'nguôi', 'ngoai', 'cược', 'cún', 'nghía', 'điềm', 'sạc', 'xịn', 'tàm', 'ê-kíp', 'mẩu', 'rôn', 'sô-cô-la', 'catalô', 'ắc-quy', 'chỏi', 'cốc-tai', 'đô-la', 'vin', 'ga-ra', 'ghi-ta', 'axit', 'vét-tông', 'ki-lô-mét', 'rô-bốt', 'mô-tơ', 'trỗi', 'sa-lát', 'vắc-xin', 'tuýp', 'wi-fi', 'la-de', 'nấn', 'cacbon', 'vi-rút', 'virút', 'mô-đun', 'ra-đa', 'niken', 'ô-xy', 'vali', 'canxi', 'calo', 'mô-tô', 'bu-lông']) viWords.add(toneless(w))
 for (const w of ['súa', 'lóa', 'dẩu', 'rỏi']) viWords.add(toneless(w))
 
 /** "hoà" và "hòa" đều đúng: đưa dấu thanh về cuối để so như nhau. */

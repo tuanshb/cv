@@ -1,0 +1,1662 @@
+[
+ {
+  "id": 1651,
+  "word": "for",
+  "ipa": "ˈfɔr",
+  "level": "A1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn mạnh thì đọc “for”, nói nhanh thì thành “fer”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "giới từ",
+    "meaningVi": "cho, dành cho",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn tay đưa hộp quà buộc nơ về phía người xem",
+     "prompt": "A hand offering a ribbon-tied gift box toward the viewer"
+    },
+    "examples": [
+     {
+      "collocation": "for you",
+      "collocationVi": "cho bạn, dành cho bạn",
+      "en": "This package is for you.",
+      "vi": "Gói hàng này là cho bạn.",
+      "grammar": {
+       "structure": "be + for + người",
+       "points": [
+        "sau for là tân ngữ: me, him, her",
+        "is vì package số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "for kids",
+      "collocationVi": "dành cho trẻ em, cho trẻ em",
+      "en": "Is this movie okay for kids?",
+      "vi": "Phim này có ổn cho trẻ em không?",
+      "grammar": {
+       "structure": "tính từ + for + người",
+       "points": [
+        "okay là ổn",
+        "is this + danh từ + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "work for",
+      "collocationVi": "làm cho, làm việc cho",
+      "en": "My aunt works for the post office.",
+      "vi": "Dì tôi làm việc cho bưu điện.",
+      "grammar": {
+       "structure": "work + for + nơi, người",
+       "points": [
+        "works thêm s",
+        "for + chủ hoặc công ty"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Buy something for me: mua cho tôi. Give something to me: đưa cho tôi."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi nướng bánh cho họ.",
+      "hint": "bake a cake, quá khứ",
+      "sampleAnswer": "I baked a cake for them.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Phòng này dành cho khách.",
+      "hint": "this room, guests, hiện tại",
+      "sampleAnswer": "This room is for guests.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn cầm túi cho tôi được không?",
+      "hint": "hold my bag, can",
+      "sampleAnswer": "Can you hold my bag for me?",
+      "alsoCorrect": [
+       "Could you hold my bag for me?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "giới từ",
+    "meaningVi": "trong (bao lâu)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tờ lịch có dải màu kéo liền năm ô ngày",
+     "prompt": "A calendar with a colored bar running across five days"
+    },
+    "examples": [
+     {
+      "collocation": "for two hours",
+      "collocationVi": "trong hai tiếng, suốt hai tiếng",
+      "en": "We talked for two hours.",
+      "vi": "Chúng tôi nói chuyện suốt hai tiếng.",
+      "grammar": {
+       "structure": "for + khoảng thời gian",
+       "points": [
+        "nói kéo dài bao lâu",
+        "talked thêm ed"
+       ]
+      }
+     },
+     {
+      "collocation": "for years",
+      "collocationVi": "nhiều năm rồi, trong nhiều năm",
+      "en": "I've known her for years.",
+      "vi": "Tôi quen cô ấy nhiều năm rồi.",
+      "grammar": {
+       "structure": "have + V3 + for + thời gian",
+       "points": [
+        "known là quá khứ phân từ của know",
+        "vẫn còn đến giờ"
+       ]
+      }
+     },
+     {
+      "collocation": "for a while",
+      "collocationVi": "một lúc, một thời gian",
+      "en": "Stay for a while.",
+      "vi": "Ở lại một lúc đi.",
+      "grammar": {
+       "structure": "for + a while",
+       "points": [
+        "câu mệnh lệnh",
+        "while ở đây là danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "For + khoảng: for three days. Since + mốc: since Monday."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Trời mưa suốt ba ngày.",
+      "hint": "rain, three days, quá khứ",
+      "sampleAnswer": "It rained for three days.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy sống ở đây mười năm rồi.",
+      "hint": "live here, ten years, hiện tại hoàn thành",
+      "sampleAnswer": "She has lived here for ten years.",
+      "alsoCorrect": [
+       "She's lived here for ten years."
+      ]
+     },
+     {
+      "promptVi": "Khuấy trong năm phút.",
+      "hint": "stir it, minutes",
+      "sampleAnswer": "Stir it for five minutes.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "giới từ",
+    "meaningVi": "để, vì",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người chạy bộ, trên áo in hình trái tim và chữ charity",
+     "prompt": "A runner wearing a charity shirt with a heart"
+    },
+    "examples": [
+     {
+      "collocation": "what for",
+      "collocationVi": "để làm gì, làm gì",
+      "en": "You bought a ladder? What for?",
+      "vi": "Bạn mua thang à? Để làm gì?",
+      "grammar": {
+       "structure": "what for",
+       "points": [
+        "câu hỏi ngắn thân mật",
+        "bằng nghĩa với why"
+       ]
+      }
+     },
+     {
+      "collocation": "famous for",
+      "collocationVi": "nổi tiếng vì, nổi tiếng nhờ",
+      "en": "The town is famous for its pies.",
+      "vi": "Thị trấn nổi tiếng nhờ món bánh nướng.",
+      "grammar": {
+       "structure": "be famous for + danh từ",
+       "points": [
+        "for chỉ lý do",
+        "its là của nó"
+       ]
+      }
+     },
+     {
+      "collocation": "go for a walk",
+      "collocationVi": "đi dạo",
+      "en": "Let's go for a walk.",
+      "vi": "Mình đi dạo đi.",
+      "grammar": {
+       "structure": "go for a + danh từ",
+       "points": [
+        "let's + V",
+        "cũng nói go for a drive, a swim"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "For + V-ing nói công dụng: This knife is for cutting bread."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cảm ơn vì đã giúp tôi.",
+      "hint": "thanks, help me",
+      "sampleAnswer": "Thanks for helping me.",
+      "alsoCorrect": [
+       "Thank you for helping me."
+      ]
+     },
+     {
+      "promptVi": "Cái nút này để làm gì?",
+      "hint": "what's this button, hiện tại",
+      "sampleAnswer": "What's this button for?",
+      "alsoCorrect": [
+       "What is this button for?"
+      ]
+     },
+     {
+      "promptVi": "Cô ấy đến New York vì công việc.",
+      "hint": "go to, work, quá khứ",
+      "sampleAnswer": "She went to New York for work.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 4,
+    "partOfSpeech": "giới từ",
+    "meaningVi": "với giá, đổi lấy (bao nhiêu tiền)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn bán đồ cũ, chiếc đèn gắn nhãn 5 đô",
+     "prompt": "A yard-sale table with a lamp tagged at five dollars"
+    },
+    "examples": [
+     {
+      "collocation": "for ten dollars",
+      "collocationVi": "với giá mười đô, mười đô",
+      "en": "I got this jacket for ten dollars.",
+      "vi": "Tôi mua chiếc áo khoác này với giá mười đô.",
+      "grammar": {
+       "structure": "V + vật + for + số tiền",
+       "points": [
+        "got là quá khứ của get",
+        "for + giá"
+       ]
+      }
+     },
+     {
+      "collocation": "for free",
+      "collocationVi": "miễn phí",
+      "en": "Kids eat for free on Tuesdays.",
+      "vi": "Thứ Ba trẻ em được ăn miễn phí.",
+      "grammar": {
+       "structure": "V + for free",
+       "points": [
+        "on Tuesdays là mỗi thứ Ba",
+        "kids số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "sold for",
+      "collocationVi": "bán được, bán với giá",
+      "en": "The house sold for half a million.",
+      "vi": "Căn nhà bán được nửa triệu.",
+      "grammar": {
+       "structure": "sell + for + giá",
+       "points": [
+        "sold là quá khứ của sell",
+        "nhà là chủ ngữ được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "For sale là để bán. On sale là đang giảm giá."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Anh ấy bán xe với giá hai nghìn đô.",
+      "hint": "sell his car, two thousand dollars, quá khứ",
+      "sampleAnswer": "He sold his car for two thousand dollars.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn mua nó bao nhiêu tiền?",
+      "hint": "how much, buy it, quá khứ",
+      "sampleAnswer": "How much did you buy it for?",
+      "alsoCorrect": [
+       "How much did you get it for?"
+      ]
+     },
+     {
+      "promptVi": "Tôi sẽ sửa nó với giá hai mươi đô.",
+      "hint": "fix it, twenty dollars, tương lai",
+      "sampleAnswer": "I'll fix it for twenty dollars.",
+      "alsoCorrect": [
+       "I'll fix it for twenty bucks."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1652,
+  "word": "forget",
+  "ipa": "fɝˈgɛt",
+  "level": "A1",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “fer-GET”. Quá khứ là forgot."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "quên",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đứng giữa bếp gãi đầu, sợi chỉ buộc ở ngón tay",
+     "prompt": "Someone scratching their head in a kitchen, string tied on a finger"
+    },
+    "examples": [
+     {
+      "collocation": "forget to",
+      "collocationVi": "quên",
+      "en": "Don't forget to lock up.",
+      "vi": "Đừng quên khóa cửa nhé.",
+      "grammar": {
+       "structure": "forget + to V",
+       "points": [
+        "quên việc cần làm",
+        "don't + V"
+       ]
+      }
+     },
+     {
+      "collocation": "forgot my",
+      "collocationVi": "quên",
+      "en": "I forgot my umbrella at work.",
+      "vi": "Tôi để quên ô ở chỗ làm.",
+      "grammar": {
+       "structure": "forgot + sở hữu + đồ vật",
+       "points": [
+        "forgot là quá khứ của forget",
+        "at work là ở chỗ làm"
+       ]
+      }
+     },
+     {
+      "collocation": "forget about it",
+      "collocationVi": "quên chuyện đó đi, bỏ qua đi",
+      "en": "Forget about it, it was an accident.",
+      "vi": "Quên chuyện đó đi, chỉ là vô ý thôi.",
+      "grammar": {
+       "structure": "forget about + it",
+       "points": [
+        "câu an ủi khi ai xin lỗi",
+        "it was + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "never forget",
+      "collocationVi": "không bao giờ quên",
+      "en": "I'll never forget that night.",
+      "vi": "Tôi sẽ không bao giờ quên đêm đó.",
+      "grammar": {
+       "structure": "will never + forget",
+       "points": [
+        "I'll là I will",
+        "that + số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Forget to call: quên gọi. Forget calling: quên là mình đã gọi."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "remember",
+      "nuance": "nhớ",
+      "en": "Remember to bring a towel.",
+      "vi": "Nhớ mang theo khăn tắm."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi quên tên cô ấy rồi.",
+      "hint": "her name, quá khứ",
+      "sampleAnswer": "I forgot her name.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy hay quên sinh nhật.",
+      "hint": "always, birthdays, hiện tại đơn",
+      "sampleAnswer": "He always forgets birthdays.",
+      "alsoCorrect": [
+       "He often forgets birthdays."
+      ]
+     },
+     {
+      "promptVi": "Bạn quên tắt bếp à?",
+      "hint": "turn off the stove, quá khứ",
+      "sampleAnswer": "Did you forget to turn off the stove?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "forgetful",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hay quên"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "forgets",
+   "forgot",
+   "forgotten",
+   "forgetting"
+  ]
+ },
+ {
+  "id": 1653,
+  "word": "formal",
+  "ipa": "ˈfɔrməl",
+  "level": "A2",
+  "topics": [
+   "Ngoại hình",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “FOR-mul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "trang trọng, chính thức",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khách mặc váy dài và áo đuôi tôm bước lên bậc thềm trải thảm",
+     "prompt": "Guests in gowns and tuxedos climbing carpeted steps"
+    },
+    "examples": [
+     {
+      "collocation": "formal dress",
+      "collocationVi": "trang phục trang trọng, đồ trang trọng",
+      "en": "The invitation says formal dress.",
+      "vi": "Thiệp mời ghi trang phục trang trọng.",
+      "grammar": {
+       "structure": "formal dress",
+       "points": [
+        "ở đây dress là trang phục nói chung",
+        "says thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "too formal",
+      "collocationVi": "quá trang trọng, trang trọng quá",
+      "en": "That email sounds too formal.",
+      "vi": "Bức thư điện tử đó nghe trang trọng quá.",
+      "grammar": {
+       "structure": "sound + too formal",
+       "points": [
+        "too là quá mức",
+        "sound + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "formal complaint",
+      "collocationVi": "đơn khiếu nại chính thức, khiếu nại chính thức",
+      "en": "She made a formal complaint.",
+      "vi": "Cô ấy đưa ra khiếu nại chính thức.",
+      "grammar": {
+       "structure": "a formal complaint",
+       "points": [
+        "made là quá khứ của make",
+        "a + tính từ + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Thêm “in” phía trước thành informal: thân mật."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "official",
+      "nuance": "chính thức",
+      "en": "It's not official yet.",
+      "vi": "Chuyện đó chưa chính thức."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "casual",
+      "nuance": "thoải mái",
+      "en": "The dress code is casual.",
+      "vi": "Quy định ăn mặc thoải mái."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đây là một bữa tối trang trọng.",
+      "hint": "this, a, dinner, hiện tại",
+      "sampleAnswer": "This is a formal dinner.",
+      "alsoCorrect": [
+       "It's a formal dinner."
+      ]
+     },
+     {
+      "promptVi": "Bố cô ấy rất trang trọng.",
+      "hint": "her dad, very, hiện tại",
+      "sampleAnswer": "Her dad is very formal.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi cần một lời mời chính thức.",
+      "hint": "need, invitation, hiện tại đơn",
+      "sampleAnswer": "I need a formal invitation.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "formally",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách trang trọng"
+   },
+   {
+    "word": "informal",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thân mật"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1654,
+  "word": "fortunately",
+  "ipa": "ˈfɔrtʃənətli",
+  "level": "A2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “FOR-chuh-nit-lee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "may mắn là, thật may",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chiếc bình rơi đúng lên chồng gối, còn nguyên",
+     "prompt": "A vase landing intact on a pile of pillows"
+    },
+    "examples": [
+     {
+      "collocation": "fortunately for",
+      "collocationVi": "may cho, may mắn cho",
+      "en": "Fortunately for us, the store was open.",
+      "vi": "May cho chúng tôi là cửa hàng còn mở.",
+      "grammar": {
+       "structure": "fortunately for + người",
+       "points": [
+        "sau for là tân ngữ",
+        "was là quá khứ của be"
+       ]
+      }
+     },
+     {
+      "collocation": "fortunately, nobody",
+      "collocationVi": "may mắn là không ai, thật may không ai",
+      "en": "Fortunately, nobody was home.",
+      "vi": "May mắn là không ai ở nhà.",
+      "grammar": {
+       "structure": "Fortunately, + câu",
+       "points": [
+        "có dấu phẩy sau fortunately",
+        "nobody chia số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "but fortunately",
+      "collocationVi": "nhưng may là, nhưng thật may",
+      "en": "I fell, but fortunately I landed on grass.",
+      "vi": "Tôi ngã, nhưng may là rơi xuống cỏ.",
+      "grammar": {
+       "structure": "câu + but fortunately + câu",
+       "points": [
+        "fell là quá khứ của fall",
+        "land on là rơi xuống"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Nói chuyện thường ngày hay dùng luckily hơn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "luckily",
+      "nuance": "may là",
+      "en": "Luckily, I had a spare key.",
+      "vi": "May là tôi có chìa khóa dự phòng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "unfortunately",
+      "nuance": "tiếc là",
+      "en": "Unfortunately, the show is canceled.",
+      "vi": "Tiếc là buổi diễn bị hủy."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "May là tôi mang ô.",
+      "hint": "bring an umbrella, quá khứ",
+      "sampleAnswer": "Fortunately, I brought an umbrella.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thật may, xe không bị hỏng.",
+      "hint": "the car, damaged, phủ định, quá khứ",
+      "sampleAnswer": "Fortunately, the car wasn't damaged.",
+      "alsoCorrect": [
+       "Fortunately, the car was not damaged."
+      ]
+     },
+     {
+      "promptVi": "May cho anh ấy là cô ấy tha thứ.",
+      "hint": "for him, forgive him, quá khứ",
+      "sampleAnswer": "Fortunately for him, she forgave him.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "fortunate",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "may mắn"
+   },
+   {
+    "word": "fortune",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vận may, gia tài"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1655,
+  "word": "flood",
+  "ipa": "ˈflʌd",
+  "level": "B1",
+  "topics": [
+   "Thiên nhiên & thời tiết"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “fluhd”, vần với mud."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lũ, lụt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nước nâu dâng ngang cửa sổ, chiếc thuyền nhỏ chèo giữa phố",
+     "prompt": "Brown water at window height with a rowboat in the street"
+    },
+    "examples": [
+     {
+      "collocation": "flash flood",
+      "collocationVi": "lũ quét",
+      "en": "A flash flood washed away the bridge.",
+      "vi": "Một trận lũ quét cuốn trôi cây cầu.",
+      "grammar": {
+       "structure": "a flash flood",
+       "points": [
+        "wash away là cuốn trôi",
+        "washed thêm ed"
+       ]
+      }
+     },
+     {
+      "collocation": "flood damage",
+      "collocationVi": "thiệt hại do lũ, thiệt hại do lụt",
+      "en": "Insurance didn't cover the flood damage.",
+      "vi": "Bảo hiểm không chi trả thiệt hại do lũ.",
+      "grammar": {
+       "structure": "flood damage",
+       "points": [
+        "damage không đếm được",
+        "cover ở đây là chi trả"
+       ]
+      }
+     },
+     {
+      "collocation": "flood of",
+      "collocationVi": "hàng loạt, vô số",
+      "en": "We got a flood of calls after the ad.",
+      "vi": "Chúng tôi nhận hàng loạt cuộc gọi sau quảng cáo.",
+      "grammar": {
+       "structure": "a flood of + số nhiều",
+       "points": [
+        "nghĩa bóng: rất nhiều cùng lúc",
+        "got là quá khứ của get"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Hai chữ o nhưng đọc như trong “cup”, giống blood."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "drought",
+      "nuance": "hạn hán",
+      "en": "The drought killed the crops.",
+      "vi": "Hạn hán làm chết mùa màng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Trận lụt phá hủy nhà của họ.",
+      "hint": "the, destroy their home, quá khứ",
+      "sampleAnswer": "The flood destroyed their home.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nhiều gia đình mất hết trong trận lũ.",
+      "hint": "many families, lose everything in, quá khứ",
+      "sampleAnswer": "Many families lost everything in the flood.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mùa xuân mang theo lũ.",
+      "hint": "spring, bring, hiện tại đơn",
+      "sampleAnswer": "Spring brings floods.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm ngập, tràn ngập",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bồn rửa tràn, nước lan khắp sàn bếp",
+     "prompt": "An overflowing sink spreading water across a kitchen floor"
+    },
+    "examples": [
+     {
+      "collocation": "flood the basement",
+      "collocationVi": "làm ngập tầng hầm",
+      "en": "A broken pipe can flood the basement.",
+      "vi": "Ống nước vỡ có thể làm ngập tầng hầm.",
+      "grammar": {
+       "structure": "flood + nơi",
+       "points": [
+        "can + V",
+        "broken đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "flooded with",
+      "collocationVi": "tràn ngập, ngập trong",
+      "en": "The office was flooded with emails.",
+      "vi": "Văn phòng tràn ngập thư điện tử.",
+      "grammar": {
+       "structure": "be + flooded with + số nhiều",
+       "points": [
+        "nghĩa bóng",
+        "was vì office số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "river flooded",
+      "collocationVi": "sông tràn bờ, con sông tràn bờ",
+      "en": "The river flooded after a week of rain.",
+      "vi": "Con sông tràn bờ sau một tuần mưa.",
+      "grammar": {
+       "structure": "S + flooded",
+       "points": [
+        "không cần tân ngữ",
+        "after + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Memories came flooding back: ký ức ùa về."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "swamp",
+      "nuance": "làm ngập",
+      "en": "Big waves swamped the boat.",
+      "vi": "Sóng lớn làm ngập thuyền."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Phố của chúng tôi ngập mỗi mùa hè.",
+      "hint": "our street, every summer, hiện tại đơn",
+      "sampleAnswer": "Our street floods every summer.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ánh nắng tràn ngập căn phòng.",
+      "hint": "sunlight, the room, quá khứ",
+      "sampleAnswer": "Sunlight flooded the room.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi lỡ làm ngập phòng tắm.",
+      "hint": "accidentally, the bathroom, quá khứ",
+      "sampleAnswer": "I accidentally flooded the bathroom.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "floods",
+   "flooded",
+   "flooding"
+  ]
+ },
+ {
+  "id": 1656,
+  "word": "flour",
+  "ipa": "ˈflaʊɝ",
+  "level": "B1",
+  "topics": [
+   "Ăn uống & nấu nướng"
+  ],
+  "pronunciation": {
+   "stressNote": "Đọc giống hệt flower: “FLOU-er”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bột mì, bột",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn tay phủ trắng nhào khối bột trên mặt bàn gỗ",
+     "prompt": "White-dusted hands kneading dough on a wooden counter"
+    },
+    "examples": [
+     {
+      "collocation": "cup of flour",
+      "collocationVi": "cốc bột mì, một cốc bột",
+      "en": "Add one cup of flour.",
+      "vi": "Thêm một cốc bột mì.",
+      "grammar": {
+       "structure": "a cup of + flour",
+       "points": [
+        "flour không đếm được",
+        "câu mệnh lệnh trong công thức"
+       ]
+      }
+     },
+     {
+      "collocation": "bag of flour",
+      "collocationVi": "bao bột mì, túi bột mì",
+      "en": "The bag of flour ripped open.",
+      "vi": "Bao bột mì bị rách toạc.",
+      "grammar": {
+       "structure": "a bag of flour",
+       "points": [
+        "ripped gấp đôi p",
+        "open chỉ kết quả"
+       ]
+      }
+     },
+     {
+      "collocation": "rice flour",
+      "collocationVi": "bột gạo",
+      "en": "These noodles are made with rice flour.",
+      "vi": "Mì này làm từ bột gạo.",
+      "grammar": {
+       "structure": "rice flour",
+       "points": [
+        "be made with + nguyên liệu",
+        "noodles số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Flour là bột khô. Dough là khối bột đã nhào với nước."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chúng ta hết bột mì rồi.",
+      "hint": "be out of, hiện tại",
+      "sampleAnswer": "We're out of flour.",
+      "alsoCorrect": [
+       "We are out of flour."
+      ]
+     },
+     {
+      "promptVi": "Trộn bột với đường.",
+      "hint": "mix the, the sugar",
+      "sampleAnswer": "Mix the flour with the sugar.",
+      "alsoCorrect": [
+       "Mix the flour and the sugar."
+      ]
+     },
+     {
+      "promptVi": "Có bột mì trên mũi bạn kìa.",
+      "hint": "there's, on your nose, hiện tại",
+      "sampleAnswer": "There's flour on your nose.",
+      "alsoCorrect": [
+       "You have flour on your nose."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1657,
+  "word": "scale",
+  "ipa": "ˈskeɪl",
+  "level": "B2",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Khoa học & con số"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “skayl”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "quy mô, độ lớn",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người tí hon đứng cạnh chân con đập khổng lồ",
+     "prompt": "A tiny person at the base of a giant dam"
+    },
+    "examples": [
+     {
+      "collocation": "on a large scale",
+      "collocationVi": "trên quy mô lớn, ở quy mô lớn",
+      "en": "They grow roses on a large scale.",
+      "vi": "Họ trồng hoa hồng trên quy mô lớn.",
+      "grammar": {
+       "structure": "on a + tính từ + scale",
+       "points": [
+        "trái nghĩa: on a small scale",
+        "grow không thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "scale of the problem",
+      "collocationVi": "quy mô của vấn đề, độ lớn của vấn đề",
+      "en": "Nobody knew the scale of the problem.",
+      "vi": "Không ai biết quy mô của vấn đề.",
+      "grammar": {
+       "structure": "the scale of + danh từ",
+       "points": [
+        "knew là quá khứ của know",
+        "luôn có the"
+       ]
+      }
+     },
+     {
+      "collocation": "global scale",
+      "collocationVi": "quy mô toàn cầu",
+      "en": "The company works on a global scale.",
+      "vi": "Công ty hoạt động ở quy mô toàn cầu.",
+      "grammar": {
+       "structure": "on a global scale",
+       "points": [
+        "works thêm s",
+        "on a + tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Large-scale đứng trước danh từ: a large-scale project."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "extent",
+      "nuance": "mức độ",
+      "en": "The extent of the damage is unclear.",
+      "vi": "Mức độ thiệt hại chưa rõ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Quy mô vụ cháy làm chúng tôi sốc.",
+      "hint": "the, of the fire, shock us, quá khứ",
+      "sampleAnswer": "The scale of the fire shocked us.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ bắt đầu ở quy mô nhỏ.",
+      "hint": "start on a small, quá khứ",
+      "sampleAnswer": "They started on a small scale.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tòa nhà có quy mô ấn tượng.",
+      "hint": "the building's, impressive, hiện tại",
+      "sampleAnswer": "The building's scale is impressive.",
+      "alsoCorrect": [
+       "The scale of the building is impressive."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thang đo, thang điểm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Dãy mặt cười từ mếu đến cười, đánh số một tới mười",
+     "prompt": "A row of faces from frown to grin numbered one to ten"
+    },
+    "examples": [
+     {
+      "collocation": "on a scale of",
+      "collocationVi": "trên thang điểm từ, theo thang điểm từ",
+      "en": "On a scale of one to ten, how bad is the pain?",
+      "vi": "Trên thang điểm từ một đến mười, cơn đau tệ cỡ nào?",
+      "grammar": {
+       "structure": "on a scale of A to B",
+       "points": [
+        "câu bác sĩ hay hỏi",
+        "how + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "pay scale",
+      "collocationVi": "thang lương, bậc lương",
+      "en": "Nurses are at the top of the pay scale.",
+      "vi": "Y tá ở bậc cao nhất của thang lương.",
+      "grammar": {
+       "structure": "the pay scale",
+       "points": [
+        "at the top of là ở trên cùng",
+        "are vì nurses số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "bathroom scale",
+      "collocationVi": "cái cân, cân sức khỏe",
+      "en": "The bathroom scale must be broken.",
+      "vi": "Cái cân chắc bị hỏng rồi.",
+      "grammar": {
+       "structure": "a bathroom scale",
+       "points": [
+        "scale còn là cái cân",
+        "must be: chắc là"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Tip the scales: làm nghiêng cán cân, quyết định kết quả."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "rating",
+      "nuance": "thang xếp hạng",
+      "en": "The hotel's rating is four out of five.",
+      "vi": "Khách sạn được xếp hạng bốn trên năm."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Thang điểm đi từ không đến một trăm.",
+      "hint": "the, go from zero to, hiện tại đơn",
+      "sampleAnswer": "The scale goes from zero to one hundred.",
+      "alsoCorrect": [
+       "The scale goes from zero to a hundred."
+      ]
+     },
+     {
+      "promptVi": "Nó đạt sáu điểm trên thang động đất.",
+      "hint": "it measured six on the earthquake",
+      "sampleAnswer": "It measured six on the earthquake scale.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chấm bộ phim theo thang điểm năm.",
+      "hint": "rate the movie on a five-point",
+      "sampleAnswer": "Rate the movie on a five-point scale.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "scales"
+  ]
+ },
+ {
+  "id": 1658,
+  "word": "sector",
+  "ipa": "ˈsɛktɝ",
+  "level": "B2",
+  "topics": [
+   "Kinh doanh & kinh tế"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “SEK-ter”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ngành, lĩnh vực (kinh tế)",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Biểu đồ tròn với hình nhà máy, bệnh viện, máy tính ở từng miếng",
+     "prompt": "A pie chart with a factory, hospital and laptop on its slices"
+    },
+    "examples": [
+     {
+      "collocation": "private sector",
+      "collocationVi": "khu vực tư nhân, khối tư nhân",
+      "en": "She left teaching for the private sector.",
+      "vi": "Cô ấy bỏ nghề dạy học để sang khu vực tư nhân.",
+      "grammar": {
+       "structure": "the private sector",
+       "points": [
+        "trái nghĩa: the public sector",
+        "left là quá khứ của leave"
+       ]
+      }
+     },
+     {
+      "collocation": "public sector",
+      "collocationVi": "khu vực công, khối nhà nước",
+      "en": "Public sector jobs are stable.",
+      "vi": "Việc làm ở khu vực công ổn định.",
+      "grammar": {
+       "structure": "public sector + danh từ",
+       "points": [
+        "are vì jobs số nhiều",
+        "stable là ổn định"
+       ]
+      }
+     },
+     {
+      "collocation": "tech sector",
+      "collocationVi": "ngành công nghệ",
+      "en": "The tech sector cut thousands of jobs.",
+      "vi": "Ngành công nghệ cắt hàng nghìn việc làm.",
+      "grammar": {
+       "structure": "the tech sector",
+       "points": [
+        "cut không đổi ở quá khứ",
+        "thousands of + số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Từ của tin tức kinh tế. Nói về nghề của mình thì dùng field."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "industry",
+      "nuance": "ngành",
+      "en": "The hotel industry is growing.",
+      "vi": "Ngành khách sạn đang phát triển."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Ngành năng lượng cần kỹ sư.",
+      "hint": "the energy, need engineers, hiện tại đơn",
+      "sampleAnswer": "The energy sector needs engineers.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mọi ngành đều bị ảnh hưởng.",
+      "hint": "every, affect, bị động, quá khứ",
+      "sampleAnswer": "Every sector was affected.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy làm trong ngành tài chính.",
+      "hint": "work in, the financial, hiện tại đơn",
+      "sampleAnswer": "He works in the financial sector.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "sectors"
+  ]
+ },
+ {
+  "id": 1659,
+  "word": "correlation",
+  "ipa": "kɔrəˈleɪʃən",
+  "level": "C1",
+  "topics": [
+   "Khoa học & con số"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “kor-uh-LAY-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "mối liên hệ, sự tương quan",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Đám chấm trên biểu đồ xếp thành đường dốc lên",
+     "prompt": "A scatter of dots forming an upward line"
+    },
+    "examples": [
+     {
+      "collocation": "correlation between",
+      "collocationVi": "mối liên hệ giữa, sự tương quan giữa",
+      "en": "Is there a correlation between diet and mood?",
+      "vi": "Có mối liên hệ giữa ăn uống và tâm trạng không?",
+      "grammar": {
+       "structure": "a correlation + between A and B",
+       "points": [
+        "is there + a",
+        "between đi với and"
+       ]
+      }
+     },
+     {
+      "collocation": "strong correlation",
+      "collocationVi": "mối liên hệ chặt chẽ, tương quan mạnh",
+      "en": "The study found a strong correlation.",
+      "vi": "Nghiên cứu tìm ra một mối liên hệ chặt chẽ.",
+      "grammar": {
+       "structure": "a strong correlation",
+       "points": [
+        "found là quá khứ của find",
+        "trái nghĩa: weak"
+       ]
+      }
+     },
+     {
+      "collocation": "no correlation",
+      "collocationVi": "không có mối liên hệ, không có tương quan",
+      "en": "There's no correlation between price and taste.",
+      "vi": "Không có mối liên hệ nào giữa giá và vị.",
+      "grammar": {
+       "structure": "there's no + correlation",
+       "points": [
+        "không có a sau no",
+        "between A and B"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Câu kinh điển: Correlation is not causation. Có liên hệ chưa chắc là nguyên nhân."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "connection",
+      "nuance": "mối liên hệ",
+      "en": "Police found a connection between the thefts.",
+      "vi": "Cảnh sát tìm ra mối liên hệ giữa các vụ trộm."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Mối liên hệ đó yếu.",
+      "hint": "the, weak, hiện tại",
+      "sampleAnswer": "The correlation is weak.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ nhận thấy một mối liên hệ rõ ràng.",
+      "hint": "notice a clear, quá khứ",
+      "sampleAnswer": "They noticed a clear correlation.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Biểu đồ cho thấy sự tương quan.",
+      "hint": "the chart, show the, hiện tại đơn",
+      "sampleAnswer": "The chart shows the correlation.",
+      "alsoCorrect": [
+       "The chart shows a correlation."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "correlate",
+    "partOfSpeech": "động từ",
+    "meaningVi": "tương quan"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "correlations"
+  ]
+ },
+ {
+  "id": 1660,
+  "word": "correspond",
+  "ipa": "kɔrəˈspɑːnd",
+  "level": "C1",
+  "topics": [
+   "Động từ thông dụng",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “kor-uh-SPAHND”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tương ứng, khớp với",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Mỗi chiếc chìa khóa nối dây màu với một ổ khóa",
+     "prompt": "Keys linked by colored strings to matching locks"
+    },
+    "examples": [
+     {
+      "collocation": "correspond to",
+      "collocationVi": "tương ứng với, khớp với",
+      "en": "The numbers correspond to seats.",
+      "vi": "Các con số tương ứng với ghế ngồi.",
+      "grammar": {
+       "structure": "correspond + to + danh từ",
+       "points": [
+        "numbers số nhiều nên không thêm s",
+        "to + thứ khớp"
+       ]
+      }
+     },
+     {
+      "collocation": "corresponds with",
+      "collocationVi": "khớp với, trùng khớp với",
+      "en": "His story corresponds with the video.",
+      "vi": "Lời kể của anh ấy khớp với đoạn phim.",
+      "grammar": {
+       "structure": "correspond + with + danh từ",
+       "points": [
+        "corresponds thêm s",
+        "with dùng khi hai thứ khớp nhau"
+       ]
+      }
+     },
+     {
+      "collocation": "corresponding",
+      "collocationVi": "tương ứng",
+      "en": "Match each word with the corresponding picture.",
+      "vi": "Nối mỗi từ với bức tranh tương ứng.",
+      "grammar": {
+       "structure": "the corresponding + danh từ",
+       "points": [
+        "corresponding làm tính từ",
+        "each + số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Nói thường dùng match."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "match",
+      "nuance": "khớp",
+      "en": "The fingerprints match his.",
+      "vi": "Dấu vân tay khớp với của anh ta."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Mỗi màu tương ứng với một ngày.",
+      "hint": "each color, a day, hiện tại đơn",
+      "sampleAnswer": "Each color corresponds to a day.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Các ngày không khớp nhau.",
+      "hint": "the dates, phủ định, hiện tại đơn",
+      "sampleAnswer": "The dates don't correspond.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chữ cái này tương ứng với âm nào?",
+      "hint": "which sound, this letter, to, hiện tại đơn",
+      "sampleAnswer": "Which sound does this letter correspond to?",
+      "alsoCorrect": [
+       "What sound does this letter correspond to?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "trao đổi thư từ",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Hai chồng thư cũ buộc dây lụa trên hai mặt bàn khác nhau",
+     "prompt": "Two ribbon-tied stacks of old letters on separate desks"
+    },
+    "examples": [
+     {
+      "collocation": "corresponded for years",
+      "collocationVi": "trao đổi thư từ nhiều năm, viết thư qua lại nhiều năm",
+      "en": "The two writers corresponded for years.",
+      "vi": "Hai nhà văn trao đổi thư từ nhiều năm.",
+      "grammar": {
+       "structure": "correspond + for + thời gian",
+       "points": [
+        "corresponded thêm ed",
+        "two + số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "correspond with",
+      "collocationVi": "trao đổi thư từ với, viết thư qua lại với",
+      "en": "I still correspond with my old teacher.",
+      "vi": "Tôi vẫn trao đổi thư từ với cô giáo cũ.",
+      "grammar": {
+       "structure": "correspond + with + người",
+       "points": [
+        "still đứng trước động từ",
+        "with + người nhận"
+       ]
+      }
+     },
+     {
+      "collocation": "correspond by email",
+      "collocationVi": "trao đổi qua thư điện tử, liên lạc qua thư điện tử",
+      "en": "We mostly correspond by email.",
+      "vi": "Chúng tôi chủ yếu trao đổi qua thư điện tử.",
+      "grammar": {
+       "structure": "correspond + by + phương tiện",
+       "points": [
+        "by email không có mạo từ",
+        "mostly là chủ yếu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Correspondent là phóng viên thường trú, người gửi tin về."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "write to",
+      "nuance": "viết thư cho",
+      "en": "She writes to her grandson weekly.",
+      "vi": "Bà viết thư cho cháu trai hằng tuần."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ trao đổi thư từ suốt chiến tranh.",
+      "hint": "during the war, quá khứ",
+      "sampleAnswer": "They corresponded during the war.",
+      "alsoCorrect": [
+       "They corresponded throughout the war."
+      ]
+     },
+     {
+      "promptVi": "Tôi đã trao đổi thư với người quản lý.",
+      "hint": "the manager, quá khứ",
+      "sampleAnswer": "I corresponded with the manager.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ trao đổi thư từ bằng tiếng Pháp.",
+      "hint": "in French, hiện tại đơn",
+      "sampleAnswer": "They correspond in French.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "correspondence",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thư từ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "corresponds",
+   "corresponded",
+   "corresponding"
+  ]
+ }
+]

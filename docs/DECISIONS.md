@@ -95,6 +95,7 @@
 - **Luyện dịch chấm Đúng, Gần đúng hoặc Sai kèm câu sửa**, không cho điểm số.
 - **Giai đoạn 1 không đưa hình vào phần nào**, theo quyết định của Hien; cách làm hình sẽ bàn ở giai đoạn sau. Phần hiện hình và lưu hình trên máy vẫn còn trong mã nguồn, và mỗi nghĩa đã có sẵn lời mô tả để tạo hình.
 - **Nhãn từ loại viết tắt** (n), (v), (adj) đứng sau từ ở trang bài học, theo yêu cầu của Hien. Từ có nhiều nghĩa thì ghi đủ các loại, ví dụ (n, v). Danh mục gốc không có từ loại, nên từ chưa có bài thì chưa có nhãn.
+- **Từ flat (#1613) có 4 nghĩa thay vì 5.** Danh mục gốc cắt nhầm ở dấu phẩy thành hai nghĩa “căn hộ (kiểu Anh” và “người Mỹ nói apartment)”, nay gộp lại một. Tổng số nghĩa còn 7.310. Muốn trở về như cũ thì sửa `words.json`, số đếm `EXPECTED` trong `scripts/lib/words.ts` và bài #1613. Đã dò cả danh mục, chỉ có từ này bị vậy.
 - **Nút Che nghĩa và chọn 1, 2, 3 cột** nằm ở danh sách của Everyday American và Vocab 5000.
 - **Chỗ lưu trữ:** đủ bài cho cả hai bộ sẽ có khoảng 21.000 file âm thanh và hình, vượt giới hạn 20.000 file mỗi phiên bản của Cloudflare Workers gói miễn phí. Cần chuyển âm thanh và hình sang nơi khác, ví dụ Cloudflare R2, trước khi soạn nhiều.
 

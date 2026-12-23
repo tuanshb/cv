@@ -1,0 +1,1561 @@
+[
+ {
+  "id": 1261,
+  "word": "do",
+  "ipa": "ˈduː",
+  "level": "A1",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “doo”. Does đọc “duz”, did đọc “did”, done đọc “dun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Danh sách việc nhà, người vừa đánh dấu xong một ô",
+     "prompt": "A chore list with someone ticking a box"
+    },
+    "examples": [
+     {
+      "collocation": "do your homework",
+      "collocationVi": "làm bài tập về nhà, làm bài tập",
+      "en": "Do your homework first.",
+      "vi": "Làm bài tập về nhà trước đi.",
+      "grammar": {
+       "structure": "do + sở hữu + homework",
+       "points": [
+        "đi với do, không dùng make",
+        "homework không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "do me a favor",
+      "collocationVi": "làm giúp tôi một việc, giúp tôi một việc",
+      "en": "Do me a favor and lock the door.",
+      "vi": "Làm giúp tôi một việc, khóa cửa lại nhé.",
+      "grammar": {
+       "structure": "do + người + a favor",
+       "points": [
+        "câu nhờ vả",
+        "and + V nêu việc cần nhờ"
+       ]
+      }
+     },
+     {
+      "collocation": "what do you do",
+      "collocationVi": "bạn làm nghề gì, bạn làm gì",
+      "en": "What do you do for work?",
+      "vi": "Bạn làm nghề gì?",
+      "grammar": {
+       "structure": "What do you do (for work)",
+       "points": [
+        "hỏi nghề nghiệp, không phải đang làm gì",
+        "đang làm gì là What are you doing?"
+       ]
+      }
+     },
+     {
+      "collocation": "do well",
+      "collocationVi": "làm tốt, đạt kết quả tốt",
+      "en": "She did well on the test.",
+      "vi": "Cô ấy làm tốt bài kiểm tra.",
+      "grammar": {
+       "structure": "do + well + on / in",
+       "points": [
+        "well là trạng từ",
+        "did là quá khứ của do"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Do là làm việc, hoạt động. Make là tạo ra vật: make a cake."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi chẳng làm gì cả.",
+      "hint": "nothing, quá khứ",
+      "sampleAnswer": "I did nothing.",
+      "alsoCorrect": [
+       "I didn't do anything."
+      ]
+     },
+     {
+      "promptVi": "Bạn đang làm gì vậy?",
+      "hint": "what, hiện tại tiếp diễn",
+      "sampleAnswer": "What are you doing?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi làm xong rồi.",
+      "hint": "hiện tại, dùng quá khứ phân từ",
+      "sampleAnswer": "I'm done.",
+      "alsoCorrect": [
+       "I am done."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trợ động từ",
+    "meaningVi": "dùng tạo câu hỏi, phủ định",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai bong bóng thoại, một có dấu hỏi, một có dấu gạch chéo",
+     "prompt": "Two speech bubbles, one with a question mark, one with a cross"
+    },
+    "examples": [
+     {
+      "collocation": "do you like",
+      "collocationVi": "bạn có thích",
+      "en": "Do you like jazz?",
+      "vi": "Bạn có thích nhạc jazz không?",
+      "grammar": {
+       "structure": "Do + S + V",
+       "points": [
+        "he, she, it thì dùng does",
+        "động từ sau để nguyên thể"
+       ]
+      }
+     },
+     {
+      "collocation": "I don't know",
+      "collocationVi": "tôi không biết",
+      "en": "I don't know her name.",
+      "vi": "Tôi không biết tên cô ấy.",
+      "grammar": {
+       "structure": "S + don't / doesn't + V",
+       "points": [
+        "don't là do not",
+        "quá khứ dùng didn't"
+       ]
+      }
+     },
+     {
+      "collocation": "did you see",
+      "collocationVi": "bạn có thấy, bạn đã thấy",
+      "en": "Did you see that?",
+      "vi": "Bạn có thấy cái đó không?",
+      "grammar": {
+       "structure": "Did + S + V",
+       "points": [
+        "did đã là quá khứ nên see giữ nguyên",
+        "that là cái đó"
+       ]
+      }
+     },
+     {
+      "collocation": "I do love",
+      "collocationVi": "tôi thật sự rất thích, thật sự rất thích",
+      "en": "I do love this song!",
+      "vi": "Tôi thật sự rất thích bài hát này!",
+      "grammar": {
+       "structure": "S + do + V",
+       "points": [
+        "thêm do để nhấn mạnh",
+        "đọc nhấn vào do"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Có be hoặc can thì không dùng do: Are you tired?, không nói Do you tired?"
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy không ăn thịt.",
+      "hint": "eat meat, hiện tại đơn",
+      "sampleAnswer": "She doesn't eat meat.",
+      "alsoCorrect": [
+       "She does not eat meat."
+      ]
+     },
+     {
+      "promptVi": "Họ có sống ở đây không?",
+      "hint": "they, live here, hiện tại đơn",
+      "sampleAnswer": "Do they live here?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không nghe bạn nói.",
+      "hint": "hear you, quá khứ",
+      "sampleAnswer": "I didn't hear you.",
+      "alsoCorrect": [
+       "I did not hear you."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "does",
+   "did",
+   "done",
+   "doing",
+   "don't",
+   "doesn't",
+   "didn't"
+  ]
+ },
+ {
+  "id": 1262,
+  "word": "doctor",
+  "ipa": "ˈdɑːktɝ",
+  "level": "A1",
+  "topics": [
+   "Sức khoẻ & cơ thể"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “DAHK-ter”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bác sĩ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người áo trắng cầm bảng ghi, ống nghe trên cổ",
+     "prompt": "A person in a white coat with a clipboard and stethoscope"
+    },
+    "examples": [
+     {
+      "collocation": "see a doctor",
+      "collocationVi": "đi khám bác sĩ, gặp bác sĩ",
+      "en": "You should see a doctor.",
+      "vi": "Bạn nên đi khám bác sĩ.",
+      "grammar": {
+       "structure": "see + a doctor",
+       "points": [
+        "should + V là lời khuyên",
+        "see ở đây là đi khám"
+       ]
+      }
+     },
+     {
+      "collocation": "family doctor",
+      "collocationVi": "bác sĩ gia đình",
+      "en": "Our family doctor retired.",
+      "vi": "Bác sĩ gia đình của chúng tôi đã nghỉ hưu.",
+      "grammar": {
+       "structure": "sở hữu + family doctor",
+       "points": [
+        "khám các bệnh thông thường",
+        "retired thêm d"
+       ]
+      }
+     },
+     {
+      "collocation": "doctor's office",
+      "collocationVi": "phòng khám bác sĩ, phòng khám",
+      "en": "I'm at the doctor's office.",
+      "vi": "Tôi đang ở phòng khám bác sĩ.",
+      "grammar": {
+       "structure": "at + the doctor's office",
+       "points": [
+        "có dấu sở hữu",
+        "ở Mỹ đi khám thường đến đây"
+       ]
+      }
+     },
+     {
+      "collocation": "doctor's note",
+      "collocationVi": "giấy khám bệnh, giấy của bác sĩ",
+      "en": "The school wants a doctor's note.",
+      "vi": "Trường cần giấy của bác sĩ.",
+      "grammar": {
+       "structure": "a doctor's note",
+       "points": [
+        "để xin nghỉ học, nghỉ làm",
+        "wants thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Gọi trực tiếp: Doctor, hoặc Dr. + họ. Dr. đọc là doctor."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "physician",
+      "nuance": "bác sĩ (trang trọng)",
+      "en": "A physician must sign the form.",
+      "vi": "Bác sĩ phải ký vào mẫu đơn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bác sĩ sẽ gặp bạn bây giờ.",
+      "hint": "the, see you now, tương lai",
+      "sampleAnswer": "The doctor will see you now.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mẹ tôi là bác sĩ.",
+      "hint": "mother, a, hiện tại",
+      "sampleAnswer": "My mother is a doctor.",
+      "alsoCorrect": [
+       "My mom is a doctor."
+      ]
+     },
+     {
+      "promptVi": "Các bác sĩ đã cứu mạng anh ấy.",
+      "hint": "the, số nhiều, save his life, quá khứ",
+      "sampleAnswer": "The doctors saved his life.",
+      "alsoCorrect": [
+       "Doctors saved his life."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "doctors"
+  ]
+ },
+ {
+  "id": 1263,
+  "word": "download",
+  "ipa": "ˈdaʊnloʊd",
+  "level": "A2",
+  "topics": [
+   "Công nghệ & internet"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “DOWN-lohd”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tải xuống, tải về",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mũi tên đi xuống vào khay, thanh tiến độ sắp đầy",
+     "prompt": "An arrow dropping into a tray with a filling progress bar"
+    },
+    "examples": [
+     {
+      "collocation": "download an app",
+      "collocationVi": "tải ứng dụng về, tải ứng dụng",
+      "en": "Download the app for free.",
+      "vi": "Tải ứng dụng miễn phí.",
+      "grammar": {
+       "structure": "download + an app",
+       "points": [
+        "for free là miễn phí",
+        "câu quảng cáo quen"
+       ]
+      }
+     },
+     {
+      "collocation": "download from",
+      "collocationVi": "tải nó về từ, tải từ",
+      "en": "I downloaded it from their website.",
+      "vi": "Tôi tải nó về từ trang web của họ.",
+      "grammar": {
+       "structure": "download + A + from + nơi",
+       "points": [
+        "from + nguồn",
+        "downloaded thêm ed"
+       ]
+      }
+     },
+     {
+      "collocation": "finish downloading",
+      "collocationVi": "tải xong, tải về xong",
+      "en": "Has it finished downloading?",
+      "vi": "Nó đã tải xong chưa?",
+      "grammar": {
+       "structure": "finish + downloading",
+       "points": [
+        "finish + V-ing",
+        "has + V3"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Upload là tải lên. Download là tải xuống."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "upload",
+      "nuance": "tải lên",
+      "en": "Upload your photo here.",
+      "vi": "Tải ảnh của bạn lên đây."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi đang tải phim.",
+      "hint": "the movie, hiện tại tiếp diễn",
+      "sampleAnswer": "I'm downloading the movie.",
+      "alsoCorrect": [
+       "I'm downloading a movie."
+      ]
+     },
+     {
+      "promptVi": "Đừng tải tập tin lạ.",
+      "hint": "don't, strange files",
+      "sampleAnswer": "Don't download strange files.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn đã tải bản cập nhật chưa?",
+      "hint": "the update, quá khứ",
+      "sampleAnswer": "Did you download the update?",
+      "alsoCorrect": [
+       "Have you downloaded the update?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lượt tải, bản tải về",
+    "register": "trung tính",
+    "image": {
+     "alt": "Màn hình ứng dụng với con số lượt tải nhảy vọt",
+     "prompt": "An app page with a soaring counter"
+    },
+    "examples": [
+     {
+      "collocation": "a million downloads",
+      "collocationVi": "một triệu lượt tải",
+      "en": "The game hit a million downloads.",
+      "vi": "Trò chơi đạt một triệu lượt tải.",
+      "grammar": {
+       "structure": "số + downloads",
+       "points": [
+        "hit ở đây là đạt mốc",
+        "downloads số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "free download",
+      "collocationVi": "bản tải về miễn phí, bản tải miễn phí",
+      "en": "The book is a free download.",
+      "vi": "Cuốn sách là bản tải về miễn phí.",
+      "grammar": {
+       "structure": "a free download",
+       "points": [
+        "a + tính từ + danh từ",
+        "is vì số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "download speed",
+      "collocationVi": "tốc độ tải xuống, tốc độ tải",
+      "en": "My download speed is terrible.",
+      "vi": "Tốc độ tải xuống của tôi tệ kinh khủng.",
+      "grammar": {
+       "structure": "download speed",
+       "points": [
+        "download đứng trước danh từ",
+        "sở hữu + download speed"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Danh từ và động từ viết giống nhau, đều nhấn âm đầu."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Lượt tải tăng gấp đôi tháng này.",
+      "hint": "số nhiều, double this month, quá khứ",
+      "sampleAnswer": "Downloads doubled this month.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bản tải về ở trang này.",
+      "hint": "the, on this page, hiện tại",
+      "sampleAnswer": "The download is on this page.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bản tải về mất mười phút.",
+      "hint": "the, take ten minutes, quá khứ",
+      "sampleAnswer": "The download took ten minutes.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "downloads",
+   "downloaded",
+   "downloading"
+  ]
+ },
+ {
+  "id": 1264,
+  "word": "downtown",
+  "ipa": "daʊnˈtaʊn",
+  "level": "A2",
+  "topics": [
+   "Thành phố & nơi chốn",
+   "Đi lại & du lịch"
+  ],
+  "pronunciation": {
+   "stressNote": "Trạng từ nhấn “TOWN”: “down-TOWN”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "xuống trung tâm, vào trung tâm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tàu điện chạy về phía cụm nhà cao tầng",
+     "prompt": "A train heading toward a cluster of skyscrapers"
+    },
+    "examples": [
+     {
+      "collocation": "go downtown",
+      "collocationVi": "vào trung tâm, xuống trung tâm",
+      "en": "Let's go downtown for lunch.",
+      "vi": "Mình vào trung tâm ăn trưa đi.",
+      "grammar": {
+       "structure": "go + downtown",
+       "points": [
+        "không có to trước downtown",
+        "for + bữa ăn"
+       ]
+      }
+     },
+     {
+      "collocation": "take the bus downtown",
+      "collocationVi": "bắt xe buýt vào trung tâm, đi xe buýt vào trung tâm",
+      "en": "We took the bus downtown.",
+      "vi": "Chúng tôi bắt xe buýt vào trung tâm.",
+      "grammar": {
+       "structure": "take + the bus + downtown",
+       "points": [
+        "took là quá khứ của take",
+        "downtown đứng cuối"
+       ]
+      }
+     },
+     {
+      "collocation": "drive downtown",
+      "collocationVi": "lái xe vào trung tâm",
+      "en": "I hate driving downtown.",
+      "vi": "Tôi ghét lái xe vào trung tâm.",
+      "grammar": {
+       "structure": "drive + downtown",
+       "points": [
+        "hate + V-ing",
+        "không cần giới từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Không nói go to downtown. Nói go downtown."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "uptown",
+      "nuance": "lên khu trên",
+      "en": "She took a cab uptown.",
+      "vi": "Cô ấy bắt taxi lên khu trên."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi đi bộ vào trung tâm mỗi sáng.",
+      "hint": "walk, every morning, hiện tại đơn",
+      "sampleAnswer": "I walk downtown every morning.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ chuyển vào trung tâm năm ngoái.",
+      "hint": "move, quá khứ",
+      "sampleAnswer": "They moved downtown last year.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chuyến tàu này có vào trung tâm không?",
+      "hint": "this train, go, hiện tại đơn",
+      "sampleAnswer": "Does this train go downtown?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khu trung tâm thành phố",
+    "register": "trung tính",
+    "image": {
+     "alt": "Phố có nhà cao tầng, quán cà phê vỉa hè và xe điện",
+     "prompt": "High-rises, sidewalk tables and a streetcar"
+    },
+    "examples": [
+     {
+      "collocation": "the heart of downtown",
+      "collocationVi": "ngay khu trung tâm, trái tim khu trung tâm",
+      "en": "The hotel is in the heart of downtown.",
+      "vi": "Khách sạn nằm ngay khu trung tâm.",
+      "grammar": {
+       "structure": "in the heart of + downtown",
+       "points": [
+        "downtown ở đây không có the",
+        "in + the heart of"
+       ]
+      }
+     },
+     {
+      "collocation": "downtown is",
+      "collocationVi": "khu trung tâm",
+      "en": "Downtown is quiet on Sundays.",
+      "vi": "Khu trung tâm yên tĩnh vào Chủ nhật.",
+      "grammar": {
+       "structure": "Downtown + is",
+       "points": [
+        "không có the",
+        "on Sundays là mỗi Chủ nhật"
+       ]
+      }
+     },
+     {
+      "collocation": "rebuild downtown",
+      "collocationVi": "xây lại khu trung tâm",
+      "en": "They're rebuilding downtown.",
+      "vi": "Họ đang xây lại khu trung tâm.",
+      "grammar": {
+       "structure": "rebuild + downtown",
+       "points": [
+        "rebuild là xây lại",
+        "are + V-ing"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Người Mỹ nói downtown, ít nói city center."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "suburbs",
+      "nuance": "vùng ngoại ô",
+      "en": "They live in the suburbs.",
+      "vi": "Họ sống ở vùng ngoại ô."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Khu trung tâm đã thay đổi nhiều.",
+      "hint": "change a lot, hiện tại hoàn thành",
+      "sampleAnswer": "Downtown has changed a lot.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi thích khu trung tâm về đêm.",
+      "hint": "like, at night, hiện tại đơn",
+      "sampleAnswer": "I like downtown at night.",
+      "alsoCorrect": [
+       "I love downtown at night."
+      ]
+     },
+     {
+      "promptVi": "Văn phòng cách khu trung tâm hai dặm.",
+      "hint": "the office, two miles from, hiện tại",
+      "sampleAnswer": "The office is two miles from downtown.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "ở khu trung tâm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Căn hộ kính nhìn ra đại lộ sáng đèn",
+     "prompt": "A glass apartment overlooking a lit avenue"
+    },
+    "examples": [
+     {
+      "collocation": "a downtown apartment",
+      "collocationVi": "căn hộ ở khu trung tâm",
+      "en": "She rents a downtown apartment.",
+      "vi": "Cô ấy thuê một căn hộ ở khu trung tâm.",
+      "grammar": {
+       "structure": "a downtown + danh từ",
+       "points": [
+        "đứng trước danh từ",
+        "rents thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "downtown area",
+      "collocationVi": "khu vực trung tâm, vùng trung tâm",
+      "en": "Parking in the downtown area is hard.",
+      "vi": "Đậu xe ở khu vực trung tâm rất khó.",
+      "grammar": {
+       "structure": "the downtown area",
+       "points": [
+        "V-ing làm chủ ngữ",
+        "in + the downtown area"
+       ]
+      }
+     },
+     {
+      "collocation": "downtown traffic",
+      "collocationVi": "kẹt xe ở trung tâm, xe cộ ở trung tâm",
+      "en": "I got stuck in downtown traffic.",
+      "vi": "Tôi bị kẹt giữa xe cộ ở trung tâm.",
+      "grammar": {
+       "structure": "downtown traffic",
+       "points": [
+        "traffic không đếm được",
+        "get stuck in là bị kẹt trong"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Làm tính từ thì đứng trước danh từ. Làm trạng từ thì đứng cuối câu."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "suburban",
+      "nuance": "ngoại ô",
+      "en": "It's a quiet suburban street.",
+      "vi": "Đó là một con phố ngoại ô yên tĩnh."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Các tiệm ở trung tâm mở cửa muộn.",
+      "hint": "shops, open late, hiện tại đơn",
+      "sampleAnswer": "Downtown shops open late.",
+      "alsoCorrect": [
+       "The downtown shops open late."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy làm ở thư viện trung tâm.",
+      "hint": "work at the, library, hiện tại đơn",
+      "sampleAnswer": "He works at the downtown library.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi chọn một khách sạn ở trung tâm.",
+      "hint": "pick a, hotel, quá khứ",
+      "sampleAnswer": "We picked a downtown hotel.",
+      "alsoCorrect": [
+       "We chose a downtown hotel."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1265,
+  "word": "coal",
+  "ipa": "ˈkoʊl",
+  "level": "B1",
+  "topics": [
+   "Thiên nhiên & thời tiết"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “kohl”, vần với goal."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "than (đá)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cục đen lấp lánh trong bàn tay lấm lem",
+     "prompt": "A shiny black lump in a sooty palm"
+    },
+    "examples": [
+     {
+      "collocation": "coal mine",
+      "collocationVi": "mỏ than",
+      "en": "His grandfather worked in a coal mine.",
+      "vi": "Ông của anh ấy làm việc trong mỏ than.",
+      "grammar": {
+       "structure": "a coal mine",
+       "points": [
+        "in + a coal mine",
+        "mine là mỏ"
+       ]
+      }
+     },
+     {
+      "collocation": "burn coal",
+      "collocationVi": "đốt than",
+      "en": "The plant still burns coal.",
+      "vi": "Nhà máy vẫn đốt than.",
+      "grammar": {
+       "structure": "burn + coal",
+       "points": [
+        "coal không đếm được",
+        "burns thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "a lump of coal",
+      "collocationVi": "một cục than",
+      "en": "Bad kids get a lump of coal.",
+      "vi": "Trẻ hư sẽ nhận một cục than.",
+      "grammar": {
+       "structure": "a lump of + coal",
+       "points": [
+        "chuyện đùa dịp Giáng sinh ở Mỹ",
+        "get là nhận"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Than củi nướng thịt là charcoal. Cold là lạnh, có chữ d."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Than có màu đen.",
+      "hint": "black, hiện tại",
+      "sampleAnswer": "Coal is black.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thị trấn sống nhờ than.",
+      "hint": "the town, live on, quá khứ",
+      "sampleAnswer": "The town lived on coal.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ ngừng dùng than năm 2015.",
+      "hint": "stop using, quá khứ",
+      "sampleAnswer": "They stopped using coal in 2015.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1266,
+  "word": "coin",
+  "ipa": "ˈkɔɪn",
+  "level": "B1",
+  "topics": [
+   "Công nghệ & internet",
+   "Mua sắm & tiền bạc"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “koyn”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "đồng xu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đồng bạc xoay tròn giữa không trung, bàn tay chờ bên dưới",
+     "prompt": "A silver coin spinning in midair above a waiting palm"
+    },
+    "examples": [
+     {
+      "collocation": "flip a coin",
+      "collocationVi": "tung đồng xu",
+      "en": "Let's flip a coin to decide.",
+      "vi": "Mình tung đồng xu để quyết định đi.",
+      "grammar": {
+       "structure": "flip / toss + a coin",
+       "points": [
+        "to + V chỉ mục đích",
+        "Heads or tails? là sấp hay ngửa"
+       ]
+      }
+     },
+     {
+      "collocation": "gold coin",
+      "collocationVi": "đồng xu vàng, đồng vàng",
+      "en": "He found a gold coin in the sand.",
+      "vi": "Anh ấy tìm thấy một đồng xu vàng trong cát.",
+      "grammar": {
+       "structure": "a gold coin",
+       "points": [
+        "found là quá khứ của find",
+        "gold đứng trước"
+       ]
+      }
+     },
+     {
+      "collocation": "two sides of the same coin",
+      "collocationVi": "hai mặt của một đồng xu, hai mặt của cùng một vấn đề",
+      "en": "Love and fear are two sides of the same coin.",
+      "vi": "Yêu và sợ là hai mặt của một đồng xu.",
+      "grammar": {
+       "structure": "two sides of the same coin",
+       "points": [
+        "thành ngữ",
+        "the same + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Xu Mỹ: penny 1 xu, nickel 5, dime 10, quarter 25."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "change",
+      "nuance": "tiền lẻ",
+      "en": "Got any change?",
+      "vi": "Có tiền lẻ không?"
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Máy giặt chỉ nhận đồng xu.",
+      "hint": "the washer, take only, số nhiều, hiện tại đơn",
+      "sampleAnswer": "The washer only takes coins.",
+      "alsoCorrect": [
+       "The washer takes only coins."
+      ]
+     },
+     {
+      "promptVi": "Tôi có một hũ đầy đồng xu.",
+      "hint": "have a jar full of, hiện tại đơn",
+      "sampleAnswer": "I have a jar full of coins.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đồng xu này từ năm 1890.",
+      "hint": "this, from, hiện tại",
+      "sampleAnswer": "This coin is from 1890.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "đồng tiền số",
+    "register": "thân mật",
+    "image": {
+     "alt": "Biểu tượng đồng tròn phát sáng trên biểu đồ lên xuống",
+     "prompt": "A glowing round token over a jagged chart"
+    },
+    "examples": [
+     {
+      "collocation": "buy a coin",
+      "collocationVi": "mua một đồng tiền số, mua đồng tiền số",
+      "en": "He bought a new coin online.",
+      "vi": "Anh ấy mua một đồng tiền số mới trên mạng.",
+      "grammar": {
+       "structure": "buy + a coin",
+       "points": [
+        "nói về tiền mã hóa",
+        "bought là quá khứ của buy"
+       ]
+      }
+     },
+     {
+      "collocation": "coin's price",
+      "collocationVi": "giá đồng tiền số, giá của đồng tiền số",
+      "en": "The coin's price crashed overnight.",
+      "vi": "Giá đồng tiền số lao dốc chỉ sau một đêm.",
+      "grammar": {
+       "structure": "the coin's price",
+       "points": [
+        "có dấu sở hữu",
+        "crash là lao dốc"
+       ]
+      }
+     },
+     {
+      "collocation": "meme coin",
+      "collocationVi": "đồng tiền số ăn theo trào lưu, đồng tiền số vui",
+      "en": "She lost money on a meme coin.",
+      "vi": "Cô ấy mất tiền vì một đồng tiền số ăn theo trào lưu.",
+      "grammar": {
+       "structure": "a meme coin",
+       "points": [
+        "lose money on + danh từ",
+        "lost là quá khứ của lose"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Tên gọi thường ghép với coin, như Bitcoin."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "digital currency",
+      "nuance": "tiền số",
+      "en": "Some shops accept digital currency.",
+      "vi": "Vài tiệm nhận tiền số."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đồng tiền số này không đáng tin.",
+      "hint": "this, can't be trusted",
+      "sampleAnswer": "This coin can't be trusted.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ ra mắt đồng tiền số của riêng mình.",
+      "hint": "launch their own, quá khứ",
+      "sampleAnswer": "They launched their own coin.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đồng tiền số đó giờ chẳng đáng đồng nào.",
+      "hint": "that, worth nothing now, hiện tại",
+      "sampleAnswer": "That coin is worth nothing now.",
+      "alsoCorrect": [
+       "That coin is now worth nothing."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "coins"
+  ]
+ },
+ {
+  "id": 1267,
+  "word": "nevertheless",
+  "ipa": "nɛvɝðəˈlɛs",
+  "level": "B2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn “LESS”: “nev-er-thuh-LESS”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "tuy vậy, ấy thế mà",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người chạy bộ dưới mưa to, ai nấy trú dưới mái hiên",
+     "prompt": "A runner in heavy rain passing people under awnings"
+    },
+    "examples": [
+     {
+      "collocation": "nevertheless,",
+      "collocationVi": "tuy vậy",
+      "en": "It was raining. Nevertheless, they played.",
+      "vi": "Trời mưa. Tuy vậy, họ vẫn chơi.",
+      "grammar": {
+       "structure": "Câu 1. Nevertheless, + câu 2",
+       "points": [
+        "đứng đầu câu có dấu phẩy",
+        "hai câu trái ý nhau"
+       ]
+      }
+     },
+     {
+      "collocation": "but nevertheless",
+      "collocationVi": "nhưng tuy vậy, nhưng vẫn",
+      "en": "It's small but nevertheless useful.",
+      "vi": "Nó nhỏ nhưng vẫn hữu ích.",
+      "grammar": {
+       "structure": "tính từ + but nevertheless + tính từ",
+       "points": [
+        "nối hai tính từ",
+        "it's là it is"
+       ]
+      }
+     },
+     {
+      "collocation": "nevertheless agreed",
+      "collocationVi": "tuy vậy vẫn đồng ý, vẫn đồng ý",
+      "en": "He was tired. He nevertheless agreed to help.",
+      "vi": "Anh ấy mệt. Tuy vậy, anh ấy vẫn đồng ý giúp.",
+      "grammar": {
+       "structure": "S + nevertheless + V",
+       "points": [
+        "đứng trước động từ thường",
+        "agree to + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Trang trọng. Nói thường ngày: still, but anyway."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "still",
+      "nuance": "vẫn",
+      "en": "It was late. Still, we stayed.",
+      "vi": "Đã muộn. Chúng tôi vẫn ở lại."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy thua. Tuy vậy, cô ấy mỉm cười.",
+      "hint": "she lost, she smiled",
+      "sampleAnswer": "She lost. Nevertheless, she smiled.",
+      "alsoCorrect": [
+       "She lost. She smiled nevertheless."
+      ]
+     },
+     {
+      "promptVi": "Việc này nguy hiểm. Tuy vậy, họ vẫn đi.",
+      "hint": "it was dangerous, they went",
+      "sampleAnswer": "It was dangerous. Nevertheless, they went.",
+      "alsoCorrect": [
+       "It was dangerous. They went nevertheless."
+      ]
+     },
+     {
+      "promptVi": "Phim dài nhưng tuy vậy vẫn thú vị.",
+      "hint": "the movie, long but, fun, quá khứ",
+      "sampleAnswer": "The movie was long but nevertheless fun.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1268,
+  "word": "notion",
+  "ipa": "ˈnoʊʃən",
+  "level": "B2",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “NOH-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ý niệm, quan niệm",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bong bóng suy nghĩ mờ mờ hình bóng đèn chưa sáng",
+     "prompt": "A hazy thought bubble holding an unlit bulb"
+    },
+    "examples": [
+     {
+      "collocation": "the notion that",
+      "collocationVi": "quan niệm rằng, ý nghĩ rằng",
+      "en": "I reject the notion that kids are lazy.",
+      "vi": "Tôi bác bỏ quan niệm rằng trẻ con lười.",
+      "grammar": {
+       "structure": "the notion + that + S + V",
+       "points": [
+        "that + cả câu",
+        "reject là bác bỏ"
+       ]
+      }
+     },
+     {
+      "collocation": "have no notion of",
+      "collocationVi": "không có khái niệm về, chẳng có ý niệm gì về",
+      "en": "He has no notion of time.",
+      "vi": "Anh ấy chẳng có ý niệm gì về thời gian.",
+      "grammar": {
+       "structure": "have no notion + of",
+       "points": [
+        "of + danh từ",
+        "has thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "romantic notion",
+      "collocationVi": "ý niệm lãng mạn, quan niệm lãng mạn",
+      "en": "She has romantic notions about farm life.",
+      "vi": "Cô ấy có những quan niệm lãng mạn về đời sống trang trại.",
+      "grammar": {
+       "structure": "romantic + notion",
+       "points": [
+        "hàm ý không thực tế",
+        "about + chủ đề"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Motion là chuyển động. Notion là ý niệm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "idea",
+      "nuance": "ý nghĩ",
+      "en": "Where did you get that idea?",
+      "vi": "Bạn lấy đâu ra ý nghĩ đó?"
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Quan niệm đó đã lỗi thời.",
+      "hint": "that, outdated, hiện tại",
+      "sampleAnswer": "That notion is outdated.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ thách thức quan niệm về cái đẹp.",
+      "hint": "challenge the, of beauty, quá khứ",
+      "sampleAnswer": "They challenged the notion of beauty.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ý nghĩ rời đi làm tôi sợ.",
+      "hint": "the, of leaving, scare me, quá khứ",
+      "sampleAnswer": "The notion of leaving scared me.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "notions"
+  ]
+ },
+ {
+  "id": 1269,
+  "word": "cocktail",
+  "ipa": "ˈkɑːkteɪl",
+  "level": "C1",
+  "topics": [
+   "Ăn uống & nấu nướng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KAHK-tayl”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cốc-tai, đồ uống pha",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ly chân cao màu cam đỏ, lát cam và chiếc ô giấy nhỏ",
+     "prompt": "An orange-red stemmed drink with a slice and paper umbrella"
+    },
+    "examples": [
+     {
+      "collocation": "cocktail party",
+      "collocationVi": "tiệc cốc-tai, tiệc đứng có cốc-tai",
+      "en": "They're hosting a cocktail party.",
+      "vi": "Họ đang tổ chức một tiệc cốc-tai.",
+      "grammar": {
+       "structure": "a cocktail party",
+       "points": [
+        "host là đứng ra tổ chức",
+        "mặc lịch sự khi đi"
+       ]
+      }
+     },
+     {
+      "collocation": "make cocktails",
+      "collocationVi": "pha cốc-tai, pha chế cốc-tai",
+      "en": "He makes cocktails at a hotel bar.",
+      "vi": "Anh ấy pha cốc-tai ở quầy bar khách sạn.",
+      "grammar": {
+       "structure": "make / mix + cocktails",
+       "points": [
+        "makes thêm s",
+        "at + nơi làm"
+       ]
+      }
+     },
+     {
+      "collocation": "cocktail dress",
+      "collocationVi": "váy dự tiệc, váy cốc-tai",
+      "en": "She wore a black cocktail dress.",
+      "vi": "Cô ấy mặc một chiếc váy dự tiệc màu đen.",
+      "grammar": {
+       "structure": "a cocktail dress",
+       "points": [
+        "váy ngắn, lịch sự",
+        "wore là quá khứ của wear"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Loại không cồn gọi là virgin cocktail."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "drink",
+      "nuance": "đồ uống",
+      "en": "Can I get you a drink?",
+      "vi": "Tôi lấy cho bạn ly đồ uống nhé?"
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cốc-tai này quá ngọt.",
+      "hint": "this, too sweet, hiện tại",
+      "sampleAnswer": "This cocktail is too sweet.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi gọi hai ly cốc-tai.",
+      "hint": "order two, quá khứ",
+      "sampleAnswer": "We ordered two cocktails.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn muốn uống cốc-tai không?",
+      "hint": "would you like a",
+      "sampleAnswer": "Would you like a cocktail?",
+      "alsoCorrect": [
+       "Do you want a cocktail?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "cocktails"
+  ]
+ },
+ {
+  "id": 1270,
+  "word": "cognitive",
+  "ipa": "ˈkɑːgnɪtɪv",
+  "level": "C1",
+  "topics": [
+   "Sức khoẻ & cơ thể",
+   "Học tập & trường lớp"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KAHG-nih-tiv”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thuộc nhận thức, trí óc",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bộ não cách điệu với các đường sáng nối nhau",
+     "prompt": "A stylized brain with glowing links"
+    },
+    "examples": [
+     {
+      "collocation": "cognitive skills",
+      "collocationVi": "kỹ năng nhận thức, khả năng trí óc",
+      "en": "Puzzles build cognitive skills.",
+      "vi": "Trò ghép hình rèn kỹ năng nhận thức.",
+      "grammar": {
+       "structure": "cognitive + skills",
+       "points": [
+        "chỉ đứng trước danh từ",
+        "build ở đây là rèn"
+       ]
+      }
+     },
+     {
+      "collocation": "cognitive decline",
+      "collocationVi": "suy giảm nhận thức, suy giảm trí óc",
+      "en": "Exercise may slow cognitive decline.",
+      "vi": "Tập thể dục có thể làm chậm suy giảm nhận thức.",
+      "grammar": {
+       "structure": "cognitive decline",
+       "points": [
+        "may + V là có thể",
+        "decline là sự suy giảm"
+       ]
+      }
+     },
+     {
+      "collocation": "cognitive test",
+      "collocationVi": "bài kiểm tra nhận thức, bài kiểm tra trí óc",
+      "en": "Grandma took a cognitive test.",
+      "vi": "Bà làm một bài kiểm tra nhận thức.",
+      "grammar": {
+       "structure": "a cognitive test",
+       "points": [
+        "take a test là làm bài",
+        "took là quá khứ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Cùng gốc với recognize: nhận ra."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "mental",
+      "nuance": "thuộc tinh thần, trí óc",
+      "en": "Crosswords are a mental workout.",
+      "vi": "Trò ô chữ là bài tập trí óc."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "physical",
+      "nuance": "thuộc thể chất",
+      "en": "It's a physical job.",
+      "vi": "Đó là công việc nặng về thể chất."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Giấc ngủ giúp ích cho sức khỏe trí óc.",
+      "hint": "sleep, help, health, hiện tại đơn",
+      "sampleAnswer": "Sleep helps cognitive health.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy nghiên cứu khoa học nhận thức.",
+      "hint": "study, science, hiện tại đơn",
+      "sampleAnswer": "She studies cognitive science.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mỗi đứa trẻ có nhu cầu nhận thức khác nhau.",
+      "hint": "each child, have different, needs, hiện tại đơn",
+      "sampleAnswer": "Each child has different cognitive needs.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

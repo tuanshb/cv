@@ -1,0 +1,1527 @@
+[
+ {
+  "id": 1251,
+  "word": "discuss",
+  "ipa": "dɪˈskʌs",
+  "level": "A1",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “dih-SKUSS”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "nói chuyện về chuyện gì đó",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai đồng nghiệp nghiêng người trên bản kế hoạch, bút chỉ vào một dòng",
+     "prompt": "Two coworkers over a plan, a pen pointing at one line"
+    },
+    "examples": [
+     {
+      "collocation": "discuss the problem",
+      "collocationVi": "bàn về vấn đề, nói về vấn đề",
+      "en": "Let's discuss the problem calmly.",
+      "vi": "Hãy bình tĩnh bàn về vấn đề này.",
+      "grammar": {
+       "structure": "discuss + danh từ",
+       "points": [
+        "không có about sau discuss",
+        "let's + V"
+       ]
+      }
+     },
+     {
+      "collocation": "discuss with",
+      "collocationVi": "bàn với, trao đổi với",
+      "en": "I need to discuss it with my wife.",
+      "vi": "Tôi cần bàn với vợ về chuyện đó.",
+      "grammar": {
+       "structure": "discuss + A + with + người",
+       "points": [
+        "with + người",
+        "need to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "discuss whether",
+      "collocationVi": "bàn xem có nên, bàn xem",
+      "en": "They discussed whether to sell.",
+      "vi": "Họ bàn xem có nên bán không.",
+      "grammar": {
+       "structure": "discuss + whether + to V",
+       "points": [
+        "whether là có hay không",
+        "discussed thêm ed"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Discuss about là lỗi hay gặp. Bỏ about đi."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "talk about",
+      "nuance": "nói về",
+      "en": "We talked about you.",
+      "vi": "Chúng tôi đã nói về bạn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chúng ta sẽ bàn chuyện đó sau.",
+      "hint": "later, tương lai",
+      "sampleAnswer": "We'll discuss it later.",
+      "alsoCorrect": [
+       "We'll discuss that later."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy từ chối nói về tiền bạc.",
+      "hint": "refuse to, money, quá khứ",
+      "sampleAnswer": "She refused to discuss money.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ đang bàn gì vậy?",
+      "hint": "what, hiện tại tiếp diễn",
+      "sampleAnswer": "What are they discussing?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "discussion",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cuộc thảo luận"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "discusses",
+   "discussed",
+   "discussing"
+  ]
+ },
+ {
+  "id": 1252,
+  "word": "dish",
+  "ipa": "ˈdɪʃ",
+  "level": "A1",
+  "topics": [
+   "Nhà cửa & sinh hoạt",
+   "Ăn uống & nấu nướng"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “dish”, vần với fish."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "món ăn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đĩa cơm chiên tôm trang trí bằng lát chanh",
+     "prompt": "A plate of shrimp fried rice with a lime slice"
+    },
+    "examples": [
+     {
+      "collocation": "main dish",
+      "collocationVi": "món chính",
+      "en": "The main dish is baked salmon.",
+      "vi": "Món chính là cá hồi nướng.",
+      "grammar": {
+       "structure": "the main dish",
+       "points": [
+        "món phụ là side dish",
+        "baked là được nướng"
+       ]
+      }
+     },
+     {
+      "collocation": "favorite dish",
+      "collocationVi": "món yêu thích, món khoái khẩu",
+      "en": "What's your favorite dish?",
+      "vi": "Món yêu thích của bạn là gì?",
+      "grammar": {
+       "structure": "sở hữu + favorite dish",
+       "points": [
+        "what's là what is",
+        "câu làm quen dễ dùng"
+       ]
+      }
+     },
+     {
+      "collocation": "traditional dish",
+      "collocationVi": "món truyền thống, món ăn truyền thống",
+      "en": "It's a traditional dish from Spain.",
+      "vi": "Đó là một món truyền thống của Tây Ban Nha.",
+      "grammar": {
+       "structure": "a traditional dish + from",
+       "points": [
+        "from + nơi",
+        "it's là it is"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Dish là món cụ thể trên bàn. Meal là cả bữa ăn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "specialty",
+      "nuance": "món tủ",
+      "en": "Gumbo is her specialty.",
+      "vi": "Gumbo là món tủ của cô ấy."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Món này cay.",
+      "hint": "this, spicy, hiện tại",
+      "sampleAnswer": "This dish is spicy.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mỗi người mang một món.",
+      "hint": "everyone, bring a, quá khứ",
+      "sampleAnswer": "Everyone brought a dish.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi học món này từ mẹ.",
+      "hint": "learn this, from my mom, quá khứ",
+      "sampleAnswer": "I learned this dish from my mom.",
+      "alsoCorrect": [
+       "I learned this dish from my mother."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cái đĩa, bát",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chồng bát đĩa ướt úp trên giá cạnh bồn rửa",
+     "prompt": "Wet plates and bowls stacked in a drying rack"
+    },
+    "examples": [
+     {
+      "collocation": "do the dishes",
+      "collocationVi": "rửa bát, rửa chén",
+      "en": "Whose turn is it to do the dishes?",
+      "vi": "Đến lượt ai rửa bát?",
+      "grammar": {
+       "structure": "do / wash + the dishes",
+       "points": [
+        "luôn số nhiều",
+        "whose turn là lượt của ai"
+       ]
+      }
+     },
+     {
+      "collocation": "glass dish",
+      "collocationVi": "đĩa thủy tinh, khay thủy tinh",
+      "en": "Pour it into a glass dish.",
+      "vi": "Đổ vào một cái khay thủy tinh.",
+      "grammar": {
+       "structure": "a glass dish",
+       "points": [
+        "pour into là đổ vào",
+        "câu trong công thức"
+       ]
+      }
+     },
+     {
+      "collocation": "soap dish",
+      "collocationVi": "đĩa đựng xà phòng, khay xà phòng",
+      "en": "The soap dish is cracked.",
+      "vi": "Khay xà phòng bị nứt.",
+      "grammar": {
+       "structure": "a soap dish",
+       "points": [
+        "cracked là tính từ",
+        "danh từ đứng trước chỉ công dụng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Satellite dish là chảo bắt sóng vệ tinh."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "bowl",
+      "nuance": "cái bát",
+      "en": "Hand me that bowl.",
+      "vi": "Đưa tôi cái bát đó."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cẩn thận, cái đĩa nóng đấy.",
+      "hint": "careful, the, hiện tại",
+      "sampleAnswer": "Careful, the dish is hot.",
+      "alsoCorrect": [
+       "Be careful, the dish is hot."
+      ]
+     },
+     {
+      "promptVi": "Tôi làm vỡ một cái đĩa.",
+      "hint": "break a, quá khứ",
+      "sampleAnswer": "I broke a dish.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bát đĩa đã sạch rồi.",
+      "hint": "the, số nhiều, already clean, hiện tại",
+      "sampleAnswer": "The dishes are already clean.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "dishes"
+  ]
+ },
+ {
+  "id": 1253,
+  "word": "document",
+  "ipa": "ˈdɑːkjəmɛnt",
+  "level": "A2",
+  "topics": [
+   "Công nghệ & internet",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “DAH-kyuh-munt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tài liệu, giấy tờ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Xấp giấy kẹp ghim cạnh con dấu và cây bút",
+     "prompt": "A clipped stack of papers beside a stamp and pen"
+    },
+    "examples": [
+     {
+      "collocation": "sign a document",
+      "collocationVi": "ký giấy tờ, ký tài liệu",
+      "en": "You both need to sign the document.",
+      "vi": "Cả hai bạn đều cần ký tài liệu này.",
+      "grammar": {
+       "structure": "sign + a document",
+       "points": [
+        "need to + V",
+        "both là cả hai"
+       ]
+      }
+     },
+     {
+      "collocation": "legal document",
+      "collocationVi": "giấy tờ pháp lý, tài liệu pháp lý",
+      "en": "A will is a legal document.",
+      "vi": "Di chúc là một giấy tờ pháp lý.",
+      "grammar": {
+       "structure": "a legal document",
+       "points": [
+        "a will là di chúc",
+        "đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "shared document",
+      "collocationVi": "tài liệu dùng chung, tài liệu chung",
+      "en": "Add your ideas to the shared document.",
+      "vi": "Thêm ý kiến của bạn vào tài liệu dùng chung.",
+      "grammar": {
+       "structure": "the shared document",
+       "points": [
+        "add A to B là thêm A vào B",
+        "shared là được chia sẻ"
+       ]
+      }
+     },
+     {
+      "collocation": "save a document",
+      "collocationVi": "lưu tài liệu",
+      "en": "Save the document as a PDF.",
+      "vi": "Lưu tài liệu thành tệp PDF.",
+      "grammar": {
+       "structure": "save + a document + as",
+       "points": [
+        "as + định dạng",
+        "câu mệnh lệnh"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Viết gọn: doc. Động từ document là ghi chép lại làm bằng chứng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "paper",
+      "nuance": "giấy tờ",
+      "en": "Bring your papers with you.",
+      "vi": "Mang theo giấy tờ của bạn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tài liệu dài mười trang.",
+      "hint": "the, ten pages long, hiện tại",
+      "sampleAnswer": "The document is ten pages long.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không mở được tài liệu này.",
+      "hint": "can't open this, hiện tại",
+      "sampleAnswer": "I can't open this document.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Giấy tờ của bạn đã sẵn sàng.",
+      "hint": "your, số nhiều, ready, hiện tại",
+      "sampleAnswer": "Your documents are ready.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "documentation",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "hồ sơ, tài liệu"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "documents",
+   "documented",
+   "documenting"
+  ]
+ },
+ {
+  "id": 1254,
+  "word": "double",
+  "ipa": "ˈdʌbəl",
+  "level": "A2",
+  "topics": [
+   "Khoa học & con số",
+   "Ăn uống & nấu nướng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “DUB-ul”, vần với trouble."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "gấp đôi, đôi",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bánh kẹp hai lớp thịt cao ngất cạnh cái một lớp",
+     "prompt": "A towering two-patty burger beside a single one"
+    },
+    "examples": [
+     {
+      "collocation": "double the price",
+      "collocationVi": "gấp đôi giá",
+      "en": "They charge double the price here.",
+      "vi": "Ở đây họ lấy gấp đôi giá.",
+      "grammar": {
+       "structure": "double + the + danh từ",
+       "points": [
+        "the đứng sau double",
+        "charge là tính tiền"
+       ]
+      }
+     },
+     {
+      "collocation": "a double bed",
+      "collocationVi": "giường đôi",
+      "en": "We asked for a double bed.",
+      "vi": "Chúng tôi yêu cầu giường đôi.",
+      "grammar": {
+       "structure": "a double bed",
+       "points": [
+        "ask for là xin, yêu cầu",
+        "asked thêm ed"
+       ]
+      }
+     },
+     {
+      "collocation": "double check",
+      "collocationVi": "kiểm tra lại lần nữa, kiểm tra lại",
+      "en": "Let me double check the address.",
+      "vi": "Để tôi kiểm tra lại lần nữa địa chỉ.",
+      "grammar": {
+       "structure": "double check + tân ngữ",
+       "points": [
+        "cũng viết double-check",
+        "let me + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Đọc số 44 ở Mỹ thường nói four four, ít nói double four."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "twin",
+      "nuance": "đôi, sinh đôi",
+      "en": "The room has twin beds.",
+      "vi": "Phòng có hai giường đơn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "single",
+      "nuance": "đơn",
+      "en": "One single room, please.",
+      "vi": "Cho tôi một phòng đơn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi muốn một ly cà phê đậm gấp đôi.",
+      "hint": "would like a, espresso",
+      "sampleAnswer": "I'd like a double espresso.",
+      "alsoCorrect": [
+       "I would like a double espresso."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy kiếm gấp đôi lương tôi.",
+      "hint": "make, my salary, hiện tại đơn",
+      "sampleAnswer": "He makes double my salary.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đừng đậu xe hàng đôi.",
+      "hint": "don't, park",
+      "sampleAnswer": "Don't double park.",
+      "alsoCorrect": [
+       "Don't double-park."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tăng gấp đôi, gấp đôi",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai chú thỏ thành bốn, bốn thành tám",
+     "prompt": "Two rabbits becoming four, four becoming eight"
+    },
+    "examples": [
+     {
+      "collocation": "double in size",
+      "collocationVi": "to gấp đôi, tăng gấp đôi kích thước",
+      "en": "Let the dough double in size.",
+      "vi": "Để bột nở to gấp đôi.",
+      "grammar": {
+       "structure": "double + in size",
+       "points": [
+        "let + A + V",
+        "câu trong công thức bánh mì"
+       ]
+      }
+     },
+     {
+      "collocation": "double your money",
+      "collocationVi": "nhân đôi số tiền, gấp đôi số tiền",
+      "en": "He promised to double my money.",
+      "vi": "Anh ta hứa nhân đôi số tiền của tôi.",
+      "grammar": {
+       "structure": "double + tân ngữ",
+       "points": [
+        "promise to + V",
+        "cẩn thận, hay là lừa đảo"
+       ]
+      }
+     },
+     {
+      "collocation": "prices doubled",
+      "collocationVi": "tăng gấp đôi",
+      "en": "House prices doubled in five years.",
+      "vi": "Giá nhà tăng gấp đôi trong năm năm.",
+      "grammar": {
+       "structure": "S + double",
+       "points": [
+        "doubled thêm d",
+        "in + khoảng thời gian"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Gấp ba là triple."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "grow",
+      "nuance": "tăng lên",
+      "en": "Our club grew fast.",
+      "vi": "Câu lạc bộ của chúng tôi lớn nhanh."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "halve",
+      "nuance": "giảm một nửa",
+      "en": "Halve the sugar.",
+      "vi": "Giảm một nửa lượng đường."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Doanh số tăng gấp đôi năm ngoái.",
+      "hint": "sales, quá khứ",
+      "sampleAnswer": "Sales doubled last year.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hãy gấp đôi công thức.",
+      "hint": "the recipe",
+      "sampleAnswer": "Double the recipe.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ghế sofa này còn làm giường được.",
+      "hint": "the couch, as a bed, hiện tại đơn",
+      "sampleAnswer": "The couch doubles as a bed.",
+      "alsoCorrect": [
+       "This couch doubles as a bed."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "động từ",
+    "meaningVi": "càng làm tới, khăng khăng giữ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đứng trong hố, tay vẫn hăng hái đào sâu hơn",
+     "prompt": "A person in a hole eagerly digging deeper"
+    },
+    "examples": [
+     {
+      "collocation": "double down",
+      "collocationVi": "càng làm tới, càng khăng khăng",
+      "en": "Instead of saying sorry, he doubled down.",
+      "vi": "Thay vì xin lỗi, anh ta càng làm tới.",
+      "grammar": {
+       "structure": "double + down",
+       "points": [
+        "gốc từ đánh bài: cược gấp đôi",
+        "doubled là quá khứ"
+       ]
+      }
+     },
+     {
+      "collocation": "double down on",
+      "collocationVi": "khăng khăng giữ, càng dồn sức vào",
+      "en": "She doubled down on her claim.",
+      "vi": "Cô ta càng khăng khăng giữ lời mình.",
+      "grammar": {
+       "structure": "double down + on + danh từ",
+       "points": [
+        "on + điều cứ bám lấy",
+        "claim là lời khẳng định"
+       ]
+      }
+     },
+     {
+      "collocation": "keep doubling down",
+      "collocationVi": "cứ càng làm tới, cứ khăng khăng",
+      "en": "Why do you keep doubling down?",
+      "vi": "Sao bạn cứ càng làm tới vậy?",
+      "grammar": {
+       "structure": "keep + doubling down",
+       "points": [
+        "keep + V-ing",
+        "why do you + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nghĩa này luôn đi với down. Cũng có thể là khen: dồn hết sức vào."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "back down",
+      "nuance": "nhượng bộ",
+      "en": "He backed down at last.",
+      "vi": "Cuối cùng anh ấy cũng nhượng bộ."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Công ty càng dồn sức vào thiết kế.",
+      "hint": "the company, down on design, quá khứ",
+      "sampleAnswer": "The company doubled down on design.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Khi bị hỏi, họ càng khăng khăng.",
+      "hint": "when asked, they, down, quá khứ",
+      "sampleAnswer": "When asked, they doubled down.",
+      "alsoCorrect": [
+       "They doubled down when asked."
+      ]
+     },
+     {
+      "promptVi": "Đừng khăng khăng giữ một ý tồi.",
+      "hint": "don't, down on a bad idea",
+      "sampleAnswer": "Don't double down on a bad idea.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "doubles",
+   "doubled",
+   "doubling"
+  ]
+ },
+ {
+  "id": 1255,
+  "word": "client",
+  "ipa": "ˈklaɪənt",
+  "level": "B1",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KLY-unt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khách hàng (dịch vụ)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Luật sư bắt tay một người qua bàn đầy hồ sơ",
+     "prompt": "A lawyer shaking hands across a desk of files"
+    },
+    "examples": [
+     {
+      "collocation": "meet with a client",
+      "collocationVi": "gặp khách hàng",
+      "en": "I'm meeting with a client at two.",
+      "vi": "Tôi có hẹn gặp khách hàng lúc hai giờ.",
+      "grammar": {
+       "structure": "meet with + a client",
+       "points": [
+        "I'm meeting: lịch đã định",
+        "at + giờ"
+       ]
+      }
+     },
+     {
+      "collocation": "new clients",
+      "collocationVi": "khách hàng mới, khách mới",
+      "en": "We're not taking new clients.",
+      "vi": "Chúng tôi hiện không nhận khách hàng mới.",
+      "grammar": {
+       "structure": "take + new clients",
+       "points": [
+        "take ở đây là nhận",
+        "clients số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "client list",
+      "collocationVi": "danh sách khách hàng",
+      "en": "Our client list is private.",
+      "vi": "Danh sách khách hàng của chúng tôi được giữ kín.",
+      "grammar": {
+       "structure": "sở hữu + client list",
+       "points": [
+        "private là riêng tư",
+        "client đứng trước"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Client là khách của luật sư, nhà thiết kế, thợ làm tóc. Khách mua hàng là customer."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Khách hàng thích thiết kế đó.",
+      "hint": "the, love the design, quá khứ",
+      "sampleAnswer": "The client loved the design.",
+      "alsoCorrect": [
+       "The client liked the design."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy có hơn năm mươi khách.",
+      "hint": "have over fifty, hiện tại đơn",
+      "sampleAnswer": "She has over fifty clients.",
+      "alsoCorrect": [
+       "She has more than fifty clients."
+      ]
+     },
+     {
+      "promptVi": "Tôi không thể nói về khách hàng của mình.",
+      "hint": "can't talk about my, số nhiều",
+      "sampleAnswer": "I can't talk about my clients.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "clients"
+  ]
+ },
+ {
+  "id": 1256,
+  "word": "cloth",
+  "ipa": "ˈklɔθ",
+  "level": "B1",
+  "topics": [
+   "Nhà cửa & sinh hoạt"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “klawth”. Âm cuối thè nhẹ lưỡi."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vải, khăn, giẻ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khăn lau vàng gấp gọn trên mặt bàn bóng loáng",
+     "prompt": "A folded yellow rag on a gleaming table"
+    },
+    "examples": [
+     {
+      "collocation": "a damp cloth",
+      "collocationVi": "khăn ẩm, cái khăn ẩm",
+      "en": "Wipe the screen with a damp cloth.",
+      "vi": "Lau màn hình bằng khăn ẩm.",
+      "grammar": {
+       "structure": "with + a damp cloth",
+       "points": [
+        "damp là ẩm nhẹ",
+        "wipe là lau"
+       ]
+      }
+     },
+     {
+      "collocation": "a piece of cloth",
+      "collocationVi": "mảnh vải, một mảnh vải",
+      "en": "She tied it with a piece of cloth.",
+      "vi": "Cô ấy buộc nó bằng một mảnh vải.",
+      "grammar": {
+       "structure": "a piece of + cloth",
+       "points": [
+        "cloth là chất liệu thì không đếm được",
+        "tied là quá khứ của tie"
+       ]
+      }
+     },
+     {
+      "collocation": "cloth napkin",
+      "collocationVi": "khăn ăn bằng vải, khăn vải",
+      "en": "They use cloth napkins at home.",
+      "vi": "Ở nhà họ dùng khăn ăn bằng vải.",
+      "grammar": {
+       "structure": "a cloth napkin",
+       "points": [
+        "cloth đứng trước chỉ chất liệu",
+        "trái lại là paper"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Clothes là quần áo, đọc “klohz”. Cloths là mấy cái khăn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "fabric",
+      "nuance": "vải",
+      "en": "This fabric is soft.",
+      "vi": "Vải này mềm."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đậy bột bằng một cái khăn.",
+      "hint": "cover the dough with a",
+      "sampleAnswer": "Cover the dough with a cloth.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi cần một cái giẻ sạch.",
+      "hint": "need a clean, hiện tại đơn",
+      "sampleAnswer": "I need a clean cloth.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Túi được làm bằng vải.",
+      "hint": "the bag, made of, hiện tại",
+      "sampleAnswer": "The bag is made of cloth.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "clothes",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "quần áo"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "cloths"
+  ]
+ },
+ {
+  "id": 1257,
+  "word": "multiply",
+  "ipa": "ˈmʌltəplaɪ",
+  "level": "B2",
+  "topics": [
+   "Khoa học & con số",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “MUL-tuh-ply”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "nhân lên",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bảng phấn với phép tính sáu nhân bảy",
+     "prompt": "A chalkboard showing six times seven"
+    },
+    "examples": [
+     {
+      "collocation": "multiply by",
+      "collocationVi": "nhân số đó với, nhân với",
+      "en": "Multiply the number by ten.",
+      "vi": "Nhân số đó với mười.",
+      "grammar": {
+       "structure": "multiply + A + by + B",
+       "points": [
+        "by + số nhân",
+        "câu mệnh lệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "learn to multiply",
+      "collocationVi": "học nhân, học làm phép nhân",
+      "en": "The kids are learning to multiply.",
+      "vi": "Bọn trẻ đang học nhân.",
+      "grammar": {
+       "structure": "learn + to multiply",
+       "points": [
+        "are learning là đang học",
+        "to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "multiply two numbers",
+      "collocationVi": "nhân hai số, nhân hai số với nhau",
+      "en": "Multiply the two numbers on the board.",
+      "vi": "Hãy nhân hai số trên bảng.",
+      "grammar": {
+       "structure": "multiply + danh từ số nhiều",
+       "points": [
+        "on the board là trên bảng",
+        "two đứng sau the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Đọc 6 x 7 là six times seven."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "divide",
+      "nuance": "chia",
+      "en": "Divide the total by four.",
+      "vi": "Chia tổng số cho bốn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Sáu nhân bảy là bốn mươi hai.",
+      "hint": "six, by seven, bị động, hiện tại",
+      "sampleAnswer": "Six multiplied by seven is forty-two.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nhân chiều dài với chiều rộng.",
+      "hint": "the length by the width",
+      "sampleAnswer": "Multiply the length by the width.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Con gái tôi biết nhân nhẩm.",
+      "hint": "my daughter can, in her head",
+      "sampleAnswer": "My daughter can multiply in her head.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "sinh sôi, tăng nhanh",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đàn thỏ con tràn ra khắp bãi cỏ",
+     "prompt": "Baby rabbits spilling across a lawn"
+    },
+    "examples": [
+     {
+      "collocation": "multiply quickly",
+      "collocationVi": "sinh sôi nhanh, sinh sản nhanh",
+      "en": "Rabbits multiply quickly.",
+      "vi": "Thỏ sinh sôi nhanh.",
+      "grammar": {
+       "structure": "S + multiply + quickly",
+       "points": [
+        "không cần tân ngữ",
+        "rabbits số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "problems multiplied",
+      "collocationVi": "rắc rối tăng nhanh, vấn đề chồng chất",
+      "en": "Our problems multiplied after that.",
+      "vi": "Sau đó rắc rối tăng nhanh.",
+      "grammar": {
+       "structure": "S + multiplied",
+       "points": [
+        "đổi y thành “ied”",
+        "after that là sau đó"
+       ]
+      }
+     },
+     {
+      "collocation": "germs multiply",
+      "collocationVi": "vi trùng sinh sôi",
+      "en": "Germs multiply in warm food.",
+      "vi": "Vi trùng sinh sôi trong đồ ăn ấm.",
+      "grammar": {
+       "structure": "germs + multiply",
+       "points": [
+        "in + môi trường",
+        "hiện tại đơn nói sự thật"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Multi là nhiều: làm cho nhiều lên."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "grow",
+      "nuance": "tăng",
+      "en": "Our worries grew each day.",
+      "vi": "Nỗi lo của chúng tôi tăng mỗi ngày."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "shrink",
+      "nuance": "co lại",
+      "en": "The town shrank to 200 people.",
+      "vi": "Thị trấn co lại còn 200 người."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tin đồn tăng nhanh trên mạng.",
+      "hint": "rumors, online, quá khứ",
+      "sampleAnswer": "Rumors multiplied online.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Kiến sinh sôi vào mùa hè.",
+      "hint": "ants, in summer, hiện tại đơn",
+      "sampleAnswer": "Ants multiply in summer.",
+      "alsoCorrect": [
+       "Ants multiply in the summer."
+      ]
+     },
+     {
+      "promptVi": "Chi phí cứ tăng lên mãi.",
+      "hint": "the costs, keep, hiện tại đơn",
+      "sampleAnswer": "The costs keep multiplying.",
+      "alsoCorrect": [
+       "Costs keep multiplying."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "multiple",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nhiều"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "multiplies",
+   "multiplied",
+   "multiplying"
+  ]
+ },
+ {
+  "id": 1258,
+  "word": "mysterious",
+  "ipa": "mɪˈstɪriːəs",
+  "level": "B2",
+  "topics": [
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “mih-STEER-ee-us”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "bí ẩn, khó hiểu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bóng người áo choàng đứng dưới đèn đường trong sương",
+     "prompt": "A cloaked silhouette under a foggy streetlight"
+    },
+    "examples": [
+     {
+      "collocation": "a mysterious stranger",
+      "collocationVi": "người lạ bí ẩn",
+      "en": "A mysterious stranger paid our bill.",
+      "vi": "Một người lạ bí ẩn đã trả hóa đơn cho chúng tôi.",
+      "grammar": {
+       "structure": "a mysterious + danh từ",
+       "points": [
+        "paid là quá khứ của pay",
+        "đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "under mysterious circumstances",
+      "collocationVi": "trong hoàn cảnh bí ẩn, một cách bí ẩn",
+      "en": "He left under mysterious circumstances.",
+      "vi": "Ông ấy ra đi trong hoàn cảnh bí ẩn.",
+      "grammar": {
+       "structure": "under + mysterious circumstances",
+       "points": [
+        "đi với under",
+        "hay gặp trong tin tức"
+       ]
+      }
+     },
+     {
+      "collocation": "mysterious noise",
+      "collocationVi": "tiếng động bí ẩn, tiếng động lạ",
+      "en": "A mysterious noise came from upstairs.",
+      "vi": "Một tiếng động bí ẩn vọng xuống từ tầng trên.",
+      "grammar": {
+       "structure": "a mysterious noise",
+       "points": [
+        "came là quá khứ của come",
+        "from upstairs là từ trên lầu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Mystery đổi y thành i rồi thêm “ous”."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "strange",
+      "nuance": "lạ lùng",
+      "en": "It was a strange dream.",
+      "vi": "Đó là một giấc mơ lạ lùng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "obvious",
+      "nuance": "hiển nhiên",
+      "en": "The reason is obvious.",
+      "vi": "Lý do quá hiển nhiên."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy nở một nụ cười bí ẩn.",
+      "hint": "give a, smile, quá khứ",
+      "sampleAnswer": "She gave a mysterious smile.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Gói hàng này trông thật bí ẩn.",
+      "hint": "this package, look, hiện tại đơn",
+      "sampleAnswer": "This package looks mysterious.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Sao bạn lại bí ẩn thế?",
+      "hint": "why, being so, hiện tại tiếp diễn",
+      "sampleAnswer": "Why are you being so mysterious?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "mystery",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "điều bí ẩn"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1259,
+  "word": "coalition",
+  "ipa": "koʊəˈlɪʃən",
+  "level": "C1",
+  "topics": [
+   "Chính trị & xã hội"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “koh-uh-LIH-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "liên minh",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Nhiều bàn tay khác màu áo chồng lên nhau trên bàn họp",
+     "prompt": "Hands in different sleeves stacked over a meeting table"
+    },
+    "examples": [
+     {
+      "collocation": "form a coalition",
+      "collocationVi": "lập liên minh, thành lập liên minh",
+      "en": "Three parties formed a coalition.",
+      "vi": "Ba đảng đã lập liên minh.",
+      "grammar": {
+       "structure": "form + a coalition",
+       "points": [
+        "formed thêm ed",
+        "party ở đây là đảng"
+       ]
+      }
+     },
+     {
+      "collocation": "a coalition of",
+      "collocationVi": "liên minh gồm, liên minh",
+      "en": "A coalition of parents won the vote.",
+      "vi": "Một liên minh phụ huynh đã thắng cuộc bỏ phiếu.",
+      "grammar": {
+       "structure": "a coalition of + danh từ số nhiều",
+       "points": [
+        "won là quá khứ của win",
+        "of + thành viên"
+       ]
+      }
+     },
+     {
+      "collocation": "coalition government",
+      "collocationVi": "chính phủ liên minh, chính phủ liên hiệp",
+      "en": "The coalition government lasted a year.",
+      "vi": "Chính phủ liên minh tồn tại một năm.",
+      "grammar": {
+       "structure": "a coalition government",
+       "points": [
+        "lasted thêm ed",
+        "hay gặp trong tin quốc tế"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Alliance thường lâu dài. Coalition thường tạm thời, vì một mục tiêu chung."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "alliance",
+      "nuance": "liên minh",
+      "en": "The alliance began in 1949.",
+      "vi": "Liên minh này bắt đầu từ năm 1949."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Liên minh tan rã.",
+      "hint": "the, fall apart, quá khứ",
+      "sampleAnswer": "The coalition fell apart.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi tham gia một liên minh nông dân.",
+      "hint": "join a, of farmers, quá khứ",
+      "sampleAnswer": "We joined a coalition of farmers.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Liên minh muốn không khí sạch hơn.",
+      "hint": "the, want cleaner air, hiện tại đơn",
+      "sampleAnswer": "The coalition wants cleaner air.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "coalitions"
+  ]
+ },
+ {
+  "id": 1260,
+  "word": "coastal",
+  "ipa": "ˈkoʊstəl",
+  "level": "C1",
+  "topics": [
+   "Thiên nhiên & thời tiết"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KOH-stul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "ven biển, gần bờ biển",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con đường uốn lượn bám vách đá, sóng trắng bên dưới",
+     "prompt": "A winding cliff road above white surf"
+    },
+    "examples": [
+     {
+      "collocation": "a coastal town",
+      "collocationVi": "thị trấn ven biển",
+      "en": "They retired to a coastal town.",
+      "vi": "Họ nghỉ hưu và về một thị trấn ven biển.",
+      "grammar": {
+       "structure": "a coastal town",
+       "points": [
+        "retire to + nơi",
+        "retired thêm d"
+       ]
+      }
+     },
+     {
+      "collocation": "coastal areas",
+      "collocationVi": "vùng ven biển, khu vực ven biển",
+      "en": "The storm hit coastal areas hard.",
+      "vi": "Cơn bão đánh mạnh vào vùng ven biển.",
+      "grammar": {
+       "structure": "coastal areas",
+       "points": [
+        "hit quá khứ không đổi",
+        "hard ở đây là mạnh"
+       ]
+      }
+     },
+     {
+      "collocation": "coastal highway",
+      "collocationVi": "đường ven biển, xa lộ ven biển",
+      "en": "Take the coastal highway, it's prettier.",
+      "vi": "Đi đường ven biển đi, đẹp hơn.",
+      "grammar": {
+       "structure": "the coastal highway",
+       "points": [
+        "take + đường là đi đường đó",
+        "prettier là so sánh hơn"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Coast là bờ biển. Thêm “al” thành tính từ."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "inland",
+      "nuance": "sâu trong đất liền",
+      "en": "Drive inland to escape the fog.",
+      "vi": "Lái sâu vào đất liền để tránh sương mù."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi yêu cuộc sống ven biển.",
+      "hint": "love, life, hiện tại đơn",
+      "sampleAnswer": "I love coastal life.",
+      "alsoCorrect": [
+       "I love coastal living."
+      ]
+     },
+     {
+      "promptVi": "Các thành phố ven biển đang chìm dần.",
+      "hint": "cities, sink, hiện tại tiếp diễn",
+      "sampleAnswer": "Coastal cities are sinking.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Gió ven biển mạnh hôm nay.",
+      "hint": "the, winds, strong today, hiện tại",
+      "sampleAnswer": "The coastal winds are strong today.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "coast",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bờ biển"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

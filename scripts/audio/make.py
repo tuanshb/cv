@@ -75,6 +75,8 @@ SPOKEN = [
     (r"\bresolution is to read\b", "resolution is to reed"),
     (r"\bseems content\b", "seems contennt"),
     (r"\bflights use\b", "flights yooze"),
+    (r"\bbest friend lives\b", "best friend livs"),
+    (r"\bcorrespondent is live\b", "correspondent is lyve"),
     (r"24/7", "twenty-four seven"),
     (r"\bmovie/game\b", "movie, or a game"),
     (r"\bsomething/somebody\b", "something, or somebody"),

@@ -1,0 +1,1903 @@
+[
+ {
+  "id": 1781,
+  "phrase": "burn out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/bɜrn aʊt/",
+   "ipaTokens": [
+    {
+     "word": "burn",
+     "ipa": "bɜrn"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Kiệt sức vì làm việc quá sức",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Cháy bóng đèn, hỏng động cơ",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bóng đèn loé lên một cái rồi tối thui.",
+   "usagePatterns": [
+    {
+     "pattern": "burn out",
+     "note": "Kiệt sức.",
+     "example": {
+      "en": "Many nurses burn out after a few years.",
+      "vi": "Nhiều y tá kiệt sức sau vài năm.",
+      "grammar": {
+       "structure": "Hiện tại đơn, after + thời gian",
+       "points": [
+        "nurses: y tá",
+        "few: vài"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be burned out",
+     "note": "Đang kiệt sức.",
+     "example": {
+      "en": "I'm completely burned out.",
+      "vi": "Tôi kiệt sức hoàn toàn rồi.",
+      "grammar": {
+       "structure": "Be + tính từ",
+       "points": [
+        "completely: hoàn toàn",
+        "burned: cháy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "bóng đèn, máy + burn out",
+     "note": "Cháy, hư.",
+     "example": {
+      "en": "The kitchen light burned out.",
+      "vi": "Đèn nhà bếp cháy rồi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "kitchen: nhà bếp",
+        "light: đèn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Mệt mỏi kéo dài về tinh thần, không phải mệt một buổi. Danh từ: burnout.",
+    "Dùng cho bóng đèn, động cơ, cầu chì."
+   ],
+   "commonMistakes": [
+    "Nói “I'm burning out” khi chỉ mệt sau một ngày. Mệt thường thì nói I'm tired."
+   ],
+   "contrasts": [
+    {
+     "phrase": "burn down",
+     "difference": "Burn down là cháy rụi cả căn nhà."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "wear out",
+     "nuance": "Mệt lả, mòn."
+    },
+    {
+     "phrase": "go out",
+     "nuance": "Tắt."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "recharge",
+     "nuance": "Nạp lại năng lượng."
+    },
+    {
+     "phrase": "light up",
+     "nuance": "Sáng lên."
+    }
+   ],
+   "collocations": [
+    "feel burned out",
+    "burn out at work",
+    "the bulb burned out",
+    "before you burn out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "burns out",
+    "burned out",
+    "burning out",
+    "burn myself out",
+    "burn yourself out",
+    "burned himself out"
+   ],
+   "grammarNote": "Burn, burned, burned."
+  },
+  "examples": [
+   {
+    "en": "The light bulb burned out on Monday. Honestly, same.",
+    "vi": "Bóng đèn cháy hôm thứ hai. Thiệt tình, tôi cũng vậy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, on + ngày",
+     "points": [
+      "bulb: bóng đèn",
+      "Monday: thứ hai"
+     ]
+    }
+   },
+   {
+    "en": "My blender burned out making one very ambitious milkshake.",
+    "vi": "Máy xay của tôi cháy vì làm một ly sữa lắc quá tham vọng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, cụm phân từ V-ing",
+     "points": [
+      "blender: máy xay",
+      "ambitious: tham vọng"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa burned out on retirement and took a nap from it.",
+    "vi": "Ông kiệt sức vì nghỉ hưu, nên ông ngủ trưa để nghỉ khỏi việc nghỉ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "retirement: nghỉ hưu",
+      "nap: giấc ngủ trưa"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I'm so burned out, my coffee asked if I was okay.",
+    "vi": "Tôi kiệt sức tới mức ly cà phê hỏi tôi có ổn không.",
+    "grammar": {
+     "structure": "So + tính từ, câu hỏi gián tiếp với if",
+     "points": [
+      "coffee: cà phê",
+      "okay: ổn"
+     ]
+    }
+   },
+   {
+    "en": "The candle has burned out twice, and it wants a vacation.",
+    "vi": "Cây nến kiệt sức hai lần rồi, và nó muốn đi nghỉ.",
+    "grammar": {
+     "structure": "Hiện tại hoàn thành, hiện tại đơn",
+     "points": [
+      "candle: cây nến",
+      "twice: hai lần"
+     ]
+    }
+   },
+   {
+    "en": "Do clowns burn out, or do they just run out of pie?",
+    "vi": "Mấy chú hề có kiệt sức không, hay chỉ là hết bánh để ném?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, or + câu hỏi",
+     "points": [
+      "clowns: chú hề",
+      "pie: bánh nướng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I think I'm burning out.",
+      "vi": "Chắc tôi sắp kiệt sức rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "When was your last holiday?",
+      "vi": "Lần cuối bạn nghỉ là khi nào?"
+     },
+     {
+      "speaker": "A",
+      "en": "What year is it?",
+      "vi": "Năm nay là năm mấy?"
+     },
+     {
+      "speaker": "B",
+      "en": "Give me your office key. Now.",
+      "vi": "Đưa chìa khoá văn phòng đây. Ngay."
+     }
+    ],
+    "grammar": {
+     "structure": "Mệt mỏi",
+     "points": [
+      "holiday: ngày nghỉ",
+      "office: văn phòng"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He worked too hard and became exhausted.",
+     "hint": "Dùng He worked too hard and.",
+     "sampleAnswer": "He worked too hard and burned out."
+    },
+    {
+     "prompt": "The bulb in the hallway doesn't work anymore.",
+     "hint": "Dùng The bulb in the hallway.",
+     "sampleAnswer": "The bulb in the hallway burned out."
+    },
+    {
+     "prompt": "Take a break before you get too tired.",
+     "hint": "Dùng Take a break before you.",
+     "sampleAnswer": "Take a break before you burn out."
+    }
+   ],
+   "sampleSentences": [
+    "I love my job, but I don't want to burn out.",
+    "The motor burned out last night."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1785,
+  "phrase": "get ahead",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡɛt əˈhɛd/",
+   "ipaTokens": [
+    {
+     "word": "get",
+     "ipa": "ɡɛt"
+    },
+    {
+     "word": "ahead",
+     "ipa": "əˈhɛd"
+    }
+   ],
+   "stressNote": "Nhấn vào âm sau của ahead."
+  },
+  "meanings": [
+   {
+    "vi": "Thăng tiến, đạt được thành công",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Vượt lên trước, dẫn trước",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Trong đường đua, một người nhích lên trước nửa bước.",
+   "usagePatterns": [
+    {
+     "pattern": "get ahead in + lĩnh vực",
+     "note": "Tiến thân.",
+     "example": {
+      "en": "She works hard to get ahead in life.",
+      "vi": "Cô ấy làm việc chăm để vươn lên trong đời.",
+      "grammar": {
+       "structure": "Hiện tại đơn, to + động từ chỉ mục đích",
+       "points": [
+        "hard: chăm",
+        "life: cuộc đời"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "get ahead of + người",
+     "note": "Vượt trước ai.",
+     "example": {
+      "en": "Don't let them get ahead of us.",
+      "vi": "Đừng để họ vượt trước mình.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, let + người + động từ",
+       "points": [
+        "them: họ",
+        "us: chúng ta"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nói về sự nghiệp, tiền bạc.",
+    "Câu quen thuộc: Let's not get ahead of ourselves, đừng vội mừng."
+   ],
+   "commonMistakes": [
+    "Nói “get ahead my friends”. Phải có of: get ahead of my friends."
+   ],
+   "contrasts": [
+    {
+     "phrase": "go ahead",
+     "difference": "Go ahead là cứ tự nhiên, cứ làm đi."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "succeed",
+     "nuance": "Thành công."
+    },
+    {
+     "phrase": "move ahead",
+     "nuance": "Tiến lên trước."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "fall behind",
+     "nuance": "Tụt lại."
+    },
+    {
+     "phrase": "fail",
+     "nuance": "Thất bại."
+    }
+   ],
+   "collocations": [
+    "get ahead at work",
+    "get ahead in life",
+    "get ahead of schedule",
+    "get ahead of ourselves"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "gets ahead",
+    "got ahead",
+    "getting ahead",
+    "gotten ahead"
+   ],
+   "grammarNote": "Get bất quy tắc: get, got, gotten."
+  },
+  "examples": [
+   {
+    "en": "The early bird gets ahead, but the late worm lives longer.",
+    "vi": "Con chim dậy sớm thì tiến thân, mà con sâu dậy trễ thì sống lâu hơn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, so sánh hơn",
+     "points": [
+      "bird: con chim",
+      "worm: con sâu"
+     ]
+    }
+   },
+   {
+    "en": "My shadow got ahead of me and took my seat on the bus.",
+    "vi": "Cái bóng vượt trước tôi rồi giành luôn ghế xe buýt của tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "shadow: cái bóng",
+      "seat: chỗ ngồi"
+     ]
+    }
+   },
+   {
+    "en": "To get ahead in this office, bring snacks and laugh loudly.",
+    "vi": "Muốn thăng tiến ở văn phòng này, đem đồ ăn vặt và cười thật to.",
+    "grammar": {
+     "structure": "To + động từ chỉ mục đích, câu mệnh lệnh",
+     "points": [
+      "office: văn phòng",
+      "snacks: đồ ăn vặt"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "I got ahead on my laundry by wearing curtains.",
+    "vi": "Tôi giặt đồ sớm hơn tiến độ nhờ mặc màn cửa.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + V-ing",
+     "points": [
+      "laundry: đồ giặt",
+      "curtains: màn cửa"
+     ]
+    }
+   },
+   {
+    "en": "The turtle got ahead, looked back, and ordered lunch.",
+    "vi": "Con rùa vượt lên trước, ngoái lại nhìn, rồi gọi đồ ăn trưa.",
+    "grammar": {
+     "structure": "Quá khứ đơn, liệt kê động từ",
+     "points": [
+      "turtle: con rùa",
+      "lunch: bữa trưa"
+     ]
+    }
+   },
+   {
+    "en": "Are we getting ahead of ourselves, naming the horse we can't afford?",
+    "vi": "Mình có vội quá không, khi đặt tên cho con ngựa mình mua không nổi?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, đại từ phản thân",
+     "points": [
+      "horse: con ngựa",
+      "afford: đủ tiền mua"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How did you get ahead so fast?",
+      "vi": "Sao bạn thăng tiến nhanh vậy?"
+     },
+     {
+      "speaker": "B",
+      "en": "I come in early and work hard.",
+      "vi": "Tôi vô sớm và làm việc chăm."
+     },
+     {
+      "speaker": "A",
+      "en": "Is that the whole secret?",
+      "vi": "Bí quyết chỉ vậy thôi hả?"
+     },
+     {
+      "speaker": "B",
+      "en": "That, and my mom's the owner.",
+      "vi": "Vậy, cộng thêm mẹ tôi là chủ."
+     }
+    ],
+    "grammar": {
+     "structure": "Bí quyết thăng tiến",
+     "points": [
+      "secret: bí quyết",
+      "owner: chủ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "It's hard to be successful without help.",
+     "hint": "Dùng It's hard to, without help.",
+     "sampleAnswer": "It's hard to get ahead without help."
+    },
+    {
+     "prompt": "The red car passed everyone in the last lap.",
+     "hint": "Dùng The red car, of everyone in the last lap.",
+     "sampleAnswer": "The red car got ahead of everyone in the last lap."
+    },
+    {
+     "prompt": "He takes night classes to move up at work.",
+     "hint": "Dùng He takes night classes to, at work.",
+     "sampleAnswer": "He takes night classes to get ahead at work."
+    }
+   ],
+   "sampleSentences": [
+    "She'll do anything to get ahead.",
+    "I got ahead of the traffic by leaving early."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1786,
+  "phrase": "push back",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ý kiến, đồng ý / từ chối",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pʊʃ bæk/",
+   "ipaTokens": [
+    {
+     "word": "push",
+     "ipa": "pʊʃ"
+    },
+    {
+     "word": "back",
+     "ipa": "bæk"
+    }
+   ],
+   "stressNote": "Nhấn vào back."
+  },
+  "meanings": [
+   {
+    "vi": "Dời lại, hoãn lịch trình",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Phản đối, không đồng tình",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bàn tay giơ lên giữa cuộc họp: “Khoan, tôi không nghĩ vậy.”",
+   "usagePatterns": [
+    {
+     "pattern": "push + lịch hẹn + back",
+     "note": "Dời trễ lại.",
+     "example": {
+      "en": "Can we push the meeting back an hour?",
+      "vi": "Mình dời cuộc họp trễ một tiếng được không?",
+      "grammar": {
+       "structure": "Câu hỏi với can, tân ngữ đứng giữa",
+       "points": [
+        "meeting: cuộc họp",
+        "hour: tiếng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "push back + to + ngày",
+     "note": "Dời tới ngày nào.",
+     "example": {
+      "en": "They pushed back the date to June.",
+      "vi": "Họ dời ngày sang tháng sáu.",
+      "grammar": {
+       "structure": "Quá khứ đơn, to + thời điểm",
+       "points": [
+        "date: ngày",
+        "June: tháng sáu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "push back on + ý kiến",
+     "note": "Phản đối.",
+     "example": {
+      "en": "She pushed back on the idea.",
+      "vi": "Cô ấy phản đối ý tưởng đó.",
+      "grammar": {
+       "structure": "Quá khứ đơn, on + danh từ",
+       "points": [
+        "idea: ý tưởng",
+        "she: cô ấy"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Dời trễ hơn. Dời sớm hơn là move up.",
+    "Từ rất hay gặp ở chỗ làm."
+   ],
+   "commonMistakes": [
+    "Nói “push back the idea” khi muốn nói phản đối. Phải có on: push back on the idea."
+   ],
+   "contrasts": [
+    {
+     "phrase": "push ahead",
+     "difference": "Push ahead là cứ tiếp tục dù khó."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "postpone",
+     "nuance": "Hoãn."
+    },
+    {
+     "phrase": "object to",
+     "nuance": "Phản đối."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "move up",
+     "nuance": "Dời sớm lên."
+    },
+    {
+     "phrase": "go along with",
+     "nuance": "Đồng tình theo."
+    }
+   ],
+   "collocations": [
+    "push the date back",
+    "push back the deadline",
+    "push back on the plan",
+    "push the launch back"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "pushes back",
+    "pushed back",
+    "pushing back",
+    "push it back",
+    "pushed it back",
+    "push the meeting back",
+    "push the deadline back",
+    "push dinner back",
+    "pushed dinner back",
+    "pushed the wedding back",
+    "push my nap back",
+    "pushed my nap back",
+    "push the party back",
+    "pushed me back"
+   ],
+   "grammarNote": "Push, pushed, pushed."
+  },
+  "examples": [
+   {
+    "en": "I pushed my nap back an hour, and my boss was grateful.",
+    "vi": "Tôi dời giấc ngủ trưa lại một tiếng, và sếp tôi biết ơn lắm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+     "points": [
+      "nap: giấc ngủ trưa",
+      "grateful: biết ơn"
+     ]
+    }
+   },
+   {
+    "en": "The turkey pushed back on our Thanksgiving plans.",
+    "vi": "Con gà tây phản đối kế hoạch lễ Tạ ơn của tụi tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, on + danh từ",
+     "points": [
+      "turkey: gà tây",
+      "plans: kế hoạch"
+     ]
+    }
+   },
+   {
+    "en": "We pushed the wedding back until the groom finds his pants.",
+    "vi": "Tụi tôi dời đám cưới lại cho tới khi chú rể tìm ra cái quần.",
+    "grammar": {
+     "structure": "Quá khứ đơn, until + mệnh đề",
+     "points": [
+      "groom: chú rể",
+      "pants: cái quần"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My toddler pushes back on bedtime with charts and a pointer.",
+    "vi": "Đứa con nhỏ của tôi phản đối giờ ngủ bằng biểu đồ và cây chỉ bảng.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "bedtime: giờ đi ngủ",
+      "charts: biểu đồ"
+     ]
+    }
+   },
+   {
+    "en": "I pushed the vending machine, and the vending machine pushed back.",
+    "vi": "Tôi đẩy máy bán hàng, và máy bán hàng đẩy ngược lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "machine: máy",
+      "vending: bán hàng tự động"
+     ]
+    }
+   },
+   {
+    "en": "Could we push the party back to a year when I'm fun?",
+    "vi": "Mình dời tiệc lại tới năm nào tôi vui tính được không?",
+    "grammar": {
+     "structure": "Câu nhờ lịch sự với could, mệnh đề quan hệ when",
+     "points": [
+      "party: bữa tiệc",
+      "year: năm"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Can we push the deadline back?",
+      "vi": "Mình dời hạn chót lại được không?"
+     },
+     {
+      "speaker": "B",
+      "en": "We already pushed it back twice.",
+      "vi": "Mình dời hai lần rồi."
+     },
+     {
+      "speaker": "A",
+      "en": "So we have experience.",
+      "vi": "Vậy là mình có kinh nghiệm."
+     },
+     {
+      "speaker": "B",
+      "en": "Send me the report, Dave.",
+      "vi": "Gửi báo cáo cho tôi đi, Dave."
+     }
+    ],
+    "grammar": {
+     "structure": "Hạn nộp",
+     "points": [
+      "deadline: hạn chót",
+      "report: báo cáo"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The game was moved to a later date.",
+     "hint": "Dùng The game was.",
+     "sampleAnswer": "The game was pushed back."
+    },
+    {
+     "prompt": "Several parents disagreed with the new rule.",
+     "hint": "Dùng Several parents, the new rule.",
+     "sampleAnswer": "Several parents pushed back on the new rule."
+    },
+    {
+     "prompt": "Let's have dinner at eight, not seven.",
+     "hint": "Dùng Let's, an hour, dinner đứng giữa.",
+     "sampleAnswer": "Let's push dinner back an hour."
+    }
+   ],
+   "sampleSentences": [
+    "They had to push back the opening by a week.",
+    "Don't be afraid to push back if you disagree."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1788,
+  "phrase": "set aside",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tiền bạc",
+   "Thời gian, tốc độ, bận rộn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/sɛt əˈsaɪd/",
+   "ipaTokens": [
+    {
+     "word": "set",
+     "ipa": "sɛt"
+    },
+    {
+     "word": "aside",
+     "ipa": "əˈsaɪd"
+    }
+   ],
+   "stressNote": "Nhấn vào âm sau của aside."
+  },
+  "meanings": [
+   {
+    "vi": "Dành riêng thời gian, tiền bạc",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Tạm gác lại, bỏ qua một bên",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Để riêng đồ sang một bên",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Trong lúc nấu, chén hành phi đặt qua bên chờ sau.",
+   "usagePatterns": [
+    {
+     "pattern": "set aside + tiền, giờ + for",
+     "note": "Để dành cho.",
+     "example": {
+      "en": "I set aside an hour for reading.",
+      "vi": "Tôi dành ra một tiếng để đọc sách.",
+      "grammar": {
+       "structure": "Hiện tại đơn, for + V-ing",
+       "points": [
+        "hour: tiếng",
+        "reading: đọc sách"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "set aside + bất đồng",
+     "note": "Gác lại.",
+     "example": {
+      "en": "Let's set aside our differences.",
+      "vi": "Mình gác bất đồng qua một bên đi.",
+      "grammar": {
+       "structure": "Câu rủ với let's",
+       "points": [
+        "differences: bất đồng",
+        "our: của mình"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "set + đồ + aside",
+     "note": "Để qua bên.",
+     "example": {
+      "en": "Mix the eggs and set them aside.",
+      "vi": "Đánh trứng rồi để qua một bên.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh nối bằng and",
+       "points": [
+        "eggs: trứng",
+        "mix: trộn"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Có tính toán trước, mục đích rõ ràng.",
+    "Hơi trang trọng. Hay đi với differences, feelings, doubts.",
+    "Gặp hoài trong công thức nấu ăn."
+   ],
+   "commonMistakes": [
+    "Viết “I setted aside”. Set không đổi: set, set, set."
+   ],
+   "contrasts": [
+    {
+     "phrase": "set up",
+     "difference": "Set up là dựng lên, sắp đặt."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "save",
+     "nuance": "Để dành."
+    },
+    {
+     "phrase": "put aside",
+     "nuance": "Gác qua."
+    },
+    {
+     "phrase": "keep apart",
+     "nuance": "Để riêng ra."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "spend",
+     "nuance": "Tiêu hết."
+    },
+    {
+     "phrase": "focus on",
+     "nuance": "Tập trung vào."
+    },
+    {
+     "phrase": "mix in",
+     "nuance": "Trộn chung vào."
+    }
+   ],
+   "collocations": [
+    "set aside money",
+    "set aside time",
+    "set aside our differences",
+    "set it aside to cool"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "sets aside",
+    "setting aside",
+    "set it aside",
+    "set them aside",
+    "set some money aside",
+    "set time aside",
+    "set a slice aside",
+    "set one aside",
+    "set the pie aside",
+    "set him aside",
+    "set the dough aside"
+   ],
+   "grammarNote": "Set không đổi: set, set, set."
+  },
+  "examples": [
+   {
+    "en": "I set aside ten dollars for emergencies. The emergency was tacos.",
+    "vi": "Tôi để dành mười đô cho lúc khẩn cấp. Chuyện khẩn cấp là bánh taco.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + danh từ",
+     "points": [
+      "emergencies: việc khẩn cấp",
+      "dollars: đô la"
+     ]
+    }
+   },
+   {
+    "en": "The recipe said to set the dough aside, so it got its own room.",
+    "vi": "Công thức kêu để cục bột qua một bên, nên nó có phòng riêng luôn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + mệnh đề",
+     "points": [
+      "dough: bột nhào",
+      "recipe: công thức"
+     ]
+    }
+   },
+   {
+    "en": "The cat and dog set aside their differences to steal the ham.",
+    "vi": "Chó mèo gác bất đồng qua một bên để trộm miếng giăm bông.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+     "points": [
+      "steal: trộm",
+      "ham: giăm bông"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma sets aside an hour each day to disagree with the radio.",
+    "vi": "Mỗi ngày bà dành ra một tiếng để cãi với cái radio.",
+    "grammar": {
+     "structure": "Hiện tại đơn, to + động từ",
+     "points": [
+      "radio: máy phát thanh",
+      "disagree: không đồng ý"
+     ]
+    }
+   },
+   {
+    "en": "I set one aside in the sunlight, a lonely sock. It's a cat bed now.",
+    "vi": "Tôi để riêng một chiếc vớ lẻ loi dưới nắng. Giờ nó là giường mèo.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "sock: chiếc vớ",
+      "sunlight: ánh nắng"
+     ]
+    }
+   },
+   {
+    "en": "Did you set aside a slice for me, or just this plate?",
+    "vi": "Bạn có để dành cho tôi một miếng không, hay chỉ để cái dĩa này?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, for + người",
+     "points": [
+      "slice: miếng",
+      "plate: cái dĩa"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "How much did we set aside for the trip?",
+      "vi": "Mình để dành được bao nhiêu cho chuyến đi?"
+     },
+     {
+      "speaker": "B",
+      "en": "Two thousand dollars.",
+      "vi": "Hai ngàn đô."
+     },
+     {
+      "speaker": "A",
+      "en": "Great! Where is it?",
+      "vi": "Tuyệt! Tiền đâu rồi?"
+     },
+     {
+      "speaker": "B",
+      "en": "On a trailer. Come see our boat!",
+      "vi": "Trên xe kéo. Ra coi thuyền của mình nè!"
+     }
+    ],
+    "grammar": {
+     "structure": "Tiền du lịch",
+     "points": [
+      "trip: chuyến đi",
+      "boat: thuyền"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Every month she saves fifty dollars for college.",
+     "hint": "Dùng Every month she, fifty dollars for college.",
+     "sampleAnswer": "Every month she sets aside fifty dollars for college."
+    },
+    {
+     "prompt": "Forget your fears for one minute.",
+     "hint": "Dùng, your fears for one minute.",
+     "sampleAnswer": "Set aside your fears for one minute."
+    },
+    {
+     "prompt": "Put the chopped onions on a plate for later.",
+     "hint": "Dùng Chop the onions and.",
+     "sampleAnswer": "Chop the onions and set them aside."
+    }
+   ],
+   "sampleSentences": [
+    "Try to set aside some time for yourself.",
+    "We set aside the good chairs for guests."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1789,
+  "phrase": "map out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/mæp aʊt/",
+   "ipaTokens": [
+    {
+     "word": "map",
+     "ipa": "mæp"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Lên kế hoạch chi tiết, vạch chiến lược",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Vạch ra lộ trình, đường đi",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ngón tay rê trên bản đồ, từ nhà tới biển.",
+   "usagePatterns": [
+    {
+     "pattern": "map out + kế hoạch",
+     "note": "Vạch rõ từng bước.",
+     "example": {
+      "en": "Let's map out the next six months.",
+      "vi": "Mình vạch kế hoạch sáu tháng tới đi.",
+      "grammar": {
+       "structure": "Câu rủ với let's",
+       "points": [
+        "months: tháng",
+        "next: tiếp theo"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "map out + tuyến đường",
+     "note": "Vạch đường.",
+     "example": {
+      "en": "We mapped out our road trip.",
+      "vi": "Tụi tôi vạch lộ trình cho chuyến đi.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "road: con đường",
+        "trip: chuyến đi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Chi tiết hơn plan. Hay dùng trong công việc, học tập.",
+    "Nghĩa gốc, dính với bản đồ."
+   ],
+   "commonMistakes": [
+    "Viết “maped out”. Gấp đôi p: mapped out."
+   ],
+   "contrasts": [
+    {
+     "phrase": "figure out",
+     "difference": "Figure out là tìm ra, hiểu ra."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "plan out",
+     "nuance": "Lên kế hoạch kỹ."
+    },
+    {
+     "phrase": "lay out",
+     "nuance": "Vạch ra, trình bày."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "wing it",
+     "nuance": "Làm đại, tới đâu hay tới đó."
+    },
+    {
+     "phrase": "wander",
+     "nuance": "Đi lang thang."
+    }
+   ],
+   "collocations": [
+    "map out a plan",
+    "map out a route",
+    "map out your future",
+    "map it out"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "maps out",
+    "mapped out",
+    "mapping out",
+    "map it out",
+    "mapped it out",
+    "map everything out",
+    "mapped everything out"
+   ],
+   "grammarNote": "Gấp đôi p: mapped, mapping. Tách được: map it out."
+  },
+  "examples": [
+   {
+    "en": "I mapped out my diet. Every road leads to pizza.",
+    "vi": "Tôi vạch chế độ ăn kiêng rồi. Đường nào cũng dẫn tới pizza.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "diet: chế độ ăn",
+      "road: con đường"
+     ]
+    }
+   },
+   {
+    "en": "Dad mapped out the shortest route and we saw three oceans.",
+    "vi": "Bố vạch đường ngắn nhất, và tụi tôi thấy ba đại dương.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so sánh nhất",
+     "points": [
+      "route: lộ trình",
+      "oceans: đại dương"
+     ]
+    }
+   },
+   {
+    "en": "The cat maps out her attacks on a napkin, in crayon.",
+    "vi": "Con mèo vạch kế hoạch tấn công trên khăn giấy, bằng bút sáp.",
+    "grammar": {
+     "structure": "Hiện tại đơn, on + danh từ",
+     "points": [
+      "napkin: khăn giấy",
+      "crayon: bút sáp"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We mapped out our whole future, and then the waiter came back.",
+    "vi": "Tụi tôi vạch xong cả tương lai, rồi anh phục vụ mới quay lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ then",
+     "points": [
+      "future: tương lai",
+      "waiter: phục vụ"
+     ]
+    }
+   },
+   {
+    "en": "My five-year plan is mapped out in ketchup on this tray.",
+    "vi": "Kế hoạch năm năm của tôi được vạch bằng tương cà trên cái khay này.",
+    "grammar": {
+     "structure": "Bị động hiện tại, in + chất liệu",
+     "points": [
+      "ketchup: tương cà",
+      "tray: cái khay"
+     ]
+    }
+   },
+   {
+    "en": "Did the pirates map out the treasure, or just the snack bar?",
+    "vi": "Bọn cướp biển vạch đường tới kho báu, hay chỉ tới quầy đồ ăn vặt?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + danh từ",
+     "points": [
+      "pirates: cướp biển",
+      "treasure: kho báu"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I mapped out our whole hike.",
+      "vi": "Tôi vạch xong cả đường leo núi rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Great. How long does it take?",
+      "vi": "Tuyệt. Đi bao lâu?"
+     },
+     {
+      "speaker": "A",
+      "en": "Four hours up the mountain.",
+      "vi": "Bốn tiếng lên núi."
+     },
+     {
+      "speaker": "B",
+      "en": "I mapped out the elevator.",
+      "vi": "Tôi vạch xong đường tới thang máy rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Đi leo núi",
+     "points": [
+      "mountain: núi",
+      "elevator: thang máy"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "We made a detailed plan for the project.",
+     "hint": "Dùng We, the project.",
+     "sampleAnswer": "We mapped out the project."
+    },
+    {
+     "prompt": "Can you show the best route to the lake on paper?",
+     "hint": "Dùng Can you, the best route to the lake?",
+     "sampleAnswer": "Can you map out the best route to the lake?"
+    },
+    {
+     "prompt": "She already knows every step of her career.",
+     "hint": "Dùng She has her career all.",
+     "sampleAnswer": "She has her career all mapped out."
+    }
+   ],
+   "sampleSentences": [
+    "Before you write, map out your ideas.",
+    "He mapped out a new bike route to work."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1790,
+  "phrase": "lay out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Việc hằng ngày, nhà cửa, đồ vật"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/leɪ aʊt/",
+   "ipaTokens": [
+    {
+     "word": "lay",
+     "ipa": "leɪ"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Trình bày, giải thích chi tiết",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bày ra, trải ra, sắp đặt",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bố trí, thiết kế bố cục",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bản vẽ: bếp bên này, phòng khách bên kia.",
+   "usagePatterns": [
+    {
+     "pattern": "lay out + kế hoạch, lý do",
+     "note": "Trình bày rõ.",
+     "example": {
+      "en": "She laid out her plan step by step.",
+      "vi": "Cô ấy trình bày kế hoạch từng bước một.",
+      "grammar": {
+       "structure": "Quá khứ đơn, step by step",
+       "points": [
+        "plan: kế hoạch",
+        "step: bước"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "lay + đồ + out",
+     "note": "Bày ra.",
+     "example": {
+      "en": "He laid out his clothes for school.",
+      "vi": "Cậu bé bày sẵn quần áo đi học.",
+      "grammar": {
+       "structure": "Quá khứ đơn, for + danh từ",
+       "points": [
+        "clothes: quần áo",
+        "school: trường học"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be laid out",
+     "note": "Được bố trí.",
+     "example": {
+      "en": "The house is laid out very well.",
+      "vi": "Căn nhà được bố trí rất khéo.",
+      "grammar": {
+       "structure": "Bị động hiện tại, trạng từ well",
+       "points": [
+        "house: căn nhà",
+        "well: tốt, khéo"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay dùng trong họp hành, thương lượng.",
+    "Dùng cho quần áo, dụng cụ, thảm, bài.",
+    "Dùng cho nhà, vườn, thành phố, trang báo. Danh từ là layout."
+   ],
+   "commonMistakes": [
+    "Viết “layed out”. Đúng là laid out."
+   ],
+   "contrasts": [
+    {
+     "phrase": "lay off",
+     "difference": "Lay off là cho nghỉ việc."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "explain",
+     "nuance": "Giải thích."
+    },
+    {
+     "phrase": "spread out",
+     "nuance": "Trải ra."
+    },
+    {
+     "phrase": "design",
+     "nuance": "Thiết kế."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "keep secret",
+     "nuance": "Giấu kín."
+    },
+    {
+     "phrase": "pack up",
+     "nuance": "Dọn cất đi."
+    },
+    {
+     "phrase": "jumble",
+     "nuance": "Để lộn xộn."
+    }
+   ],
+   "collocations": [
+    "lay out a plan",
+    "lay out your clothes",
+    "how the house is laid out",
+    "lay out the facts"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "lays out",
+    "laid out",
+    "laying out",
+    "lay it out",
+    "laid it out",
+    "lay them out",
+    "laid them out",
+    "laid everything out"
+   ],
+   "grammarNote": "Lay bất quy tắc: lay, laid, laid."
+  },
+  "examples": [
+   {
+    "en": "Mom laid out the rules, and the dog took notes.",
+    "vi": "Mẹ trình bày nội quy, và con chó ghi chép lại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "rules: nội quy",
+      "notes: ghi chép"
+     ]
+    }
+   },
+   {
+    "en": "I laid out my gym clothes. They looked so peaceful, I left them.",
+    "vi": "Tôi bày sẵn đồ tập gym. Nhìn chúng bình yên quá, tôi để yên luôn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + tính từ",
+     "points": [
+      "clothes: quần áo",
+      "peaceful: bình yên"
+     ]
+    }
+   },
+   {
+    "en": "This store is laid out by someone who hates milk.",
+    "vi": "Tiệm này do ai đó ghét sữa bố trí.",
+    "grammar": {
+     "structure": "Bị động hiện tại, mệnh đề quan hệ who",
+     "points": [
+      "store: cửa hàng",
+      "milk: sữa"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandpa laid out his evidence: six crumbs and one guilty hamster.",
+    "vi": "Ông bày bằng chứng ra: sáu vụn bánh và một con hamster có tội.",
+    "grammar": {
+     "structure": "Quá khứ đơn, liệt kê danh từ",
+     "points": [
+      "evidence: bằng chứng",
+      "guilty: có tội"
+     ]
+    }
+   },
+   {
+    "en": "The mole laid out his whole city without a single window.",
+    "vi": "Con chuột chũi thiết kế cả thành phố mà không có một cái cửa sổ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, without + danh từ",
+     "points": [
+      "mole: chuột chũi",
+      "city: thành phố"
+     ]
+    }
+   },
+   {
+    "en": "Can you lay out the plan again, but with puppets?",
+    "vi": "Bạn trình bày lại kế hoạch được không, mà bằng con rối?",
+    "grammar": {
+     "structure": "Câu hỏi với can, with + danh từ",
+     "points": [
+      "plan: kế hoạch",
+      "puppets: con rối"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I laid out your suit on the bed.",
+      "vi": "Em để sẵn bộ vest của anh trên giường rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "Thanks. And what are those?",
+      "vi": "Cảm ơn em. Còn mấy cái kia là gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "My pajamas.",
+      "vi": "Đồ ngủ của em."
+     },
+     {
+      "speaker": "B",
+      "en": "Wait, am I going alone?",
+      "vi": "Khoan, anh đi một mình hả?"
+     }
+    ],
+    "grammar": {
+     "structure": "Chuẩn bị đi tiệc",
+     "points": [
+      "suit: bộ vest",
+      "pajamas: đồ ngủ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The lawyer explained the facts clearly.",
+     "hint": "Dùng The lawyer, the facts clearly.",
+     "sampleAnswer": "The lawyer laid out the facts clearly."
+    },
+    {
+     "prompt": "Spread the cards on the table.",
+     "hint": "Dùng, the cards on the table.",
+     "sampleAnswer": "Lay out the cards on the table."
+    },
+    {
+     "prompt": "I like the way this garden is designed.",
+     "hint": "Dùng I like the way this garden is.",
+     "sampleAnswer": "I like the way this garden is laid out."
+    }
+   ],
+   "sampleSentences": [
+    "Let me lay out your options.",
+    "She laid out all the tools before starting."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1791,
+  "phrase": "draw up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Luật lệ, lừa lọc, an toàn"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/drɔ ʌp/",
+   "ipaTokens": [
+    {
+     "word": "draw",
+     "ipa": "drɔ"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Soạn thảo văn bản, lập kế hoạch",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Kéo ghế lại gần",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Chân ghế kéo trên sàn, thêm một người vào bàn.",
+   "usagePatterns": [
+    {
+     "pattern": "draw up + hợp đồng, danh sách",
+     "note": "Soạn ra.",
+     "example": {
+      "en": "The lawyer drew up a contract.",
+      "vi": "Luật sư soạn một bản hợp đồng.",
+      "grammar": {
+       "structure": "Quá khứ đơn",
+       "points": [
+        "lawyer: luật sư",
+        "contract: hợp đồng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "draw up a chair",
+     "note": "Kéo ghế lại ngồi.",
+     "example": {
+      "en": "Draw up a chair and join us.",
+      "vi": "Kéo ghế lại ngồi chung đi.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh nối bằng and",
+       "points": [
+        "chair: cái ghế",
+        "join: tham gia"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hơi trang trọng. Đi với contract, will, list, plan.",
+    "Nghe hơi cổ. Hằng ngày người Mỹ nói pull up a chair."
+   ],
+   "commonMistakes": [
+    "Viết “drawed up”. Đúng là drew up, drawn up."
+   ],
+   "contrasts": [
+    {
+     "phrase": "draw out",
+     "difference": "Draw out là kéo dài, hoặc gợi cho ai nói."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "write up",
+     "nuance": "Viết ra hoàn chỉnh."
+    },
+    {
+     "phrase": "pull up",
+     "nuance": "Kéo lại gần."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "tear up",
+     "nuance": "Xé bỏ."
+    },
+    {
+     "phrase": "push away",
+     "nuance": "Đẩy ra xa."
+    }
+   ],
+   "collocations": [
+    "draw up a contract",
+    "draw up a list",
+    "draw up a will",
+    "draw up a chair"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "draws up",
+    "drew up",
+    "drawn up",
+    "drawing up",
+    "draw it up",
+    "drew it up"
+   ],
+   "grammarNote": "Draw bất quy tắc: draw, drew, drawn."
+  },
+  "examples": [
+   {
+    "en": "My kids drew up a contract, and now I owe them a pony.",
+    "vi": "Mấy đứa con tôi soạn hợp đồng, và giờ tôi nợ tụi nó một con ngựa con.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "contract: hợp đồng",
+      "pony: ngựa con"
+     ]
+    }
+   },
+   {
+    "en": "Grandma drew up her will and left everything to the casserole.",
+    "vi": "Bà lập di chúc và để lại hết cho món thịt hầm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "will: di chúc",
+      "casserole: món hầm"
+     ]
+    }
+   },
+   {
+    "en": "Draw up a chair, stranger. The goat is telling his story.",
+    "vi": "Kéo ghế lại đi, người lạ. Con dê đang kể chuyện đời nó.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, hiện tại tiếp diễn",
+     "points": [
+      "stranger: người lạ",
+      "goat: con dê"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "We drew up a list of chores and framed it as art.",
+    "vi": "Tụi tôi lập danh sách việc nhà rồi đóng khung làm tranh.",
+    "grammar": {
+     "structure": "Quá khứ đơn, as + danh từ",
+     "points": [
+      "chores: việc nhà",
+      "list: danh sách"
+     ]
+    }
+   },
+   {
+    "en": "The seagulls have drawn up plans for your sandwich.",
+    "vi": "Bầy hải âu đã lập xong kế hoạch cho cái bánh mì của bạn.",
+    "grammar": {
+     "structure": "Hiện tại hoàn thành",
+     "points": [
+      "seagulls: hải âu",
+      "plans: kế hoạch"
+     ]
+    }
+   },
+   {
+    "en": "Who drew up this seating chart, and why am I in the pond?",
+    "vi": "Ai lập sơ đồ chỗ ngồi này, và sao tôi ngồi dưới ao?",
+    "grammar": {
+     "structure": "Câu hỏi với who, câu hỏi why",
+     "points": [
+      "chart: sơ đồ",
+      "pond: cái ao"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai bạn cùng phòng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I drew up some house rules.",
+      "vi": "Tôi soạn vài nội quy trong nhà."
+     },
+     {
+      "speaker": "B",
+      "en": "It's eleven pages.",
+      "vi": "Mười một trang lận."
+     },
+     {
+      "speaker": "A",
+      "en": "Rule one: no complaining.",
+      "vi": "Điều một: không than phiền."
+     },
+     {
+      "speaker": "B",
+      "en": "Can I read it in my own bathroom?",
+      "vi": "Tôi đọc nó trong phòng tắm của tôi được không?"
+     }
+    ],
+    "grammar": {
+     "structure": "Nội quy trong nhà",
+     "points": [
+      "rules: nội quy",
+      "rule: điều luật"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "We wrote a list of guests.",
+     "hint": "Dùng We, a list of guests.",
+     "sampleAnswer": "We drew up a list of guests."
+    },
+    {
+     "prompt": "The two companies are preparing an agreement.",
+     "hint": "Dùng The two companies are, an agreement.",
+     "sampleAnswer": "The two companies are drawing up an agreement."
+    },
+    {
+     "prompt": "Pull a chair closer and sit with me.",
+     "hint": "Dùng, and sit with me.",
+     "sampleAnswer": "Draw up a chair and sit with me."
+    }
+   ],
+   "sampleSentences": [
+    "Have you drawn up a budget yet?",
+    "He drew up a chair next to the fire."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

@@ -1,0 +1,2663 @@
+[
+ {
+  "id": 1985,
+  "phrase": "mark down",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/mɑrk daʊn/",
+   "ipaTokens": [
+    {
+     "word": "mark",
+     "ipa": "mɑrk"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào down."
+  },
+  "meanings": [
+   {
+    "vi": "Hạ giá, giảm giá bán",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ghi lại, ghi chép",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Trừ điểm, chấm điểm thấp",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bài kiểm tra trả về, cạnh chỗ sai có dấu trừ đỏ.",
+   "usagePatterns": [
+    {
+     "pattern": "mark down + hàng",
+     "note": "Giảm giá.",
+     "example": {
+      "en": "They marked down all the coats.",
+      "vi": "Họ giảm giá hết áo khoác.",
+      "grammar": {
+       "structure": "Quá khứ đơn, all + danh từ",
+       "points": [
+        "coats: áo khoác",
+        "all: tất cả"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "mark down + thông tin",
+     "note": "Ghi lại.",
+     "example": {
+      "en": "Mark down the time you arrive.",
+      "vi": "Ghi lại giờ bạn tới.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, mệnh đề quan hệ rút gọn",
+       "points": [
+        "time: thời gian",
+        "arrive: tới nơi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "mark + người + down for + lỗi",
+     "note": "Trừ điểm vì.",
+     "example": {
+      "en": "She marked me down for bad spelling.",
+      "vi": "Cô trừ điểm tôi vì viết sai chính tả.",
+      "grammar": {
+       "structure": "Quá khứ đơn, for + danh từ",
+       "points": [
+        "spelling: chính tả",
+        "bad: tệ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Người bán làm. Ở thể bị động rất hay gặp.",
+    "Write down thông dụng hơn nhiều.",
+    "Người Mỹ cũng hay nói take points off."
+   ],
+   "commonMistakes": [
+    "Nói “marked down me”. Đại từ đứng giữa: marked me down."
+   ],
+   "contrasts": [
+    {
+     "phrase": "mark off",
+     "difference": "Mark off là đánh dấu đã xong, khoanh vùng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "discount",
+     "nuance": "Giảm giá."
+    },
+    {
+     "phrase": "write down",
+     "nuance": "Ghi lại."
+    },
+    {
+     "phrase": "take points off",
+     "nuance": "Trừ điểm."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "mark up",
+     "nuance": "Nâng giá."
+    },
+    {
+     "phrase": "leave out",
+     "nuance": "Bỏ sót."
+    },
+    {
+     "phrase": "give full credit",
+     "nuance": "Cho trọn điểm."
+    }
+   ],
+   "collocations": [
+    "marked down to ten dollars",
+    "mark down the date",
+    "mark someone down for",
+    "marked down by half"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "marks down",
+    "marked down",
+    "marking down",
+    "marked me down",
+    "mark me down",
+    "marks me down",
+    "mark us down",
+    "marks us down",
+    "mark you down",
+    "marked them down",
+    "marked the diver down"
+   ],
+   "grammarNote": "Mark, marked, marked. Danh từ viết liền là mức giảm giá."
+  },
+  "examples": [
+   {
+    "en": "The store marked down the clown shoes, and now I own six feet of shoe.",
+    "vi": "Tiệm giảm giá giày hề, và giờ tôi có gần hai mét giày.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "store: cửa hàng",
+      "shoes: giày"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa marks down every bird he sees. He has met one bird.",
+    "vi": "Ông ghi lại mọi con chim ông thấy. Ông mới gặp đúng một con.",
+    "grammar": {
+     "structure": "Mệnh đề quan hệ rút gọn, hiện tại hoàn thành",
+     "points": [
+      "bird: con chim",
+      "every: mỗi"
+     ]
+    }
+   },
+   {
+    "en": "The judge marked the diver down for ordering fries on the way.",
+    "vi": "Giám khảo trừ điểm vận động viên nhảy cầu vì gọi khoai chiên giữa đường rơi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + V-ing",
+     "points": [
+      "judge: giám khảo",
+      "fries: khoai tây chiên"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "They marked down the haunted couch twice, but it keeps coming back.",
+    "vi": "Họ hạ giá cái sofa ma ám hai lần, mà nó cứ quay lại tiệm hoài.",
+    "grammar": {
+     "structure": "Quá khứ đơn, keep + V-ing",
+     "points": [
+      "haunted: bị ma ám",
+      "twice: hai lần"
+     ]
+    }
+   },
+   {
+    "en": "My dog marks me down when I throw the ball badly.",
+    "vi": "Con chó trừ điểm tôi mỗi khi tôi ném banh dở.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề when",
+     "points": [
+      "ball: trái banh",
+      "badly: một cách tệ"
+     ]
+    }
+   },
+   {
+    "en": "Why is this diamond marked down to the price of a taco?",
+    "vi": "Sao viên kim cương này giảm giá còn bằng cái bánh taco?",
+    "grammar": {
+     "structure": "Câu hỏi bị động, to + mức giá",
+     "points": [
+      "diamond: kim cương",
+      "price: giá"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "This jacket is marked down to five dollars!",
+      "vi": "Áo khoác này giảm còn năm đô nè!"
+     },
+     {
+      "speaker": "B",
+      "en": "What's wrong with it?",
+      "vi": "Nó bị gì vậy?"
+     },
+     {
+      "speaker": "A",
+      "en": "It has one sleeve.",
+      "vi": "Nó có một tay áo."
+     },
+     {
+      "speaker": "B",
+      "en": "So it's half a deal.",
+      "vi": "Vậy là hời một nửa thôi."
+     }
+    ],
+    "grammar": {
+     "structure": "Đi mua sắm",
+     "points": [
+      "jacket: áo khoác",
+      "sleeve: tay áo"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The shop lowered the price of these boots.",
+     "hint": "Dùng The shop, these boots.",
+     "sampleAnswer": "The shop marked down these boots."
+    },
+    {
+     "prompt": "Write your answers on this sheet.",
+     "hint": "Dùng, your answers on this sheet.",
+     "sampleAnswer": "Mark down your answers on this sheet."
+    },
+    {
+     "prompt": "The teacher took points off because I was late.",
+     "hint": "Dùng The teacher, for being late.",
+     "sampleAnswer": "The teacher marked me down for being late."
+    }
+   ],
+   "sampleSentences": [
+    "Everything in this aisle is marked down by half.",
+    "Let me mark down your phone number."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1988,
+  "phrase": "buy up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Ăn uống, mua sắm, du lịch",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/baɪ ʌp/",
+   "ipaTokens": [
+    {
+     "word": "buy",
+     "ipa": "baɪ"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào up."
+  },
+  "meanings": [
+   {
+    "vi": "Mua vét, mua sạch, thâu tóm",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Kệ hàng trống trơn, một người đẩy xe chất cao như núi.",
+   "usagePatterns": [
+    {
+     "pattern": "buy up + hàng",
+     "note": "Mua sạch.",
+     "example": {
+      "en": "People bought up all the water.",
+      "vi": "Người ta mua sạch nước.",
+      "grammar": {
+       "structure": "Quá khứ đơn, all + danh từ",
+       "points": [
+        "water: nước",
+        "people: người ta"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "buy up + đất, công ty",
+     "note": "Thâu tóm.",
+     "example": {
+      "en": "A rich man is buying up the block.",
+      "vi": "Một người giàu đang mua hết khu phố.",
+      "grammar": {
+       "structure": "Hiện tại tiếp diễn",
+       "points": [
+        "rich: giàu",
+        "block: khu phố"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Mua với số lượng lớn, tới khi gần hết. Hay thấy trong tin nhà đất và chuyện tích trữ."
+   ],
+   "commonMistakes": [
+    "Nói “buy up a shirt”. Mua một cái thì chỉ nói buy a shirt."
+   ],
+   "contrasts": [
+    {
+     "phrase": "buy out",
+     "difference": "Buy out là mua lại phần hùn của ai."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "snap up",
+     "nuance": "Mua vội cho kỳ được."
+    },
+    {
+     "phrase": "stock up on",
+     "nuance": "Mua trữ."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "sell off",
+     "nuance": "Bán tháo."
+    },
+    {
+     "phrase": "run out of",
+     "nuance": "Hết sạch."
+    }
+   ],
+   "collocations": [
+    "buy up land",
+    "buy up all the tickets",
+    "buy up the supply",
+    "buy up small companies"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "buys up",
+    "bought up",
+    "buying up"
+   ],
+   "grammarNote": "Buy bất quy tắc: buy, bought, bought."
+  },
+  "examples": [
+   {
+    "en": "A goat is buying up downtown, one hat shop at a time.",
+    "vi": "Một con dê đang thâu tóm khu trung tâm, mỗi lần một tiệm nón.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, cụm at a time",
+     "points": [
+      "goat: con dê",
+      "hat: cái nón"
+     ]
+    }
+   },
+   {
+    "en": "I bought up every candle in town, then remembered electricity.",
+    "vi": "Tôi mua sạch nến trong phố, rồi mới nhớ ra là có điện.",
+    "grammar": {
+     "structure": "Quá khứ đơn, every + danh từ",
+     "points": [
+      "candle: cây nến",
+      "electricity: điện"
+     ]
+    }
+   },
+   {
+    "en": "Squirrels bought up the acorns, and now a nut costs forty dollars.",
+    "vi": "Bầy sóc mua vét hết quả sồi, và giờ một hạt giá bốn chục đô.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "acorns: quả sồi",
+      "costs: có giá"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My aunt buys up old mannequins and gives them jobs.",
+    "vi": "Dì tôi mua vét ma nơ canh cũ rồi cho tụi nó việc làm.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hai động từ nối bằng and",
+     "points": [
+      "mannequins: ma nơ canh",
+      "jobs: việc làm"
+     ]
+    }
+   },
+   {
+    "en": "The baby bought up the whole toy market with stolen cookies.",
+    "vi": "Em bé thâu tóm cả thị trường đồ chơi bằng bánh quy ăn trộm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "market: thị trường",
+      "stolen: bị trộm"
+     ]
+    }
+   },
+   {
+    "en": "Who bought up all the left shoes, and what is he planning?",
+    "vi": "Ai mua sạch giày chân trái vậy, và hắn đang tính làm gì?",
+    "grammar": {
+     "structure": "Câu hỏi với who, hiện tại tiếp diễn",
+     "points": [
+      "left: bên trái",
+      "planning: lên kế hoạch"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "People are buying up all the bread before the storm.",
+      "vi": "Trước bão người ta đang mua vét hết bánh mì."
+     },
+     {
+      "speaker": "B",
+      "en": "Did you get anything?",
+      "vi": "Em mua được gì không?"
+     },
+     {
+      "speaker": "A",
+      "en": "Yes. Forty jars of olives.",
+      "vi": "Được. Bốn mươi hũ ô liu."
+     },
+     {
+      "speaker": "B",
+      "en": "We're going to be so salty.",
+      "vi": "Nhà mình sẽ mặn chát luôn."
+     }
+    ],
+    "grammar": {
+     "structure": "Trước cơn bão",
+     "points": [
+      "storm: cơn bão",
+      "bread: bánh mì"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Fans purchased all the tickets in an hour.",
+     "hint": "Dùng Fans, all the tickets in an hour.",
+     "sampleAnswer": "Fans bought up all the tickets in an hour."
+    },
+    {
+     "prompt": "The company is purchasing lots of farmland.",
+     "hint": "Dùng The company, farmland.",
+     "sampleAnswer": "The company is buying up farmland."
+    },
+    {
+     "prompt": "Someone took every copy of the book.",
+     "hint": "Dùng Someone, every copy of the book.",
+     "sampleAnswer": "Someone bought up every copy of the book."
+    }
+   ],
+   "sampleSentences": [
+    "Investors are buying up houses in our neighborhood.",
+    "Don't buy up all the diapers, leave some for others."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1990,
+  "phrase": "cash out",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/kæʃ aʊt/",
+   "ipaTokens": [
+    {
+     "word": "cash",
+     "ipa": "kæʃ"
+    },
+    {
+     "word": "out",
+     "ipa": "aʊt"
+    }
+   ],
+   "stressNote": "Nhấn vào out."
+  },
+  "meanings": [
+   {
+    "vi": "Rút tiền mặt, đổi ra tiền mặt",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đẩy chồng thẻ nhựa qua quầy, nhận lại xấp tiền giấy.",
+   "usagePatterns": [
+    {
+     "pattern": "cash out",
+     "note": "Đổi ra tiền rồi nghỉ.",
+     "example": {
+      "en": "I won fifty dollars and cashed out.",
+      "vi": "Tôi thắng năm mươi đô rồi đổi tiền ra về.",
+      "grammar": {
+       "structure": "Quá khứ đơn, hai động từ nối bằng and",
+       "points": [
+        "fifty: năm mươi",
+        "won: đã thắng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "cash out + khoản đầu tư",
+     "note": "Rút ra tiền.",
+     "example": {
+      "en": "They cashed out their stocks.",
+      "vi": "Họ bán cổ phiếu lấy tiền mặt.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tính từ sở hữu",
+       "points": [
+        "stocks: cổ phiếu",
+        "their: của họ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay gặp ở sòng bài, chứng khoán, điểm thưởng, và lúc thu ngân kết ca."
+   ],
+   "commonMistakes": [
+    "Nói “cash out a check”. Đổi chi phiếu thì nói cash a check."
+   ],
+   "contrasts": [
+    {
+     "phrase": "cash in on",
+     "difference": "Cash in on là tận dụng cơ hội để kiếm lời."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "cash in",
+     "nuance": "Đổi ra tiền."
+    },
+    {
+     "phrase": "withdraw",
+     "nuance": "Rút tiền."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "buy in",
+     "nuance": "Góp tiền vào."
+    },
+    {
+     "phrase": "reinvest",
+     "nuance": "Tái đầu tư."
+    }
+   ],
+   "collocations": [
+    "cash out your points",
+    "cash out early",
+    "cash out your chips",
+    "cash out your winnings"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "cashes out",
+    "cashed out",
+    "cashing out"
+   ],
+   "grammarNote": "Cash, cashed, cashed. Ngôi thứ ba thêm es."
+  },
+  "examples": [
+   {
+    "en": "Grandma cashed out her coupons and bought a small island.",
+    "vi": "Bà đổi mớ phiếu giảm giá ra tiền rồi mua một hòn đảo nhỏ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "coupons: phiếu giảm giá",
+      "island: hòn đảo"
+     ]
+    }
+   },
+   {
+    "en": "The monkey cashed out at noon. The casino is in tears.",
+    "vi": "Buổi trưa con khỉ đổi tiền ra về. Sòng bài khóc ròng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, at + thời điểm",
+     "points": [
+      "monkey: con khỉ",
+      "casino: sòng bài"
+     ]
+    }
+   },
+   {
+    "en": "I tried to cash out my hugs, but the bank gave me one back.",
+    "vi": "Tôi thử đổi mấy cái ôm ra tiền, mà ngân hàng ôm lại tôi một cái.",
+    "grammar": {
+     "structure": "Quá khứ đơn, try to + động từ",
+     "points": [
+      "hugs: cái ôm",
+      "bank: ngân hàng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "He cashed out his airline miles and got half a sandwich.",
+    "vi": "Anh ấy đổi dặm bay ra tiền và được nửa cái sandwich.",
+    "grammar": {
+     "structure": "Quá khứ đơn, half + danh từ",
+     "points": [
+      "miles: dặm bay",
+      "half: một nửa"
+     ]
+    }
+   },
+   {
+    "en": "When the snowman cashes out, he always asks for cold cash.",
+    "vi": "Mỗi lần người tuyết rút tiền, nó luôn đòi tiền lạnh.",
+    "grammar": {
+     "structure": "Mệnh đề when, trạng từ always",
+     "points": [
+      "snowman: người tuyết",
+      "cold: lạnh"
+     ]
+    }
+   },
+   {
+    "en": "Should we cash out now, or let the hamster keep betting?",
+    "vi": "Mình đổi tiền ra về luôn, hay để con hamster cược tiếp?",
+    "grammar": {
+     "structure": "Câu hỏi với should, let + động từ",
+     "points": [
+      "hamster: chuột hamster",
+      "betting: cá cược"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I'm up twenty dollars!",
+      "vi": "Tôi đang lời hai mươi đô!"
+     },
+     {
+      "speaker": "B",
+      "en": "Cash out while you're lucky.",
+      "vi": "Đang hên thì đổi tiền về đi."
+     },
+     {
+      "speaker": "A",
+      "en": "Good idea. How much was parking?",
+      "vi": "Ý hay. Tiền đậu xe bao nhiêu?"
+     },
+     {
+      "speaker": "B",
+      "en": "Thirty.",
+      "vi": "Ba mươi."
+     }
+    ],
+    "grammar": {
+     "structure": "Ở sòng bài",
+     "points": [
+      "lucky: may mắn",
+      "parking: đậu xe"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "I turned my reward points into money.",
+     "hint": "Dùng I, my reward points.",
+     "sampleAnswer": "I cashed out my reward points."
+    },
+    {
+     "prompt": "He sold his shares and took the money before the crash.",
+     "hint": "Dùng He, before the crash.",
+     "sampleAnswer": "He cashed out before the crash."
+    },
+    {
+     "prompt": "You can take your money whenever you like.",
+     "hint": "Dùng You can, whenever you like.",
+     "sampleAnswer": "You can cash out whenever you like."
+    }
+   ],
+   "sampleSentences": [
+    "She cashed out her savings to start a bakery.",
+    "You can cash out once you reach twenty dollars."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1994,
+  "phrase": "live off",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/lɪv ɔf/",
+   "ipaTokens": [
+    {
+     "word": "live",
+     "ipa": "lɪv"
+    },
+    {
+     "word": "off",
+     "ipa": "ɔf"
+    }
+   ],
+   "stressNote": "Nhấn vào off."
+  },
+  "meanings": [
+   {
+    "vi": "Sống dựa vào, sống bám vào",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Sống qua ngày bằng một loại thức ăn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Thùng rác đầy vỏ mì gói, tuần này cũng như tuần trước.",
+   "usagePatterns": [
+    {
+     "pattern": "live off + người, khoản tiền",
+     "note": "Sống bằng tiền của.",
+     "example": {
+      "en": "He still lives off his parents.",
+      "vi": "Anh ấy vẫn sống bám vào bố mẹ.",
+      "grammar": {
+       "structure": "Hiện tại đơn, trạng từ still",
+       "points": [
+        "parents: bố mẹ",
+        "still: vẫn"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "live off + món ăn",
+     "note": "Chỉ ăn món đó.",
+     "example": {
+      "en": "I lived off pizza in college.",
+      "vi": "Hồi đại học tôi sống bằng pizza.",
+      "grammar": {
+       "structure": "Quá khứ đơn, in + danh từ",
+       "points": [
+        "pizza: bánh pizza",
+        "college: đại học"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Với người thì có ý chê. Với tiền tiết kiệm, đất đai thì trung tính.",
+    "Hay nói cho vui về thời nghèo hoặc bận."
+   ],
+   "commonMistakes": [
+    "Nói “live off from my parents”. Đúng là live off my parents."
+   ],
+   "contrasts": [
+    {
+     "phrase": "live up to",
+     "difference": "Live up to là xứng với kỳ vọng."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "depend on",
+     "nuance": "Phụ thuộc vào."
+    },
+    {
+     "phrase": "survive on",
+     "nuance": "Sống nhờ món gì."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "support yourself",
+     "nuance": "Tự nuôi thân."
+    },
+    {
+     "phrase": "eat a balanced diet",
+     "nuance": "Ăn uống đủ chất."
+    }
+   ],
+   "collocations": [
+    "live off your savings",
+    "live off the land",
+    "live off your parents",
+    "live off instant noodles"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "lives off",
+    "lived off",
+    "living off"
+   ],
+   "grammarNote": "Live, lived, lived. Đọc live là /lɪv/."
+  },
+  "examples": [
+   {
+    "en": "My uncle lives off lottery dreams and free samples.",
+    "vi": "Chú tôi sống bằng giấc mơ vé số và đồ ăn thử miễn phí.",
+    "grammar": {
+     "structure": "Hiện tại đơn, off + danh từ",
+     "points": [
+      "lottery: xổ số",
+      "samples: mẫu thử"
+     ]
+    }
+   },
+   {
+    "en": "I lived off cereal for a year. The tiger calls me son.",
+    "vi": "Tôi sống bằng ngũ cốc suốt một năm. Con hổ trên hộp gọi tôi là con trai.",
+    "grammar": {
+     "structure": "Quá khứ đơn, call + tân ngữ + danh từ",
+     "points": [
+      "cereal: ngũ cốc",
+      "tiger: con hổ"
+     ]
+    }
+   },
+   {
+    "en": "The seagulls live off our picnics and have started sending menus.",
+    "vi": "Bầy mòng biển sống nhờ mấy buổi dã ngoại của tụi tôi và bắt đầu gửi thực đơn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hiện tại hoàn thành",
+     "points": [
+      "seagulls: mòng biển",
+      "menus: thực đơn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandpa says he could live off the land, but the land is a balcony.",
+    "vi": "Ông nói ông sống nhờ đất đai được, mà đất đai là cái ban công.",
+    "grammar": {
+     "structure": "Câu với could, but + mệnh đề",
+     "points": [
+      "land: đất đai",
+      "balcony: ban công"
+     ]
+    }
+   },
+   {
+    "en": "Our cat is living off three families under three names.",
+    "vi": "Con mèo nhà tôi đang sống bám ba gia đình với ba cái tên.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, under + danh từ",
+     "points": [
+      "families: gia đình",
+      "names: cái tên"
+     ]
+    }
+   },
+   {
+    "en": "Can a person live off cheese, or is that just a beautiful idea?",
+    "vi": "Người ta sống bằng phô mai được không, hay đó chỉ là ý tưởng đẹp?",
+    "grammar": {
+     "structure": "Câu hỏi với can, or + câu hỏi",
+     "points": [
+      "cheese: phô mai",
+      "idea: ý tưởng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "My roommate is living off my food.",
+      "vi": "Bạn cùng phòng sống nhờ đồ ăn của tôi."
+     },
+     {
+      "speaker": "B",
+      "en": "Does he pay rent?",
+      "vi": "Nó có trả tiền thuê nhà không?"
+     },
+     {
+      "speaker": "A",
+      "en": "He's a mouse.",
+      "vi": "Nó là con chuột."
+     },
+     {
+      "speaker": "B",
+      "en": "Then he's better than my roommate.",
+      "vi": "Vậy nó còn hơn bạn cùng phòng của tôi."
+     }
+    ],
+    "grammar": {
+     "structure": "Chuyện nhà",
+     "points": [
+      "roommate: bạn cùng phòng",
+      "rent: tiền thuê nhà"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She uses her savings to pay for everything now.",
+     "hint": "Dùng She, her savings now.",
+     "sampleAnswer": "She lives off her savings now."
+    },
+    {
+     "prompt": "We ate only rice and eggs that month.",
+     "hint": "Dùng We, rice and eggs that month.",
+     "sampleAnswer": "We lived off rice and eggs that month."
+    },
+    {
+     "prompt": "Their son is thirty and they still pay for him.",
+     "hint": "Dùng Their son is thirty and still.",
+     "sampleAnswer": "Their son is thirty and still lives off them."
+    }
+   ],
+   "sampleSentences": [
+    "I can't live off coffee forever.",
+    "They want to move to the country and live off the land."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1995,
+  "phrase": "dip into",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/dɪp ˈɪntu/",
+   "ipaTokens": [
+    {
+     "word": "dip",
+     "ipa": "dɪp"
+    },
+    {
+     "word": "into",
+     "ipa": "ˈɪntu"
+    }
+   ],
+   "stressNote": "Nhấn vào dip."
+  },
+  "meanings": [
+   {
+    "vi": "Trích tiền dự trữ ra tiêu",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đọc lướt, xem qua một phần",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Thò tay vào lấy đồ",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bàn tay thọc vào hũ kẹo, tiếng giấy gói sột soạt.",
+   "usagePatterns": [
+    {
+     "pattern": "dip into + quỹ, tiền tiết kiệm",
+     "note": "Trích ra.",
+     "example": {
+      "en": "We dipped into our savings.",
+      "vi": "Tụi tôi trích tiền tiết kiệm ra xài.",
+      "grammar": {
+       "structure": "Quá khứ đơn, into + danh từ",
+       "points": [
+        "savings: tiền tiết kiệm",
+        "our: của tụi tôi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "dip into + sách",
+     "note": "Đọc vài đoạn.",
+     "example": {
+      "en": "I like to dip into this book.",
+      "vi": "Tôi thích lật đọc vài đoạn cuốn này.",
+      "grammar": {
+       "structure": "Like to + động từ",
+       "points": [
+        "book: cuốn sách",
+        "like: thích"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "dip into + túi, hũ",
+     "note": "Thò tay lấy.",
+     "example": {
+      "en": "He dipped into the candy jar.",
+      "vi": "Cậu ấy thò tay vào hũ kẹo.",
+      "grammar": {
+       "structure": "Quá khứ đơn, into + danh từ",
+       "points": [
+        "candy: kẹo",
+        "jar: cái hũ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Lấy một phần, thường vì cần gấp.",
+    "Không đọc từ đầu tới cuối.",
+    "Có thể là chấm đồ ăn vào nước sốt: dip the chip into the salsa."
+   ],
+   "commonMistakes": [
+    "Nói “dip in our savings”. Chuẩn là dip into our savings."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dive into",
+     "difference": "Dive into là lao vào làm hết mình."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "draw on",
+     "nuance": "Trích ra dùng."
+    },
+    {
+     "phrase": "skim",
+     "nuance": "Đọc lướt."
+    },
+    {
+     "phrase": "reach into",
+     "nuance": "Thò tay vào."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "save up",
+     "nuance": "Để dành."
+    },
+    {
+     "phrase": "read cover to cover",
+     "nuance": "Đọc từ đầu tới cuối."
+    },
+    {
+     "phrase": "put back",
+     "nuance": "Bỏ lại chỗ cũ."
+    }
+   ],
+   "collocations": [
+    "dip into savings",
+    "dip into a book",
+    "dip into the cookie jar",
+    "dip into the emergency fund"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "dips into",
+    "dipped into",
+    "dipping into",
+    "dip the chip into",
+    "dip it into",
+    "dipped my hand into",
+    "dipped his tie into",
+    "dip your spoon into"
+   ],
+   "grammarNote": "Dip gấp đôi p: dipped, dipping."
+  },
+  "examples": [
+   {
+    "en": "I dipped into the vacation fund to buy a photo of a vacation.",
+    "vi": "Tôi trích quỹ du lịch ra mua một tấm hình đi du lịch.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+     "points": [
+      "fund: quỹ",
+      "photo: tấm hình"
+     ]
+    }
+   },
+   {
+    "en": "Dad dipped into the dictionary and came out using \"moist\" too much.",
+    "vi": "Bố đọc vài trang từ điển rồi ra xài chữ “ẩm ướt” quá nhiều.",
+    "grammar": {
+     "structure": "Quá khứ đơn, cụm V-ing",
+     "points": [
+      "dictionary: từ điển",
+      "moist: ẩm ướt"
+     ]
+    }
+   },
+   {
+    "en": "The raccoon dips into my purse like it's his office.",
+    "vi": "Con gấu mèo thò tay vào bóp của tôi như thể đó là văn phòng của nó.",
+    "grammar": {
+     "structure": "Hiện tại đơn, like + mệnh đề",
+     "points": [
+      "purse: cái bóp",
+      "office: văn phòng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She dipped into her patience savings and found a button.",
+    "vi": "Cô ấy trích quỹ kiên nhẫn ra, và chỉ thấy một cái nút áo.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "patience: sự kiên nhẫn",
+      "button: nút áo"
+     ]
+    }
+   },
+   {
+    "en": "My boss dipped his tie into the soup and called it seasoning.",
+    "vi": "Sếp tôi nhúng cà vạt vào súp rồi gọi đó là nêm nếm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, call + tân ngữ + danh từ",
+     "points": [
+      "tie: cà vạt",
+      "soup: súp"
+     ]
+    }
+   },
+   {
+    "en": "Who keeps dipping into the pickle jar at three in the morning?",
+    "vi": "Ai cứ ba giờ sáng là thò tay vào hũ dưa leo vậy?",
+    "grammar": {
+     "structure": "Câu hỏi với who, keep + V-ing",
+     "points": [
+      "pickle: dưa leo muối",
+      "morning: buổi sáng"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "We need to dip into our savings.",
+      "vi": "Mình phải trích tiền tiết kiệm ra thôi."
+     },
+     {
+      "speaker": "B",
+      "en": "Is it the roof again?",
+      "vi": "Lại cái mái nhà hả anh?"
+     },
+     {
+      "speaker": "A",
+      "en": "Sort of. The piano went through it.",
+      "vi": "Đại khái vậy. Cây đàn piano rớt xuyên qua nó."
+     },
+     {
+      "speaker": "B",
+      "en": "We don't own a piano.",
+      "vi": "Nhà mình đâu có piano."
+     }
+    ],
+    "grammar": {
+     "structure": "Chuyện tiền bạc",
+     "points": [
+      "roof: mái nhà",
+      "piano: đàn piano"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "They used some of the emergency money.",
+     "hint": "Dùng They, the emergency fund.",
+     "sampleAnswer": "They dipped into the emergency fund."
+    },
+    {
+     "prompt": "He looked at a few pages of the cookbook.",
+     "hint": "Dùng He, the cookbook.",
+     "sampleAnswer": "He dipped into the cookbook."
+    },
+    {
+     "prompt": "She put her hand in the bag for a chip.",
+     "hint": "Dùng She, the bag for a chip.",
+     "sampleAnswer": "She dipped into the bag for a chip."
+    }
+   ],
+   "sampleSentences": [
+    "I had to dip into my savings to fix the car.",
+    "It's a great book to dip into before bed."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2002,
+  "phrase": "dress down",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Công việc & học tập",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/drɛs daʊn/",
+   "ipaTokens": [
+    {
+     "word": "dress",
+     "ipa": "drɛs"
+    },
+    {
+     "word": "down",
+     "ipa": "daʊn"
+    }
+   ],
+   "stressNote": "Nhấn vào down."
+  },
+  "meanings": [
+   {
+    "vi": "Ăn mặc giản dị, thoải mái",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Khiển trách, mắng mỏ gay gắt",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đứng thẳng người chịu trận, trước mặt là ngón tay chỉ trỏ.",
+   "usagePatterns": [
+    {
+     "pattern": "dress down for + dịp",
+     "note": "Mặc thoải mái đi.",
+     "example": {
+      "en": "We dress down for work on Fridays.",
+      "vi": "Thứ sáu tụi tôi mặc thoải mái đi làm.",
+      "grammar": {
+       "structure": "Hiện tại đơn, on + thứ số nhiều",
+       "points": [
+        "work: công việc",
+        "Fridays: các thứ sáu"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "dress + người + down",
+     "note": "Mắng ai.",
+     "example": {
+      "en": "The coach dressed him down in public.",
+      "vi": "Huấn luyện viên mắng anh ấy trước mọi người.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tân ngữ đứng giữa",
+       "points": [
+        "coach: huấn luyện viên",
+        "public: công khai"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ngược với dress up. Cố ý ăn mặc ít trang trọng hơn thường lệ.",
+    "Nói cách khác: give someone a dressing-down."
+   ],
+   "commonMistakes": [
+    "Nói “dressed down him”. Đại từ đứng giữa: dressed him down."
+   ],
+   "contrasts": [
+    {
+     "phrase": "dress up",
+     "difference": "Dress up là ăn diện hoặc hoá trang."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "keep it casual",
+     "nuance": "Mặc thoải mái."
+    },
+    {
+     "phrase": "scold",
+     "nuance": "La mắng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "dress up",
+     "nuance": "Ăn diện."
+    },
+    {
+     "phrase": "praise",
+     "nuance": "Khen ngợi."
+    }
+   ],
+   "collocations": [
+    "dress down on Fridays",
+    "dress down for the party",
+    "dress someone down",
+    "dressed down in jeans"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "dresses down",
+    "dressed down",
+    "dressing down",
+    "dressed him down",
+    "dress him down",
+    "dressed me down",
+    "dress me down",
+    "dresses me down",
+    "dressed them down",
+    "dressed us down",
+    "dresses us down"
+   ],
+   "grammarNote": "Dress, dressed, dressed. Ngôi thứ ba thêm es."
+  },
+  "examples": [
+   {
+    "en": "The queen dressed down today. Only one crown.",
+    "vi": "Hôm nay nữ hoàng ăn mặc giản dị. Chỉ đội một vương miện.",
+    "grammar": {
+     "structure": "Quá khứ đơn, câu rút gọn",
+     "points": [
+      "queen: nữ hoàng",
+      "crown: vương miện"
+     ]
+    }
+   },
+   {
+    "en": "My cat dressed me down for buying the cheaper tuna.",
+    "vi": "Con mèo mắng tôi vì mua cá ngừ loại rẻ hơn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + V-ing",
+     "points": [
+      "tuna: cá ngừ",
+      "cheaper: rẻ hơn"
+     ]
+    }
+   },
+   {
+    "en": "I dressed down for the wedding, then learned I was the groom.",
+    "vi": "Tôi mặc xuề xoà đi đám cưới, rồi mới biết mình là chú rể.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ then",
+     "points": [
+      "groom: chú rể",
+      "learned: biết được"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "On casual Friday, the penguins dress down by removing the bow ties.",
+    "vi": "Thứ sáu thoải mái, chim cánh cụt ăn mặc giản dị bằng cách tháo nơ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, by + V-ing",
+     "points": [
+      "penguins: chim cánh cụt",
+      "casual: thoải mái"
+     ]
+    }
+   },
+   {
+    "en": "Grandma dressed down a tornado, and it apologized to the barn.",
+    "vi": "Bà mắng một cơn lốc xoáy, và nó xin lỗi cái chuồng bò.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "tornado: lốc xoáy",
+      "barn: chuồng trại"
+     ]
+    }
+   },
+   {
+    "en": "Did you dress down on purpose, or did the bear take your suit?",
+    "vi": "Bạn cố ý mặc giản dị, hay con gấu lấy mất bộ vest rồi?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, cụm on purpose",
+     "points": [
+      "purpose: chủ đích",
+      "suit: bộ vest"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "They said we could dress down today.",
+      "vi": "Họ nói hôm nay mình được mặc thoải mái."
+     },
+     {
+      "speaker": "B",
+      "en": "That's a bathrobe.",
+      "vi": "Đó là áo choàng tắm mà."
+     },
+     {
+      "speaker": "A",
+      "en": "It's a nice one.",
+      "vi": "Loại đẹp đó."
+     },
+     {
+      "speaker": "B",
+      "en": "The boss is wearing the same robe.",
+      "vi": "Sếp cũng đang mặc cái áo choàng y vậy."
+     }
+    ],
+    "grammar": {
+     "structure": "Thứ sáu",
+     "points": [
+      "robe: áo choàng tắm",
+      "boss: sếp"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "You don't need to wear fancy clothes tonight.",
+     "hint": "Dùng You can, tonight.",
+     "sampleAnswer": "You can dress down tonight."
+    },
+    {
+     "prompt": "The manager scolded us in front of everyone.",
+     "hint": "Dùng The manager, in front of everyone.",
+     "sampleAnswer": "The manager dressed us down in front of everyone."
+    },
+    {
+     "prompt": "She wore simple clothes for the interview.",
+     "hint": "Dùng She, for the interview.",
+     "sampleAnswer": "She dressed down for the interview."
+    }
+   ],
+   "sampleSentences": [
+    "I like to dress down on weekends.",
+    "He got dressed down by the captain for being late."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2003,
+  "phrase": "slip on",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/slɪp ɔn/",
+   "ipaTokens": [
+    {
+     "word": "slip",
+     "ipa": "slɪp"
+    },
+    {
+     "word": "on",
+     "ipa": "ɔn"
+    }
+   ],
+   "stressNote": "Nhấn vào on."
+  },
+  "meanings": [
+   {
+    "vi": "Xỏ nhanh, mặc hoặc khoác vội",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bàn chân trượt gọn vào đôi giày không dây, đi luôn.",
+   "usagePatterns": [
+    {
+     "pattern": "slip on + đồ mặc",
+     "note": "Xỏ vào.",
+     "example": {
+      "en": "She slipped on her sandals.",
+      "vi": "Cô ấy xỏ đôi dép vào.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tính từ sở hữu",
+       "points": [
+        "sandals: dép",
+        "her: của cô ấy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "slip + it, them + on",
+     "note": "Xỏ nó vào.",
+     "example": {
+      "en": "Slip it on and see if it fits.",
+      "vi": "Bạn xỏ vào thử xem có vừa không.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, mệnh đề if",
+       "points": [
+        "fits: vừa vặn",
+        "see: xem"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Nhanh, nhẹ, dễ dàng. Slip on còn có nghĩa đen là trượt chân trên cái gì."
+   ],
+   "commonMistakes": [
+    "Nói “slip on it” khi muốn nói mặc vào. Đại từ đứng giữa: slip it on."
+   ],
+   "contrasts": [
+    {
+     "phrase": "slip up",
+     "difference": "Slip up là sơ suất, mắc lỗi."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "put on",
+     "nuance": "Mặc vào."
+    },
+    {
+     "phrase": "pull on",
+     "nuance": "Kéo vào, mặc vào."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "slip off",
+     "nuance": "Cởi ra nhẹ nhàng."
+    },
+    {
+     "phrase": "take off",
+     "nuance": "Cởi ra."
+    }
+   ],
+   "collocations": [
+    "slip on your shoes",
+    "slip on a jacket",
+    "slip on a ring",
+    "slip it on"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "slips on",
+    "slipped on",
+    "slipping on",
+    "slip it on",
+    "slipped it on",
+    "slip them on",
+    "slipped them on",
+    "slips them on"
+   ],
+   "grammarNote": "Slip gấp đôi p: slipped, slipping."
+  },
+  "examples": [
+   {
+    "en": "I slipped on my shoes and then slipped on my shoes.",
+    "vi": "Tôi xỏ giày vào, rồi trượt té vì chính đôi giày đó.",
+    "grammar": {
+     "structure": "Quá khứ đơn, trạng từ then",
+     "points": [
+      "shoes: giày",
+      "then: rồi"
+     ]
+    }
+   },
+   {
+    "en": "The octopus slipped on eight gloves and missed the bus.",
+    "vi": "Con bạch tuộc xỏ tám chiếc găng rồi trễ xe buýt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, số đếm + danh từ",
+     "points": [
+      "octopus: bạch tuộc",
+      "gloves: găng tay"
+     ]
+    }
+   },
+   {
+    "en": "He slipped on a cape to take out the trash.",
+    "vi": "Anh ấy khoác vội áo choàng siêu nhân để đi đổ rác.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+     "points": [
+      "cape: áo choàng",
+      "trash: rác"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Mom slips on her slippers, and every child starts running.",
+    "vi": "Mẹ vừa xỏ dép vào là đứa nào cũng bắt đầu chạy.",
+    "grammar": {
+     "structure": "Hiện tại đơn, start + V-ing",
+     "points": [
+      "slippers: dép đi trong nhà",
+      "child: đứa trẻ"
+     ]
+    }
+   },
+   {
+    "en": "I slipped on the ring, and it rang. It was a phone.",
+    "vi": "Tôi đeo chiếc nhẫn vào, và nó reo. Hoá ra là cái điện thoại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "ring: chiếc nhẫn",
+      "phone: điện thoại"
+     ]
+    }
+   },
+   {
+    "en": "Can you slip on a costume quickly and be the back of the horse?",
+    "vi": "Bạn khoác lẹ bộ đồ rồi làm phần sau của con ngựa được không?",
+    "grammar": {
+     "structure": "Câu hỏi với can, hai động từ nối bằng and",
+     "points": [
+      "costume: đồ hoá trang",
+      "quickly: nhanh"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Slip on a coat. We're late!",
+      "vi": "Khoác áo vô đi. Mình trễ rồi!"
+     },
+     {
+      "speaker": "B",
+      "en": "Done. Let's go!",
+      "vi": "Xong. Đi thôi!"
+     },
+     {
+      "speaker": "A",
+      "en": "Where are your pants?",
+      "vi": "Quần anh đâu?"
+     },
+     {
+      "speaker": "B",
+      "en": "You only said coat.",
+      "vi": "Em chỉ nói áo khoác thôi mà."
+     }
+    ],
+    "grammar": {
+     "structure": "Sắp trễ",
+     "points": [
+      "coat: áo khoác",
+      "bathrobe: áo choàng tắm"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He quickly put on a sweater and left.",
+     "hint": "Dùng He, a sweater and left.",
+     "sampleAnswer": "He slipped on a sweater and left."
+    },
+    {
+     "prompt": "Put these boots on for a minute.",
+     "hint": "Dùng these boots for a minute.",
+     "sampleAnswer": "Slip on these boots for a minute."
+    },
+    {
+     "prompt": "She put on the bracelet and smiled.",
+     "hint": "Dùng She, the bracelet and smiled.",
+     "sampleAnswer": "She slipped on the bracelet and smiled."
+    }
+   ],
+   "sampleSentences": [
+    "Slip on some shoes, the floor is cold.",
+    "I slipped on a hoodie and ran to the store."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2004,
+  "phrase": "throw on",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/θroʊ ɔn/",
+   "ipaTokens": [
+    {
+     "word": "throw",
+     "ipa": "θroʊ"
+    },
+    {
+     "word": "on",
+     "ipa": "ɔn"
+    }
+   ],
+   "stressNote": "Nhấn vào on."
+  },
+  "meanings": [
+   {
+    "vi": "Mặc vội, khoác vội",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Bật nhanh nhạc, phim",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Bấm đại một nút, căn phòng bỗng có tiếng nhạc.",
+   "usagePatterns": [
+    {
+     "pattern": "throw on + đồ mặc",
+     "note": "Mặc đại vào.",
+     "example": {
+      "en": "I threw on a hat and ran out.",
+      "vi": "Tôi đội đại cái nón rồi chạy ra.",
+      "grammar": {
+       "structure": "Quá khứ đơn, hai động từ nối bằng and",
+       "points": [
+        "hat: cái nón",
+        "ran: đã chạy"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "throw on + nhạc, phim",
+     "note": "Bật lên.",
+     "example": {
+      "en": "Let's throw on some music.",
+      "vi": "Mình bật chút nhạc đi.",
+      "grammar": {
+       "structure": "Let's + động từ, some + danh từ",
+       "points": [
+        "music: nhạc",
+        "some: một ít"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Vội hơn, tuỳ tiện hơn slip on. Không cần phối đồ.",
+    "Còn nói throw some music on."
+   ],
+   "commonMistakes": [
+    "Nói “throwed on”. Quá khứ là threw on."
+   ],
+   "contrasts": [
+    {
+     "phrase": "throw out",
+     "difference": "Throw out là vứt đi, đuổi ra."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "pull on",
+     "nuance": "Mặc vào."
+    },
+    {
+     "phrase": "put on",
+     "nuance": "Bật lên."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "take off",
+     "nuance": "Cởi ra."
+    },
+    {
+     "phrase": "turn off",
+     "nuance": "Tắt."
+    }
+   ],
+   "collocations": [
+    "throw on a jacket",
+    "throw on some jeans",
+    "throw on a movie",
+    "throw on some music"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "throws on",
+    "threw on",
+    "thrown on",
+    "throwing on",
+    "throw some music on",
+    "throw it on",
+    "threw it on"
+   ],
+   "grammarNote": "Throw bất quy tắc: throw, threw, thrown."
+  },
+  "examples": [
+   {
+    "en": "I threw on my wife's coat, and now I run a book club.",
+    "vi": "Tôi khoác vội áo của vợ, và giờ tôi điều hành một câu lạc bộ sách.",
+    "grammar": {
+     "structure": "Quá khứ đơn, sở hữu cách",
+     "points": [
+      "wife: vợ",
+      "coat: áo khoác"
+     ]
+    }
+   },
+   {
+    "en": "The DJ threw on whale sounds, and one guy danced for an hour.",
+    "vi": "Ông DJ bật tiếng cá voi, và có một ông nhảy suốt một tiếng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, for + khoảng thời gian",
+     "points": [
+      "whale: cá voi",
+      "danced: đã nhảy"
+     ]
+    }
+   },
+   {
+    "en": "When the doorbell rings, Dad throws on pants like a firefighter.",
+    "vi": "Khi chuông cửa reo, bố mặc quần lẹ như lính cứu hoả.",
+    "grammar": {
+     "structure": "Mệnh đề when, like + danh từ",
+     "points": [
+      "doorbell: chuông cửa",
+      "firefighter: lính cứu hoả"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "She threw on a blanket and called it fashion. Paris agreed.",
+    "vi": "Cô ấy quấn đại cái mền rồi gọi đó là thời trang. Paris gật đầu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, call + tân ngữ + danh từ",
+     "points": [
+      "blanket: cái mền",
+      "fashion: thời trang"
+     ]
+    }
+   },
+   {
+    "en": "We threw on a horror movie to help the baby sleep. It helped the ghosts.",
+    "vi": "Tụi tôi bật phim kinh dị cho em bé dễ ngủ. Nó giúp mấy con ma.",
+    "grammar": {
+     "structure": "Quá khứ đơn, help + người + động từ",
+     "points": [
+      "movie: phim",
+      "ghosts: con ma"
+     ]
+    }
+   },
+   {
+    "en": "Could you throw on a shirt before the wedding photos?",
+    "vi": "Bạn mặc đại cái áo vào trước khi chụp hình cưới được không?",
+    "grammar": {
+     "structure": "Câu hỏi lịch sự với could, before + danh từ",
+     "points": [
+      "shirt: cái áo",
+      "wedding: đám cưới"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Just throw on something and meet me for brunch.",
+      "vi": "Mặc đại gì đó rồi ra ăn sáng với tôi."
+     },
+     {
+      "speaker": "B",
+      "en": "Okay, I'm here.",
+      "vi": "Rồi, tôi tới rồi nè."
+     },
+     {
+      "speaker": "A",
+      "en": "Why are you wearing a cape?",
+      "vi": "Sao bạn mặc áo choàng?"
+     },
+     {
+      "speaker": "B",
+      "en": "You said something. This is something.",
+      "vi": "Bạn nói “gì đó”. Đây là gì đó."
+     }
+    ],
+    "grammar": {
+     "structure": "Đi ăn sáng",
+     "points": [
+      "cape: áo choàng",
+      "brunch: bữa nửa buổi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He put on some old jeans in a hurry.",
+     "hint": "Dùng He, some old jeans.",
+     "sampleAnswer": "He threw on some old jeans."
+    },
+    {
+     "prompt": "Put on a movie for the kids.",
+     "hint": "Dùng, a movie for the kids.",
+     "sampleAnswer": "Throw on a movie for the kids."
+    },
+    {
+     "prompt": "Grab a sweater and let's leave.",
+     "hint": "Dùng, a sweater and let's go.",
+     "sampleAnswer": "Throw on a sweater and let's go."
+    }
+   ],
+   "sampleSentences": [
+    "I just threw on whatever was clean.",
+    "Throw on some jazz while I cook."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2007,
+  "phrase": "tuck in",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/tʌk ɪn/",
+   "ipaTokens": [
+    {
+     "word": "tuck",
+     "ipa": "tʌk"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    }
+   ],
+   "stressNote": "Nhấn vào in."
+  },
+  "meanings": [
+   {
+    "vi": "Sơ vin, đóng thùng, nhét gọn vào",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Đắp chăn, dỗ ai đó đi ngủ",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Ăn nhiệt tình, nhập tiệc",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Khăn ăn trên đùi, nĩa đã cầm sẵn, ai cũng cúi xuống dĩa.",
+   "usagePatterns": [
+    {
+     "pattern": "tuck in + áo",
+     "note": "Bỏ áo vào quần.",
+     "example": {
+      "en": "Tuck in your shirt before the photo.",
+      "vi": "Bỏ áo vào quần trước khi chụp hình.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, before + danh từ",
+       "points": [
+        "shirt: áo sơ mi",
+        "photo: tấm hình"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "tuck + người + in",
+     "note": "Đắp mền cho ai.",
+     "example": {
+      "en": "Dad tucks me in every night.",
+      "vi": "Tối nào bố cũng đắp mền cho tôi.",
+      "grammar": {
+       "structure": "Hiện tại đơn, tân ngữ đứng giữa",
+       "points": [
+        "night: buổi tối",
+        "every: mỗi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "tuck in!",
+     "note": "Ăn đi nào!",
+     "example": {
+      "en": "The soup is hot, so tuck in!",
+      "vi": "Súp còn nóng, ăn đi nào!",
+      "grammar": {
+       "structure": "Hiện tại đơn, so + câu mệnh lệnh",
+       "points": [
+        "soup: súp",
+        "hot: nóng"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Cũng dùng cho góc ga giường, đuôi khăn.",
+    "Chủ yếu là bố mẹ với con nhỏ.",
+    "Nghiêng về tiếng Anh ở Anh. Người Mỹ hay nói dig in."
+   ],
+   "commonMistakes": [
+    "Nói “tuck in me”. Đại từ đứng giữa: tuck me in."
+   ],
+   "contrasts": [
+    {
+     "phrase": "tuck away",
+     "difference": "Tuck away là cất kỹ, giấu gọn một chỗ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "stuff in",
+     "nuance": "Nhét vào."
+    },
+    {
+     "phrase": "put to bed",
+     "nuance": "Cho đi ngủ."
+    },
+    {
+     "phrase": "dig in",
+     "nuance": "Ăn đi."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "untuck",
+     "nuance": "Kéo áo ra ngoài."
+    },
+    {
+     "phrase": "wake up",
+     "nuance": "Đánh thức."
+    },
+    {
+     "phrase": "pick at",
+     "nuance": "Ăn nhơi nhơi."
+    }
+   ],
+   "collocations": [
+    "tuck in your shirt",
+    "tuck the kids in",
+    "tuck me in",
+    "tuck in the sheets"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "tucks in",
+    "tucked in",
+    "tucking in",
+    "tuck me in",
+    "tucks me in",
+    "tucked me in",
+    "tuck the kids in",
+    "tuck them in",
+    "tucked them in",
+    "tuck him in",
+    "tuck you in",
+    "tucked him in",
+    "tuck it in"
+   ],
+   "grammarNote": "Tuck, tucked, tucked."
+  },
+  "examples": [
+   {
+    "en": "I tucked in my shirt so hard that my socks came out.",
+    "vi": "Tôi nhét áo vào quần mạnh tới mức vớ tôi lòi ra.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + trạng từ + that",
+     "points": [
+      "socks: đôi vớ",
+      "hard: mạnh"
+     ]
+    }
+   },
+   {
+    "en": "The dog tucked me in, turned off the light, and locked the door.",
+    "vi": "Con chó đắp mền cho tôi, tắt đèn rồi khoá cửa.",
+    "grammar": {
+     "structure": "Quá khứ đơn, liệt kê động từ",
+     "points": [
+      "light: đèn",
+      "door: cửa"
+     ]
+    }
+   },
+   {
+    "en": "Everyone tucked in before Grandma said the pie was a candle.",
+    "vi": "Ai cũng nhào vô ăn trước khi bà nói cái bánh nướng đó là đèn cầy.",
+    "grammar": {
+     "structure": "Quá khứ đơn, mệnh đề before",
+     "points": [
+      "pie: bánh nướng",
+      "candle: đèn cầy"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My son tucks in his tail when guests arrive. We need to talk.",
+    "vi": "Con trai tôi nhét gọn cái đuôi khi khách tới. Tụi tôi cần nói chuyện.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề when",
+     "points": [
+      "tail: cái đuôi",
+      "guests: khách"
+     ]
+    }
+   },
+   {
+    "en": "He tucked in the scarecrow every night, and the corn felt safe.",
+    "vi": "Tối nào ông ấy cũng đắp mền cho bù nhìn, và ruộng bắp thấy an tâm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "scarecrow: bù nhìn",
+      "corn: bắp"
+     ]
+    }
+   },
+   {
+    "en": "Will you tuck me in, or is that not part of the hotel service?",
+    "vi": "Anh đắp mền cho tôi được không, hay dịch vụ khách sạn không có món đó?",
+    "grammar": {
+     "structure": "Câu hỏi với will, or + câu hỏi",
+     "points": [
+      "hotel: khách sạn",
+      "service: dịch vụ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai mẹ con",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Mom, can you tuck me in?",
+      "vi": "Mẹ đắp mền cho con được không?"
+     },
+     {
+      "speaker": "B",
+      "en": "Of course, sweetie.",
+      "vi": "Dĩ nhiên rồi, con yêu."
+     },
+     {
+      "speaker": "A",
+      "en": "Can you tuck in the monster too?",
+      "vi": "Mẹ đắp cho con quái vật luôn nha?"
+     },
+     {
+      "speaker": "B",
+      "en": "He already has my blanket.",
+      "vi": "Nó lấy mền của mẹ rồi."
+     }
+    ],
+    "grammar": {
+     "structure": "Giờ đi ngủ",
+     "points": [
+      "blanket: cái mền",
+      "monster: quái vật"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Your shirt is hanging out.",
+     "hint": "Dùng You should, your shirt.",
+     "sampleAnswer": "You should tuck in your shirt."
+    },
+    {
+     "prompt": "I put the kids to bed at eight.",
+     "hint": "Dùng I, the kids at eight.",
+     "sampleAnswer": "I tucked in the kids at eight."
+    },
+    {
+     "prompt": "Dinner is on the table, so start eating.",
+     "hint": "Dùng Dinner is on the table, so.",
+     "sampleAnswer": "Dinner is on the table, so tuck in."
+    }
+   ],
+   "sampleSentences": [
+    "Do you want me to tuck you in?",
+    "He always tucks in his shirt for work."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2009,
+  "phrase": "bundle up",
+  "level": "B",
+  "type": "phrasal-verb",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈbʌndəl ʌp/",
+   "ipaTokens": [
+    {
+     "word": "bundle",
+     "ipa": "ˈbʌndəl"
+    },
+    {
+     "word": "up",
+     "ipa": "ʌp"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của bundle và up."
+  },
+  "meanings": [
+   {
+    "vi": "Mặc thật ấm, quấn kín giữ ấm",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bó, gói, buộc lại thành bó",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Sợi dây vòng hai lượt quanh chồng báo cũ, siết nút.",
+   "usagePatterns": [
+    {
+     "pattern": "bundle up",
+     "note": "Mặc cho ấm.",
+     "example": {
+      "en": "Bundle up, it's freezing outside.",
+      "vi": "Mặc ấm vô, ngoài trời lạnh cóng.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, hiện tại đơn",
+       "points": [
+        "freezing: lạnh cóng",
+        "outside: bên ngoài"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "bundle up in + đồ ấm",
+     "note": "Quấn mình trong.",
+     "example": {
+      "en": "She bundled up in a thick coat.",
+      "vi": "Cô ấy quấn mình trong áo khoác dày.",
+      "grammar": {
+       "structure": "Quá khứ đơn, in + danh từ",
+       "points": [
+        "thick: dày",
+        "coat: áo khoác"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "bundle up + đồ",
+     "note": "Bó lại.",
+     "example": {
+      "en": "He bundled up the old newspapers.",
+      "vi": "Ông ấy bó chồng báo cũ lại.",
+      "grammar": {
+       "structure": "Quá khứ đơn, tính từ trước danh từ",
+       "points": [
+        "newspapers: báo",
+        "old: cũ"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Lời dặn quen thuộc mùa đông ở Mỹ.",
+    "Dùng cho báo, củi, quần áo, giấy tờ."
+   ],
+   "commonMistakes": [
+    "Nói “bundle up with a coat”. Tự nhiên hơn là bundle up in a coat."
+   ],
+   "contrasts": [
+    {
+     "phrase": "bundle off",
+     "difference": "Bundle someone off là vội đẩy ai đi đâu đó."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "dress warmly",
+     "nuance": "Mặc ấm."
+    },
+    {
+     "phrase": "tie up",
+     "nuance": "Buộc lại."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "strip off",
+     "nuance": "Cởi bớt đồ."
+    },
+    {
+     "phrase": "spread out",
+     "nuance": "Trải ra."
+    }
+   ],
+   "collocations": [
+    "bundle up warm",
+    "bundle up in a blanket",
+    "bundle up the kids",
+    "bundle up some firewood"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "bundles up",
+    "bundled up",
+    "bundling up"
+   ],
+   "grammarNote": "Bundle, bundled, bundled. V-ing bỏ e: bundling."
+  },
+  "examples": [
+   {
+    "en": "I bundled up so well that my mom introduced herself to me.",
+    "vi": "Tôi mặc ấm kỹ tới mức mẹ tôi tự giới thiệu với tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so + trạng từ + that",
+     "points": [
+      "mom: mẹ",
+      "herself: chính bà ấy"
+     ]
+    }
+   },
+   {
+    "en": "The snowman bundled up and melted. It was fashion or life.",
+    "vi": "Người tuyết mặc ấm rồi tan chảy. Phải chọn thời trang hoặc mạng sống.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai động từ nối bằng and",
+     "points": [
+      "snowman: người tuyết",
+      "melted: tan chảy"
+     ]
+    }
+   },
+   {
+    "en": "Grandma bundles up the baby until it becomes a sofa.",
+    "vi": "Bà quấn ấm em bé cho tới khi nó thành cái ghế sofa.",
+    "grammar": {
+     "structure": "Hiện tại đơn, until + mệnh đề",
+     "points": [
+      "baby: em bé",
+      "sofa: ghế sofa"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "He bundled up all his excuses and mailed them to the gym.",
+    "vi": "Anh ấy gói hết mọi lý do lý trấu rồi gửi cho phòng gym.",
+    "grammar": {
+     "structure": "Quá khứ đơn, all + danh từ",
+     "points": [
+      "excuses: lời bào chữa",
+      "gym: phòng gym"
+     ]
+    }
+   },
+   {
+    "en": "If you bundle up a cactus, please warn whoever hugs it.",
+    "vi": "Nếu bạn mặc ấm cho xương rồng, làm ơn báo trước cho ai định ôm nó.",
+    "grammar": {
+     "structure": "Mệnh đề if, câu mệnh lệnh",
+     "points": [
+      "cactus: xương rồng",
+      "hugs: ôm"
+     ]
+    }
+   },
+   {
+    "en": "Why did you bundle up in July, and where are you hiding the ice cream?",
+    "vi": "Sao tháng bảy mà bạn mặc ấm vậy, và bạn giấu kem ở đâu?",
+    "grammar": {
+     "structure": "Câu hỏi why, hiện tại tiếp diễn",
+     "points": [
+      "ice: đá lạnh",
+      "hiding: đang giấu"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai mẹ con",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Bundle up! There's snow.",
+      "vi": "Mặc ấm vô! Có tuyết đó."
+     },
+     {
+      "speaker": "B",
+      "en": "Mom, I can't move my arms.",
+      "vi": "Mẹ ơi, con không nhúc nhích tay được."
+     },
+     {
+      "speaker": "A",
+      "en": "Good. Now you're warm.",
+      "vi": "Tốt. Vậy là ấm rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "How do I open the door?",
+      "vi": "Vậy con mở cửa bằng cách nào?"
+     }
+    ],
+    "grammar": {
+     "structure": "Trước khi ra ngoài",
+     "points": [
+      "snow: tuyết",
+      "arms: cánh tay"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Wear warm clothes tonight.",
+     "hint": "Dùng, tonight.",
+     "sampleAnswer": "Bundle up tonight."
+    },
+    {
+     "prompt": "We tied the sticks together for the fire.",
+     "hint": "Dùng We, the sticks for the fire.",
+     "sampleAnswer": "We bundled up the sticks for the fire."
+    },
+    {
+     "prompt": "The kids wore hats and scarves for the walk.",
+     "hint": "Dùng The kids, for the walk.",
+     "sampleAnswer": "The kids bundled up for the walk."
+    }
+   ],
+   "sampleSentences": [
+    "Bundle up before you go sledding.",
+    "We bundled up in blankets and watched the stars."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

@@ -194,6 +194,8 @@ function plainIpa(ipa: string): string {
 
 /** `null` nghĩa là từ điển không có từ này nên không đối chiếu được. */
 export function ipaMatches(word: string, ipa: string): boolean | null {
+  // Từ có chữ số như "2fer": bỏ số đi thì thành từ khác
+  if (/\d/.test(word)) return null
   const w = word
     .toLowerCase()
     .replace(/[’]/g, "'")
@@ -257,7 +259,7 @@ for (const w of [
   'se',
   'cozying',
   'cozied',
-  'unturned',
+  'unturned', '2fer', '2fers', 'hubristic', 'wishy', 'wishy-washy',
   'nitty',
   'nitty-gritty',
   'stuffer',

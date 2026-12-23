@@ -33,6 +33,7 @@ RESPELL = "--respell" in sys.argv
 # và tính từ close /s/, read hiện tại và quá khứ. Thêm mẫu mới thì chạy
 # make.py với --respell để đọc lại những câu khớp mẫu trong bài đã có giọng.
 SPOKEN = [
+    (r"\b2fer", "twofer"),
     # Tính từ minute (nhỏ li ti) đọc khác danh từ minute (phút)
     (r"(?i)\bminute (?=amount|crack|details?\b|flaw|differences)", "my newt "),
     # Giờ, năm và số điện thoại: bộ đọc nói "eight zero zero", "one thousand eight hundred ninety"
@@ -186,6 +187,7 @@ PHONEMES = [
     ("ɐ duːplᵻkeɪt", "ɐ dˈuːplɪkət"),
     ("ɐmɛɹɪkɑːnə", "ɐmˌɛɹɪkˈænə"),
     ("nɔːsɪəs", "nˈɔːʃəs"),
+    ("huːbɹɪs", "hjˈuːbɹɪs"),
 ]
 PHONEMES = [("[ˈˌ]?".join(["", *sound]), fixed) for sound, fixed in PHONEMES]
 

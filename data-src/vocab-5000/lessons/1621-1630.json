@@ -1,0 +1,1729 @@
+[
+ {
+  "id": 1621,
+  "word": "flower",
+  "ipa": "ˈflaʊɝ",
+  "level": "A1",
+  "topics": [
+   "Thiên nhiên & thời tiết"
+  ],
+  "pronunciation": {
+   "stressNote": "Hai âm tiết: “FLOU-er”, vần với shower."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "hoa, bông hoa",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bông hồng mọc xuyên qua kẽ nứt vỉa hè",
+     "prompt": "A rose growing through a sidewalk crack"
+    },
+    "examples": [
+     {
+      "collocation": "pick flowers",
+      "collocationVi": "hái hoa",
+      "en": "Please don't pick flowers in the park.",
+      "vi": "Xin đừng hái hoa trong công viên.",
+      "grammar": {
+       "structure": "pick + flowers",
+       "points": [
+        "don't + V",
+        "flowers số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "bouquet of flowers",
+      "collocationVi": "bó hoa",
+      "en": "He brought a bouquet of flowers.",
+      "vi": "Anh ấy mang đến một bó hoa.",
+      "grammar": {
+       "structure": "a bouquet of flowers",
+       "points": [
+        "bouquet đọc “boo-KAY”",
+        "brought là quá khứ của bring"
+       ]
+      }
+     },
+     {
+      "collocation": "wild flowers",
+      "collocationVi": "hoa dại",
+      "en": "Wild flowers cover the hill.",
+      "vi": "Hoa dại phủ kín ngọn đồi.",
+      "grammar": {
+       "structure": "wild flowers",
+       "points": [
+        "cũng viết liền wildflowers",
+        "cover không thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Flour (bột mì) đọc giống hệt flower."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "blossom",
+      "nuance": "bông hoa",
+      "en": "Pink blossoms fell on the car.",
+      "vi": "Những bông hoa hồng rơi trên xe."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Những bông hoa này thơm quá.",
+      "hint": "these, smell, hiện tại đơn",
+      "sampleAnswer": "These flowers smell great.",
+      "alsoCorrect": [
+       "These flowers smell so good."
+      ]
+     },
+     {
+      "promptVi": "Tôi tưới hoa mỗi sáng.",
+      "hint": "water the, every morning, hiện tại đơn",
+      "sampleAnswer": "I water the flowers every morning.",
+      "alsoCorrect": [
+       "I water my flowers every morning."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy cài một bông hoa trên tóc.",
+      "hint": "wear a, in her hair, quá khứ",
+      "sampleAnswer": "She wore a flower in her hair.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "flowery",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có hoa, hoa mỹ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "flowers"
+  ]
+ },
+ {
+  "id": 1622,
+  "word": "fly",
+  "ipa": "ˈflaɪ",
+  "level": "A1",
+  "topics": [
+   "Đi lại & du lịch"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “fly”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "bay, đi máy bay",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đàn ngỗng xếp hình chữ V trên hồ lúc hoàng hôn",
+     "prompt": "Geese in a V over a lake at sunset"
+    },
+    "examples": [
+     {
+      "collocation": "fly to",
+      "collocationVi": "bay đến, bay tới",
+      "en": "We fly to Miami tomorrow.",
+      "vi": "Mai chúng tôi bay đến Miami.",
+      "grammar": {
+       "structure": "fly + to + nơi",
+       "points": [
+        "hiện tại đơn cho lịch cố định",
+        "to + nơi đến"
+       ]
+      }
+     },
+     {
+      "collocation": "fly south",
+      "collocationVi": "bay về phía nam, bay về nam",
+      "en": "Many birds fly south for the winter.",
+      "vi": "Nhiều loài chim bay về phía nam tránh đông.",
+      "grammar": {
+       "structure": "fly + hướng",
+       "points": [
+        "không có to trước south",
+        "for the winter là qua mùa đông"
+       ]
+      }
+     },
+     {
+      "collocation": "time flies",
+      "collocationVi": "thời gian trôi nhanh, thời gian bay nhanh",
+      "en": "Time flies when you're having fun.",
+      "vi": "Lúc vui thì thời gian trôi nhanh.",
+      "grammar": {
+       "structure": "time flies",
+       "points": [
+        "thành ngữ",
+        "flies: đổi y thành i rồi thêm es"
+       ]
+      }
+     },
+     {
+      "collocation": "afraid to fly",
+      "collocationVi": "sợ đi máy bay, sợ bay",
+      "en": "My uncle is afraid to fly.",
+      "vi": "Chú tôi sợ đi máy bay.",
+      "grammar": {
+       "structure": "afraid to + V",
+       "points": [
+        "cũng nói afraid of flying",
+        "is đi với my uncle"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Fly, flew, flown. Danh từ a fly là con ruồi."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "soar",
+      "nuance": "bay vút",
+      "en": "An eagle soared above us.",
+      "vi": "Một con đại bàng bay vút trên đầu chúng tôi."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "land",
+      "nuance": "hạ cánh",
+      "en": "We land in ten minutes.",
+      "vi": "Mười phút nữa chúng ta hạ cánh."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi chưa bao giờ đi máy bay.",
+      "hint": "never, hiện tại hoàn thành",
+      "sampleAnswer": "I've never flown.",
+      "alsoCorrect": [
+       "I have never flown."
+      ]
+     },
+     {
+      "promptVi": "Chim cánh cụt không biết bay.",
+      "hint": "penguins, can't",
+      "sampleAnswer": "Penguins can't fly.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy bay về nhà hôm qua.",
+      "hint": "home yesterday, quá khứ",
+      "sampleAnswer": "She flew home yesterday.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "flight",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "chuyến bay"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "flies",
+   "flew",
+   "flown"
+  ]
+ },
+ {
+  "id": 1623,
+  "word": "flying",
+  "ipa": "ˈflaɪɪŋ",
+  "level": "A2",
+  "topics": [
+   "Thiên nhiên & thời tiết",
+   "Đi lại & du lịch"
+  ],
+  "pronunciation": {
+   "stressNote": "Hai âm tiết: “FLY-ing”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "việc bay, đi máy bay",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hành khách bám chặt tay ghế, ngoài cửa sổ mây trắng",
+     "prompt": "A passenger gripping the armrest with clouds outside"
+    },
+    "examples": [
+     {
+      "collocation": "fear of flying",
+      "collocationVi": "nỗi sợ đi máy bay, chứng sợ đi máy bay",
+      "en": "She got over her fear of flying.",
+      "vi": "Cô ấy đã vượt qua nỗi sợ đi máy bay.",
+      "grammar": {
+       "structure": "fear of + flying",
+       "points": [
+        "sau of là V-ing",
+        "get over là vượt qua"
+       ]
+      }
+     },
+     {
+      "collocation": "hate flying",
+      "collocationVi": "ghét đi máy bay",
+      "en": "I hate flying with a cold.",
+      "vi": "Tôi ghét đi máy bay khi bị cảm.",
+      "grammar": {
+       "structure": "hate + flying",
+       "points": [
+        "hate + V-ing",
+        "with a cold là khi bị cảm"
+       ]
+      }
+     },
+     {
+      "collocation": "flying lessons",
+      "collocationVi": "học lái máy bay, buổi học lái máy bay",
+      "en": "He's taking flying lessons.",
+      "vi": "Anh ấy đang học lái máy bay.",
+      "grammar": {
+       "structure": "flying lessons",
+       "points": [
+        "take + lessons",
+        "he's là he is"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Fly giữ nguyên y khi thêm ing: flying."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "air travel",
+      "nuance": "đi lại bằng máy bay",
+      "en": "Air travel is cheaper in fall.",
+      "vi": "Đi lại bằng máy bay mùa thu rẻ hơn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đi máy bay nhanh hơn lái xe.",
+      "hint": "faster than driving, hiện tại",
+      "sampleAnswer": "Flying is faster than driving.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn có ngại đi máy bay không?",
+      "hint": "mind, hiện tại đơn",
+      "sampleAnswer": "Do you mind flying?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đi máy bay làm con chó căng thẳng.",
+      "hint": "make the dog nervous, hiện tại đơn",
+      "sampleAnswer": "Flying makes the dog nervous.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "biết bay, đang bay",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con cá có vây như cánh phóng khỏi mặt biển",
+     "prompt": "A winged fish launching out of the sea"
+    },
+    "examples": [
+     {
+      "collocation": "flying squirrel",
+      "collocationVi": "sóc bay",
+      "en": "A flying squirrel glided over us.",
+      "vi": "Một con sóc bay lướt qua đầu chúng tôi.",
+      "grammar": {
+       "structure": "a flying + danh từ",
+       "points": [
+        "glided thêm d",
+        "over là phía trên"
+       ]
+      }
+     },
+     {
+      "collocation": "flying glass",
+      "collocationVi": "mảnh kính văng, kính văng",
+      "en": "Flying glass cut his arm.",
+      "vi": "Mảnh kính văng làm đứt tay anh ấy.",
+      "grammar": {
+       "structure": "flying + danh từ",
+       "points": [
+        "cut không đổi ở quá khứ",
+        "glass không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "flying car",
+      "collocationVi": "ô tô bay, xe bay",
+      "en": "Kids still dream of a flying car.",
+      "vi": "Trẻ con vẫn mơ về ô tô bay.",
+      "grammar": {
+       "structure": "a flying car",
+       "points": [
+        "dream of + danh từ",
+        "still là vẫn"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "With flying colors: đậu, làm được với kết quả rất cao."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy đậu với kết quả rất cao.",
+      "hint": "pass with, colors, quá khứ",
+      "sampleAnswer": "She passed with flying colors.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Coi chừng những vật đang bay.",
+      "hint": "watch out for, objects",
+      "sampleAnswer": "Watch out for flying objects.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Dơi là loài thú có vú biết bay.",
+      "hint": "bats, mammals, hiện tại",
+      "sampleAnswer": "Bats are flying mammals.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1624,
+  "word": "focus",
+  "ipa": "ˈfoʊkəs",
+  "level": "A2",
+  "topics": [
+   "Học tập & trường lớp",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “FOH-kus”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tập trung, chú tâm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đeo tai nghe viết bài giữa quán ồn ào mờ nhòe",
+     "prompt": "A writer in headphones, the noisy room blurred around them"
+    },
+    "examples": [
+     {
+      "collocation": "focus on",
+      "collocationVi": "tập trung vào",
+      "en": "Focus on one thing at a time.",
+      "vi": "Tập trung vào từng việc một thôi.",
+      "grammar": {
+       "structure": "focus + on + danh từ",
+       "points": [
+        "luôn có on",
+        "at a time là mỗi lần"
+       ]
+      }
+     },
+     {
+      "collocation": "can't focus",
+      "collocationVi": "không tập trung được",
+      "en": "I can't focus with the TV on.",
+      "vi": "Bật tivi thì tôi không tập trung được.",
+      "grammar": {
+       "structure": "can't + focus",
+       "points": [
+        "with + vật + on",
+        "không cần tân ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "stay focused",
+      "collocationVi": "giữ tập trung, tiếp tục tập trung",
+      "en": "Music helps me stay focused.",
+      "vi": "Âm nhạc giúp tôi giữ tập trung.",
+      "grammar": {
+       "structure": "stay + focused",
+       "points": [
+        "focused là tính từ",
+        "help + người + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Nói focus on, không nói focus in hay focus to."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "concentrate",
+      "nuance": "tập trung",
+      "en": "Please be quiet, I'm trying to concentrate.",
+      "vi": "Làm ơn yên lặng, tôi đang cố tập trung."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "daydream",
+      "nuance": "mơ màng",
+      "en": "She daydreams at her desk.",
+      "vi": "Cô ấy mơ màng ở bàn làm việc."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Anh ấy cần tập trung vào sức khỏe.",
+      "hint": "need to, his health, hiện tại đơn",
+      "sampleAnswer": "He needs to focus on his health.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Khóa học tập trung vào ngữ pháp.",
+      "hint": "the course, grammar, hiện tại đơn",
+      "sampleAnswer": "The course focuses on grammar.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hãy tập trung vào giải pháp.",
+      "hint": "let's, solutions",
+      "sampleAnswer": "Let's focus on solutions.",
+      "alsoCorrect": [
+       "Let's focus on the solution."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự tập trung, trọng tâm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tia đèn chiếu gom lại một điểm trên sân khấu tối",
+     "prompt": "A spotlight narrowed to one point on a dark stage"
+    },
+    "examples": [
+     {
+      "collocation": "main focus",
+      "collocationVi": "trọng tâm chính, trọng tâm",
+      "en": "Safety is our main focus.",
+      "vi": "An toàn là trọng tâm chính của chúng tôi.",
+      "grammar": {
+       "structure": "sở hữu + main focus",
+       "points": [
+        "is vì safety không đếm được",
+        "our là của chúng tôi"
+       ]
+      }
+     },
+     {
+      "collocation": "lose focus",
+      "collocationVi": "mất tập trung",
+      "en": "Drivers lose focus when they're tired.",
+      "vi": "Tài xế mất tập trung khi mệt.",
+      "grammar": {
+       "structure": "lose + focus",
+       "points": [
+        "không có mạo từ",
+        "when + câu"
+       ]
+      }
+     },
+     {
+      "collocation": "out of focus",
+      "collocationVi": "bị mờ, mất nét",
+      "en": "All my pictures are out of focus.",
+      "vi": "Ảnh của tôi tấm nào cũng bị mờ.",
+      "grammar": {
+       "structure": "be + out of focus",
+       "points": [
+        "nói về ảnh, máy ảnh",
+        "trái nghĩa: in focus"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "The focus of the meeting is ...: trọng tâm cuộc họp là ..."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "emphasis",
+      "nuance": "trọng tâm",
+      "en": "This year the emphasis is on reading.",
+      "vi": "Năm nay trọng tâm là đọc hiểu."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "distraction",
+      "nuance": "sự xao nhãng",
+      "en": "My phone is a distraction.",
+      "vi": "Điện thoại là thứ gây xao nhãng cho tôi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Trọng tâm của khóa học là phát âm.",
+      "hint": "the course's, pronunciation, hiện tại",
+      "sampleAnswer": "The course's focus is pronunciation.",
+      "alsoCorrect": [
+       "The focus of the course is pronunciation."
+      ]
+     },
+     {
+      "promptVi": "Thiền cải thiện sự tập trung.",
+      "hint": "meditation, improve, hiện tại đơn",
+      "sampleAnswer": "Meditation improves focus.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy đang mất tập trung.",
+      "hint": "lose, hiện tại tiếp diễn",
+      "sampleAnswer": "She's losing focus.",
+      "alsoCorrect": [
+       "She is losing focus."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "focuses",
+   "focused",
+   "focusing"
+  ]
+ },
+ {
+  "id": 1625,
+  "word": "fence",
+  "ipa": "ˈfɛns",
+  "level": "B1",
+  "topics": [
+   "Nhà cửa & sinh hoạt"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “fens”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "hàng rào",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con chó thò mũi qua khe hàng ván sơn trắng",
+     "prompt": "A dog poking its nose through white wooden slats"
+    },
+    "examples": [
+     {
+      "collocation": "wooden fence",
+      "collocationVi": "hàng rào gỗ",
+      "en": "We painted the wooden fence green.",
+      "vi": "Chúng tôi sơn hàng rào gỗ màu xanh lá.",
+      "grammar": {
+       "structure": "a wooden fence",
+       "points": [
+        "paint + vật + màu",
+        "painted thêm ed"
+       ]
+      }
+     },
+     {
+      "collocation": "climb over the fence",
+      "collocationVi": "trèo qua hàng rào",
+      "en": "The goat tried to climb over the fence.",
+      "vi": "Con dê cố trèo qua hàng rào.",
+      "grammar": {
+       "structure": "climb over + the fence",
+       "points": [
+        "tried là quá khứ của try",
+        "over là vượt qua"
+       ]
+      }
+     },
+     {
+      "collocation": "on the fence",
+      "collocationVi": "lưỡng lự, còn phân vân",
+      "en": "I'm still on the fence about the job.",
+      "vi": "Tôi vẫn còn phân vân về công việc đó.",
+      "grammar": {
+       "structure": "be + on the fence about",
+       "points": [
+        "thành ngữ: chưa quyết",
+        "about + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "The grass is always greener on the other side of the fence: đứng núi này trông núi nọ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "barrier",
+      "nuance": "rào chắn",
+      "en": "The police set up a barrier.",
+      "vi": "Cảnh sát dựng rào chắn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Có một cái lỗ trong hàng rào.",
+      "hint": "there is, a hole, hiện tại",
+      "sampleAnswer": "There's a hole in the fence.",
+      "alsoCorrect": [
+       "There is a hole in the fence."
+      ]
+     },
+     {
+      "promptVi": "Họ xây hàng rào quanh hồ bơi.",
+      "hint": "build, around the pool, quá khứ",
+      "sampleAnswer": "They built a fence around the pool.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Con ngựa nhảy qua hàng rào.",
+      "hint": "the horse, jump over, quá khứ",
+      "sampleAnswer": "The horse jumped over the fence.",
+      "alsoCorrect": [
+       "The horse jumped the fence."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "fences"
+  ]
+ },
+ {
+  "id": 1626,
+  "word": "fighting",
+  "ipa": "ˈfaɪtɪŋ",
+  "level": "B1",
+  "topics": [
+   "Chiến tranh & quân sự",
+   "Gia đình & quan hệ"
+  ],
+  "pronunciation": {
+   "stressNote": "Hai âm tiết: “FY-ting”. Chữ g đứng trước h không đọc."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "việc đánh nhau, cãi nhau",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai anh em giằng cái điều khiển, mẹ khoanh tay nhìn",
+     "prompt": "Siblings tugging a remote as a parent watches with crossed arms"
+    },
+    "examples": [
+     {
+      "collocation": "stop fighting",
+      "collocationVi": "thôi cãi nhau, thôi đánh nhau",
+      "en": "Stop fighting and eat your dinner.",
+      "vi": "Thôi cãi nhau và ăn tối đi.",
+      "grammar": {
+       "structure": "stop + fighting",
+       "points": [
+        "stop + V-ing: ngừng hẳn",
+        "and nối hai lệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "tired of fighting",
+      "collocationVi": "mệt mỏi vì cãi nhau, chán cãi nhau",
+      "en": "I'm tired of fighting about money.",
+      "vi": "Tôi mệt mỏi vì cãi nhau chuyện tiền bạc.",
+      "grammar": {
+       "structure": "tired of + fighting",
+       "points": [
+        "sau of là V-ing",
+        "about + chủ đề"
+       ]
+      }
+     },
+     {
+      "collocation": "the fighting",
+      "collocationVi": "giao tranh, cuộc giao tranh",
+      "en": "The fighting stopped at dawn.",
+      "vi": "Giao tranh ngừng lúc bình minh.",
+      "grammar": {
+       "structure": "the fighting",
+       "points": [
+        "nói về chiến sự thì có the",
+        "at dawn là lúc rạng đông"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Fighting! kiểu Hàn Quốc không có trong tiếng Anh. Người Mỹ nói: You got this!"
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "arguing",
+      "nuance": "việc cãi nhau",
+      "en": "The arguing went on all night.",
+      "vi": "Việc cãi nhau kéo dài cả đêm."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "peace",
+      "nuance": "hòa bình",
+      "en": "Both sides want peace.",
+      "vi": "Cả hai bên đều muốn hòa bình."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cãi nhau không giải quyết được gì.",
+      "hint": "solve, nothing, hiện tại đơn",
+      "sampleAnswer": "Fighting solves nothing.",
+      "alsoCorrect": [
+       "Fighting doesn't solve anything."
+      ]
+     },
+     {
+      "promptVi": "Đánh nhau ở trường bị cấm.",
+      "hint": "at school, not allowed, hiện tại",
+      "sampleAnswer": "Fighting at school is not allowed.",
+      "alsoCorrect": [
+       "Fighting isn't allowed at school."
+      ]
+     },
+     {
+      "promptVi": "Hàng nghìn người chạy trốn giao tranh.",
+      "hint": "thousands, flee the, quá khứ",
+      "sampleAnswer": "Thousands fled the fighting.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "fight",
+    "partOfSpeech": "động từ",
+    "meaningVi": "đánh nhau"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1627,
+  "word": "rural",
+  "ipa": "ˈrʊrəl",
+  "level": "B2",
+  "topics": [
+   "Thành phố & nơi chốn"
+  ],
+  "pronunciation": {
+   "stressNote": "Hai âm tiết: “ROOR-ul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nông thôn, thuộc vùng quê",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con đường đất giữa ruộng, một hộp thư nghiêng",
+     "prompt": "A dirt road between fields with one leaning mailbox"
+    },
+    "examples": [
+     {
+      "collocation": "rural area",
+      "collocationVi": "vùng nông thôn, nông thôn",
+      "en": "He grew up in a rural area.",
+      "vi": "Anh ấy lớn lên ở một vùng nông thôn.",
+      "grammar": {
+       "structure": "a rural area",
+       "points": [
+        "in + a rural area",
+        "grew là quá khứ của grow"
+       ]
+      }
+     },
+     {
+      "collocation": "rural life",
+      "collocationVi": "cuộc sống nông thôn, cuộc sống ở quê",
+      "en": "Rural life is slower.",
+      "vi": "Cuộc sống ở quê chậm hơn.",
+      "grammar": {
+       "structure": "rural life",
+       "points": [
+        "không có the",
+        "slower là so sánh hơn"
+       ]
+      }
+     },
+     {
+      "collocation": "rural hospital",
+      "collocationVi": "bệnh viện vùng quê, bệnh viện nông thôn",
+      "en": "The nearest rural hospital closed.",
+      "vi": "Bệnh viện vùng quê gần nhất đã đóng cửa.",
+      "grammar": {
+       "structure": "a rural + danh từ",
+       "points": [
+        "nearest là so sánh nhất",
+        "closed thêm d"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Rural khó đọc: cuộn lưỡi hai lần, đừng đọc thành “roo-ro”."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "country",
+      "nuance": "thuộc miền quê",
+      "en": "We took the country roads.",
+      "vi": "Chúng tôi đi theo đường miền quê."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "urban",
+      "nuance": "thành thị",
+      "en": "Urban rents are higher.",
+      "vi": "Tiền thuê ở thành thị cao hơn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Các trường nông thôn cần giáo viên.",
+      "hint": "schools, need teachers, hiện tại đơn",
+      "sampleAnswer": "Rural schools need teachers.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ chuyển đến vùng quê Vermont.",
+      "hint": "move to, quá khứ",
+      "sampleAnswer": "They moved to rural Vermont.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Sóng điện thoại yếu ở vùng nông thôn.",
+      "hint": "cell service, weak, areas, hiện tại",
+      "sampleAnswer": "Cell service is weak in rural areas.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1628,
+  "word": "rush",
+  "ipa": "ˈrʌʃ",
+  "level": "B2",
+  "topics": [
+   "Động từ thông dụng",
+   "Đi lại & du lịch"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “rush”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "vội vã, lao nhanh",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người chạy theo xe buýt, bánh mì còn ngậm trong miệng",
+     "prompt": "Someone sprinting after a bus with toast in their mouth"
+    },
+    "examples": [
+     {
+      "collocation": "rush to",
+      "collocationVi": "vội đến, lao đến",
+      "en": "People rush to the beach on sunny days.",
+      "vi": "Ngày nắng, mọi người lao đến bãi biển.",
+      "grammar": {
+       "structure": "rush + to + nơi",
+       "points": [
+        "people số nhiều nên rush",
+        "on + ngày"
+       ]
+      }
+     },
+     {
+      "collocation": "don't rush",
+      "collocationVi": "đừng vội, đừng hối",
+      "en": "Don't rush, we have plenty of time.",
+      "vi": "Đừng vội, chúng ta còn nhiều thời gian.",
+      "grammar": {
+       "structure": "don't + rush",
+       "points": [
+        "plenty of là nhiều",
+        "câu trấn an"
+       ]
+      }
+     },
+     {
+      "collocation": "rush into",
+      "collocationVi": "vội vàng lao vào, vội vã bước vào",
+      "en": "Don't rush into marriage.",
+      "vi": "Đừng vội vàng lao vào hôn nhân.",
+      "grammar": {
+       "structure": "rush + into + danh từ",
+       "points": [
+        "nghĩa bóng: quyết quá nhanh",
+        "into + việc"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Don't rush me! nghĩa là: đừng hối tôi!"
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "hurry",
+      "nuance": "vội",
+      "en": "We hurried home before dark.",
+      "vi": "Chúng tôi vội về nhà trước khi trời tối."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "take your time",
+      "nuance": "cứ từ từ",
+      "en": "Take your time, there's no line.",
+      "vi": "Cứ từ từ, không có ai xếp hàng đâu."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy lao ra khỏi cửa.",
+      "hint": "out the door, quá khứ",
+      "sampleAnswer": "She rushed out the door.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi làm vội bài tập về nhà.",
+      "hint": "through my homework, quá khứ",
+      "sampleAnswer": "I rushed through my homework.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đừng hối bọn trẻ.",
+      "hint": "the kids, phủ định",
+      "sampleAnswer": "Don't rush the kids.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự vội vàng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đồng hồ và đôi giày xỏ ngược bên cửa mở",
+     "prompt": "A clock and shoes on the wrong feet beside an open door"
+    },
+    "examples": [
+     {
+      "collocation": "in a rush",
+      "collocationVi": "đang vội, trong lúc vội",
+      "en": "Sorry, I'm in a rush.",
+      "vi": "Xin lỗi, tôi đang vội.",
+      "grammar": {
+       "structure": "be + in a rush",
+       "points": [
+        "luôn có a",
+        "giống in a hurry"
+       ]
+      }
+     },
+     {
+      "collocation": "no rush",
+      "collocationVi": "không gấp, không vội",
+      "en": "Send it whenever, no rush.",
+      "vi": "Gửi lúc nào cũng được, không gấp đâu.",
+      "grammar": {
+       "structure": "no rush",
+       "points": [
+        "câu ngắn lịch sự",
+        "whenever là lúc nào cũng được"
+       ]
+      }
+     },
+     {
+      "collocation": "what's the rush",
+      "collocationVi": "vội gì thế, có gì mà vội",
+      "en": "Sit down, what's the rush?",
+      "vi": "Ngồi xuống đi, có gì mà vội?",
+      "grammar": {
+       "structure": "what's the rush",
+       "points": [
+        "hỏi thân mật",
+        "what's là what is"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Rush hour là giờ cao điểm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "hurry",
+      "nuance": "sự vội vàng",
+      "en": "He left in a hurry.",
+      "vi": "Anh ấy rời đi vội vàng."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Không có gì phải vội.",
+      "hint": "there's no, hiện tại",
+      "sampleAnswer": "There's no rush.",
+      "alsoCorrect": [
+       "There is no rush."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy ăn trong lúc vội.",
+      "hint": "eat in, quá khứ",
+      "sampleAnswer": "She ate in a rush.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Trong lúc vội, tôi quên chìa khóa.",
+      "hint": "in the, forget my keys, quá khứ",
+      "sampleAnswer": "In the rush, I forgot my keys.",
+      "alsoCorrect": [
+       "I forgot my keys in the rush."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "đợt cao điểm, lúc đông dồn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Quầy cà phê sáng với hàng khách dài ra cửa",
+     "prompt": "A morning coffee counter with a line out the door"
+    },
+    "examples": [
+     {
+      "collocation": "lunch rush",
+      "collocationVi": "giờ cao điểm buổi trưa, lúc đông khách buổi trưa",
+      "en": "We're short-staffed during the lunch rush.",
+      "vi": "Chúng tôi thiếu người vào giờ cao điểm buổi trưa.",
+      "grammar": {
+       "structure": "the lunch rush",
+       "points": [
+        "during + the",
+        "hay dùng trong nhà hàng"
+       ]
+      }
+     },
+     {
+      "collocation": "holiday rush",
+      "collocationVi": "đợt cao điểm mùa lễ, mùa cao điểm dịp lễ",
+      "en": "Ship it before the holiday rush.",
+      "vi": "Gửi nó trước đợt cao điểm mùa lễ.",
+      "grammar": {
+       "structure": "the holiday rush",
+       "points": [
+        "before + danh từ",
+        "ship là gửi hàng"
+       ]
+      }
+     },
+     {
+      "collocation": "beat the rush",
+      "collocationVi": "tránh lúc đông, đi trước lúc đông",
+      "en": "We left early to beat the rush.",
+      "vi": "Chúng tôi đi sớm để tránh lúc đông.",
+      "grammar": {
+       "structure": "beat + the rush",
+       "points": [
+        "to V chỉ mục đích",
+        "left là quá khứ của leave"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Gold rush: cơn sốt vàng ở California năm 1849."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "peak",
+      "nuance": "giờ cao điểm",
+      "en": "Prices double at the peak.",
+      "vi": "Giá tăng gấp đôi vào giờ cao điểm."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "lull",
+      "nuance": "lúc vắng",
+      "en": "There's a lull after two o'clock.",
+      "vi": "Sau hai giờ là lúc vắng khách."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Giờ cao điểm buổi sáng kết thúc lúc chín giờ.",
+      "hint": "the morning, end, hiện tại đơn",
+      "sampleAnswer": "The morning rush ends at nine.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ thuê thêm người cho đợt cao điểm.",
+      "hint": "hire extra help for, quá khứ",
+      "sampleAnswer": "They hired extra help for the rush.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Luôn đông vào thứ Sáu.",
+      "hint": "there's always a, on Fridays, hiện tại",
+      "sampleAnswer": "There's always a rush on Fridays.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 4,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cơn dâng, luồng ùa vào",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cửa bật mở, gió lạnh thổi tung rèm và giấy",
+     "prompt": "A door blown open with cold wind scattering papers"
+    },
+    "examples": [
+     {
+      "collocation": "adrenaline rush",
+      "collocationVi": "cảm giác phấn khích tột độ, cơn phấn khích dâng trào",
+      "en": "Skydiving gives you an adrenaline rush.",
+      "vi": "Nhảy dù cho bạn cảm giác phấn khích tột độ.",
+      "grammar": {
+       "structure": "an adrenaline rush",
+       "points": [
+        "give + người + vật",
+        "an trước nguyên âm"
+       ]
+      }
+     },
+     {
+      "collocation": "rush of",
+      "collocationVi": "luồng, cơn",
+      "en": "A rush of cold air came in.",
+      "vi": "Một luồng gió lạnh ùa vào.",
+      "grammar": {
+       "structure": "a rush of + danh từ",
+       "points": [
+        "dùng cho gió, nước, cảm xúc",
+        "came in là ùa vào"
+       ]
+      }
+     },
+     {
+      "collocation": "sugar rush",
+      "collocationVi": "cơn hưng phấn vì đường, tăng động vì đường",
+      "en": "The kids are on a sugar rush.",
+      "vi": "Bọn trẻ đang tăng động vì đường.",
+      "grammar": {
+       "structure": "a sugar rush",
+       "points": [
+        "be on + a sugar rush",
+        "are vì kids số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "What a rush! là câu reo lên sau trò cảm giác mạnh."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "surge",
+      "nuance": "sự dâng trào",
+      "en": "She felt a surge of pride.",
+      "vi": "Cô ấy cảm thấy niềm tự hào dâng trào."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi cảm thấy cơn giận dâng lên.",
+      "hint": "feel a, of anger, quá khứ",
+      "sampleAnswer": "I felt a rush of anger.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chơi tàu lượn thật phấn khích.",
+      "hint": "the roller coaster, such a, quá khứ",
+      "sampleAnswer": "The roller coaster was such a rush.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Một luồng nước tràn vào hầm.",
+      "hint": "a, of water, fill the basement, quá khứ",
+      "sampleAnswer": "A rush of water filled the basement.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "rushes",
+   "rushed",
+   "rushing"
+  ]
+ },
+ {
+  "id": 1629,
+  "word": "coordination",
+  "ipa": "koʊɔrdəˈneɪʃən",
+  "level": "C1",
+  "topics": [
+   "Thể thao & sở thích",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm bốn: “koh-or-duh-NAY-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự phối hợp",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Ba đội cứu hộ nhìn chung một tấm bản đồ",
+     "prompt": "Three rescue teams bent over one map"
+    },
+    "examples": [
+     {
+      "collocation": "coordination between",
+      "collocationVi": "sự phối hợp giữa, phối hợp giữa",
+      "en": "We need better coordination between shifts.",
+      "vi": "Chúng tôi cần sự phối hợp giữa các ca tốt hơn.",
+      "grammar": {
+       "structure": "coordination + between + số nhiều",
+       "points": [
+        "better là so sánh hơn",
+        "không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "in coordination with",
+      "collocationVi": "phối hợp với, với sự phối hợp của",
+      "en": "The event was planned in coordination with the city.",
+      "vi": "Sự kiện được lên kế hoạch phối hợp với thành phố.",
+      "grammar": {
+       "structure": "in coordination with + danh từ",
+       "points": [
+        "was planned là được lên kế hoạch",
+        "không có mạo từ"
+       ]
+      }
+     },
+     {
+      "collocation": "lack of coordination",
+      "collocationVi": "thiếu sự phối hợp, sự thiếu phối hợp",
+      "en": "A lack of coordination slowed the rescue.",
+      "vi": "Sự thiếu phối hợp làm chậm cuộc cứu hộ.",
+      "grammar": {
+       "structure": "a lack of coordination",
+       "points": [
+        "slowed thêm ed",
+        "of + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Cooperation là chịu hợp tác. Coordination là sắp cho các phần khớp nhau."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "teamwork",
+      "nuance": "sự phối hợp",
+      "en": "The play took perfect teamwork.",
+      "vi": "Pha bóng đó cần sự phối hợp hoàn hảo."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Dự án cần nhiều sự phối hợp.",
+      "hint": "the project, a lot of, hiện tại đơn",
+      "sampleAnswer": "The project needs a lot of coordination.",
+      "alsoCorrect": [
+       "The project takes a lot of coordination."
+      ]
+     },
+     {
+      "promptVi": "Sự phối hợp rất tốt.",
+      "hint": "the, excellent, quá khứ",
+      "sampleAnswer": "The coordination was excellent.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ai chịu trách nhiệm phối hợp?",
+      "hint": "who, in charge of, hiện tại",
+      "sampleAnswer": "Who's in charge of coordination?",
+      "alsoCorrect": [
+       "Who is in charge of coordination?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự khéo léo, phối hợp động tác",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người tung hứng năm quả cam trên xe đạp một bánh",
+     "prompt": "A juggler with five oranges on a unicycle"
+    },
+    "examples": [
+     {
+      "collocation": "hand-eye coordination",
+      "collocationVi": "phối hợp tay mắt, khả năng phối hợp tay mắt",
+      "en": "Tennis builds hand-eye coordination.",
+      "vi": "Quần vợt rèn khả năng phối hợp tay mắt.",
+      "grammar": {
+       "structure": "hand-eye coordination",
+       "points": [
+        "builds thêm s",
+        "không có mạo từ"
+       ]
+      }
+     },
+     {
+      "collocation": "no coordination",
+      "collocationVi": "không khéo léo chút nào, vụng về",
+      "en": "I can't dance, I have no coordination.",
+      "vi": "Tôi không nhảy được, tôi vụng về lắm.",
+      "grammar": {
+       "structure": "have + no coordination",
+       "points": [
+        "hay dùng để tự trêu mình",
+        "can't + V"
+       ]
+      }
+     },
+     {
+      "collocation": "improve your coordination",
+      "collocationVi": "cải thiện sự khéo léo, cải thiện khả năng phối hợp động tác",
+      "en": "Yoga can improve your coordination.",
+      "vi": "Yoga có thể cải thiện khả năng phối hợp động tác.",
+      "grammar": {
+       "structure": "improve + sở hữu + coordination",
+       "points": [
+        "can + V",
+        "your là của bạn"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Người khéo léo thì coordinated, người vụng thì uncoordinated."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "agility",
+      "nuance": "sự nhanh nhẹn",
+      "en": "Goats climb with amazing agility.",
+      "vi": "Dê leo trèo với sự nhanh nhẹn đáng kinh ngạc."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "clumsiness",
+      "nuance": "sự vụng về",
+      "en": "His clumsiness is famous.",
+      "vi": "Sự vụng về của anh ấy thì nổi tiếng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Rượu ảnh hưởng đến khả năng phối hợp.",
+      "hint": "alcohol, affect, hiện tại đơn",
+      "sampleAnswer": "Alcohol affects coordination.",
+      "alsoCorrect": [
+       "Alcohol affects your coordination."
+      ]
+     },
+     {
+      "promptVi": "Nhảy đòi hỏi sự khéo léo.",
+      "hint": "dancing, take, hiện tại đơn",
+      "sampleAnswer": "Dancing takes coordination.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy có khả năng phối hợp tuyệt vời.",
+      "hint": "great, hiện tại đơn",
+      "sampleAnswer": "She has great coordination.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "coordinate",
+    "partOfSpeech": "động từ",
+    "meaningVi": "phối hợp"
+   },
+   {
+    "word": "coordinated",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "khéo léo, nhịp nhàng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1630,
+  "word": "coordinator",
+  "ipa": "koʊˈɔrdəneɪtɝ",
+  "level": "C1",
+  "topics": [
+   "Gia đình & quan hệ",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “koh-OR-duh-nay-ter”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người điều phối",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đeo tai nghe cầm bảng kẹp chỉ đường cho đội hậu cần",
+     "prompt": "A headset-wearing person with a clipboard directing a crew"
+    },
+    "examples": [
+     {
+      "collocation": "event coordinator",
+      "collocationVi": "người điều phối sự kiện",
+      "en": "Ask the event coordinator about parking.",
+      "vi": "Hỏi người điều phối sự kiện về chỗ đậu xe nhé.",
+      "grammar": {
+       "structure": "an event coordinator",
+       "points": [
+        "ask + người + about",
+        "an trước nguyên âm"
+       ]
+      }
+     },
+     {
+      "collocation": "volunteer coordinator",
+      "collocationVi": "điều phối viên tình nguyện, người điều phối tình nguyện viên",
+      "en": "She's the volunteer coordinator at the shelter.",
+      "vi": "Cô ấy là người điều phối tình nguyện viên ở trạm cứu hộ.",
+      "grammar": {
+       "structure": "the volunteer coordinator",
+       "points": [
+        "at + nơi làm",
+        "she's là she is"
+       ]
+      }
+     },
+     {
+      "collocation": "project coordinator",
+      "collocationVi": "người điều phối dự án, điều phối viên dự án",
+      "en": "They're hiring a project coordinator.",
+      "vi": "Họ đang tuyển một điều phối viên dự án.",
+      "grammar": {
+       "structure": "a project coordinator",
+       "points": [
+        "they're là they are",
+        "hire là tuyển"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Manager có quyền quyết định. Coordinator lo cho mọi việc khớp nhau."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "organizer",
+      "nuance": "người tổ chức",
+      "en": "The organizer lost the guest list.",
+      "vi": "Người tổ chức làm mất danh sách khách."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Anh ấy là điều phối viên của chúng tôi.",
+      "hint": "our, hiện tại",
+      "sampleAnswer": "He's our coordinator.",
+      "alsoCorrect": [
+       "He is our coordinator."
+      ]
+     },
+     {
+      "promptVi": "Người điều phối đổi lịch.",
+      "hint": "the, change the schedule, quá khứ",
+      "sampleAnswer": "The coordinator changed the schedule.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mỗi đội có một điều phối viên.",
+      "hint": "each team, hiện tại đơn",
+      "sampleAnswer": "Each team has a coordinator.",
+      "alsoCorrect": [
+       "Every team has a coordinator."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "coordinate",
+    "partOfSpeech": "động từ",
+    "meaningVi": "phối hợp"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "coordinators"
+  ]
+ }
+]

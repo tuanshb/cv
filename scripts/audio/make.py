@@ -33,6 +33,16 @@ RESPELL = "--respell" in sys.argv
 # và tính từ close /s/, read hiện tại và quá khứ. Thêm mẫu mới thì chạy
 # make.py với --respell để đọc lại những câu khớp mẫu trong bài đã có giọng.
 SPOKEN = [
+    # Giờ, năm và số điện thoại: bộ đọc nói "eight zero zero", "one thousand eight hundred ninety"
+    (r"\b(\d{1,2}):00\b", r"\1 o'clock"),
+    (r"\b(\d{1,2}):(\d\d)\b", r"\1 \2"),
+    (r"\b911\b", "nine one one"),
+    (r"\bextension 204\b", "extension two oh four"),
+    (r"\b(1\d)60s\b", r"\1 sixties"),
+    (r"\b(1\d)70s\b", r"\1 seventies"),
+    (r"\b(1\d)0([1-9])\b", r"\1 oh \2"),
+    (r"\b(1[1-9])([1-9]\d)\b", r"\1 \2"),
+    (r"\b20([2-9]\d)\b", r"20 \1"),
     # Chữ có hai cách đọc trong Vocab 5000 (dò bằng bộ phiên âm của Kokoro)
     (r"^live$", "liv"),
     (r"\b(grandparents|Lions|Turtles) live\b", r"\1 liv"),
@@ -94,11 +104,15 @@ SPOKEN = [
     (r"\bSlowly increase\b", "Slowly in crease"),
     (r"\b(Risk|users|Stress) increases\b", r"\1 in creases"),
     (r"\bYou read it in a day\b", "You red it in a day"),
+    (r"\bShe read the whole\b", "She red the whole"),
     (r"24/7", "twenty-four seven"),
     (r"\bmovie/game\b", "movie, or a game"),
     (r"\bsomething/somebody\b", "something, or somebody"),
     (r" vs\.? ", " versus "),
     (r"\bis A ", "is eigh "),
+    (r"^A trumps B$", "eigh trumps bee"),
+    (r"\bsh\*t\b", "shit"),
+    (r"(?i)\bchees(y|ier|iest)\b", r"cheez\1"),
     (r"\bof A and", "of eigh and"),
     (r"(?i)\bclose (?=down|the |your |her |his |my |it)", "cloze "),
     (r"\bAm I close\?", "Am I cloce?"),
@@ -143,13 +157,53 @@ SPOKEN = [
     (r"(?i)\blive(s?) (on|off)\b(?! (?:TV|air|stage))", r"liv\1 \2"),
     (r"(?i)\babuse (?=the |your |my |a |animals|painkillers)", "abuze "),
     (r"^number \+ ", ""),
+    (r"\b(She|He|newscaster) read (?=one\b|the\b)", r"\1 red "),
+    (r"\b(never|that I) read it\b", r"\1 red it"),
+    (r"\b(banks|park|would|will) close (?=early|at\b|soon)", r"\1 cloze "),
 ]
+
+# Chữ mà bộ đọc tự phiên âm sai so với từ điển CMU: sửa thẳng trên phiên âm, bỏ qua dấu trọng âm khi so.
+PHONEMES = [
+    ("bɑːɹɹɪstɚ", "bɚɹˈiːstə"),
+    ("bɑːɹɹɪstə", "bɚɹˈiːstə"),
+    ("ɛseɪtʃeɪtʃeɪtʃ", "ʃː"),
+    ("ɛseɪtʃeɪtʃ", "ʃː"),
+    ("ɹæpʌnzəl", "ɹəpˈʌnzəl"),
+    ("pɹətɛstɚz", "pɹˈoʊtɛstɚz"),
+    ("pɑːɹtɪsɪpəl", "pˈɑːɹtɪsˌɪpəl"),
+    ("ɹᵻhæb", "ɹˈiːhæb"),
+    ("mɑːɹkiːɾɚ", "mˌɑːɹkɪɾɚ"),
+    ("ʌndɚwɛɹ", "ˈʌndɚwˌɛɹ"),
+    ("ʌndɚteɪkɚ", "ˈʌndɚtˌeɪkɚ"),
+    ("ɪntɚɹʌpt", "ˌɪntɚɹˈʌpt"),
+    ("ɪntəfɪɹ", "ˌɪntɚfˈɪɹ"),
+    ("kʌbəd", "kˈʌbɚd"),
+    ("pɪkæsoʊ", "pɪkˈɑːsoʊ"),
+    ("sælsə", "sˈɑːlsə"),
+    ("kæfeɪ", "kæfˈeɪ"),
+    ("tuːpeɪ", "tuːpˈeɪ"),
+    ("θæŋksɡɪvɪŋ", "θˌæŋksɡˈɪvɪŋ"),
+    ("mʌltɪplaɪ", "mˈʌltɪplˌaɪ"),
+    ("sɪɾi pɜːmɪts", "sˈɪɾi pɚmˈɪts"),
+    ("wɪl diːkɹiːs", "wɪl dɪkɹˈiːs"),
+    ("ɐn ædvəkeɪt", "ɐn ˈædvəkət"),
+    ("ædvəkʌt", "ˈædvəkət"),
+    ("stɹɔŋ ædvəkeɪt", "stɹˈɔŋ ˈædvəkət"),
+    ("ɐ duːplᵻkeɪt", "ɐ dˈuːplɪkət"),
+]
+PHONEMES = [("[ˈˌ]?".join(["", *sound]), fixed) for sound, fixed in PHONEMES]
 
 
 def spoken(text: str) -> str:
     for pattern, sound in SPOKEN:
         text = re.sub(pattern, sound, text)
     return text
+
+
+def fix(phonemes: str) -> str:
+    for pattern, sound in PHONEMES:
+        phonemes = re.sub(pattern, sound, phonemes)
+    return phonemes
 
 
 def read_pack(path: Path) -> dict[str, bytes]:
@@ -182,6 +236,8 @@ def load(models: str) -> None:
     options.intra_op_num_threads = 1
     session = ort.InferenceSession(f"{models}/kokoro-v1.0.int8.onnx", options)
     kokoro = Kokoro.from_session(session, f"{models}/voices-v1.0.bin")
+    phonemize = kokoro.tokenizer.phonemize
+    kokoro.tokenizer.phonemize = lambda *args, **options: fix(phonemize(*args, **options))
 
 
 def say(text: str, voice: str) -> bytes:

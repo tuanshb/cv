@@ -129,6 +129,7 @@ SPOKEN = [
     (r"(?i)\blive(s?) and breathe", r"liv\1 and breathe"),
     (r"^close up$", "cloze up"),
     (r"^tear (?=down$|apart$|off$|away$|into$|up$)", "tare "),
+    (r"(?i)\btear(s?) (?=around\b|through\b)", r"tare\1 "),
     (r"\bmirror tears me\b", "mirror tares me"),
     (r"(?i)\buse (?=this|the |a |your |my |up|it up|them |water)", "yooze "),
     (r"(?i)\buses\b", "yoozes"),

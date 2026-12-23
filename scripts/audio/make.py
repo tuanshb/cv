@@ -33,6 +33,27 @@ RESPELL = "--respell" in sys.argv
 # và tính từ close /s/, read hiện tại và quá khứ. Thêm mẫu mới thì chạy
 # make.py với --respell để đọc lại những câu khớp mẫu trong bài đã có giọng.
 SPOKEN = [
+    # Chữ có hai cách đọc trong Vocab 5000 (dò bằng bộ phiên âm của Kokoro)
+    (r"^live$", "liv"),
+    (r"\b(grandparents|Lions|Turtles) live\b", r"\1 liv"),
+    (r"\bex-husband lives\b", "ex-husband livs"),
+    (r"\bTear the paper\b", "Tare the paper"),
+    (r"\bUse (?=[a-z])", "Yooze "),
+    (r"\b(Farmers|bulbs) use\b", r"\1 yooze"),
+    (r"\b(She|He|newscaster) read (?=the (letter|headlines))", r"\1 red "),
+    (r"\bI read (?=an article|the entire book|a big chunk|standing up)", "I red "),
+    (r"\bnever read it\b", "never red it"),
+    (r"\b(strong|best|an|devil's) advocate\b", r"\1 advocut"),
+    (r"\bneed advocates\b", "need advocuts"),
+    (r"\bstories conflict\b", "stories conflikt"),
+    (r"\b(essay|author|trim|jacket|voice) contrasts\b", r"\1 con trasts"),
+    (r"\band contrast the\b", "and con trast the"),
+    (r"\b(I'm|felt|looks) content\b", r"\1 contennt"),
+    (r"\bExperts estimate\b", "Experts estimait"),
+    (r"\bapplying to graduate school\b", "applying to graduit school"),
+    (r"\ba duplicate of\b", "a dooplikit of"),
+    (r"\bpermits street\b", "permitts street"),
+    (r"\bSeparate the\b", "Sepparayt the"),
     (r"24/7", "twenty-four seven"),
     (r"\bmovie/game\b", "movie, or a game"),
     (r"\bsomething/somebody\b", "something, or somebody"),

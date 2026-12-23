@@ -258,7 +258,7 @@ const viWords = new Set(
     .split('\n')
     .map((w) => toneless(w.split('/')[0] ?? '')),
 )
-for (const w of ['phượt', 'trừu', 'ing', 'ừm', 'nguôi', 'ngoai', 'cược', 'cún', 'nghía', 'điềm', 'sạc', 'xịn', 'tàm', 'ê-kíp', 'mẩu', 'rôn', 'sô-cô-la']) viWords.add(toneless(w))
+for (const w of ['phượt', 'trừu', 'ing', 'ừm', 'nguôi', 'ngoai', 'cược', 'cún', 'nghía', 'điềm', 'sạc', 'xịn', 'tàm', 'ê-kíp', 'mẩu', 'rôn', 'sô-cô-la', 'catalô', 'ắc-quy']) viWords.add(toneless(w))
 
 /** "hoà" và "hòa" đều đúng: đưa dấu thanh về cuối để so như nhau. */
 function toneless(word: string): string {
@@ -458,10 +458,24 @@ export function findRepeats(lessons: { id: number; sentences: Sentence[] }[]): F
       .filter((s) => !s.at.startsWith('hội thoại'))
       .map((s) => ({ id: l.id, ...s, key: fold(s.en), words: new Set(words(s.en)) })),
   )
-  const byWord = Map.groupBy(all, (s) => s.words.size)
-  for (const a of all)
+  // Hai câu giống từ 75% phải có chung ít nhất một trong các từ hiếm nhất của câu ngắn hơn,
+  // nên chỉ so với các câu chứa những từ đó thay vì so mọi cặp.
+  const byWord = new Map<string, number[]>()
+  all.forEach((s, i) => {
+    for (const w of s.words) {
+      const list = byWord.get(w)
+      if (list) list.push(i)
+      else byWord.set(w, [i])
+    }
+  })
+  const at = (w: string) => byWord.get(w) ?? []
+  for (const a of all) {
+    const rare = [...a.words].sort((x, y) => at(x).length - at(y).length).slice(0, a.words.size - Math.ceil(a.words.size * 0.75) + 1)
+    const near = [...new Set(rare.flatMap(at))].sort((x, y) => x - y)
     for (let size = a.words.size; size <= a.words.size + 2; size++)
-      for (const b of byWord.get(size) ?? []) {
+      for (const i of near) {
+        const b = all[i]
+        if (b?.words.size !== size) continue
         if (a.id === b.id || (size === a.words.size && a.id > b.id)) continue
         const same = a.key === b.key
         if (!same && a.words.size < 5) continue
@@ -475,6 +489,7 @@ export function findRepeats(lessons: { id: number; sentences: Sentence[] }[]): F
             message: `${same ? 'trùng' : 'gần giống'} giữa #${a.id} và #${b.id}: "${a.en}" / "${b.en}"`,
           })
       }
+  }
   return found
 }
 

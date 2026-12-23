@@ -7,5 +7,6 @@ export default defineConfig({
   // Đường dẫn tương đối để cùng một bản build chạy được trên Cloudflare Pages lẫn GitHub Pages.
   base: './',
   plugins: [react(), tailwindcss(), serviceWorker()],
-  test: { include: ['tests/**/*.test.ts'] },
+  // Vài bài kiểm tra quét toàn bộ bài học, máy bận có thể vượt mức mặc định 5 giây.
+  test: { include: ['tests/**/*.test.ts'], testTimeout: 30_000 },
 })

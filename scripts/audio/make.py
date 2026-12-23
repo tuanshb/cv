@@ -33,6 +33,10 @@ RESPELL = "--respell" in sys.argv
 # và tính từ close /s/, read hiện tại và quá khứ. Thêm mẫu mới thì chạy
 # make.py với --respell để đọc lại những câu khớp mẫu trong bài đã có giọng.
 SPOKEN = [
+    (r"\bstamp/stomp\b", "stamp or stomp"),
+    (r"\b2fer", "twofer"),
+    # Tính từ minute (nhỏ li ti) đọc khác danh từ minute (phút)
+    (r"(?i)\bminute (?=amount|crack|details?\b|flaw|differences)", "my newt "),
     # Giờ, năm và số điện thoại: bộ đọc nói "eight zero zero", "one thousand eight hundred ninety"
     (r"\b(\d{1,2}):00\b", r"\1 o'clock"),
     (r"\b(\d{1,2}):(\d\d)\b", r"\1 \2"),
@@ -117,7 +121,7 @@ SPOKEN = [
     (r"\bsh\*t\b", "shit"),
     (r"(?i)\bchees(y|ier|iest)\b", r"cheez\1"),
     (r"\bof A and", "of eigh and"),
-    (r"(?i)\bclose (?=down|the |your |her |his |my |it)", "cloze "),
+    (r"(?i)(?<!so )\bclose (?=down|the |your |her |his |my |it|this |that |our )", "cloze "),
     (r"\bAm I close\?", "Am I cloce?"),
     (r"(?i)\bexcuse me\b", "excuze me"),
     (r"\bexcuse the\b", "excuze the"),
@@ -126,6 +130,7 @@ SPOKEN = [
     (r"(?i)\blive(s?) and breathe", r"liv\1 and breathe"),
     (r"^close up$", "cloze up"),
     (r"^tear (?=down$|apart$|off$|away$|into$|up$)", "tare "),
+    (r"(?i)\btear(s?) (?=around\b|through\b)", r"tare\1 "),
     (r"\bmirror tears me\b", "mirror tares me"),
     (r"(?i)\buse (?=this|the |a |your |my |up|it up|them |water)", "yooze "),
     (r"(?i)\buses\b", "yoozes"),
@@ -184,6 +189,9 @@ PHONEMES = [
     ("pɪkæsoʊ", "pɪkˈɑːsoʊ"),
     ("sælsə", "sˈɑːlsə"),
     ("kæfeɪ", "kæfˈeɪ"),
+    ("bʌfeɪ", "bəfˈeɪ"),
+    ("bʌfɪts", "bəfˈeɪz"),
+    ("bʌfɪt", "bəfˈeɪ"),
     ("tuːpeɪ", "tuːpˈeɪ"),
     ("θæŋksɡɪvɪŋ", "θˌæŋksɡˈɪvɪŋ"),
     ("mʌltɪplaɪ", "mˈʌltɪplˌaɪ"),
@@ -193,6 +201,12 @@ PHONEMES = [
     ("ædvəkʌt", "ˈædvəkət"),
     ("stɹɔŋ ædvəkeɪt", "stɹˈɔŋ ˈædvəkət"),
     ("ɐ duːplᵻkeɪt", "ɐ dˈuːplɪkət"),
+    ("ɐmɛɹɪkɑːnə", "ɐmˌɛɹɪkˈænə"),
+    ("nɔːsɪəs", "nˈɔːʃəs"),
+    ("θɪŋɡɐmædʒɪɡ", "θˈɪŋəmədʒˌɪɡ"),
+    ("baʊdʒi", "bˈuːʒi"),
+    ("kæfkiːsk", "kˌɑːfkəˈɛsk"),
+    ("huːbɹɪs", "hjˈuːbɹɪs"),
 ]
 PHONEMES = [("[ˈˌ]?".join(["", *sound]), fixed) for sound, fixed in PHONEMES]
 

@@ -1,0 +1,2770 @@
+[
+ {
+  "id": 1323,
+  "phrase": "give a wide berth",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Nói về người khác",
+   "Xin lỗi, cãi nhau, làm hoà"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ɡɪv ə waɪd bərθ/",
+   "ipaTokens": [
+    {
+     "word": "give",
+     "ipa": "ɡɪv"
+    },
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "wide",
+     "ipa": "waɪd"
+    },
+    {
+     "word": "berth",
+     "ipa": "bərθ"
+    }
+   ],
+   "stressNote": "Nhấn vào wide và berth."
+  },
+  "meanings": [
+   {
+    "vi": "Tránh xa, giữ khoảng cách an toàn",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Thấy con chó gầm gừ, đi vòng hẳn sang vỉa hè bên kia.",
+   "usagePatterns": [
+    {
+     "pattern": "give + ai, cái gì + a wide berth",
+     "note": "Tránh cho xa.",
+     "example": {
+      "en": "I give that dog a wide berth.",
+      "vi": "Tôi tránh con chó đó cho xa.",
+      "grammar": {
+       "structure": "Hiện tại đơn, give + tân ngữ + vật",
+       "points": [
+        "dog: con chó",
+        "wide: rộng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "give a wide berth to + ai, cái gì",
+     "note": "Tránh xa ai.",
+     "example": {
+      "en": "Ships give a wide berth to the rocks.",
+      "vi": "Tàu bè tránh xa bãi đá.",
+      "grammar": {
+       "structure": "Hiện tại đơn, to + danh từ",
+       "points": [
+        "ships: tàu",
+        "rocks: bãi đá"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Từ hàng hải: chừa khoảng nước rộng cho tàu khác."
+   ],
+   "commonMistakes": [
+    "Viết “a wide birth”. Birth là sự ra đời. Đúng: berth."
+   ],
+   "contrasts": [
+    {
+     "phrase": "a berth",
+     "difference": "A berth cũng là giường tầng trên tàu."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "steer clear of",
+     "nuance": "Tránh xa."
+    },
+    {
+     "phrase": "keep your distance from",
+     "nuance": "Giữ khoảng cách với."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "get close to",
+     "nuance": "Lại gần."
+    },
+    {
+     "phrase": "cozy up to",
+     "nuance": "Làm thân với."
+    }
+   ],
+   "collocations": [
+    "give him a wide berth",
+    "give it a wide berth",
+    "give the area a wide berth"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "a wide berth"
+   ],
+   "grammarNote": "Chia ở give: gives, gave, given. Tân ngữ đứng sau give."
+  },
+  "examples": [
+   {
+    "en": "Everyone gives Grandma a wide berth on bingo night.",
+    "vi": "Đêm chơi bingo ai cũng tránh xa bà.",
+    "grammar": {
+     "structure": "Hiện tại đơn, on + thời gian",
+     "points": [
+      "grandma: bà",
+      "night: buổi tối"
+     ]
+    }
+   },
+   {
+    "en": "I gave the salad a wide berth, and it still found me.",
+    "vi": "Tôi tránh xa đĩa rau trộn, mà nó vẫn tìm ra tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hai mệnh đề nối bằng and",
+     "points": [
+      "salad: rau trộn",
+      "found: đã tìm thấy"
+     ]
+    }
+   },
+   {
+    "en": "The sharks gave the swimming lawyer a wide berth out of respect.",
+    "vi": "Bầy cá mập tránh xa ông luật sư đang bơi vì nể.",
+    "grammar": {
+     "structure": "Quá khứ đơn, out of + danh từ",
+     "points": [
+      "sharks: cá mập",
+      "lawyer: luật sư"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Give the swan a wide berth, because he remembers your car.",
+    "vi": "Tránh con thiên nga xa ra, vì nó nhớ xe của bạn.",
+    "grammar": {
+     "structure": "Câu mệnh lệnh, because + mệnh đề",
+     "points": [
+      "swan: thiên nga",
+      "car: xe hơi"
+     ]
+    }
+   },
+   {
+    "en": "The ghost gives our toddler a wide berth after last Tuesday.",
+    "vi": "Con ma tránh xa đứa nhỏ nhà tôi sau vụ thứ ba tuần rồi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, after + danh từ",
+     "points": [
+      "toddler: trẻ mới biết đi",
+      "Tuesday: thứ ba"
+     ]
+    }
+   },
+   {
+    "en": "Should I give your uncle a wide berth, or does he only bite on holidays?",
+    "vi": "Tôi có nên tránh xa chú bạn, hay chú chỉ cắn vào ngày lễ?",
+    "grammar": {
+     "structure": "Câu hỏi với should, or + câu hỏi",
+     "points": [
+      "uncle: chú",
+      "holidays: ngày lễ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Give the boss a wide berth today.",
+      "vi": "Hôm nay tránh xa sếp ra nha."
+     },
+     {
+      "speaker": "B",
+      "en": "Bad mood?",
+      "vi": "Tâm trạng xấu hả?"
+     },
+     {
+      "speaker": "A",
+      "en": "He growled at the printer.",
+      "vi": "Ông ấy gầm gừ với cái máy in."
+     },
+     {
+      "speaker": "B",
+      "en": "Did the printer growl back?",
+      "vi": "Cái máy in có gầm lại không?"
+     }
+    ],
+    "grammar": {
+     "structure": "Trong văn phòng",
+     "points": [
+      "printer: máy in",
+      "growled: đã gầm gừ"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Drivers should stay far away from cyclists.",
+     "hint": "Dùng Drivers should give cyclists.",
+     "sampleAnswer": "Drivers should give cyclists a wide berth."
+    },
+    {
+     "prompt": "Since the argument, she has avoided him.",
+     "hint": "Dùng Since the argument, she has given him.",
+     "sampleAnswer": "Since the argument, she has given him a wide berth."
+    },
+    {
+     "prompt": "Stay well away from the wet paint.",
+     "hint": "Dùng Give the wet paint.",
+     "sampleAnswer": "Give the wet paint a wide berth."
+    }
+   ],
+   "sampleSentences": [
+    "We gave the protest a wide berth and took another street.",
+    "Give a wide berth to anyone selling miracle pills."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1324,
+  "phrase": "painstaking",
+  "level": "C",
+  "type": "other",
+  "situations": [
+   "Công việc & học tập",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈpeɪnˌsteɪkɪŋ/",
+   "ipaTokens": [
+    {
+     "word": "painstaking",
+     "ipa": "ˈpeɪnˌsteɪkɪŋ"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của painstaking."
+  },
+  "meanings": [
+   {
+    "vi": "Tỉ mỉ, kỳ công, cực kỳ cẩn thận",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Nhíp gắp từng mảnh nhỏ, ghép cả năm mới xong bức tranh.",
+   "usagePatterns": [
+    {
+     "pattern": "painstaking + work, research",
+     "note": "Công việc kỳ công.",
+     "example": {
+      "en": "It took years of painstaking work.",
+      "vi": "Phải mất nhiều năm làm việc tỉ mỉ.",
+      "grammar": {
+       "structure": "Quá khứ đơn, take + thời gian",
+       "points": [
+        "years: nhiều năm",
+        "work: công việc"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "in painstaking detail",
+     "note": "Tỉ mỉ từng chi tiết.",
+     "example": {
+      "en": "He described the trip in painstaking detail.",
+      "vi": "Anh ấy tả chuyến đi tỉ mỉ từng chi tiết.",
+      "grammar": {
+       "structure": "Quá khứ đơn, in + danh từ",
+       "points": [
+        "trip: chuyến đi",
+        "detail: chi tiết"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Khen sự kiên nhẫn. Trang trọng hơn careful."
+   ],
+   "commonMistakes": [
+    "Tách thành “pain staking”. Viết liền: painstaking."
+   ],
+   "contrasts": [
+    {
+     "phrase": "pain",
+     "difference": "Pain là cơn đau. Từ này gốc là take pains, chịu khó."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "meticulous",
+     "nuance": "Tỉ mỉ."
+    },
+    {
+     "phrase": "thorough",
+     "nuance": "Kỹ lưỡng."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "careless",
+     "nuance": "Cẩu thả."
+    },
+    {
+     "phrase": "slapdash",
+     "nuance": "Qua loa."
+    }
+   ],
+   "collocations": [
+    "painstaking work",
+    "painstaking research",
+    "in painstaking detail",
+    "a slow, painstaking process"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "painstakingly"
+   ],
+   "grammarNote": "Tính từ, hay đứng trước danh từ. Trạng từ: painstakingly."
+  },
+  "examples": [
+   {
+    "en": "After painstaking research, scientists confirmed that cats don't care.",
+    "vi": "Sau nghiên cứu kỳ công, các nhà khoa học xác nhận mèo không quan tâm.",
+    "grammar": {
+     "structure": "Quá khứ đơn, that + mệnh đề",
+     "points": [
+      "scientists: nhà khoa học",
+      "care: quan tâm"
+     ]
+    }
+   },
+   {
+    "en": "My uncle built a painstaking model of his own couch.",
+    "vi": "Chú tôi dựng một mô hình tỉ mỉ của chính cái sofa nhà chú.",
+    "grammar": {
+     "structure": "Quá khứ đơn, of + danh từ",
+     "points": [
+      "model: mô hình",
+      "couch: ghế sofa"
+     ]
+    }
+   },
+   {
+    "en": "With painstaking care, the raccoon arranged our garbage by color.",
+    "vi": "Hết sức cẩn thận, con gấu mèo xếp rác nhà tôi theo màu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, with + danh từ",
+     "points": [
+      "raccoon: gấu mèo",
+      "garbage: rác"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad's painstaking plan had forty steps, and step one was a nap.",
+    "vi": "Kế hoạch kỳ công của bố có bốn mươi bước, và bước một là ngủ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, sở hữu cách",
+     "points": [
+      "plan: kế hoạch",
+      "steps: bước"
+     ]
+    }
+   },
+   {
+    "en": "She told us about her toe in painstaking detail, with a map.",
+    "vi": "Cô ấy kể về ngón chân của mình tỉ mỉ từng chút, kèm bản đồ.",
+    "grammar": {
+     "structure": "Quá khứ đơn, tell + người + about",
+     "points": [
+      "toe: ngón chân",
+      "map: bản đồ"
+     ]
+    }
+   },
+   {
+    "en": "Is this painstaking art, or did the soup explode?",
+    "vi": "Đây là nghệ thuật kỳ công, hay nồi súp nổ?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "art: nghệ thuật",
+      "soup: súp"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Three months of painstaking work!",
+      "vi": "Ba tháng làm tỉ mỉ đó!"
+     },
+     {
+      "speaker": "B",
+      "en": "It's a lovely puzzle.",
+      "vi": "Bức ghép đẹp ghê."
+     },
+     {
+      "speaker": "A",
+      "en": "One piece is missing.",
+      "vi": "Thiếu một mảnh."
+     },
+     {
+      "speaker": "B",
+      "en": "Funny story about the vacuum.",
+      "vi": "Chuyện cái máy hút bụi buồn cười lắm."
+     }
+    ],
+    "grammar": {
+     "structure": "Phòng khách",
+     "points": [
+      "puzzle: tranh ghép hình",
+      "vacuum: máy hút bụi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "Restoring the painting needed great care and patience.",
+     "hint": "Dùng Restoring the painting was.",
+     "sampleAnswer": "Restoring the painting was painstaking work."
+    },
+    {
+     "prompt": "The report covers every tiny point very carefully.",
+     "hint": "Dùng The report covers every point in, detail.",
+     "sampleAnswer": "The report covers every point in painstaking detail."
+    },
+    {
+     "prompt": "Detectives did a slow and careful search.",
+     "hint": "Dùng Detectives did a, search.",
+     "sampleAnswer": "Detectives did a painstaking search."
+    }
+   ],
+   "sampleSentences": [
+    "Each doll is the result of painstaking craftsmanship.",
+    "The painstaking process took almost six years."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1325,
+  "phrase": "ho-hum...",
+  "level": "C",
+  "type": "other",
+  "situations": [
+   "Cảm xúc & phản ứng"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/hoʊ hʌm/",
+   "ipaTokens": [
+    {
+     "word": "ho",
+     "ipa": "hoʊ"
+    },
+    {
+     "word": "hum",
+     "ipa": "hʌm"
+    }
+   ],
+   "stressNote": "Kéo dài cả hai từ, giọng đều đều."
+  },
+  "meanings": [
+   {
+    "vi": "Chán thật, lại thế nữa rồi",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Nhàm chán, nhạt nhẽo, tầm thường",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Xem xong không nhớ nổi cảnh nào.",
+   "usagePatterns": [
+    {
+     "pattern": "ho-hum, another + danh từ",
+     "note": "Chán, lại một.",
+     "example": {
+      "en": "Ho-hum, another rainy Monday.",
+      "vi": "Chán thật, lại một thứ hai mưa gió.",
+      "grammar": {
+       "structure": "Cụm danh từ làm câu, tính từ trước danh từ",
+       "points": [
+        "rainy: có mưa",
+        "Monday: thứ hai"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a ho-hum + danh từ",
+     "note": "Nhạt nhẽo.",
+     "example": {
+      "en": "It was a ho-hum movie.",
+      "vi": "Phim đó nhạt nhẽo.",
+      "grammar": {
+       "structure": "Quá khứ đơn với be, tính từ trước danh từ",
+       "points": [
+        "movie: bộ phim",
+        "was: đã là"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Thán từ, hay nói mỉa hoặc giả vờ chán.",
+    "Tính từ, hay gặp trong bài phê bình."
+   ],
+   "commonMistakes": [
+    "Viết liền “hohum”. Cần gạch nối: ho-hum."
+   ],
+   "contrasts": [
+    {
+     "phrase": "humdrum",
+     "difference": "Humdrum cũng là đều đều, tẻ nhạt."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "same old, same old",
+     "nuance": "Vẫn như cũ."
+    },
+    {
+     "phrase": "dull",
+     "nuance": "Tẻ nhạt."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "wow",
+     "nuance": "Ồ, tuyệt quá."
+    },
+    {
+     "phrase": "thrilling",
+     "nuance": "Hồi hộp, gay cấn."
+    }
+   ],
+   "collocations": [
+    "ho-hum, another day",
+    "a ho-hum performance",
+    "a ho-hum season",
+    "pretty ho-hum"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Thán từ đứng đầu câu, hoặc tính từ trước danh từ."
+  },
+  "examples": [
+   {
+    "en": "Ho-hum, the neighbors are dueling again.",
+    "vi": "Chán thật, hàng xóm lại đấu kiếm nữa rồi.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, trạng từ again",
+     "points": [
+      "neighbors: hàng xóm",
+      "again: lại nữa"
+     ]
+    }
+   },
+   {
+    "en": "The volcano was a bit ho-hum until lunch.",
+    "vi": "Ngọn núi lửa hơi nhạt nhẽo cho tới bữa trưa.",
+    "grammar": {
+     "structure": "Quá khứ đơn với be, until + danh từ",
+     "points": [
+      "volcano: núi lửa",
+      "lunch: bữa trưa"
+     ]
+    }
+   },
+   {
+    "en": "Ho-hum, said the king, and he fell off his third elephant.",
+    "vi": "Chán thật, nhà vua nói, rồi té khỏi con voi thứ ba.",
+    "grammar": {
+     "structure": "Quá khứ đơn, đảo ngữ với said",
+     "points": [
+      "king: nhà vua",
+      "elephant: con voi"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "My ho-hum sandwich got a better review than my wedding.",
+    "vi": "Cái bánh mì kẹp nhạt nhẽo của tôi được khen hơn đám cưới tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, so sánh hơn",
+     "points": [
+      "sandwich: bánh mì kẹp",
+      "wedding: đám cưới"
+     ]
+    }
+   },
+   {
+    "en": "Ho-hum, another day, another duck in the bathtub.",
+    "vi": "Chán thật, lại một ngày, lại một con vịt trong bồn tắm.",
+    "grammar": {
+     "structure": "Cụm danh từ làm câu, in + nơi chốn",
+     "points": [
+      "duck: con vịt",
+      "bathtub: bồn tắm"
+     ]
+    }
+   },
+   {
+    "en": "Is my dancing ho-hum, or is the crowd made of statues?",
+    "vi": "Tôi nhảy chán hả, hay khán giả toàn là tượng?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "dancing: nhảy múa",
+      "crowd: đám đông"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Ho-hum. Another dragon.",
+      "vi": "Chán thật. Lại con rồng."
+     },
+     {
+      "speaker": "B",
+      "en": "This is the news, Paul.",
+      "vi": "Đây là thời sự mà, Paul."
+     },
+     {
+      "speaker": "A",
+      "en": "Is it far from here?",
+      "vi": "Có xa đây không?"
+     },
+     {
+      "speaker": "B",
+      "en": "It's holding our remote.",
+      "vi": "Nó đang cầm cái điều khiển nhà mình kìa."
+     }
+    ],
+    "grammar": {
+     "structure": "Xem tivi",
+     "points": [
+      "dragon: con rồng",
+      "remote: điều khiển từ xa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The game was pretty boring.",
+     "hint": "Dùng The game was pretty.",
+     "sampleAnswer": "The game was pretty ho-hum."
+    },
+    {
+     "prompt": "How boring, there's one more meeting today.",
+     "hint": "Dùng một thán từ, rồi another meeting today.",
+     "sampleAnswer": "Ho-hum, another meeting today."
+    },
+    {
+     "prompt": "The food was good, but the service was nothing special.",
+     "hint": "Dùng The food was good, but the service was.",
+     "sampleAnswer": "The food was good, but the service was ho-hum."
+    }
+   ],
+   "sampleSentences": [
+    "Critics gave the show a ho-hum response.",
+    "Ho-hum, he won again."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1326,
+  "phrase": "put a crimp in my plan",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Cố gắng, kế hoạch, giải quyết",
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/pʊt ə krɪmp ɪn maɪ plæn/",
+   "ipaTokens": [
+    {
+     "word": "put",
+     "ipa": "pʊt"
+    },
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "crimp",
+     "ipa": "krɪmp"
+    },
+    {
+     "word": "in",
+     "ipa": "ɪn"
+    },
+    {
+     "word": "my",
+     "ipa": "maɪ"
+    },
+    {
+     "word": "plan",
+     "ipa": "plæn"
+    }
+   ],
+   "stressNote": "Nhấn vào crimp và plan."
+  },
+  "meanings": [
+   {
+    "vi": "Làm cản trở, phá hỏng kế hoạch của tôi",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Ống nước bị gấp một khúc, nước chỉ còn rỉ ra.",
+   "usagePatterns": [
+    {
+     "pattern": "something puts a crimp in my plan",
+     "note": "Điều gì làm hỏng kế hoạch.",
+     "example": {
+      "en": "The rain put a crimp in my plan.",
+      "vi": "Cơn mưa làm hỏng kế hoạch của tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, put + tân ngữ + in",
+       "points": [
+        "rain: cơn mưa",
+        "plan: kế hoạch"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "put a crimp in + budget, style",
+     "note": "Làm khó, gây trở ngại.",
+     "example": {
+      "en": "High rent puts a crimp in our budget.",
+      "vi": "Tiền nhà cao làm ngân sách của tụi tôi eo hẹp.",
+      "grammar": {
+       "structure": "Hiện tại đơn, in + danh từ",
+       "points": [
+        "rent: tiền nhà",
+        "budget: ngân sách"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Gây khó chứ không nhất thiết phá hỏng hoàn toàn."
+   ],
+   "commonMistakes": [
+    "Nói “put a cramp in my plan”. Cramp my style thì đúng, còn đây là crimp."
+   ],
+   "contrasts": [
+    {
+     "phrase": "a cramp",
+     "difference": "A cramp là chuột rút."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "throw a wrench in the works",
+     "nuance": "Làm hỏng việc giữa chừng."
+    },
+    {
+     "phrase": "get in the way of",
+     "nuance": "Cản trở."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "smooth the way for",
+     "nuance": "Dọn đường cho."
+    },
+    {
+     "phrase": "speed things up",
+     "nuance": "Đẩy nhanh mọi việc."
+    }
+   ],
+   "collocations": [
+    "put a crimp in my plan",
+    "put a crimp in the budget",
+    "put a crimp in our weekend"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "puts a crimp in",
+    "put a crimp in",
+    "putting a crimp in"
+   ],
+   "grammarNote": "Put giữ nguyên ở quá khứ. My plan đổi theo ý: our plans, the budget."
+  },
+  "examples": [
+   {
+    "en": "The wedding put a crimp in my plan to stay single.",
+    "vi": "Đám cưới làm hỏng kế hoạch độc thân của tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, plan + to + động từ",
+     "points": [
+      "wedding: đám cưới",
+      "single: độc thân"
+     ]
+    }
+   },
+   {
+    "en": "A locked fridge put a crimp in the raccoon's career.",
+    "vi": "Cái tủ lạnh khoá làm khó sự nghiệp của con gấu mèo.",
+    "grammar": {
+     "structure": "Quá khứ đơn, sở hữu cách",
+     "points": [
+      "fridge: tủ lạnh",
+      "career: sự nghiệp"
+     ]
+    }
+   },
+   {
+    "en": "My broken leg puts a crimp in my plan to be a flamingo.",
+    "vi": "Cái chân gãy gây khó cho kế hoạch làm hồng hạc của tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, plan + to + động từ",
+     "points": [
+      "leg: cái chân",
+      "broken: gãy"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The moat put a crimp in pizza delivery.",
+    "vi": "Cái hào nước làm khó việc giao pizza.",
+    "grammar": {
+     "structure": "Quá khứ đơn, danh từ ghép",
+     "points": [
+      "moat: hào nước",
+      "delivery: giao hàng"
+     ]
+    }
+   },
+   {
+    "en": "Grandma's hearing puts a crimp in our secret plans.",
+    "vi": "Đôi tai thính của bà gây khó cho kế hoạch bí mật của tụi tôi.",
+    "grammar": {
+     "structure": "Hiện tại đơn, in + danh từ",
+     "points": [
+      "hearing: thính giác",
+      "secret: bí mật"
+     ]
+    }
+   },
+   {
+    "en": "Does the ocean put a crimp in our plan to walk to Hawaii?",
+    "vi": "Đại dương có cản trở kế hoạch đi bộ tới Hawaii của mình không?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, plan + to + động từ",
+     "points": [
+      "ocean: đại dương",
+      "walk: đi bộ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The police put a crimp in my plan.",
+      "vi": "Cảnh sát làm hỏng kế hoạch của tôi rồi."
+     },
+     {
+      "speaker": "B",
+      "en": "What plan?",
+      "vi": "Kế hoạch gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "A tunnel to the bakery.",
+      "vi": "Đường hầm tới tiệm bánh."
+     },
+     {
+      "speaker": "B",
+      "en": "You're forty, Neil. Are you a mole?",
+      "vi": "Bạn bốn mươi tuổi rồi, Neil. Bạn là chuột chũi hả?"
+     }
+    ],
+    "grammar": {
+     "structure": "Trên điện thoại",
+     "points": [
+      "tunnel: đường hầm",
+      "mole: chuột chũi"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The snowstorm made our vacation difficult.",
+     "hint": "Dùng The snowstorm, our vacation.",
+     "sampleAnswer": "The snowstorm put a crimp in our vacation."
+    },
+    {
+     "prompt": "My back pain is making it hard for me to follow my plan.",
+     "hint": "Dùng My back pain is putting, my plan.",
+     "sampleAnswer": "My back pain is putting a crimp in my plan."
+    },
+    {
+     "prompt": "New taxes could hurt the company's growth.",
+     "hint": "Dùng New taxes could, the company's growth.",
+     "sampleAnswer": "New taxes could put a crimp in the company's growth."
+    }
+   ],
+   "sampleSentences": [
+    "The flight delay put a crimp in our honeymoon.",
+    "Don't let one bad day put a crimp in your plan."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1327,
+  "phrase": "bougie",
+  "level": "C",
+  "type": "slang",
+  "situations": [
+   "Nói về người khác",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈbuʒi/",
+   "ipaTokens": [
+    {
+     "word": "bougie",
+     "ipa": "ˈbuʒi"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của bougie."
+  },
+  "meanings": [
+   {
+    "vi": "Sang chảnh, đua đòi, thích xa xỉ",
+    "register": "tiếng lóng",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Nước lọc thường không uống, phải là chai nước từ núi tuyết.",
+   "usagePatterns": [
+    {
+     "pattern": "be bougie",
+     "note": "Sang chảnh.",
+     "example": {
+      "en": "My sister is so bougie.",
+      "vi": "Chị tôi sang chảnh lắm.",
+      "grammar": {
+       "structure": "Hiện tại đơn với be, so + tính từ",
+       "points": [
+        "sister: chị, em gái",
+        "so: rất"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "a bougie + place, taste",
+     "note": "Chỗ, gu sang chảnh.",
+     "example": {
+      "en": "We ate at a bougie diner.",
+      "vi": "Tụi tôi ăn ở một quán ăn sang chảnh.",
+      "grammar": {
+       "structure": "Quá khứ đơn, at + nơi chốn",
+       "points": [
+        "ate: đã ăn",
+        "at: ở"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Từ bourgeois. Chọc vui bạn bè, hoặc chê nhẹ."
+   ],
+   "commonMistakes": [
+    "Viết “boogie”. Boogie là nhảy theo nhạc."
+   ],
+   "contrasts": [
+    {
+     "phrase": "boogie",
+     "difference": "Boogie là nhảy nhót, viết gần giống."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "fancy",
+     "nuance": "Sang trọng."
+    },
+    {
+     "phrase": "high-maintenance",
+     "nuance": "Đòi hỏi, khó chiều."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "down-to-earth",
+     "nuance": "Bình dị."
+    },
+    {
+     "phrase": "low-key",
+     "nuance": "Giản dị, kín đáo."
+    }
+   ],
+   "collocations": [
+    "so bougie",
+    "a bougie brunch",
+    "bougie taste",
+    "feeling bougie"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Tính từ, đứng trước danh từ hoặc sau be."
+  },
+  "examples": [
+   {
+    "en": "Our bougie dog drinks sparkling water and barks in French.",
+    "vi": "Con chó sang chảnh nhà tôi uống nước có ga và sủa tiếng Pháp.",
+    "grammar": {
+     "structure": "Hiện tại đơn, hai động từ nối bằng and",
+     "points": [
+      "dog: con chó",
+      "water: nước"
+     ]
+    }
+   },
+   {
+    "en": "I felt bougie because my toast had a leaf on it.",
+    "vi": "Tôi thấy mình sang chảnh vì miếng bánh mì nướng có một chiếc lá.",
+    "grammar": {
+     "structure": "Quá khứ đơn, because + mệnh đề",
+     "points": [
+      "toast: bánh mì nướng",
+      "leaf: chiếc lá"
+     ]
+    }
+   },
+   {
+    "en": "The bougie vampire sends the blood back if it's too warm.",
+    "vi": "Con ma cà rồng sang chảnh trả lại ly máu nếu hơi ấm quá.",
+    "grammar": {
+     "structure": "Hiện tại đơn, câu điều kiện với if",
+     "points": [
+      "vampire: ma cà rồng",
+      "warm: ấm"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandpa turned bougie and now irons his fishing hat.",
+    "vi": "Ông trở nên sang chảnh và giờ ủi cả cái nón đi câu.",
+    "grammar": {
+     "structure": "Quá khứ đơn, hiện tại đơn",
+     "points": [
+      "fishing: câu cá",
+      "hat: cái nón"
+     ]
+    }
+   },
+   {
+    "en": "My bougie candle smells like a lake that went to college.",
+    "vi": "Cây nến sang chảnh của tôi có mùi như cái hồ từng đi học đại học.",
+    "grammar": {
+     "structure": "Hiện tại đơn, mệnh đề quan hệ that",
+     "points": [
+      "candle: cây nến",
+      "lake: hồ"
+     ]
+    }
+   },
+   {
+    "en": "Are you bougie, or do your crackers really need a passport?",
+    "vi": "Bạn sang chảnh, hay bánh quy giòn của bạn cần hộ chiếu thật?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "crackers: bánh quy giòn",
+      "passport: hộ chiếu"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai bạn cùng phòng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "You bought truffle cheese? So bougie!",
+      "vi": "Bạn mua phô mai nấm truffle hả? Sang chảnh ghê!"
+     },
+     {
+      "speaker": "B",
+      "en": "It was on sale.",
+      "vi": "Đồ giảm giá mà."
+     },
+     {
+      "speaker": "A",
+      "en": "You put it on instant noodles.",
+      "vi": "Bạn bỏ nó lên mì gói kìa."
+     },
+     {
+      "speaker": "B",
+      "en": "Bougie noodles, thank you.",
+      "vi": "Mì sang chảnh, cảm ơn."
+     }
+    ],
+    "grammar": {
+     "structure": "Trong bếp",
+     "points": [
+      "cheese: phô mai",
+      "truffle: nấm truffle"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She only stays at expensive, trendy hotels.",
+     "hint": "Dùng She has, taste in hotels.",
+     "sampleAnswer": "She has bougie taste in hotels."
+    },
+    {
+     "prompt": "This gym has towels that smell like flowers. How fancy.",
+     "hint": "Dùng This gym is so.",
+     "sampleAnswer": "This gym is so bougie."
+    },
+    {
+     "prompt": "We went to a fancy, overpriced brunch.",
+     "hint": "Dùng We went to a, brunch.",
+     "sampleAnswer": "We went to a bougie brunch."
+    }
+   ],
+   "sampleSentences": [
+    "Don't get bougie on me, we're having hot dogs.",
+    "He traded his old truck for something bougie."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1328,
+  "phrase": "run ragged",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Công việc & học tập",
+   "Sức khoẻ, ngoại hình, ngủ nghỉ"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/rən ˈræɡəd/",
+   "ipaTokens": [
+    {
+     "word": "run",
+     "ipa": "rən"
+    },
+    {
+     "word": "ragged",
+     "ipa": "ˈræɡəd"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của ragged."
+  },
+  "meanings": [
+   {
+    "vi": "Vắt kiệt sức, làm mệt bở hơi tai",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Chạy hết chỗ này tới chỗ kia, tối về nằm vật ra.",
+   "usagePatterns": [
+    {
+     "pattern": "run + ai + ragged",
+     "note": "Làm ai mệt phờ.",
+     "example": {
+      "en": "The twins run me ragged.",
+      "vi": "Cặp sinh đôi làm tôi mệt bở hơi tai.",
+      "grammar": {
+       "structure": "Hiện tại đơn, tân ngữ + tính từ",
+       "points": [
+        "twins: cặp sinh đôi",
+        "run: làm cho"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "run yourself ragged",
+     "note": "Tự làm mình kiệt sức.",
+     "example": {
+      "en": "Don't run yourself ragged.",
+      "vi": "Đừng làm mình kiệt sức.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh phủ định, đại từ phản thân",
+       "points": [
+        "yourself: chính bạn",
+        "ragged: tả tơi"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Do việc nhiều, con cái, khách khứa. Hay than vui."
+   ],
+   "commonMistakes": [
+    "Nói “run me rugged”. Rugged là gồ ghề. Đúng: ragged."
+   ],
+   "contrasts": [
+    {
+     "phrase": "ragged",
+     "difference": "Ragged còn là rách rưới, đọc hai âm."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "wear out",
+     "nuance": "Làm kiệt sức."
+    },
+    {
+     "phrase": "work to the bone",
+     "nuance": "Làm việc tới gầy mòn."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "give a rest",
+     "nuance": "Cho nghỉ."
+    },
+    {
+     "phrase": "take it easy",
+     "nuance": "Thong thả."
+    }
+   ],
+   "collocations": [
+    "run me ragged",
+    "run yourself ragged",
+    "run the staff ragged",
+    "run ragged by the kids"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "runs me ragged",
+    "run me ragged",
+    "ran me ragged",
+    "run yourself ragged",
+    "running us ragged",
+    "run them ragged",
+    "runs us ragged",
+    "ran himself ragged",
+    "running myself ragged",
+    "ran the whole team ragged",
+    "runs the guards ragged",
+    "running her ragged",
+    "running you ragged"
+   ],
+   "grammarNote": "Tân ngữ đứng giữa run và ragged. Bị động: be run ragged."
+  },
+  "examples": [
+   {
+    "en": "My goldfish runs me ragged with his demands.",
+    "vi": "Con cá vàng làm tôi mệt bở hơi tai vì mấy đòi hỏi của nó.",
+    "grammar": {
+     "structure": "Hiện tại đơn, with + danh từ",
+     "points": [
+      "goldfish: cá vàng",
+      "demands: đòi hỏi"
+     ]
+    }
+   },
+   {
+    "en": "Santa's elves are run ragged in December and invisible in June.",
+    "vi": "Yêu tinh của ông già Noel mệt phờ vào tháng mười hai và mất tăm vào tháng sáu.",
+    "grammar": {
+     "structure": "Câu bị động, in + tháng",
+     "points": [
+      "December: tháng mười hai",
+      "June: tháng sáu"
+     ]
+    }
+   },
+   {
+    "en": "One small goose runs the guards ragged at the museum.",
+    "vi": "Một con ngỗng nhỏ làm đám bảo vệ ở viện bảo tàng mệt lử.",
+    "grammar": {
+     "structure": "Hiện tại đơn, tân ngữ + tính từ",
+     "points": [
+      "guards: bảo vệ",
+      "museum: viện bảo tàng"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Dad ran himself ragged looking for the glasses on his face.",
+    "vi": "Bố mệt bở hơi tai đi tìm cặp kính đang nằm trên mặt.",
+    "grammar": {
+     "structure": "Quá khứ đơn, V-ing chỉ hành động đi kèm",
+     "points": [
+      "glasses: mắt kính",
+      "face: khuôn mặt"
+     ]
+    }
+   },
+   {
+    "en": "I'm running myself ragged, and the robot vacuum is on vacation.",
+    "vi": "Tôi chạy mệt bở hơi tai, còn con robot hút bụi thì đi nghỉ mát.",
+    "grammar": {
+     "structure": "Hiện tại tiếp diễn, đại từ phản thân",
+     "points": [
+      "vacuum: máy hút bụi",
+      "vacation: kỳ nghỉ"
+     ]
+    }
+   },
+   {
+    "en": "Is the baby running you ragged, or is that your normal hair?",
+    "vi": "Em bé làm bạn mệt phờ, hay tóc bạn bình thường vẫn vậy?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại tiếp diễn, or + câu hỏi",
+     "points": [
+      "baby: em bé",
+      "hair: tóc"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "The new puppy ran me ragged.",
+      "vi": "Con chó con mới về làm tôi mệt bở hơi tai."
+     },
+     {
+      "speaker": "B",
+      "en": "What did you do all day?",
+      "vi": "Cả ngày bạn làm gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "Stairs. He throws the ball now.",
+      "vi": "Chạy cầu thang. Giờ nó là đứa ném banh."
+     },
+     {
+      "speaker": "B",
+      "en": "And you bring it back?",
+      "vi": "Rồi bạn đi nhặt về hả?"
+     }
+    ],
+    "grammar": {
+     "structure": "Ở quán cà phê",
+     "points": [
+      "puppy: chó con",
+      "stairs: cầu thang"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The kids exhaust their babysitter every Friday.",
+     "hint": "Dùng The kids are always, her.",
+     "sampleAnswer": "The kids are always running her ragged."
+    },
+    {
+     "prompt": "The holiday season exhausts the store workers.",
+     "hint": "Dùng The holiday season, them.",
+     "sampleAnswer": "The holiday season can run them ragged."
+    },
+    {
+     "prompt": "This job tires us out completely.",
+     "hint": "Dùng This job, us.",
+     "sampleAnswer": "This job runs us ragged."
+    }
+   ],
+   "sampleSentences": [
+    "The nurses are run ragged during flu season.",
+    "The new coach ran the whole team ragged."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1329,
+  "phrase": "elbow grease",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Việc hằng ngày, nhà cửa, đồ vật",
+   "Cố gắng, kế hoạch, giải quyết"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈɛlˌboʊ ɡris/",
+   "ipaTokens": [
+    {
+     "word": "elbow",
+     "ipa": "ˈɛlˌboʊ"
+    },
+    {
+     "word": "grease",
+     "ipa": "ɡris"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của elbow."
+  },
+  "meanings": [
+   {
+    "vi": "Mồ hôi công sức, sức lao động bỏ ra",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tay kỳ cọ cái nồi cháy, càng chà càng sáng.",
+   "usagePatterns": [
+    {
+     "pattern": "use some elbow grease",
+     "note": "Bỏ công chà mạnh.",
+     "example": {
+      "en": "Use some elbow grease on that pan.",
+      "vi": "Chà cái chảo đó mạnh tay vô.",
+      "grammar": {
+       "structure": "Câu mệnh lệnh, on + danh từ",
+       "points": [
+        "pan: cái chảo",
+        "use: dùng"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "with a little elbow grease",
+     "note": "Chịu khó bỏ chút sức.",
+     "example": {
+      "en": "It will shine with a little elbow grease.",
+      "vi": "Chịu khó chà chút là nó sáng bóng.",
+      "grammar": {
+       "structure": "Tương lai với will, with + danh từ",
+       "points": [
+        "shine: sáng bóng",
+        "little: một chút"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Vui, thân mật. Hay nói về dọn dẹp, sửa nhà."
+   ],
+   "commonMistakes": [
+    "Nói “an elbow grease”. Không đếm được: some elbow grease."
+   ],
+   "contrasts": [
+    {
+     "phrase": "grease",
+     "difference": "Grease là dầu mỡ thật."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "hard work",
+     "nuance": "Lao động vất vả."
+    },
+    {
+     "phrase": "sweat",
+     "nuance": "Mồ hôi công sức."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a shortcut",
+     "nuance": "Đường tắt."
+    },
+    {
+     "phrase": "a lazy fix",
+     "nuance": "Cách sửa qua loa."
+    }
+   ],
+   "collocations": [
+    "some elbow grease",
+    "a little elbow grease",
+    "put some elbow grease into it",
+    "good old-fashioned elbow grease"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Danh từ không đếm được. Không thêm s."
+  },
+  "examples": [
+   {
+    "en": "Dad went to the store to buy elbow grease and came back with cheese.",
+    "vi": "Bố ra tiệm mua mỡ khuỷu tay và về nhà với phô mai.",
+    "grammar": {
+     "structure": "Quá khứ đơn, to + động từ chỉ mục đích",
+     "points": [
+      "store: cửa hàng",
+      "cheese: phô mai"
+     ]
+    }
+   },
+   {
+    "en": "With enough elbow grease, any window becomes a hole.",
+    "vi": "Chà đủ mạnh thì cửa sổ nào cũng thành cái lỗ.",
+    "grammar": {
+     "structure": "Hiện tại đơn, enough + danh từ",
+     "points": [
+      "window: cửa sổ",
+      "hole: cái lỗ"
+     ]
+    }
+   },
+   {
+    "en": "The octopus has eight arms and no elbow grease.",
+    "vi": "Con bạch tuộc có tám cánh tay mà không có chút công sức nào.",
+    "grammar": {
+     "structure": "Hiện tại đơn, no + danh từ",
+     "points": [
+      "octopus: bạch tuộc",
+      "arms: cánh tay"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Grandma put so much elbow grease into the pot that it's now a plate.",
+    "vi": "Bà chà cái nồi mạnh tới mức giờ nó thành cái đĩa.",
+    "grammar": {
+     "structure": "So much + danh từ + that",
+     "points": [
+      "pot: cái nồi",
+      "plate: cái đĩa"
+     ]
+    }
+   },
+   {
+    "en": "This castle was built with elbow grease and very little math.",
+    "vi": "Lâu đài này xây bằng mồ hôi công sức và rất ít toán.",
+    "grammar": {
+     "structure": "Câu bị động quá khứ, with + danh từ",
+     "points": [
+      "castle: lâu đài",
+      "math: toán"
+     ]
+    }
+   },
+   {
+    "en": "Does this need elbow grease, or a priest?",
+    "vi": "Cái này cần chà mạnh, hay cần cha xứ?",
+    "grammar": {
+     "structure": "Câu hỏi hiện tại đơn, or + danh từ",
+     "points": [
+      "need: cần",
+      "priest: linh mục"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Mẹ và con trai",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Put some elbow grease into it!",
+      "vi": "Bỏ sức chà mạnh vô con!"
+     },
+     {
+      "speaker": "B",
+      "en": "This stain won't move, Mom.",
+      "vi": "Vết này không đi mẹ ơi."
+     },
+     {
+      "speaker": "A",
+      "en": "Scrub harder.",
+      "vi": "Chà mạnh hơn đi."
+     },
+     {
+      "speaker": "B",
+      "en": "It just asked me to stop.",
+      "vi": "Nó vừa kêu con ngừng lại."
+     }
+    ],
+    "grammar": {
+     "structure": "Trong phòng tắm",
+     "points": [
+      "bathtub: bồn tắm",
+      "stain: vết bẩn"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The old car needs a lot of hard work.",
+     "hint": "Dùng The old car needs some.",
+     "sampleAnswer": "The old car needs some elbow grease."
+    },
+    {
+     "prompt": "If you scrub a bit harder, the oven will be clean.",
+     "hint": "Dùng With a little, the oven will be clean.",
+     "sampleAnswer": "With a little elbow grease, the oven will be clean."
+    },
+    {
+     "prompt": "We fixed the porch through hard physical work.",
+     "hint": "Dùng We fixed the porch with paint and.",
+     "sampleAnswer": "We fixed the porch with paint and elbow grease."
+    }
+   ],
+   "sampleSentences": [
+    "No fancy cleaner beats good old elbow grease.",
+    "The house has potential, but it needs elbow grease."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1330,
+  "phrase": "a cakewalk",
+  "level": "C",
+  "type": "idiom",
+  "situations": [
+   "Thành công, thất bại, may rủi"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ə ˈkeɪkˌwɔk/",
+   "ipaTokens": [
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "cakewalk",
+     "ipa": "ˈkeɪkˌwɔk"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của cakewalk."
+  },
+  "meanings": [
+   {
+    "vi": "Việc cực dễ, dễ như ăn cháo",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Đi vài bước nhẹ tênh là đã cầm giải trên tay.",
+   "usagePatterns": [
+    {
+     "pattern": "be a cakewalk",
+     "note": "Dễ ợt.",
+     "example": {
+      "en": "The test was a cakewalk.",
+      "vi": "Bài kiểm tra dễ như ăn cháo.",
+      "grammar": {
+       "structure": "Quá khứ đơn với be",
+       "points": [
+        "test: bài kiểm tra",
+        "was: đã là"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be no cakewalk",
+     "note": "Không dễ chút nào.",
+     "example": {
+      "en": "Raising triplets is no cakewalk.",
+      "vi": "Nuôi con sinh ba đâu có dễ.",
+      "grammar": {
+       "structure": "V-ing làm chủ ngữ, no + danh từ",
+       "points": [
+        "raising: nuôi dạy",
+        "triplets: con sinh ba"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Hay nói về trận đấu, kỳ thi. Gần nghĩa: a piece of cake."
+   ],
+   "commonMistakes": [
+    "Nói “a cake walking”. Dạng đúng: a cakewalk."
+   ],
+   "contrasts": [
+    {
+     "phrase": "a catwalk",
+     "difference": "A catwalk là sàn diễn thời trang."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "a breeze",
+     "nuance": "Việc nhẹ như gió."
+    },
+    {
+     "phrase": "a walk in the park",
+     "nuance": "Dễ như đi dạo."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "an uphill battle",
+     "nuance": "Cuộc chiến gian nan."
+    },
+    {
+     "phrase": "a tall order",
+     "nuance": "Việc khó nhằn."
+    }
+   ],
+   "collocations": [
+    "it was a cakewalk",
+    "no cakewalk",
+    "hardly a cakewalk",
+    "compared to that, this is a cakewalk"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "cakewalk"
+   ],
+   "grammarNote": "Danh từ đếm được. Phủ định hay dùng no cakewalk."
+  },
+  "examples": [
+   {
+    "en": "Marathon training was a cakewalk, because I only opened the emails.",
+    "vi": "Tập chạy đường dài dễ như ăn cháo, vì tôi chỉ mở email.",
+    "grammar": {
+     "structure": "Quá khứ đơn, because + mệnh đề",
+     "points": [
+      "training: tập luyện",
+      "emails: thư điện tử"
+     ]
+    }
+   },
+   {
+    "en": "Bathing a cat is no cakewalk, says the man with no eyebrows.",
+    "vi": "Tắm cho mèo đâu có dễ, người đàn ông không còn lông mày nói.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ, no + danh từ",
+     "points": [
+      "bathing: tắm",
+      "eyebrows: lông mày"
+     ]
+    }
+   },
+   {
+    "en": "The robbery was a cakewalk until the parrot learned our names.",
+    "vi": "Vụ cướp dễ ợt cho tới khi con vẹt học thuộc tên tụi tôi.",
+    "grammar": {
+     "structure": "Quá khứ đơn, until + mệnh đề",
+     "points": [
+      "parrot: con vẹt",
+      "names: tên"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Being king is a cakewalk, except for the chickens.",
+    "vi": "Làm vua dễ như ăn cháo, trừ vụ mấy con gà.",
+    "grammar": {
+     "structure": "V-ing làm chủ ngữ, except for + danh từ",
+     "points": [
+      "king: vua",
+      "chickens: gà"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa calls the stairs a cakewalk and rests on each cake.",
+    "vi": "Ông gọi cầu thang là dễ như ăn bánh và nghỉ ở mỗi cái bánh.",
+    "grammar": {
+     "structure": "Hiện tại đơn, call + tân ngữ + danh từ",
+     "points": [
+      "stairs: cầu thang",
+      "rests: nghỉ"
+     ]
+    }
+   },
+   {
+    "en": "Was the interview a cakewalk, or did you cry in the plant again?",
+    "vi": "Buổi phỏng vấn dễ ợt hả, hay bạn lại khóc trong chậu cây?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "interview: phỏng vấn",
+      "plant: cây cảnh"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai anh em",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Building the crib was a cakewalk.",
+      "vi": "Lắp cái nôi dễ như ăn cháo."
+     },
+     {
+      "speaker": "B",
+      "en": "Why are there twelve screws left?",
+      "vi": "Sao còn dư mười hai con ốc vậy?"
+     },
+     {
+      "speaker": "A",
+      "en": "Those are extra.",
+      "vi": "Đồ dư thôi."
+     },
+     {
+      "speaker": "B",
+      "en": "It's walking away, Tim.",
+      "vi": "Nó đang tự đi mất kìa, Tim."
+     }
+    ],
+    "grammar": {
+     "structure": "Ngoài sân",
+     "points": [
+      "crib: cái nôi",
+      "screws: ốc vít"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The final match was extremely easy for them.",
+     "hint": "Dùng The final match was, for them.",
+     "sampleAnswer": "The final match was a cakewalk for them."
+    },
+    {
+     "prompt": "Learning to fly a helicopter isn't easy.",
+     "hint": "Dùng Learning to fly a helicopter is no.",
+     "sampleAnswer": "Learning to fly a helicopter is no cakewalk."
+    },
+    {
+     "prompt": "After basic training, this job seems really easy.",
+     "hint": "Dùng After basic training, this job seems like.",
+     "sampleAnswer": "After basic training, this job seems like a cakewalk."
+    }
+   ],
+   "sampleSentences": [
+    "The first round was a cakewalk, but the second hurt.",
+    "Nobody said marriage would be a cakewalk."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1331,
+  "phrase": "a mooch",
+  "level": "C",
+  "type": "slang",
+  "situations": [
+   "Nói về người khác",
+   "Tiền bạc"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ə mutʃ/",
+   "ipaTokens": [
+    {
+     "word": "a",
+     "ipa": "ə"
+    },
+    {
+     "word": "mooch",
+     "ipa": "mutʃ"
+    }
+   ],
+   "stressNote": "Nhấn vào mooch."
+  },
+  "meanings": [
+   {
+    "vi": "Kẻ ăn bám, chuyên ăn chực, xin xỏ",
+    "register": "thân mật",
+    "note": null
+   },
+   {
+    "vi": "Đi dạo loanh quanh, ngắm nghía",
+    "register": "thân mật",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Tay đút túi, tạt vào tiệm này ngó, tiệm kia ngó.",
+   "usagePatterns": [
+    {
+     "pattern": "be a mooch",
+     "note": "Kẻ chuyên ăn chực.",
+     "example": {
+      "en": "My roommate is a mooch.",
+      "vi": "Bạn cùng phòng của tôi chuyên ăn chực.",
+      "grammar": {
+       "structure": "Hiện tại đơn với be",
+       "points": [
+        "roommate: bạn cùng phòng",
+        "mooch: kẻ ăn chực"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "mooch something off + ai",
+     "note": "Xin xỏ ai cái gì.",
+     "example": {
+      "en": "He mooched a ride off me.",
+      "vi": "Anh ta xin quá giang xe tôi.",
+      "grammar": {
+       "structure": "Quá khứ đơn, off + đại từ",
+       "points": [
+        "ride: chuyến đi nhờ",
+        "off: từ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "have a mooch around + nơi chốn",
+     "note": "Đi loanh quanh ngắm.",
+     "example": {
+      "en": "We had a mooch around the market.",
+      "vi": "Tụi tôi đi loanh quanh khu chợ.",
+      "grammar": {
+       "structure": "Quá khứ đơn, around + nơi chốn",
+       "points": [
+        "market: chợ",
+        "around: quanh"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Tiếng Mỹ. Nhẹ hơn freeloader, thường là xin đồ lặt vặt.",
+    "Tiếng Anh ở nước Anh, người Mỹ hầu như không dùng."
+   ],
+   "commonMistakes": [
+    "Nói “mooch to me”. Đi với off: mooch off me."
+   ],
+   "contrasts": [
+    {
+     "phrase": "smooch",
+     "difference": "Smooch là hôn hít."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "a freeloader",
+     "nuance": "Kẻ ăn bám."
+    },
+    {
+     "phrase": "a wander",
+     "nuance": "Cuộc đi dạo."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "a giver",
+     "nuance": "Người hay cho."
+    },
+    {
+     "phrase": "a march",
+     "nuance": "Cuộc đi nghiêm, nhanh."
+    }
+   ],
+   "collocations": [
+    "such a mooch",
+    "don't be a mooch",
+    "mooch off your parents",
+    "have a mooch around"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "mooch",
+    "mooches",
+    "mooched",
+    "mooching"
+   ],
+   "grammarNote": "Danh từ đếm được. Động từ: mooch something off someone."
+  },
+  "examples": [
+   {
+    "en": "The seagull is a mooch with a hundred cousins.",
+    "vi": "Con mòng biển là kẻ ăn chực có cả trăm anh em họ.",
+    "grammar": {
+     "structure": "Hiện tại đơn với be, with + danh từ",
+     "points": [
+      "seagull: mòng biển",
+      "cousins: anh em họ"
+     ]
+    }
+   },
+   {
+    "en": "My brother is such a mooch that he borrowed my birthday.",
+    "vi": "Anh tôi ăn chực tới mức mượn luôn ngày sinh nhật của tôi.",
+    "grammar": {
+     "structure": "Such + danh từ + that",
+     "points": [
+      "brother: anh, em trai",
+      "birthday: sinh nhật"
+     ]
+    }
+   },
+   {
+    "en": "On our honeymoon, we had a mooch around a cement factory.",
+    "vi": "Đi tuần trăng mật, tụi tôi dạo loanh quanh một nhà máy xi măng.",
+    "grammar": {
+     "structure": "Quá khứ đơn, around + nơi chốn",
+     "points": [
+      "honeymoon: tuần trăng mật",
+      "factory: nhà máy"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The ghost mooches our electricity and never says thanks.",
+    "vi": "Con ma xài ké điện nhà tôi và không bao giờ cảm ơn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, never + động từ",
+     "points": [
+      "ghost: con ma",
+      "electricity: điện"
+     ]
+    }
+   },
+   {
+    "en": "Even the ants called Uncle Dave a mooch at the picnic.",
+    "vi": "Ngay cả bầy kiến cũng gọi chú Dave là kẻ ăn chực ở buổi dã ngoại.",
+    "grammar": {
+     "structure": "Quá khứ đơn, call + tân ngữ + danh từ",
+     "points": [
+      "ants: con kiến",
+      "picnic: buổi dã ngoại"
+     ]
+    }
+   },
+   {
+    "en": "Is he a mooch, or did he come with the apartment?",
+    "vi": "Anh ta là kẻ ăn bám, hay được tặng kèm căn hộ?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "come: đến",
+      "apartment: căn hộ"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai đồng nghiệp",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "Can I have a few fries?",
+      "vi": "Cho tôi xin vài miếng khoai tây nha?"
+     },
+     {
+      "speaker": "B",
+      "en": "You're such a mooch, Al.",
+      "vi": "Bạn đúng là chuyên ăn chực, Al."
+     },
+     {
+      "speaker": "A",
+      "en": "Just two!",
+      "vi": "Hai miếng thôi!"
+     },
+     {
+      "speaker": "B",
+      "en": "Then why did you bring a fork and a bag?",
+      "vi": "Vậy sao bạn đem theo nĩa với cái túi?"
+     }
+    ],
+    "grammar": {
+     "structure": "Giờ ăn trưa",
+     "points": [
+      "fries: khoai tây chiên",
+      "fork: cái nĩa"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "He never buys lunch and always eats ours.",
+     "hint": "Dùng He's such.",
+     "sampleAnswer": "He's such a mooch."
+    },
+    {
+     "prompt": "She got a free coffee from her coworker by asking.",
+     "hint": "Dùng She, a coffee off her coworker.",
+     "sampleAnswer": "She mooched a coffee off her coworker."
+    },
+    {
+     "prompt": "He lives off his parents at age thirty.",
+     "hint": "Dùng He's still, off his parents at age thirty.",
+     "sampleAnswer": "He's still mooching off his parents at age thirty."
+    }
+   ],
+   "sampleSentences": [
+    "Quit being a mooch and buy your own snacks.",
+    "My neighbor mooches my internet and complains that it's slow."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1332,
+  "phrase": "snubbed",
+  "level": "C",
+  "type": "other",
+  "situations": [
+   "Cảm xúc & phản ứng",
+   "Tình yêu, gia đình, bạn bè"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/snəbd/",
+   "ipaTokens": [
+    {
+     "word": "snubbed",
+     "ipa": "snəbd"
+    }
+   ],
+   "stressNote": "Nhấn vào snubbed."
+  },
+  "meanings": [
+   {
+    "vi": "Bị phớt lờ, hắt hủi, đối xử lạnh nhạt",
+    "register": "trung tính",
+    "note": null
+   },
+   {
+    "vi": "Bị bỏ quên tại các lễ trao giải",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Phim hay nhất năm mà danh sách đề cử không có tên.",
+   "usagePatterns": [
+    {
+     "pattern": "be, feel snubbed",
+     "note": "Bị, thấy bị phớt lờ.",
+     "example": {
+      "en": "I felt snubbed at the party.",
+      "vi": "Tôi thấy bị phớt lờ ở bữa tiệc.",
+      "grammar": {
+       "structure": "Quá khứ đơn, feel + quá khứ phân từ",
+       "points": [
+        "felt: đã cảm thấy",
+        "party: bữa tiệc"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be snubbed by + ai",
+     "note": "Bị ai làm lơ.",
+     "example": {
+      "en": "He was snubbed by his neighbors.",
+      "vi": "Ông ấy bị hàng xóm làm lơ.",
+      "grammar": {
+       "structure": "Bị động quá khứ, by + người",
+       "points": [
+        "neighbors: hàng xóm",
+        "by: bởi"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be snubbed by, at + giải thưởng",
+     "note": "Bị giải thưởng bỏ quên.",
+     "example": {
+      "en": "The film was snubbed by the Oscars.",
+      "vi": "Bộ phim bị giải Oscar bỏ quên.",
+      "grammar": {
+       "structure": "Bị động quá khứ, by + danh từ",
+       "points": [
+        "film: bộ phim",
+        "Oscars: giải Oscar"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Ý là cố tình làm lơ, không phải vô ý.",
+    "Rất hay gặp trên báo mùa trao giải."
+   ],
+   "commonMistakes": [
+    "Viết “snobbed”. Snob là kẻ hợm mình, động từ là snub."
+   ],
+   "contrasts": [
+    {
+     "phrase": "snub-nosed",
+     "difference": "Snub-nosed là có mũi hếch."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "given the cold shoulder",
+     "nuance": "Bị đối xử lạnh nhạt."
+    },
+    {
+     "phrase": "passed over",
+     "nuance": "Bị bỏ qua."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "welcomed with open arms",
+     "nuance": "Được chào đón nồng nhiệt."
+    },
+    {
+     "phrase": "honored",
+     "nuance": "Được vinh danh."
+    }
+   ],
+   "collocations": [
+    "feel snubbed",
+    "snubbed by the Oscars",
+    "snubbed at the awards",
+    "publicly snubbed"
+   ]
+  },
+  "forms": {
+   "variants": [
+    "snub",
+    "snubs",
+    "snubbing"
+   ],
+   "grammarNote": "Quá khứ phân từ của snub, hay đi với be, feel, get."
+  },
+  "examples": [
+   {
+    "en": "I waved at a horse and got snubbed in front of my kids.",
+    "vi": "Tôi vẫy tay chào con ngựa và bị nó làm lơ trước mặt mấy đứa con.",
+    "grammar": {
+     "structure": "Quá khứ đơn, get + quá khứ phân từ",
+     "points": [
+      "horse: con ngựa",
+      "waved: đã vẫy tay"
+     ]
+    }
+   },
+   {
+    "en": "My lasagna was snubbed at the family awards for the tenth year.",
+    "vi": "Món lasagna của tôi bị giải thưởng gia đình bỏ quên năm thứ mười.",
+    "grammar": {
+     "structure": "Bị động quá khứ, số thứ tự",
+     "points": [
+      "family: gia đình",
+      "awards: giải thưởng"
+     ]
+    }
+   },
+   {
+    "en": "The moon feels snubbed whenever people praise the sunset.",
+    "vi": "Mặt trăng thấy tủi mỗi khi người ta khen hoàng hôn.",
+    "grammar": {
+     "structure": "Hiện tại đơn, whenever + mệnh đề",
+     "points": [
+      "moon: mặt trăng",
+      "sunset: hoàng hôn"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "Snubbed by the dolphins, Dad befriended a very old crab.",
+    "vi": "Bị cá heo làm lơ, bố kết bạn với một con cua rất già.",
+    "grammar": {
+     "structure": "Quá khứ phân từ đầu câu, quá khứ đơn",
+     "points": [
+      "dolphins: cá heo",
+      "crab: con cua"
+     ]
+    }
+   },
+   {
+    "en": "Our dog was snubbed for best actor, and he limped home.",
+    "vi": "Con chó nhà tôi bị bỏ quên ở giải nam chính, và nó khập khiễng về nhà.",
+    "grammar": {
+     "structure": "Bị động quá khứ, for + danh từ",
+     "points": [
+      "actor: diễn viên",
+      "home: nhà"
+     ]
+    }
+   },
+   {
+    "en": "Did she snub me, or was that a mannequin?",
+    "vi": "Cô ấy làm lơ tôi, hay đó là ma nơ canh?",
+    "grammar": {
+     "structure": "Câu hỏi quá khứ đơn, or + câu hỏi",
+     "points": [
+      "she: cô ấy",
+      "mannequin: ma nơ canh"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai người bạn",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "I got snubbed by the barista.",
+      "vi": "Tôi bị anh pha chế làm lơ."
+     },
+     {
+      "speaker": "B",
+      "en": "What happened?",
+      "vi": "Có chuyện gì?"
+     },
+     {
+      "speaker": "A",
+      "en": "He wrote Nobody on my cup.",
+      "vi": "Ảnh ghi Không Ai Cả lên ly của tôi."
+     },
+     {
+      "speaker": "B",
+      "en": "What did you say your name was?",
+      "vi": "Lúc đó bạn nói tên gì?"
+     }
+    ],
+    "grammar": {
+     "structure": "Ở quán cà phê",
+     "points": [
+      "barista: nhân viên pha chế",
+      "cup: cái ly"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "She said hello, but he deliberately ignored her.",
+     "hint": "Dùng She said hello, but he.",
+     "sampleAnswer": "She said hello, but he snubbed her."
+    },
+    {
+     "prompt": "The singer didn't get a single nomination.",
+     "hint": "Dùng The singer was, at the awards.",
+     "sampleAnswer": "The singer was snubbed at the awards."
+    },
+    {
+     "prompt": "They didn't invite me, and I was hurt.",
+     "hint": "Dùng They didn't invite me, and I felt.",
+     "sampleAnswer": "They didn't invite me, and I felt snubbed."
+    }
+   ],
+   "sampleSentences": [
+    "Fans were furious when their favorite show was snubbed.",
+    "He felt snubbed when nobody saved him a seat."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1333,
+  "phrase": "flabbergasted",
+  "level": "C",
+  "type": "other",
+  "situations": [
+   "Cảm xúc & phản ứng"
+  ],
+  "alias_ids": [],
+  "pronunciation": {
+   "ipa": "/ˈflæbərˌɡæstɪd/",
+   "ipaTokens": [
+    {
+     "word": "flabbergasted",
+     "ipa": "ˈflæbərˌɡæstɪd"
+    }
+   ],
+   "stressNote": "Nhấn vào âm đầu của flabbergasted."
+  },
+  "meanings": [
+   {
+    "vi": "Kinh ngạc, sững sờ không nói nên lời",
+    "register": "trung tính",
+    "note": null
+   }
+  ],
+  "explanation": {
+   "core": "Miệng há ra, mắt trợn tròn, chữ nào cũng kẹt lại.",
+   "usagePatterns": [
+    {
+     "pattern": "be flabbergasted",
+     "note": "Sững sờ.",
+     "example": {
+      "en": "I was flabbergasted.",
+      "vi": "Tôi sững sờ.",
+      "grammar": {
+       "structure": "Quá khứ đơn với be",
+       "points": [
+        "was: đã",
+        "flabbergasted: sững sờ"
+       ]
+      }
+     }
+    },
+    {
+     "pattern": "be flabbergasted by, at + điều gì",
+     "note": "Kinh ngạc vì.",
+     "example": {
+      "en": "She was flabbergasted by the bill.",
+      "vi": "Cô ấy sững sờ vì cái hoá đơn.",
+      "grammar": {
+       "structure": "Quá khứ đơn, by + danh từ",
+       "points": [
+        "bill: hoá đơn",
+        "by: vì"
+       ]
+      }
+     }
+    }
+   ],
+   "context": null,
+   "nuances": [
+    "Mạnh và vui tai hơn surprised. Dùng cho cả chuyện tốt lẫn xấu."
+   ],
+   "commonMistakes": [
+    "Nói “very flabbergasted”. Dùng absolutely flabbergasted."
+   ],
+   "contrasts": [
+    {
+     "phrase": "flabby",
+     "difference": "Flabby là nhão, chảy xệ."
+    }
+   ],
+   "origin": null
+  },
+  "related": {
+   "synonyms": [
+    {
+     "phrase": "dumbfounded",
+     "nuance": "Sửng sốt không nói nên lời."
+    },
+    {
+     "phrase": "astounded",
+     "nuance": "Kinh ngạc."
+    }
+   ],
+   "antonyms": [
+    {
+     "phrase": "unfazed",
+     "nuance": "Không hề nao núng."
+    },
+    {
+     "phrase": "unimpressed",
+     "nuance": "Không ấn tượng gì."
+    }
+   ],
+   "collocations": [
+    "absolutely flabbergasted",
+    "flabbergasted by the price",
+    "flabbergasted at the news",
+    "completely flabbergasted"
+   ]
+  },
+  "forms": {
+   "variants": [],
+   "grammarNote": "Tính từ, đứng sau be, look, feel. Đi với by hoặc at."
+  },
+  "examples": [
+   {
+    "en": "The magician was flabbergasted when the rabbit pulled him out of a hat.",
+    "vi": "Ảo thuật gia sững sờ khi con thỏ lôi ông ta ra khỏi cái nón.",
+    "grammar": {
+     "structure": "Quá khứ đơn, when + mệnh đề",
+     "points": [
+      "magician: ảo thuật gia",
+      "rabbit: con thỏ"
+     ]
+    }
+   },
+   {
+    "en": "I'm flabbergasted that the plastic plant died.",
+    "vi": "Tôi kinh ngạc vì cái cây nhựa đã chết.",
+    "grammar": {
+     "structure": "Hiện tại đơn, tính từ + that",
+     "points": [
+      "plastic: nhựa",
+      "plant: cây"
+     ]
+    }
+   },
+   {
+    "en": "Grandpa looked flabbergasted, but that's just his passport face.",
+    "vi": "Ông trông sững sờ, nhưng đó chỉ là mặt chụp hộ chiếu của ông.",
+    "grammar": {
+     "structure": "Quá khứ đơn, look + tính từ",
+     "points": [
+      "passport: hộ chiếu",
+      "face: khuôn mặt"
+     ]
+    }
+   }
+  ],
+  "extraExamples": [
+   {
+    "en": "The flabbergasted waiter watched us order soup for the table.",
+    "vi": "Anh phục vụ sững sờ nhìn tụi tôi gọi súp cho cái bàn.",
+    "grammar": {
+     "structure": "Quá khứ đơn, watch + người + động từ",
+     "points": [
+      "waiter: phục vụ",
+      "soup: súp"
+     ]
+    }
+   },
+   {
+    "en": "The fish were flabbergasted by the umbrella.",
+    "vi": "Bầy cá sững sờ vì cái dù.",
+    "grammar": {
+     "structure": "Quá khứ đơn, by + danh từ",
+     "points": [
+      "fish: cá",
+      "umbrella: cái dù"
+     ]
+    }
+   },
+   {
+    "en": "Are you flabbergasted, or is that a yawn?",
+    "vi": "Bạn đang sững sờ, hay đó là cái ngáp?",
+    "grammar": {
+     "structure": "Câu hỏi với be, or + câu hỏi",
+     "points": [
+      "that: đó",
+      "yawn: cái ngáp"
+     ]
+    }
+   }
+  ],
+  "dialogues": [
+   {
+    "context": "Hai vợ chồng",
+    "lines": [
+     {
+      "speaker": "A",
+      "en": "We won the lottery!",
+      "vi": "Mình trúng số rồi!"
+     },
+     {
+      "speaker": "B",
+      "en": "I'm flabbergasted! How much?",
+      "vi": "Em sững sờ luôn! Bao nhiêu?"
+     },
+     {
+      "speaker": "A",
+      "en": "One llama.",
+      "vi": "Một con lạc đà không bướu."
+     },
+     {
+      "speaker": "B",
+      "en": "Read the ticket again, dear.",
+      "vi": "Đọc lại tờ vé số đi anh."
+     }
+    ],
+    "grammar": {
+     "structure": "Trong phòng khách",
+     "points": [
+      "lottery: xổ số",
+      "llama: lạc đà không bướu"
+     ]
+    }
+   }
+  ],
+  "practice": {
+   "rewrite": [
+    {
+     "prompt": "The results completely shocked the doctors.",
+     "hint": "Dùng The doctors were, by the results.",
+     "sampleAnswer": "The doctors were flabbergasted by the results."
+    },
+    {
+     "prompt": "He was so surprised that he couldn't speak.",
+     "hint": "Dùng He was absolutely.",
+     "sampleAnswer": "He was absolutely flabbergasted."
+    },
+    {
+     "prompt": "We were amazed at how rude he was.",
+     "hint": "Dùng We were, at his rudeness.",
+     "sampleAnswer": "We were flabbergasted at his rudeness."
+    }
+   ],
+   "sampleSentences": [
+    "Everyone looked flabbergasted when she quit.",
+    "I'm still flabbergasted that they said yes."
+   ]
+  },
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

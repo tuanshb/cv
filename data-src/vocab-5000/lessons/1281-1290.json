@@ -1,0 +1,1458 @@
+[
+ {
+  "id": 1281,
+  "word": "door",
+  "ipa": "ˈdɔr",
+  "level": "A1",
+  "topics": [
+   "Nhà cửa & sinh hoạt"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “dor”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cửa (ra vào)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cánh cửa xanh lá có vòng hoa và tấm thảm chào mừng",
+     "prompt": "A green door with a wreath and a welcome mat"
+    },
+    "examples": [
+     {
+      "collocation": "answer the door",
+      "collocationVi": "ra mở cửa, mở cửa",
+      "en": "Can you answer the door?",
+      "vi": "Bạn ra mở cửa được không?",
+      "grammar": {
+       "structure": "answer + the door",
+       "points": [
+        "khi có người gõ hoặc bấm chuông",
+        "Can you + V"
+       ]
+      }
+     },
+     {
+      "collocation": "lock the door",
+      "collocationVi": "khóa cửa",
+      "en": "Did you lock the door?",
+      "vi": "Bạn khóa cửa chưa?",
+      "grammar": {
+       "structure": "lock + the door",
+       "points": [
+        "trái lại là unlock",
+        "Did + S + V"
+       ]
+      }
+     },
+     {
+      "collocation": "next door",
+      "collocationVi": "nhà bên cạnh, bên cạnh",
+      "en": "The family next door is moving.",
+      "vi": "Gia đình nhà bên cạnh sắp chuyển đi.",
+      "grammar": {
+       "structure": "next door",
+       "points": [
+        "không cần the",
+        "đứng sau danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "out the door",
+      "collocationVi": "ra khỏi cửa, bước ra khỏi cửa",
+      "en": "I was halfway out the door.",
+      "vi": "Tôi đã ra khỏi cửa được nửa bước.",
+      "grammar": {
+       "structure": "out + the door",
+       "points": [
+        "người Mỹ bỏ of",
+        "halfway là nửa chừng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Có người gõ cửa: Someone's at the door."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "gate",
+      "nuance": "cổng",
+      "en": "Close the gate behind you.",
+      "vi": "Đóng cổng lại sau khi vào nhé."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cửa đang mở.",
+      "hint": "the, open, hiện tại",
+      "sampleAnswer": "The door is open.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ai đó đang gõ cửa.",
+      "hint": "someone, knock on the, hiện tại tiếp diễn",
+      "sampleAnswer": "Someone is knocking on the door.",
+      "alsoCorrect": [
+       "Someone's knocking on the door."
+      ]
+     },
+     {
+      "promptVi": "Giữ cửa giúp tôi với.",
+      "hint": "hold the, please",
+      "sampleAnswer": "Hold the door, please.",
+      "alsoCorrect": [
+       "Please hold the door."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "doors"
+  ]
+ },
+ {
+  "id": 1282,
+  "word": "down",
+  "ipa": "ˈdaʊn",
+  "level": "A1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “down”, vần với town."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "xuống, giảm xuống",
+    "register": "trung tính",
+    "image": {
+     "alt": "Thang cuốn đi xuống, mũi tên to trên biển",
+     "prompt": "A descending escalator with a big arrow sign"
+    },
+    "examples": [
+     {
+      "collocation": "sit down",
+      "collocationVi": "ngồi xuống",
+      "en": "Please sit down.",
+      "vi": "Mời ngồi xuống.",
+      "grammar": {
+       "structure": "sit + down",
+       "points": [
+        "V + down chỉ hướng xuống",
+        "sit là động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "slow down",
+      "collocationVi": "chậm lại, giảm tốc độ",
+      "en": "Slow down, there's a school.",
+      "vi": "Chậm lại, có trường học đấy.",
+      "grammar": {
+       "structure": "slow + down",
+       "points": [
+        "nói về tốc độ",
+        "câu mệnh lệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "prices are down",
+      "collocationVi": "đang giảm, giảm giá",
+      "en": "Gas prices are down.",
+      "vi": "Giá xăng đang giảm.",
+      "grammar": {
+       "structure": "S + be + down",
+       "points": [
+        "be + down là đã giảm",
+        "trái lại là up"
+       ]
+      }
+     },
+     {
+      "collocation": "write down",
+      "collocationVi": "ghi lại, viết ra",
+      "en": "Write down the number.",
+      "vi": "Ghi lại số đó đi.",
+      "grammar": {
+       "structure": "write down + tân ngữ",
+       "points": [
+        "hoặc write it down",
+        "it đứng giữa"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "I'm down là tiếng lóng: tôi tham gia, đồng ý liền."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "up",
+      "nuance": "lên",
+      "en": "Look up at the sky.",
+      "vi": "Nhìn lên trời kìa."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Nhìn xuống đi.",
+      "hint": "look",
+      "sampleAnswer": "Look down.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy ngã xuống cầu thang.",
+      "hint": "fall, the stairs, quá khứ",
+      "sampleAnswer": "She fell down the stairs.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mặt trời lặn lúc sáu giờ.",
+      "hint": "the sun, go, at six, quá khứ",
+      "sampleAnswer": "The sun went down at six.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1283,
+  "word": "dream",
+  "ipa": "ˈdriːm",
+  "level": "A2",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “dreem”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "giấc mơ, ước mơ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người ngủ say, trên đầu là đám mây có con tàu bay",
+     "prompt": "A sleeper under a cloud carrying a flying ship"
+    },
+    "examples": [
+     {
+      "collocation": "have a dream",
+      "collocationVi": "mơ, có một giấc mơ",
+      "en": "I had a weird dream last night.",
+      "vi": "Đêm qua tôi có một giấc mơ kỳ lạ.",
+      "grammar": {
+       "structure": "have + a dream + about",
+       "points": [
+        "had là quá khứ của have",
+        "weird là kỳ lạ"
+       ]
+      }
+     },
+     {
+      "collocation": "dream job",
+      "collocationVi": "công việc mơ ước",
+      "en": "Flying planes is her dream job.",
+      "vi": "Lái máy bay là công việc mơ ước của cô ấy.",
+      "grammar": {
+       "structure": "sở hữu + dream job",
+       "points": [
+        "dream đứng trước danh từ",
+        "V-ing làm chủ ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "a dream come true",
+      "collocationVi": "giấc mơ thành hiện thực, ước mơ thành hiện thực",
+      "en": "This house is a dream come true.",
+      "vi": "Ngôi nhà này là giấc mơ thành hiện thực.",
+      "grammar": {
+       "structure": "a dream come true",
+       "points": [
+        "come giữ nguyên, không chia",
+        "cụm cố định"
+       ]
+      }
+     },
+     {
+      "collocation": "follow your dreams",
+      "collocationVi": "theo đuổi ước mơ",
+      "en": "Mom told me to follow my dreams.",
+      "vi": "Mẹ bảo tôi hãy theo đuổi ước mơ.",
+      "grammar": {
+       "structure": "follow + sở hữu + dreams",
+       "points": [
+        "tell + người + to V",
+        "told là quá khứ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "The American Dream là giấc mơ Mỹ: làm việc chăm sẽ thành công."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "nightmare",
+      "nuance": "ác mộng",
+      "en": "The nightmare felt real.",
+      "vi": "Cơn ác mộng y như thật."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Ước mơ của cô ấy là mở một tiệm bánh.",
+      "hint": "her, to open a bakery, hiện tại",
+      "sampleAnswer": "Her dream is to open a bakery.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó chỉ là một giấc mơ.",
+      "hint": "it was just a",
+      "sampleAnswer": "It was just a dream.",
+      "alsoCorrect": [
+       "It was only a dream."
+      ]
+     },
+     {
+      "promptVi": "Tôi không nhớ được giấc mơ của mình.",
+      "hint": "can't remember my",
+      "sampleAnswer": "I can't remember my dream.",
+      "alsoCorrect": [
+       "I can't remember my dreams."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "mơ thấy, mơ ước",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người tựa cửa sổ xe buýt nhìn mây, mắt lơ đãng",
+     "prompt": "A bus rider gazing at clouds with faraway eyes"
+    },
+    "examples": [
+     {
+      "collocation": "dream about",
+      "collocationVi": "mơ thấy",
+      "en": "I dreamed about you.",
+      "vi": "Tôi mơ thấy bạn.",
+      "grammar": {
+       "structure": "dream + about + danh từ",
+       "points": [
+        "khi ngủ thường dùng about",
+        "dreamed thêm ed"
+       ]
+      }
+     },
+     {
+      "collocation": "dream of",
+      "collocationVi": "mơ ước, ước mơ",
+      "en": "He dreams of owning a ranch.",
+      "vi": "Anh ấy mơ ước có một trang trại.",
+      "grammar": {
+       "structure": "dream + of + V-ing",
+       "points": [
+        "of + V-ing cho mong ước",
+        "dreams thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "wouldn't dream of",
+      "collocationVi": "không đời nào dám, không bao giờ dám",
+      "en": "I wouldn't dream of lying to you.",
+      "vi": "Tôi không đời nào dám nói dối bạn.",
+      "grammar": {
+       "structure": "wouldn't dream of + V-ing",
+       "points": [
+        "nhấn mạnh: không bao giờ",
+        "lying từ lie"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Dream on! là câu trêu: Cứ mơ đi!"
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Con chó đang mơ.",
+      "hint": "the dog, hiện tại tiếp diễn",
+      "sampleAnswer": "The dog is dreaming.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy mơ thấy tuyết.",
+      "hint": "about snow, quá khứ",
+      "sampleAnswer": "He dreamed about snow.",
+      "alsoCorrect": [
+       "He dreamed of snow."
+      ]
+     },
+     {
+      "promptVi": "Tôi luôn mơ ước được làm phi công.",
+      "hint": "always, of being a pilot, quá khứ",
+      "sampleAnswer": "I always dreamed of being a pilot.",
+      "alsoCorrect": [
+       "I've always dreamed of being a pilot."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "dreams",
+   "dreamed",
+   "dreaming"
+  ]
+ },
+ {
+  "id": 1284,
+  "word": "driving",
+  "ipa": "ˈdraɪvɪŋ",
+  "level": "A2",
+  "topics": [
+   "Đi lại & du lịch"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “DRY-ving”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "việc lái xe, cách lái xe",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tay đặt vô lăng, đường dài thẳng tắp trước mặt",
+     "prompt": "Hands on a wheel with a long straight road ahead"
+    },
+    "examples": [
+     {
+      "collocation": "driving test",
+      "collocationVi": "bài thi lái xe, thi bằng lái",
+      "en": "I failed my driving test twice.",
+      "vi": "Tôi trượt bài thi lái xe hai lần.",
+      "grammar": {
+       "structure": "sở hữu + driving test",
+       "points": [
+        "failed thêm ed",
+        "ở Mỹ thi tại DMV"
+       ]
+      }
+     },
+     {
+      "collocation": "driving lessons",
+      "collocationVi": "học lái xe, buổi học lái xe",
+      "en": "She's taking driving lessons.",
+      "vi": "Cô ấy đang học lái xe.",
+      "grammar": {
+       "structure": "take + driving lessons",
+       "points": [
+        "is taking là đang học",
+        "lessons số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "drunk driving",
+      "collocationVi": "lái xe khi say, say rượu lái xe",
+      "en": "Drunk driving kills.",
+      "vi": "Lái xe khi say gây chết người.",
+      "grammar": {
+       "structure": "drunk driving",
+       "points": [
+        "không đếm được",
+        "kills thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Ai lái hôm nay? nói Who's driving?"
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Việc lái xe làm tôi mệt.",
+      "hint": "make me tired, hiện tại đơn",
+      "sampleAnswer": "Driving makes me tired.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cách lái xe của anh ấy làm tôi sợ.",
+      "hint": "his, scare me, hiện tại đơn",
+      "sampleAnswer": "His driving scares me.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi ghét lái xe ban đêm.",
+      "hint": "hate, at night, hiện tại đơn",
+      "sampleAnswer": "I hate driving at night.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thúc đẩy, tạo động lực",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người chèo đầu thuyền giơ tay hô, cả đội chèo theo",
+     "prompt": "A lead rower calling the pace for the crew"
+    },
+    "examples": [
+     {
+      "collocation": "the driving force",
+      "collocationVi": "động lực chính, động lực thúc đẩy",
+      "en": "She was the driving force behind the project.",
+      "vi": "Cô ấy là động lực thúc đẩy đằng sau dự án.",
+      "grammar": {
+       "structure": "the driving force + behind",
+       "points": [
+        "behind + việc",
+        "was là quá khứ của be"
+       ]
+      }
+     },
+     {
+      "collocation": "driving factor",
+      "collocationVi": "yếu tố thúc đẩy, yếu tố chính thúc đẩy",
+      "en": "Cost is the driving factor.",
+      "vi": "Chi phí là yếu tố thúc đẩy chính.",
+      "grammar": {
+       "structure": "the driving factor",
+       "points": [
+        "factor là yếu tố",
+        "is vì số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "driving rain",
+      "collocationVi": "mưa xối xả",
+      "en": "We ran home in the driving rain.",
+      "vi": "Chúng tôi chạy về nhà trong cơn mưa xối xả.",
+      "grammar": {
+       "structure": "driving rain",
+       "points": [
+        "nghĩa riêng: mưa quất mạnh",
+        "ran là quá khứ của run"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Như người cầm lái đưa mọi thứ tiến lên."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "key",
+      "nuance": "then chốt",
+      "en": "Price is the key factor.",
+      "vi": "Giá là yếu tố then chốt."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Sợ hãi là động lực chính.",
+      "hint": "fear, the, force, quá khứ",
+      "sampleAnswer": "Fear was the driving force.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ý tưởng thúc đẩy phía sau nó là gì?",
+      "hint": "what's the, idea behind it",
+      "sampleAnswer": "What's the driving idea behind it?",
+      "alsoCorrect": [
+       "What is the driving idea behind it?"
+      ]
+     },
+     {
+      "promptVi": "Niềm vui là yếu tố thúc đẩy.",
+      "hint": "joy, the, factor, hiện tại",
+      "sampleAnswer": "Joy is the driving factor.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "drive",
+    "partOfSpeech": "động từ",
+    "meaningVi": "lái xe, thúc đẩy"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1285,
+  "word": "commercial",
+  "ipa": "kəˈmɝːʃəl",
+  "level": "B1",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Tin tức & truyền thông"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “kuh-MUR-shul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "quảng cáo (TV, video)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khán giả vào bếp lấy đồ ăn khi tivi chiếu quảng cáo dầu gội",
+     "prompt": "A viewer heading for snacks while a shampoo ad plays"
+    },
+    "examples": [
+     {
+      "collocation": "TV commercial",
+      "collocationVi": "quảng cáo trên tivi, quảng cáo tivi",
+      "en": "He was in a TV commercial.",
+      "vi": "Anh ấy từng đóng quảng cáo trên tivi.",
+      "grammar": {
+       "structure": "a TV commercial",
+       "points": [
+        "be in a commercial là đóng quảng cáo",
+        "was là quá khứ của be"
+       ]
+      }
+     },
+     {
+      "collocation": "during the commercials",
+      "collocationVi": "trong lúc quảng cáo, lúc chiếu quảng cáo",
+      "en": "I'll get snacks during the commercials.",
+      "vi": "Tôi sẽ lấy đồ ăn vặt trong lúc quảng cáo.",
+      "grammar": {
+       "structure": "during + the commercials",
+       "points": [
+        "during + danh từ",
+        "I'll là tôi sẽ"
+       ]
+      }
+     },
+     {
+      "collocation": "skip the commercials",
+      "collocationVi": "bỏ qua quảng cáo, tua qua quảng cáo",
+      "en": "You can skip the commercials.",
+      "vi": "Bạn có thể bỏ qua quảng cáo.",
+      "grammar": {
+       "structure": "skip + the commercials",
+       "points": [
+        "can + V",
+        "thường số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Commercial là đoạn phim quảng cáo. Biển hay bài quảng cáo thì nói ad."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "ad",
+      "nuance": "quảng cáo",
+      "en": "The ad ran for a month.",
+      "vi": "Quảng cáo đó chạy suốt một tháng."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Quảng cáo này hài thật.",
+      "hint": "this, funny, hiện tại",
+      "sampleAnswer": "This commercial is funny.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Có quá nhiều quảng cáo.",
+      "hint": "there are too many",
+      "sampleAnswer": "There are too many commercials.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy viết quảng cáo xe hơi.",
+      "hint": "write car, hiện tại đơn",
+      "sampleAnswer": "She writes car commercials.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thương mại, để kinh doanh",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Dãy cửa hàng tầng trệt dưới tòa nhà văn phòng",
+     "prompt": "A row of storefronts beneath an office block"
+    },
+    "examples": [
+     {
+      "collocation": "commercial property",
+      "collocationVi": "bất động sản thương mại, mặt bằng kinh doanh",
+      "en": "She sells commercial property.",
+      "vi": "Cô ấy bán bất động sản thương mại.",
+      "grammar": {
+       "structure": "commercial property",
+       "points": [
+        "trái lại là residential",
+        "sells thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "commercial flight",
+      "collocationVi": "chuyến bay thương mại",
+      "en": "It was his first commercial flight.",
+      "vi": "Đó là chuyến bay thương mại đầu tiên của anh ấy.",
+      "grammar": {
+       "structure": "a commercial flight",
+       "points": [
+        "chở khách trả tiền",
+        "first đứng trước"
+       ]
+      }
+     },
+     {
+      "collocation": "commercial success",
+      "collocationVi": "thành công về mặt thương mại, thành công thương mại",
+      "en": "The film was a commercial success.",
+      "vi": "Bộ phim là một thành công về mặt thương mại.",
+      "grammar": {
+       "structure": "a commercial success",
+       "points": [
+        "nghĩa: kiếm được nhiều tiền",
+        "was là quá khứ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Commerce là thương mại."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "residential",
+      "nuance": "(thuộc) khu dân cư",
+      "en": "It's a residential street.",
+      "vi": "Đó là một con phố dân cư."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Khu này chỉ dành cho kinh doanh.",
+      "hint": "this area, only, hiện tại",
+      "sampleAnswer": "This area is commercial only.",
+      "alsoCorrect": [
+       "This area is only commercial."
+      ]
+     },
+     {
+      "promptVi": "Họ mua một căn bếp công nghiệp để kinh doanh.",
+      "hint": "buy a, kitchen, quá khứ",
+      "sampleAnswer": "They bought a commercial kitchen.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy là phi công lái máy bay thương mại.",
+      "hint": "a, pilot, hiện tại",
+      "sampleAnswer": "She's a commercial pilot.",
+      "alsoCorrect": [
+       "She is a commercial pilot."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "commerce",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thương mại"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "commercials"
+  ]
+ },
+ {
+  "id": 1286,
+  "word": "communication",
+  "ipa": "kəmjuːnəˈkeɪʃən",
+  "level": "B1",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm tư: “kuh-myoo-nih-KAY-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "giao tiếp, liên lạc",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai người nói chuyện qua hai lon nối sợi dây",
+     "prompt": "Two people talking through tin cans on a string"
+    },
+    "examples": [
+     {
+      "collocation": "good communication",
+      "collocationVi": "giao tiếp tốt",
+      "en": "Good communication saves marriages.",
+      "vi": "Giao tiếp tốt cứu được nhiều cuộc hôn nhân.",
+      "grammar": {
+       "structure": "good communication",
+       "points": [
+        "không có a",
+        "saves thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "communication skills",
+      "collocationVi": "kỹ năng giao tiếp",
+      "en": "The job requires strong communication skills.",
+      "vi": "Công việc đòi hỏi kỹ năng giao tiếp tốt.",
+      "grammar": {
+       "structure": "communication skills",
+       "points": [
+        "strong hay đi với skills",
+        "requires thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "lack of communication",
+      "collocationVi": "thiếu giao tiếp, thiếu liên lạc",
+      "en": "Lack of communication caused the mistake.",
+      "vi": "Thiếu giao tiếp đã gây ra sai sót.",
+      "grammar": {
+       "structure": "lack of + communication",
+       "points": [
+        "of + danh từ",
+        "caused thêm d"
+       ]
+      }
+     },
+     {
+      "collocation": "means of communication",
+      "collocationVi": "phương tiện liên lạc, cách liên lạc",
+      "en": "Letters were their only means of communication.",
+      "vi": "Thư từ là phương tiện liên lạc duy nhất của họ.",
+      "grammar": {
+       "structure": "a means of communication",
+       "points": [
+        "means số ít vẫn có s",
+        "were đi với letters"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Ngành truyền thông ở đại học là communications, có s."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "contact",
+      "nuance": "liên lạc",
+      "en": "We lost contact in 2010.",
+      "vi": "Chúng tôi mất liên lạc năm 2010."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Giao tiếp là chìa khóa.",
+      "hint": "the key, hiện tại",
+      "sampleAnswer": "Communication is the key.",
+      "alsoCorrect": [
+       "Communication is key."
+      ]
+     },
+     {
+      "promptVi": "Liên lạc bị cắt đứt.",
+      "hint": "cut off, bị động, quá khứ",
+      "sampleAnswer": "Communication was cut off.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ cần cải thiện giao tiếp.",
+      "hint": "need to improve their, hiện tại đơn",
+      "sampleAnswer": "They need to improve their communication.",
+      "alsoCorrect": [
+       "They need to improve communication."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "communicate",
+    "partOfSpeech": "động từ",
+    "meaningVi": "giao tiếp"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1287,
+  "word": "numerous",
+  "ipa": "ˈnuːmɝəs",
+  "level": "B2",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “NOO-mer-us”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nhiều, rất nhiều",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Tường treo kín đồng hồ đủ kích cỡ",
+     "prompt": "A wall crowded with clocks of all sizes"
+    },
+    "examples": [
+     {
+      "collocation": "numerous times",
+      "collocationVi": "rất nhiều lần, nhiều lần",
+      "en": "I've warned him numerous times.",
+      "vi": "Tôi đã cảnh báo nó rất nhiều lần.",
+      "grammar": {
+       "structure": "numerous + danh từ số nhiều",
+       "points": [
+        "times là lần",
+        "I've + V3"
+       ]
+      }
+     },
+     {
+      "collocation": "on numerous occasions",
+      "collocationVi": "trong rất nhiều dịp, rất nhiều lần",
+      "en": "They met on numerous occasions.",
+      "vi": "Họ gặp nhau trong rất nhiều dịp.",
+      "grammar": {
+       "structure": "on + numerous occasions",
+       "points": [
+        "trang trọng",
+        "met là quá khứ của meet"
+       ]
+      }
+     },
+     {
+      "collocation": "numerous complaints",
+      "collocationVi": "rất nhiều lời phàn nàn, nhiều đơn khiếu nại",
+      "en": "The hotel got numerous complaints.",
+      "vi": "Khách sạn nhận rất nhiều lời phàn nàn.",
+      "grammar": {
+       "structure": "numerous + complaints",
+       "points": [
+        "got ở đây là nhận",
+        "complaints số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Văn viết. Nói thường ngày dùng many, a lot of."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "countless",
+      "nuance": "vô số",
+      "en": "Countless stars filled the sky.",
+      "vi": "Vô số ngôi sao phủ kín bầu trời."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "few",
+      "nuance": "ít",
+      "en": "Few people know that.",
+      "vi": "Ít người biết điều đó."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cuốn sách có nhiều lỗi.",
+      "hint": "the book, have, errors, hiện tại đơn",
+      "sampleAnswer": "The book has numerous errors.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bà ấy giành được nhiều giải thưởng.",
+      "hint": "win, awards, quá khứ",
+      "sampleAnswer": "She won numerous awards.",
+      "alsoCorrect": [
+       "She has won numerous awards."
+      ]
+     },
+     {
+      "promptVi": "Lý do thì nhiều lắm.",
+      "hint": "the reasons, hiện tại",
+      "sampleAnswer": "The reasons are numerous.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "number",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "số, số lượng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 1288,
+  "word": "obey",
+  "ipa": "oʊˈbeɪ",
+  "level": "B2",
+  "topics": [
+   "Luật pháp & tội phạm",
+   "Gia đình & quan hệ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “oh-BAY”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "vâng lời, tuân theo",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chú chó ngồi ngay ngắn khi chủ giơ một ngón tay",
+     "prompt": "A dog sitting at a raised finger"
+    },
+    "examples": [
+     {
+      "collocation": "obey the law",
+      "collocationVi": "tuân theo luật, tuân theo pháp luật",
+      "en": "Everyone must obey the law.",
+      "vi": "Mọi người phải tuân theo luật.",
+      "grammar": {
+       "structure": "obey + the law",
+       "points": [
+        "must + V",
+        "obey không cần to"
+       ]
+      }
+     },
+     {
+      "collocation": "obey orders",
+      "collocationVi": "tuân lệnh, làm theo lệnh",
+      "en": "Soldiers obey orders.",
+      "vi": "Lính thì phải tuân lệnh.",
+      "grammar": {
+       "structure": "obey + orders",
+       "points": [
+        "orders số nhiều là mệnh lệnh",
+        "hiện tại đơn"
+       ]
+      }
+     },
+     {
+      "collocation": "refuse to obey",
+      "collocationVi": "không chịu vâng lời, từ chối tuân theo",
+      "en": "The horse refused to obey.",
+      "vi": "Con ngựa không chịu vâng lời.",
+      "grammar": {
+       "structure": "refuse to + obey",
+       "points": [
+        "refused thêm d",
+        "to + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Obey người nào thì nói thẳng: obey your parents, không có to."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "follow",
+      "nuance": "làm theo",
+      "en": "Follow the rules.",
+      "vi": "Hãy làm theo nội quy."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "disobey",
+      "nuance": "không vâng lời",
+      "en": "He disobeyed his coach.",
+      "vi": "Cậu ấy không nghe lời huấn luyện viên."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Con chó của tôi chỉ nghe lời vợ tôi.",
+      "hint": "my dog, only, my wife, hiện tại đơn",
+      "sampleAnswer": "My dog only obeys my wife.",
+      "alsoCorrect": [
+       "My dog obeys only my wife."
+      ]
+     },
+     {
+      "promptVi": "Tài xế phải tuân theo biển báo.",
+      "hint": "drivers must, the signs",
+      "sampleAnswer": "Drivers must obey the signs.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bọn trẻ vâng lời ngay lập tức.",
+      "hint": "the kids, at once, quá khứ",
+      "sampleAnswer": "The kids obeyed at once.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "obedient",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "vâng lời"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "obeys",
+   "obeyed",
+   "obeying"
+  ]
+ },
+ {
+  "id": 1289,
+  "word": "collision",
+  "ipa": "kəˈlɪʒən",
+  "level": "C1",
+  "topics": [
+   "Đi lại & du lịch"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “kuh-LIH-zhun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vụ va chạm, sự đâm nhau",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Hai chiếc xe đụng móp mũi giữa ngã tư",
+     "prompt": "Two cars with crumpled noses at an intersection"
+    },
+    "examples": [
+     {
+      "collocation": "head-on collision",
+      "collocationVi": "vụ đâm trực diện, vụ va chạm trực diện",
+      "en": "Two people survived the head-on collision.",
+      "vi": "Hai người sống sót sau vụ đâm trực diện.",
+      "grammar": {
+       "structure": "a head-on collision",
+       "points": [
+        "head-on là đâm đầu vào nhau",
+        "survive không cần giới từ"
+       ]
+      }
+     },
+     {
+      "collocation": "collision with",
+      "collocationVi": "vụ va chạm với, vụ đâm vào",
+      "en": "A collision with a deer broke the headlight.",
+      "vi": "Một vụ va chạm với con nai làm vỡ đèn pha.",
+      "grammar": {
+       "structure": "a collision + with",
+       "points": [
+        "with + vật bị đụng",
+        "broke là quá khứ của break"
+       ]
+      }
+     },
+     {
+      "collocation": "avoid a collision",
+      "collocationVi": "tránh va chạm, tránh vụ va chạm",
+      "en": "He braked to avoid a collision.",
+      "vi": "Anh ấy đạp phanh để tránh va chạm.",
+      "grammar": {
+       "structure": "avoid + a collision",
+       "points": [
+        "to + V chỉ mục đích",
+        "brake là đạp phanh"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "On a collision course là đang trên đà xung đột."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "crash",
+      "nuance": "vụ đâm xe",
+      "en": "The crash closed the road.",
+      "vi": "Vụ đâm xe khiến đường bị đóng."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Vụ va chạm làm hỏng cả hai thuyền.",
+      "hint": "the, damage both boats, quá khứ",
+      "sampleAnswer": "The collision damaged both boats.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Không ai bị thương trong vụ va chạm.",
+      "hint": "nobody, hurt in the, bị động, quá khứ",
+      "sampleAnswer": "Nobody was hurt in the collision.",
+      "alsoCorrect": [
+       "No one was hurt in the collision."
+      ]
+     },
+     {
+      "promptVi": "Có ba vụ va chạm hôm nay.",
+      "hint": "there were three, today",
+      "sampleAnswer": "There were three collisions today.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "collide",
+    "partOfSpeech": "động từ",
+    "meaningVi": "va chạm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "collisions"
+  ]
+ },
+ {
+  "id": 1290,
+  "word": "columnist",
+  "ipa": "ˈkɑːləmnəst",
+  "level": "C1",
+  "topics": [
+   "Tin tức & truyền thông"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KAH-lum-nist”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người viết chuyên mục (báo)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Trang báo có ảnh chân dung nhỏ cạnh cột chữ",
+     "prompt": "A newspaper page with a tiny portrait by a column"
+    },
+    "examples": [
+     {
+      "collocation": "sports columnist",
+      "collocationVi": "người viết chuyên mục thể thao",
+      "en": "He's a sports columnist in Chicago.",
+      "vi": "Anh ấy là người viết chuyên mục thể thao ở Chicago.",
+      "grammar": {
+       "structure": "a sports columnist",
+       "points": [
+        "sports luôn có s",
+        "he's là he is"
+       ]
+      }
+     },
+     {
+      "collocation": "advice columnist",
+      "collocationVi": "người viết mục tư vấn, người viết chuyên mục tư vấn",
+      "en": "She wrote to an advice columnist.",
+      "vi": "Cô ấy viết thư cho người viết mục tư vấn.",
+      "grammar": {
+       "structure": "an advice columnist",
+       "points": [
+        "write to + người",
+        "wrote là quá khứ của write"
+       ]
+      }
+     },
+     {
+      "collocation": "a columnist for",
+      "collocationVi": "người viết chuyên mục cho",
+      "en": "My uncle is a columnist for a local paper.",
+      "vi": "Chú tôi là người viết chuyên mục cho một tờ báo địa phương.",
+      "grammar": {
+       "structure": "a columnist + for + tờ báo",
+       "points": [
+        "for + nơi đăng bài",
+        "paper là tờ báo"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Reporter đưa tin. Columnist viết ý kiến riêng, đăng đều đặn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "writer",
+      "nuance": "người viết, nhà văn",
+      "en": "The writer lives alone.",
+      "vi": "Nhà văn sống một mình."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Người viết chuyên mục đó làm nhiều người giận.",
+      "hint": "the, anger many people, quá khứ",
+      "sampleAnswer": "The columnist angered many people.",
+      "alsoCorrect": [
+       "The columnist angered a lot of people."
+      ]
+     },
+     {
+      "promptVi": "Tôi đọc bài của cô ấy vì cô ấy là cây bút chuyên mục giỏi.",
+      "hint": "read her because she's a great, hiện tại đơn",
+      "sampleAnswer": "I read her because she's a great columnist.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tờ báo thuê hai người viết chuyên mục mới.",
+      "hint": "the paper, hire two new, quá khứ",
+      "sampleAnswer": "The paper hired two new columnists.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "column",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "chuyên mục, cột"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "columnists"
+  ]
+ }
+]

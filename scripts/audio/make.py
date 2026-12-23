@@ -187,6 +187,8 @@ PHONEMES = [
     ("ɐ duːplᵻkeɪt", "ɐ dˈuːplɪkət"),
     ("ɐmɛɹɪkɑːnə", "ɐmˌɛɹɪkˈænə"),
     ("nɔːsɪəs", "nˈɔːʃəs"),
+    ("baʊdʒi", "bˈuːʒi"),
+    ("kæfkiːsk", "kˌɑːfkəˈɛsk"),
     ("huːbɹɪs", "hjˈuːbɹɪs"),
 ]
 PHONEMES = [("[ˈˌ]?".join(["", *sound]), fixed) for sound, fixed in PHONEMES]

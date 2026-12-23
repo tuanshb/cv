@@ -259,7 +259,7 @@ for (const w of [
   'se',
   'cozying',
   'cozied',
-  'unturned', '2fer', '2fers', 'hubristic', 'wishy', 'wishy-washy',
+  'unturned', 'vacay', 'vacays', 'cartoonesque', 'bougie', '2fer', '2fers', 'hubristic', 'wishy', 'wishy-washy',
   'nitty',
   'nitty-gritty',
   'stuffer',

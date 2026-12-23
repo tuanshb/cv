@@ -33,6 +33,8 @@ RESPELL = "--respell" in sys.argv
 # và tính từ close /s/, read hiện tại và quá khứ. Thêm mẫu mới thì chạy
 # make.py với --respell để đọc lại những câu khớp mẫu trong bài đã có giọng.
 SPOKEN = [
+    # Tính từ minute (nhỏ li ti) đọc khác danh từ minute (phút)
+    (r"(?i)\bminute (?=amount|crack|details?\b|flaw|differences)", "my newt "),
     # Giờ, năm và số điện thoại: bộ đọc nói "eight zero zero", "one thousand eight hundred ninety"
     (r"\b(\d{1,2}):00\b", r"\1 o'clock"),
     (r"\b(\d{1,2}):(\d\d)\b", r"\1 \2"),
@@ -106,7 +108,7 @@ SPOKEN = [
     (r"\bsh\*t\b", "shit"),
     (r"(?i)\bchees(y|ier|iest)\b", r"cheez\1"),
     (r"\bof A and", "of eigh and"),
-    (r"(?i)\bclose (?=down|the |your |her |his |my |it)", "cloze "),
+    (r"(?i)(?<!so )\bclose (?=down|the |your |her |his |my |it|this |that |our )", "cloze "),
     (r"\bAm I close\?", "Am I cloce?"),
     (r"(?i)\bexcuse me\b", "excuze me"),
     (r"\bexcuse the\b", "excuze the"),
@@ -182,6 +184,8 @@ PHONEMES = [
     ("ædvəkʌt", "ˈædvəkət"),
     ("stɹɔŋ ædvəkeɪt", "stɹˈɔŋ ˈædvəkət"),
     ("ɐ duːplᵻkeɪt", "ɐ dˈuːplɪkət"),
+    ("ɐmɛɹɪkɑːnə", "ɐmˌɛɹɪkˈænə"),
+    ("nɔːsɪəs", "nˈɔːʃəs"),
 ]
 PHONEMES = [("[ˈˌ]?".join(["", *sound]), fixed) for sound, fixed in PHONEMES]
 

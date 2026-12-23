@@ -257,6 +257,12 @@ for (const w of [
   'se',
   'cozying',
   'cozied',
+  'duked',
+  'dukes',
+  'duking',
+  'cringeworthy',
+  'cringey',
+  'pinky',
   'weirded',
   'weirding',
 ])

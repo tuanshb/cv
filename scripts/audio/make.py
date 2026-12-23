@@ -85,13 +85,52 @@ SPOKEN = [
     (r"(?i)\blive(s?) (on|off)\b(?! (?:TV|air|stage))", r"liv\1 \2"),
     (r"(?i)\babuse (?=the |your |my |a |animals|painkillers)", "abuze "),
     (r"^number \+ ", ""),
+    (r"\b(She|He|newscaster) read (?=one\b|the\b)", r"\1 red "),
+    (r"\b(never|that I) read it\b", r"\1 red it"),
+    (r"\b(banks|park|would|will) close (?=early|at\b|soon)", r"\1 cloze "),
 ]
+
+# Chữ mà bộ đọc tự phiên âm sai so với từ điển CMU: sửa thẳng trên phiên âm, bỏ qua dấu trọng âm khi so.
+PHONEMES = [
+    ("bɑːɹɹɪstɚ", "bɚɹˈiːstə"),
+    ("bɑːɹɹɪstə", "bɚɹˈiːstə"),
+    ("ɛseɪtʃeɪtʃeɪtʃ", "ʃː"),
+    ("ɛseɪtʃeɪtʃ", "ʃː"),
+    ("ɹæpʌnzəl", "ɹəpˈʌnzəl"),
+    ("pɹətɛstɚz", "pɹˈoʊtɛstɚz"),
+    ("pɑːɹtɪsɪpəl", "pˈɑːɹtɪsˌɪpəl"),
+    ("ɹᵻhæb", "ɹˈiːhæb"),
+    ("mɑːɹkiːɾɚ", "mˌɑːɹkɪɾɚ"),
+    ("ʌndɚwɛɹ", "ˈʌndɚwˌɛɹ"),
+    ("ʌndɚteɪkɚ", "ˈʌndɚtˌeɪkɚ"),
+    ("ɪntɚɹʌpt", "ˌɪntɚɹˈʌpt"),
+    ("ɪntəfɪɹ", "ˌɪntɚfˈɪɹ"),
+    ("kʌbəd", "kˈʌbɚd"),
+    ("pɪkæsoʊ", "pɪkˈɑːsoʊ"),
+    ("sælsə", "sˈɑːlsə"),
+    ("kæfeɪ", "kæfˈeɪ"),
+    ("tuːpeɪ", "tuːpˈeɪ"),
+    ("θæŋksɡɪvɪŋ", "θˌæŋksɡˈɪvɪŋ"),
+    ("mʌltɪplaɪ", "mˈʌltɪplˌaɪ"),
+    ("sɪɾi pɜːmɪts", "sˈɪɾi pɚmˈɪts"),
+    ("wɪl diːkɹiːs", "wɪl dɪkɹˈiːs"),
+    ("ɐn ædvəkeɪt", "ɐn ˈædvəkət"),
+    ("stɹɔŋ ædvəkeɪt", "stɹˈɔŋ ˈædvəkət"),
+    ("ɐ duːplᵻkeɪt", "ɐ dˈuːplɪkət"),
+]
+PHONEMES = [("[ˈˌ]?".join(["", *sound]), fixed) for sound, fixed in PHONEMES]
 
 
 def spoken(text: str) -> str:
     for pattern, sound in SPOKEN:
         text = re.sub(pattern, sound, text)
     return text
+
+
+def fix(phonemes: str) -> str:
+    for pattern, sound in PHONEMES:
+        phonemes = re.sub(pattern, sound, phonemes)
+    return phonemes
 
 
 def read_pack(path: Path) -> dict[str, bytes]:
@@ -124,6 +163,8 @@ def load(models: str) -> None:
     options.intra_op_num_threads = 1
     session = ort.InferenceSession(f"{models}/kokoro-v1.0.int8.onnx", options)
     kokoro = Kokoro.from_session(session, f"{models}/voices-v1.0.bin")
+    phonemize = kokoro.tokenizer.phonemize
+    kokoro.tokenizer.phonemize = lambda *args, **options: fix(phonemize(*args, **options))
 
 
 def say(text: str, voice: str) -> bytes:

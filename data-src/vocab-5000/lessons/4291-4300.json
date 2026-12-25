@@ -1,0 +1,1403 @@
+[
+ {
+  "id": 4291,
+  "word": "remedy",
+  "ipa": "ˈrɛmədi",
+  "level": "C1",
+  "topics": [
+   "Từ khái niệm chung",
+   "Sức khoẻ & cơ thể"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “REM-uh-dee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cách chữa, thuốc chữa",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cốc trà gừng chanh mật ong bên hộp khăn giấy",
+     "prompt": "Ginger lemon tea beside a tissue box"
+    },
+    "examples": [
+     {
+      "collocation": "home remedy",
+      "collocationVi": "cách chữa dân gian",
+      "en": "Grandma has a home remedy for everything.",
+      "vi": "Bà có cách chữa tại nhà cho đủ thứ bệnh.",
+      "grammar": {
+       "structure": "a home remedy for + bệnh",
+       "points": [
+        "has a + danh từ",
+        "for everything"
+       ]
+      }
+     },
+     {
+      "collocation": "cold remedy",
+      "collocationVi": "thuốc cảm",
+      "en": "This cold remedy makes me sleepy.",
+      "vi": "Thuốc cảm này làm tôi buồn ngủ.",
+      "grammar": {
+       "structure": "a cold remedy",
+       "points": [
+        "makes thêm s",
+        "make + ai + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "natural remedy",
+      "collocationVi": "cách chữa tự nhiên",
+      "en": "Is there a natural remedy for headaches?",
+      "vi": "Có cách chữa đau đầu nào tự nhiên không?",
+      "grammar": {
+       "structure": "a natural remedy",
+       "points": [
+        "is there a + danh từ",
+        "for + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Remedy là cách chữa nhẹ, thường tự làm. Cure là chữa khỏi hẳn."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Ngủ là cách chữa tốt nhất.",
+      "hint": "sleep, the best, hiện tại",
+      "sampleAnswer": "Sleep is the best remedy.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy thử một phương thuốc thảo dược.",
+      "hint": "try an herbal, quá khứ",
+      "sampleAnswer": "She tried an herbal remedy.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn có cách chữa nấc không?",
+      "hint": "do you have a, for hiccups",
+      "sampleAnswer": "Do you have a remedy for hiccups?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "giải pháp khắc phục",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Thợ vá chỗ nứt trên tường đập, nước ngừng chảy",
+     "prompt": "A worker patching a dam crack as water stops"
+    },
+    "examples": [
+     {
+      "collocation": "legal remedy",
+      "collocationVi": "biện pháp pháp lý",
+      "en": "Tenants have few legal remedies.",
+      "vi": "Người thuê nhà có rất ít giải pháp pháp lý.",
+      "grammar": {
+       "structure": "a legal remedy",
+       "points": [
+        "few + số nhiều",
+        "have không s vì số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "remedy for unemployment",
+      "collocationVi": "giải pháp cho thất nghiệp",
+      "en": "Job training is one remedy for unemployment.",
+      "vi": "Đào tạo nghề là một giải pháp khắc phục nạn thất nghiệp.",
+      "grammar": {
+       "structure": "a remedy for + vấn đề",
+       "points": [
+        "is one + danh từ",
+        "for + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "simple remedy",
+      "collocationVi": "cách khắc phục đơn giản",
+      "en": "There's a simple remedy: turn it off and on.",
+      "vi": "Có cách khắc phục đơn giản: tắt đi rồi bật lại.",
+      "grammar": {
+       "structure": "a simple remedy",
+       "points": [
+        "there's là there is",
+        "turn + vật + off"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Động từ remedy the situation là khắc phục tình hình."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "solution",
+      "nuance": "giải pháp",
+      "en": "We found a solution.",
+      "vi": "Chúng tôi tìm ra giải pháp."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Không có giải pháp nhanh nào.",
+      "hint": "there's no quick",
+      "sampleAnswer": "There's no quick remedy.",
+      "alsoCorrect": [
+       "There is no quick remedy."
+      ]
+     },
+     {
+      "promptVi": "Tòa đưa ra một biện pháp khắc phục khác.",
+      "hint": "the court, offer another, quá khứ",
+      "sampleAnswer": "The court offered another remedy.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Giải pháp của họ làm mọi thứ tệ hơn.",
+      "hint": "their, make things worse, quá khứ",
+      "sampleAnswer": "Their remedy made things worse.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "remedies"
+  ]
+ },
+ {
+  "id": 4292,
+  "word": "integrate",
+  "ipa": "ˈɪntəgreɪt",
+  "level": "B2",
+  "topics": [
+   "Chính trị & xã hội",
+   "Công nghệ & internet"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “IN-tuh-grayt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "hòa nhập, hòa vào",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cậu bé mới đến được kéo vào nhóm bạn đang chơi bóng",
+     "prompt": "A new kid pulled into a group playing ball"
+    },
+    "examples": [
+     {
+      "collocation": "integrate into",
+      "collocationVi": "hòa nhập vào",
+      "en": "The family integrated into the town quickly.",
+      "vi": "Gia đình đó hòa nhập vào thị trấn rất nhanh.",
+      "grammar": {
+       "structure": "integrate into + danh từ",
+       "points": [
+        "integrated thêm d",
+        "quickly ở cuối câu"
+       ]
+      }
+     },
+     {
+      "collocation": "help immigrants integrate",
+      "collocationVi": "giúp người nhập cư hòa nhập",
+      "en": "Free classes help immigrants integrate.",
+      "vi": "Các lớp miễn phí giúp người nhập cư hòa nhập.",
+      "grammar": {
+       "structure": "help + ai + integrate",
+       "points": [
+        "help không s vì số nhiều",
+        "help + ai + V"
+       ]
+      }
+     },
+     {
+      "collocation": "integrate with",
+      "collocationVi": "hòa với",
+      "en": "New students integrate with the group over lunch.",
+      "vi": "Học sinh mới hòa vào nhóm trong bữa trưa.",
+      "grammar": {
+       "structure": "integrate with + ai",
+       "points": [
+        "integrate không s vì số nhiều",
+        "over lunch"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Trong lịch sử Mỹ, integrate còn là xóa phân biệt chủng tộc: integrated schools."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Anh ấy khó hòa nhập.",
+      "hint": "have trouble, quá khứ",
+      "sampleAnswer": "He had trouble integrating.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ muốn hòa nhập vào cộng đồng.",
+      "hint": "want to, into the community, hiện tại đơn",
+      "sampleAnswer": "They want to integrate into the community.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Con mèo mới hòa nhập rất tốt.",
+      "hint": "the new cat, well, quá khứ",
+      "sampleAnswer": "The new cat integrated well.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "kết hợp, tích hợp",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Các bánh răng khác màu khớp vào một cỗ máy",
+     "prompt": "Gears of different colors meshing in one machine"
+    },
+    "examples": [
+     {
+      "collocation": "integrate with your phone",
+      "collocationVi": "tích hợp với điện thoại",
+      "en": "The watch integrates with your phone.",
+      "vi": "Đồng hồ này tích hợp với điện thoại của bạn.",
+      "grammar": {
+       "structure": "integrate with + thiết bị",
+       "points": [
+        "integrates thêm s",
+        "with your + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "integrate A and B",
+      "collocationVi": "kết hợp hai thứ",
+      "en": "The class integrates math and art.",
+      "vi": "Lớp học kết hợp toán và mỹ thuật.",
+      "grammar": {
+       "structure": "integrate + A + and + B",
+       "points": [
+        "integrates thêm s",
+        "and nối hai danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "fully integrated",
+      "collocationVi": "tích hợp hoàn toàn",
+      "en": "It's a fully integrated system.",
+      "vi": "Đó là một hệ thống tích hợp hoàn toàn.",
+      "grammar": {
+       "structure": "fully integrated",
+       "points": [
+        "it's là it is",
+        "integrated làm tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Integrate something into something là đưa cái này thành một phần của cái kia."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chúng tôi đang tích hợp hai ứng dụng.",
+      "hint": "the two apps, hiện tại tiếp diễn",
+      "sampleAnswer": "We're integrating the two apps.",
+      "alsoCorrect": [
+       "We are integrating the two apps."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy kết hợp yoga vào ngày của mình.",
+      "hint": "yoga into her day, hiện tại đơn",
+      "sampleAnswer": "She integrates yoga into her day.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Loa được tích hợp trong trần nhà.",
+      "hint": "the speakers, into the ceiling, bị động, hiện tại",
+      "sampleAnswer": "The speakers are integrated into the ceiling.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "integration",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự hòa nhập, tích hợp"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "integrates",
+   "integrated",
+   "integrating"
+  ]
+ },
+ {
+  "id": 4293,
+  "word": "intellectual",
+  "ipa": "ɪntəˈlɛktʃuːəl",
+  "level": "B2",
+  "topics": [
+   "Học tập & trường lớp",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “in-tuh-LEK-choo-ul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thuộc trí tuệ, học thuật",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Hai người chơi cờ giữa phòng đầy sách, bộ não phát sáng phía trên",
+     "prompt": "Two chess players among books under a glowing brain"
+    },
+    "examples": [
+     {
+      "collocation": "intellectual property",
+      "collocationVi": "sở hữu trí tuệ",
+      "en": "She's a lawyer who handles intellectual property.",
+      "vi": "Cô ấy là luật sư chuyên về sở hữu trí tuệ.",
+      "grammar": {
+       "structure": "intellectual property",
+       "points": [
+        "handles thêm s",
+        "who thay cho lawyer"
+       ]
+      }
+     },
+     {
+      "collocation": "intellectual challenge",
+      "collocationVi": "thử thách trí tuệ",
+      "en": "I like the intellectual challenge of chess.",
+      "vi": "Tôi thích thử thách trí tuệ của môn cờ vua.",
+      "grammar": {
+       "structure": "an intellectual challenge",
+       "points": [
+        "like không s vì I",
+        "of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "intellectual conversation",
+      "collocationVi": "chuyện trò học thuật",
+      "en": "We had an intellectual conversation about art.",
+      "vi": "Chúng tôi có cuộc trò chuyện học thuật về nghệ thuật.",
+      "grammar": {
+       "structure": "an intellectual conversation",
+       "points": [
+        "had là quá khứ của have",
+        "about + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Intelligent là thông minh. Intellectual là thiên về suy nghĩ, học thuật. An intellectual là người trí thức."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Công việc này thiếu thử thách trí tuệ.",
+      "hint": "this job, lack, challenge, hiện tại đơn",
+      "sampleAnswer": "This job lacks intellectual challenge.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ có nhiều sở thích trí tuệ giống nhau.",
+      "hint": "share many, interests, hiện tại đơn",
+      "sampleAnswer": "They share many intellectual interests.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không có tâm trạng nói chuyện học thuật.",
+      "hint": "not in the mood for, talk, hiện tại",
+      "sampleAnswer": "I'm not in the mood for intellectual talk.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "intellect",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "trí tuệ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 4294,
+  "word": "removal",
+  "ipa": "rɪˈmuːvəl",
+  "level": "C1",
+  "topics": [
+   "Nhà cửa & sinh hoạt",
+   "Thành phố & nơi chốn"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “rih-MOO-vul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "việc loại bỏ, dọn bỏ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Xe ủi tuyết dọn đường, tuyết bắn sang hai bên",
+     "prompt": "A snowplow clearing a street with snow spraying"
+    },
+    "examples": [
+     {
+      "collocation": "snow removal",
+      "collocationVi": "dọn tuyết",
+      "en": "The city spends millions on snow removal.",
+      "vi": "Thành phố chi hàng triệu đô cho việc dọn tuyết.",
+      "grammar": {
+       "structure": "snow removal",
+       "points": [
+        "spends thêm s",
+        "spend + tiền + on"
+       ]
+      }
+     },
+     {
+      "collocation": "stain removal",
+      "collocationVi": "tẩy vết bẩn",
+      "en": "Vinegar is great for stain removal.",
+      "vi": "Giấm rất hợp để tẩy vết bẩn.",
+      "grammar": {
+       "structure": "stain removal",
+       "points": [
+        "is great for + danh từ",
+        "vinegar không có a"
+       ]
+      }
+     },
+     {
+      "collocation": "removal of",
+      "collocationVi": "việc bỏ cái gì",
+      "en": "Neighbors protested the removal of the old trees.",
+      "vi": "Hàng xóm phản đối việc đốn bỏ những cây cổ thụ.",
+      "grammar": {
+       "structure": "the removal of + danh từ",
+       "points": [
+        "protested thêm ed",
+        "the old + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Loại đứng trước: hair removal, trash removal, tattoo removal."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Xóa hình xăm rất đau.",
+      "hint": "tattoo, hurt, hiện tại đơn",
+      "sampleAnswer": "Tattoo removal hurts.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ kêu gọi loại bỏ thị trưởng.",
+      "hint": "call for the, of the mayor, quá khứ",
+      "sampleAnswer": "They called for the removal of the mayor.",
+      "alsoCorrect": [
+       "They called for the mayor's removal."
+      ]
+     },
+     {
+      "promptVi": "Phí dọn rác là hai mươi đô.",
+      "hint": "the trash, fee, hiện tại",
+      "sampleAnswer": "The trash removal fee is twenty dollars.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "remove",
+    "partOfSpeech": "động từ",
+    "meaningVi": "loại bỏ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 4295,
+  "word": "render",
+  "ipa": "ˈrɛndɝ",
+  "level": "C1",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “REN-der”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm cho, khiến cho",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Điện thoại rơi xuống nước, màn hình tắt ngấm",
+     "prompt": "A phone sinking in water, its screen gone dark"
+    },
+    "examples": [
+     {
+      "collocation": "render useless",
+      "collocationVi": "làm cho vô dụng",
+      "en": "Water damage rendered the phone useless.",
+      "vi": "Nước vào khiến chiếc điện thoại vô dụng.",
+      "grammar": {
+       "structure": "render + vật + tính từ",
+       "points": [
+        "rendered thêm ed",
+        "the + danh từ + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "render speechless",
+      "collocationVi": "làm nghẹn lời",
+      "en": "The news rendered her speechless.",
+      "vi": "Tin đó khiến cô ấy không nói nên lời.",
+      "grammar": {
+       "structure": "render + ai + speechless",
+       "points": [
+        "rendered thêm ed",
+        "her + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "render invalid",
+      "collocationVi": "làm mất hiệu lực",
+      "en": "One mistake can render the ticket invalid.",
+      "vi": "Một lỗi sai có thể làm cho vé mất hiệu lực.",
+      "grammar": {
+       "structure": "render + vật + invalid",
+       "points": [
+        "can + V",
+        "one + số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Trang trọng hơn make, theo sau là vật rồi đến tính từ."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cơn bão làm cho con đường không dùng được.",
+      "hint": "the storm, the road unusable, quá khứ",
+      "sampleAnswer": "The storm rendered the road unusable.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cú ngã khiến anh ấy bất tỉnh.",
+      "hint": "the fall, him unconscious, quá khứ",
+      "sampleAnswer": "The fall rendered him unconscious.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Luật mới khiến thỏa thuận vô hiệu.",
+      "hint": "the new law, the deal void, quá khứ",
+      "sampleAnswer": "The new law rendered the deal void.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đưa ra, cung cấp",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người qua đường quỳ xuống sơ cứu, tay đưa băng gạc",
+     "prompt": "A passerby kneeling to give first aid with gauze"
+    },
+    "examples": [
+     {
+      "collocation": "render a verdict",
+      "collocationVi": "đưa ra phán quyết",
+      "en": "The jury rendered its verdict on Friday.",
+      "vi": "Bồi thẩm đoàn đưa ra phán quyết hôm thứ Sáu.",
+      "grammar": {
+       "structure": "render a verdict",
+       "points": [
+        "rendered thêm ed",
+        "its + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "render aid",
+      "collocationVi": "giúp đỡ người bị nạn",
+      "en": "Drivers must stop and render aid.",
+      "vi": "Tài xế phải dừng lại và giúp đỡ người bị nạn.",
+      "grammar": {
+       "structure": "render aid",
+       "points": [
+        "must + V",
+        "and nối hai động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "services rendered",
+      "collocationVi": "dịch vụ đã cung cấp",
+      "en": "This bill is for services rendered.",
+      "vi": "Hóa đơn này là cho dịch vụ đã cung cấp.",
+      "grammar": {
+       "structure": "for services rendered",
+       "points": [
+        "is for + danh từ",
+        "rendered đứng sau danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Trong đồ họa máy tính, render là dựng hình từ dữ liệu."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Thẩm phán đưa ra quyết định của mình.",
+      "hint": "the judge, her decision, quá khứ",
+      "sampleAnswer": "The judge rendered her decision.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy từ chối đưa ra ý kiến.",
+      "hint": "refuse to, an opinion, quá khứ",
+      "sampleAnswer": "He refused to render an opinion.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ đã giúp đỡ các nạn nhân.",
+      "hint": "aid to the victims, quá khứ",
+      "sampleAnswer": "They rendered aid to the victims.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "renders",
+   "rendered",
+   "rendering"
+  ]
+ },
+ {
+  "id": 4296,
+  "word": "interact",
+  "ipa": "ɪntɝˈækt",
+  "level": "B2",
+  "topics": [
+   "Gia đình & quan hệ",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “in-ter-AKT”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tương tác, giao tiếp",
+    "register": "trung tính",
+    "image": {
+     "alt": "Em bé chạm tay vào kính, chú khỉ chạm lại phía bên kia",
+     "prompt": "A toddler and a monkey touching hands through glass"
+    },
+    "examples": [
+     {
+      "collocation": "interact with",
+      "collocationVi": "giao tiếp với",
+      "en": "She interacts with patients all day.",
+      "vi": "Cô ấy giao tiếp với bệnh nhân cả ngày.",
+      "grammar": {
+       "structure": "interact with + ai",
+       "points": [
+        "interacts thêm s",
+        "all day"
+       ]
+      }
+     },
+     {
+      "collocation": "interact online",
+      "collocationVi": "tương tác trên mạng",
+      "en": "Most of my friends interact online.",
+      "vi": "Phần lớn bạn tôi giao tiếp trên mạng.",
+      "grammar": {
+       "structure": "interact online",
+       "points": [
+        "interact không s vì số nhiều",
+        "most of my + số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "how two drugs interact",
+      "collocationVi": "hai thuốc tác động nhau",
+      "en": "Ask your doctor how the two drugs interact.",
+      "vi": "Hãy hỏi bác sĩ xem hai loại thuốc tương tác thế nào.",
+      "grammar": {
+       "structure": "how + chủ ngữ + interact",
+       "points": [
+        "câu mệnh lệnh",
+        "how + mệnh đề, không đảo"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "“Inter” là qua lại, act là hành động."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Trẻ em học bằng cách giao tiếp với người khác.",
+      "hint": "kids, learn by, with others, hiện tại đơn",
+      "sampleAnswer": "Kids learn by interacting with others.",
+      "alsoCorrect": [
+       "Children learn by interacting with others."
+      ]
+     },
+     {
+      "promptVi": "Họ hiếm khi giao tiếp ở chỗ làm.",
+      "hint": "rarely, at work, hiện tại đơn",
+      "sampleAnswer": "They rarely interact at work.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Khách tham quan có thể tương tác với robot.",
+      "hint": "visitors, can, with the robot",
+      "sampleAnswer": "Visitors can interact with the robot.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "interactive",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có tính tương tác"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "interacts",
+   "interacted",
+   "interacting"
+  ]
+ },
+ {
+  "id": 4297,
+  "word": "interaction",
+  "ipa": "ɪntɝˈækʃən",
+  "level": "B2",
+  "topics": [
+   "Gia đình & quan hệ",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “in-ter-AK-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự tương tác, giao tiếp",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khách và người bán cà phê vừa cười vừa trao cốc",
+     "prompt": "A customer and barista laughing over a cup handoff"
+    },
+    "examples": [
+     {
+      "collocation": "human interaction",
+      "collocationVi": "giao tiếp với người",
+      "en": "I work from home and miss human interaction.",
+      "vi": "Tôi làm việc ở nhà và thấy nhớ việc giao tiếp với người khác.",
+      "grammar": {
+       "structure": "human interaction",
+       "points": [
+        "miss không s vì I",
+        "and nối hai động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "social interaction",
+      "collocationVi": "giao tiếp xã hội",
+      "en": "Puppies need social interaction.",
+      "vi": "Chó con cần được tiếp xúc, giao tiếp.",
+      "grammar": {
+       "structure": "social interaction",
+       "points": [
+        "need không s vì số nhiều",
+        "interaction ở đây không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "interaction between",
+      "collocationVi": "tương tác giữa",
+      "en": "I watched the interaction between the two dogs.",
+      "vi": "Tôi quan sát sự tương tác giữa hai con chó.",
+      "grammar": {
+       "structure": "interaction between + số nhiều",
+       "points": [
+        "watched thêm ed",
+        "between the two"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Drug interaction là hai loại thuốc phản ứng với nhau."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cuộc giao tiếp của chúng tôi rất ngắn.",
+      "hint": "our, brief, quá khứ",
+      "sampleAnswer": "Our interaction was brief.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Lớp học trên mạng có ít tương tác hơn.",
+      "hint": "online classes, have less, hiện tại đơn",
+      "sampleAnswer": "Online classes have less interaction.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy ghi lại mọi lần giao tiếp với khách hàng.",
+      "hint": "record every, with customers, hiện tại đơn",
+      "sampleAnswer": "She records every interaction with customers.",
+      "alsoCorrect": [
+       "She records every customer interaction."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "interact",
+    "partOfSpeech": "động từ",
+    "meaningVi": "tương tác"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "interactions"
+  ]
+ },
+ {
+  "id": 4298,
+  "word": "renew",
+  "ipa": "rɪˈnuː",
+  "level": "C1",
+  "topics": [
+   "Đi lại & du lịch",
+   "Gia đình & quan hệ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “rih-NOO”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "gia hạn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Thẻ thư viện quét qua máy, ngày hết hạn đổi thành ngày mới",
+     "prompt": "A library card scanned as its date flips forward"
+    },
+    "examples": [
+     {
+      "collocation": "renew a passport",
+      "collocationVi": "gia hạn hộ chiếu",
+      "en": "Mom renewed her passport by mail.",
+      "vi": "Mẹ gia hạn hộ chiếu qua đường bưu điện.",
+      "grammar": {
+       "structure": "renew + của ai + passport",
+       "points": [
+        "renewed thêm ed",
+        "by mail"
+       ]
+      }
+     },
+     {
+      "collocation": "renew a lease",
+      "collocationVi": "gia hạn thuê nhà",
+      "en": "They didn't renew our lease.",
+      "vi": "Họ không gia hạn hợp đồng thuê nhà của chúng tôi.",
+      "grammar": {
+       "structure": "renew a lease",
+       "points": [
+        "didn't + V nguyên mẫu",
+        "our + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "renew automatically",
+      "collocationVi": "tự gia hạn",
+      "en": "The plan renews automatically every month.",
+      "vi": "Gói này tự động gia hạn hằng tháng.",
+      "grammar": {
+       "structure": "renew automatically",
+       "points": [
+        "renews thêm s",
+        "every + số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Dùng cho thẻ, giấy phép, hợp đồng, sách mượn thư viện."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn có thể gia hạn sách trên mạng.",
+      "hint": "can, your books online",
+      "sampleAnswer": "You can renew your books online.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bằng lái của tôi phải gia hạn trước tháng 3.",
+      "hint": "my license, must be, by March, bị động",
+      "sampleAnswer": "My license must be renewed by March.",
+      "alsoCorrect": [
+       "My license has to be renewed by March."
+      ]
+     },
+     {
+      "promptVi": "Kênh đó gia hạn chương trình thêm một mùa.",
+      "hint": "the network, the show for another season, quá khứ",
+      "sampleAnswer": "The network renewed the show for another season.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm mới lại",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Chồi xanh mọc lên từ gốc cây cháy đen",
+     "prompt": "A green shoot rising from a charred stump"
+    },
+    "examples": [
+     {
+      "collocation": "renew vows",
+      "collocationVi": "làm lại lời thề",
+      "en": "They renewed their wedding vows in Hawaii.",
+      "vi": "Họ làm mới lại lời thề cưới ở Hawaii.",
+      "grammar": {
+       "structure": "renew + của ai + vows",
+       "points": [
+        "renewed thêm ed",
+        "in + địa danh"
+       ]
+      }
+     },
+     {
+      "collocation": "renew a friendship",
+      "collocationVi": "nối lại tình bạn",
+      "en": "The reunion helped us renew our friendship.",
+      "vi": "Buổi họp mặt giúp chúng tôi nối lại tình bạn.",
+      "grammar": {
+       "structure": "renew a friendship",
+       "points": [
+        "helped + ai + V",
+        "our + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "renewed energy",
+      "collocationVi": "sức lực mới",
+      "en": "She came back with renewed energy.",
+      "vi": "Cô ấy trở lại với nguồn sức lực mới.",
+      "grammar": {
+       "structure": "renewed + danh từ",
+       "points": [
+        "came là quá khứ của come",
+        "renewed làm tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Renewable energy là năng lượng tái tạo như gió, mặt trời."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chuyến đi làm mới niềm tin của tôi vào con người.",
+      "hint": "the trip, my faith in people, quá khứ",
+      "sampleAnswer": "The trip renewed my faith in people.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ nối lại nỗ lực tìm con mèo.",
+      "hint": "their efforts to find the cat, quá khứ",
+      "sampleAnswer": "They renewed their efforts to find the cat.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mùa xuân làm mới khu rừng.",
+      "hint": "spring, the forest, hiện tại đơn",
+      "sampleAnswer": "Spring renews the forest.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "renewal",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự gia hạn, làm mới"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "renews",
+   "renewed",
+   "renewing"
+  ]
+ },
+ {
+  "id": 4299,
+  "word": "renowned",
+  "ipa": "rɪˈnaʊnd",
+  "level": "C1",
+  "topics": [
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “rih-NOWND”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nổi tiếng, có tiếng",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Đầu bếp già đứng trước tường đầy giải thưởng",
+     "prompt": "An elderly chef before a wall of awards"
+    },
+    "examples": [
+     {
+      "collocation": "world-renowned",
+      "collocationVi": "nổi tiếng thế giới",
+      "en": "He's a world-renowned heart surgeon.",
+      "vi": "Ông ấy là bác sĩ mổ tim nổi tiếng thế giới.",
+      "grammar": {
+       "structure": "a world-renowned + danh từ",
+       "points": [
+        "he's là he is",
+        "a + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "renowned for",
+      "collocationVi": "nổi tiếng về",
+      "en": "The town is renowned for its peaches.",
+      "vi": "Thị trấn nổi tiếng về đào.",
+      "grammar": {
+       "structure": "renowned for + danh từ",
+       "points": [
+        "is + tính từ",
+        "its + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "renowned artist",
+      "collocationVi": "nghệ sĩ có tiếng",
+      "en": "A renowned artist painted the ceiling.",
+      "vi": "Một họa sĩ có tiếng đã vẽ trần nhà.",
+      "grammar": {
+       "structure": "a renowned + danh từ",
+       "points": [
+        "painted thêm ed",
+        "the + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Nổi tiếng vì giỏi, được kính trọng, trang trọng hơn famous."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "well-known",
+      "nuance": "nổi tiếng",
+      "en": "It's a well-known fact.",
+      "vi": "Đó là điều ai cũng biết."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "unknown",
+      "nuance": "vô danh",
+      "en": "The author is unknown.",
+      "vi": "Tác giả vô danh."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Trường này nổi tiếng về âm nhạc.",
+      "hint": "this school, for music, hiện tại",
+      "sampleAnswer": "This school is renowned for music.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy học với một nghệ sĩ dương cầm có tiếng.",
+      "hint": "study with a, pianist, quá khứ",
+      "sampleAnswer": "She studied with a renowned pianist.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Khách sạn có tiếng vì dịch vụ của nó.",
+      "hint": "the hotel, for its service, hiện tại",
+      "sampleAnswer": "The hotel is renowned for its service.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 4300,
+  "word": "interval",
+  "ipa": "ˈɪntɝvəl",
+  "level": "B2",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “IN-ter-vul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khoảng thời gian cách quãng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Dòng thời gian có các chấm cách đều, đồng hồ bên trên",
+     "prompt": "A timeline with evenly spaced dots under a clock"
+    },
+    "examples": [
+     {
+      "collocation": "at regular intervals",
+      "collocationVi": "đều đặn từng quãng",
+      "en": "Water the plant at regular intervals.",
+      "vi": "Tưới cây đều đặn theo từng khoảng thời gian.",
+      "grammar": {
+       "structure": "at regular intervals",
+       "points": [
+        "câu mệnh lệnh",
+        "intervals số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "ten-minute interval",
+      "collocationVi": "cách mười phút",
+      "en": "Buses run at ten-minute intervals.",
+      "vi": "Xe buýt chạy cách nhau mười phút.",
+      "grammar": {
+       "structure": "at + số phút + intervals",
+       "points": [
+        "run không s vì buses",
+        "ten-minute không có s"
+       ]
+      }
+     },
+     {
+      "collocation": "interval between",
+      "collocationVi": "khoảng cách giữa",
+      "en": "The interval between shots is three weeks.",
+      "vi": "Khoảng cách giữa hai mũi tiêm là ba tuần.",
+      "grammar": {
+       "structure": "the interval between + số nhiều",
+       "points": [
+        "is + thời gian",
+        "shots số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Interval training là tập xen kẽ lúc nhanh lúc chậm."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Khoảng thời gian giữa các chuyến tàu là bao lâu?",
+      "hint": "how long, the, between trains, hiện tại",
+      "sampleAnswer": "How long is the interval between trains?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chuông reo cách nhau một tiếng.",
+      "hint": "the bell, ring at one-hour, hiện tại đơn",
+      "sampleAnswer": "The bell rings at one-hour intervals.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Sau một khoảng ngắn, cô ấy lại nói.",
+      "hint": "after a short, speak again, quá khứ",
+      "sampleAnswer": "After a short interval, she spoke again.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "intervals"
+  ]
+ }
+]

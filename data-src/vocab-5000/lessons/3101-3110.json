@@ -1,0 +1,1329 @@
+[
+ {
+  "id": 3101,
+  "word": "read",
+  "ipa": "ˈrɛd",
+  "level": "A1",
+  "topics": [
+   "Học tập & trường lớp",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Hiện tại đọc “reed”, quá khứ viết y như vậy nhưng đọc “red”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đọc",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cô bé trùm chăn đọc truyện bằng đèn pin",
+     "prompt": "A girl under a blanket with a comic and flashlight"
+    },
+    "examples": [
+     {
+      "collocation": "read a book",
+      "collocationVi": "đọc sách, đọc một cuốn sách",
+      "en": "I want to read a book by the pool.",
+      "vi": "Tôi muốn đọc một cuốn sách bên hồ bơi.",
+      "grammar": {
+       "structure": "read a book",
+       "points": [
+        "want to + V",
+        "by là bên cạnh"
+       ]
+      }
+     },
+     {
+      "collocation": "read to",
+      "collocationVi": "đọc cho nghe",
+      "en": "Can you read to me, Grandpa?",
+      "vi": "Ông đọc cho cháu nghe được không?",
+      "grammar": {
+       "structure": "read to + ai",
+       "points": [
+        "can you + V",
+        "to + người"
+       ]
+      }
+     },
+     {
+      "collocation": "read the label",
+      "collocationVi": "đọc nhãn",
+      "en": "Read the label before you take it.",
+      "vi": "Đọc nhãn trước khi uống.",
+      "grammar": {
+       "structure": "read the label",
+       "points": [
+        "câu mệnh lệnh",
+        "before + câu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Read between the lines là hiểu ý ngầm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "skim",
+      "nuance": "lướt mắt qua",
+      "en": "She skimmed the menu.",
+      "vi": "Cô ấy lướt mắt qua thực đơn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy đang đọc thư.",
+      "hint": "the letter, hiện tại tiếp diễn",
+      "sampleAnswer": "She's reading the letter.",
+      "alsoCorrect": [
+       "She is reading the letter."
+      ]
+     },
+     {
+      "promptVi": "Tôi không đọc được chữ viết tay của anh ấy.",
+      "hint": "can't, his handwriting",
+      "sampleAnswer": "I can't read his handwriting.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Con trai tôi đọc mỗi tối.",
+      "hint": "my son, every night, hiện tại đơn",
+      "sampleAnswer": "My son reads every night.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "reader",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người đọc"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "reads",
+   "reading"
+  ]
+ },
+ {
+  "id": 3102,
+  "word": "reader",
+  "ipa": "ˈriːdɝ",
+  "level": "A1",
+  "topics": [
+   "Học tập & trường lớp",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “REE-der”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người đọc, độc giả",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người co chân trên ghế bành ngập trong tiểu thuyết",
+     "prompt": "Someone curled in an armchair lost in a novel"
+    },
+    "examples": [
+     {
+      "collocation": "avid reader",
+      "collocationVi": "người đọc say mê, độc giả nhiệt thành",
+      "en": "My aunt is an avid reader.",
+      "vi": "Dì tôi là người đọc say mê.",
+      "grammar": {
+       "structure": "an avid reader",
+       "points": [
+        "is + danh từ",
+        "an trước nguyên âm"
+       ]
+      }
+     },
+     {
+      "collocation": "slow reader",
+      "collocationVi": "người đọc chậm",
+      "en": "I'm a slow reader, so give me time.",
+      "vi": "Tôi là người đọc chậm, nên cho tôi thời gian nhé.",
+      "grammar": {
+       "structure": "a slow reader",
+       "points": [
+        "I'm + danh từ",
+        "so nối kết quả"
+       ]
+      }
+     },
+     {
+      "collocation": "letters from readers",
+      "collocationVi": "thư của độc giả",
+      "en": "She answers letters from readers.",
+      "vi": "Cô ấy trả lời thư của độc giả.",
+      "grammar": {
+       "structure": "letters from readers",
+       "points": [
+        "answers thêm s",
+        "from + người"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Mind reader là người đọc được suy nghĩ: I'm not a mind reader!"
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "bookworm",
+      "nuance": "mọt sách",
+      "en": "He's a real bookworm.",
+      "vi": "Anh ấy đúng là mọt sách."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Độc giả yêu nhân vật này.",
+      "hint": "số nhiều, love this character, hiện tại đơn",
+      "sampleAnswer": "Readers love this character.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Kết truyện làm nhiều độc giả bất ngờ.",
+      "hint": "the ending, surprise many, quá khứ",
+      "sampleAnswer": "The ending surprised many readers.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy là người đọc nhanh.",
+      "hint": "a fast, hiện tại",
+      "sampleAnswer": "She's a fast reader.",
+      "alsoCorrect": [
+       "She is a fast reader."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "read",
+    "partOfSpeech": "động từ",
+    "meaningVi": "đọc"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "readers"
+  ]
+ },
+ {
+  "id": 3103,
+  "word": "sail",
+  "ipa": "ˈseɪl",
+  "level": "A2",
+  "topics": [
+   "Đi lại & du lịch",
+   "Thể thao & sở thích"
+  ],
+  "pronunciation": {
+   "stressNote": "Đọc giống sale: “sayl”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đi thuyền, chạy tàu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Thuyền buồm trắng nghiêng mình lướt qua ngọn hải đăng",
+     "prompt": "A white boat heeling past a lighthouse"
+    },
+    "examples": [
+     {
+      "collocation": "sail around",
+      "collocationVi": "đi thuyền vòng quanh",
+      "en": "They sailed around the world.",
+      "vi": "Họ đi thuyền vòng quanh thế giới.",
+      "grammar": {
+       "structure": "sail around + danh từ",
+       "points": [
+        "sailed thêm ed",
+        "around là vòng quanh"
+       ]
+      }
+     },
+     {
+      "collocation": "learn to sail",
+      "collocationVi": "học đi thuyền buồm, học lái thuyền",
+      "en": "I learned to sail at summer camp.",
+      "vi": "Tôi học đi thuyền buồm ở trại hè.",
+      "grammar": {
+       "structure": "learn to sail",
+       "points": [
+        "learned to + V",
+        "at + nơi chốn"
+       ]
+      }
+     },
+     {
+      "collocation": "ship sails",
+      "collocationVi": "tàu chạy, tàu khởi hành",
+      "en": "The ship sails at noon.",
+      "vi": "Tàu khởi hành lúc trưa.",
+      "grammar": {
+       "structure": "the ship sails",
+       "points": [
+        "sails thêm s",
+        "hiện tại đơn chỉ lịch trình"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Sail through a test là vượt qua bài thi dễ như chơi."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "cruise",
+      "nuance": "du ngoạn",
+      "en": "We cruised down the coast.",
+      "vi": "Chúng tôi du ngoạn dọc bờ biển."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ đi thuyền tới hòn đảo.",
+      "hint": "to the island, quá khứ",
+      "sampleAnswer": "They sailed to the island.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi muốn đi thuyền qua Đại Tây Dương.",
+      "hint": "want to, across the Atlantic",
+      "sampleAnswer": "I want to sail across the Atlantic.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bố tôi đi thuyền mỗi cuối tuần.",
+      "hint": "my dad, every weekend, hiện tại đơn",
+      "sampleAnswer": "My dad sails every weekend.",
+      "alsoCorrect": [
+       "My dad goes sailing every weekend."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "sailor",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thủy thủ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "sails",
+   "sailed",
+   "sailing"
+  ]
+ },
+ {
+  "id": 3104,
+  "word": "sailing",
+  "ipa": "ˈseɪlɪŋ",
+  "level": "A2",
+  "topics": [
+   "Đi lại & du lịch",
+   "Thể thao & sở thích"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “SAY-ling”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "việc đi thuyền buồm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người mặc áo phao kéo dây buồm giữa bọt sóng",
+     "prompt": "A life-vested person hauling a rope amid spray"
+    },
+    "examples": [
+     {
+      "collocation": "go sailing",
+      "collocationVi": "đi thuyền buồm",
+      "en": "We go sailing every August.",
+      "vi": "Tháng Tám nào chúng tôi cũng đi thuyền buồm.",
+      "grammar": {
+       "structure": "go sailing",
+       "points": [
+        "go + V-ing",
+        "every August"
+       ]
+      }
+     },
+     {
+      "collocation": "sailing lessons",
+      "collocationVi": "lớp học đi thuyền buồm",
+      "en": "He signed up for sailing lessons.",
+      "vi": "Anh ấy đăng ký lớp học đi thuyền buồm.",
+      "grammar": {
+       "structure": "sailing lessons",
+       "points": [
+        "signed up for là đăng ký",
+        "lessons số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "sailing club",
+      "collocationVi": "câu lạc bộ thuyền buồm",
+      "en": "The sailing club meets on Sundays.",
+      "vi": "Câu lạc bộ thuyền buồm họp vào Chủ nhật.",
+      "grammar": {
+       "structure": "a sailing club",
+       "points": [
+        "meets thêm s",
+        "on Sundays"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Smooth sailing là mọi việc êm xuôi."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "boating",
+      "nuance": "chơi thuyền",
+      "en": "Boating is popular here.",
+      "vi": "Chơi thuyền rất phổ biến ở đây."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đi thuyền buồm khó hơn vẻ ngoài.",
+      "hint": "harder than it looks, hiện tại",
+      "sampleAnswer": "Sailing is harder than it looks.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy yêu việc đi thuyền buồm từ nhỏ.",
+      "hint": "love, as a child, quá khứ",
+      "sampleAnswer": "She loved sailing as a child.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hôm nay là ngày đẹp để đi thuyền buồm.",
+      "hint": "a great day for, hiện tại",
+      "sampleAnswer": "It's a great day for sailing.",
+      "alsoCorrect": [
+       "Today is a great day for sailing."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 3105,
+  "word": "tail",
+  "ipa": "ˈteɪl",
+  "level": "B1",
+  "topics": [
+   "Thiên nhiên & thời tiết"
+  ],
+  "pronunciation": {
+   "stressNote": "Đọc giống tale: “tayl”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cái đuôi",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chó con xoay vòng đuổi theo phía sau của mình",
+     "prompt": "A puppy spinning after its own rear end"
+    },
+    "examples": [
+     {
+      "collocation": "wag its tail",
+      "collocationVi": "vẫy đuôi",
+      "en": "The puppy wagged its tail.",
+      "vi": "Chó con vẫy đuôi.",
+      "grammar": {
+       "structure": "wag its tail",
+       "points": [
+        "wagged gấp đôi g",
+        "its là của nó"
+       ]
+      }
+     },
+     {
+      "collocation": "long tail",
+      "collocationVi": "cái đuôi dài",
+      "en": "The monkey has a long tail.",
+      "vi": "Con khỉ có cái đuôi dài.",
+      "grammar": {
+       "structure": "a long tail",
+       "points": [
+        "has đi với số ít",
+        "a + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "chase its tail",
+      "collocationVi": "đuổi theo cái đuôi của nó",
+      "en": "The kitten loves to chase its tail.",
+      "vi": "Mèo con thích đuổi theo cái đuôi của nó.",
+      "grammar": {
+       "structure": "chase its tail",
+       "points": [
+        "loves to + V",
+        "its + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Heads or tails? là sấp hay ngửa khi tung đồng xu."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đừng kéo đuôi con mèo.",
+      "hint": "pull the cat's, phủ định",
+      "sampleAnswer": "Don't pull the cat's tail.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thằn lằn có thể mọc lại đuôi.",
+      "hint": "lizards can regrow their, số nhiều",
+      "sampleAnswer": "Lizards can regrow their tails.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đuôi máy bay màu đỏ.",
+      "hint": "the plane's, red, hiện tại",
+      "sampleAnswer": "The plane's tail is red.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "tails"
+  ]
+ },
+ {
+  "id": 3106,
+  "word": "talent",
+  "ipa": "ˈtælənt",
+  "level": "B1",
+  "topics": [
+   "Từ khái niệm chung",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “TAL-unt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tài năng, năng khiếu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đứa trẻ hát trên sân khấu nhỏ, ban giám khảo há hốc miệng",
+     "prompt": "A child singing on a small stage, stunned judges"
+    },
+    "examples": [
+     {
+      "collocation": "talent for",
+      "collocationVi": "năng khiếu, tài năng về",
+      "en": "He has a talent for languages.",
+      "vi": "Anh ấy có năng khiếu ngoại ngữ.",
+      "grammar": {
+       "structure": "a talent for + danh từ",
+       "points": [
+        "has đi với he",
+        "for + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "hidden talent",
+      "collocationVi": "tài năng tiềm ẩn, năng khiếu ẩn giấu",
+      "en": "Everyone has a hidden talent.",
+      "vi": "Ai cũng có một tài năng tiềm ẩn.",
+      "grammar": {
+       "structure": "a hidden talent",
+       "points": [
+        "everyone + số ít",
+        "hidden làm tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "talent show",
+      "collocationVi": "cuộc thi tài năng",
+      "en": "I juggled at the school talent show.",
+      "vi": "Tôi tung hứng trong cuộc thi tài năng ở trường.",
+      "grammar": {
+       "structure": "a talent show",
+       "points": [
+        "juggled thêm d",
+        "at + sự kiện"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Talent là bẩm sinh, skill là do luyện tập."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "gift",
+      "nuance": "thiên phú",
+      "en": "She has a gift for drawing.",
+      "vi": "Cô ấy có thiên phú vẽ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đừng lãng phí tài năng của bạn.",
+      "hint": "waste your, phủ định",
+      "sampleAnswer": "Don't waste your talent.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tài năng thôi chưa đủ.",
+      "hint": "alone, enough, phủ định, hiện tại",
+      "sampleAnswer": "Talent alone isn't enough.",
+      "alsoCorrect": [
+       "Talent alone is not enough."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy có nhiều tài năng.",
+      "hint": "many, số nhiều, hiện tại đơn",
+      "sampleAnswer": "She has many talents.",
+      "alsoCorrect": [
+       "She has a lot of talents."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "talented",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có tài"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "talents"
+  ]
+ },
+ {
+  "id": 3107,
+  "word": "submit",
+  "ipa": "səbˈmɪt",
+  "level": "B2",
+  "topics": [
+   "Học tập & trường lớp",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “sub-MIT”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "nộp, gửi",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con trỏ chuột bấm nút xanh ở cuối đơn trên mạng",
+     "prompt": "A cursor clicking a green button under an online form"
+    },
+    "examples": [
+     {
+      "collocation": "submit an application",
+      "collocationVi": "nộp đơn, gửi đơn",
+      "en": "Submit your application by May first.",
+      "vi": "Nộp đơn trước ngày một tháng Năm.",
+      "grammar": {
+       "structure": "submit + danh từ",
+       "points": [
+        "câu mệnh lệnh",
+        "by là trước hạn"
+       ]
+      }
+     },
+     {
+      "collocation": "submit a photo",
+      "collocationVi": "gửi ảnh, nộp ảnh",
+      "en": "Readers submitted hundreds of photos.",
+      "vi": "Độc giả gửi hàng trăm tấm ảnh.",
+      "grammar": {
+       "structure": "submit a photo",
+       "points": [
+        "submitted gấp đôi t",
+        "hundreds of + số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "submitted it late",
+      "collocationVi": "nộp nó trễ",
+      "en": "I submitted it an hour late.",
+      "vi": "Tôi nộp nó trễ một tiếng.",
+      "grammar": {
+       "structure": "submit + gì + late",
+       "points": [
+        "submitted gấp đôi t",
+        "an hour late"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Trang trọng hơn turn in, hand in."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "turn in",
+      "nuance": "giao lại",
+      "en": "Turn in your badge.",
+      "vi": "Giao lại thẻ của anh đi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi quên gửi biểu mẫu.",
+      "hint": "forget to, the form, quá khứ",
+      "sampleAnswer": "I forgot to submit the form.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy đã nộp ba truyện ngắn.",
+      "hint": "three short stories, quá khứ",
+      "sampleAnswer": "She submitted three short stories.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bấm vào đây để gửi.",
+      "hint": "click here to",
+      "sampleAnswer": "Click here to submit.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "khuất phục, phục tùng",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Đô vật vỗ tay xuống sàn xin thua",
+     "prompt": "A wrestler tapping the mat in surrender"
+    },
+    "examples": [
+     {
+      "collocation": "submit to",
+      "collocationVi": "khuất phục trước, phục tùng",
+      "en": "The town refused to submit to the invaders.",
+      "vi": "Thị trấn không chịu khuất phục trước quân xâm lược.",
+      "grammar": {
+       "structure": "submit to + ai",
+       "points": [
+        "refused to + V",
+        "to + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "never submit",
+      "collocationVi": "không bao giờ khuất phục",
+      "en": "We will never submit.",
+      "vi": "Chúng tôi sẽ không bao giờ khuất phục.",
+      "grammar": {
+       "structure": "never submit",
+       "points": [
+        "will never + V",
+        "never đứng giữa will và V"
+       ]
+      }
+     },
+     {
+      "collocation": "forced to submit",
+      "collocationVi": "buộc phải khuất phục, bị ép phục tùng",
+      "en": "The fighter was forced to submit.",
+      "vi": "Võ sĩ buộc phải khuất phục.",
+      "grammar": {
+       "structure": "be forced to submit",
+       "points": [
+        "was + V3 là bị động",
+        "to + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nghĩa này đi với to: submit to authority."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "surrender",
+      "nuance": "đầu hàng",
+      "en": "The army surrendered.",
+      "vi": "Quân đội đã đầu hàng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "resist",
+      "nuance": "kháng cự",
+      "en": "They resisted for months.",
+      "vi": "Họ kháng cự suốt nhiều tháng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy không phục tùng ai cả.",
+      "hint": "to no one, hiện tại đơn",
+      "sampleAnswer": "She submits to no one.",
+      "alsoCorrect": [
+       "She submits to nobody."
+      ]
+     },
+     {
+      "promptVi": "Họ cuối cùng đã khuất phục trước đòi hỏi của anh ta.",
+      "hint": "finally, to his demands, quá khứ",
+      "sampleAnswer": "They finally submitted to his demands.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi sẽ không khuất phục trước nỗi sợ.",
+      "hint": "won't, to fear",
+      "sampleAnswer": "I won't submit to fear.",
+      "alsoCorrect": [
+       "I will not submit to fear."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "submission",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự nộp bài; sự phục tùng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "submits",
+   "submitted",
+   "submitting"
+  ]
+ },
+ {
+  "id": 3108,
+  "word": "sum",
+  "ipa": "ˈsʌm",
+  "level": "B2",
+  "topics": [
+   "Khoa học & con số",
+   "Giao tiếp & ý kiến",
+   "Mua sắm & tiền bạc"
+  ],
+  "pronunciation": {
+   "stressNote": "Đọc giống some: “sum”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tổng, tổng số tiền",
+    "register": "trung tính",
+    "image": {
+     "alt": "Phép cộng trên bảng, gạch ngang và số cuối được khoanh",
+     "prompt": "An addition on a board with the bottom number circled"
+    },
+    "examples": [
+     {
+      "collocation": "sum of",
+      "collocationVi": "tổng của",
+      "en": "The sum of two and three is five.",
+      "vi": "Tổng của hai và ba là năm.",
+      "grammar": {
+       "structure": "the sum of A and B",
+       "points": [
+        "is vì sum số ít",
+        "of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "large sum of money",
+      "collocationVi": "số tiền lớn, một tổng tiền lớn",
+      "en": "He left a large sum of money to his cat.",
+      "vi": "Ông ấy để lại một số tiền lớn cho con mèo.",
+      "grammar": {
+       "structure": "a large sum of money",
+       "points": [
+        "left là quá khứ của leave",
+        "leave + gì + to + ai"
+       ]
+      }
+     },
+     {
+      "collocation": "lump sum",
+      "collocationVi": "trọn một lần, tổng tiền trả một lần",
+      "en": "She took the prize as a lump sum.",
+      "vi": "Cô ấy nhận giải thưởng trọn một lần.",
+      "grammar": {
+       "structure": "a lump sum",
+       "points": [
+        "took là quá khứ của take",
+        "as + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Greater than the sum of its parts là toàn thể hơn tổng các phần."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "total",
+      "nuance": "con số cộng lại",
+      "en": "The total is forty dollars.",
+      "vi": "Con số cộng lại là bốn mươi đô."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ trả một số tiền khổng lồ.",
+      "hint": "pay a huge, quá khứ",
+      "sampleAnswer": "They paid a huge sum.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tổng các góc là 180 độ.",
+      "hint": "the, of the angles, 180 degrees, hiện tại",
+      "sampleAnswer": "The sum of the angles is 180 degrees.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Số tiền đó thật vô lý.",
+      "hint": "that, ridiculous, hiện tại",
+      "sampleAnswer": "That sum is ridiculous.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tóm gọn, nói gọn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người gom cả bảng ghi chú vào một tờ giấy nhớ",
+     "prompt": "Someone condensing a full board into one sticky note"
+    },
+    "examples": [
+     {
+      "collocation": "sum up",
+      "collocationVi": "tóm gọn, nói gọn lại",
+      "en": "Let me sum up the plan.",
+      "vi": "Để tôi tóm gọn kế hoạch.",
+      "grammar": {
+       "structure": "sum up + danh từ",
+       "points": [
+        "let me + V",
+        "up không bỏ được"
+       ]
+      }
+     },
+     {
+      "collocation": "that sums it up",
+      "collocationVi": "nói gọn là thế, vậy là tóm gọn đủ rồi",
+      "en": "Tired and happy: that sums it up.",
+      "vi": "Mệt mà vui: nói gọn là thế.",
+      "grammar": {
+       "structure": "that sums it up",
+       "points": [
+        "sums thêm s",
+        "it đứng giữa sum và up"
+       ]
+      }
+     },
+     {
+      "collocation": "to sum up",
+      "collocationVi": "nói gọn lại, tóm gọn",
+      "en": "To sum up, we won.",
+      "vi": "Nói gọn lại, chúng ta đã thắng.",
+      "grammar": {
+       "structure": "to sum up, + câu",
+       "points": [
+        "đứng đầu câu có dấu phẩy",
+        "won là quá khứ của win"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nghĩa này luôn có up."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bức ảnh này tóm gọn chuyến đi của chúng tôi.",
+      "hint": "this photo, up our trip, hiện tại đơn",
+      "sampleAnswer": "This photo sums up our trip.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy tóm gọn nó trong một từ.",
+      "hint": "it up in one word, quá khứ",
+      "sampleAnswer": "She summed it up in one word.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn có thể tóm gọn cuốn sách không?",
+      "hint": "can you, up the book",
+      "sampleAnswer": "Can you sum up the book?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "summary",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bản tóm tắt"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "sums",
+   "summed",
+   "summing"
+  ]
+ },
+ {
+  "id": 3109,
+  "word": "incidence",
+  "ipa": "ˈɪnsədəns",
+  "level": "C1",
+  "topics": [
+   "Khoa học & con số",
+   "Sức khoẻ & cơ thể"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “IN-sih-dunss”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tỷ lệ mắc, tần suất xảy ra",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bản đồ có chấm đỏ dày ở vài vùng, thưa ở vùng khác",
+     "prompt": "A map dotted red, dense in some areas and sparse in others"
+    },
+    "examples": [
+     {
+      "collocation": "incidence of",
+      "collocationVi": "tỷ lệ mắc, tần suất xảy ra",
+      "en": "The incidence of asthma is rising.",
+      "vi": "Tỷ lệ mắc hen suyễn đang tăng.",
+      "grammar": {
+       "structure": "the incidence of + danh từ",
+       "points": [
+        "is + V-ing",
+        "of + bệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "high incidence",
+      "collocationVi": "tỷ lệ mắc cao",
+      "en": "The valley has a high incidence of skin cancer.",
+      "vi": "Thung lũng này có tỷ lệ mắc ung thư da cao.",
+      "grammar": {
+       "structure": "a high incidence of",
+       "points": [
+        "has đi với số ít",
+        "a + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "reduce the incidence",
+      "collocationVi": "giảm tỷ lệ mắc, giảm tần suất",
+      "en": "Clean water reduces the incidence of disease.",
+      "vi": "Nước sạch làm giảm tỷ lệ mắc bệnh.",
+      "grammar": {
+       "structure": "reduce the incidence of",
+       "points": [
+        "reduces thêm s",
+        "the + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Incidents là các sự việc, đọc gần giống. Incidence là mức độ xảy ra."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "frequency",
+      "nuance": "tần số",
+      "en": "The frequency of storms is up.",
+      "vi": "Tần số bão tăng lên."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tỷ lệ mắc bệnh thấp ở đây.",
+      "hint": "the, of the disease, low here, hiện tại",
+      "sampleAnswer": "The incidence of the disease is low here.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ nghiên cứu tần suất xảy ra ngã ở người già.",
+      "hint": "study the, of falls among seniors, hiện tại đơn",
+      "sampleAnswer": "They study the incidence of falls among seniors.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Vắc xin hạ tỷ lệ mắc sởi.",
+      "hint": "the vaccine, lower the, of measles, quá khứ",
+      "sampleAnswer": "The vaccine lowered the incidence of measles.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "incident",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự việc"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 3110,
+  "word": "inclined",
+  "ipa": "ɪnˈklaɪnd",
+  "level": "C1",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “in-KLYND”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có xu hướng, nghiêng về",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Cái cân hai đĩa nghiêng hẳn về một phía",
+     "prompt": "A two-pan balance tipping to one side"
+    },
+    "examples": [
+     {
+      "collocation": "inclined to",
+      "collocationVi": "có xu hướng, nghiêng về phía",
+      "en": "I'm inclined to agree with her.",
+      "vi": "Tôi nghiêng về phía đồng ý với cô ấy.",
+      "grammar": {
+       "structure": "be inclined to + V",
+       "points": [
+        "I'm là I am",
+        "to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "if you're so inclined",
+      "collocationVi": "nếu bạn có ý đó, nếu bạn nghiêng về việc đó",
+      "en": "Stay for dinner, if you're so inclined.",
+      "vi": "Ở lại ăn tối nhé, nếu bạn có ý đó.",
+      "grammar": {
+       "structure": "if you're so inclined",
+       "points": [
+        "câu mệnh lệnh",
+        "you're là you are"
+       ]
+      }
+     },
+     {
+      "collocation": "musically inclined",
+      "collocationVi": "có năng khiếu âm nhạc, nghiêng về âm nhạc",
+      "en": "None of us are musically inclined.",
+      "vi": "Chẳng ai trong chúng tôi có năng khiếu âm nhạc.",
+      "grammar": {
+       "structure": "trạng từ + inclined",
+       "points": [
+        "none of us",
+        "musically đứng trước inclined"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "I'm inclined to think là cách nói ý kiến nhẹ nhàng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "likely",
+      "nuance": "dễ",
+      "en": "He's likely to forget.",
+      "vi": "Anh ấy dễ quên lắm."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "reluctant",
+      "nuance": "ngần ngại",
+      "en": "She was reluctant to leave.",
+      "vi": "Cô ấy ngần ngại rời đi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Anh ấy có xu hướng lo lắng.",
+      "hint": "to worry, hiện tại",
+      "sampleAnswer": "He's inclined to worry.",
+      "alsoCorrect": [
+       "He is inclined to worry."
+      ]
+     },
+     {
+      "promptVi": "Tôi nghiêng về phía nói có.",
+      "hint": "to say yes, hiện tại",
+      "sampleAnswer": "I'm inclined to say yes.",
+      "alsoCorrect": [
+       "I am inclined to say yes."
+      ]
+     },
+     {
+      "promptVi": "Con gái họ có thiên hướng nghệ thuật.",
+      "hint": "their daughter, artistically, hiện tại",
+      "sampleAnswer": "Their daughter is artistically inclined.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "inclination",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khuynh hướng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

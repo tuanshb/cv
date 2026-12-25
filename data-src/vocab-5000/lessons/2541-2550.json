@@ -1,0 +1,1222 @@
+[
+ {
+  "id": 2541,
+  "word": "news",
+  "ipa": "ˈnuːz",
+  "level": "A1",
+  "topics": [
+   "Tin tức & truyền thông"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “nooz”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tin tức, tin",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người dẫn chương trình sau bàn, bản đồ và dòng chữ chạy",
+     "prompt": "An anchor at a desk with maps and a ticker"
+    },
+    "examples": [
+     {
+      "collocation": "good news",
+      "collocationVi": "tin vui, tin tốt",
+      "en": "I have good news!",
+      "vi": "Tôi có tin vui!",
+      "grammar": {
+       "structure": "good news",
+       "points": [
+        "news không đếm được, không có a",
+        "have không s vì I"
+       ]
+      }
+     },
+     {
+      "collocation": "watch the news",
+      "collocationVi": "xem tin tức, xem thời sự",
+      "en": "We watch the news at six.",
+      "vi": "Chúng tôi xem tin tức lúc sáu giờ.",
+      "grammar": {
+       "structure": "watch the news",
+       "points": [
+        "the news luôn có the",
+        "at + giờ"
+       ]
+      }
+     },
+     {
+      "collocation": "piece of news",
+      "collocationVi": "một tin, mẩu tin",
+      "en": "That's a strange piece of news.",
+      "vi": "Đó là một mẩu tin lạ.",
+      "grammar": {
+       "structure": "a piece of news",
+       "points": [
+        "đếm news bằng piece",
+        "that's là that is"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Có s nhưng là số ít: The news is bad, không phải are. No news is good news là không có tin gì tức là ổn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "report",
+      "nuance": "bản tường thuật",
+      "en": "The report was wrong.",
+      "vi": "Bản tường thuật bị sai."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tin tức buồn quá.",
+      "hint": "the, so sad, hiện tại",
+      "sampleAnswer": "The news is so sad.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn nghe tin chưa?",
+      "hint": "did you hear the",
+      "sampleAnswer": "Did you hear the news?",
+      "alsoCorrect": [
+       "Have you heard the news?"
+      ]
+     },
+     {
+      "promptVi": "Cô ấy đọc tin tức trên điện thoại.",
+      "hint": "read the, on her phone, hiện tại đơn",
+      "sampleAnswer": "She reads the news on her phone.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "newspaper",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tờ báo"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2542,
+  "word": "newspaper",
+  "ipa": "ˈnuːzpeɪpɝ",
+  "level": "A1",
+  "topics": [
+   "Tin tức & truyền thông"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “NOOZ-pay-per”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tờ báo (báo giấy)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Giấy cuộn tròn quấn dây thun nằm trên bậc cửa đẫm sương",
+     "prompt": "A rolled, rubber-banded paper on a dewy doorstep"
+    },
+    "examples": [
+     {
+      "collocation": "read the newspaper",
+      "collocationVi": "đọc báo, đọc tờ báo",
+      "en": "Grandpa reads the newspaper with a magnifying glass.",
+      "vi": "Ông đọc báo bằng kính lúp.",
+      "grammar": {
+       "structure": "read the newspaper",
+       "points": [
+        "reads thêm s",
+        "with + dụng cụ"
+       ]
+      }
+     },
+     {
+      "collocation": "local newspaper",
+      "collocationVi": "báo địa phương, tờ báo địa phương",
+      "en": "The local newspaper printed my letter.",
+      "vi": "Báo địa phương đăng thư của tôi.",
+      "grammar": {
+       "structure": "the local newspaper",
+       "points": [
+        "printed thêm ed",
+        "the + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "newspaper article",
+      "collocationVi": "bài báo, bài viết trên báo",
+      "en": "He saved every newspaper article about her.",
+      "vi": "Anh ấy giữ mọi bài báo viết về cô ấy.",
+      "grammar": {
+       "structure": "a newspaper article",
+       "points": [
+        "saved thêm d",
+        "every + số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Nói tắt là paper: Did you see today's paper?"
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy bọc cốc bằng giấy báo.",
+      "hint": "wrap the mugs in, quá khứ",
+      "sampleAnswer": "She wrapped the mugs in newspaper.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tờ báo này giá hai đô.",
+      "hint": "this, cost two dollars, hiện tại đơn",
+      "sampleAnswer": "This newspaper costs two dollars.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi từng đi giao báo.",
+      "hint": "used to deliver, số nhiều",
+      "sampleAnswer": "I used to deliver newspapers.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "newspapers"
+  ]
+ },
+ {
+  "id": 2543,
+  "word": "original",
+  "ipa": "ɝˈɪdʒənəl",
+  "level": "A2",
+  "topics": [
+   "Tính chất & mô tả",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-RIJ-uh-nul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nguyên bản, ban đầu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bản vẽ phác bằng chì cũ đặt cạnh bức tranh hoàn chỉnh",
+     "prompt": "An aged pencil sketch beside the finished painting"
+    },
+    "examples": [
+     {
+      "collocation": "original plan",
+      "collocationVi": "kế hoạch ban đầu",
+      "en": "Our original plan was to drive.",
+      "vi": "Kế hoạch ban đầu của chúng tôi là lái xe.",
+      "grammar": {
+       "structure": "sở hữu + original plan",
+       "points": [
+        "was to + V",
+        "our + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "original price",
+      "collocationVi": "giá ban đầu, giá gốc ban đầu",
+      "en": "Take half off the original price.",
+      "vi": "Giảm một nửa so với giá ban đầu.",
+      "grammar": {
+       "structure": "the original price",
+       "points": [
+        "take off là giảm bớt",
+        "the + original"
+       ]
+      }
+     },
+     {
+      "collocation": "original owner",
+      "collocationVi": "chủ ban đầu, người chủ đầu tiên",
+      "en": "The original owner kept the receipts.",
+      "vi": "Người chủ ban đầu giữ lại hóa đơn.",
+      "grammar": {
+       "structure": "the original owner",
+       "points": [
+        "kept là quá khứ của keep",
+        "receipts số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "The original là danh từ: bản gốc, trái với a copy."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "initial",
+      "nuance": "bước đầu",
+      "en": "The initial cost is low.",
+      "vi": "Chi phí bước đầu thấp."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "final",
+      "nuance": "cuối cùng",
+      "en": "This is the final version.",
+      "vi": "Đây là phiên bản cuối cùng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Sàn nhà là sàn nguyên bản.",
+      "hint": "the floors, hiện tại",
+      "sampleAnswer": "The floors are original.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi thích màu ban đầu hơn.",
+      "hint": "prefer the, color, hiện tại đơn",
+      "sampleAnswer": "I prefer the original color.",
+      "alsoCorrect": [
+       "I like the original color better."
+      ]
+     },
+     {
+      "promptVi": "Chỉ còn hai thành viên ban đầu.",
+      "hint": "only two, members are left",
+      "sampleAnswer": "Only two original members are left.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "sáng tạo, độc đáo",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con cá tím bơi ngược giữa đàn cá xám giống hệt",
+     "prompt": "One purple fish swimming against identical gray ones"
+    },
+    "examples": [
+     {
+      "collocation": "original idea",
+      "collocationVi": "ý tưởng độc đáo, ý tưởng sáng tạo",
+      "en": "That's a really original idea.",
+      "vi": "Đó là một ý tưởng thật độc đáo.",
+      "grammar": {
+       "structure": "an original idea",
+       "points": [
+        "that's là that is",
+        "really nhấn mạnh"
+       ]
+      }
+     },
+     {
+      "collocation": "highly original",
+      "collocationVi": "rất sáng tạo, cực kỳ độc đáo",
+      "en": "Her costumes are highly original.",
+      "vi": "Trang phục của cô ấy rất sáng tạo.",
+      "grammar": {
+       "structure": "highly original",
+       "points": [
+        "are vì costumes số nhiều",
+        "highly là rất, trang trọng"
+       ]
+      }
+     },
+     {
+      "collocation": "not very original",
+      "collocationVi": "không sáng tạo lắm, chẳng độc đáo lắm",
+      "en": "The title is not very original.",
+      "vi": "Tựa đề không sáng tạo lắm.",
+      "grammar": {
+       "structure": "not very original",
+       "points": [
+        "is not + very + tính từ",
+        "nói giảm để chê"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Danh từ originality là tính độc đáo."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "creative",
+      "nuance": "giàu óc tưởng tượng",
+      "en": "He's a creative writer.",
+      "vi": "Anh ấy là cây bút giàu óc tưởng tượng."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "unoriginal",
+      "nuance": "rập khuôn",
+      "en": "The logo is unoriginal.",
+      "vi": "Mẫu biểu trưng này rập khuôn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Phong cách của anh ấy rất độc đáo.",
+      "hint": "his style, very, hiện tại",
+      "sampleAnswer": "His style is very original.",
+      "alsoCorrect": [
+       "His style is really original."
+      ]
+     },
+     {
+      "promptVi": "Hãy sáng tạo lên.",
+      "hint": "be",
+      "sampleAnswer": "Be original.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ viết nhạc độc đáo.",
+      "hint": "write, music, hiện tại đơn",
+      "sampleAnswer": "They write original music.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "originally",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "ban đầu"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "originals"
+  ]
+ },
+ {
+  "id": 2544,
+  "word": "ourselves",
+  "ipa": "aʊɝˈsɛlvz",
+  "level": "A2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ar-SELVZ” hoặc “ow-er-SELVZ”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "đại từ",
+    "meaningVi": "chính chúng ta",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai người cùng soi mình xuống mặt hồ lặng",
+     "prompt": "Two people gazing at their reflections in a still lake"
+    },
+    "examples": [
+     {
+      "collocation": "by ourselves",
+      "collocationVi": "tự chúng ta, một mình chúng tôi",
+      "en": "We built the deck by ourselves.",
+      "vi": "Chúng tôi tự mình dựng sàn gỗ.",
+      "grammar": {
+       "structure": "by ourselves",
+       "points": [
+        "built là quá khứ của build",
+        "by ourselves là không ai giúp"
+       ]
+      }
+     },
+     {
+      "collocation": "enjoy ourselves",
+      "collocationVi": "vui vẻ, tận hưởng",
+      "en": "We really enjoyed ourselves at the lake.",
+      "vi": "Chúng tôi đã rất vui vẻ ở hồ.",
+      "grammar": {
+       "structure": "enjoy + ourselves",
+       "points": [
+        "enjoyed thêm ed",
+        "really nhấn mạnh"
+       ]
+      }
+     },
+     {
+      "collocation": "remind ourselves",
+      "collocationVi": "tự nhắc chính chúng ta, tự nhắc mình",
+      "en": "We must remind ourselves to rest.",
+      "vi": "Chúng ta phải tự nhắc mình nghỉ ngơi.",
+      "grammar": {
+       "structure": "remind ourselves to + V",
+       "points": [
+        "must + V",
+        "to + nguyên mẫu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Viết liền, đuôi selves vì là số nhiều."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chúng tôi tự nấu ăn.",
+      "hint": "cook the meal, quá khứ",
+      "sampleAnswer": "We cooked the meal ourselves.",
+      "alsoCorrect": [
+       "We cooked the meal by ourselves."
+      ]
+     },
+     {
+      "promptVi": "Chúng ta nên tự giới thiệu.",
+      "hint": "should introduce",
+      "sampleAnswer": "We should introduce ourselves.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng ta chỉ có thể trách chính mình.",
+      "hint": "can only blame",
+      "sampleAnswer": "We can only blame ourselves.",
+      "alsoCorrect": [
+       "We only have ourselves to blame."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2545,
+  "word": "punishment",
+  "ipa": "ˈpʌnɪʃmənt",
+  "level": "B1",
+  "topics": [
+   "Luật pháp & tội phạm"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “PUN-ish-munt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "hình phạt, sự trừng phạt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bảng đen viết lặp một câu trăm lần, viên phấn mòn",
+     "prompt": "A chalkboard with one line repeated, a worn chalk nub"
+    },
+    "examples": [
+     {
+      "collocation": "harsh punishment",
+      "collocationVi": "hình phạt nặng nề, sự trừng phạt khắc nghiệt",
+      "en": "Ten years is a harsh punishment.",
+      "vi": "Mười năm là một hình phạt nặng nề.",
+      "grammar": {
+       "structure": "a harsh punishment",
+       "points": [
+        "is vì mười năm là một khối",
+        "a + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "punishment for",
+      "collocationVi": "hình phạt cho, hình phạt vì",
+      "en": "The punishment for cheating is an F.",
+      "vi": "Hình phạt cho việc gian lận là điểm F.",
+      "grammar": {
+       "structure": "the punishment for + V-ing",
+       "points": [
+        "is + an",
+        "for + V-ing"
+       ]
+      }
+     },
+     {
+      "collocation": "as punishment",
+      "collocationVi": "như một hình phạt, để trừng phạt",
+      "en": "He lost his phone as punishment.",
+      "vi": "Cậu ấy bị tịch thu điện thoại như một hình phạt.",
+      "grammar": {
+       "structure": "as punishment",
+       "points": [
+        "lost là quá khứ của lose",
+        "không có a"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Capital punishment là án tử hình."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "penalty",
+      "nuance": "tiền phạt",
+      "en": "The penalty is fifty dollars.",
+      "vi": "Tiền phạt là năm mươi đô."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "reward",
+      "nuance": "phần thưởng",
+      "en": "The reward was worth it.",
+      "vi": "Phần thưởng rất đáng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đó không phải là một hình phạt.",
+      "hint": "it, a, phủ định, hiện tại",
+      "sampleAnswer": "It's not a punishment.",
+      "alsoCorrect": [
+       "It isn't a punishment."
+      ]
+     },
+     {
+      "promptVi": "Hình phạt phù hợp với tội.",
+      "hint": "the, fit the crime, hiện tại đơn",
+      "sampleAnswer": "The punishment fits the crime.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy chấp nhận hình phạt của mình.",
+      "hint": "accept her, quá khứ",
+      "sampleAnswer": "She accepted her punishment.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "punish",
+    "partOfSpeech": "động từ",
+    "meaningVi": "trừng phạt"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "punishments"
+  ]
+ },
+ {
+  "id": 2546,
+  "word": "qualification",
+  "ipa": "kwɑːləfəˈkeɪʃən",
+  "level": "B1",
+  "topics": [
+   "Học tập & trường lớp",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm bốn: “kwah-luh-fuh-KAY-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bằng cấp, trình độ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tường treo ba tấm bằng đóng khung, ảnh tốt nghiệp",
+     "prompt": "A wall with three framed diplomas and a graduation photo"
+    },
+    "examples": [
+     {
+      "collocation": "job qualifications",
+      "collocationVi": "trình độ cần cho công việc, bằng cấp cần cho công việc",
+      "en": "The job qualifications include a driver's license.",
+      "vi": "Trình độ cần cho công việc gồm cả bằng lái xe.",
+      "grammar": {
+       "structure": "job qualifications",
+       "points": [
+        "include không s vì số nhiều",
+        "danh từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "teaching qualification",
+      "collocationVi": "bằng sư phạm, bằng cấp giảng dạy",
+      "en": "She has no teaching qualification.",
+      "vi": "Cô ấy không có bằng cấp giảng dạy.",
+      "grammar": {
+       "structure": "a teaching qualification",
+       "points": [
+        "has no + danh từ",
+        "teaching đứng trước"
+       ]
+      }
+     },
+     {
+      "collocation": "meet the qualifications",
+      "collocationVi": "đáp ứng trình độ, đủ trình độ yêu cầu",
+      "en": "Only two people meet the qualifications.",
+      "vi": "Chỉ hai người đủ trình độ yêu cầu.",
+      "grammar": {
+       "structure": "meet the qualifications",
+       "points": [
+        "meet ở đây là đáp ứng",
+        "không s vì people số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Ở Mỹ bằng đại học gọi là degree. Qualifications rộng hơn: gồm cả kinh nghiệm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "credentials",
+      "nuance": "giấy tờ chuyên môn",
+      "en": "Show me your credentials.",
+      "vi": "Cho tôi xem giấy tờ chuyên môn của bạn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Trình độ của bạn là gì?",
+      "hint": "what are your, số nhiều",
+      "sampleAnswer": "What are your qualifications?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy có trình độ phù hợp.",
+      "hint": "have the right, số nhiều, hiện tại đơn",
+      "sampleAnswer": "He has the right qualifications.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hãy liệt kê bằng cấp của bạn.",
+      "hint": "list your, số nhiều",
+      "sampleAnswer": "List your qualifications.",
+      "alsoCorrect": [
+       "Please list your qualifications."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "qualify",
+    "partOfSpeech": "động từ",
+    "meaningVi": "đủ điều kiện"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "qualifications"
+  ]
+ },
+ {
+  "id": 2547,
+  "word": "gender",
+  "ipa": "ˈdʒɛndɝ",
+  "level": "B2",
+  "topics": [
+   "Chính trị & xã hội",
+   "Ngoại hình"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “JEN-der”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "giới, giới tính",
+    "register": "trung tính",
+    "image": {
+     "alt": "Biểu mẫu có ô chọn nam, nữ và khác, cây bút bên cạnh",
+     "prompt": "A form with male, female and other checkboxes, a pen"
+    },
+    "examples": [
+     {
+      "collocation": "gender gap",
+      "collocationVi": "khoảng cách giới, chênh lệch giữa các giới",
+      "en": "The gender gap in pay is shrinking.",
+      "vi": "Khoảng cách giới về lương đang thu hẹp.",
+      "grammar": {
+       "structure": "the gender gap in",
+       "points": [
+        "is + V-ing",
+        "in + lĩnh vực"
+       ]
+      }
+     },
+     {
+      "collocation": "gender roles",
+      "collocationVi": "vai trò giới",
+      "en": "The film plays with gender roles.",
+      "vi": "Bộ phim đùa nghịch với vai trò giới.",
+      "grammar": {
+       "structure": "gender roles",
+       "points": [
+        "plays thêm s",
+        "roles số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "regardless of gender",
+      "collocationVi": "bất kể giới tính, không phân biệt giới tính",
+      "en": "We hire people regardless of gender.",
+      "vi": "Chúng tôi tuyển người bất kể giới tính.",
+      "grammar": {
+       "structure": "regardless of + danh từ",
+       "points": [
+        "hire không s",
+        "không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Nhiều người Mỹ phân biệt sex là giới sinh học, gender là giới theo xã hội và bản thân."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ chưa muốn biết giới tính của em bé.",
+      "hint": "want to know the baby's, phủ định, hiện tại đơn",
+      "sampleAnswer": "They don't want to know the baby's gender.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Danh từ tiếng Tây Ban Nha có giống.",
+      "hint": "Spanish nouns, hiện tại đơn",
+      "sampleAnswer": "Spanish nouns have gender.",
+      "alsoCorrect": [
+       "Spanish nouns have a gender."
+      ]
+     },
+     {
+      "promptVi": "Đơn này hỏi về giới tính.",
+      "hint": "the form, ask about, hiện tại đơn",
+      "sampleAnswer": "The form asks about gender.",
+      "alsoCorrect": [
+       "The form asks about your gender."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "genders"
+  ]
+ },
+ {
+  "id": 2548,
+  "word": "genre",
+  "ipa": "ˈʒɑːnrə",
+  "level": "B2",
+  "topics": [
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Âm đầu mềm như trong beige: “ZHAHN-ruh”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thể loại, dòng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Kệ sách chia ô có hình tên lửa, trái tim, kính lúp, con ma",
+     "prompt": "Shelves tagged with a rocket, heart, magnifier and ghost"
+    },
+    "examples": [
+     {
+      "collocation": "favorite genre",
+      "collocationVi": "thể loại yêu thích",
+      "en": "Horror is my favorite genre.",
+      "vi": "Kinh dị là thể loại yêu thích của tôi.",
+      "grammar": {
+       "structure": "my favorite genre",
+       "points": [
+        "is + sở hữu",
+        "favorite viết kiểu Mỹ"
+       ]
+      }
+     },
+     {
+      "collocation": "music genre",
+      "collocationVi": "dòng nhạc, thể loại nhạc",
+      "en": "He invented a new music genre.",
+      "vi": "Anh ấy sáng tạo ra một dòng nhạc mới.",
+      "grammar": {
+       "structure": "a music genre",
+       "points": [
+        "invented thêm ed",
+        "a new + danh từ ghép"
+       ]
+      }
+     },
+     {
+      "collocation": "mix genres",
+      "collocationVi": "pha trộn thể loại, trộn nhiều thể loại",
+      "en": "Her books mix genres.",
+      "vi": "Sách của cô ấy pha trộn thể loại.",
+      "grammar": {
+       "structure": "mix genres",
+       "points": [
+        "mix không s vì books số nhiều",
+        "genres số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Từ gốc Pháp nên đọc lạ. Dùng cho sách, phim, nhạc, tranh."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "category",
+      "nuance": "hạng mục",
+      "en": "She won in every category.",
+      "vi": "Cô ấy thắng ở mọi hạng mục."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn thích thể loại nào?",
+      "hint": "which, do you like",
+      "sampleAnswer": "Which genre do you like?",
+      "alsoCorrect": [
+       "What genre do you like?"
+      ]
+     },
+     {
+      "promptVi": "Phim này không thuộc một thể loại nào.",
+      "hint": "this movie, fit one, phủ định, hiện tại đơn",
+      "sampleAnswer": "This movie doesn't fit one genre.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Truyện trinh thám là một thể loại phổ biến.",
+      "hint": "crime fiction, a popular, hiện tại",
+      "sampleAnswer": "Crime fiction is a popular genre.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "genres"
+  ]
+ },
+ {
+  "id": 2549,
+  "word": "explicit",
+  "ipa": "ɪkˈsplɪsət",
+  "level": "C1",
+  "topics": [
+   "Tính chất & mô tả",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ik-SPLIS-it”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nói rõ, không che giấu",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bảng chỉ dẫn từng bước có mũi tên, số và chữ in đậm",
+     "prompt": "A step-by-step sign with arrows, numbers and bold text"
+    },
+    "examples": [
+     {
+      "collocation": "explicit instructions",
+      "collocationVi": "chỉ dẫn rõ ràng, lời dặn nói rõ",
+      "en": "I left explicit instructions.",
+      "vi": "Tôi đã để lại chỉ dẫn rõ ràng.",
+      "grammar": {
+       "structure": "explicit instructions",
+       "points": [
+        "left là quá khứ của leave",
+        "instructions số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "be explicit about",
+      "collocationVi": "nói rõ về, nói thẳng về",
+      "en": "Be explicit about what you want.",
+      "vi": "Hãy nói rõ về điều bạn muốn.",
+      "grammar": {
+       "structure": "be explicit about",
+       "points": [
+        "câu mệnh lệnh",
+        "what + câu làm tân ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "explicit lyrics",
+      "collocationVi": "lời bài hát có từ tục, lời nhạc không che giấu",
+      "en": "The album has explicit lyrics.",
+      "vi": "Album có lời bài hát có từ tục.",
+      "grammar": {
+       "structure": "explicit lyrics",
+       "points": [
+        "has đi với số ít",
+        "nhãn dán trên nhạc ở Mỹ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Explicit content trên nhạc, phim: nội dung người lớn, từ tục."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "implicit",
+      "nuance": "ngầm",
+      "en": "There was an implicit threat.",
+      "vi": "Có một lời đe dọa ngầm."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Luật nói rất rõ.",
+      "hint": "the law, very, hiện tại",
+      "sampleAnswer": "The law is very explicit.",
+      "alsoCorrect": [
+       "The law is quite explicit."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy cho phép rõ ràng.",
+      "hint": "give, permission, quá khứ",
+      "sampleAnswer": "She gave explicit permission.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ cần được cảnh báo rõ.",
+      "hint": "need an, warning, hiện tại đơn",
+      "sampleAnswer": "They need an explicit warning.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "explicitly",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách rõ ràng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2550,
+  "word": "exploitation",
+  "ipa": "ɛksplɔɪˈteɪʃən",
+  "level": "C1",
+  "topics": [
+   "Chính trị & xã hội"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “ek-sploy-TAY-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự bóc lột, lợi dụng",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Dãy thợ may cúi gập dưới đèn mờ, chủ đếm tiền trên cao",
+     "prompt": "Hunched sewers in dim light, a boss counting cash above"
+    },
+    "examples": [
+     {
+      "collocation": "exploitation of workers",
+      "collocationVi": "sự bóc lột công nhân, bóc lột người lao động",
+      "en": "The report exposed the exploitation of workers.",
+      "vi": "Bản báo cáo phơi bày sự bóc lột công nhân.",
+      "grammar": {
+       "structure": "the exploitation of + danh từ",
+       "points": [
+        "exposed thêm d",
+        "of + người bị hại"
+       ]
+      }
+     },
+     {
+      "collocation": "child exploitation",
+      "collocationVi": "sự bóc lột trẻ em, lợi dụng trẻ em",
+      "en": "The group fights child exploitation.",
+      "vi": "Nhóm này chống lại sự bóc lột trẻ em.",
+      "grammar": {
+       "structure": "child exploitation",
+       "points": [
+        "fights thêm s",
+        "danh từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "protect from exploitation",
+      "collocationVi": "bảo vệ khỏi sự bóc lột, bảo vệ khỏi bị lợi dụng",
+      "en": "Laws protect farmhands from exploitation.",
+      "vi": "Luật bảo vệ người làm thuê ở nông trại khỏi sự bóc lột.",
+      "grammar": {
+       "structure": "protect A from B",
+       "points": [
+        "protect không s",
+        "from là khỏi"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Với tài nguyên, exploitation là việc khai thác: the exploitation of oil."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "abuse",
+      "nuance": "sự ngược đãi",
+      "en": "He reported the abuse.",
+      "vi": "Anh ấy báo cáo sự ngược đãi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đó là sự bóc lột.",
+      "hint": "hiện tại",
+      "sampleAnswer": "It's exploitation.",
+      "alsoCorrect": [
+       "That's exploitation."
+      ]
+     },
+     {
+      "promptVi": "Họ lên tiếng chống lại sự bóc lột.",
+      "hint": "speak out against, quá khứ",
+      "sampleAnswer": "They spoke out against exploitation.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Lương thấp là một dạng bóc lột.",
+      "hint": "low pay, a form of, hiện tại",
+      "sampleAnswer": "Low pay is a form of exploitation.",
+      "alsoCorrect": [
+       "Low wages are a form of exploitation."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "exploit",
+    "partOfSpeech": "động từ",
+    "meaningVi": "bóc lột, khai thác"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

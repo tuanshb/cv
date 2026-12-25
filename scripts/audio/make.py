@@ -169,6 +169,7 @@ SPOKEN = [
     (r"\bthe dog lives\b", "the dog livs"),
     (r"\bdove into\b", "doave into"),
     (r"\bdove (in to|right into)\b", r"doave \1"),
+    (r"\bisland live by\b", "island liv by"),
     (r"\bfans live\b", "fans liv"),
     (r"\bbears live\b", "bears liv"),
     (r"\bpolls close\b", "polls cloze"),

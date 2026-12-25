@@ -1,0 +1,1664 @@
+[
+ {
+  "id": 3251,
+  "word": "say",
+  "ipa": "ˈseɪ",
+  "level": "A1",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “say”. Says đọc “sez”, said đọc “sed”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "nói, thốt ra",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cô bé ghé tai cụ già, bong bóng lời thoại to",
+     "prompt": "A girl leaning to an old man's ear with a big speech bubble"
+    },
+    "examples": [
+     {
+      "collocation": "say hello",
+      "collocationVi": "nói lời chào",
+      "en": "Come say hello to Grandma.",
+      "vi": "Lại đây nói lời chào bà đi con.",
+      "grammar": {
+       "structure": "say hello to + ai",
+       "points": [
+        "câu mệnh lệnh",
+        "come + V"
+       ]
+      }
+     },
+     {
+      "collocation": "say goodbye",
+      "collocationVi": "nói lời tạm biệt",
+      "en": "I never got to say goodbye.",
+      "vi": "Tôi chưa kịp nói lời tạm biệt.",
+      "grammar": {
+       "structure": "say goodbye",
+       "points": [
+        "get to + V là có dịp làm gì",
+        "never + quá khứ"
+       ]
+      }
+     },
+     {
+      "collocation": "say it again",
+      "collocationVi": "nói lại lần nữa",
+      "en": "Sorry, can you say it again?",
+      "vi": "Xin lỗi, bạn nói lại lần nữa được không?",
+      "grammar": {
+       "structure": "say it again",
+       "points": [
+        "can you + V",
+        "it là tân ngữ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Say + lời nói: say something. Tell + người nghe: tell me something. Không nói “say me”."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "tell",
+      "nuance": "kể",
+      "en": "Tell me about your trip.",
+      "vi": "Kể tôi nghe về chuyến đi của bạn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy nói cô ấy mệt.",
+      "hint": "that she was tired, quá khứ",
+      "sampleAnswer": "She said she was tired.",
+      "alsoCorrect": [
+       "She said that she was tired."
+      ]
+     },
+     {
+      "promptVi": "Đừng nói gì cả.",
+      "hint": "anything, phủ định",
+      "sampleAnswer": "Don't say anything.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy vừa nói gì?",
+      "hint": "what did he just",
+      "sampleAnswer": "What did he just say?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "ghi, báo (biển, nhãn, thư, điện thoại… cho biết điều gì)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Biển gỗ trước cổng ghi coi chừng chó, chó con ngủ bên dưới",
+     "prompt": "A beware-of-dog sign over a sleeping puppy"
+    },
+    "examples": [
+     {
+      "collocation": "sign says",
+      "collocationVi": "biển ghi",
+      "en": "The sign says no parking.",
+      "vi": "Biển ghi cấm đậu xe.",
+      "grammar": {
+       "structure": "the sign says + nội dung",
+       "points": [
+        "says thêm s",
+        "no + V-ing là cấm"
+       ]
+      }
+     },
+     {
+      "collocation": "label says",
+      "collocationVi": "nhãn ghi",
+      "en": "The label says to wash it cold.",
+      "vi": "Nhãn ghi là giặt bằng nước lạnh.",
+      "grammar": {
+       "structure": "the label says to + V",
+       "points": [
+        "says thêm s",
+        "to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "clock says",
+      "collocationVi": "đồng hồ báo",
+      "en": "The clock says ten past nine.",
+      "vi": "Đồng hồ báo chín giờ mười.",
+      "grammar": {
+       "structure": "the clock says + giờ",
+       "points": [
+        "says thêm s",
+        "past là quá"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Người Việt hay nói “write” cho biển báo; tiếng Anh dùng say: The sign says..."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "read",
+      "nuance": "đề",
+      "en": "The sticker reads fragile.",
+      "vi": "Miếng dán đề là dễ vỡ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tin nhắn ghi gì?",
+      "hint": "what does the text",
+      "sampleAnswer": "What does the text say?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Vé ghi hàng số bảy.",
+      "hint": "the ticket, row seven, hiện tại đơn",
+      "sampleAnswer": "The ticket says row seven.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Điện thoại của tôi báo trời đang mưa.",
+      "hint": "my phone, it's raining, hiện tại đơn",
+      "sampleAnswer": "My phone says it's raining.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "saying",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "câu nói, tục ngữ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "says",
+   "said",
+   "saying"
+  ]
+ },
+ {
+  "id": 3252,
+  "word": "school",
+  "ipa": "ˈskuːl",
+  "level": "A1",
+  "topics": [
+   "Học tập & trường lớp"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “skool”. Chữ ch đọc là k."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "trường học",
+    "register": "trung tính",
+    "image": {
+     "alt": "Xe buýt vàng dừng trước tòa nhà gạch đỏ, học sinh ùa xuống",
+     "prompt": "A yellow bus at a red-brick building, kids pouring out"
+    },
+    "examples": [
+     {
+      "collocation": "after school",
+      "collocationVi": "sau giờ tan trường, sau giờ ở trường",
+      "en": "She has soccer practice after school.",
+      "vi": "Cô bé có buổi tập bóng đá sau giờ tan trường.",
+      "grammar": {
+       "structure": "after school",
+       "points": [
+        "has đi với she",
+        "không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "high school",
+      "collocationVi": "trường trung học phổ thông",
+      "en": "He ran track in high school.",
+      "vi": "Hồi ở trường trung học cậu ấy chạy điền kinh.",
+      "grammar": {
+       "structure": "in high school",
+       "points": [
+        "ran là quá khứ của run",
+        "không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "go to school",
+      "collocationVi": "đi học, đến trường",
+      "en": "Two of my kids go to school by bus.",
+      "vi": "Hai đứa con tôi đến trường bằng xe buýt.",
+      "grammar": {
+       "structure": "go to school",
+       "points": [
+        "go không s vì số nhiều",
+        "by + phương tiện"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Ở Mỹ, school còn chỉ cả đại học: Where did you go to school?"
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "academy",
+      "nuance": "học viện",
+      "en": "He trained at the police academy.",
+      "vi": "Anh ấy được đào tạo ở học viện cảnh sát."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Trường học bắt đầu lúc tám giờ.",
+      "hint": "start at eight, hiện tại đơn",
+      "sampleAnswer": "School starts at eight.",
+      "alsoCorrect": [
+       "School begins at eight."
+      ]
+     },
+     {
+      "promptVi": "Hôm nay trường đóng cửa vì tuyết.",
+      "hint": "closed today because of snow, hiện tại",
+      "sampleAnswer": "School is closed today because of snow.",
+      "alsoCorrect": [
+       "The school is closed today because of snow."
+      ]
+     },
+     {
+      "promptVi": "Con gái tôi thích trường mới.",
+      "hint": "my daughter, her new, hiện tại đơn",
+      "sampleAnswer": "My daughter likes her new school.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "schools"
+  ]
+ },
+ {
+  "id": 3253,
+  "word": "shout",
+  "ipa": "ˈʃaʊt",
+  "level": "A2",
+  "topics": [
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “showt”, vần với out."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lời cảm ơn công khai",
+    "register": "thân mật",
+    "image": {
+     "alt": "Người cầm mic chỉ tay về phía bạn trong đám đông",
+     "prompt": "Someone with a mic pointing to a friend in the crowd"
+    },
+    "examples": [
+     {
+      "collocation": "give a shout to",
+      "collocationVi": "gửi lời cảm ơn công khai tới",
+      "en": "I want to give a shout to my crew.",
+      "vi": "Tôi muốn gửi lời cảm ơn công khai tới cả đội của tôi.",
+      "grammar": {
+       "structure": "give a shout to + ai",
+       "points": [
+        "want to + V",
+        "to + người"
+       ]
+      }
+     },
+     {
+      "collocation": "big shout to",
+      "collocationVi": "lời cảm ơn thật lớn tới",
+      "en": "A big shout to everyone who came out.",
+      "vi": "Xin gửi lời cảm ơn thật lớn tới mọi người đã đến.",
+      "grammar": {
+       "structure": "a big shout to + ai",
+       "points": [
+        "who + động từ",
+        "came là quá khứ của come"
+       ]
+      }
+     },
+     {
+      "collocation": "quick shout to",
+      "collocationVi": "gửi nhanh lời cảm ơn tới",
+      "en": "Quick shout to Mom for the cookies.",
+      "vi": "Xin gửi nhanh lời cảm ơn tới mẹ vì mấy cái bánh quy.",
+      "grammar": {
+       "structure": "shout to + ai + for",
+       "points": [
+        "to + người",
+        "for + lý do"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Dạng hay gặp hơn là shout-out: a shout-out to my mom. Give me a shout là cứ gọi tôi."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Gửi lời cảm ơn tới DJ!",
+      "hint": "a, to the DJ",
+      "sampleAnswer": "A shout to the DJ!",
+      "alsoCorrect": [
+       "A big shout to the DJ!"
+      ]
+     },
+     {
+      "promptVi": "Cô ấy đã cảm ơn chúng tôi trên đài.",
+      "hint": "give us a, on the radio, quá khứ",
+      "sampleAnswer": "She gave us a shout on the radio.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cho tôi gửi lời cảm ơn tới các tình nguyện viên.",
+      "hint": "let me give a, to the volunteers",
+      "sampleAnswer": "Let me give a shout to the volunteers.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "nói to",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người trên bờ khum tay quanh miệng gọi thuyền ngoài xa",
+     "prompt": "A person on shore with cupped hands calling to a distant boat"
+    },
+    "examples": [
+     {
+      "collocation": "shout at",
+      "collocationVi": "quát, nói to vào mặt",
+      "en": "Don't shout at your sister.",
+      "vi": "Đừng quát em con.",
+      "grammar": {
+       "structure": "shout at + ai",
+       "points": [
+        "don't + V",
+        "at + người nghe"
+       ]
+      }
+     },
+     {
+      "collocation": "shout over",
+      "collocationVi": "nói to át cả",
+      "en": "We had to shout over the music.",
+      "vi": "Chúng tôi phải nói to át cả tiếng nhạc.",
+      "grammar": {
+       "structure": "shout over + danh từ",
+       "points": [
+        "had to + V",
+        "over + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "shouted my name",
+      "collocationVi": "gọi to tên tôi, nói to tên tôi",
+      "en": "Somebody shouted my name.",
+      "vi": "Có ai đó gọi to tên tôi.",
+      "grammar": {
+       "structure": "shout + danh từ",
+       "points": [
+        "shouted thêm ed",
+        "my + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Shout at là quát vì giận. Shout to là gọi to cho người ở xa nghe."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "yell",
+      "nuance": "la lớn",
+      "en": "Stop yelling!",
+      "vi": "Đừng la lớn nữa!"
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "whisper",
+      "nuance": "thì thầm",
+      "en": "They whispered in the back row.",
+      "vi": "Họ thì thầm ở hàng ghế cuối."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn không cần phải nói to.",
+      "hint": "don't have to, hiện tại",
+      "sampleAnswer": "You don't have to shout.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Người bán hàng nói to giá tiền.",
+      "hint": "the seller, the prices, quá khứ",
+      "sampleAnswer": "The seller shouted the prices.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tại sao họ đang la to?",
+      "hint": "why, hiện tại tiếp diễn",
+      "sampleAnswer": "Why are they shouting?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "shouts",
+   "shouted",
+   "shouting"
+  ]
+ },
+ {
+  "id": 3254,
+  "word": "shut",
+  "ipa": "ˈʃʌt",
+  "level": "A2",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Động từ thông dụng",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “shut”, vần với cut."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đóng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tay đẩy ngăn kéo tràn quần áo cho khít lại",
+     "prompt": "A hand forcing an overstuffed drawer closed"
+    },
+    "examples": [
+     {
+      "collocation": "shut the door",
+      "collocationVi": "đóng cửa",
+      "en": "Please shut the door behind you.",
+      "vi": "Làm ơn đóng cửa lại sau khi vào.",
+      "grammar": {
+       "structure": "shut the door",
+       "points": [
+        "câu mệnh lệnh",
+        "behind you là sau lưng bạn"
+       ]
+      }
+     },
+     {
+      "collocation": "shut your eyes",
+      "collocationVi": "nhắm mắt, đóng mắt lại",
+      "en": "Shut your eyes and hold out your hands.",
+      "vi": "Nhắm mắt lại và chìa tay ra.",
+      "grammar": {
+       "structure": "shut your eyes",
+       "points": [
+        "câu mệnh lệnh",
+        "hold out là chìa ra"
+       ]
+      }
+     },
+     {
+      "collocation": "won't shut",
+      "collocationVi": "không đóng được",
+      "en": "My suitcase won't shut.",
+      "vi": "Va li của tôi không đóng được.",
+      "grammar": {
+       "structure": "won't shut",
+       "points": [
+        "won't là will not",
+        "đồ vật làm chủ ngữ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Ba dạng giống nhau: shut, shut, shut. Mạnh tay hơn close một chút."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "close",
+      "nuance": "khép",
+      "en": "Close the curtains.",
+      "vi": "Khép rèm lại đi."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "open",
+      "nuance": "mở",
+      "en": "Open the window a bit.",
+      "vi": "Mở cửa sổ ra một chút."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy đóng ngăn kéo.",
+      "hint": "the drawer, quá khứ",
+      "sampleAnswer": "She shut the drawer.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cổng tự động đóng lại.",
+      "hint": "the gate, automatically, hiện tại đơn",
+      "sampleAnswer": "The gate shuts automatically.",
+      "alsoCorrect": [
+       "The gate automatically shuts."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy đóng cửa sổ vì lạnh.",
+      "hint": "the window because of the cold, quá khứ",
+      "sampleAnswer": "He shut the window because of the cold.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "im đi",
+    "register": "thân mật",
+    "image": {
+     "alt": "Khán giả quay lại đặt ngón tay lên môi với người nói điện thoại",
+     "prompt": "Moviegoers turning with fingers to lips at a phone talker"
+    },
+    "examples": [
+     {
+      "collocation": "shut up",
+      "collocationVi": "im đi, câm miệng",
+      "en": "Oh, shut up and dance!",
+      "vi": "Thôi im đi mà nhảy!",
+      "grammar": {
+       "structure": "shut up",
+       "points": [
+        "câu mệnh lệnh",
+        "thô nếu nói với người lạ"
+       ]
+      }
+     },
+     {
+      "collocation": "shut your mouth",
+      "collocationVi": "im mồm đi",
+      "en": "Shut your mouth before we get caught.",
+      "vi": "Im mồm đi kẻo bị bắt quả tang.",
+      "grammar": {
+       "structure": "shut your mouth",
+       "points": [
+        "câu mệnh lệnh",
+        "get caught là bị bắt gặp"
+       ]
+      }
+     },
+     {
+      "collocation": "shut him up",
+      "collocationVi": "làm anh ta im đi",
+      "en": "That answer shut him up.",
+      "vi": "Câu trả lời đó làm anh ta im bặt đi.",
+      "grammar": {
+       "structure": "shut + ai + up",
+       "points": [
+        "shut giữ nguyên ở quá khứ",
+        "him đứng giữa"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Thô. Lịch sự hơn: Please be quiet. Bạn bè nói Shut up! còn có nghĩa: không thể tin được!"
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "be quiet",
+      "nuance": "trật tự",
+      "en": "Be quiet, the baby's asleep.",
+      "vi": "Trật tự nào, em bé đang ngủ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Im đi và nghe này.",
+      "hint": "up and listen",
+      "sampleAnswer": "Shut up and listen.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ta không bao giờ chịu im.",
+      "hint": "never, up, hiện tại đơn",
+      "sampleAnswer": "He never shuts up.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi ước con chó đó im đi.",
+      "hint": "wish that dog would, up",
+      "sampleAnswer": "I wish that dog would shut up.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đóng cửa, dừng hoạt động",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nhà máy tối om, xích khóa quấn cổng",
+     "prompt": "A dark factory with a chained gate"
+    },
+    "examples": [
+     {
+      "collocation": "shut down",
+      "collocationVi": "đóng cửa hẳn, dừng hoạt động",
+      "en": "The factory shut down in March.",
+      "vi": "Nhà máy đóng cửa hẳn hồi tháng Ba.",
+      "grammar": {
+       "structure": "shut down",
+       "points": [
+        "shut giữ nguyên ở quá khứ",
+        "in + tháng"
+       ]
+      }
+     },
+     {
+      "collocation": "shut off",
+      "collocationVi": "ngắt, dừng hoạt động",
+      "en": "The power shut off at midnight.",
+      "vi": "Điện bị ngắt lúc nửa đêm.",
+      "grammar": {
+       "structure": "shut off",
+       "points": [
+        "shut giữ nguyên ở quá khứ",
+        "at midnight"
+       ]
+      }
+     },
+     {
+      "collocation": "shuts early",
+      "collocationVi": "đóng cửa sớm",
+      "en": "The kitchen shuts early on Mondays.",
+      "vi": "Thứ Hai bếp đóng cửa sớm.",
+      "grammar": {
+       "structure": "shut early",
+       "points": [
+        "shuts thêm s",
+        "on + ngày số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Government shutdown là khi chính phủ Mỹ tạm ngừng hoạt động vì hết ngân sách."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ đóng cửa trường ba ngày.",
+      "hint": "down the school for three days, quá khứ",
+      "sampleAnswer": "They shut down the school for three days.",
+      "alsoCorrect": [
+       "They shut the school down for three days."
+      ]
+     },
+     {
+      "promptVi": "Máy tính của tôi tự tắt.",
+      "hint": "my computer, itself down, quá khứ",
+      "sampleAnswer": "My computer shut itself down.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Quán bar đóng cửa vĩnh viễn.",
+      "hint": "the bar, down for good, quá khứ",
+      "sampleAnswer": "The bar shut down for good.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "shuts",
+   "shutting"
+  ]
+ },
+ {
+  "id": 3255,
+  "word": "typically",
+  "ipa": "ˈtɪpɪkli",
+  "level": "B1",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “TIP-ih-klee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "thường, thường là",
+    "register": "trung tính",
+    "image": {
+     "alt": "Lịch tuần, ô nào cũng vẽ cốc cà phê trừ một ô",
+     "prompt": "A weekly calendar, coffee cup in every box but one"
+    },
+    "examples": [
+     {
+      "collocation": "typically takes",
+      "collocationVi": "thường mất",
+      "en": "The test typically takes an hour.",
+      "vi": "Bài kiểm tra thường mất một tiếng.",
+      "grammar": {
+       "structure": "typically + V",
+       "points": [
+        "takes thêm s",
+        "trạng từ đứng trước động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "I typically",
+      "collocationVi": "tôi thường",
+      "en": "I typically skip breakfast.",
+      "vi": "Tôi thường bỏ bữa sáng.",
+      "grammar": {
+       "structure": "typically + V",
+       "points": [
+        "skip không s vì I",
+        "typically trước động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "typically found",
+      "collocationVi": "thường thấy, thường có",
+      "en": "These birds are typically found near lakes.",
+      "vi": "Loài chim này thường thấy gần hồ.",
+      "grammar": {
+       "structure": "be typically found",
+       "points": [
+        "are + V3 là bị động",
+        "near + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Đứng đầu câu có dấu phẩy: Typically, we close at six."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "usually",
+      "nuance": "hay",
+      "en": "We usually walk.",
+      "vi": "Chúng tôi hay đi bộ."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "rarely",
+      "nuance": "hiếm khi",
+      "en": "Grandpa rarely complains.",
+      "vi": "Ông hiếm khi than phiền."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy thường làm việc ở nhà.",
+      "hint": "work from home, hiện tại đơn",
+      "sampleAnswer": "She typically works from home.",
+      "alsoCorrect": [
+       "Typically, she works from home."
+      ]
+     },
+     {
+      "promptVi": "Phòng thường có giá chín mươi đô.",
+      "hint": "rooms, cost, hiện tại đơn",
+      "sampleAnswer": "Rooms typically cost ninety dollars.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bữa tối thường là lúc bảy giờ.",
+      "hint": "dinner, at seven, hiện tại",
+      "sampleAnswer": "Dinner is typically at seven.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "typical",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "điển hình"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 3256,
+  "word": "ugly",
+  "ipa": "ˈʌgli",
+  "level": "B1",
+  "topics": [
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “UG-lee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "xấu, xấu xí",
+    "register": "trung tính",
+    "image": {
+     "alt": "Áo len Giáng sinh lòe loẹt gắn đèn và tuần lộc",
+     "prompt": "A garish holiday sweater with lights and reindeer"
+    },
+    "examples": [
+     {
+      "collocation": "ugly sweater",
+      "collocationVi": "áo len xấu xí",
+      "en": "We're having an ugly sweater party.",
+      "vi": "Chúng tôi tổ chức tiệc mặc áo len xấu xí.",
+      "grammar": {
+       "structure": "an ugly sweater",
+       "points": [
+        "we're + V-ing cho kế hoạch",
+        "an trước nguyên âm"
+       ]
+      }
+     },
+     {
+      "collocation": "ugly building",
+      "collocationVi": "tòa nhà xấu xí",
+      "en": "It's an ugly building with great views.",
+      "vi": "Đó là một tòa nhà xấu xí nhưng có cảnh nhìn ra rất đẹp.",
+      "grammar": {
+       "structure": "an ugly building",
+       "points": [
+        "it's là it is",
+        "with + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "feel ugly",
+      "collocationVi": "thấy mình xấu",
+      "en": "Everyone feels ugly some days.",
+      "vi": "Ai cũng có ngày thấy mình xấu xí.",
+      "grammar": {
+       "structure": "feel ugly",
+       "points": [
+        "everyone + số ít",
+        "feel + tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Ugly duckling là vịt con xấu xí, chỉ người lớn lên mới đẹp ra."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "hideous",
+      "nuance": "gớm ghiếc",
+      "en": "That wallpaper is hideous.",
+      "vi": "Giấy dán tường đó gớm ghiếc."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "beautiful",
+      "nuance": "xinh đẹp",
+      "en": "What a beautiful baby!",
+      "vi": "Em bé xinh đẹp quá!"
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cái ghế dài xấu nhưng thoải mái.",
+      "hint": "the couch, but comfortable, hiện tại",
+      "sampleAnswer": "The couch is ugly but comfortable.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi mua cái đèn xấu nhất.",
+      "hint": "buy the, lamp, so sánh nhất, quá khứ",
+      "sampleAnswer": "I bought the ugliest lamp.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Sự thật đôi khi xấu xí.",
+      "hint": "the truth, sometimes, hiện tại",
+      "sampleAnswer": "The truth is sometimes ugly.",
+      "alsoCorrect": [
+       "Sometimes the truth is ugly."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "xấu đi, căng thẳng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn họp hai bên đứng bật dậy chỉ tay vào nhau",
+     "prompt": "Two sides leaping up at a meeting table, pointing"
+    },
+    "examples": [
+     {
+      "collocation": "get ugly",
+      "collocationVi": "trở nên căng thẳng, xấu đi",
+      "en": "The argument got ugly fast.",
+      "vi": "Cuộc cãi vã nhanh chóng trở nên căng thẳng.",
+      "grammar": {
+       "structure": "get ugly",
+       "points": [
+        "got là quá khứ của get",
+        "fast là trạng từ"
+       ]
+      }
+     },
+     {
+      "collocation": "ugly divorce",
+      "collocationVi": "vụ ly hôn căng thẳng",
+      "en": "They went through an ugly divorce.",
+      "vi": "Họ trải qua một vụ ly hôn căng thẳng.",
+      "grammar": {
+       "structure": "an ugly divorce",
+       "points": [
+        "went là quá khứ của go",
+        "an trước nguyên âm"
+       ]
+      }
+     },
+     {
+      "collocation": "turn ugly",
+      "collocationVi": "chuyển sang căng thẳng, xấu đi",
+      "en": "The protest turned ugly after dark.",
+      "vi": "Cuộc biểu tình chuyển sang căng thẳng khi trời tối.",
+      "grammar": {
+       "structure": "turn ugly",
+       "points": [
+        "turned thêm ed",
+        "after dark là sau khi tối"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "The good, the bad, and the ugly là mọi mặt tốt xấu."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "nasty",
+      "nuance": "cay độc",
+      "en": "He wrote a nasty review.",
+      "vi": "Anh ấy viết một bài nhận xét cay độc."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Mọi chuyện có thể xấu đi.",
+      "hint": "things could get",
+      "sampleAnswer": "Things could get ugly.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó là một cuộc cãi nhau căng thẳng.",
+      "hint": "it was an, fight",
+      "sampleAnswer": "It was an ugly fight.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thời tiết đang xấu đi.",
+      "hint": "the weather, turn, hiện tại tiếp diễn",
+      "sampleAnswer": "The weather is turning ugly.",
+      "alsoCorrect": [
+       "The weather is getting ugly."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "ugliness",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự xấu xí"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "uglier",
+   "ugliest"
+  ]
+ },
+ {
+  "id": 3257,
+  "word": "venue",
+  "ipa": "ˈvɛnjuː",
+  "level": "B2",
+  "topics": [
+   "Thành phố & nơi chốn",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “VEN-yoo”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "địa điểm tổ chức",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nhà kho cũ treo đèn dây, bàn tiệc cưới xếp dài",
+     "prompt": "An old barn strung with lights, long wedding tables"
+    },
+    "examples": [
+     {
+      "collocation": "wedding venue",
+      "collocationVi": "địa điểm tổ chức đám cưới",
+      "en": "They toured six wedding venues.",
+      "vi": "Họ đi xem sáu địa điểm tổ chức đám cưới.",
+      "grammar": {
+       "structure": "a wedding venue",
+       "points": [
+        "toured thêm ed",
+        "venues số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "concert venue",
+      "collocationVi": "địa điểm tổ chức hòa nhạc",
+      "en": "It's the best concert venue in the city.",
+      "vi": "Đó là địa điểm tổ chức hòa nhạc tốt nhất thành phố.",
+      "grammar": {
+       "structure": "a concert venue",
+       "points": [
+        "the best là so sánh nhất",
+        "in the city"
+       ]
+      }
+     },
+     {
+      "collocation": "change of venue",
+      "collocationVi": "đổi địa điểm",
+      "en": "There's been a change of venue.",
+      "vi": "Có sự thay đổi địa điểm tổ chức.",
+      "grammar": {
+       "structure": "a change of venue",
+       "points": [
+        "there's been là there has been",
+        "of + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Dùng cho sự kiện: đám cưới, hòa nhạc, hội nghị, thi đấu. Nơi chốn chung chung thì dùng place."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "site",
+      "nuance": "khu đất",
+      "en": "The site is near the river.",
+      "vi": "Khu đất ở gần sông."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Địa điểm chứa được năm trăm khách.",
+      "hint": "the, hold five hundred guests, hiện tại đơn",
+      "sampleAnswer": "The venue holds five hundred guests.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi chưa đặt được địa điểm.",
+      "hint": "haven't booked a, yet",
+      "sampleAnswer": "We haven't booked a venue yet.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Địa điểm có chỗ đậu xe miễn phí.",
+      "hint": "the, free parking, hiện tại đơn",
+      "sampleAnswer": "The venue has free parking.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "venues"
+  ]
+ },
+ {
+  "id": 3258,
+  "word": "via",
+  "ipa": "ˈvaɪə",
+  "level": "B2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “VY-uh”, cũng nghe “VEE-uh”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "giới từ",
+    "meaningVi": "qua, bằng đường",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bản đồ bay có nét chấm vòng qua một thành phố ở giữa",
+     "prompt": "A flight map with a dotted line through a middle city"
+    },
+    "examples": [
+     {
+      "collocation": "via email",
+      "collocationVi": "qua thư điện tử",
+      "en": "Send me the form via email.",
+      "vi": "Gửi cho tôi tờ đơn qua thư điện tử.",
+      "grammar": {
+       "structure": "via + phương tiện",
+       "points": [
+        "send + ai + gì",
+        "via không có the theo sau"
+       ]
+      }
+     },
+     {
+      "collocation": "fly via",
+      "collocationVi": "bay qua, quá cảnh qua",
+      "en": "We flew to Rome via London.",
+      "vi": "Chúng tôi bay tới Rome qua London.",
+      "grammar": {
+       "structure": "via + nơi chốn",
+       "points": [
+        "flew là quá khứ của fly",
+        "via + điểm giữa đường"
+       ]
+      }
+     },
+     {
+      "collocation": "via text",
+      "collocationVi": "qua tin nhắn",
+      "en": "You'll get the code via text.",
+      "vi": "Bạn sẽ nhận mã qua tin nhắn.",
+      "grammar": {
+       "structure": "via text",
+       "points": [
+        "you'll + V",
+        "text không có a"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Trang trọng hơn by hoặc through một chút, hay thấy trong hướng dẫn, lịch trình."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "through",
+      "nuance": "thông qua",
+      "en": "I found it through a friend.",
+      "vi": "Tôi tìm được nó thông qua một người bạn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chúng tôi nói chuyện qua video.",
+      "hint": "talk, video, quá khứ",
+      "sampleAnswer": "We talked via video.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tàu đi Boston qua New Haven.",
+      "hint": "the train goes to, hiện tại đơn",
+      "sampleAnswer": "The train goes to Boston via New Haven.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thanh toán qua ứng dụng.",
+      "hint": "pay, the app",
+      "sampleAnswer": "Pay via the app.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 3259,
+  "word": "institutional",
+  "ipa": "ɪnstɪˈtuːʃənəl",
+  "level": "C1",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Chính trị & xã hội"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “in-stih-TOO-shuh-nul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thuộc tổ chức, của cả hệ thống",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Tòa nhà cột đá, bánh răng quay phía sau tường",
+     "prompt": "A columned building with gears turning behind its walls"
+    },
+    "examples": [
+     {
+      "collocation": "institutional change",
+      "collocationVi": "thay đổi của cả hệ thống",
+      "en": "Institutional change takes years.",
+      "vi": "Thay đổi của cả hệ thống mất nhiều năm.",
+      "grammar": {
+       "structure": "institutional change",
+       "points": [
+        "takes thêm s",
+        "không có a"
+       ]
+      }
+     },
+     {
+      "collocation": "institutional support",
+      "collocationVi": "sự hỗ trợ từ tổ chức",
+      "en": "The project lacks institutional support.",
+      "vi": "Dự án thiếu sự hỗ trợ từ tổ chức.",
+      "grammar": {
+       "structure": "institutional support",
+       "points": [
+        "lacks thêm s",
+        "support không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "institutional investors",
+      "collocationVi": "nhà đầu tư tổ chức",
+      "en": "Institutional investors bought most of the shares.",
+      "vi": "Các nhà đầu tư tổ chức mua phần lớn cổ phần.",
+      "grammar": {
+       "structure": "institutional investors",
+       "points": [
+        "bought là quá khứ của buy",
+        "most of the + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Institutional racism là phân biệt chủng tộc nằm trong cả hệ thống. Institutional food là đồ ăn kiểu bệnh viện, nhà tù."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "individual",
+      "nuance": "thuộc cá nhân",
+      "en": "It's an individual choice.",
+      "vi": "Đó là lựa chọn thuộc cá nhân."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Vấn đề là của cả hệ thống.",
+      "hint": "the problem, hiện tại",
+      "sampleAnswer": "The problem is institutional.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy nghiên cứu văn hóa tổ chức.",
+      "hint": "study, culture, hiện tại đơn",
+      "sampleAnswer": "She studies institutional culture.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ đổ lỗi cho sự thất bại của hệ thống.",
+      "hint": "blame, failure, quá khứ",
+      "sampleAnswer": "They blamed institutional failure.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "institution",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tổ chức, thể chế"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 3260,
+  "word": "instruct",
+  "ipa": "ɪnˈstrʌkt",
+  "level": "C1",
+  "topics": [
+   "Học tập & trường lớp",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “in-STRUKT”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "dạy, hướng dẫn",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người thầy đứng cạnh học viên bên xuồng, chỉ cách cầm mái chèo",
+     "prompt": "A teacher beside a kayak showing a paddle grip"
+    },
+    "examples": [
+     {
+      "collocation": "instruct in",
+      "collocationVi": "dạy về, hướng dẫn về",
+      "en": "She instructs new nurses in patient care.",
+      "vi": "Cô ấy hướng dẫn y tá mới về chăm sóc bệnh nhân.",
+      "grammar": {
+       "structure": "instruct + ai + in",
+       "points": [
+        "instructs thêm s",
+        "in + lĩnh vực"
+       ]
+      }
+     },
+     {
+      "collocation": "instruct students",
+      "collocationVi": "dạy học viên",
+      "en": "He instructs students at a flight school.",
+      "vi": "Anh ấy dạy học viên ở một trường bay.",
+      "grammar": {
+       "structure": "instruct + ai",
+       "points": [
+        "instructs thêm s",
+        "at + nơi chốn"
+       ]
+      }
+     },
+     {
+      "collocation": "instructed by",
+      "collocationVi": "được dạy bởi, được hướng dẫn bởi",
+      "en": "We were instructed by a real chef.",
+      "vi": "Chúng tôi được một đầu bếp thực thụ hướng dẫn.",
+      "grammar": {
+       "structure": "be instructed by",
+       "points": [
+        "were + V3 là bị động",
+        "by + tác nhân"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Trang trọng hơn teach, hay dùng cho kỹ năng nghề."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "coach",
+      "nuance": "kèm",
+      "en": "She coaches young singers.",
+      "vi": "Cô ấy kèm các ca sĩ trẻ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Anh ấy dạy tài xế về an toàn.",
+      "hint": "drivers in safety, hiện tại đơn",
+      "sampleAnswer": "He instructs drivers in safety.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Video hướng dẫn người mới.",
+      "hint": "the video, beginners, hiện tại đơn",
+      "sampleAnswer": "The video instructs beginners.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ai sẽ dạy lớp này?",
+      "hint": "who will, this class",
+      "sampleAnswer": "Who will instruct this class?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "dặn, ra lệnh",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Thẩm phán giơ ngón tay dặn bồi thẩm đoàn",
+     "prompt": "A judge with a raised finger addressing a jury"
+    },
+    "examples": [
+     {
+      "collocation": "instruct to",
+      "collocationVi": "dặn phải, ra lệnh phải",
+      "en": "The nurse instructed him to rest.",
+      "vi": "Y tá dặn anh ấy phải nghỉ ngơi.",
+      "grammar": {
+       "structure": "instruct + ai + to V",
+       "points": [
+        "instructed thêm ed",
+        "him + to V"
+       ]
+      }
+     },
+     {
+      "collocation": "instructed the jury",
+      "collocationVi": "dặn bồi thẩm đoàn",
+      "en": "The judge instructed the jury to ignore it.",
+      "vi": "Thẩm phán dặn bồi thẩm đoàn bỏ qua điều đó.",
+      "grammar": {
+       "structure": "instruct + ai + to V",
+       "points": [
+        "instructed thêm ed",
+        "the + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "as instructed",
+      "collocationVi": "đúng như được dặn",
+      "en": "I took the pills as instructed.",
+      "vi": "Tôi uống thuốc đúng như được dặn.",
+      "grammar": {
+       "structure": "as instructed",
+       "points": [
+        "took là quá khứ của take",
+        "as + V3"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Instruct someone to do, không dùng “instruct someone doing”."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "order",
+      "nuance": "hạ lệnh",
+      "en": "The captain ordered a retreat.",
+      "vi": "Đại úy hạ lệnh rút lui."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ dặn chúng tôi đợi bên ngoài.",
+      "hint": "us to wait outside, quá khứ",
+      "sampleAnswer": "They instructed us to wait outside.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi được lệnh không nói gì.",
+      "hint": "bị động, to say nothing, quá khứ",
+      "sampleAnswer": "I was instructed to say nothing.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ông chủ dặn nhân viên khóa cửa sau.",
+      "hint": "the owner, the staff to lock the back door, quá khứ",
+      "sampleAnswer": "The owner instructed the staff to lock the back door.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "instruction",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lời hướng dẫn"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "instructs",
+   "instructed",
+   "instructing"
+  ]
+ }
+]

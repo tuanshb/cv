@@ -1,0 +1,1949 @@
+[
+ {
+  "id": 3441,
+  "word": "so",
+  "ipa": "ˈsoʊ",
+  "level": "A1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Vần với go: “soh”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "rất, quá, đến thế",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người dang tay hết cỡ tả con cá khổng lồ",
+     "prompt": "A person stretching arms wide to describe a giant fish"
+    },
+    "examples": [
+     {
+      "collocation": "so tired",
+      "collocationVi": "mệt quá, rất mệt",
+      "en": "I'm so tired tonight.",
+      "vi": "Tối nay tôi mệt quá.",
+      "grammar": {
+       "structure": "so + tính từ",
+       "points": [
+        "I'm là I am",
+        "so đứng trước tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "so much",
+      "collocationVi": "nhiều đến thế, rất nhiều",
+      "en": "Thank you so much!",
+      "vi": "Cảm ơn bạn rất nhiều!",
+      "grammar": {
+       "structure": "so much",
+       "points": [
+        "so much đứng cuối",
+        "dùng với không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "so hot that",
+      "collocationVi": "quá đến mức",
+      "en": "It was so hot that the road melted.",
+      "vi": "Trời nóng quá đến mức mặt đường chảy ra.",
+      "grammar": {
+       "structure": "so + tính từ + that + câu",
+       "points": [
+        "was + so + tính từ",
+        "melted thêm ed"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "So đi với tính từ: so big. Such đi với danh từ: such a big dog."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn tốt quá.",
+      "hint": "you're, kind",
+      "sampleAnswer": "You're so kind.",
+      "alsoCorrect": [
+       "You are so kind."
+      ]
+     },
+     {
+      "promptVi": "Sao bạn đi nhanh đến thế?",
+      "hint": "why, walk, fast, hiện tại tiếp diễn",
+      "sampleAnswer": "Why are you walking so fast?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Có rất nhiều người.",
+      "hint": "there were, many people",
+      "sampleAnswer": "There were so many people.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "liên từ",
+    "meaningVi": "nên, vì thế",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mây mưa, mũi tên, rồi chiếc ô mở ra",
+     "prompt": "A rain cloud, an arrow, then an opened umbrella"
+    },
+    "examples": [
+     {
+      "collocation": "so I left",
+      "collocationVi": "nên tôi đi về",
+      "en": "I was bored, so I left.",
+      "vi": "Tôi thấy chán nên đi về.",
+      "grammar": {
+       "structure": "câu, so + câu",
+       "points": [
+        "dấu phẩy trước so",
+        "left là quá khứ của leave"
+       ]
+      }
+     },
+     {
+      "collocation": "so that",
+      "collocationVi": "để, để cho",
+      "en": "Write it down so that you don't forget.",
+      "vi": "Ghi lại để khỏi quên, vì thế mới chắc.",
+      "grammar": {
+       "structure": "so that + câu",
+       "points": [
+        "câu mệnh lệnh",
+        "don't + V"
+       ]
+      }
+     },
+     {
+      "collocation": "so what",
+      "collocationVi": "thế thì sao",
+      "en": "He's late again. So what?",
+      "vi": "Anh ta lại muộn. Vậy nên thế nào, thì sao chứ?",
+      "grammar": {
+       "structure": "So what?",
+       "points": [
+        "he's là he is",
+        "đứng riêng thành câu hỏi"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Đã có because thì không thêm so: Because I was tired, I left."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "therefore",
+      "nuance": "do đó",
+      "en": "It rained; therefore, we stayed in.",
+      "vi": "Trời mưa, do đó chúng tôi ở nhà."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Trời mưa nên chúng tôi ở nhà.",
+      "hint": "it rained, we stayed home",
+      "sampleAnswer": "It rained, so we stayed home.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Xe tôi hỏng nên tôi đi bộ.",
+      "hint": "my car broke down, I walked",
+      "sampleAnswer": "My car broke down, so I walked.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi đói nên tôi làm bánh mì kẹp.",
+      "hint": "I was hungry, make a sandwich",
+      "sampleAnswer": "I was hungry, so I made a sandwich.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "như vậy, là vậy",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai người gật đầu cùng lúc, một dấu tích giữa họ",
+     "prompt": "Two people nodding together, a check mark between them"
+    },
+    "examples": [
+     {
+      "collocation": "I think so",
+      "collocationVi": "tôi nghĩ là vậy",
+      "en": "Is she home? I think so.",
+      "vi": "Cô ấy có nhà không? Tôi nghĩ là vậy.",
+      "grammar": {
+       "structure": "think so",
+       "points": [
+        "think không s vì I",
+        "so thay cho cả câu"
+       ]
+      }
+     },
+     {
+      "collocation": "so do I",
+      "collocationVi": "tôi cũng vậy",
+      "en": "You love dogs, and so do I.",
+      "vi": "Bạn mê chó, tôi cũng vậy.",
+      "grammar": {
+       "structure": "so do I",
+       "points": [
+        "do đảo trước chủ ngữ",
+        "love không s vì you"
+       ]
+      }
+     },
+     {
+      "collocation": "I hope so",
+      "collocationVi": "tôi mong là vậy",
+      "en": "Will it be sunny? I hope so.",
+      "vi": "Trời có nắng không? Tôi mong là vậy.",
+      "grammar": {
+       "structure": "hope so",
+       "points": [
+        "will + chủ ngữ + V",
+        "so thay cho cả câu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Phủ định: I don't think so, nhưng I hope not."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi không nghĩ vậy.",
+      "hint": "think, phủ định",
+      "sampleAnswer": "I don't think so.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ai nói như vậy?",
+      "hint": "who says, hiện tại đơn",
+      "sampleAnswer": "Who says so?",
+      "alsoCorrect": [
+       "Who said so?"
+      ]
+     },
+     {
+      "promptVi": "Cô ấy mệt và tôi cũng vậy.",
+      "hint": "she's tired, and, am I",
+      "sampleAnswer": "She's tired, and so am I.",
+      "alsoCorrect": [
+       "She is tired, and so am I."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 3442,
+  "word": "some",
+  "ipa": "ˈsʌm",
+  "level": "A1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Đọc như sum: “sum”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "từ hạn định",
+    "meaningVi": "một ít, vài, một số",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn tay chìa ra mấy hạt lạc trong lòng bàn tay",
+     "prompt": "An open palm holding a few peanuts"
+    },
+    "examples": [
+     {
+      "collocation": "some water",
+      "collocationVi": "một ít nước",
+      "en": "Can I have some water?",
+      "vi": "Cho tôi xin một ít nước được không?",
+      "grammar": {
+       "structure": "some + không đếm được",
+       "points": [
+        "can I + V",
+        "water không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "some friends",
+      "collocationVi": "vài người bạn",
+      "en": "I'm meeting some friends for lunch.",
+      "vi": "Tôi đi ăn trưa với vài người bạn.",
+      "grammar": {
+       "structure": "some + số nhiều",
+       "points": [
+        "I'm + V-ing cho kế hoạch",
+        "friends số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "some people",
+      "collocationVi": "một số người",
+      "en": "Some people hate cilantro.",
+      "vi": "Một số người ghét rau mùi.",
+      "grammar": {
+       "structure": "some people",
+       "points": [
+        "hate không s vì people",
+        "some không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Câu phủ định dùng any: I don't have any money. Lời mời vẫn dùng some: Want some cake?"
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi cần vài lời khuyên.",
+      "hint": "need, advice",
+      "sampleAnswer": "I need some advice.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mua ít sữa nhé.",
+      "hint": "buy, milk",
+      "sampleAnswer": "Buy some milk.",
+      "alsoCorrect": [
+       "Get some milk."
+      ]
+     },
+     {
+      "promptVi": "Vài đứa trẻ đang khóc.",
+      "hint": "kids, cry, quá khứ tiếp diễn",
+      "sampleAnswer": "Some kids were crying.",
+      "alsoCorrect": [
+       "Some children were crying."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "đại từ",
+    "meaningVi": "một số, vài cái",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đĩa bánh quy đã vơi, mấy chiếc còn, mấy chiếc chỉ còn vụn",
+     "prompt": "A half-raided cookie plate, a few left among crumbs"
+    },
+    "examples": [
+     {
+      "collocation": "some of",
+      "collocationVi": "một số trong",
+      "en": "Some of the eggs are broken.",
+      "vi": "Một số trứng bị vỡ.",
+      "grammar": {
+       "structure": "some of the + danh từ",
+       "points": [
+        "are vì eggs số nhiều",
+        "of the + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "want some",
+      "collocationVi": "muốn một ít",
+      "en": "I made popcorn. Do you want some?",
+      "vi": "Tôi làm bắp rang rồi. Bạn muốn một ít không?",
+      "grammar": {
+       "structure": "want some",
+       "points": [
+        "do you + V",
+        "some thay cho popcorn"
+       ]
+      }
+     },
+     {
+      "collocation": "some are",
+      "collocationVi": "vài cái thì",
+      "en": "Some are red, and some are green.",
+      "vi": "Vài cái màu đỏ, vài cái màu xanh.",
+      "grammar": {
+       "structure": "some..., some...",
+       "points": [
+        "are vì some số nhiều",
+        "and nối hai câu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Có the, my, these thì phải có of: some of my friends, không nói “some my friends”."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Một số trong đó là của tôi.",
+      "hint": "of these, mine, hiện tại",
+      "sampleAnswer": "Some of these are mine.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi còn thừa bánh, lấy một ít đi.",
+      "hint": "I have extra cake, take",
+      "sampleAnswer": "I have extra cake. Take some.",
+      "alsoCorrect": [
+       "I have extra cake, so take some."
+      ]
+     },
+     {
+      "promptVi": "Một số trong chúng tôi đi bộ.",
+      "hint": "of us, walk, quá khứ",
+      "sampleAnswer": "Some of us walked.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 3443,
+  "word": "stamp",
+  "ipa": "ˈstæmp",
+  "level": "A2",
+  "topics": [
+   "Đi lại & du lịch"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “stamp”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "con tem",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mảnh giấy nhỏ viền răng cưa có hình chim ở góc phong bì",
+     "prompt": "A tiny perforated bird picture on an envelope's corner"
+    },
+    "examples": [
+     {
+      "collocation": "put a stamp on",
+      "collocationVi": "dán tem lên",
+      "en": "Don't forget to put a stamp on it.",
+      "vi": "Đừng quên dán con tem lên đó.",
+      "grammar": {
+       "structure": "put a stamp on + danh từ",
+       "points": [
+        "don't forget to + V",
+        "on + vật"
+       ]
+      }
+     },
+     {
+      "collocation": "book of stamps",
+      "collocationVi": "tập tem",
+      "en": "I'd like a book of stamps, please.",
+      "vi": "Cho tôi một tập tem.",
+      "grammar": {
+       "structure": "a book of stamps",
+       "points": [
+        "I'd là I would",
+        "of + số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "collect stamps",
+      "collocationVi": "sưu tập tem",
+      "en": "He started collecting stamps at seven.",
+      "vi": "Anh ấy bắt đầu sưu tập tem từ năm bảy tuổi.",
+      "grammar": {
+       "structure": "collect stamps",
+       "points": [
+        "started thêm ed",
+        "start + V-ing"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Food stamps là phiếu trợ cấp thực phẩm ở Mỹ."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Con tem bị rơi ra.",
+      "hint": "the, fall off, quá khứ",
+      "sampleAnswer": "The stamp fell off.",
+      "alsoCorrect": [
+       "The stamp came off."
+      ]
+     },
+     {
+      "promptVi": "Một con tem giá bao nhiêu?",
+      "hint": "how much, cost, hiện tại đơn",
+      "sampleAnswer": "How much does a stamp cost?",
+      "alsoCorrect": [
+       "How much is a stamp?"
+      ]
+     },
+     {
+      "promptVi": "Lá thư này cần hai con tem.",
+      "hint": "this letter, hiện tại đơn",
+      "sampleAnswer": "This letter needs two stamps.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "con dấu, dấu đóng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tay ấn khối gỗ có đế cao su xuống trang hộ chiếu",
+     "prompt": "A hand pressing a rubber-based block onto a passport page"
+    },
+    "examples": [
+     {
+      "collocation": "passport stamp",
+      "collocationVi": "dấu hộ chiếu",
+      "en": "I love getting passport stamps.",
+      "vi": "Tôi thích được đóng dấu hộ chiếu.",
+      "grammar": {
+       "structure": "a passport stamp",
+       "points": [
+        "love + V-ing",
+        "stamps số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "rubber stamp",
+      "collocationVi": "con dấu cao su",
+      "en": "The clerk picked up a rubber stamp.",
+      "vi": "Nhân viên cầm con dấu cao su lên.",
+      "grammar": {
+       "structure": "a rubber stamp",
+       "points": [
+        "picked thêm ed",
+        "pick up + vật"
+       ]
+      }
+     },
+     {
+      "collocation": "date stamp",
+      "collocationVi": "dấu ngày",
+      "en": "Check the date stamp on the box.",
+      "vi": "Xem dấu ngày trên hộp đi.",
+      "grammar": {
+       "structure": "a date stamp",
+       "points": [
+        "câu mệnh lệnh",
+        "on the + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Stamp of approval là sự chấp thuận, như được đóng dấu duyệt."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Mẫu đơn cần có con dấu.",
+      "hint": "the form, a, hiện tại đơn",
+      "sampleAnswer": "The form needs a stamp.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Có con dấu ở mặt sau.",
+      "hint": "there's a, on the back",
+      "sampleAnswer": "There's a stamp on the back.",
+      "alsoCorrect": [
+       "There is a stamp on the back."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy cho xem dấu trên tay.",
+      "hint": "show us the, on his hand, quá khứ",
+      "sampleAnswer": "He showed us the stamp on his hand.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "stamps"
+  ]
+ },
+ {
+  "id": 3444,
+  "word": "state",
+  "ipa": "ˈsteɪt",
+  "level": "A2",
+  "topics": [
+   "Chính trị & xã hội",
+   "Từ khái niệm chung",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “stayt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bang, nhà nước",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bản đồ nước Mỹ nhiều mảnh, một mảnh nhấc lên cao",
+     "prompt": "A puzzle map of the US with one piece lifted"
+    },
+    "examples": [
+     {
+      "collocation": "fifty states",
+      "collocationVi": "năm mươi bang",
+      "en": "She has visited all fifty states.",
+      "vi": "Cô ấy đã đến cả năm mươi bang.",
+      "grammar": {
+       "structure": "all fifty states",
+       "points": [
+        "has + V3",
+        "all + số + số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "state law",
+      "collocationVi": "luật bang",
+      "en": "State law requires seat belts.",
+      "vi": "Luật bang bắt buộc thắt dây an toàn.",
+      "grammar": {
+       "structure": "state law",
+       "points": [
+        "requires thêm s",
+        "không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "out of state",
+      "collocationVi": "ngoài bang",
+      "en": "He goes to college out of state.",
+      "vi": "Cậu ấy học đại học ở ngoài bang.",
+      "grammar": {
+       "structure": "out of state",
+       "points": [
+        "goes thêm es",
+        "go to college không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "The States là cách gọi nước Mỹ: I'm moving back to the States."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn đến từ bang nào?",
+      "hint": "what, from, hiện tại",
+      "sampleAnswer": "What state are you from?",
+      "alsoCorrect": [
+       "Which state are you from?"
+      ]
+     },
+     {
+      "promptVi": "Texas là một bang lớn.",
+      "hint": "a big, hiện tại",
+      "sampleAnswer": "Texas is a big state.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nhà nước sở hữu mảnh đất đó.",
+      "hint": "the, own that land, hiện tại đơn",
+      "sampleAnswer": "The state owns that land.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "trạng thái, tình trạng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khối băng, vũng nước và làn hơi đặt cạnh nhau",
+     "prompt": "An ice cube, a puddle and a wisp of steam in a row"
+    },
+    "examples": [
+     {
+      "collocation": "state of shock",
+      "collocationVi": "trạng thái sốc",
+      "en": "He was in a state of shock.",
+      "vi": "Anh ấy ở trong trạng thái sốc.",
+      "grammar": {
+       "structure": "in a state of + danh từ",
+       "points": [
+        "was + in",
+        "of + không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "state of emergency",
+      "collocationVi": "tình trạng khẩn cấp",
+      "en": "The city is under a state of emergency.",
+      "vi": "Thành phố đang trong tình trạng khẩn cấp.",
+      "grammar": {
+       "structure": "a state of emergency",
+       "points": [
+        "is under + danh từ",
+        "of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "state of mind",
+      "collocationVi": "trạng thái tinh thần",
+      "en": "Happiness is a state of mind.",
+      "vi": "Hạnh phúc là một trạng thái tinh thần.",
+      "grammar": {
+       "structure": "state of mind",
+       "points": [
+        "is a + danh từ",
+        "mind không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "State-of-the-art là tối tân, hiện đại nhất."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "condition",
+      "nuance": "hiện trạng",
+      "en": "The car is in good condition.",
+      "vi": "Xe đang ở hiện trạng tốt."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Nhìn tình trạng của căn phòng này xem!",
+      "hint": "look at the, of this room",
+      "sampleAnswer": "Look at the state of this room!",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nước ở trạng thái lỏng.",
+      "hint": "the water, in a liquid, hiện tại",
+      "sampleAnswer": "The water is in a liquid state.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tình trạng con đường thật tệ.",
+      "hint": "the, of the road, terrible, hiện tại",
+      "sampleAnswer": "The state of the road is terrible.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tuyên bố, nói rõ",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người đứng thẳng trước micro đọc từ một tờ giấy",
+     "prompt": "A person upright at a mic reading from a sheet"
+    },
+    "examples": [
+     {
+      "collocation": "state your name",
+      "collocationVi": "nói rõ tên",
+      "en": "Please state your name for the record.",
+      "vi": "Xin nói rõ tên để ghi vào hồ sơ.",
+      "grammar": {
+       "structure": "state your name",
+       "points": [
+        "please + V nguyên mẫu",
+        "for the record"
+       ]
+      }
+     },
+     {
+      "collocation": "state that",
+      "collocationVi": "nói rõ rằng",
+      "en": "The rules state that pets aren't allowed.",
+      "vi": "Nội quy nói rõ rằng không được mang thú cưng.",
+      "grammar": {
+       "structure": "state that + câu",
+       "points": [
+        "state không s vì rules",
+        "aren't + V3"
+       ]
+      }
+     },
+     {
+      "collocation": "clearly stated",
+      "collocationVi": "đã tuyên bố rõ",
+      "en": "She clearly stated her position.",
+      "vi": "Cô ấy đã tuyên bố rõ lập trường của mình.",
+      "grammar": {
+       "structure": "clearly state + danh từ",
+       "points": [
+        "stated thêm d",
+        "trạng từ đứng trước động từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "State the obvious là nói điều ai cũng biết."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "declare",
+      "nuance": "công bố",
+      "en": "They declared a winner.",
+      "vi": "Họ công bố người thắng."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Hãy nói rõ lý do của bạn.",
+      "hint": "your reason",
+      "sampleAnswer": "State your reason.",
+      "alsoCorrect": [
+       "State your reasons."
+      ]
+     },
+     {
+      "promptVi": "Hợp đồng nói rõ mức giá.",
+      "hint": "the contract, the price, hiện tại đơn",
+      "sampleAnswer": "The contract states the price.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy tuyên bố rằng mình vô tội.",
+      "hint": "that he was innocent, quá khứ",
+      "sampleAnswer": "He stated that he was innocent.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "statement",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lời tuyên bố"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "states",
+   "stated",
+   "stating"
+  ]
+ },
+ {
+  "id": 3445,
+  "word": "youth",
+  "ipa": "ˈjuːθ",
+  "level": "B1",
+  "topics": [
+   "Ngoại hình",
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Vần với tooth: “yooth”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tuổi trẻ, thời trẻ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bà cụ ngắm ảnh đen trắng của chính mình lúc đang nhảy",
+     "prompt": "An old woman gazing at a black-and-white photo of herself dancing"
+    },
+    "examples": [
+     {
+      "collocation": "in my youth",
+      "collocationVi": "hồi trẻ, thời trẻ của tôi",
+      "en": "In my youth, I ran marathons.",
+      "vi": "Thời trẻ tôi từng chạy đường dài.",
+      "grammar": {
+       "structure": "in + của ai + youth",
+       "points": [
+        "ran là quá khứ của run",
+        "my + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "waste your youth",
+      "collocationVi": "phí hoài tuổi trẻ",
+      "en": "Don't waste your youth worrying.",
+      "vi": "Đừng phí hoài tuổi trẻ để lo lắng.",
+      "grammar": {
+       "structure": "waste your youth",
+       "points": [
+        "don't + V",
+        "waste + thời gian + V-ing"
+       ]
+      }
+     },
+     {
+      "collocation": "secret of youth",
+      "collocationVi": "bí quyết của tuổi trẻ",
+      "en": "She says sleep is the secret of youth.",
+      "vi": "Bà ấy bảo ngủ là bí quyết giữ tuổi trẻ.",
+      "grammar": {
+       "structure": "the secret of youth",
+       "points": [
+        "says thêm s",
+        "of + không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Fountain of youth là suối trường sinh, bí quyết trẻ mãi."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "old age",
+      "nuance": "tuổi già",
+      "en": "He was active in his old age.",
+      "vi": "Ông ấy vẫn năng động ở tuổi già."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Ông ấy dành thời trẻ ở Chicago.",
+      "hint": "spend his, quá khứ",
+      "sampleAnswer": "He spent his youth in Chicago.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tuổi trẻ không kéo dài mãi.",
+      "hint": "last forever, phủ định, hiện tại đơn",
+      "sampleAnswer": "Youth doesn't last forever.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bài hát làm tôi nhớ thời trẻ của mình.",
+      "hint": "the song, remind me of my, hiện tại đơn",
+      "sampleAnswer": "The song reminds me of my youth.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "giới trẻ, thanh thiếu niên",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nhóm thiếu niên sơn tranh tường cùng nhau",
+     "prompt": "A group of teens painting a mural together"
+    },
+    "examples": [
+     {
+      "collocation": "youth group",
+      "collocationVi": "nhóm thanh thiếu niên",
+      "en": "Our church has a youth group.",
+      "vi": "Nhà thờ chúng tôi có nhóm thanh thiếu niên.",
+      "grammar": {
+       "structure": "a youth group",
+       "points": [
+        "has là have với ngôi ba",
+        "a + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "today's youth",
+      "collocationVi": "giới trẻ ngày nay",
+      "en": "Today's youth care about the planet.",
+      "vi": "Giới trẻ ngày nay quan tâm đến hành tinh.",
+      "grammar": {
+       "structure": "today's youth",
+       "points": [
+        "care không s vì cả nhóm",
+        "care about + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "youth unemployment",
+      "collocationVi": "thất nghiệp ở giới trẻ",
+      "en": "Youth unemployment is a serious problem.",
+      "vi": "Thất nghiệp ở giới trẻ là vấn đề nghiêm trọng.",
+      "grammar": {
+       "structure": "youth + danh từ",
+       "points": [
+        "is a + danh từ",
+        "youth không thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "A youth, youths trong tin tức hay chỉ thiếu niên gây rối. Nói thường ngày dùng teenagers."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Anh ấy huấn luyện đội thanh thiếu niên.",
+      "hint": "coach a, team, hiện tại đơn",
+      "sampleAnswer": "He coaches a youth team.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Trung tâm giúp giới trẻ địa phương.",
+      "hint": "the center, local, hiện tại đơn",
+      "sampleAnswer": "The center helps local youth.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Giới trẻ của thành phố muốn thay đổi.",
+      "hint": "the city's, want change, hiện tại đơn",
+      "sampleAnswer": "The city's youth want change.",
+      "alsoCorrect": [
+       "The city's youth wants change."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "youthful",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "trẻ trung"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "youths"
+  ]
+ },
+ {
+  "id": 3446,
+  "word": "specialize",
+  "ipa": "ˈspɛʃəlaɪz",
+  "level": "B1",
+  "topics": [
+   "Học tập & trường lớp",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “SPESH-uh-lyze”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "chuyên về, chuyên một mảng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tiệm nhỏ chỉ bày toàn đồng hồ cũ, thợ đeo kính lúp",
+     "prompt": "A shop of nothing but old clocks, its repairer in a loupe"
+    },
+    "examples": [
+     {
+      "collocation": "specialize in",
+      "collocationVi": "chuyên về",
+      "en": "She specializes in family law.",
+      "vi": "Cô ấy chuyên về luật gia đình.",
+      "grammar": {
+       "structure": "specialize in + danh từ",
+       "points": [
+        "specializes thêm s",
+        "in + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "specialize in fixing",
+      "collocationVi": "chuyên sửa",
+      "en": "They specialize in fixing old guitars.",
+      "vi": "Họ chuyên sửa đàn ghi-ta cũ.",
+      "grammar": {
+       "structure": "specialize in + V-ing",
+       "points": [
+        "specialize không s vì they",
+        "in + V-ing"
+       ]
+      }
+     },
+     {
+      "collocation": "decide to specialize",
+      "collocationVi": "quyết định theo một chuyên ngành",
+      "en": "He decided to specialize in heart surgery.",
+      "vi": "Anh ấy quyết định chuyên về phẫu thuật tim.",
+      "grammar": {
+       "structure": "decide to + V",
+       "points": [
+        "decided thêm d",
+        "to + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Luôn đi với in: specialize in, không nói “specialize on”."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "focus on",
+      "nuance": "tập trung vào",
+      "en": "The clinic focuses on kids.",
+      "vi": "Phòng khám tập trung vào trẻ em."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Nhà hàng chuyên về hải sản.",
+      "hint": "the restaurant, seafood, hiện tại đơn",
+      "sampleAnswer": "The restaurant specializes in seafood.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn chuyên về mảng gì?",
+      "hint": "what, do you",
+      "sampleAnswer": "What do you specialize in?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy đã chuyên về lịch sử nước Mỹ.",
+      "hint": "American history, quá khứ",
+      "sampleAnswer": "She specialized in American history.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "specialist",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "chuyên gia"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "specializes",
+   "specialized",
+   "specializing"
+  ]
+ },
+ {
+  "id": 3447,
+  "word": "alongside",
+  "ipa": "əˈlɔŋˈsaɪd",
+  "level": "B2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “uh-lawng-SYDE”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "giới từ",
+    "meaningVi": "bên cạnh, cùng với",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con chó chạy song song với chiếc xe đạp",
+     "prompt": "A dog trotting in line with a bicycle"
+    },
+    "examples": [
+     {
+      "collocation": "work alongside",
+      "collocationVi": "làm việc cùng với",
+      "en": "I work alongside great people.",
+      "vi": "Tôi làm việc cùng với những người tuyệt vời.",
+      "grammar": {
+       "structure": "work alongside + ai",
+       "points": [
+        "work không s vì I",
+        "people số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "run alongside",
+      "collocationVi": "chạy dọc bên cạnh",
+      "en": "A path runs alongside the river.",
+      "vi": "Một lối đi chạy dọc bên cạnh con sông.",
+      "grammar": {
+       "structure": "run alongside + danh từ",
+       "points": [
+        "runs thêm s",
+        "the + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "alongside the road",
+      "collocationVi": "bên cạnh đường",
+      "en": "Wildflowers grow alongside the road.",
+      "vi": "Hoa dại mọc bên cạnh đường.",
+      "grammar": {
+       "structure": "alongside the + danh từ",
+       "points": [
+        "grow không s vì flowers",
+        "the + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Không có of trong tiếng Anh Mỹ: alongside the car."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "beside",
+      "nuance": "kế bên",
+      "en": "He sat beside me.",
+      "vi": "Anh ấy ngồi kế bên tôi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Xe cảnh sát dừng lại bên cạnh chúng tôi.",
+      "hint": "a police car, stop, quá khứ",
+      "sampleAnswer": "A police car stopped alongside us.",
+      "alsoCorrect": [
+       "A police car pulled up alongside us."
+      ]
+     },
+     {
+      "promptVi": "Bà đã chiến đấu cùng với nam giới.",
+      "hint": "she fought, the men",
+      "sampleAnswer": "She fought alongside the men.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hãy dọn món này cùng với cơm.",
+      "hint": "serve this, rice",
+      "sampleAnswer": "Serve this alongside rice.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 3448,
+  "word": "altogether",
+  "ipa": "ɔltəˈgɛðɝ",
+  "level": "B2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “all-tuh-GETH-er”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "hoàn toàn, dứt hẳn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ngọn nến tắt hẳn, chỉ còn sợi khói mảnh",
+     "prompt": "A snuffed-out candle with one thin curl of smoke"
+    },
+    "examples": [
+     {
+      "collocation": "stop altogether",
+      "collocationVi": "dừng hẳn, dứt hẳn",
+      "en": "The rain stopped altogether.",
+      "vi": "Mưa đã dứt hẳn.",
+      "grammar": {
+       "structure": "stop altogether",
+       "points": [
+        "stopped gấp đôi p",
+        "trạng từ đứng cuối"
+       ]
+      }
+     },
+     {
+      "collocation": "avoid it altogether",
+      "collocationVi": "tránh hoàn toàn",
+      "en": "I avoid that road altogether.",
+      "vi": "Tôi tránh hoàn toàn con đường đó.",
+      "grammar": {
+       "structure": "avoid + danh từ + altogether",
+       "points": [
+        "avoid không s vì I",
+        "trạng từ đứng cuối"
+       ]
+      }
+     },
+     {
+      "collocation": "altogether different",
+      "collocationVi": "hoàn toàn khác",
+      "en": "That's an altogether different question.",
+      "vi": "Đó là một câu hỏi hoàn toàn khác.",
+      "grammar": {
+       "structure": "altogether + tính từ",
+       "points": [
+        "that's là that is",
+        "an trước nguyên âm"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Altogether là hoàn toàn, all together là tất cả cùng nhau: We sang all together."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "completely",
+      "nuance": "trọn vẹn",
+      "en": "I trust her completely.",
+      "vi": "Tôi tin cô ấy trọn vẹn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy bỏ hẳn đường.",
+      "hint": "give up sugar, quá khứ",
+      "sampleAnswer": "She gave up sugar altogether.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chiếc xe hỏng hoàn toàn, thôi chạy hẳn.",
+      "hint": "the car, quit working, quá khứ",
+      "sampleAnswer": "The car quit working altogether.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không hoàn toàn chắc chắn.",
+      "hint": "I'm not, sure",
+      "sampleAnswer": "I'm not altogether sure.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "tổng cộng, tất cả",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hóa đơn dài có dòng cuối khoanh tròn con số",
+     "prompt": "A long receipt with the bottom figure circled"
+    },
+    "examples": [
+     {
+      "collocation": "costs altogether",
+      "collocationVi": "tổng cộng tốn",
+      "en": "The trip cost six hundred dollars altogether.",
+      "vi": "Chuyến đi tổng cộng tốn sáu trăm đô.",
+      "grammar": {
+       "structure": "cost + số tiền + altogether",
+       "points": [
+        "cost giữ nguyên ở quá khứ",
+        "altogether đứng cuối"
+       ]
+      }
+     },
+     {
+      "collocation": "altogether,",
+      "collocationVi": "tính tất cả",
+      "en": "Altogether, we have nine kids.",
+      "vi": "Tính tất cả, chúng tôi có chín đứa con.",
+      "grammar": {
+       "structure": "Altogether, + câu",
+       "points": [
+        "have không s vì we",
+        "dấu phẩy sau altogether"
+       ]
+      }
+     },
+     {
+      "collocation": "how many altogether",
+      "collocationVi": "tổng cộng bao nhiêu",
+      "en": "How many people came altogether?",
+      "vi": "Tổng cộng bao nhiêu người đã đến?",
+      "grammar": {
+       "structure": "how many + danh từ + altogether",
+       "points": [
+        "came là quá khứ của come",
+        "people số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "In the altogether là cách nói đùa cổ, nghĩa là không mặc gì."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "in total",
+      "nuance": "cộng lại",
+      "en": "There are fifty in total.",
+      "vi": "Cộng lại có năm mươi cái."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tổng cộng là bốn mươi đô.",
+      "hint": "that's forty dollars",
+      "sampleAnswer": "That's forty dollars altogether.",
+      "alsoCorrect": [
+       "That's forty bucks altogether."
+      ]
+     },
+     {
+      "promptVi": "Họ ở đó tổng cộng ba năm.",
+      "hint": "stay there three years, quá khứ",
+      "sampleAnswer": "They stayed there three years altogether.",
+      "alsoCorrect": [
+       "They stayed there for three years altogether."
+      ]
+     },
+     {
+      "promptVi": "Tất cả có mười hai chỗ ngồi.",
+      "hint": "there are twelve seats",
+      "sampleAnswer": "There are twelve seats altogether.",
+      "alsoCorrect": [
+       "Altogether, there are twelve seats."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 3449,
+  "word": "keen",
+  "ipa": "ˈkiːn",
+  "level": "C1",
+  "topics": [
+   "Tính chất & mô tả",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Vần với green: “keen”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tinh, thính, sắc sảo (giác quan, đầu óc)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chim ưng lượn cao, tia nhìn khóa vào con chuột bé xíu",
+     "prompt": "A high-flying hawk, its gaze locked on a tiny mouse"
+    },
+    "examples": [
+     {
+      "collocation": "keen sense of",
+      "collocationVi": "giác quan rất thính",
+      "en": "Dogs have a keen sense of smell.",
+      "vi": "Chó có khứu giác rất thính.",
+      "grammar": {
+       "structure": "a keen sense of + danh từ",
+       "points": [
+        "have không s vì dogs",
+        "of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "keen eye",
+      "collocationVi": "con mắt tinh tường",
+      "en": "She has a keen eye for detail.",
+      "vi": "Cô ấy có con mắt rất tinh khi nhìn chi tiết.",
+      "grammar": {
+       "structure": "a keen eye for + danh từ",
+       "points": [
+        "has là have với ngôi ba",
+        "for + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "keen mind",
+      "collocationVi": "đầu óc sắc sảo",
+      "en": "Even at ninety, he has a keen mind.",
+      "vi": "Dù chín mươi tuổi, ông ấy vẫn có đầu óc sắc sảo.",
+      "grammar": {
+       "structure": "a keen mind",
+       "points": [
+        "even at + số tuổi",
+        "a + tính từ + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Ở Mỹ, đây là nghĩa hay gặp nhất của keen."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "sharp",
+      "nuance": "nhạy bén",
+      "en": "Her memory is sharp.",
+      "vi": "Trí nhớ của bà ấy nhạy bén."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "dull",
+      "nuance": "mờ nhạt",
+      "en": "My sense of taste is dull.",
+      "vi": "Vị giác của tôi mờ nhạt."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cú có thính giác rất thính.",
+      "hint": "owls, hearing, hiện tại đơn",
+      "sampleAnswer": "Owls have keen hearing.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy là người quan sát tinh tường.",
+      "hint": "a, observer, hiện tại",
+      "sampleAnswer": "He's a keen observer.",
+      "alsoCorrect": [
+       "He is a keen observer."
+      ]
+     },
+     {
+      "promptVi": "Bà có trí óc sắc sảo.",
+      "hint": "Grandma, a, mind, quá khứ",
+      "sampleAnswer": "Grandma had a keen mind.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "mê, thích",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đứng trước tủ kính tiệm bánh, mắt sáng rỡ",
+     "prompt": "A bright-eyed person at a bakery window"
+    },
+    "examples": [
+     {
+      "collocation": "not keen on",
+      "collocationVi": "không thích lắm",
+      "en": "I'm not keen on horror movies.",
+      "vi": "Tôi không thích phim kinh dị lắm.",
+      "grammar": {
+       "structure": "be keen on + danh từ",
+       "points": [
+        "I'm + not",
+        "on + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "keen on golf",
+      "collocationVi": "mê đánh gôn",
+      "en": "My boss is keen on golf.",
+      "vi": "Sếp tôi mê đánh gôn.",
+      "grammar": {
+       "structure": "keen on + danh từ",
+       "points": [
+        "is + tính từ",
+        "on + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "take a keen interest",
+      "collocationVi": "mê, quan tâm đặc biệt",
+      "en": "He takes a keen interest in birds.",
+      "vi": "Ông ấy đặc biệt mê chim chóc.",
+      "grammar": {
+       "structure": "take a keen interest in + danh từ",
+       "points": [
+        "takes thêm s",
+        "in + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Keen on nghe hơi kiểu Anh. Người Mỹ hay nói I'm not crazy about it."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "fond of",
+      "nuance": "có cảm tình với",
+      "en": "She's fond of her neighbors.",
+      "vi": "Cô ấy có cảm tình với hàng xóm."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy không thích ý tưởng đó lắm.",
+      "hint": "the idea, phủ định, quá khứ",
+      "sampleAnswer": "She wasn't keen on the idea.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn có thích cà phê không?",
+      "hint": "are you, on coffee",
+      "sampleAnswer": "Are you keen on coffee?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bố mẹ tôi không thích anh ta lắm.",
+      "hint": "my parents, on him, phủ định, hiện tại",
+      "sampleAnswer": "My parents aren't keen on him.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "muốn, sốt sắng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người chạy đến sớm trước cửa văn phòng còn khóa, tay ôm hồ sơ",
+     "prompt": "An early arrival at a locked office, folder in hand"
+    },
+    "examples": [
+     {
+      "collocation": "keen to learn",
+      "collocationVi": "sốt sắng học hỏi",
+      "en": "The new hires are keen to learn.",
+      "vi": "Mấy nhân viên mới rất sốt sắng học hỏi.",
+      "grammar": {
+       "structure": "keen to + V",
+       "points": [
+        "are vì hires số nhiều",
+        "to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "keen to help",
+      "collocationVi": "sốt sắng giúp",
+      "en": "Everyone seemed keen to help.",
+      "vi": "Ai cũng có vẻ sốt sắng giúp.",
+      "grammar": {
+       "structure": "keen to + V",
+       "points": [
+        "seemed thêm ed",
+        "seem + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "not keen to",
+      "collocationVi": "không muốn lắm",
+      "en": "He's not keen to move again.",
+      "vi": "Anh ấy không muốn chuyển nhà lần nữa.",
+      "grammar": {
+       "structure": "not keen to + V",
+       "points": [
+        "he's not + tính từ",
+        "to + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Người Mỹ thường dùng eager hoặc excited cho nghĩa này."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "eager",
+      "nuance": "háo hức",
+      "en": "The kids are eager to start.",
+      "vi": "Bọn trẻ háo hức muốn bắt đầu."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi rất muốn gặp cô ấy.",
+      "hint": "meet her, hiện tại",
+      "sampleAnswer": "I'm keen to meet her.",
+      "alsoCorrect": [
+       "I am keen to meet her."
+      ]
+     },
+     {
+      "promptVi": "Họ sốt sắng ký hợp đồng.",
+      "hint": "sign the contract, quá khứ",
+      "sampleAnswer": "They were keen to sign the contract.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Công ty muốn phát triển.",
+      "hint": "the company, grow, hiện tại",
+      "sampleAnswer": "The company is keen to grow.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 3450,
+  "word": "kidnap",
+  "ipa": "ˈkɪdnæp",
+  "level": "C1",
+  "topics": [
+   "Luật pháp & tội phạm"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “KID-nap”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "bắt cóc",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tờ giấy ghép chữ cắt từ báo đòi tiền chuộc, ghế trống có dây thừng",
+     "prompt": "A cut-letter ransom note by an empty chair with rope"
+    },
+    "examples": [
+     {
+      "collocation": "was kidnapped",
+      "collocationVi": "bị bắt cóc",
+      "en": "The millionaire's son was kidnapped.",
+      "vi": "Con trai nhà triệu phú bị bắt cóc.",
+      "grammar": {
+       "structure": "be kidnapped",
+       "points": [
+        "was + V3 là bị động",
+        "gấp đôi p trước ed"
+       ]
+      }
+     },
+     {
+      "collocation": "try to kidnap",
+      "collocationVi": "tìm cách bắt cóc",
+      "en": "Someone tried to kidnap the ambassador.",
+      "vi": "Có kẻ tìm cách bắt cóc ngài đại sứ.",
+      "grammar": {
+       "structure": "try to + V",
+       "points": [
+        "tried là try đổi y",
+        "to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "kidnapped by",
+      "collocationVi": "bị ai bắt cóc",
+      "en": "In the movie, she's kidnapped by pirates.",
+      "vi": "Trong phim, cô ấy bị cướp biển bắt cóc.",
+      "grammar": {
+       "structure": "kidnapped by + ai",
+       "points": [
+        "she's là she is",
+        "by + người làm"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Kid cộng nap: ngày xưa chỉ chuyện bắt trẻ con. Nay dùng cho mọi tuổi."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "abduct",
+      "nuance": "bắt đi",
+      "en": "The men abducted a driver.",
+      "vi": "Mấy gã đó bắt đi một tài xế."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ bắt cóc con chó của ông ấy.",
+      "hint": "his dog, quá khứ",
+      "sampleAnswer": "They kidnapped his dog.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ta vào tù vì bắt cóc một đứa trẻ.",
+      "hint": "go to prison for, a child, quá khứ",
+      "sampleAnswer": "He went to prison for kidnapping a child.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Băng nhóm đe dọa bắt cóc anh ấy.",
+      "hint": "the gang, threaten to, quá khứ",
+      "sampleAnswer": "The gang threatened to kidnap him.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "kidnapper",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "kẻ bắt cóc"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "kidnaps",
+   "kidnapped",
+   "kidnapping"
+  ]
+ }
+]

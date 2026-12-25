@@ -1,0 +1,1661 @@
+[
+ {
+  "id": 2361,
+  "word": "meter",
+  "ipa": "ˈmiːtɝ",
+  "level": "A1",
+  "topics": [
+   "Khoa học & con số",
+   "Công nghệ & internet"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “MEE-ter”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "mét",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bể bơi nhiều làn với số năm mươi ở đầu bể",
+     "prompt": "A laned pool marked with a fifty at one end"
+    },
+    "examples": [
+     {
+      "collocation": "meters long",
+      "collocationVi": "dài mét, mét",
+      "en": "The whale was twenty meters long.",
+      "vi": "Con cá voi dài hai mươi mét.",
+      "grammar": {
+       "structure": "số + meters long",
+       "points": [
+        "was + số đo",
+        "meters số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "meters away",
+      "collocationVi": "cách mét, cách đây mét",
+      "en": "The bank is fifty meters away.",
+      "vi": "Ngân hàng cách đây năm mươi mét.",
+      "grammar": {
+       "structure": "số + meters away",
+       "points": [
+        "is + khoảng cách",
+        "away là cách đây"
+       ]
+      }
+     },
+     {
+      "collocation": "hundred-meter dash",
+      "collocationVi": "cuộc chạy một trăm mét, chạy một trăm mét",
+      "en": "She won the hundred-meter dash.",
+      "vi": "Cô ấy thắng cuộc chạy một trăm mét.",
+      "grammar": {
+       "structure": "the hundred-meter dash",
+       "points": [
+        "meter không s khi làm tính từ",
+        "won là quá khứ của win"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Người Mỹ hay dùng feet, yards. Một mét bằng khoảng ba feet ba inch."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Hồ sâu ba mét.",
+      "hint": "the pool, three, deep, hiện tại",
+      "sampleAnswer": "The pool is three meters deep.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Một mét có một trăm xăng ti mét.",
+      "hint": "there are, a hundred centimeters in a",
+      "sampleAnswer": "There are a hundred centimeters in a meter.",
+      "alsoCorrect": [
+       "There are one hundred centimeters in a meter."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy chạy bốn trăm mét.",
+      "hint": "run four hundred, quá khứ",
+      "sampleAnswer": "He ran four hundred meters.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "đồng hồ, máy đo",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cột nhỏ bên lề đường có khe bỏ xu",
+     "prompt": "A curbside post with a coin slot"
+    },
+    "examples": [
+     {
+      "collocation": "parking meter",
+      "collocationVi": "đồng hồ đậu xe, máy thu tiền đậu xe",
+      "en": "Feed the parking meter before you go.",
+      "vi": "Bỏ tiền vào đồng hồ đậu xe trước khi đi.",
+      "grammar": {
+       "structure": "a parking meter",
+       "points": [
+        "feed ở đây là bỏ tiền",
+        "before + câu"
+       ]
+      }
+     },
+     {
+      "collocation": "read the meter",
+      "collocationVi": "đọc đồng hồ, ghi số đồng hồ",
+      "en": "A man came to read the meter.",
+      "vi": "Một người đàn ông tới ghi số đồng hồ.",
+      "grammar": {
+       "structure": "read the meter",
+       "points": [
+        "came là quá khứ của come",
+        "to V chỉ mục đích"
+       ]
+      }
+     },
+     {
+      "collocation": "water meter",
+      "collocationVi": "đồng hồ nước",
+      "en": "The water meter is by the garage.",
+      "vi": "Đồng hồ nước ở cạnh nhà xe.",
+      "grammar": {
+       "structure": "a + thứ được đo + meter",
+       "points": [
+        "is by + nơi",
+        "the + danh từ ghép"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Đồng hồ xem giờ là clock, watch. Meter là đồng hồ đo."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "gauge",
+      "nuance": "thước đo áp suất",
+      "en": "Check the pressure gauge.",
+      "vi": "Kiểm tra thước đo áp suất đi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đồng hồ taxi đang chạy.",
+      "hint": "the taxi, run, hiện tại tiếp diễn",
+      "sampleAnswer": "The taxi meter is running.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đồng hồ đo bị hỏng.",
+      "hint": "the, broken, hiện tại",
+      "sampleAnswer": "The meter is broken.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đồng hồ điện ở đâu?",
+      "hint": "where's the electric",
+      "sampleAnswer": "Where's the electric meter?",
+      "alsoCorrect": [
+       "Where is the electric meter?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "meters"
+  ]
+ },
+ {
+  "id": 2362,
+  "word": "midnight",
+  "ipa": "ˈmɪdnaɪt",
+  "level": "A1",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu, đuôi đọc như night: “MID-nyt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nửa đêm, 12 giờ đêm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai kim đồng hồ chập nhau chỉ thẳng lên, trăng tròn sau tháp",
+     "prompt": "Clock hands joined straight up, full moon behind a tower"
+    },
+    "examples": [
+     {
+      "collocation": "at midnight",
+      "collocationVi": "lúc nửa đêm, vào nửa đêm",
+      "en": "The spell ends at midnight.",
+      "vi": "Phép thuật hết hiệu lực lúc nửa đêm.",
+      "grammar": {
+       "structure": "at midnight",
+       "points": [
+        "at, không có the",
+        "ends thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "past midnight",
+      "collocationVi": "quá nửa đêm, sau nửa đêm",
+      "en": "It was past midnight when they left.",
+      "vi": "Đã quá nửa đêm khi họ ra về.",
+      "grammar": {
+       "structure": "past midnight",
+       "points": [
+        "was + past",
+        "when + quá khứ"
+       ]
+      }
+     },
+     {
+      "collocation": "midnight snack",
+      "collocationVi": "bữa ăn khuya, đồ ăn khuya",
+      "en": "Leftover pizza is a great midnight snack.",
+      "vi": "Pizza còn thừa là bữa ăn khuya tuyệt vời.",
+      "grammar": {
+       "structure": "a midnight snack",
+       "points": [
+        "is + a",
+        "midnight đứng trước danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Burn the midnight oil là thức khuya học hay làm việc."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "noon",
+      "nuance": "giữa trưa",
+      "en": "We eat at noon.",
+      "vi": "Chúng tôi ăn lúc giữa trưa."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Quán bar đóng cửa lúc nửa đêm.",
+      "hint": "the bar, close at, hiện tại đơn",
+      "sampleAnswer": "The bar closes at midnight.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi thức tới nửa đêm.",
+      "hint": "stay up until, quá khứ",
+      "sampleAnswer": "I stayed up until midnight.",
+      "alsoCorrect": [
+       "I stayed up till midnight."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy gọi tôi sau nửa đêm.",
+      "hint": "call me after, quá khứ",
+      "sampleAnswer": "She called me after midnight.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2363,
+  "word": "mirror",
+  "ipa": "ˈmɪrɝ",
+  "level": "A2",
+  "topics": [
+   "Nhà cửa & sinh hoạt"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “MEER-er”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "gương, gương soi",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khung tròn trên bồn rửa mặt phủ hơi nước, có hình mặt cười vẽ tay",
+     "prompt": "A steamy round frame above a sink with a drawn smile"
+    },
+    "examples": [
+     {
+      "collocation": "look in the mirror",
+      "collocationVi": "soi gương, nhìn vào gương",
+      "en": "Look in the mirror, there's food on your chin.",
+      "vi": "Soi gương đi, cằm bạn dính đồ ăn kìa.",
+      "grammar": {
+       "structure": "look in the mirror",
+       "points": [
+        "in, không phải at khi soi mình",
+        "there's + không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "side mirror",
+      "collocationVi": "gương chiếu hậu bên hông, gương bên hông",
+      "en": "A truck knocked off my side mirror.",
+      "vi": "Một chiếc xe tải làm gãy gương chiếu hậu bên hông của tôi.",
+      "grammar": {
+       "structure": "a side mirror",
+       "points": [
+        "knocked thêm ed",
+        "knock off là làm rơi, làm gãy"
+       ]
+      }
+     },
+     {
+      "collocation": "bathroom mirror",
+      "collocationVi": "gương phòng tắm",
+      "en": "The bathroom mirror is foggy.",
+      "vi": "Gương phòng tắm bị mờ hơi nước.",
+      "grammar": {
+       "structure": "the bathroom mirror",
+       "points": [
+        "is + tính từ",
+        "danh từ ghép"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Mirror image là hình ảnh đối xứng, người giống hệt."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy làm vỡ một cái gương.",
+      "hint": "break a, quá khứ",
+      "sampleAnswer": "She broke a mirror.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Có một cái gương lớn trong sảnh.",
+      "hint": "there's a big, in the hall",
+      "sampleAnswer": "There's a big mirror in the hall.",
+      "alsoCorrect": [
+       "There's a large mirror in the hall."
+      ]
+     },
+     {
+      "promptVi": "Tôi không nhận ra mình trong gương.",
+      "hint": "recognize myself in the, phủ định, quá khứ",
+      "sampleAnswer": "I didn't recognize myself in the mirror.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "mirrors"
+  ]
+ },
+ {
+  "id": 2364,
+  "word": "missing",
+  "ipa": "ˈmɪsɪŋ",
+  "level": "A2",
+  "topics": [
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “MISS-ing”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "bị mất, bị thiếu, mất tích",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tờ rơi có ảnh con mèo dán trên cột điện",
+     "prompt": "A cat-photo flyer taped to a utility pole"
+    },
+    "examples": [
+     {
+      "collocation": "missing person",
+      "collocationVi": "người mất tích",
+      "en": "Police are searching for a missing person.",
+      "vi": "Cảnh sát đang tìm một người mất tích.",
+      "grammar": {
+       "structure": "a missing person",
+       "points": [
+        "are + V-ing",
+        "for + đối tượng tìm"
+       ]
+      }
+     },
+     {
+      "collocation": "missing a button",
+      "collocationVi": "thiếu một cái nút, bị mất một cái nút",
+      "en": "My coat is missing a button.",
+      "vi": "Áo khoác tôi bị mất một cái nút.",
+      "grammar": {
+       "structure": "be missing + danh từ",
+       "points": [
+        "is + missing",
+        "vật là chủ ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "go missing",
+      "collocationVi": "mất tích, bị mất",
+      "en": "Socks always go missing in the dryer.",
+      "vi": "Tất lúc nào cũng bị mất trong máy sấy.",
+      "grammar": {
+       "structure": "go missing",
+       "points": [
+        "go không s vì số nhiều",
+        "always trước động từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Lost là lạc, mất rồi. Missing nhấn vào chỗ đáng lẽ phải có mà không có."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "gone",
+      "nuance": "biến đâu mất",
+      "en": "My bike is gone!",
+      "vi": "Xe đạp của tôi biến đâu mất rồi!"
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "present",
+      "nuance": "có mặt",
+      "en": "All the pieces are present.",
+      "vi": "Tất cả các mảnh đều có mặt."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Một trang bị thiếu.",
+      "hint": "a page, hiện tại",
+      "sampleAnswer": "A page is missing.",
+      "alsoCorrect": [
+       "One page is missing."
+      ]
+     },
+     {
+      "promptVi": "Con chó mất tích hai ngày rồi.",
+      "hint": "the dog has been, for two days",
+      "sampleAnswer": "The dog has been missing for two days.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn thấy thiếu gì không?",
+      "hint": "is anything",
+      "sampleAnswer": "Is anything missing?",
+      "alsoCorrect": [
+       "Is something missing?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "miss",
+    "partOfSpeech": "động từ",
+    "meaningVi": "nhớ, bỏ lỡ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2365,
+  "word": "portrait",
+  "ipa": "ˈpɔrtrət",
+  "level": "B1",
+  "topics": [
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “POR-trit”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "chân dung, ảnh chân dung",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khung vàng có gương mặt nghiêm nghị trên tường lâu đài",
+     "prompt": "A gold-framed stern face on a castle wall"
+    },
+    "examples": [
+     {
+      "collocation": "family portrait",
+      "collocationVi": "ảnh chân dung gia đình, chân dung gia đình",
+      "en": "We take a family portrait every fall.",
+      "vi": "Mùa thu nào chúng tôi cũng chụp ảnh chân dung gia đình.",
+      "grammar": {
+       "structure": "a family portrait",
+       "points": [
+        "take + ảnh",
+        "every fall không có in"
+       ]
+      }
+     },
+     {
+      "collocation": "portrait of",
+      "collocationVi": "chân dung của, bức chân dung",
+      "en": "He painted a portrait of his mother.",
+      "vi": "Ông ấy vẽ một bức chân dung của mẹ mình.",
+      "grammar": {
+       "structure": "a portrait of + người",
+       "points": [
+        "painted thêm ed",
+        "of + người"
+       ]
+      }
+     },
+     {
+      "collocation": "portrait mode",
+      "collocationVi": "chế độ chân dung, chế độ chụp chân dung",
+      "en": "Portrait mode blurs the background.",
+      "vi": "Chế độ chân dung làm mờ nền phía sau.",
+      "grammar": {
+       "structure": "portrait mode",
+       "points": [
+        "blurs thêm s",
+        "chế độ trên điện thoại"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Portrait là giấy dọc, landscape là giấy ngang."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bức chân dung treo trên lò sưởi.",
+      "hint": "the, hang over the fireplace, hiện tại đơn",
+      "sampleAnswer": "The portrait hangs over the fireplace.",
+      "alsoCorrect": [
+       "The portrait hangs above the fireplace."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy vẽ chân dung bằng bút chì.",
+      "hint": "draw, số nhiều, in pencil, hiện tại đơn",
+      "sampleAnswer": "She draws portraits in pencil.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó là chân dung của một nữ hoàng.",
+      "hint": "it's a, of a queen",
+      "sampleAnswer": "It's a portrait of a queen.",
+      "alsoCorrect": [
+       "That's a portrait of a queen."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "portray",
+    "partOfSpeech": "động từ",
+    "meaningVi": "khắc họa"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "portraits"
+  ]
+ },
+ {
+  "id": 2366,
+  "word": "pot",
+  "ipa": "ˈpɑːt",
+  "level": "B1",
+  "topics": [
+   "Nhà cửa & sinh hoạt",
+   "Ăn uống & nấu nướng"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “paht”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cái nồi, xoong",
+    "register": "trung tính",
+    "image": {
+     "alt": "Vật tròn hai quai bốc khói trên bếp lửa",
+     "prompt": "A two-handled round vessel steaming on a flame"
+    },
+    "examples": [
+     {
+      "collocation": "pot of soup",
+      "collocationVi": "nồi súp, một nồi súp",
+      "en": "I made a pot of soup.",
+      "vi": "Tôi nấu một nồi súp.",
+      "grammar": {
+       "structure": "a pot of + món",
+       "points": [
+        "made là quá khứ của make",
+        "a pot of"
+       ]
+      }
+     },
+     {
+      "collocation": "big pot",
+      "collocationVi": "nồi to, cái nồi to",
+      "en": "Boil the noodles in a big pot.",
+      "vi": "Luộc mì trong một cái nồi to.",
+      "grammar": {
+       "structure": "a big pot",
+       "points": [
+        "câu mệnh lệnh",
+        "in a + vật chứa"
+       ]
+      }
+     },
+     {
+      "collocation": "pot of coffee",
+      "collocationVi": "bình cà phê, ấm cà phê",
+      "en": "She drinks a pot of coffee a day.",
+      "vi": "Cô ấy uống một bình cà phê mỗi ngày.",
+      "grammar": {
+       "structure": "a pot of coffee",
+       "points": [
+        "drinks thêm s",
+        "a day là mỗi ngày"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Pot sâu lòng, pan nông. Flower pot là chậu hoa."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cái nồi quá nóng để chạm vào.",
+      "hint": "the, too hot to touch, hiện tại",
+      "sampleAnswer": "The pot is too hot to touch.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đậy nắp nồi lại.",
+      "hint": "cover the",
+      "sampleAnswer": "Cover the pot.",
+      "alsoCorrect": [
+       "Put the lid on the pot."
+      ]
+     },
+     {
+      "promptVi": "Có gì trong nồi vậy?",
+      "hint": "what's in the",
+      "sampleAnswer": "What's in the pot?",
+      "alsoCorrect": [
+       "What is in the pot?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cần sa (tiếng lóng)",
+    "register": "thân mật",
+    "image": {
+     "alt": "Biển hiệu cửa hàng có hình lá xẻ nhiều cạnh, tủ kính ánh xanh",
+     "prompt": "A shop sign with a serrated leaf above a green-lit window"
+    },
+    "examples": [
+     {
+      "collocation": "smoke pot",
+      "collocationVi": "hút cần sa",
+      "en": "He used to smoke pot in college.",
+      "vi": "Hồi đại học anh ấy từng hút cần sa.",
+      "grammar": {
+       "structure": "smoke pot",
+       "points": [
+        "used to + V là từng",
+        "không có a, the"
+       ]
+      }
+     },
+     {
+      "collocation": "legalize pot",
+      "collocationVi": "hợp pháp hóa cần sa",
+      "en": "The state voted to legalize pot.",
+      "vi": "Bang bỏ phiếu hợp pháp hóa cần sa.",
+      "grammar": {
+       "structure": "legalize pot",
+       "points": [
+        "voted to + V",
+        "pot không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "pot smell",
+      "collocationVi": "mùi cần sa",
+      "en": "The hallway has a strong pot smell.",
+      "vi": "Hành lang có mùi cần sa rất nồng.",
+      "grammar": {
+       "structure": "a pot smell",
+       "points": [
+        "has đi với số ít",
+        "pot đứng trước danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Tiếng lóng. Từ thường là marijuana, weed. Luật khác nhau ở từng bang."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "marijuana",
+      "nuance": "cần sa",
+      "en": "Marijuana is legal in some states.",
+      "vi": "Cần sa hợp pháp ở một số bang."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy không hút cần sa.",
+      "hint": "smoke, phủ định, hiện tại đơn",
+      "sampleAnswer": "She doesn't smoke pot.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cần sa vẫn là bất hợp pháp ở đó.",
+      "hint": "still illegal there, hiện tại",
+      "sampleAnswer": "Pot is still illegal there.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ bị bắt vì bán cần sa.",
+      "hint": "get arrested for selling, quá khứ",
+      "sampleAnswer": "They got arrested for selling pot.",
+      "alsoCorrect": [
+       "They were arrested for selling pot."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "pots"
+  ]
+ },
+ {
+  "id": 2367,
+  "word": "distribution",
+  "ipa": "dɪstrəˈbjuːʃən",
+  "level": "B2",
+  "topics": [
+   "Kinh doanh & kinh tế"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “dis-truh-BYOO-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự phân bổ, sự phân chia",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bản đồ chấm tròn dày ở bờ biển, thưa ở giữa",
+     "prompt": "A map dotted densely on coasts and sparsely inland"
+    },
+    "examples": [
+     {
+      "collocation": "distribution of wealth",
+      "collocationVi": "sự phân chia của cải, sự phân bổ của cải",
+      "en": "The distribution of wealth is unfair.",
+      "vi": "Sự phân chia của cải không công bằng.",
+      "grammar": {
+       "structure": "the distribution of + danh từ",
+       "points": [
+        "is + tính từ",
+        "the + danh từ + of"
+       ]
+      }
+     },
+     {
+      "collocation": "even distribution",
+      "collocationVi": "sự phân bổ đều, sự phân chia đều",
+      "en": "Stir for an even distribution of salt.",
+      "vi": "Khuấy để muối có sự phân bổ đều.",
+      "grammar": {
+       "structure": "an even distribution of",
+       "points": [
+        "an trước nguyên âm",
+        "even là đều"
+       ]
+      }
+     },
+     {
+      "collocation": "age distribution",
+      "collocationVi": "sự phân bổ độ tuổi, phân bổ theo độ tuổi",
+      "en": "The chart shows the age distribution.",
+      "vi": "Biểu đồ cho thấy sự phân bổ độ tuổi.",
+      "grammar": {
+       "structure": "the age distribution",
+       "points": [
+        "shows thêm s",
+        "danh từ + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Hay gặp trong thống kê: normal distribution."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Sự phân chia đất đai gây ra chiến tranh.",
+      "hint": "the, of land, cause a war, quá khứ",
+      "sampleAnswer": "The distribution of land caused a war.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Sự phân bổ mưa đang thay đổi.",
+      "hint": "the, of rain, change, hiện tại tiếp diễn",
+      "sampleAnswer": "The distribution of rain is changing.",
+      "alsoCorrect": [
+       "The distribution of rainfall is changing."
+      ]
+     },
+     {
+      "promptVi": "Bản đồ này cho thấy sự phân bổ dân số.",
+      "hint": "this map, show the population, hiện tại đơn",
+      "sampleAnswer": "This map shows the population distribution.",
+      "alsoCorrect": [
+       "This map shows the distribution of the population."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự phân phối (hàng hoá)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nhà kho rộng, băng chuyền đưa thùng tới dãy xe tải",
+     "prompt": "A vast warehouse conveyor feeding boxes to trucks"
+    },
+    "examples": [
+     {
+      "collocation": "distribution center",
+      "collocationVi": "trung tâm phân phối",
+      "en": "The distribution center runs all night.",
+      "vi": "Trung tâm phân phối hoạt động suốt đêm.",
+      "grammar": {
+       "structure": "a distribution center",
+       "points": [
+        "runs thêm s",
+        "all night không có in"
+       ]
+      }
+     },
+     {
+      "collocation": "food distribution",
+      "collocationVi": "việc phân phối thực phẩm, sự phân phối thực phẩm",
+      "en": "Volunteers handle food distribution.",
+      "vi": "Tình nguyện viên lo việc phân phối thực phẩm.",
+      "grammar": {
+       "structure": "food distribution",
+       "points": [
+        "handle không s",
+        "không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "distribution costs",
+      "collocationVi": "chi phí phân phối",
+      "en": "Distribution costs keep rising.",
+      "vi": "Chi phí phân phối cứ tăng mãi.",
+      "grammar": {
+       "structure": "distribution costs",
+       "points": [
+        "keep + V-ing",
+        "costs số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Phim ảnh cũng có distribution: đưa phim ra rạp."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "circulation",
+      "nuance": "sự lưu hành",
+      "en": "The coin is still in circulation.",
+      "vi": "Đồng xu này vẫn còn trong sự lưu hành."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ lo việc phân phối ở châu Á.",
+      "hint": "handle, in Asia, hiện tại đơn",
+      "sampleAnswer": "They handle distribution in Asia.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Việc phân phối vắc xin bắt đầu thứ Hai.",
+      "hint": "vaccine, start Monday, hiện tại đơn",
+      "sampleAnswer": "Vaccine distribution starts Monday.",
+      "alsoCorrect": [
+       "Vaccine distribution starts on Monday."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy quản lý mạng lưới phân phối.",
+      "hint": "manage the, network, hiện tại đơn",
+      "sampleAnswer": "She manages the distribution network.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "distribute",
+    "partOfSpeech": "động từ",
+    "meaningVi": "phân phối"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "distributions"
+  ]
+ },
+ {
+  "id": 2368,
+  "word": "division",
+  "ipa": "dɪˈvɪʒən",
+  "level": "B2",
+  "topics": [
+   "Khoa học & con số",
+   "Chính trị & xã hội",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “dih-VIZH-un”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bộ phận, ban",
+    "register": "trung tính",
+    "image": {
+     "alt": "Sơ đồ công ty chia nhánh, một ô phát sáng",
+     "prompt": "A branching company chart with one glowing box"
+    },
+    "examples": [
+     {
+      "collocation": "sales division",
+      "collocationVi": "bộ phận bán hàng, ban bán hàng",
+      "en": "The sales division is hiring.",
+      "vi": "Bộ phận bán hàng đang tuyển người.",
+      "grammar": {
+       "structure": "the + tên + division",
+       "points": [
+        "is + V-ing",
+        "hire là tuyển người"
+       ]
+      }
+     },
+     {
+      "collocation": "largest division",
+      "collocationVi": "bộ phận lớn nhất, ban lớn nhất",
+      "en": "Trucks are the company's largest division.",
+      "vi": "Xe tải là bộ phận lớn nhất của công ty.",
+      "grammar": {
+       "structure": "sở hữu + largest division",
+       "points": [
+        "largest là so sánh nhất",
+        "company's là của công ty"
+       ]
+      }
+     },
+     {
+      "collocation": "division head",
+      "collocationVi": "trưởng bộ phận, trưởng ban",
+      "en": "The division head approved my leave.",
+      "vi": "Trưởng bộ phận đã duyệt đơn nghỉ phép của tôi.",
+      "grammar": {
+       "structure": "the division head",
+       "points": [
+        "approved thêm d",
+        "leave ở đây là nghỉ phép"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Thể thao: Division One là hạng cao nhất ở đại học Mỹ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "department",
+      "nuance": "phòng ban",
+      "en": "Which department are you in?",
+      "vi": "Bạn ở phòng ban nào?"
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bộ phận này có chín mươi nhân viên.",
+      "hint": "the, ninety employees, hiện tại đơn",
+      "sampleAnswer": "The division has ninety employees.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ đóng cửa hai bộ phận.",
+      "hint": "close two, số nhiều, quá khứ",
+      "sampleAnswer": "They closed two divisions.",
+      "alsoCorrect": [
+       "They shut down two divisions."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy làm ở bộ phận quốc tế.",
+      "hint": "work in the international, hiện tại đơn",
+      "sampleAnswer": "She works in the international division.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự chia rẽ",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Vết nứt chạy giữa đám đông, hai bên quay lưng nhau",
+     "prompt": "A crack splitting a crowd, both sides turned away"
+    },
+    "examples": [
+     {
+      "collocation": "deep divisions",
+      "collocationVi": "sự chia rẽ sâu sắc, những chia rẽ sâu sắc",
+      "en": "The vote exposed deep divisions.",
+      "vi": "Cuộc bỏ phiếu phơi bày sự chia rẽ sâu sắc.",
+      "grammar": {
+       "structure": "deep divisions",
+       "points": [
+        "exposed thêm d",
+        "divisions số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "division between",
+      "collocationVi": "sự chia rẽ giữa",
+      "en": "There's a division between old and young.",
+      "vi": "Có sự chia rẽ giữa người già và người trẻ.",
+      "grammar": {
+       "structure": "a division between A and B",
+       "points": [
+        "there's + số ít",
+        "between đi với and"
+       ]
+      }
+     },
+     {
+      "collocation": "cause division",
+      "collocationVi": "gây chia rẽ, tạo sự chia rẽ",
+      "en": "Rumors cause division in a team.",
+      "vi": "Tin đồn gây chia rẽ trong đội.",
+      "grammar": {
+       "structure": "cause division",
+       "points": [
+        "cause không s",
+        "không đếm được ở đây"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Hay đi với deep, bitter, between, within."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "unity",
+      "nuance": "sự đoàn kết",
+      "en": "The country needs unity.",
+      "vi": "Đất nước cần sự đoàn kết."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Sự chia rẽ trong đảng đang lớn dần.",
+      "hint": "the, in the party, grow, hiện tại tiếp diễn",
+      "sampleAnswer": "The division in the party is growing.",
+      "alsoCorrect": [
+       "The divisions in the party are growing."
+      ]
+     },
+     {
+      "promptVi": "Ông ấy không muốn gây chia rẽ.",
+      "hint": "want to cause, phủ định, hiện tại đơn",
+      "sampleAnswer": "He doesn't want to cause division.",
+      "alsoCorrect": [
+       "He doesn't want to create division."
+      ]
+     },
+     {
+      "promptVi": "Tiền bạc tạo ra sự chia rẽ trong gia đình.",
+      "hint": "money, create, in the family, quá khứ",
+      "sampleAnswer": "Money created division in the family.",
+      "alsoCorrect": [
+       "Money caused division in the family."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "phép chia",
+    "register": "trung tính",
+    "image": {
+     "alt": "Phấn trắng viết tám chia hai trên bảng xanh",
+     "prompt": "White chalk showing eight split by two on a green board"
+    },
+    "examples": [
+     {
+      "collocation": "long division",
+      "collocationVi": "phép chia dài, phép chia đặt tính",
+      "en": "My son is learning long division.",
+      "vi": "Con trai tôi đang học phép chia đặt tính.",
+      "grammar": {
+       "structure": "long division",
+       "points": [
+        "is + V-ing",
+        "không có a, the"
+       ]
+      }
+     },
+     {
+      "collocation": "division sign",
+      "collocationVi": "dấu chia, ký hiệu phép chia",
+      "en": "Press the division sign on the calculator.",
+      "vi": "Bấm dấu chia trên máy tính.",
+      "grammar": {
+       "structure": "the division sign",
+       "points": [
+        "câu mệnh lệnh",
+        "on the calculator"
+       ]
+      }
+     },
+     {
+      "collocation": "division problem",
+      "collocationVi": "bài toán chia, bài tính chia",
+      "en": "Solve this division problem.",
+      "vi": "Giải bài toán chia này đi.",
+      "grammar": {
+       "structure": "a division problem",
+       "points": [
+        "this + số ít",
+        "problem ở đây là bài toán"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Bốn phép tính: addition, subtraction, multiplication, division."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "multiplication",
+      "nuance": "phép nhân",
+      "en": "Multiplication comes first.",
+      "vi": "Phép nhân làm trước."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Phép chia khó hơn phép trừ.",
+      "hint": "harder than subtraction, hiện tại",
+      "sampleAnswer": "Division is harder than subtraction.",
+      "alsoCorrect": [
+       "Division is more difficult than subtraction."
+      ]
+     },
+     {
+      "promptVi": "Chúng tôi học phép chia ở lớp ba.",
+      "hint": "learn, in third grade, quá khứ",
+      "sampleAnswer": "We learned division in third grade.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy làm phép chia trong đầu.",
+      "hint": "do, in her head, hiện tại đơn",
+      "sampleAnswer": "She does division in her head.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "divide",
+    "partOfSpeech": "động từ",
+    "meaningVi": "chia"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "divisions"
+  ]
+ },
+ {
+  "id": 2369,
+  "word": "endure",
+  "ipa": "ɛndˈjʊr",
+  "level": "C1",
+  "topics": [
+   "Sức khoẻ & cơ thể",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “en-DOOR”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "chịu đựng (đau đớn, khó khăn)",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người leo núi bám vách băng giữa gió tuyết",
+     "prompt": "A climber clinging to an icy cliff in a blizzard"
+    },
+    "examples": [
+     {
+      "collocation": "endure the pain",
+      "collocationVi": "chịu đựng cơn đau, chịu cơn đau",
+      "en": "She endured the pain for years.",
+      "vi": "Cô ấy chịu đựng cơn đau nhiều năm.",
+      "grammar": {
+       "structure": "endure + danh từ",
+       "points": [
+        "endured thêm d",
+        "for years là nhiều năm"
+       ]
+      }
+     },
+     {
+      "collocation": "endure another winter",
+      "collocationVi": "chịu đựng thêm một mùa đông",
+      "en": "I can't endure another winter here.",
+      "vi": "Tôi không thể chịu đựng thêm một mùa đông ở đây.",
+      "grammar": {
+       "structure": "can't endure + danh từ",
+       "points": [
+        "another + số ít",
+        "endure nguyên mẫu"
+       ]
+      }
+     },
+     {
+      "collocation": "endured hardship",
+      "collocationVi": "chịu đựng gian khổ, trải qua gian khổ",
+      "en": "Her parents endured great hardship.",
+      "vi": "Bố mẹ cô ấy chịu đựng gian khổ lớn.",
+      "grammar": {
+       "structure": "endure hardship",
+       "points": [
+        "hardship không đếm được ở đây",
+        "great là lớn"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Trang trọng. Nói thường dùng put up with hoặc go through."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "bear",
+      "nuance": "chịu nổi",
+      "en": "I can't bear this heat.",
+      "vi": "Tôi không chịu nổi cái nóng này."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ chịu đựng ba ngày không có điện.",
+      "hint": "three days without power, quá khứ",
+      "sampleAnswer": "They endured three days without power.",
+      "alsoCorrect": [
+       "They endured three days without electricity."
+      ]
+     },
+     {
+      "promptVi": "Bệnh nhân chịu đựng nhiều cuộc phẫu thuật.",
+      "hint": "the patient, many surgeries, quá khứ",
+      "sampleAnswer": "The patient endured many surgeries.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi phải chịu đựng tiếng hát của anh ta.",
+      "hint": "have to, his singing, quá khứ",
+      "sampleAnswer": "I had to endure his singing.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tồn tại lâu",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Cây cầu đá cổ đứng vững, nước lũ chảy bên dưới",
+     "prompt": "An ancient stone bridge standing firm over floodwater"
+    },
+    "examples": [
+     {
+      "collocation": "endured for centuries",
+      "collocationVi": "tồn tại hàng thế kỷ, tồn tại lâu hàng thế kỷ",
+      "en": "The tradition has endured for centuries.",
+      "vi": "Truyền thống này đã tồn tại hàng thế kỷ.",
+      "grammar": {
+       "structure": "endure for + thời gian",
+       "points": [
+        "has + V3",
+        "centuries số nhiều của century"
+       ]
+      }
+     },
+     {
+      "collocation": "music endures",
+      "collocationVi": "âm nhạc tồn tại mãi, âm nhạc sống lâu",
+      "en": "Good music endures.",
+      "vi": "Âm nhạc hay thì tồn tại mãi.",
+      "grammar": {
+       "structure": "danh từ + endure",
+       "points": [
+        "endures thêm s",
+        "không cần tân ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "friendship will endure",
+      "collocationVi": "tình bạn sẽ còn mãi, tình bạn sẽ tồn tại lâu",
+      "en": "Our friendship will endure.",
+      "vi": "Tình bạn của chúng tôi sẽ còn mãi.",
+      "grammar": {
+       "structure": "danh từ + will endure",
+       "points": [
+        "will + V",
+        "our + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Tính từ enduring là bền lâu: an enduring love."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "last",
+      "nuance": "bền",
+      "en": "These boots last forever.",
+      "vi": "Đôi ủng này bền mãi."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "fade",
+      "nuance": "phai dần",
+      "en": "The memory faded.",
+      "vi": "Ký ức đó phai dần."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Câu chuyện của cô ấy tồn tại đến hôm nay.",
+      "hint": "her story, to this day, hiện tại đơn",
+      "sampleAnswer": "Her story endures to this day.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tòa nhà đã đứng vững qua hai trận động đất.",
+      "hint": "the building has, through two earthquakes",
+      "sampleAnswer": "The building has endured through two earthquakes.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Một vài phong tục sẽ còn mãi.",
+      "hint": "some customs will",
+      "sampleAnswer": "Some customs will endure.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "endurance",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sức bền, sức chịu đựng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "endures",
+   "endured",
+   "enduring"
+  ]
+ },
+ {
+  "id": 2370,
+  "word": "enforce",
+  "ipa": "ɛnˈfɔrs",
+  "level": "C1",
+  "topics": [
+   "Chính trị & xã hội",
+   "Luật pháp & tội phạm"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “en-FORSS”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "buộc tuân theo",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cảnh sát giao thông chỉ vào biển tốc độ, xe dừng bên lề",
+     "prompt": "An officer pointing at a speed sign beside a stopped car"
+    },
+    "examples": [
+     {
+      "collocation": "enforce the law",
+      "collocationVi": "thực thi pháp luật, buộc tuân theo luật",
+      "en": "Police enforce the law.",
+      "vi": "Cảnh sát thực thi pháp luật.",
+      "grammar": {
+       "structure": "enforce the law",
+       "points": [
+        "police đi với động từ số nhiều",
+        "the law"
+       ]
+      }
+     },
+     {
+      "collocation": "enforce the rules",
+      "collocationVi": "buộc tuân theo nội quy, giữ nghiêm nội quy",
+      "en": "Nobody enforces the rules at the pool.",
+      "vi": "Chẳng ai giữ nghiêm nội quy ở hồ bơi.",
+      "grammar": {
+       "structure": "enforce + the rules",
+       "points": [
+        "nobody + động từ số ít",
+        "enforces thêm s"
+       ]
+      }
+     },
+     {
+      "collocation": "strictly enforced",
+      "collocationVi": "được thực thi nghiêm ngặt, buộc tuân theo nghiêm ngặt",
+      "en": "The speed limit is strictly enforced.",
+      "vi": "Giới hạn tốc độ được thực thi nghiêm ngặt.",
+      "grammar": {
+       "structure": "strictly enforced",
+       "points": [
+        "is + V3 là bị động",
+        "hay thấy trên biển báo"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "En cộng force: dùng sức ép để luật có hiệu lực."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "impose",
+      "nuance": "áp đặt",
+      "en": "They imposed a curfew.",
+      "vi": "Họ áp đặt lệnh giới nghiêm."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Trường buộc tuân theo quy định trang phục.",
+      "hint": "the school, a dress code, hiện tại đơn",
+      "sampleAnswer": "The school enforces a dress code.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Luật này khó thực thi.",
+      "hint": "this law, hard to, hiện tại",
+      "sampleAnswer": "This law is hard to enforce.",
+      "alsoCorrect": [
+       "This law is difficult to enforce."
+      ]
+     },
+     {
+      "promptVi": "Họ bắt đầu thực thi lệnh cấm.",
+      "hint": "start V-ing the ban, quá khứ",
+      "sampleAnswer": "They started enforcing the ban.",
+      "alsoCorrect": [
+       "They began enforcing the ban."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "enforcement",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "việc thực thi"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "enforces",
+   "enforced",
+   "enforcing"
+  ]
+ }
+]

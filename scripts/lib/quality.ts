@@ -286,6 +286,7 @@ const viWords = new Set(
 )
 for (const w of ['phượt', 'trừu', 'ing', 'ừm', 'nguôi', 'ngoai', 'cược', 'cún', 'nghía', 'điềm', 'sạc', 'xịn', 'tàm', 'ê-kíp', 'mẩu', 'rôn', 'sô-cô-la', 'catalô', 'ắc-quy', 'chỏi', 'cốc-tai', 'đô-la', 'vin', 'ga-ra', 'ghi-ta', 'axit', 'vét-tông', 'ki-lô-mét', 'rô-bốt', 'mô-tơ', 'trỗi', 'sa-lát', 'vắc-xin', 'tuýp', 'wi-fi', 'la-de', 'nấn', 'cacbon', 'vi-rút', 'virút', 'mô-đun', 'ra-đa', 'niken', 'ô-xy', 'vali', 'canxi', 'calo', 'mô-tô', 'bu-lông']) viWords.add(toneless(w))
 for (const w of ['súa', 'lóa', 'dẩu', 'rỏi']) viWords.add(toneless(w))
+for (const w of ['vani']) viWords.add(toneless(w))
 
 /** "hoà" và "hòa" đều đúng: đưa dấu thanh về cuối để so như nhau. */
 function toneless(word: string): string {

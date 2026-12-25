@@ -1,0 +1,1569 @@
+[
+ {
+  "id": 2931,
+  "word": "plan",
+  "ipa": "ˈplæn",
+  "level": "A1",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “plan”, a đọc như trong cat."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "kế hoạch, dự định",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bảng trắng đầy mũi tên, giấy ghi chú và mốc thời gian",
+     "prompt": "A whiteboard full of arrows, sticky notes and dates"
+    },
+    "examples": [
+     {
+      "collocation": "make plans",
+      "collocationVi": "lên kế hoạch, hẹn trước",
+      "en": "We made plans for Saturday.",
+      "vi": "Chúng tôi đã lên kế hoạch cho thứ Bảy.",
+      "grammar": {
+       "structure": "make plans",
+       "points": [
+        "made là quá khứ của make",
+        "plans số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "backup plan",
+      "collocationVi": "kế hoạch dự phòng",
+      "en": "Always have a backup plan.",
+      "vi": "Luôn có kế hoạch dự phòng.",
+      "grammar": {
+       "structure": "a backup plan",
+       "points": [
+        "câu mệnh lệnh",
+        "always đứng trước động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "change of plans",
+      "collocationVi": "thay đổi kế hoạch",
+      "en": "Sorry, a last-minute change of plans.",
+      "vi": "Xin lỗi, có thay đổi kế hoạch vào phút chót.",
+      "grammar": {
+       "structure": "a change of plans",
+       "points": [
+        "last-minute là phút chót",
+        "of + số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Sounds like a plan là đồng ý, cứ vậy đi."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "strategy",
+      "nuance": "chiến lược",
+      "en": "We need a new strategy.",
+      "vi": "Chúng ta cần một chiến lược mới."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn có dự định gì tối nay không?",
+      "hint": "do you have any, tonight, số nhiều",
+      "sampleAnswer": "Do you have any plans tonight?",
+      "alsoCorrect": [
+       "Do you have any plans for tonight?"
+      ]
+     },
+     {
+      "promptVi": "Kế hoạch đã thành công.",
+      "hint": "the, work, quá khứ",
+      "sampleAnswer": "The plan worked.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ hủy kế hoạch của mình.",
+      "hint": "cancel their, số nhiều, quá khứ",
+      "sampleAnswer": "They canceled their plans.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "dự định, tính trước",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cặp đôi cúi trên bản đồ, khoanh tròn các điểm dừng",
+     "prompt": "A couple bent over a map circling stops"
+    },
+    "examples": [
+     {
+      "collocation": "plan to",
+      "collocationVi": "dự định",
+      "en": "I plan to retire at sixty.",
+      "vi": "Tôi dự định nghỉ hưu lúc sáu mươi tuổi.",
+      "grammar": {
+       "structure": "plan to + V",
+       "points": [
+        "plan không s vì I",
+        "to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "plan a trip",
+      "collocationVi": "lên kế hoạch chuyến đi, tính trước chuyến đi",
+      "en": "They're planning a trip to Alaska.",
+      "vi": "Họ đang lên kế hoạch chuyến đi Alaska.",
+      "grammar": {
+       "structure": "plan a trip",
+       "points": [
+        "they're + V-ing",
+        "gấp đôi n: planning"
+       ]
+      }
+     },
+     {
+      "collocation": "plan ahead",
+      "collocationVi": "tính trước",
+      "en": "Plan ahead and book early.",
+      "vi": "Hãy tính trước và đặt sớm.",
+      "grammar": {
+       "structure": "plan ahead",
+       "points": [
+        "câu mệnh lệnh",
+        "ahead là trước"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Plan on + V-ing cũng được: I plan on staying."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "intend",
+      "nuance": "có ý định",
+      "en": "I intend to stay.",
+      "vi": "Tôi có ý định ở lại."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy dự định học luật.",
+      "hint": "study law, hiện tại đơn",
+      "sampleAnswer": "She plans to study law.",
+      "alsoCorrect": [
+       "She is planning to study law."
+      ]
+     },
+     {
+      "promptVi": "Chúng tôi đã tính trước mọi thứ.",
+      "hint": "everything, quá khứ",
+      "sampleAnswer": "We planned everything.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không dự định ở lại lâu.",
+      "hint": "stay long, phủ định, hiện tại đơn",
+      "sampleAnswer": "I don't plan to stay long.",
+      "alsoCorrect": [
+       "I don't plan on staying long."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "plans",
+   "planned",
+   "planning"
+  ]
+ },
+ {
+  "id": 2932,
+  "word": "plane",
+  "ipa": "ˈpleɪn",
+  "level": "A1",
+  "topics": [
+   "Đi lại & du lịch"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, đọc giống plain: “playn”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "máy bay",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cánh trắng nghiêng trên biển mây nhìn từ cửa sổ ghế ngồi",
+     "prompt": "A white wing banking over clouds, seen from a seat window"
+    },
+    "examples": [
+     {
+      "collocation": "board the plane",
+      "collocationVi": "lên máy bay",
+      "en": "Passengers may now board the plane.",
+      "vi": "Hành khách giờ có thể lên máy bay.",
+      "grammar": {
+       "structure": "board the plane",
+       "points": [
+        "may + V",
+        "board không cần on"
+       ]
+      }
+     },
+     {
+      "collocation": "by plane",
+      "collocationVi": "bằng máy bay",
+      "en": "We got there by plane.",
+      "vi": "Chúng tôi đến đó bằng máy bay.",
+      "grammar": {
+       "structure": "by plane",
+       "points": [
+        "got là quá khứ của get",
+        "by + phương tiện, không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "plane landed",
+      "collocationVi": "máy bay hạ cánh",
+      "en": "My plane landed at noon.",
+      "vi": "Máy bay của tôi hạ cánh lúc trưa.",
+      "grammar": {
+       "structure": "the plane lands",
+       "points": [
+        "landed thêm ed",
+        "at noon"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Plane là dạng ngắn của airplane, nói hằng ngày."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "jet",
+      "nuance": "phản lực cơ",
+      "en": "The jet roared past.",
+      "vi": "Chiếc phản lực cơ gầm rú bay qua."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi ngủ trên máy bay.",
+      "hint": "sleep on the, quá khứ",
+      "sampleAnswer": "I slept on the plane.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Máy bay bị trễ.",
+      "hint": "the, late, quá khứ",
+      "sampleAnswer": "The plane was late.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Có hai máy bay trên bầu trời.",
+      "hint": "there are two, in the sky",
+      "sampleAnswer": "There are two planes in the sky.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "planes"
+  ]
+ },
+ {
+  "id": 2933,
+  "word": "record",
+  "ipa": "rəˈkɔrd",
+  "level": "A2",
+  "topics": [
+   "Công nghệ & internet",
+   "Thể thao & sở thích",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Danh từ nhấn âm đầu: “REK-erd”. Động từ nhấn âm hai: “rih-KORD”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "hồ sơ, giấy tờ ghi lại",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tủ hồ sơ mở, bìa kẹp dán nhãn màu xếp dày",
+     "prompt": "An open file cabinet packed with color-tabbed folders"
+    },
+    "examples": [
+     {
+      "collocation": "medical records",
+      "collocationVi": "hồ sơ bệnh án, giấy tờ bệnh án",
+      "en": "The clinic mailed my medical records.",
+      "vi": "Phòng khám gửi bưu điện hồ sơ bệnh án của tôi.",
+      "grammar": {
+       "structure": "medical records",
+       "points": [
+        "mailed thêm ed",
+        "records số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "keep a record",
+      "collocationVi": "ghi lại, lưu hồ sơ",
+      "en": "Keep a record of what you spend.",
+      "vi": "Hãy ghi lại những gì bạn chi.",
+      "grammar": {
+       "structure": "keep a record of",
+       "points": [
+        "câu mệnh lệnh",
+        "of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "criminal record",
+      "collocationVi": "hồ sơ tiền án, tiền án",
+      "en": "A criminal record can cost you a job.",
+      "vi": "Hồ sơ tiền án có thể làm bạn mất việc.",
+      "grammar": {
+       "structure": "a criminal record",
+       "points": [
+        "can + V",
+        "cost + ai + gì"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "For the record là xin nói rõ. Off the record là nói riêng, không ghi lại."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "file",
+      "nuance": "tập giấy tờ",
+      "en": "Her file is missing.",
+      "vi": "Tập giấy tờ của cô ấy bị mất."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi cần hồ sơ tiêm chủng của bạn.",
+      "hint": "need your vaccination, hiện tại đơn",
+      "sampleAnswer": "I need your vaccination record.",
+      "alsoCorrect": [
+       "I need your vaccination records."
+      ]
+     },
+     {
+      "promptVi": "Không có giấy tờ nào ghi lại cuộc gọi đó.",
+      "hint": "there's no, of that call",
+      "sampleAnswer": "There's no record of that call.",
+      "alsoCorrect": [
+       "There is no record of that call."
+      ]
+     },
+     {
+      "promptVi": "Họ kiểm tra hồ sơ của tòa.",
+      "hint": "check the court, số nhiều, quá khứ",
+      "sampleAnswer": "They checked the court records.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "kỷ lục (thành tích cao nhất)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Vận động viên chạm vạch, đồng hồ sáng dòng chữ mới",
+     "prompt": "A runner at the tape, a clock flashing a new best"
+    },
+    "examples": [
+     {
+      "collocation": "world record",
+      "collocationVi": "kỷ lục thế giới",
+      "en": "She holds the world record.",
+      "vi": "Cô ấy giữ kỷ lục thế giới.",
+      "grammar": {
+       "structure": "the world record",
+       "points": [
+        "holds thêm s",
+        "hold là nắm giữ"
+       ]
+      }
+     },
+     {
+      "collocation": "break the record",
+      "collocationVi": "phá kỷ lục",
+      "en": "He broke the record by two seconds.",
+      "vi": "Anh ấy phá kỷ lục với cách biệt hai giây.",
+      "grammar": {
+       "structure": "break the record",
+       "points": [
+        "broke là quá khứ của break",
+        "by + khoảng chênh"
+       ]
+      }
+     },
+     {
+      "collocation": "set a record",
+      "collocationVi": "lập kỷ lục",
+      "en": "The movie set a record on opening day.",
+      "vi": "Bộ phim lập kỷ lục ngay ngày ra mắt.",
+      "grammar": {
+       "structure": "set a record",
+       "points": [
+        "set giữ nguyên ở quá khứ",
+        "on + ngày"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Record high là mức cao kỷ lục, record low là mức thấp kỷ lục."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Kỷ lục vẫn đứng vững.",
+      "hint": "the, still, stand, hiện tại đơn",
+      "sampleAnswer": "The record still stands.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó là một kỷ lục mới!",
+      "hint": "that's a new",
+      "sampleAnswer": "That's a new record!",
+      "alsoCorrect": [
+       "It's a new record!"
+      ]
+     },
+     {
+      "promptVi": "Không ai chạm tới kỷ lục của cô ấy.",
+      "hint": "nobody, touch her, quá khứ",
+      "sampleAnswer": "Nobody touched her record.",
+      "alsoCorrect": [
+       "No one touched her record."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "động từ",
+    "meaningVi": "ghi âm, thu lại",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ngón tay bấm nút đỏ tròn trên điện thoại, sóng âm chạy",
+     "prompt": "A thumb on a round red button, a waveform running"
+    },
+    "examples": [
+     {
+      "collocation": "record a song",
+      "collocationVi": "thu một bài hát, ghi âm bài hát",
+      "en": "The band recorded a song in our barn.",
+      "vi": "Ban nhạc thu một bài hát trong nhà kho của chúng tôi.",
+      "grammar": {
+       "structure": "record a song",
+       "points": [
+        "recorded thêm ed",
+        "in + nơi chốn"
+       ]
+      }
+     },
+     {
+      "collocation": "record the meeting",
+      "collocationVi": "ghi âm cuộc họp, thu lại cuộc họp",
+      "en": "Do you mind if I record the meeting?",
+      "vi": "Tôi ghi âm cuộc họp có được không?",
+      "grammar": {
+       "structure": "record the meeting",
+       "points": [
+        "do you mind if + câu",
+        "the + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "being recorded",
+      "collocationVi": "đang được ghi âm",
+      "en": "This call is being recorded.",
+      "vi": "Cuộc gọi này đang được ghi âm.",
+      "grammar": {
+       "structure": "is being + V3",
+       "points": [
+        "is being + V3 là bị động tiếp diễn",
+        "this call"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Động từ nhấn âm hai, khác danh từ nhấn âm đầu."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "tape",
+      "nuance": "quay lại",
+      "en": "Dad taped the whole play.",
+      "vi": "Bố quay lại cả vở kịch."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn đang ghi âm à?",
+      "hint": "are you, hiện tại tiếp diễn",
+      "sampleAnswer": "Are you recording?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy thu lại tiếng chim hót.",
+      "hint": "birdsong, quá khứ",
+      "sampleAnswer": "She recorded birdsong.",
+      "alsoCorrect": [
+       "She recorded the birdsong."
+      ]
+     },
+     {
+      "promptVi": "Camera đã ghi lại tất cả.",
+      "hint": "the camera, everything, quá khứ",
+      "sampleAnswer": "The camera recorded everything.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "records",
+   "recorded",
+   "recording"
+  ]
+ },
+ {
+  "id": 2934,
+  "word": "recording",
+  "ipa": "rəˈkɔrdɪŋ",
+  "level": "A2",
+  "topics": [
+   "Công nghệ & internet",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “rih-KOR-ding”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bản ghi âm, đoạn ghi",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cuộn băng cũ quay trong máy, tai nghe đặt bên cạnh",
+     "prompt": "Old tape reels spinning beside headphones"
+    },
+    "examples": [
+     {
+      "collocation": "listen to the recording",
+      "collocationVi": "nghe bản ghi âm, nghe đoạn ghi",
+      "en": "Listen to the recording twice.",
+      "vi": "Nghe bản ghi âm hai lần.",
+      "grammar": {
+       "structure": "listen to the recording",
+       "points": [
+        "listen to + danh từ",
+        "twice là hai lần"
+       ]
+      }
+     },
+     {
+      "collocation": "live recording",
+      "collocationVi": "bản ghi trực tiếp, bản ghi âm trực tiếp",
+      "en": "This is a live recording from 1978.",
+      "vi": "Đây là bản ghi âm trực tiếp từ năm 1978.",
+      "grammar": {
+       "structure": "a live recording",
+       "points": [
+        "this is + danh từ",
+        "from + năm"
+       ]
+      }
+     },
+     {
+      "collocation": "voice recording",
+      "collocationVi": "đoạn ghi âm giọng nói, đoạn ghi giọng nói",
+      "en": "I saved every voice recording from Grandma.",
+      "vi": "Tôi giữ mọi đoạn ghi âm giọng nói của bà.",
+      "grammar": {
+       "structure": "a voice recording",
+       "points": [
+        "saved thêm d",
+        "every + số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Gọi tổng đài gặp máy đọc sẵn: It's just a recording."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bản ghi âm không rõ.",
+      "hint": "the, clear, phủ định, hiện tại",
+      "sampleAnswer": "The recording isn't clear.",
+      "alsoCorrect": [
+       "The recording is not clear."
+      ]
+     },
+     {
+      "promptVi": "Cảnh sát có một đoạn ghi.",
+      "hint": "the police, hiện tại đơn",
+      "sampleAnswer": "The police have a recording.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn có thể gửi tôi đoạn ghi đó không?",
+      "hint": "can you send me the",
+      "sampleAnswer": "Can you send me the recording?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "record",
+    "partOfSpeech": "động từ",
+    "meaningVi": "ghi âm, thu lại"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "recordings"
+  ]
+ },
+ {
+  "id": 2935,
+  "word": "software",
+  "ipa": "ˈsɔftwɛr",
+  "level": "B1",
+  "topics": [
+   "Công nghệ & internet"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “SAWFT-wair”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "phần mềm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Màn hình máy tính với thanh tiến trình cài đặt gần đầy",
+     "prompt": "A computer screen with an install bar almost full"
+    },
+    "examples": [
+     {
+      "collocation": "install software",
+      "collocationVi": "cài phần mềm, cài đặt phần mềm",
+      "en": "You need a password to install software.",
+      "vi": "Bạn cần mật khẩu để cài phần mềm.",
+      "grammar": {
+       "structure": "install software",
+       "points": [
+        "to + V chỉ mục đích",
+        "software không có a"
+       ]
+      }
+     },
+     {
+      "collocation": "software update",
+      "collocationVi": "bản cập nhật phần mềm",
+      "en": "A software update fixed the bug.",
+      "vi": "Một bản cập nhật phần mềm đã sửa lỗi.",
+      "grammar": {
+       "structure": "a software update",
+       "points": [
+        "fixed thêm ed",
+        "a đi với update"
+       ]
+      }
+     },
+     {
+      "collocation": "software engineer",
+      "collocationVi": "kỹ sư phần mềm",
+      "en": "Her son is a software engineer.",
+      "vi": "Con trai cô ấy là kỹ sư phần mềm.",
+      "grammar": {
+       "structure": "a software engineer",
+       "points": [
+        "is + nghề nghiệp",
+        "a + nghề"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Không đếm được: a piece of software, không thêm s."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "app",
+      "nuance": "ứng dụng",
+      "en": "The app crashed again.",
+      "vi": "Ứng dụng lại bị treo."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "hardware",
+      "nuance": "phần cứng",
+      "en": "We replaced the hardware.",
+      "vi": "Chúng tôi thay phần cứng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Phần mềm này miễn phí.",
+      "hint": "this, free, hiện tại",
+      "sampleAnswer": "This software is free.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ viết phần mềm cho bệnh viện.",
+      "hint": "write, for hospitals, hiện tại đơn",
+      "sampleAnswer": "They write software for hospitals.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Phần mềm cũ quá chậm.",
+      "hint": "the old, too slow, quá khứ",
+      "sampleAnswer": "The old software was too slow.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2936,
+  "word": "soil",
+  "ipa": "ˈsɔɪl",
+  "level": "B1",
+  "topics": [
+   "Thiên nhiên & thời tiết"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “soyl”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "đất (trồng cây)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mầm xanh nhú lên từ nắm đất nâu trong lòng bàn tay",
+     "prompt": "A green sprout in a palmful of brown earth"
+    },
+    "examples": [
+     {
+      "collocation": "rich soil",
+      "collocationVi": "đất màu mỡ",
+      "en": "Corn loves rich soil.",
+      "vi": "Ngô rất ưa đất màu mỡ.",
+      "grammar": {
+       "structure": "rich soil",
+       "points": [
+        "loves thêm s",
+        "soil không có a"
+       ]
+      }
+     },
+     {
+      "collocation": "potting soil",
+      "collocationVi": "đất trồng chậu",
+      "en": "Buy a bag of potting soil.",
+      "vi": "Mua một bao đất trồng chậu.",
+      "grammar": {
+       "structure": "a bag of potting soil",
+       "points": [
+        "câu mệnh lệnh",
+        "a bag of + không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "sandy soil",
+      "collocationVi": "đất cát, đất pha cát",
+      "en": "Carrots grow well in sandy soil.",
+      "vi": "Cà rốt mọc tốt trên đất cát.",
+      "grammar": {
+       "structure": "in sandy soil",
+       "points": [
+        "grow không s vì carrots",
+        "well đứng sau động từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "On American soil là trên đất Mỹ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "dirt",
+      "nuance": "bụi đất",
+      "en": "He has dirt under his nails.",
+      "vi": "Móng tay anh ấy dính bụi đất."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đất khô quá.",
+      "hint": "the, too dry, hiện tại",
+      "sampleAnswer": "The soil is too dry.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Giun rất tốt cho đất.",
+      "hint": "worms, good for the, hiện tại",
+      "sampleAnswer": "Worms are good for the soil.",
+      "alsoCorrect": [
+       "Worms are good for soil."
+      ]
+     },
+     {
+      "promptVi": "Phủ hạt giống bằng đất.",
+      "hint": "cover the seeds with",
+      "sampleAnswer": "Cover the seeds with soil.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "soils"
+  ]
+ },
+ {
+  "id": 2937,
+  "word": "rhythm",
+  "ipa": "ˈrɪðəm",
+  "level": "B2",
+  "topics": [
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “RITH-um”. Chữ h đầu câm."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nhịp, nhịp điệu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tay vỗ trống, sóng âm nhấp nhô đều đặn",
+     "prompt": "Hands on a drum with even pulsing waves"
+    },
+    "examples": [
+     {
+      "collocation": "steady rhythm",
+      "collocationVi": "nhịp đều, nhịp điệu đều đặn",
+      "en": "The drummer kept a steady rhythm.",
+      "vi": "Tay trống giữ nhịp đều.",
+      "grammar": {
+       "structure": "a steady rhythm",
+       "points": [
+        "kept là quá khứ của keep",
+        "a + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "sense of rhythm",
+      "collocationVi": "cảm nhịp, khả năng cảm nhịp điệu",
+      "en": "My dad has no sense of rhythm.",
+      "vi": "Bố tôi không có khả năng cảm nhịp điệu.",
+      "grammar": {
+       "structure": "a sense of rhythm",
+       "points": [
+        "has no + danh từ",
+        "of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "clap to the rhythm",
+      "collocationVi": "vỗ tay theo nhịp",
+      "en": "Everybody clapped to the rhythm.",
+      "vi": "Mọi người vỗ tay theo nhịp.",
+      "grammar": {
+       "structure": "to the rhythm",
+       "points": [
+        "clapped gấp đôi p",
+        "to là theo"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Rhythm không có nguyên âm a, e, i, o, u."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "beat",
+      "nuance": "tiết tấu",
+      "en": "Dance to the beat.",
+      "vi": "Nhảy theo tiết tấu."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi thích nhịp điệu của bài thơ này.",
+      "hint": "like the, of this poem, hiện tại đơn",
+      "sampleAnswer": "I like the rhythm of this poem.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nhịp tim của anh ấy bất thường.",
+      "hint": "his heart, irregular, hiện tại",
+      "sampleAnswer": "His heart rhythm is irregular.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nhịp điệu Latin rất khó cưỡng.",
+      "hint": "Latin, số nhiều, hard to resist, hiện tại",
+      "sampleAnswer": "Latin rhythms are hard to resist.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nhịp, guồng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người chạy bộ buổi sáng qua cùng một góc phố, mặt trời lên",
+     "prompt": "A morning jogger passing the same corner at sunrise"
+    },
+    "examples": [
+     {
+      "collocation": "get into a rhythm",
+      "collocationVi": "vào guồng, bắt nhịp",
+      "en": "It took me a week to get into a rhythm.",
+      "vi": "Tôi mất một tuần để vào guồng.",
+      "grammar": {
+       "structure": "get into a rhythm",
+       "points": [
+        "took là quá khứ của take",
+        "to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "rhythm of life",
+      "collocationVi": "nhịp sống",
+      "en": "I love the rhythm of life here.",
+      "vi": "Tôi mê nhịp sống ở đây.",
+      "grammar": {
+       "structure": "the rhythm of life",
+       "points": [
+        "love không s vì I",
+        "of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "find your rhythm",
+      "collocationVi": "tìm được nhịp của mình, vào guồng",
+      "en": "Give it time. You'll find your rhythm.",
+      "vi": "Cứ từ từ. Bạn sẽ tìm được nhịp của mình.",
+      "grammar": {
+       "structure": "find your rhythm",
+       "points": [
+        "you'll là you will",
+        "your đổi theo người"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Circadian rhythm là nhịp sinh học ngày đêm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "routine",
+      "nuance": "nếp sinh hoạt",
+      "en": "Kids need a routine.",
+      "vi": "Trẻ em cần nếp sinh hoạt."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cuộc gọi phá vỡ guồng làm việc của tôi.",
+      "hint": "the call, break my, quá khứ",
+      "sampleAnswer": "The call broke my rhythm.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đội đã vào guồng.",
+      "hint": "the team, find its, quá khứ",
+      "sampleAnswer": "The team found its rhythm.",
+      "alsoCorrect": [
+       "The team got into a rhythm."
+      ]
+     },
+     {
+      "promptVi": "Công việc này có nhịp riêng.",
+      "hint": "this job, its own, hiện tại đơn",
+      "sampleAnswer": "This job has its own rhythm.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "rhythms"
+  ]
+ },
+ {
+  "id": 2938,
+  "word": "rid",
+  "ipa": "ˈrɪd",
+  "level": "B2",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “rid”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "loại bỏ, tống khứ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người ôm chồng thùng cũ ném vào thùng rác lớn, mặt nhẹ nhõm",
+     "prompt": "Someone tossing old boxes into a dumpster, relieved"
+    },
+    "examples": [
+     {
+      "collocation": "get rid of",
+      "collocationVi": "loại bỏ, tống khứ",
+      "en": "We got rid of the old couch.",
+      "vi": "Chúng tôi đã tống khứ chiếc ghế dài cũ.",
+      "grammar": {
+       "structure": "get rid of + danh từ",
+       "points": [
+        "got là quá khứ của get",
+        "of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "get rid of ants",
+      "collocationVi": "loại bỏ kiến, tống khứ lũ kiến",
+      "en": "How do I get rid of ants?",
+      "vi": "Làm sao để tống khứ lũ kiến?",
+      "grammar": {
+       "structure": "how do I + V",
+       "points": [
+        "how do I + V",
+        "ants số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "finally rid of",
+      "collocationVi": "cuối cùng cũng thoát, tống khứ được",
+      "en": "I'm finally rid of that cough.",
+      "vi": "Cuối cùng tôi cũng tống khứ được cơn ho đó.",
+      "grammar": {
+       "structure": "be rid of",
+       "points": [
+        "I'm là I am",
+        "finally đứng sau be"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Hầu như chỉ gặp trong get rid of và be rid of."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "toss",
+      "nuance": "quẳng",
+      "en": "Toss those old shoes.",
+      "vi": "Quẳng đôi giày cũ đó đi."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "keep",
+      "nuance": "giữ lại",
+      "en": "I keep every ticket stub.",
+      "vi": "Tôi giữ lại mọi cuống vé."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bỏ hết đống rác này đi.",
+      "hint": "get, of this junk",
+      "sampleAnswer": "Get rid of this junk.",
+      "alsoCorrect": [
+       "Get rid of all this junk."
+      ]
+     },
+     {
+      "promptVi": "Tôi không tống khứ được anh ta.",
+      "hint": "can't get, of him",
+      "sampleAnswer": "I can't get rid of him.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chanh loại bỏ được mùi hôi.",
+      "hint": "lemon, get, of the smell, hiện tại đơn",
+      "sampleAnswer": "Lemon gets rid of the smell.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2939,
+  "word": "harvest",
+  "ipa": "ˈhɑːrvəst",
+  "level": "C1",
+  "topics": [
+   "Thiên nhiên & thời tiết",
+   "Ăn uống & nấu nướng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “HAR-vist”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vụ thu hoạch, mùa gặt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Xe đẩy chất đầy bí ngô và ngô dưới nắng thu",
+     "prompt": "A wagon of pumpkins and corn in autumn sun"
+    },
+    "examples": [
+     {
+      "collocation": "good harvest",
+      "collocationVi": "vụ thu hoạch tốt, được mùa gặt",
+      "en": "Rain in May means a good harvest.",
+      "vi": "Mưa tháng Năm nghĩa là một vụ thu hoạch tốt.",
+      "grammar": {
+       "structure": "a good harvest",
+       "points": [
+        "means thêm s",
+        "in + tháng"
+       ]
+      }
+     },
+     {
+      "collocation": "harvest season",
+      "collocationVi": "mùa gặt, mùa thu hoạch",
+      "en": "The whole town helps during harvest season.",
+      "vi": "Cả thị trấn giúp một tay vào mùa gặt.",
+      "grammar": {
+       "structure": "harvest season",
+       "points": [
+        "helps thêm s",
+        "during + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "grape harvest",
+      "collocationVi": "vụ thu hoạch nho",
+      "en": "The grape harvest starts in August.",
+      "vi": "Vụ thu hoạch nho bắt đầu vào tháng Tám.",
+      "grammar": {
+       "structure": "the grape harvest",
+       "points": [
+        "starts thêm s",
+        "in + tháng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Harvest moon là trăng tròn gần tiết thu phân."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "crop",
+      "nuance": "mùa màng",
+      "en": "The storm ruined the crop.",
+      "vi": "Cơn bão phá hỏng mùa màng."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Vụ thu hoạch năm nay ít.",
+      "hint": "this year's, small, hiện tại",
+      "sampleAnswer": "This year's harvest is small.",
+      "alsoCorrect": [
+       "This year's harvest was small."
+      ]
+     },
+     {
+      "promptVi": "Họ ăn mừng mùa gặt.",
+      "hint": "celebrate the, hiện tại đơn",
+      "sampleAnswer": "They celebrate the harvest.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hạn hán phá hủy vụ mùa.",
+      "hint": "the drought, destroy the, quá khứ",
+      "sampleAnswer": "The drought destroyed the harvest.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "thu hoạch, gặt hái",
+    "register": "trung tính",
+    "image": {
+     "alt": "Máy gặt đi giữa cánh đồng lúa mì vàng",
+     "prompt": "A combine crossing a golden wheat field"
+    },
+    "examples": [
+     {
+      "collocation": "harvest wheat",
+      "collocationVi": "gặt lúa mì, thu hoạch lúa mì",
+      "en": "Farmers harvest wheat in early summer.",
+      "vi": "Nông dân thu hoạch lúa mì vào đầu mùa hè.",
+      "grammar": {
+       "structure": "harvest wheat",
+       "points": [
+        "harvest không s vì farmers",
+        "in early summer"
+       ]
+      }
+     },
+     {
+      "collocation": "ready to harvest",
+      "collocationVi": "sẵn sàng thu hoạch",
+      "en": "The tomatoes are ready to harvest.",
+      "vi": "Cà chua đã sẵn sàng thu hoạch.",
+      "grammar": {
+       "structure": "ready to + V",
+       "points": [
+        "are + tính từ",
+        "to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "harvested by hand",
+      "collocationVi": "thu hoạch bằng tay",
+      "en": "These olives are harvested by hand.",
+      "vi": "Những quả ô liu này được thu hoạch bằng tay.",
+      "grammar": {
+       "structure": "be harvested by hand",
+       "points": [
+        "are + V3 là bị động",
+        "by hand không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Dùng cả cho dữ liệu, năng lượng: harvest solar energy."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "gather",
+      "nuance": "hái lượm",
+      "en": "They gather nuts in the fall.",
+      "vi": "Họ hái lượm quả hạch vào mùa thu."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "plant",
+      "nuance": "gieo",
+      "en": "Plant beans in spring.",
+      "vi": "Gieo đậu vào mùa xuân."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Chúng tôi thu hoạch mật ong mỗi mùa thu.",
+      "hint": "honey every fall, hiện tại đơn",
+      "sampleAnswer": "We harvest honey every fall.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy đang thu hoạch khoai tây.",
+      "hint": "potatoes, hiện tại tiếp diễn",
+      "sampleAnswer": "He's harvesting potatoes.",
+      "alsoCorrect": [
+       "He is harvesting potatoes."
+      ]
+     },
+     {
+      "promptVi": "Họ đã gặt xong cánh đồng hôm qua.",
+      "hint": "the field yesterday, quá khứ",
+      "sampleAnswer": "They harvested the field yesterday.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "harvests",
+   "harvested",
+   "harvesting"
+  ]
+ },
+ {
+  "id": 2940,
+  "word": "hatred",
+  "ipa": "ˈheɪtrəd",
+  "level": "C1",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “HAY-trid”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lòng căm ghét, thù hận",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai bàn tay siết chặt quay lưng vào nhau, nền đỏ sẫm",
+     "prompt": "Two clenched fists turned away on dark red"
+    },
+    "examples": [
+     {
+      "collocation": "deep hatred",
+      "collocationVi": "lòng căm ghét sâu sắc",
+      "en": "He has a deep hatred of liars.",
+      "vi": "Anh ấy có lòng căm ghét sâu sắc với kẻ nói dối.",
+      "grammar": {
+       "structure": "a deep hatred of",
+       "points": [
+        "has đi với he",
+        "of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "full of hatred",
+      "collocationVi": "đầy thù hận",
+      "en": "The letter was full of hatred.",
+      "vi": "Lá thư đầy thù hận.",
+      "grammar": {
+       "structure": "full of hatred",
+       "points": [
+        "was là quá khứ của be",
+        "full of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "spread hatred",
+      "collocationVi": "gieo rắc thù hận",
+      "en": "Websites like that spread hatred.",
+      "vi": "Những trang web như thế gieo rắc thù hận.",
+      "grammar": {
+       "structure": "spread hatred",
+       "points": [
+        "spread không s vì websites",
+        "like that là như thế"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Mạnh và lâu dài hơn hate."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "loathing",
+      "nuance": "sự ghê tởm",
+      "en": "She stared at him with loathing.",
+      "vi": "Cô ấy nhìn anh ta với sự ghê tởm."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "love",
+      "nuance": "tình yêu",
+      "en": "Love wins.",
+      "vi": "Tình yêu chiến thắng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Lòng căm ghét của họ kéo dài nhiều năm.",
+      "hint": "their, last for years, quá khứ",
+      "sampleAnswer": "Their hatred lasted for years.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đứa trẻ không sinh ra với lòng thù hận.",
+      "hint": "a child, phủ định, born with, hiện tại",
+      "sampleAnswer": "A child isn't born with hatred.",
+      "alsoCorrect": [
+       "A child is not born with hatred."
+      ]
+     },
+     {
+      "promptVi": "Thù hận chỉ sinh ra thù hận.",
+      "hint": "only breeds, hiện tại đơn",
+      "sampleAnswer": "Hatred only breeds hatred.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "hate",
+    "partOfSpeech": "động từ",
+    "meaningVi": "ghét"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

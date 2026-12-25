@@ -1,0 +1,1399 @@
+[
+ {
+  "id": 4021,
+  "word": "parameter",
+  "ipa": "pɝˈæmətɝ",
+  "level": "C1",
+  "topics": [
+   "Khoa học & con số",
+   "Công nghệ & internet"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “puh-RAM-uh-ter”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "phạm vi, giới hạn",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Khung vuông vạch quanh bàn cờ dự án, mọi quân nằm trong",
+     "prompt": "A square border around project pieces kept inside"
+    },
+    "examples": [
+     {
+      "collocation": "set parameters",
+      "collocationVi": "đặt giới hạn",
+      "en": "Let's set some parameters before we start.",
+      "vi": "Trước khi bắt đầu ta hãy đặt vài giới hạn.",
+      "grammar": {
+       "structure": "set parameters",
+       "points": [
+        "let's + V",
+        "before + mệnh đề"
+       ]
+      }
+     },
+     {
+      "collocation": "within the parameters",
+      "collocationVi": "trong phạm vi",
+      "en": "Stay within the parameters of the budget.",
+      "vi": "Hãy ở trong phạm vi ngân sách.",
+      "grammar": {
+       "structure": "within the parameters of + danh từ",
+       "points": [
+        "câu mệnh lệnh",
+        "of the + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "clear parameters",
+      "collocationVi": "giới hạn rõ ràng",
+      "en": "The job had no clear parameters.",
+      "vi": "Công việc đó không có giới hạn rõ ràng.",
+      "grammar": {
+       "structure": "clear parameters",
+       "points": [
+        "had là quá khứ của have",
+        "no + danh từ số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Perimeter là chu vi, đường bao quanh một khu đất."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Các giới hạn quá chặt.",
+      "hint": "the, too tight, số nhiều, hiện tại",
+      "sampleAnswer": "The parameters are too tight.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ thay đổi phạm vi của nghiên cứu.",
+      "hint": "change the, of the study, số nhiều, quá khứ",
+      "sampleAnswer": "They changed the parameters of the study.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi làm việc trong giới hạn nghiêm ngặt.",
+      "hint": "work within strict, số nhiều, hiện tại đơn",
+      "sampleAnswer": "We work within strict parameters.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tham số",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bảng điều khiển máy có các núm chỉnh nhiệt độ, tốc độ, áp suất",
+     "prompt": "A machine panel with knobs for heat, speed, pressure"
+    },
+    "examples": [
+     {
+      "collocation": "adjust a parameter",
+      "collocationVi": "chỉnh tham số",
+      "en": "Adjust one parameter at a time.",
+      "vi": "Mỗi lần chỉ chỉnh một tham số.",
+      "grammar": {
+       "structure": "adjust a parameter",
+       "points": [
+        "câu mệnh lệnh",
+        "at a time là mỗi lần"
+       ]
+      }
+     },
+     {
+      "collocation": "key parameter",
+      "collocationVi": "tham số chính",
+      "en": "Speed is a key parameter in this model.",
+      "vi": "Tốc độ là một tham số chính trong mô hình này.",
+      "grammar": {
+       "structure": "a key parameter",
+       "points": [
+        "is a + danh từ",
+        "in this + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "three parameters",
+      "collocationVi": "ba tham số",
+      "en": "The function takes three parameters.",
+      "vi": "Hàm này nhận ba tham số.",
+      "grammar": {
+       "structure": "số + parameters",
+       "points": [
+        "takes thêm s",
+        "parameters số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Gặp trong toán, khoa học và lập trình."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tham số nào bị sai?",
+      "hint": "which, wrong, hiện tại",
+      "sampleAnswer": "Which parameter is wrong?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chương trình cần hai tham số.",
+      "hint": "the program, need two, hiện tại đơn",
+      "sampleAnswer": "The program needs two parameters.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi quên một tham số.",
+      "hint": "forget a, quá khứ",
+      "sampleAnswer": "I forgot a parameter.",
+      "alsoCorrect": [
+       "I forgot one parameter."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "parameters"
+  ]
+ },
+ {
+  "id": 4022,
+  "word": "would",
+  "ipa": "ˈwʊd",
+  "level": "A1",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Đọc giống wood: “wud”. Chữ “l” câm."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trợ động từ",
+    "meaningVi": "sẽ (nếu có điều kiện)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người mơ màng, bong bóng nghĩ có du thuyền và chữ nếu",
+     "prompt": "A daydreamer, thought bubble of a yacht with the word if"
+    },
+    "examples": [
+     {
+      "collocation": "would + V + if",
+      "collocationVi": "sẽ … nếu",
+      "en": "I would travel more if I had time.",
+      "vi": "Tôi sẽ đi du lịch nhiều hơn nếu có thời gian.",
+      "grammar": {
+       "structure": "would + V + if + quá khứ đơn",
+       "points": [
+        "would + V nguyên mẫu",
+        "if + had"
+       ]
+      }
+     },
+     {
+      "collocation": "what would you do",
+      "collocationVi": "bạn sẽ làm gì",
+      "en": "What would you do in my place?",
+      "vi": "Ở vào chỗ tôi, bạn sẽ làm gì?",
+      "grammar": {
+       "structure": "what would + chủ ngữ + V",
+       "points": [
+        "would đứng trước chủ ngữ",
+        "in my place"
+       ]
+      }
+     },
+     {
+      "collocation": "would never",
+      "collocationVi": "sẽ không bao giờ",
+      "en": "She would never lie to you.",
+      "vi": "Cô ấy sẽ không bao giờ nói dối bạn.",
+      "grammar": {
+       "structure": "would never + V",
+       "points": [
+        "never đứng sau would",
+        "lie to + ai"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Sau if không dùng would: if I had, không phải “if I would have time”."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Nếu tôi là bạn, tôi sẽ đợi.",
+      "hint": "if I were you, I, wait",
+      "sampleAnswer": "If I were you, I would wait.",
+      "alsoCorrect": [
+       "I would wait if I were you."
+      ]
+     },
+     {
+      "promptVi": "Một con chó sẽ thích chỗ này.",
+      "hint": "a dog, love this place",
+      "sampleAnswer": "A dog would love this place.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn sẽ sống ở đó chứ?",
+      "hint": "you live there",
+      "sampleAnswer": "Would you live there?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trợ động từ",
+    "meaningVi": "muốn, xin (lịch sự)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Phục vụ bưng khay bánh mời, khách mỉm cười gật đầu",
+     "prompt": "A server offering a pastry tray to a smiling guest"
+    },
+    "examples": [
+     {
+      "collocation": "would like",
+      "collocationVi": "muốn",
+      "en": "We would like a table by the window.",
+      "vi": "Chúng tôi muốn một bàn cạnh cửa sổ.",
+      "grammar": {
+       "structure": "would like + danh từ",
+       "points": [
+        "like + danh từ",
+        "by the + nơi chốn"
+       ]
+      }
+     },
+     {
+      "collocation": "would you like",
+      "collocationVi": "bạn muốn … không",
+      "en": "Would you like some hot soup?",
+      "vi": "Bạn muốn ăn chút súp nóng không?",
+      "grammar": {
+       "structure": "would you like + danh từ",
+       "points": [
+        "would đứng trước chủ ngữ",
+        "some trong lời mời"
+       ]
+      }
+     },
+     {
+      "collocation": "would you mind",
+      "collocationVi": "bạn có phiền",
+      "en": "Would you mind closing the door?",
+      "vi": "Xin bạn đóng cửa giúp được không?",
+      "grammar": {
+       "structure": "would you mind + V-ing",
+       "points": [
+        "mind + V-ing",
+        "the + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "I would like lịch sự hơn I want. Nói tắt là I'd like."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn muốn nhảy không?",
+      "hint": "you like to dance",
+      "sampleAnswer": "Would you like to dance?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi muốn gọi món cá, viết đủ chữ.",
+      "hint": "like to order the fish",
+      "sampleAnswer": "I would like to order the fish.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Xin bạn giữ cửa giúp tôi được không?",
+      "hint": "you hold the door for me",
+      "sampleAnswer": "Would you hold the door for me?",
+      "alsoCorrect": [
+       "Would you please hold the door for me?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "trợ động từ",
+    "meaningVi": "đã từng, ngày xưa hay",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ảnh cũ ngả vàng: ông cháu ngồi câu cá bên cầu gỗ",
+     "prompt": "A yellowed photo of a grandpa and child fishing off a dock"
+    },
+    "examples": [
+     {
+      "collocation": "would always",
+      "collocationVi": "hồi đó hay",
+      "en": "Grandpa would always sing in the car.",
+      "vi": "Ngày xưa ông hay hát trong xe.",
+      "grammar": {
+       "structure": "would always + V",
+       "points": [
+        "always đứng sau would",
+        "in the + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "every summer we would",
+      "collocationVi": "mùa hè nào cũng",
+      "en": "Every summer, we would sleep in tents.",
+      "vi": "Ngày xưa hè nào chúng tôi cũng hay ngủ lều.",
+      "grammar": {
+       "structure": "thời gian + would + V",
+       "points": [
+        "dấu phẩy sau cụm đầu câu",
+        "tents số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "would often",
+      "collocationVi": "thường hay",
+      "en": "He would often forget his lunch.",
+      "vi": "Hồi đó anh ấy hay quên bữa trưa.",
+      "grammar": {
+       "structure": "would often + V",
+       "points": [
+        "often đứng sau would",
+        "his + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Used to dùng cho cả thói quen lẫn trạng thái. Would chỉ dùng cho hành động lặp lại."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Ngày xưa mẹ hay kể chuyện cho chúng tôi.",
+      "hint": "Mom, tell us stories",
+      "sampleAnswer": "Mom would tell us stories.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hồi nhỏ, tôi hay trốn ở đây.",
+      "hint": "as a kid, I, hide here",
+      "sampleAnswer": "As a kid, I would hide here.",
+      "alsoCorrect": [
+       "As a kid, I would always hide here."
+      ]
+     },
+     {
+      "promptVi": "Chủ nhật nào họ cũng hay ghé.",
+      "hint": "every Sunday, they, stop by",
+      "sampleAnswer": "Every Sunday, they would stop by.",
+      "alsoCorrect": [
+       "They would stop by every Sunday."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 4023,
+  "word": "write",
+  "ipa": "ˈraɪt",
+  "level": "A1",
+  "topics": [
+   "Học tập & trường lớp",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Chữ “w” câm: “ryt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "viết",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bút máy lướt trên trang giấy, dòng chữ uốn lượn hiện ra",
+     "prompt": "A fountain pen gliding, curvy lines appearing on paper"
+    },
+    "examples": [
+     {
+      "collocation": "write down",
+      "collocationVi": "ghi lại",
+      "en": "Write down your room number.",
+      "vi": "Hãy viết số phòng của bạn ra giấy.",
+      "grammar": {
+       "structure": "write down + danh từ",
+       "points": [
+        "câu mệnh lệnh",
+        "your + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "write a letter",
+      "collocationVi": "viết thư",
+      "en": "She wrote me a letter from camp.",
+      "vi": "Cô ấy viết cho tôi một lá thư từ trại hè.",
+      "grammar": {
+       "structure": "write + ai + a letter",
+       "points": [
+        "wrote là quá khứ của write",
+        "from camp"
+       ]
+      }
+     },
+     {
+      "collocation": "write about",
+      "collocationVi": "viết về",
+      "en": "He writes about food for a magazine.",
+      "vi": "Anh ấy viết về ẩm thực cho một tạp chí.",
+      "grammar": {
+       "structure": "write about + danh từ",
+       "points": [
+        "writes thêm s",
+        "for a + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Write, right đọc giống nhau: right là đúng, bên phải."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi đang viết một cuốn tiểu thuyết.",
+      "hint": "a novel, hiện tại tiếp diễn",
+      "sampleAnswer": "I'm writing a novel.",
+      "alsoCorrect": [
+       "I am writing a novel."
+      ]
+     },
+     {
+      "promptVi": "Ai đã viết bài hát này?",
+      "hint": "who, this song, quá khứ",
+      "sampleAnswer": "Who wrote this song?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Viết ngày ở góc.",
+      "hint": "the date in the corner",
+      "sampleAnswer": "Write the date in the corner.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "writer",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nhà văn"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "writes",
+   "wrote",
+   "written",
+   "writing"
+  ]
+ },
+ {
+  "id": 4024,
+  "word": "dynamic",
+  "ipa": "daɪˈnæmɪk",
+  "level": "B2",
+  "topics": [
+   "Cảm xúc & tính cách",
+   "Gia đình & quan hệ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “dy-NAM-ik”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "sôi nổi, linh hoạt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Diễn giả bước dài trên sân khấu, tay vung, khán giả rạng rỡ",
+     "prompt": "A speaker striding on stage, arms sweeping, crowd lit up"
+    },
+    "examples": [
+     {
+      "collocation": "dynamic speaker",
+      "collocationVi": "diễn giả sôi nổi",
+      "en": "The new principal is a dynamic speaker.",
+      "vi": "Hiệu trưởng mới là một diễn giả sôi nổi.",
+      "grammar": {
+       "structure": "a dynamic speaker",
+       "points": [
+        "is a + danh từ",
+        "a + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "dynamic city",
+      "collocationVi": "thành phố năng động",
+      "en": "Austin is a young, dynamic city.",
+      "vi": "Austin là một thành phố trẻ trung, sôi nổi.",
+      "grammar": {
+       "structure": "a dynamic + danh từ",
+       "points": [
+        "is a + danh từ",
+        "dấu phẩy giữa hai tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "dynamic pricing",
+      "collocationVi": "giá linh hoạt",
+      "en": "The airline uses dynamic pricing.",
+      "vi": "Hãng bay áp dụng giá linh hoạt.",
+      "grammar": {
+       "structure": "dynamic pricing",
+       "points": [
+        "uses thêm s",
+        "pricing không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Cùng gốc với dynamite: đầy sức bật."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "static",
+      "nuance": "đứng yên",
+      "en": "Prices stayed static.",
+      "vi": "Giá cả đứng yên."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy có tính cách sôi nổi.",
+      "hint": "have a, personality, hiện tại đơn",
+      "sampleAnswer": "She has a dynamic personality.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó là một thị trường linh hoạt.",
+      "hint": "it's a, market",
+      "sampleAnswer": "It's a dynamic market.",
+      "alsoCorrect": [
+       "It is a dynamic market."
+      ]
+     },
+     {
+      "promptVi": "Đội ngũ rất sôi nổi.",
+      "hint": "the team, very, hiện tại",
+      "sampleAnswer": "The team is very dynamic.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "quan hệ, tương tác giữa các bên",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bốn người quanh bàn, các mũi tên qua lại đậm nhạt khác nhau",
+     "prompt": "Four people at a table with arrows of varied weight between them"
+    },
+    "examples": [
+     {
+      "collocation": "family dynamic",
+      "collocationVi": "quan hệ trong nhà",
+      "en": "The new baby changed the family dynamic.",
+      "vi": "Em bé mới sinh làm thay đổi quan hệ trong gia đình.",
+      "grammar": {
+       "structure": "the family dynamic",
+       "points": [
+        "changed thêm d",
+        "the + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "power dynamic",
+      "collocationVi": "tương quan quyền lực",
+      "en": "There's an odd power dynamic in that office.",
+      "vi": "Trong văn phòng đó có một quan hệ quyền lực kỳ lạ.",
+      "grammar": {
+       "structure": "a power dynamic",
+       "points": [
+        "there's + an",
+        "in that + nơi chốn"
+       ]
+      }
+     },
+     {
+      "collocation": "group dynamics",
+      "collocationVi": "tương tác trong nhóm",
+      "en": "She studies group dynamics.",
+      "vi": "Cô ấy nghiên cứu cách tương tác trong nhóm.",
+      "grammar": {
+       "structure": "group dynamics",
+       "points": [
+        "studies đổi y thành i",
+        "dynamics hay ở số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Hay có danh từ đứng trước: team dynamic, family dynamic."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi thích sự tương tác giữa hai người đó.",
+      "hint": "like the, between those two, hiện tại đơn",
+      "sampleAnswer": "I like the dynamic between those two.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Quan hệ trong đội đã thay đổi.",
+      "hint": "the team, change, quá khứ",
+      "sampleAnswer": "The team dynamic changed.",
+      "alsoCorrect": [
+       "The team dynamics changed."
+      ]
+     },
+     {
+      "promptVi": "Quan hệ của họ rất phức tạp.",
+      "hint": "their, complicated, hiện tại",
+      "sampleAnswer": "Their dynamic is complicated.",
+      "alsoCorrect": [
+       "Their dynamic is very complicated."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "dynamics"
+  ]
+ },
+ {
+  "id": 4025,
+  "word": "eager",
+  "ipa": "ˈiːgɝ",
+  "level": "B2",
+  "topics": [
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “EE-ger”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hào hứng, mong chờ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chó ngồi sát cửa ngậm dây dắt, đuôi vẫy nhòe",
+     "prompt": "A dog at the door with leash in mouth, tail a blur"
+    },
+    "examples": [
+     {
+      "collocation": "eager to",
+      "collocationVi": "háo hức muốn",
+      "en": "The new hire is eager to learn.",
+      "vi": "Nhân viên mới rất hào hứng muốn học hỏi.",
+      "grammar": {
+       "structure": "eager to + V",
+       "points": [
+        "is + tính từ",
+        "to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "eager for",
+      "collocationVi": "mong chờ",
+      "en": "Fans are eager for the next season.",
+      "vi": "Người hâm mộ mong chờ mùa tiếp theo.",
+      "grammar": {
+       "structure": "eager for + danh từ",
+       "points": [
+        "are vì fans số nhiều",
+        "for the + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "eager faces",
+      "collocationVi": "gương mặt háo hức",
+      "en": "Twenty eager faces looked up at me.",
+      "vi": "Hai mươi gương mặt hào hứng ngước nhìn tôi.",
+      "grammar": {
+       "structure": "eager + danh từ",
+       "points": [
+        "looked thêm ed",
+        "faces số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Eager beaver là người quá sốt sắng làm việc."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "reluctant",
+      "nuance": "miễn cưỡng",
+      "en": "He was reluctant to talk.",
+      "vi": "Anh ấy miễn cưỡng nói chuyện."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi mong chờ được gặp họ.",
+      "hint": "to meet them, hiện tại",
+      "sampleAnswer": "I'm eager to meet them.",
+      "alsoCorrect": [
+       "I am eager to meet them."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy trông rất hào hứng.",
+      "hint": "look, hiện tại đơn",
+      "sampleAnswer": "She looks eager.",
+      "alsoCorrect": [
+       "She looks very eager."
+      ]
+     },
+     {
+      "promptVi": "Bọn trẻ háo hức được giúp.",
+      "hint": "the kids, to help, quá khứ",
+      "sampleAnswer": "The kids were eager to help.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 4026,
+  "word": "parental",
+  "ipa": "pɝˈɛntəl",
+  "level": "C1",
+  "topics": [
+   "Gia đình & quan hệ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “puh-REN-tul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thuộc cha mẹ",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Tờ giấy phép dã ngoại có chỗ ký, tay người lớn cầm bút",
+     "prompt": "A field trip form with an adult hand signing"
+    },
+    "examples": [
+     {
+      "collocation": "parental consent",
+      "collocationVi": "sự đồng ý của cha mẹ",
+      "en": "You need parental consent to get a tattoo.",
+      "vi": "Bạn cần sự đồng ý của cha mẹ mới được xăm.",
+      "grammar": {
+       "structure": "parental consent",
+       "points": [
+        "need không s vì you",
+        "to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "parental leave",
+      "collocationVi": "nghỉ chăm con",
+      "en": "He took two months of parental leave.",
+      "vi": "Anh ấy nghỉ hai tháng theo chế độ dành cho cha mẹ có con nhỏ.",
+      "grammar": {
+       "structure": "parental leave",
+       "points": [
+        "took là quá khứ của take",
+        "months of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "parental controls",
+      "collocationVi": "chế độ kiểm soát của cha mẹ",
+      "en": "We turned on parental controls on the tablet.",
+      "vi": "Chúng tôi bật chế độ kiểm soát của cha mẹ trên máy tính bảng.",
+      "grammar": {
+       "structure": "parental controls",
+       "points": [
+        "turned thêm ed",
+        "on the + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Maternal là của mẹ, paternal là của bố, parental là của cả hai."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Lời khuyên của cha mẹ có thể gây khó chịu.",
+      "hint": "advice, can be annoying",
+      "sampleAnswer": "Parental advice can be annoying.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Phim này cần cha mẹ hướng dẫn.",
+      "hint": "this movie, need, guidance, hiện tại đơn",
+      "sampleAnswer": "This movie needs parental guidance.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tình yêu của cha mẹ rất mạnh mẽ.",
+      "hint": "love, strong, hiện tại",
+      "sampleAnswer": "Parental love is strong.",
+      "alsoCorrect": [
+       "Parental love is very strong."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "parent",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cha hoặc mẹ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 4027,
+  "word": "parliament",
+  "ipa": "ˈpɑːrləmɛnt",
+  "level": "C1",
+  "topics": [
+   "Chính trị & xã hội"
+  ],
+  "pronunciation": {
+   "stressNote": "Chữ “i” gần như không đọc: “PAR-luh-ment”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "quốc hội, nghị viện",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Phòng họp hình bán nguyệt đầy ghế, người phát biểu ở giữa",
+     "prompt": "A half-circle chamber of seats with a speaker at center"
+    },
+    "examples": [
+     {
+      "collocation": "member of parliament",
+      "collocationVi": "nghị sĩ",
+      "en": "She's a member of parliament in Canada.",
+      "vi": "Bà ấy là thành viên quốc hội ở Canada.",
+      "grammar": {
+       "structure": "a member of parliament",
+       "points": [
+        "she's là she is",
+        "of parliament không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "British Parliament",
+      "collocationVi": "Quốc hội Anh",
+      "en": "The British Parliament meets in London.",
+      "vi": "Quốc hội Anh họp ở London.",
+      "grammar": {
+       "structure": "the British Parliament",
+       "points": [
+        "meets thêm s",
+        "tên riêng viết hoa"
+       ]
+      }
+     },
+     {
+      "collocation": "parliament votes",
+      "collocationVi": "quốc hội bỏ phiếu",
+      "en": "Parliament votes on the bill tomorrow.",
+      "vi": "Ngày mai quốc hội bỏ phiếu về dự luật.",
+      "grammar": {
+       "structure": "parliament + V",
+       "points": [
+        "votes thêm s",
+        "vote on + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Quốc hội Mỹ gọi là Congress. Parliament dùng cho Anh, Canada và nhiều nước khác."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Quốc hội đã thông qua luật.",
+      "hint": "pass the law, quá khứ",
+      "sampleAnswer": "Parliament passed the law.",
+      "alsoCorrect": [
+       "The parliament passed the law."
+      ]
+     },
+     {
+      "promptVi": "Họ biểu tình bên ngoài quốc hội.",
+      "hint": "protest outside, quá khứ",
+      "sampleAnswer": "They protested outside parliament.",
+      "alsoCorrect": [
+       "They protested outside the parliament."
+      ]
+     },
+     {
+      "promptVi": "Nước này có quốc hội mới.",
+      "hint": "the country, have a new, hiện tại đơn",
+      "sampleAnswer": "The country has a new parliament.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "parliaments"
+  ]
+ },
+ {
+  "id": 4028,
+  "word": "writer",
+  "ipa": "ˈraɪtɝ",
+  "level": "A1",
+  "topics": [
+   "Giải trí & nghệ thuật",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Chữ “w” câm, t đọc như d: “RY-der”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nhà văn, người viết",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người ngồi quán cà phê gõ máy tính, chồng bản thảo đầy ghi chú",
+     "prompt": "A person typing in a coffee shop by a marked-up manuscript pile"
+    },
+    "examples": [
+     {
+      "collocation": "travel writer",
+      "collocationVi": "cây bút du lịch",
+      "en": "A travel writer visited our town.",
+      "vi": "Một người viết về du lịch đã ghé thị trấn của chúng tôi.",
+      "grammar": {
+       "structure": "a travel writer",
+       "points": [
+        "visited thêm ed",
+        "our + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "comedy writer",
+      "collocationVi": "người viết hài",
+      "en": "He's a comedy writer for a late-night show.",
+      "vi": "Anh ấy là người viết kịch bản hài cho một chương trình đêm khuya.",
+      "grammar": {
+       "structure": "a comedy writer",
+       "points": [
+        "he's là he is",
+        "for a + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "favorite writer",
+      "collocationVi": "nhà văn yêu thích",
+      "en": "My favorite writer never gives interviews.",
+      "vi": "Nhà văn tôi thích nhất không bao giờ trả lời phỏng vấn.",
+      "grammar": {
+       "structure": "favorite writer",
+       "points": [
+        "gives thêm s",
+        "never đứng trước động từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Writer's block là bí ý tưởng, ngồi mãi không viết được."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "author",
+      "nuance": "tác giả",
+      "en": "The author answered my email.",
+      "vi": "Tác giả trả lời thư của tôi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bà ấy muốn trở thành nhà văn.",
+      "hint": "want to be a, hiện tại đơn",
+      "sampleAnswer": "She wants to be a writer.",
+      "alsoCorrect": [
+       "She wants to become a writer."
+      ]
+     },
+     {
+      "promptVi": "Các nhà văn cần yên tĩnh.",
+      "hint": "need quiet, số nhiều, hiện tại đơn",
+      "sampleAnswer": "Writers need quiet.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Người viết của chương trình đã nghỉ việc.",
+      "hint": "the show's, quit, số nhiều, quá khứ",
+      "sampleAnswer": "The show's writers quit.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "write",
+    "partOfSpeech": "động từ",
+    "meaningVi": "viết"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "writers"
+  ]
+ },
+ {
+  "id": 4029,
+  "word": "writing",
+  "ipa": "ˈraɪtɪŋ",
+  "level": "A1",
+  "topics": [
+   "Học tập & trường lớp",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Chữ “w” câm, t đọc như d: “RY-ding”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "việc viết, sáng tác",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn gỗ có cuốn sổ mở, cây bút, tách trà và chồng nháp",
+     "prompt": "A wooden desk with open notebook, pen, tea and draft pile"
+    },
+    "examples": [
+     {
+      "collocation": "creative writing",
+      "collocationVi": "sáng tác văn học",
+      "en": "She teaches creative writing at night.",
+      "vi": "Cô ấy dạy sáng tác văn học vào buổi tối.",
+      "grammar": {
+       "structure": "creative writing",
+       "points": [
+        "teaches thêm es",
+        "at night không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "in writing",
+      "collocationVi": "bằng văn bản",
+      "en": "Get the offer in writing.",
+      "vi": "Hãy yêu cầu họ viết lời đề nghị ra giấy.",
+      "grammar": {
+       "structure": "in writing",
+       "points": [
+        "câu mệnh lệnh",
+        "get + vật + in writing"
+       ]
+      }
+     },
+     {
+      "collocation": "writing skills",
+      "collocationVi": "kỹ năng viết",
+      "en": "My writing skills need work.",
+      "vi": "Kỹ năng viết của tôi cần rèn thêm.",
+      "grammar": {
+       "structure": "writing skills",
+       "points": [
+        "need không s vì skills",
+        "my + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "The writing is on the wall là điềm xấu đã quá rõ."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Việc viết giúp tôi bình tĩnh.",
+      "hint": "calm me down, hiện tại đơn",
+      "sampleAnswer": "Writing calms me down.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không đọc được chữ viết của anh ấy.",
+      "hint": "can't read his",
+      "sampleAnswer": "I can't read his writing.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bài viết của bạn hay thật.",
+      "hint": "your, so good, hiện tại",
+      "sampleAnswer": "Your writing is so good.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "writer",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người viết"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 4030,
+  "word": "economics",
+  "ipa": "ɛkəˈnɑːmɪks",
+  "level": "B2",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Học tập & trường lớp"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “ek-uh-NAH-miks”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khoa học về tiền bạc, sản xuất, tiêu dùng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bảng đen vẽ đường cung cầu cắt nhau, đồng xu và giỏ hàng",
+     "prompt": "A chalkboard with crossing supply-demand curves, coins and a basket"
+    },
+    "examples": [
+     {
+      "collocation": "study economics",
+      "collocationVi": "học kinh tế học",
+      "en": "He studied economics in college.",
+      "vi": "Đại học anh ấy học ngành khoa học về tiền bạc và sản xuất.",
+      "grammar": {
+       "structure": "study economics",
+       "points": [
+        "studied đổi y thành i",
+        "economics không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "economics class",
+      "collocationVi": "lớp kinh tế học",
+      "en": "Our economics class ran a fake store.",
+      "vi": "Lớp kinh tế học của chúng tôi mở một cửa hàng giả.",
+      "grammar": {
+       "structure": "an economics class",
+       "points": [
+        "ran là quá khứ của run",
+        "an trước nguyên âm"
+       ]
+      }
+     },
+     {
+      "collocation": "economics of",
+      "collocationVi": "bài toán kinh tế của",
+      "en": "The economics of small farms is brutal.",
+      "vi": "Bài toán tiền bạc của các nông trại nhỏ rất khắc nghiệt.",
+      "grammar": {
+       "structure": "the economics of + danh từ",
+       "points": [
+        "economics đi với động từ số ít",
+        "of + số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Economics là môn học. Economy là nền kinh tế của một nước."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Kinh tế học rất khó với tôi.",
+      "hint": "hard for me, hiện tại",
+      "sampleAnswer": "Economics is hard for me.",
+      "alsoCorrect": [
+       "Economics is very hard for me."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy dạy kinh tế học.",
+      "hint": "teach, hiện tại đơn",
+      "sampleAnswer": "She teaches economics.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi trượt môn kinh tế học.",
+      "hint": "fail, quá khứ",
+      "sampleAnswer": "I failed economics.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

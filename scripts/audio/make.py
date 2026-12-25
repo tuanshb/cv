@@ -172,6 +172,7 @@ SPOKEN = [
     (r"\btearing up(?=[?!])", "teering up"),
     (r"\bFirst, separate the\b", "First, sepperate the"),
     (r"\bI read six books in total\b", "I red six books in total"),
+    (r"\bI read the novel in translation\b", "I red the novel in translation"),
     (r"(?i)\btear(s?) up (?=at\b|when|every)", r"teer\1 up "),
     (r"\blives (?=in\b|here\b|upstairs\b|near\b|alone\b|downtown\b|longer\b)", "livs "),
     (r"\b(friends|parents|generations|seniors|freshmen|rather|races) live\b", r"\1 liv"),

@@ -1,0 +1,1764 @@
+[
+ {
+  "id": 2421,
+  "word": "month",
+  "ipa": "ˈmʌnθ",
+  "level": "A1",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “munth”, đầu lưỡi chạm răng ở cuối."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tháng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Lịch treo tường lật dở, nhiều ô ngày gạch chéo",
+     "prompt": "A wall calendar mid-flip with crossed-off days"
+    },
+    "examples": [
+     {
+      "collocation": "last month",
+      "collocationVi": "tháng trước, tháng vừa rồi",
+      "en": "We moved here last month.",
+      "vi": "Chúng tôi chuyển tới đây tháng trước.",
+      "grammar": {
+       "structure": "last month",
+       "points": [
+        "moved thêm d",
+        "không có in, the"
+       ]
+      }
+     },
+     {
+      "collocation": "six months old",
+      "collocationVi": "sáu tháng tuổi",
+      "en": "The puppy is six months old.",
+      "vi": "Chú chó con được sáu tháng tuổi.",
+      "grammar": {
+       "structure": "số + months old",
+       "points": [
+        "is + tuổi",
+        "months số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "end of the month",
+      "collocationVi": "cuối tháng",
+      "en": "Rent is due at the end of the month.",
+      "vi": "Tiền nhà phải trả vào cuối tháng.",
+      "grammar": {
+       "structure": "at the end of the month",
+       "points": [
+        "is due là đến hạn",
+        "at + the end"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Tháng cụ thể dùng in: in May. Ngày cụ thể dùng on: on May 2."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tháng này bận rộn.",
+      "hint": "this, busy, hiện tại",
+      "sampleAnswer": "This month is busy.",
+      "alsoCorrect": [
+       "This month is very busy."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy cắt tóc mỗi tháng.",
+      "hint": "get a haircut every, hiện tại đơn",
+      "sampleAnswer": "She gets a haircut every month.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ hẹn hò ba tháng.",
+      "hint": "date for three, quá khứ",
+      "sampleAnswer": "They dated for three months.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "monthly",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hằng tháng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "months"
+  ]
+ },
+ {
+  "id": 2422,
+  "word": "more",
+  "ipa": "ˈmɔr",
+  "level": "A1",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “mor”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "từ hạn định",
+    "meaningVi": "nhiều hơn, thêm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đứa trẻ chìa bát trống về phía nồi súp",
+     "prompt": "A child holding out an empty bowl toward the soup"
+    },
+    "examples": [
+     {
+      "collocation": "more time",
+      "collocationVi": "thêm thời gian, nhiều thời gian hơn",
+      "en": "We need more time.",
+      "vi": "Chúng tôi cần thêm thời gian.",
+      "grammar": {
+       "structure": "more + danh từ",
+       "points": [
+        "dùng được với cả danh từ đếm được và không đếm được",
+        "need + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "some more",
+      "collocationVi": "thêm một ít, thêm nữa",
+      "en": "Would you like some more rice?",
+      "vi": "Bạn muốn ăn thêm một ít cơm không?",
+      "grammar": {
+       "structure": "some more + danh từ",
+       "points": [
+        "would you like lịch sự",
+        "rice không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "more than",
+      "collocationVi": "nhiều hơn, hơn",
+      "en": "More than fifty people showed up.",
+      "vi": "Có hơn năm mươi người đến.",
+      "grammar": {
+       "structure": "more than + số",
+       "points": [
+        "showed thêm ed",
+        "show up là có mặt"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "More là dạng so sánh hơn của much và many."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "less",
+      "nuance": "ít đi",
+      "en": "Eat less sugar.",
+      "vi": "Ăn ít đường đi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi muốn thêm cà phê.",
+      "hint": "want some, coffee, hiện tại đơn",
+      "sampleAnswer": "I want some more coffee.",
+      "alsoCorrect": [
+       "I want more coffee."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy có nhiều bạn hơn tôi.",
+      "hint": "have, friends than me, hiện tại đơn",
+      "sampleAnswer": "She has more friends than me.",
+      "alsoCorrect": [
+       "She has more friends than I do."
+      ]
+     },
+     {
+      "promptVi": "Còn câu hỏi nào nữa không?",
+      "hint": "any, questions",
+      "sampleAnswer": "Any more questions?",
+      "alsoCorrect": [
+       "Are there any more questions?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "hơn, càng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai thanh đo màu, thanh phải cao gấp đôi thanh trái",
+     "prompt": "Two colored bars, the right one twice as tall"
+    },
+    "examples": [
+     {
+      "collocation": "more expensive",
+      "collocationVi": "đắt hơn",
+      "en": "The blue one is more expensive.",
+      "vi": "Cái màu xanh đắt hơn.",
+      "grammar": {
+       "structure": "more + tính từ dài",
+       "points": [
+        "is + more + tính từ",
+        "tính từ ngắn thì thêm er"
+       ]
+      }
+     },
+     {
+      "collocation": "more and more",
+      "collocationVi": "càng ngày càng, ngày càng",
+      "en": "He's getting more and more tired.",
+      "vi": "Anh ấy càng ngày càng mệt.",
+      "grammar": {
+       "structure": "more and more + tính từ",
+       "points": [
+        "he's getting là đang trở nên",
+        "lặp để nhấn mạnh"
+       ]
+      }
+     },
+     {
+      "collocation": "once more",
+      "collocationVi": "thêm lần nữa, một lần nữa",
+      "en": "Let's try it once more.",
+      "vi": "Hãy thử thêm lần nữa đi.",
+      "grammar": {
+       "structure": "V + once more",
+       "points": [
+        "let's + V",
+        "đứng cuối câu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Không dùng more với dạng er: nói taller, không nói more taller."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "further",
+      "nuance": "thêm chút nữa",
+      "en": "Let's not discuss it further.",
+      "vi": "Đừng bàn thêm chút nữa."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "less",
+      "nuance": "kém",
+      "en": "The second part was less exciting.",
+      "vi": "Phần hai kém thú vị."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn nên ngủ nhiều hơn.",
+      "hint": "you should, sleep",
+      "sampleAnswer": "You should sleep more.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cuốn sách thú vị hơn bộ phim.",
+      "hint": "the book, interesting than the movie, quá khứ",
+      "sampleAnswer": "The book was more interesting than the movie.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Lái xe cẩn thận hơn đi.",
+      "hint": "drive, carefully",
+      "sampleAnswer": "Drive more carefully.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "most",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "nhất"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2423,
+  "word": "nature",
+  "ipa": "ˈneɪtʃɝ",
+  "level": "A2",
+  "topics": [
+   "Thiên nhiên & thời tiết",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “NAY-cher”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bản chất, tính chất",
+    "register": "trung tính",
+    "image": {
+     "alt": "Củ hành bóc từng lớp, lõi trong cùng phát sáng",
+     "prompt": "An onion peeled in layers to a glowing core"
+    },
+    "examples": [
+     {
+      "collocation": "human nature",
+      "collocationVi": "bản chất con người",
+      "en": "It's human nature to compare.",
+      "vi": "So sánh là bản chất con người.",
+      "grammar": {
+       "structure": "human nature",
+       "points": [
+        "it's + danh từ + to V",
+        "không có a, the"
+       ]
+      }
+     },
+     {
+      "collocation": "by nature",
+      "collocationVi": "về bản chất, bản tính",
+      "en": "She's shy by nature.",
+      "vi": "Bản tính cô ấy nhút nhát.",
+      "grammar": {
+       "structure": "tính từ + by nature",
+       "points": [
+        "she's là she is",
+        "đứng cuối câu"
+       ]
+      }
+     },
+     {
+      "collocation": "nature of the problem",
+      "collocationVi": "tính chất của vấn đề, bản chất vấn đề",
+      "en": "I understand the nature of the problem.",
+      "vi": "Tôi hiểu bản chất vấn đề.",
+      "grammar": {
+       "structure": "the nature of + danh từ",
+       "points": [
+        "understand không s vì I",
+        "the nature of"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Second nature là thói quen ăn vào máu."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "character",
+      "nuance": "tính cách",
+      "en": "It's not in his character.",
+      "vi": "Tính cách anh ấy không như vậy."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bản tính anh ấy tử tế.",
+      "hint": "kind by, hiện tại",
+      "sampleAnswer": "He's kind by nature.",
+      "alsoCorrect": [
+       "He is kind by nature."
+      ]
+     },
+     {
+      "promptVi": "Tính chất công việc đã thay đổi.",
+      "hint": "the, of the job has",
+      "sampleAnswer": "The nature of the job has changed.",
+      "alsoCorrect": [
+       "The nature of the work has changed."
+      ]
+     },
+     {
+      "promptVi": "Ghen tị là bản chất con người.",
+      "hint": "envy, human, hiện tại",
+      "sampleAnswer": "Envy is human nature.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thiên nhiên",
+    "register": "trung tính",
+    "image": {
+     "alt": "Thung lũng xanh có suối, nai uống nước, không bóng người",
+     "prompt": "A green valley with a stream and a drinking deer, no people"
+    },
+    "examples": [
+     {
+      "collocation": "close to nature",
+      "collocationVi": "gần gũi thiên nhiên, gần thiên nhiên",
+      "en": "We want to live close to nature.",
+      "vi": "Chúng tôi muốn sống gần gũi thiên nhiên.",
+      "grammar": {
+       "structure": "close to nature",
+       "points": [
+        "want to + V",
+        "nature không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "nature walk",
+      "collocationVi": "cuộc đi dạo ngắm thiên nhiên, chuyến dạo chơi giữa thiên nhiên",
+      "en": "The class went on a nature walk.",
+      "vi": "Cả lớp đi dạo ngắm thiên nhiên.",
+      "grammar": {
+       "structure": "a nature walk",
+       "points": [
+        "went là quá khứ của go",
+        "go on a + chuyến đi"
+       ]
+      }
+     },
+     {
+      "collocation": "forces of nature",
+      "collocationVi": "sức mạnh của thiên nhiên",
+      "en": "You can't control the forces of nature.",
+      "vi": "Bạn không thể kiểm soát sức mạnh của thiên nhiên.",
+      "grammar": {
+       "structure": "the forces of nature",
+       "points": [
+        "can't + V",
+        "forces số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Nghĩa thiên nhiên không có the: I love nature."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "wildlife",
+      "nuance": "thú hoang",
+      "en": "The park protects wildlife.",
+      "vi": "Công viên bảo vệ thú hoang."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Trẻ em cần thiên nhiên.",
+      "hint": "kids, hiện tại đơn",
+      "sampleAnswer": "Kids need nature.",
+      "alsoCorrect": [
+       "Children need nature."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy chụp ảnh thiên nhiên.",
+      "hint": "take, photos, hiện tại đơn",
+      "sampleAnswer": "He takes nature photos.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi cảm thấy bình yên giữa thiên nhiên.",
+      "hint": "feel calm in, hiện tại đơn",
+      "sampleAnswer": "I feel calm in nature.",
+      "alsoCorrect": [
+       "I feel peaceful in nature."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "natural",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tự nhiên"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "natures"
+  ]
+ },
+ {
+  "id": 2424,
+  "word": "nearly",
+  "ipa": "ˈnɪrli",
+  "level": "A2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “NEER-lee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "gần như, suýt",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chiếc ly nghiêng ở mép bàn, bàn tay chộp kịp",
+     "prompt": "A glass tipping at a table edge, a hand catching it"
+    },
+    "examples": [
+     {
+      "collocation": "nearly finished",
+      "collocationVi": "gần như xong, gần xong",
+      "en": "The house is nearly finished.",
+      "vi": "Ngôi nhà gần như xong.",
+      "grammar": {
+       "structure": "nearly + tính từ",
+       "points": [
+        "is + nearly + V3",
+        "nearly đứng trước từ được bổ nghĩa"
+       ]
+      }
+     },
+     {
+      "collocation": "nearly fell",
+      "collocationVi": "suýt ngã",
+      "en": "I nearly fell off my chair.",
+      "vi": "Tôi suýt ngã khỏi ghế.",
+      "grammar": {
+       "structure": "nearly + động từ quá khứ",
+       "points": [
+        "fell là quá khứ của fall",
+        "việc chưa xảy ra"
+       ]
+      }
+     },
+     {
+      "collocation": "nearly every",
+      "collocationVi": "gần như mọi, hầu như mỗi",
+      "en": "It rains nearly every day.",
+      "vi": "Hầu như mỗi ngày trời đều mưa.",
+      "grammar": {
+       "structure": "nearly every + danh từ số ít",
+       "points": [
+        "rains thêm s",
+        "every + số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Near là gần về nơi chốn, nearly là gần như."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "almost",
+      "nuance": "sắp sửa",
+      "en": "We're almost there.",
+      "vi": "Chúng ta sắp sửa tới nơi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Gần như tất cả vé đã bán hết.",
+      "hint": "all the tickets, sold, bị động, hiện tại",
+      "sampleAnswer": "Nearly all the tickets are sold.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi suýt lỡ chuyến bay.",
+      "hint": "miss my flight, quá khứ",
+      "sampleAnswer": "I nearly missed my flight.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Gần mười giờ rồi.",
+      "hint": "it's, ten o'clock",
+      "sampleAnswer": "It's nearly ten o'clock.",
+      "alsoCorrect": [
+       "It's nearly ten."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2425,
+  "word": "press",
+  "ipa": "ˈprɛs",
+  "level": "B1",
+  "topics": [
+   "Tin tức & truyền thông",
+   "Công nghệ & internet"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “press”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "báo giới, báo chí",
+    "register": "trung tính",
+    "image": {
+     "alt": "Rừng micro và đèn chớp chĩa về phía một bục nói",
+     "prompt": "A thicket of mics and flashes aimed at a lectern"
+    },
+    "examples": [
+     {
+      "collocation": "talk to the press",
+      "collocationVi": "nói chuyện với báo giới, trả lời báo chí",
+      "en": "She refused to talk to the press.",
+      "vi": "Cô ấy từ chối trả lời báo chí.",
+      "grammar": {
+       "structure": "talk to the press",
+       "points": [
+        "refused to + V",
+        "the press luôn có the"
+       ]
+      }
+     },
+     {
+      "collocation": "press conference",
+      "collocationVi": "buổi họp báo, cuộc họp báo chí",
+      "en": "The mayor held a press conference.",
+      "vi": "Thị trưởng tổ chức một cuộc họp báo chí.",
+      "grammar": {
+       "structure": "a press conference",
+       "points": [
+        "held là quá khứ của hold",
+        "a + danh từ ghép"
+       ]
+      }
+     },
+     {
+      "collocation": "bad press",
+      "collocationVi": "bị báo chí chê, tin xấu trên báo chí",
+      "en": "The airline got a lot of bad press.",
+      "vi": "Hãng bay bị báo chí chê rất nhiều.",
+      "grammar": {
+       "structure": "bad press",
+       "points": [
+        "got là quá khứ của get",
+        "không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Freedom of the press là tự do báo chí."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "media",
+      "nuance": "giới truyền thông",
+      "en": "The media loved her.",
+      "vi": "Giới truyền thông mê cô ấy."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Báo chí đang chờ bên ngoài.",
+      "hint": "the, wait outside, hiện tại tiếp diễn",
+      "sampleAnswer": "The press is waiting outside.",
+      "alsoCorrect": [
+       "The press are waiting outside."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy không tin báo chí.",
+      "hint": "trust the, phủ định, hiện tại đơn",
+      "sampleAnswer": "He doesn't trust the press.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Có người kể với báo chí.",
+      "hint": "someone, tell the, quá khứ",
+      "sampleAnswer": "Someone told the press.",
+      "alsoCorrect": [
+       "Somebody told the press."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "ấn, nhấn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ngón tay chạm nút tròn đỏ, vòng sáng lan ra",
+     "prompt": "A finger on a round red button, light rippling out"
+    },
+    "examples": [
+     {
+      "collocation": "press the button",
+      "collocationVi": "ấn nút, nhấn nút",
+      "en": "Press the button to call the nurse.",
+      "vi": "Nhấn nút để gọi y tá.",
+      "grammar": {
+       "structure": "press the button",
+       "points": [
+        "câu mệnh lệnh",
+        "to V chỉ mục đích"
+       ]
+      }
+     },
+     {
+      "collocation": "press down",
+      "collocationVi": "ấn xuống, nhấn xuống",
+      "en": "Press down on the lid.",
+      "vi": "Ấn xuống nắp.",
+      "grammar": {
+       "structure": "press down on + danh từ",
+       "points": [
+        "down là xuống",
+        "on + chỗ ấn"
+       ]
+      }
+     },
+     {
+      "collocation": "press against",
+      "collocationVi": "ép sát vào, ấn vào",
+      "en": "He pressed his ear against the door.",
+      "vi": "Anh ấy ấn tai vào cửa.",
+      "grammar": {
+       "structure": "press + A + against + B",
+       "points": [
+        "pressed thêm ed",
+        "against là tựa vào"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Press one for English là câu hay nghe khi gọi tổng đài Mỹ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "push",
+      "nuance": "bấm",
+      "en": "Push the doorbell.",
+      "vi": "Bấm chuông cửa đi."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "release",
+      "nuance": "thả ra",
+      "en": "Release the brake.",
+      "vi": "Thả phanh ra."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đừng nhấn phím đó.",
+      "hint": "that key, phủ định",
+      "sampleAnswer": "Don't press that key.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy nhấn sai số.",
+      "hint": "the wrong number, quá khứ",
+      "sampleAnswer": "She pressed the wrong number.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nhấn và giữ ba giây.",
+      "hint": "and hold for three seconds",
+      "sampleAnswer": "Press and hold for three seconds.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "pressure",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "áp lực"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "presses",
+   "pressed",
+   "pressing"
+  ]
+ },
+ {
+  "id": 2426,
+  "word": "pressure",
+  "ipa": "ˈprɛʃɝ",
+  "level": "B1",
+  "topics": [
+   "Khoa học & con số",
+   "Sức khoẻ & cơ thể",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “PRESH-er”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "áp lực, sức ép",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người ngồi co dưới tảng đá khổng lồ có chữ hạn chót",
+     "prompt": "A hunched person beneath a giant boulder of deadlines"
+    },
+    "examples": [
+     {
+      "collocation": "under pressure",
+      "collocationVi": "dưới áp lực, chịu áp lực",
+      "en": "She works well under pressure.",
+      "vi": "Cô ấy làm việc tốt dưới áp lực.",
+      "grammar": {
+       "structure": "under pressure",
+       "points": [
+        "works thêm s",
+        "under + không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "put pressure on",
+      "collocationVi": "gây áp lực lên, tạo sức ép lên",
+      "en": "Don't put pressure on him.",
+      "vi": "Đừng gây áp lực lên anh ấy.",
+      "grammar": {
+       "structure": "put pressure on + người",
+       "points": [
+        "don't + V",
+        "on + người chịu"
+       ]
+      }
+     },
+     {
+      "collocation": "peer pressure",
+      "collocationVi": "áp lực từ bạn bè, sức ép từ bạn bè",
+      "en": "Peer pressure is strong at that age.",
+      "vi": "Áp lực từ bạn bè rất mạnh ở tuổi đó.",
+      "grammar": {
+       "structure": "peer pressure",
+       "points": [
+        "is + tính từ",
+        "không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "No pressure là câu nói đùa: không ép đâu nhé."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "stress",
+      "nuance": "căng thẳng",
+      "en": "The stress made him sick.",
+      "vi": "Căng thẳng làm anh ấy bị bệnh."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Có rất nhiều áp lực để thắng.",
+      "hint": "there's a lot of, to win",
+      "sampleAnswer": "There's a lot of pressure to win.",
+      "alsoCorrect": [
+       "There is a lot of pressure to win."
+      ]
+     },
+     {
+      "promptVi": "Áp lực quá lớn với anh ấy.",
+      "hint": "the, too much for him, quá khứ",
+      "sampleAnswer": "The pressure was too much for him.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi đang chịu áp lực phải hoàn thành.",
+      "hint": "under, to finish, hiện tại",
+      "sampleAnswer": "We're under pressure to finish.",
+      "alsoCorrect": [
+       "We are under pressure to finish."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "huyết áp",
+    "register": "trung tính",
+    "image": {
+     "alt": "Băng quấn quanh bắp tay, kim đồng hồ y tế nhích lên",
+     "prompt": "A cuff around an upper arm, a medical dial rising"
+    },
+    "examples": [
+     {
+      "collocation": "high blood pressure",
+      "collocationVi": "huyết áp cao, cao huyết áp",
+      "en": "My dad has high blood pressure.",
+      "vi": "Bố tôi bị huyết áp cao.",
+      "grammar": {
+       "structure": "high blood pressure",
+       "points": [
+        "has + bệnh",
+        "không có a"
+       ]
+      }
+     },
+     {
+      "collocation": "check your blood pressure",
+      "collocationVi": "đo huyết áp",
+      "en": "The nurse will check your blood pressure.",
+      "vi": "Y tá sẽ đo huyết áp cho bạn.",
+      "grammar": {
+       "structure": "check + sở hữu + blood pressure",
+       "points": [
+        "will + V",
+        "your + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "lower your blood pressure",
+      "collocationVi": "hạ huyết áp, làm giảm huyết áp",
+      "en": "Walking can lower your blood pressure.",
+      "vi": "Đi bộ có thể làm giảm huyết áp.",
+      "grammar": {
+       "structure": "lower + sở hữu + blood pressure",
+       "points": [
+        "V-ing làm chủ ngữ",
+        "lower ở đây là động từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nghĩa này gần như luôn nói đủ blood pressure."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Huyết áp của bạn bình thường.",
+      "hint": "your blood, normal, hiện tại",
+      "sampleAnswer": "Your blood pressure is normal.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cà phê có thể làm tăng huyết áp.",
+      "hint": "coffee can raise your blood",
+      "sampleAnswer": "Coffee can raise your blood pressure.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy uống thuốc huyết áp.",
+      "hint": "take blood, medicine, hiện tại đơn",
+      "sampleAnswer": "She takes blood pressure medicine.",
+      "alsoCorrect": [
+       "She takes blood pressure medication."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "press",
+    "partOfSpeech": "động từ",
+    "meaningVi": "ấn"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "pressures"
+  ]
+ },
+ {
+  "id": 2427,
+  "word": "estate",
+  "ipa": "ɛˈsteɪt",
+  "level": "B2",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Luật pháp & tội phạm"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ih-STAYT”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bất động sản, nhà đất",
+    "register": "trung tính",
+    "image": {
+     "alt": "Biển gỗ cắm trên cỏ trước nhà, chùm chìa khóa lủng lẳng",
+     "prompt": "A yard sign outside a house, keys dangling"
+    },
+    "examples": [
+     {
+      "collocation": "real estate",
+      "collocationVi": "bất động sản, nhà đất",
+      "en": "Real estate is expensive here.",
+      "vi": "Nhà đất ở đây đắt đỏ.",
+      "grammar": {
+       "structure": "real estate",
+       "points": [
+        "is + tính từ",
+        "không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "real estate agent",
+      "collocationVi": "môi giới bất động sản, môi giới nhà đất",
+      "en": "Our real estate agent found us a condo.",
+      "vi": "Môi giới nhà đất tìm cho chúng tôi một căn chung cư.",
+      "grammar": {
+       "structure": "a real estate agent",
+       "points": [
+        "found là quá khứ của find",
+        "find + người + vật"
+       ]
+      }
+     },
+     {
+      "collocation": "invest in real estate",
+      "collocationVi": "đầu tư vào bất động sản, đầu tư nhà đất",
+      "en": "They invest in real estate.",
+      "vi": "Họ đầu tư vào bất động sản.",
+      "grammar": {
+       "structure": "invest in real estate",
+       "points": [
+        "invest không s",
+        "luôn có in"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nghĩa này luôn đi với real. An estate một mình là khu đất rộng có biệt thự."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "property",
+      "nuance": "tài sản nhà cửa",
+      "en": "He sold his property.",
+      "vi": "Ông ấy bán tài sản nhà cửa của mình."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy làm trong ngành bất động sản.",
+      "hint": "work in real, hiện tại đơn",
+      "sampleAnswer": "She works in real estate.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Giá nhà đất đang giảm.",
+      "hint": "real, prices, fall, hiện tại tiếp diễn",
+      "sampleAnswer": "Real estate prices are falling.",
+      "alsoCorrect": [
+       "Real estate prices are dropping."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy học luật bất động sản.",
+      "hint": "study real, law, hiện tại đơn",
+      "sampleAnswer": "He studies real estate law.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tài sản thừa kế, di sản",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Tờ di chúc có dấu sáp đỏ, cạnh đồng hồ quả quýt và ảnh cũ",
+     "prompt": "A wax-sealed will by a pocket watch and old photo"
+    },
+    "examples": [
+     {
+      "collocation": "left his estate",
+      "collocationVi": "để lại tài sản thừa kế",
+      "en": "He left his estate to a museum.",
+      "vi": "Ông ấy để lại tài sản thừa kế cho một viện bảo tàng.",
+      "grammar": {
+       "structure": "leave + sở hữu + estate + to",
+       "points": [
+        "left là quá khứ của leave",
+        "to + người nhận"
+       ]
+      }
+     },
+     {
+      "collocation": "estate sale",
+      "collocationVi": "bán thanh lý di sản, buổi bán đồ di sản",
+      "en": "I found this lamp at an estate sale.",
+      "vi": "Tôi tìm được cái đèn này ở một buổi bán đồ di sản.",
+      "grammar": {
+       "structure": "an estate sale",
+       "points": [
+        "at + sự kiện",
+        "bán đồ của người đã mất"
+       ]
+      }
+     },
+     {
+      "collocation": "estate tax",
+      "collocationVi": "thuế thừa kế, thuế di sản",
+      "en": "The estate tax only affects the very rich.",
+      "vi": "Thuế di sản chỉ ảnh hưởng tới người rất giàu.",
+      "grammar": {
+       "structure": "the estate tax",
+       "points": [
+        "affects thêm s",
+        "the rich là người giàu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Toàn bộ tiền, nhà, nợ một người để lại khi mất gọi là their estate."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Di sản trị giá hai triệu đô.",
+      "hint": "the, worth two million dollars, hiện tại",
+      "sampleAnswer": "The estate is worth two million dollars.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ tranh giành tài sản thừa kế.",
+      "hint": "fight over the, quá khứ",
+      "sampleAnswer": "They fought over the estate.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ai quản lý di sản của bà?",
+      "hint": "who, manage her, hiện tại đơn",
+      "sampleAnswer": "Who manages her estate?",
+      "alsoCorrect": [
+       "Who handles her estate?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "estates"
+  ]
+ },
+ {
+  "id": 2428,
+  "word": "evil",
+  "ipa": "ˈiːvəl",
+  "level": "B2",
+  "topics": [
+   "Chính trị & xã hội",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “EE-vul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "độc ác, xấu xa",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mụ phù thủy cười nhe răng khuấy vạc nước xanh sủi bọt",
+     "prompt": "A grinning witch stirring a bubbling green cauldron"
+    },
+    "examples": [
+     {
+      "collocation": "evil witch",
+      "collocationVi": "mụ phù thủy độc ác",
+      "en": "The evil witch lives in the woods.",
+      "vi": "Mụ phù thủy độc ác sống trong rừng.",
+      "grammar": {
+       "structure": "the evil + danh từ",
+       "points": [
+        "lives thêm s",
+        "evil đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "evil laugh",
+      "collocationVi": "tiếng cười độc ác, điệu cười độc ác",
+      "en": "He practiced his evil laugh.",
+      "vi": "Anh ấy tập điệu cười độc ác.",
+      "grammar": {
+       "structure": "an evil laugh",
+       "points": [
+        "practiced thêm d",
+        "his + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "evil plan",
+      "collocationVi": "kế hoạch xấu xa, âm mưu xấu xa",
+      "en": "Her evil plan didn't work.",
+      "vi": "Âm mưu xấu xa của cô ta không thành.",
+      "grammar": {
+       "structure": "an evil plan",
+       "points": [
+        "didn't + V",
+        "work ở đây là thành công"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Mạnh hơn bad nhiều. Bạn bè hay nói đùa: You're evil!"
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "wicked",
+      "nuance": "gian ác",
+      "en": "The wicked king was overthrown.",
+      "vi": "Vị vua gian ác bị lật đổ."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "kind",
+      "nuance": "hiền",
+      "en": "He has a kind face.",
+      "vi": "Anh ấy có gương mặt hiền."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Người chị kế rất độc ác.",
+      "hint": "the stepsister, quá khứ",
+      "sampleAnswer": "The stepsister was evil.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hắn có đôi mắt xấu xa.",
+      "hint": "eyes, hiện tại đơn",
+      "sampleAnswer": "He has evil eyes.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn có nghĩ ông ta độc ác không?",
+      "hint": "do you think he's",
+      "sampleAnswer": "Do you think he's evil?",
+      "alsoCorrect": [
+       "Do you think he is evil?"
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cái ác, mặt xấu",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bóng đen khổng lồ trườn trên tường sau cây nến nhỏ",
+     "prompt": "A giant shadow creeping up a wall behind a small candle"
+    },
+    "examples": [
+     {
+      "collocation": "good and evil",
+      "collocationVi": "thiện và ác, cái thiện và cái ác",
+      "en": "The story is about good and evil.",
+      "vi": "Câu chuyện nói về cái thiện và cái ác.",
+      "grammar": {
+       "structure": "good and evil",
+       "points": [
+        "is about + danh từ",
+        "không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "lesser evil",
+      "collocationVi": "cái ác nhỏ hơn, lựa chọn đỡ xấu hơn",
+      "en": "I voted for the lesser evil.",
+      "vi": "Tôi bầu cho lựa chọn đỡ xấu hơn.",
+      "grammar": {
+       "structure": "the lesser evil",
+       "points": [
+        "voted thêm d",
+        "lesser là nhỏ hơn"
+       ]
+      }
+     },
+     {
+      "collocation": "necessary evil",
+      "collocationVi": "mặt xấu không tránh được, điều xấu cần thiết",
+      "en": "Taxes are a necessary evil.",
+      "vi": "Thuế là một điều xấu cần thiết.",
+      "grammar": {
+       "structure": "a necessary evil",
+       "points": [
+        "are vì taxes số nhiều",
+        "a + tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "The root of all evil: gốc rễ của mọi điều xấu, thường nói về tiền."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "good",
+      "nuance": "điều tốt",
+      "en": "There's good in everyone.",
+      "vi": "Ai cũng có điều tốt."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Họ chiến đấu chống lại cái ác.",
+      "hint": "fight against, quá khứ",
+      "sampleAnswer": "They fought against evil.",
+      "alsoCorrect": [
+       "They fought evil."
+      ]
+     },
+     {
+      "promptVi": "Cái ác không phải lúc nào cũng thắng.",
+      "hint": "always win, phủ định, hiện tại đơn",
+      "sampleAnswer": "Evil doesn't always win.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bài thơ nói về mặt xấu của chiến tranh.",
+      "hint": "the poem, about the, of war, số nhiều, hiện tại",
+      "sampleAnswer": "The poem is about the evils of war.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "evils"
+  ]
+ },
+ {
+  "id": 2429,
+  "word": "epidemic",
+  "ipa": "ɛpəˈdɛmɪk",
+  "level": "C1",
+  "topics": [
+   "Chính trị & xã hội",
+   "Sức khoẻ & cơ thể"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “ep-ih-DEM-ik”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "dịch bệnh",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bản đồ chấm đỏ lan từ một thành phố ra xung quanh",
+     "prompt": "A map with red dots spreading out from one city"
+    },
+    "examples": [
+     {
+      "collocation": "flu epidemic",
+      "collocationVi": "dịch cúm, dịch bệnh cúm",
+      "en": "The flu epidemic closed three schools.",
+      "vi": "Dịch cúm khiến ba trường phải đóng cửa.",
+      "grammar": {
+       "structure": "a flu epidemic",
+       "points": [
+        "closed thêm d",
+        "tên bệnh đứng trước"
+       ]
+      }
+     },
+     {
+      "collocation": "stop the epidemic",
+      "collocationVi": "ngăn chặn dịch bệnh, chặn đứng dịch bệnh",
+      "en": "Doctors worked to stop the epidemic.",
+      "vi": "Các bác sĩ nỗ lực ngăn chặn dịch bệnh.",
+      "grammar": {
+       "structure": "stop the epidemic",
+       "points": [
+        "worked to + V",
+        "the + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "during the epidemic",
+      "collocationVi": "trong thời gian dịch bệnh, trong đợt dịch bệnh",
+      "en": "She was a nurse during the epidemic.",
+      "vi": "Cô ấy là y tá trong đợt dịch bệnh.",
+      "grammar": {
+       "structure": "during the epidemic",
+       "points": [
+        "was + a + nghề",
+        "during + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Epidemic lan trong một vùng, pandemic lan khắp thế giới."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "outbreak",
+      "nuance": "đợt bùng phát",
+      "en": "The outbreak began on a ship.",
+      "vi": "Đợt bùng phát bắt đầu trên một con tàu."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Dịch bệnh lan nhanh.",
+      "hint": "the, spread quickly, quá khứ",
+      "sampleAnswer": "The epidemic spread quickly.",
+      "alsoCorrect": [
+       "The epidemic spread fast."
+      ]
+     },
+     {
+      "promptVi": "Hàng trăm người chết trong trận dịch.",
+      "hint": "hundreds, die in the, quá khứ",
+      "sampleAnswer": "Hundreds died in the epidemic.",
+      "alsoCorrect": [
+       "Hundreds of people died in the epidemic."
+      ]
+     },
+     {
+      "promptVi": "Dịch bệnh đã kết thúc.",
+      "hint": "the, over, hiện tại",
+      "sampleAnswer": "The epidemic is over.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nạn tràn lan",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ngã tư đầy người cúi đầu vào màn hình sáng",
+     "prompt": "A crossing full of heads bowed to glowing screens"
+    },
+    "examples": [
+     {
+      "collocation": "epidemic of loneliness",
+      "collocationVi": "nạn cô đơn tràn lan",
+      "en": "There's an epidemic of loneliness.",
+      "vi": "Đang có nạn cô đơn tràn lan.",
+      "grammar": {
+       "structure": "an epidemic of + danh từ",
+       "points": [
+        "there's + an",
+        "nghĩa bóng, không phải bệnh"
+       ]
+      }
+     },
+     {
+      "collocation": "opioid epidemic",
+      "collocationVi": "nạn nghiện thuốc giảm đau, nạn thuốc giảm đau tràn lan",
+      "en": "The opioid epidemic hit small towns hard.",
+      "vi": "Nạn nghiện thuốc giảm đau giáng mạnh vào các thị trấn nhỏ.",
+      "grammar": {
+       "structure": "the opioid epidemic",
+       "points": [
+        "hit quá khứ giữ nguyên",
+        "hard là trạng từ"
+       ]
+      }
+     },
+     {
+      "collocation": "epidemic of car thefts",
+      "collocationVi": "nạn trộm xe tràn lan",
+      "en": "Police face an epidemic of car thefts.",
+      "vi": "Cảnh sát đối mặt với nạn trộm xe tràn lan.",
+      "grammar": {
+       "structure": "an epidemic of + số nhiều",
+       "points": [
+        "face không s",
+        "thefts số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Báo chí hay dùng để nói một vấn đề xã hội lan rộng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "plague",
+      "nuance": "tệ nạn",
+      "en": "Spam calls are a modern plague.",
+      "vi": "Cuộc gọi rác là một tệ nạn hiện đại."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Gian lận đã thành nạn tràn lan.",
+      "hint": "cheating has become an",
+      "sampleAnswer": "Cheating has become an epidemic.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó là một nạn tin giả tràn lan.",
+      "hint": "it, an, of fake news, hiện tại",
+      "sampleAnswer": "It's an epidemic of fake news.",
+      "alsoCorrect": [
+       "It is an epidemic of fake news."
+      ]
+     },
+     {
+      "promptVi": "Bạo lực súng đạn là nạn tràn lan.",
+      "hint": "gun violence, an, hiện tại",
+      "sampleAnswer": "Gun violence is an epidemic.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "epidemics"
+  ]
+ },
+ {
+  "id": 2430,
+  "word": "equality",
+  "ipa": "ɪˈkwɑːləti",
+  "level": "C1",
+  "topics": [
+   "Chính trị & xã hội"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ih-KWAH-lih-tee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự bình đẳng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cái cân đĩa thăng bằng, hai bên là hai người khác nhau",
+     "prompt": "A level balance scale with two different people on it"
+    },
+    "examples": [
+     {
+      "collocation": "gender equality",
+      "collocationVi": "bình đẳng giới, sự bình đẳng giới",
+      "en": "The country leads in gender equality.",
+      "vi": "Đất nước này dẫn đầu về bình đẳng giới.",
+      "grammar": {
+       "structure": "gender equality",
+       "points": [
+        "leads thêm s",
+        "lead in là dẫn đầu về"
+       ]
+      }
+     },
+     {
+      "collocation": "fight for equality",
+      "collocationVi": "đấu tranh cho sự bình đẳng, đấu tranh vì bình đẳng",
+      "en": "They fight for equality at work.",
+      "vi": "Họ đấu tranh cho sự bình đẳng ở nơi làm việc.",
+      "grammar": {
+       "structure": "fight for equality",
+       "points": [
+        "fight không s",
+        "at work không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "racial equality",
+      "collocationVi": "bình đẳng chủng tộc, sự bình đẳng chủng tộc",
+      "en": "He marched for racial equality.",
+      "vi": "Ông ấy tuần hành vì bình đẳng chủng tộc.",
+      "grammar": {
+       "structure": "racial equality",
+       "points": [
+        "marched thêm ed",
+        "for là vì"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Equality là đối xử như nhau. Equity là công bằng theo nhu cầu."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "inequality",
+      "nuance": "cảnh chênh lệch",
+      "en": "Income inequality is rising.",
+      "vi": "Cảnh chênh lệch thu nhập đang tăng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy tin vào sự bình đẳng.",
+      "hint": "believe in, hiện tại đơn",
+      "sampleAnswer": "She believes in equality.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Luật hứa hẹn sự bình đẳng.",
+      "hint": "the law, promise, hiện tại đơn",
+      "sampleAnswer": "The law promises equality.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Sự bình đẳng bắt đầu ở nhà.",
+      "hint": "start at home, hiện tại đơn",
+      "sampleAnswer": "Equality starts at home.",
+      "alsoCorrect": [
+       "Equality begins at home."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "equal",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "bằng nhau, bình đẳng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

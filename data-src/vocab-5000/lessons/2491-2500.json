@@ -1,0 +1,1523 @@
+[
+ {
+  "id": 2491,
+  "word": "my",
+  "ipa": "ˈmaɪ",
+  "level": "A1",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “my”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "từ hạn định",
+    "meaningVi": "của tôi, của mình",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đứa trẻ ôm chặt gấu bông, tay chỉ vào ngực mình",
+     "prompt": "A child clutching a teddy, pointing to their own chest"
+    },
+    "examples": [
+     {
+      "collocation": "my own",
+      "collocationVi": "của riêng tôi, của chính tôi",
+      "en": "I want my own office.",
+      "vi": "Tôi muốn có văn phòng của riêng tôi.",
+      "grammar": {
+       "structure": "my own + danh từ",
+       "points": [
+        "want không s vì I",
+        "own nhấn mạnh"
+       ]
+      }
+     },
+     {
+      "collocation": "my friend",
+      "collocationVi": "bạn của tôi, bạn tôi",
+      "en": "This is my friend Leo.",
+      "vi": "Đây là Leo, bạn của tôi.",
+      "grammar": {
+       "structure": "my + danh từ",
+       "points": [
+        "this is để giới thiệu",
+        "my luôn đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "in my opinion",
+      "collocationVi": "theo ý kiến của tôi, theo tôi",
+      "en": "In my opinion, the first one was better.",
+      "vi": "Theo ý kiến của tôi, cái đầu tiên tốt hơn.",
+      "grammar": {
+       "structure": "in my opinion, + câu",
+       "points": [
+        "better là so sánh hơn",
+        "mở đầu câu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "My + danh từ, mine đứng một mình: my car, it's mine."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "your",
+      "nuance": "của bạn",
+      "en": "Is this your coat?",
+      "vi": "Áo khoác này của bạn à?"
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi rửa tay.",
+      "hint": "wash, hands, quá khứ",
+      "sampleAnswer": "I washed my hands.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Răng của tôi đau.",
+      "hint": "tooth, hurt, hiện tại đơn",
+      "sampleAnswer": "My tooth hurts.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đó là lỗi của tôi.",
+      "hint": "it's, fault",
+      "sampleAnswer": "It's my fault.",
+      "alsoCorrect": [
+       "That's my fault."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "mine",
+    "partOfSpeech": "đại từ",
+    "meaningVi": "của tôi"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2492,
+  "word": "name",
+  "ipa": "ˈneɪm",
+  "level": "A1",
+  "topics": [
+   "Ngoại hình"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “naym”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tên",
+    "register": "trung tính",
+    "image": {
+     "alt": "Miếng dán ngực áo có dòng chữ xin chào và ô viết tay",
+     "prompt": "A chest sticker with a hello line and handwritten blank"
+    },
+    "examples": [
+     {
+      "collocation": "what's your name",
+      "collocationVi": "bạn tên là gì, tên bạn là gì",
+      "en": "Hi, what's your name?",
+      "vi": "Chào bạn, bạn tên là gì?",
+      "grammar": {
+       "structure": "what's your name",
+       "points": [
+        "what's là what is",
+        "your + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "last name",
+      "collocationVi": "họ, tên họ",
+      "en": "How do you spell your last name?",
+      "vi": "Tên họ của bạn đánh vần thế nào?",
+      "grammar": {
+       "structure": "last name",
+       "points": [
+        "do you + V",
+        "first name là tên, last name là họ"
+       ]
+      }
+     },
+     {
+      "collocation": "remember names",
+      "collocationVi": "nhớ tên",
+      "en": "Teachers must remember names fast.",
+      "vi": "Giáo viên phải nhớ tên thật nhanh.",
+      "grammar": {
+       "structure": "remember names",
+       "points": [
+        "must + V",
+        "names số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Make a name for yourself là gây dựng tên tuổi."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tên của cô ấy là Rosa.",
+      "hint": "her, Rosa, hiện tại",
+      "sampleAnswer": "Her name is Rosa.",
+      "alsoCorrect": [
+       "Her name's Rosa."
+      ]
+     },
+     {
+      "promptVi": "Tôi quên mất tên anh ấy.",
+      "hint": "forget his, quá khứ",
+      "sampleAnswer": "I forgot his name.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ký tên của bạn ở đây.",
+      "hint": "sign your, here",
+      "sampleAnswer": "Sign your name here.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "đặt tên, gọi tên",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bố mẹ viết các lựa chọn lên bảng cạnh chiếc nôi",
+     "prompt": "Parents listing options on a board beside a crib"
+    },
+    "examples": [
+     {
+      "collocation": "named after",
+      "collocationVi": "được đặt tên theo, đặt theo tên",
+      "en": "He was named after his grandfather.",
+      "vi": "Anh ấy được đặt tên theo ông nội.",
+      "grammar": {
+       "structure": "be named after",
+       "points": [
+        "was + V3 là bị động",
+        "after là theo"
+       ]
+      }
+     },
+     {
+      "collocation": "name the baby",
+      "collocationVi": "đặt tên cho em bé, đặt tên cho bé",
+      "en": "What will you name the baby?",
+      "vi": "Bạn sẽ đặt tên cho em bé là gì?",
+      "grammar": {
+       "structure": "name + người",
+       "points": [
+        "will + V",
+        "what đứng đầu câu hỏi"
+       ]
+      }
+     },
+     {
+      "collocation": "name three",
+      "collocationVi": "kể tên ba, gọi tên ba",
+      "en": "Can you name three rivers in Texas?",
+      "vi": "Bạn kể tên ba con sông ở Texas được không?",
+      "grammar": {
+       "structure": "name + số + danh từ",
+       "points": [
+        "can you + V",
+        "rivers số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "You name it là cái gì cũng có: tacos, pizza, you name it."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "call",
+      "nuance": "gọi là",
+      "en": "They call him Ace.",
+      "vi": "Họ gọi anh ấy là Ace."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ đặt tên con chó là Pepper.",
+      "hint": "the dog Pepper, quá khứ",
+      "sampleAnswer": "They named the dog Pepper.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cảnh sát không nêu tên nghi phạm.",
+      "hint": "police, the suspect, phủ định, quá khứ",
+      "sampleAnswer": "Police didn't name the suspect.",
+      "alsoCorrect": [
+       "The police didn't name the suspect."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy đặt tên cửa hàng theo tên con gái.",
+      "hint": "the shop after her daughter, quá khứ",
+      "sampleAnswer": "She named the shop after her daughter.",
+      "alsoCorrect": [
+       "She named the store after her daughter."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "nameless",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "vô danh"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "names",
+   "named",
+   "naming"
+  ]
+ },
+ {
+  "id": 2493,
+  "word": "nut",
+  "ipa": "ˈnʌt",
+  "level": "A2",
+  "topics": [
+   "Ăn uống & nấu nướng",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “nut”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "hạt (hạt cứng)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Sóc ôm một viên vỏ nâu, quanh chân đầy vỏ vỡ",
+     "prompt": "A squirrel hugging a brown shell amid broken shells"
+    },
+    "examples": [
+     {
+      "collocation": "allergic to nuts",
+      "collocationVi": "dị ứng với hạt, dị ứng các loại hạt",
+      "en": "My son is allergic to nuts.",
+      "vi": "Con trai tôi bị dị ứng các loại hạt.",
+      "grammar": {
+       "structure": "allergic to nuts",
+       "points": [
+        "is + tính từ",
+        "nuts số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "handful of nuts",
+      "collocationVi": "một nắm hạt, nắm hạt",
+      "en": "A handful of nuts is a good snack.",
+      "vi": "Một nắm hạt là món ăn vặt tốt.",
+      "grammar": {
+       "structure": "a handful of nuts",
+       "points": [
+        "is vì a handful số ít",
+        "of + số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "crack a nut",
+      "collocationVi": "đập vỡ hạt, tách vỏ hạt",
+      "en": "Crows drop stones to crack a nut.",
+      "vi": "Quạ thả đá để đập vỡ hạt.",
+      "grammar": {
+       "structure": "crack a nut",
+       "points": [
+        "to V chỉ mục đích",
+        "drop không s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Nut là hạt vỏ cứng ăn được. Seed là hạt giống. Nut còn là đai ốc."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bánh này có hạt không?",
+      "hint": "does this cake, số nhiều",
+      "sampleAnswer": "Does this cake have nuts?",
+      "alsoCorrect": [
+       "Does this cake have nuts in it?"
+      ]
+     },
+     {
+      "promptVi": "Cô ấy rắc hạt lên món salad.",
+      "hint": "sprinkle, on the salad, số nhiều, quá khứ",
+      "sampleAnswer": "She sprinkled nuts on the salad.",
+      "alsoCorrect": [
+       "She sprinkled nuts over the salad."
+      ]
+     },
+     {
+      "promptVi": "Con sóc giấu một hạt.",
+      "hint": "the squirrel, hide a, quá khứ",
+      "sampleAnswer": "The squirrel hid a nut.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "phát điên, phát cuồng (vì quá vui hoặc quá bực)",
+    "register": "thân mật",
+    "image": {
+     "alt": "Khán đài bùng nổ, người nhảy cẫng, áo tung lên trời",
+     "prompt": "A grandstand erupting, fans leaping, shirts flying"
+    },
+    "examples": [
+     {
+      "collocation": "go nuts",
+      "collocationVi": "phát cuồng, phát điên lên",
+      "en": "The crowd went nuts.",
+      "vi": "Đám đông phát cuồng.",
+      "grammar": {
+       "structure": "go nuts",
+       "points": [
+        "went là quá khứ của go",
+        "luôn là nuts, có s"
+       ]
+      }
+     },
+     {
+      "collocation": "drive me nuts",
+      "collocationVi": "làm tôi phát điên, khiến tôi phát điên",
+      "en": "That beeping drives me nuts.",
+      "vi": "Tiếng kêu đó làm tôi phát điên.",
+      "grammar": {
+       "structure": "drive + người + nuts",
+       "points": [
+        "drives thêm s",
+        "me là tân ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "are you nuts",
+      "collocationVi": "bạn điên à, bạn có điên không",
+      "en": "Are you nuts? It's freezing out there!",
+      "vi": "Bạn điên à? Ngoài kia lạnh cóng!",
+      "grammar": {
+       "structure": "are you nuts",
+       "points": [
+        "are you + tính từ",
+        "câu cảm thán thân mật"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Rất thân mật. Go nuts! còn là cứ thoải mái đi."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "crazy",
+      "nuance": "loạn trí",
+      "en": "I'm going crazy in here.",
+      "vi": "Tôi sắp loạn trí ở trong này."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "sane",
+      "nuance": "tỉnh táo",
+      "en": "Running keeps me sane.",
+      "vi": "Chạy bộ giúp tôi tỉnh táo."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bố tôi sẽ phát điên lên.",
+      "hint": "my dad will go",
+      "sampleAnswer": "My dad will go nuts.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tiếng ồn làm cô ấy phát điên.",
+      "hint": "the noise, drive her, hiện tại tiếp diễn",
+      "sampleAnswer": "The noise is driving her nuts.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ý tưởng đó thật điên rồ.",
+      "hint": "that idea, hiện tại",
+      "sampleAnswer": "That idea is nuts.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "nuts"
+  ]
+ },
+ {
+  "id": 2494,
+  "word": "offer",
+  "ipa": "ˈɔfɝ",
+  "level": "A2",
+  "topics": [
+   "Giao tiếp & ý kiến",
+   "Mua sắm & tiền bạc",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “AW-fer”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "ngỏ ý, đưa cho",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người trên xe buýt đứng dậy chỉ ghế trống cho bà bầu",
+     "prompt": "A bus rider rising and gesturing a pregnant woman to a seat"
+    },
+    "examples": [
+     {
+      "collocation": "offered to help",
+      "collocationVi": "ngỏ ý giúp",
+      "en": "He offered to help us move.",
+      "vi": "Anh ấy ngỏ ý giúp chúng tôi chuyển nhà.",
+      "grammar": {
+       "structure": "offer to + V",
+       "points": [
+        "offered thêm ed",
+        "help + người + V"
+       ]
+      }
+     },
+     {
+      "collocation": "offered me",
+      "collocationVi": "đưa cho tôi, mời tôi",
+      "en": "She offered me a seat.",
+      "vi": "Cô ấy mời tôi ngồi vào ghế.",
+      "grammar": {
+       "structure": "offer + người + vật",
+       "points": [
+        "offered thêm ed",
+        "hai tân ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "offer advice",
+      "collocationVi": "đưa ra lời khuyên, cho lời khuyên",
+      "en": "Can I offer some advice?",
+      "vi": "Tôi đưa ra lời khuyên được không?",
+      "grammar": {
+       "structure": "offer advice",
+       "points": [
+        "can I + V xin phép",
+        "advice không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Offer to do là ngỏ ý mình làm. Suggest doing là gợi ý cùng làm."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "refuse",
+      "nuance": "từ chối",
+      "en": "She refused our help.",
+      "vi": "Cô ấy từ chối sự giúp đỡ của chúng tôi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Họ đưa cho tôi việc đó.",
+      "hint": "me the job, quá khứ",
+      "sampleAnswer": "They offered me the job.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi ngỏ ý trả tiền.",
+      "hint": "to pay, quá khứ",
+      "sampleAnswer": "We offered to pay.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cửa hàng có giao hàng miễn phí.",
+      "hint": "the store, free delivery, hiện tại đơn",
+      "sampleAnswer": "The store offers free delivery.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lời đề nghị, giá chào",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tờ giấy ghi con số lớn trượt qua mặt bàn",
+     "prompt": "A slip with a big number sliding across a table"
+    },
+    "examples": [
+     {
+      "collocation": "make an offer",
+      "collocationVi": "đưa ra lời đề nghị, trả giá",
+      "en": "We made an offer on the house.",
+      "vi": "Chúng tôi đã trả giá căn nhà.",
+      "grammar": {
+       "structure": "make an offer on",
+       "points": [
+        "made là quá khứ của make",
+        "on + thứ muốn mua"
+       ]
+      }
+     },
+     {
+      "collocation": "job offer",
+      "collocationVi": "lời đề nghị việc làm, lời mời làm việc",
+      "en": "I got two job offers today.",
+      "vi": "Hôm nay tôi nhận được hai lời mời làm việc.",
+      "grammar": {
+       "structure": "a job offer",
+       "points": [
+        "got là quá khứ của get",
+        "offers số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "turn down an offer",
+      "collocationVi": "từ chối lời đề nghị, từ chối một lời đề nghị",
+      "en": "She turned down their offer.",
+      "vi": "Cô ấy từ chối lời đề nghị của họ.",
+      "grammar": {
+       "structure": "turn down + offer",
+       "points": [
+        "turned thêm ed",
+        "their + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "An offer you can't refuse là câu nổi tiếng trong phim The Godfather."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "proposal",
+      "nuance": "bản đề xuất",
+      "en": "They rejected the proposal.",
+      "vi": "Họ bác bản đề xuất."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đó là lời đề nghị cuối cùng của tôi.",
+      "hint": "that's my final",
+      "sampleAnswer": "That's my final offer.",
+      "alsoCorrect": [
+       "That's my last offer."
+      ]
+     },
+     {
+      "promptVi": "Cảm ơn lời đề nghị của bạn.",
+      "hint": "thanks for the",
+      "sampleAnswer": "Thanks for the offer.",
+      "alsoCorrect": [
+       "Thank you for the offer."
+      ]
+     },
+     {
+      "promptVi": "Lời đề nghị hết hạn lúc nửa đêm.",
+      "hint": "the, expire at midnight, hiện tại đơn",
+      "sampleAnswer": "The offer expires at midnight.",
+      "alsoCorrect": [
+       "The offer ends at midnight."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "offering",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vật dâng, thứ được đưa ra"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "offers",
+   "offered",
+   "offering"
+  ]
+ },
+ {
+  "id": 2495,
+  "word": "production",
+  "ipa": "prəˈdʌkʃən",
+  "level": "B1",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “pruh-DUK-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "khâu sản xuất, vở diễn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hậu trường sân khấu, thợ kéo phông, diễn viên chờ",
+     "prompt": "A backstage with crew hauling a backdrop, actors waiting"
+    },
+    "examples": [
+     {
+      "collocation": "school production",
+      "collocationVi": "vở diễn của trường",
+      "en": "She starred in the school production of Annie.",
+      "vi": "Cô ấy đóng chính trong vở diễn Annie của trường.",
+      "grammar": {
+       "structure": "a production of + tên vở",
+       "points": [
+        "starred gấp đôi r",
+        "star in là đóng chính"
+       ]
+      }
+     },
+     {
+      "collocation": "in production",
+      "collocationVi": "đang trong khâu sản xuất, đang sản xuất",
+      "en": "The sequel is already in production.",
+      "vi": "Phần tiếp theo đang trong khâu sản xuất rồi.",
+      "grammar": {
+       "structure": "in production",
+       "points": [
+        "is + in",
+        "không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "production crew",
+      "collocationVi": "đoàn làm phim, nhóm lo khâu sản xuất",
+      "en": "The production crew worked all weekend.",
+      "vi": "Đoàn làm phim làm việc cả cuối tuần.",
+      "grammar": {
+       "structure": "the production crew",
+       "points": [
+        "worked thêm ed",
+        "all weekend không có on"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Make a production out of it là làm quá, làm rùm beng."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Khâu sản xuất bắt đầu vào mùa thu.",
+      "hint": "start in the fall, hiện tại đơn",
+      "sampleAnswer": "Production starts in the fall.",
+      "alsoCorrect": [
+       "Production begins in the fall."
+      ]
+     },
+     {
+      "promptVi": "Đó là một vở diễn lớn.",
+      "hint": "it, a huge, quá khứ",
+      "sampleAnswer": "It was a huge production.",
+      "alsoCorrect": [
+       "It was a big production."
+      ]
+     },
+     {
+      "promptVi": "Họ dừng khâu sản xuất phim.",
+      "hint": "stop, on the film, quá khứ",
+      "sampleAnswer": "They stopped production on the film.",
+      "alsoCorrect": [
+       "They halted production on the film."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự sản xuất, sản lượng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Dây chuyền nhà máy đầy chai giống nhau chạy đều",
+     "prompt": "A factory line of identical bottles gliding by"
+    },
+    "examples": [
+     {
+      "collocation": "mass production",
+      "collocationVi": "sản xuất hàng loạt, sự sản xuất hàng loạt",
+      "en": "Mass production keeps prices low.",
+      "vi": "Sản xuất hàng loạt giữ giá thấp.",
+      "grammar": {
+       "structure": "mass production",
+       "points": [
+        "keep + danh từ + tính từ",
+        "không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "increase production",
+      "collocationVi": "tăng sản lượng, tăng sản xuất",
+      "en": "The farm wants to increase production.",
+      "vi": "Nông trại muốn tăng sản lượng.",
+      "grammar": {
+       "structure": "increase production",
+       "points": [
+        "wants to + V",
+        "không có the khi nói chung"
+       ]
+      }
+     },
+     {
+      "collocation": "food production",
+      "collocationVi": "sản xuất thực phẩm, sự sản xuất lương thực",
+      "en": "Food production uses a lot of water.",
+      "vi": "Sản xuất thực phẩm dùng rất nhiều nước.",
+      "grammar": {
+       "structure": "food production",
+       "points": [
+        "uses thêm s",
+        "a lot of + không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Product là sản phẩm, production là việc làm ra nó."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "output",
+      "nuance": "số lượng làm ra",
+      "en": "Output fell in March.",
+      "vi": "Số lượng làm ra giảm trong tháng Ba."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "consumption",
+      "nuance": "việc tiêu dùng",
+      "en": "Consumption fell last year.",
+      "vi": "Việc tiêu dùng giảm năm ngoái."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Sản lượng dầu giảm.",
+      "hint": "oil, drop, quá khứ",
+      "sampleAnswer": "Oil production dropped.",
+      "alsoCorrect": [
+       "Oil production fell."
+      ]
+     },
+     {
+      "promptVi": "Nhà máy ngừng sản xuất hôm thứ Ba.",
+      "hint": "the factory, stop, on Tuesday, quá khứ",
+      "sampleAnswer": "The factory stopped production on Tuesday.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chi phí sản xuất cao.",
+      "hint": "costs, high, hiện tại",
+      "sampleAnswer": "Production costs are high.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "productive",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "năng suất"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "productions"
+  ]
+ },
+ {
+  "id": 2496,
+  "word": "profession",
+  "ipa": "prəˈfɛʃən",
+  "level": "B1",
+  "topics": [
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “pruh-FESH-un”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nghề, nghề nghiệp",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Dãy áo treo: áo blouse, áo choàng thẩm phán, mũ bếp",
+     "prompt": "A coat rack of lab coat, judge's robe and chef's hat"
+    },
+    "examples": [
+     {
+      "collocation": "medical profession",
+      "collocationVi": "nghề y, ngành y",
+      "en": "Three of my cousins are in the medical profession.",
+      "vi": "Ba người anh em họ của tôi làm nghề y.",
+      "grammar": {
+       "structure": "the medical profession",
+       "points": [
+        "are vì số nhiều",
+        "be in the + nghề"
+       ]
+      }
+     },
+     {
+      "collocation": "teaching profession",
+      "collocationVi": "nghề dạy học, nghề giáo",
+      "en": "Many people leave the teaching profession.",
+      "vi": "Nhiều người bỏ nghề dạy học.",
+      "grammar": {
+       "structure": "the teaching profession",
+       "points": [
+        "leave không s",
+        "the + tên nghề + profession"
+       ]
+      }
+     },
+     {
+      "collocation": "by profession",
+      "collocationVi": "làm nghề, về nghề nghiệp",
+      "en": "He's a lawyer by profession.",
+      "vi": "Anh ấy làm nghề luật sư.",
+      "grammar": {
+       "structure": "a + nghề + by profession",
+       "points": [
+        "he's là he is",
+        "đứng cuối câu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Profession cần học hành, bằng cấp. Job là việc làm nói chung."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "career",
+      "nuance": "sự nghiệp",
+      "en": "Her career took off.",
+      "vi": "Sự nghiệp của cô ấy cất cánh."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đó là một nghề khó.",
+      "hint": "it, a tough, hiện tại",
+      "sampleAnswer": "It's a tough profession.",
+      "alsoCorrect": [
+       "It's a hard profession."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy đổi nghề ở tuổi năm mươi.",
+      "hint": "change, số nhiều, at fifty, quá khứ",
+      "sampleAnswer": "She changed professions at fifty.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nghề của bạn là gì?",
+      "hint": "what's your",
+      "sampleAnswer": "What's your profession?",
+      "alsoCorrect": [
+       "What is your profession?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "professional",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "chuyên nghiệp"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "professions"
+  ]
+ },
+ {
+  "id": 2497,
+  "word": "flame",
+  "ipa": "ˈfleɪm",
+  "level": "B2",
+  "topics": [
+   "Thiên nhiên & thời tiết"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “flaym”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ngọn lửa",
+    "register": "trung tính",
+    "image": {
+     "alt": "Que diêm vừa bùng cháy trong bóng tối",
+     "prompt": "A match just flaring in the dark"
+    },
+    "examples": [
+     {
+      "collocation": "candle flame",
+      "collocationVi": "ngọn lửa nến",
+      "en": "The candle flame flickered.",
+      "vi": "Ngọn lửa nến chập chờn.",
+      "grammar": {
+       "structure": "a candle flame",
+       "points": [
+        "flickered thêm ed",
+        "danh từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "in flames",
+      "collocationVi": "chìm trong ngọn lửa, bốc cháy",
+      "en": "The barn was in flames.",
+      "vi": "Nhà kho chìm trong ngọn lửa.",
+      "grammar": {
+       "structure": "in flames",
+       "points": [
+        "was + in flames",
+        "flames số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "open flame",
+      "collocationVi": "ngọn lửa trần",
+      "en": "Keep it away from an open flame.",
+      "vi": "Để nó tránh xa ngọn lửa trần.",
+      "grammar": {
+       "structure": "an open flame",
+       "points": [
+        "keep A away from B",
+        "hay thấy trên nhãn cảnh báo"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "An old flame là người yêu cũ. Go up in flames là tan thành mây khói."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "blaze",
+      "nuance": "đám cháy lớn",
+      "en": "Crews fought the blaze all night.",
+      "vi": "Các đội chữa đám cháy lớn suốt đêm."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Ngọn lửa màu xanh.",
+      "hint": "the, blue, quá khứ",
+      "sampleAnswer": "The flame was blue.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ dập tắt ngọn lửa bằng cát.",
+      "hint": "put out the, with sand, số nhiều, quá khứ",
+      "sampleAnswer": "They put out the flames with sand.",
+      "alsoCorrect": [
+       "They put the flames out with sand."
+      ]
+     },
+     {
+      "promptVi": "Vặn nhỏ lửa xuống.",
+      "hint": "lower the",
+      "sampleAnswer": "Lower the flame.",
+      "alsoCorrect": [
+       "Turn down the flame."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "flammable",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "dễ cháy"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "flames"
+  ]
+ },
+ {
+  "id": 2498,
+  "word": "float",
+  "ipa": "ˈfloʊt",
+  "level": "B2",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “floht”, vần với boat."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "nổi, trôi lơ lửng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người nằm ngửa trên mặt hồ phẳng lặng, mắt nhắm",
+     "prompt": "A person lying back on a glassy lake, eyes closed"
+    },
+    "examples": [
+     {
+      "collocation": "float on",
+      "collocationVi": "nổi trên, trôi trên",
+      "en": "Oil floats on water.",
+      "vi": "Dầu nổi trên nước.",
+      "grammar": {
+       "structure": "float on + danh từ",
+       "points": [
+        "floats thêm s",
+        "sự thật chung dùng hiện tại đơn"
+       ]
+      }
+     },
+     {
+      "collocation": "floated away",
+      "collocationVi": "trôi đi mất, trôi mất",
+      "en": "Her balloon floated away.",
+      "vi": "Quả bóng bay của cô bé trôi đi mất.",
+      "grammar": {
+       "structure": "float away",
+       "points": [
+        "floated thêm ed",
+        "away là đi xa"
+       ]
+      }
+     },
+     {
+      "collocation": "float down",
+      "collocationVi": "trôi xuôi, trôi xuống",
+      "en": "We floated down the river on tubes.",
+      "vi": "Chúng tôi ngồi phao trôi xuôi dòng sông.",
+      "grammar": {
+       "structure": "float down + danh từ",
+       "points": [
+        "floated thêm ed",
+        "on tubes là trên phao"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Whatever floats your boat là bạn thích sao cũng được."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "sink",
+      "nuance": "chìm",
+      "en": "The toy sank fast.",
+      "vi": "Món đồ chơi chìm nhanh."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Khúc gỗ nổi.",
+      "hint": "the log, hiện tại đơn",
+      "sampleAnswer": "The log floats.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Những đám mây trôi lơ lửng qua.",
+      "hint": "clouds, by, quá khứ",
+      "sampleAnswer": "Clouds floated by.",
+      "alsoCorrect": [
+       "The clouds floated by."
+      ]
+     },
+     {
+      "promptVi": "Con vịt cao su đang nổi trong bồn tắm.",
+      "hint": "the rubber duck, in the tub, hiện tại tiếp diễn",
+      "sampleAnswer": "The rubber duck is floating in the tub.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "floats",
+   "floated",
+   "floating"
+  ]
+ },
+ {
+  "id": 2499,
+  "word": "excess",
+  "ipa": "ˈɛksɛs",
+  "level": "C1",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Danh từ nhấn âm hai: “ik-SESS”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lượng dư thừa",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ly đầy tràn, nước chảy xuống khăn trải bàn",
+     "prompt": "An overfilled glass spilling onto a tablecloth"
+    },
+    "examples": [
+     {
+      "collocation": "excess of",
+      "collocationVi": "lượng dư thừa, quá nhiều",
+      "en": "An excess of sugar is bad for you.",
+      "vi": "Quá nhiều đường không tốt cho bạn.",
+      "grammar": {
+       "structure": "an excess of + danh từ",
+       "points": [
+        "is vì an excess số ít",
+        "an trước nguyên âm"
+       ]
+      }
+     },
+     {
+      "collocation": "in excess of",
+      "collocationVi": "vượt quá, hơn mức",
+      "en": "Speeds in excess of a hundred were recorded.",
+      "vi": "Người ta ghi nhận tốc độ vượt quá một trăm.",
+      "grammar": {
+       "structure": "in excess of + số",
+       "points": [
+        "were recorded là bị động",
+        "trang trọng hơn more than"
+       ]
+      }
+     },
+     {
+      "collocation": "wipe off the excess",
+      "collocationVi": "lau phần dư thừa, lau chỗ thừa",
+      "en": "Apply the oil and wipe off the excess.",
+      "vi": "Thoa dầu rồi lau phần dư thừa.",
+      "grammar": {
+       "structure": "the excess",
+       "points": [
+        "câu mệnh lệnh",
+        "the excess là phần thừa"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Trước danh từ là tính từ: excess baggage là hành lý quá cân. Excessive là quá đáng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "surplus",
+      "nuance": "phần thặng dư",
+      "en": "The city has a budget surplus.",
+      "vi": "Thành phố có phần thặng dư ngân sách."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "lack",
+      "nuance": "tình trạng thiếu",
+      "en": "The lack of sleep hurts.",
+      "vi": "Tình trạng thiếu ngủ gây hại."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cắt bỏ phần thừa đi.",
+      "hint": "trim off the",
+      "sampleAnswer": "Trim off the excess.",
+      "alsoCorrect": [
+       "Trim the excess off."
+      ]
+     },
+     {
+      "promptVi": "Có một lượng dư thừa hàng.",
+      "hint": "there's an, of stock",
+      "sampleAnswer": "There's an excess of stock.",
+      "alsoCorrect": [
+       "There is an excess of stock."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy đổ phần thừa đi.",
+      "hint": "pour off the, quá khứ",
+      "sampleAnswer": "She poured off the excess.",
+      "alsoCorrect": [
+       "She poured the excess off."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "excessive",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "quá mức"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2500,
+  "word": "exclusion",
+  "ipa": "ɪksˈkluːʒən",
+  "level": "C1",
+  "topics": [
+   "Chính trị & xã hội"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ik-SKLOO-zhun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự loại ra, gạt ra ngoài",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Vòng người nắm tay kín, một người đứng ngoài nhìn vào",
+     "prompt": "A closed ring of joined hands, one person outside looking in"
+    },
+    "examples": [
+     {
+      "collocation": "exclusion from",
+      "collocationVi": "sự loại khỏi, việc bị loại ra khỏi",
+      "en": "His exclusion from the team shocked fans.",
+      "vi": "Việc anh ấy bị loại ra khỏi đội làm người hâm mộ sốc.",
+      "grammar": {
+       "structure": "exclusion from + danh từ",
+       "points": [
+        "shocked thêm ed",
+        "his + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "social exclusion",
+      "collocationVi": "sự gạt ra ngoài xã hội, sự cô lập về mặt xã hội",
+      "en": "Poverty often leads to social exclusion.",
+      "vi": "Nghèo đói thường dẫn tới sự gạt ra ngoài xã hội.",
+      "grammar": {
+       "structure": "social exclusion",
+       "points": [
+        "leads thêm s",
+        "lead to + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "to the exclusion of",
+      "collocationVi": "tới mức gạt hết, tới mức loại bỏ",
+      "en": "He works to the exclusion of everything else.",
+      "vi": "Anh ấy làm việc tới mức gạt hết mọi thứ khác.",
+      "grammar": {
+       "structure": "to the exclusion of + danh từ",
+       "points": [
+        "works thêm s",
+        "everything else là mọi thứ khác"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Trong bảo hiểm, exclusions là những trường hợp không được chi trả."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "inclusion",
+      "nuance": "sự có mặt",
+      "en": "Her inclusion in the cast was a surprise.",
+      "vi": "Sự có mặt của cô ấy trong dàn diễn viên là điều bất ngờ."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Họ phản đối việc loại phụ nữ ra.",
+      "hint": "protest the, of women, quá khứ",
+      "sampleAnswer": "They protested the exclusion of women.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đọc phần loại trừ trước khi ký.",
+      "hint": "read the, số nhiều, before you sign",
+      "sampleAnswer": "Read the exclusions before you sign.",
+      "alsoCorrect": [
+       "Read the exclusions before signing."
+      ]
+     },
+     {
+      "promptVi": "Sự gạt ra ngoài gây tổn thương.",
+      "hint": "hurt, hiện tại đơn",
+      "sampleAnswer": "Exclusion hurts.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "exclude",
+    "partOfSpeech": "động từ",
+    "meaningVi": "loại trừ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "exclusions"
+  ]
+ }
+]

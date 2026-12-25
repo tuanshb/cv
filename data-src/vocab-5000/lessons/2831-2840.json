@@ -1,0 +1,1916 @@
+[
+ {
+  "id": 2831,
+  "word": "past",
+  "ipa": "ˈpæst",
+  "level": "A1",
+  "topics": [
+   "Từ khái niệm chung",
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Đọc giống passed: “past”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "quá khứ, chuyện cũ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cuốn sổ ảnh phủ bụi mở ra ảnh đen trắng",
+     "prompt": "A dusty photo binder open to black-and-white pictures"
+    },
+    "examples": [
+     {
+      "collocation": "in the past",
+      "collocationVi": "trong quá khứ, hồi trước",
+      "en": "In the past, letters took weeks.",
+      "vi": "Hồi trước, thư mất hàng tuần mới tới.",
+      "grammar": {
+       "structure": "in the past",
+       "points": [
+        "took là quá khứ của take",
+        "luôn có the"
+       ]
+      }
+     },
+     {
+      "collocation": "leave it in the past",
+      "collocationVi": "bỏ lại quá khứ, để nó là chuyện cũ",
+      "en": "Let's leave it in the past.",
+      "vi": "Hãy để nó là chuyện cũ đi.",
+      "grammar": {
+       "structure": "leave + danh từ + in the past",
+       "points": [
+        "let's + V",
+        "in the past"
+       ]
+      }
+     },
+     {
+      "collocation": "his past",
+      "collocationVi": "quá khứ của anh ấy, chuyện cũ của anh ấy",
+      "en": "He never talks about his past.",
+      "vi": "Anh ấy không bao giờ nói về quá khứ của mình.",
+      "grammar": {
+       "structure": "sở hữu + past",
+       "points": [
+        "talks thêm s",
+        "never đứng trước động từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Past là quá khứ, qua. Passed là quá khứ của pass."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "future",
+      "nuance": "tương lai",
+      "en": "The future looks bright.",
+      "vi": "Tương lai có vẻ sáng sủa."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bạn không thể thay đổi quá khứ.",
+      "hint": "can't change the",
+      "sampleAnswer": "You can't change the past.",
+      "alsoCorrect": [
+       "You cannot change the past."
+      ]
+     },
+     {
+      "promptVi": "Quá khứ là quá khứ.",
+      "hint": "the, hiện tại",
+      "sampleAnswer": "The past is the past.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy có một quá khứ bí mật.",
+      "hint": "have a secret, hiện tại đơn",
+      "sampleAnswer": "She has a secret past.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "qua, vừa qua",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tờ lịch có bảy ô đã gạch chéo, mũi tên quay lui",
+     "prompt": "A calendar with seven crossed-off boxes and a backward arrow"
+    },
+    "examples": [
+     {
+      "collocation": "past few days",
+      "collocationVi": "mấy ngày qua, vài ngày vừa qua",
+      "en": "It has rained for the past few days.",
+      "vi": "Trời đã mưa mấy ngày qua.",
+      "grammar": {
+       "structure": "the past few + số nhiều",
+       "points": [
+        "has + V3",
+        "for the past few days"
+       ]
+      }
+     },
+     {
+      "collocation": "past year",
+      "collocationVi": "năm qua, năm vừa qua",
+      "en": "I've grown a lot in the past year.",
+      "vi": "Năm qua tôi đã trưởng thành nhiều.",
+      "grammar": {
+       "structure": "the past year",
+       "points": [
+        "I've + V3",
+        "in the past year"
+       ]
+      }
+     },
+     {
+      "collocation": "past experience",
+      "collocationVi": "kinh nghiệm đã qua, kinh nghiệm trước đây",
+      "en": "I know from past experience.",
+      "vi": "Tôi biết nhờ kinh nghiệm đã qua.",
+      "grammar": {
+       "structure": "past experience",
+       "points": [
+        "know không s vì I",
+        "from + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "The past week là bảy ngày vừa rồi, last week là tuần trước trong lịch."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "previous",
+      "nuance": "trước đó",
+      "en": "Check the previous page.",
+      "vi": "Xem trang trước đó."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tháng vừa qua rất bận.",
+      "hint": "the, month, busy, quá khứ",
+      "sampleAnswer": "The past month was busy.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi sống ở đây sáu năm qua.",
+      "hint": "have lived here for the, six years",
+      "sampleAnswer": "We have lived here for the past six years.",
+      "alsoCorrect": [
+       "We've lived here for the past six years."
+      ]
+     },
+     {
+      "promptVi": "Tuần vừa qua thật khó khăn.",
+      "hint": "the, week, hard, quá khứ",
+      "sampleAnswer": "The past week was hard.",
+      "alsoCorrect": [
+       "The past week was tough."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "giới từ",
+    "meaningVi": "ngang qua, vượt qua",
+    "register": "trung tính",
+    "image": {
+     "alt": "Xe đạp lướt ngang tiệm bánh, mùi thơm bay theo",
+     "prompt": "A cyclist gliding by a bakery trailing aromas"
+    },
+    "examples": [
+     {
+      "collocation": "walk past",
+      "collocationVi": "đi ngang qua",
+      "en": "I walk past the bakery every day.",
+      "vi": "Ngày nào tôi cũng đi ngang qua tiệm bánh.",
+      "grammar": {
+       "structure": "walk past + danh từ",
+       "points": [
+        "walk không s vì I",
+        "past + nơi"
+       ]
+      }
+     },
+     {
+      "collocation": "drove past",
+      "collocationVi": "lái xe ngang qua, chạy ngang qua",
+      "en": "We drove past your old house.",
+      "vi": "Chúng tôi lái xe ngang qua nhà cũ của bạn.",
+      "grammar": {
+       "structure": "drive past + danh từ",
+       "points": [
+        "drove là quá khứ của drive",
+        "your + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "half past",
+      "collocationVi": "hơn nửa tiếng, rưỡi, vượt qua nửa tiếng",
+      "en": "It's half past nine.",
+      "vi": "Bây giờ là chín giờ rưỡi.",
+      "grammar": {
+       "structure": "half past + giờ",
+       "points": [
+        "it's là it is",
+        "half past nine là 9:30"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Past my bedtime là quá giờ đi ngủ của tôi."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "by",
+      "nuance": "sát bên",
+      "en": "She walked by me.",
+      "vi": "Cô ấy đi sát bên tôi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Một con nai chạy ngang qua xe chúng tôi.",
+      "hint": "a deer, run, our car, quá khứ",
+      "sampleAnswer": "A deer ran past our car.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đi vượt qua đèn giao thông rồi rẽ trái.",
+      "hint": "go, the light and turn left",
+      "sampleAnswer": "Go past the light and turn left.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đã quá nửa đêm rồi.",
+      "hint": "it's, midnight",
+      "sampleAnswer": "It's past midnight.",
+      "alsoCorrect": [
+       "It is past midnight."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2832,
+  "word": "pen",
+  "ipa": "ˈpɛn",
+  "level": "A1",
+  "topics": [
+   "Học tập & trường lớp",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “pen”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bút (bút bi, bút mực)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ngòi mực xanh kéo nét chữ ký lên giấy",
+     "prompt": "A blue ballpoint tracing a signature on paper"
+    },
+    "examples": [
+     {
+      "collocation": "borrow a pen",
+      "collocationVi": "mượn bút, mượn cây bút",
+      "en": "Can I borrow a pen?",
+      "vi": "Tôi mượn cây bút được không?",
+      "grammar": {
+       "structure": "borrow a pen",
+       "points": [
+        "can I + V",
+        "a + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "red pen",
+      "collocationVi": "bút đỏ, cây bút đỏ",
+      "en": "My teacher loves her red pen.",
+      "vi": "Cô giáo tôi rất thích cây bút đỏ của mình.",
+      "grammar": {
+       "structure": "a red pen",
+       "points": [
+        "loves thêm s",
+        "her + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "pen ran out",
+      "collocationVi": "bút hết mực, bút cạn mực",
+      "en": "My pen ran out during the exam.",
+      "vi": "Bút của tôi hết mực giữa giờ thi.",
+      "grammar": {
+       "structure": "pen + run out",
+       "points": [
+        "ran là quá khứ của run",
+        "during + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Pen pal là bạn qua thư. Pen còn là chuồng nhốt vật nuôi."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cây bút này không viết được.",
+      "hint": "this, write, phủ định, hiện tại đơn",
+      "sampleAnswer": "This pen doesn't write.",
+      "alsoCorrect": [
+       "This pen won't write."
+      ]
+     },
+     {
+      "promptVi": "Viết bằng bút, không phải bút chì.",
+      "hint": "write in, not pencil",
+      "sampleAnswer": "Write in pen, not pencil.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi luôn làm mất bút.",
+      "hint": "always lose my, số nhiều, hiện tại đơn",
+      "sampleAnswer": "I always lose my pens.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "pens"
+  ]
+ },
+ {
+  "id": 2833,
+  "word": "public",
+  "ipa": "ˈpʌblɪk",
+  "level": "A2",
+  "topics": [
+   "Chính trị & xã hội",
+   "Thành phố & nơi chốn"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “PUB-lik”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "công cộng, công khai",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ghế đá, vòi nước uống, trạm xe buýt trên quảng trường",
+     "prompt": "A bench, drinking fountain and bus stop on a plaza"
+    },
+    "examples": [
+     {
+      "collocation": "public library",
+      "collocationVi": "thư viện công cộng",
+      "en": "The public library lends out movies too.",
+      "vi": "Thư viện công cộng cũng cho mượn phim.",
+      "grammar": {
+       "structure": "the public library",
+       "points": [
+        "lends thêm s",
+        "too ở cuối câu"
+       ]
+      }
+     },
+     {
+      "collocation": "public transportation",
+      "collocationVi": "phương tiện công cộng, giao thông công cộng",
+      "en": "I take public transportation to work.",
+      "vi": "Tôi đi làm bằng phương tiện công cộng.",
+      "grammar": {
+       "structure": "public transportation",
+       "points": [
+        "take không s vì I",
+        "không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "make it public",
+      "collocationVi": "công khai nó, đưa ra công khai",
+      "en": "They decided to make the report public.",
+      "vi": "Họ quyết định công khai bản báo cáo.",
+      "grammar": {
+       "structure": "make + danh từ + public",
+       "points": [
+        "decided thêm d",
+        "public đứng sau danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Ở Mỹ, public school là trường công, miễn phí."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "private",
+      "nuance": "riêng tư",
+      "en": "Keep it private, please.",
+      "vi": "Xin giữ riêng tư chuyện này."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đây là một bãi biển công cộng.",
+      "hint": "this is a, beach",
+      "sampleAnswer": "This is a public beach.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hồ sơ là công khai.",
+      "hint": "the records, hiện tại",
+      "sampleAnswer": "The records are public.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nhà vệ sinh công cộng đóng cửa.",
+      "hint": "the, restroom, closed, hiện tại",
+      "sampleAnswer": "The public restroom is closed.",
+      "alsoCorrect": [
+       "The public bathroom is closed."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "công chúng, người dân",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đám đông đủ lứa tuổi trước tòa thị chính mở cửa",
+     "prompt": "A crowd of all ages before an open city hall"
+    },
+    "examples": [
+     {
+      "collocation": "open to the public",
+      "collocationVi": "mở cửa cho công chúng",
+      "en": "The garden is open to the public.",
+      "vi": "Khu vườn mở cửa cho công chúng.",
+      "grammar": {
+       "structure": "open to the public",
+       "points": [
+        "is + tính từ",
+        "luôn có the"
+       ]
+      }
+     },
+     {
+      "collocation": "in public",
+      "collocationVi": "trước công chúng, nơi đông người",
+      "en": "He hates singing in public.",
+      "vi": "Anh ấy ghét hát trước công chúng.",
+      "grammar": {
+       "structure": "in public",
+       "points": [
+        "hates thêm s",
+        "in public không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "general public",
+      "collocationVi": "người dân nói chung, công chúng rộng rãi",
+      "en": "The general public has a right to know.",
+      "vi": "Người dân nói chung có quyền được biết.",
+      "grammar": {
+       "structure": "the general public",
+       "points": [
+        "has đi với số ít",
+        "a right to + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "The public có the, in public không có the."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Công chúng yêu mến cô ấy.",
+      "hint": "the, love her, hiện tại đơn",
+      "sampleAnswer": "The public loves her.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ cãi nhau nơi công cộng.",
+      "hint": "fight in, quá khứ",
+      "sampleAnswer": "They fought in public.",
+      "alsoCorrect": [
+       "They argued in public."
+      ]
+     },
+     {
+      "promptVi": "Người dân đã đặt câu hỏi.",
+      "hint": "the, ask questions, quá khứ",
+      "sampleAnswer": "The public asked questions.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "publicly",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "công khai"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2834,
+  "word": "publish",
+  "ipa": "ˈpʌblɪʃ",
+  "level": "A2",
+  "topics": [
+   "Tin tức & truyền thông",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “PUB-lish”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "xuất bản, đăng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Máy in nhả sách mới, thùng sách dán nhãn gửi đi",
+     "prompt": "A press turning out new books, boxed and labeled for shipping"
+    },
+    "examples": [
+     {
+      "collocation": "publish a book",
+      "collocationVi": "xuất bản sách, xuất bản một cuốn sách",
+      "en": "He published his first book at 60.",
+      "vi": "Ông ấy xuất bản cuốn sách đầu tay ở tuổi 60.",
+      "grammar": {
+       "structure": "publish a book",
+       "points": [
+        "published thêm ed",
+        "at + tuổi"
+       ]
+      }
+     },
+     {
+      "collocation": "published in",
+      "collocationVi": "được đăng trên, đăng trên",
+      "en": "Her photo was published in a magazine.",
+      "vi": "Ảnh của cô ấy được đăng trên một tạp chí.",
+      "grammar": {
+       "structure": "be published in",
+       "points": [
+        "was + V3 là bị động",
+        "in + tạp chí"
+       ]
+      }
+     },
+     {
+      "collocation": "publish the results",
+      "collocationVi": "công bố, đăng kết quả",
+      "en": "They'll publish the results on Friday.",
+      "vi": "Thứ Sáu họ sẽ đăng kết quả.",
+      "grammar": {
+       "structure": "publish the results",
+       "points": [
+        "they'll là they will",
+        "on + thứ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Self-publish là tự xuất bản sách của mình."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tờ báo đăng lá thư của tôi.",
+      "hint": "the paper, my letter, quá khứ",
+      "sampleAnswer": "The paper published my letter.",
+      "alsoCorrect": [
+       "The newspaper published my letter."
+      ]
+     },
+     {
+      "promptVi": "Họ xuất bản sách thiếu nhi.",
+      "hint": "children's books, hiện tại đơn",
+      "sampleAnswer": "They publish children's books.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bài báo chưa được đăng.",
+      "hint": "the article, bị động, phủ định, quá khứ",
+      "sampleAnswer": "The article wasn't published.",
+      "alsoCorrect": [
+       "The article was not published."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "publisher",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nhà xuất bản"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "publishes",
+   "published",
+   "publishing"
+  ]
+ },
+ {
+  "id": 2835,
+  "word": "setting",
+  "ipa": "ˈsɛtɪŋ",
+  "level": "B1",
+  "topics": [
+   "Công nghệ & internet",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “SET-ing”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bối cảnh, khung cảnh",
+    "register": "trung tính",
+    "image": {
+     "alt": "Trang truyện dựng thành thị trấn ven biển sương mù",
+     "prompt": "A book page popping up into a foggy seaside town"
+    },
+    "examples": [
+     {
+      "collocation": "beautiful setting",
+      "collocationVi": "khung cảnh đẹp",
+      "en": "It's a beautiful setting for a wedding.",
+      "vi": "Đó là một khung cảnh đẹp để làm đám cưới.",
+      "grammar": {
+       "structure": "a beautiful setting for",
+       "points": [
+        "it's là it is",
+        "for + sự kiện"
+       ]
+      }
+     },
+     {
+      "collocation": "setting of the story",
+      "collocationVi": "bối cảnh câu chuyện, bối cảnh truyện",
+      "en": "The setting of the story is 1920s Harlem.",
+      "vi": "Bối cảnh câu chuyện là Harlem thập niên 1920.",
+      "grammar": {
+       "structure": "the setting of",
+       "points": [
+        "is + nơi chốn, thời gian",
+        "the + danh từ + of"
+       ]
+      }
+     },
+     {
+      "collocation": "office setting",
+      "collocationVi": "môi trường văn phòng, bối cảnh văn phòng",
+      "en": "That joke won't work in an office setting.",
+      "vi": "Câu đùa đó không hợp trong bối cảnh văn phòng.",
+      "grammar": {
+       "structure": "in an office setting",
+       "points": [
+        "won't là will not",
+        "an trước nguyên âm"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Place setting là bộ dao nĩa, đĩa cho một người trên bàn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "scenery",
+      "nuance": "phong cảnh",
+      "en": "The scenery is amazing.",
+      "vi": "Phong cảnh thật tuyệt vời."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bối cảnh là một hòn đảo nhỏ.",
+      "hint": "the, a small island, hiện tại",
+      "sampleAnswer": "The setting is a small island.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nhà văn miêu tả bối cảnh rất hay.",
+      "hint": "the writer, describe the, well, hiện tại đơn",
+      "sampleAnswer": "The writer describes the setting well.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi gặp nhau trong khung cảnh yên tĩnh.",
+      "hint": "meet in a quiet, quá khứ",
+      "sampleAnswer": "We met in a quiet setting.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cài đặt, chế độ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Màn hình điện thoại có biểu tượng bánh răng và các nút gạt",
+     "prompt": "A phone menu with a cog icon and toggle switches"
+    },
+    "examples": [
+     {
+      "collocation": "change your settings",
+      "collocationVi": "đổi cài đặt",
+      "en": "Change your settings to dark mode.",
+      "vi": "Đổi cài đặt sang chế độ nền tối.",
+      "grammar": {
+       "structure": "change your settings",
+       "points": [
+        "câu mệnh lệnh",
+        "settings thường số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "privacy settings",
+      "collocationVi": "cài đặt quyền riêng tư",
+      "en": "Check your privacy settings.",
+      "vi": "Kiểm tra cài đặt quyền riêng tư của bạn.",
+      "grammar": {
+       "structure": "privacy settings",
+       "points": [
+        "câu mệnh lệnh",
+        "danh từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "low setting",
+      "collocationVi": "chế độ thấp, mức thấp",
+      "en": "Dry it on a low setting.",
+      "vi": "Sấy nó ở chế độ thấp.",
+      "grammar": {
+       "structure": "on a low setting",
+       "points": [
+        "câu mệnh lệnh",
+        "on a + setting"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Trên điện thoại: go to Settings."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Lò nướng có ba chế độ.",
+      "hint": "the toaster, have three, số nhiều, hiện tại đơn",
+      "sampleAnswer": "The toaster has three settings.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không tìm thấy phần cài đặt.",
+      "hint": "can't find the, số nhiều",
+      "sampleAnswer": "I can't find the settings.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đây là chế độ mặc định.",
+      "hint": "this is the default",
+      "sampleAnswer": "This is the default setting.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "set",
+    "partOfSpeech": "động từ",
+    "meaningVi": "đặt, thiết lập"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "settings"
+  ]
+ },
+ {
+  "id": 2836,
+  "word": "sex",
+  "ipa": "ˈsɛks",
+  "level": "B1",
+  "topics": [
+   "Sức khoẻ & cơ thể",
+   "Gia đình & quan hệ"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “seks”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tình dục, chuyện quan hệ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cuốn sách sức khỏe mở trên bàn lớp học, hộp câu hỏi ẩn danh",
+     "prompt": "A health textbook on a classroom desk by an anonymous question box"
+    },
+    "examples": [
+     {
+      "collocation": "sex education",
+      "collocationVi": "giáo dục giới tính, giáo dục về tình dục",
+      "en": "Our school offers sex education.",
+      "vi": "Trường chúng tôi có dạy giáo dục giới tính.",
+      "grammar": {
+       "structure": "sex education",
+       "points": [
+        "offers thêm s",
+        "không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "safe sex",
+      "collocationVi": "tình dục an toàn",
+      "en": "The clinic teaches teens about safe sex.",
+      "vi": "Phòng khám dạy thiếu niên về tình dục an toàn.",
+      "grammar": {
+       "structure": "safe sex",
+       "points": [
+        "teaches thêm es",
+        "about + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "talk about sex",
+      "collocationVi": "nói về tình dục, nói chuyện về tình dục",
+      "en": "Many parents find it hard to talk about sex.",
+      "vi": "Nhiều phụ huynh thấy khó nói về tình dục.",
+      "grammar": {
+       "structure": "talk about sex",
+       "points": [
+        "find it hard to + V",
+        "many + số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Từ trung tính, dùng được ở lớp học, phòng khám. Tránh nơi công sở."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bác sĩ hỏi về đời sống tình dục của anh ấy.",
+      "hint": "the doctor, ask about his, life, quá khứ",
+      "sampleAnswer": "The doctor asked about his sex life.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bộ phim không có cảnh quan hệ.",
+      "hint": "the movie, have no, scenes, hiện tại đơn",
+      "sampleAnswer": "The movie has no sex scenes.",
+      "alsoCorrect": [
+       "The movie doesn't have any sex scenes."
+      ]
+     },
+     {
+      "promptVi": "Cuốn sách này nói về tình dục và sức khỏe.",
+      "hint": "this book, about, and health, hiện tại",
+      "sampleAnswer": "This book is about sex and health.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "giới tính",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tờ khai có hai ô vuông nam và nữ",
+     "prompt": "A form with two checkboxes, male and female"
+    },
+    "examples": [
+     {
+      "collocation": "sex of the baby",
+      "collocationVi": "giới tính của em bé, giới tính em bé",
+      "en": "We don't know the sex of the baby yet.",
+      "vi": "Chúng tôi chưa biết giới tính của em bé.",
+      "grammar": {
+       "structure": "the sex of the baby",
+       "points": [
+        "don't + V",
+        "yet ở cuối câu"
+       ]
+      }
+     },
+     {
+      "collocation": "opposite sex",
+      "collocationVi": "người khác giới, giới tính kia",
+      "en": "He's shy around the opposite sex.",
+      "vi": "Cậu ấy ngại khi gần người khác giới.",
+      "grammar": {
+       "structure": "the opposite sex",
+       "points": [
+        "he's là he is",
+        "luôn có the"
+       ]
+      }
+     },
+     {
+      "collocation": "age and sex",
+      "collocationVi": "tuổi và giới tính",
+      "en": "List your age and sex on the form.",
+      "vi": "Ghi tuổi và giới tính của bạn vào mẫu đơn.",
+      "grammar": {
+       "structure": "age and sex",
+       "points": [
+        "câu mệnh lệnh",
+        "on the form"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Sex là giới tính sinh học, gender là giới theo vai trò xã hội."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Giới tính của con rùa khó đoán.",
+      "hint": "the, of a turtle, hard to tell, hiện tại",
+      "sampleAnswer": "The sex of a turtle is hard to tell.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ có hai đứa con cùng giới tính.",
+      "hint": "two kids of the same, hiện tại đơn",
+      "sampleAnswer": "They have two kids of the same sex.",
+      "alsoCorrect": [
+       "They have two children of the same sex."
+      ]
+     },
+     {
+      "promptVi": "Cả hai giới đều có thể tham gia.",
+      "hint": "both, số nhiều, can join",
+      "sampleAnswer": "Both sexes can join.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "sexual",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thuộc tình dục, giới tính"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "sexes"
+  ]
+ },
+ {
+  "id": 2837,
+  "word": "plain",
+  "ipa": "ˈpleɪn",
+  "level": "B2",
+  "topics": [
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Đọc giống plane: “playn”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "đơn giản, trơn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Áo phông trắng không họa tiết cạnh dãy áo sặc sỡ",
+     "prompt": "A blank white tee beside loud patterned shirts"
+    },
+    "examples": [
+     {
+      "collocation": "plain white shirt",
+      "collocationVi": "áo trắng trơn",
+      "en": "He wore a plain white shirt.",
+      "vi": "Anh ấy mặc áo trắng trơn.",
+      "grammar": {
+       "structure": "a plain + màu + danh từ",
+       "points": [
+        "wore là quá khứ của wear",
+        "plain đứng trước màu"
+       ]
+      }
+     },
+     {
+      "collocation": "plain yogurt",
+      "collocationVi": "sữa chua trơn, sữa chua không đường",
+      "en": "I mix plain yogurt with honey.",
+      "vi": "Tôi trộn sữa chua trơn với mật ong.",
+      "grammar": {
+       "structure": "plain yogurt",
+       "points": [
+        "mix không s vì I",
+        "with + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "plain food",
+      "collocationVi": "đồ ăn đơn giản",
+      "en": "She likes plain food.",
+      "vi": "Cô ấy thích đồ ăn đơn giản.",
+      "grammar": {
+       "structure": "plain food",
+       "points": [
+        "likes thêm s",
+        "food không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Nói một người plain là chê ngoại hình bình thường, nên tránh."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "simple",
+      "nuance": "giản dị",
+      "en": "It's a simple dress.",
+      "vi": "Đó là chiếc váy giản dị."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "fancy",
+      "nuance": "cầu kỳ",
+      "en": "That's a fancy hat.",
+      "vi": "Cái mũ đó cầu kỳ thật."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Tôi muốn một chiếc bánh vòng trơn.",
+      "hint": "want a, bagel, hiện tại đơn",
+      "sampleAnswer": "I want a plain bagel.",
+      "alsoCorrect": [
+       "I'd like a plain bagel."
+      ]
+     },
+     {
+      "promptVi": "Căn phòng rất đơn giản.",
+      "hint": "the room, very, quá khứ",
+      "sampleAnswer": "The room was very plain.",
+      "alsoCorrect": [
+       "The room was really plain."
+      ]
+     },
+     {
+      "promptVi": "Gói nó bằng giấy trơn.",
+      "hint": "wrap it in, paper",
+      "sampleAnswer": "Wrap it in plain paper.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "rõ ràng, dễ hiểu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Biển báo chữ to đen trên nền trắng, không ai nhầm được",
+     "prompt": "A bold black-on-white sign nobody could misread"
+    },
+    "examples": [
+     {
+      "collocation": "in plain English",
+      "collocationVi": "bằng tiếng Anh dễ hiểu, nói cho dễ hiểu",
+      "en": "Say it in plain English, please.",
+      "vi": "Làm ơn nói bằng tiếng Anh dễ hiểu.",
+      "grammar": {
+       "structure": "in plain English",
+       "points": [
+        "câu mệnh lệnh",
+        "English viết hoa"
+       ]
+      }
+     },
+     {
+      "collocation": "in plain sight",
+      "collocationVi": "rõ ràng ngay trước mắt, ngay trước mắt",
+      "en": "The keys were in plain sight.",
+      "vi": "Chìa khóa ở rõ ràng ngay trước mắt.",
+      "grammar": {
+       "structure": "in plain sight",
+       "points": [
+        "were vì keys",
+        "không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "make it plain",
+      "collocationVi": "nói rõ ràng, làm cho rõ ràng",
+      "en": "She made it plain that she was angry.",
+      "vi": "Cô ấy tỏ rõ ràng là mình đang giận.",
+      "grammar": {
+       "structure": "make it plain that",
+       "points": [
+        "made là quá khứ của make",
+        "that + câu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Plain đọc giống plane (máy bay)."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "obvious",
+      "nuance": "hiển nhiên",
+      "en": "The mistake was obvious.",
+      "vi": "Lỗi đó hiển nhiên."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "unclear",
+      "nuance": "khó hiểu",
+      "en": "The map is unclear.",
+      "vi": "Bản đồ này khó hiểu."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Sự thật rất rõ ràng.",
+      "hint": "the truth, hiện tại",
+      "sampleAnswer": "The truth is plain.",
+      "alsoCorrect": [
+       "The truth is plain to see."
+      ]
+     },
+     {
+      "promptVi": "Luật được viết bằng lời lẽ dễ hiểu.",
+      "hint": "the law, written in, language, hiện tại",
+      "sampleAnswer": "The law is written in plain language.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Rõ ràng là anh ấy nói dối.",
+      "hint": "it was, that he lied",
+      "sampleAnswer": "It was plain that he lied.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "plainly",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "rõ ràng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "plainer",
+   "plainest"
+  ]
+ },
+ {
+  "id": 2838,
+  "word": "pointed",
+  "ipa": "ˈpɔɪntɪd",
+  "level": "B2",
+  "topics": [
+   "Tính chất & mô tả",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “POYN-tid”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nhọn, có đầu nhọn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mũ phù thủy cao vút cạnh đôi giày mũi dài",
+     "prompt": "A tall witch hat next to long-toed shoes"
+    },
+    "examples": [
+     {
+      "collocation": "pointed hat",
+      "collocationVi": "mũ nhọn, mũ có chóp nhọn",
+      "en": "The witch wore a pointed hat.",
+      "vi": "Mụ phù thủy đội mũ nhọn.",
+      "grammar": {
+       "structure": "a pointed hat",
+       "points": [
+        "wore là quá khứ của wear",
+        "a + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "pointed ears",
+      "collocationVi": "tai nhọn, đôi tai nhọn",
+      "en": "The dog has pointed ears.",
+      "vi": "Con chó có đôi tai nhọn.",
+      "grammar": {
+       "structure": "pointed ears",
+       "points": [
+        "has đi với số ít",
+        "ears số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "pointed stick",
+      "collocationVi": "cây gậy nhọn, que có đầu nhọn",
+      "en": "He drew in the dirt with a pointed stick.",
+      "vi": "Cậu bé vẽ lên đất bằng một cái que có đầu nhọn.",
+      "grammar": {
+       "structure": "a pointed stick",
+       "points": [
+        "drew là quá khứ của draw",
+        "with + dụng cụ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Pointy cũng là nhọn, nghe thân mật hơn pointed."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "blunt",
+      "nuance": "cùn",
+      "en": "This knife is blunt.",
+      "vi": "Con dao này cùn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Mái nhà thờ nhọn.",
+      "hint": "the church roof, hiện tại",
+      "sampleAnswer": "The church roof is pointed.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Những chiếc lá có đầu nhọn.",
+      "hint": "the leaves, have, tips, hiện tại đơn",
+      "sampleAnswer": "The leaves have pointed tips.",
+      "alsoCorrect": [
+       "The leaves have pointed ends."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy mang giày mũi nhọn.",
+      "hint": "wear, shoes, quá khứ",
+      "sampleAnswer": "She wore pointed shoes.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "châm chọc, sắc bén (nhắm thẳng vào ai đó)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người liếc xéo đồng nghiệp đến trễ, tay chỉ đồng hồ",
+     "prompt": "Someone eyeing a late coworker while tapping a watch"
+    },
+    "examples": [
+     {
+      "collocation": "pointed remark",
+      "collocationVi": "lời nhận xét châm chọc, câu nói châm chọc",
+      "en": "She made a pointed remark about lateness.",
+      "vi": "Cô ấy buông một câu nói châm chọc về chuyện đi trễ.",
+      "grammar": {
+       "structure": "a pointed remark",
+       "points": [
+        "made là quá khứ của make",
+        "about + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "pointed question",
+      "collocationVi": "câu hỏi sắc bén, câu hỏi nhắm thẳng",
+      "en": "The reporter asked a pointed question.",
+      "vi": "Phóng viên đặt một câu hỏi sắc bén.",
+      "grammar": {
+       "structure": "a pointed question",
+       "points": [
+        "asked thêm ed",
+        "a + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "pointed look",
+      "collocationVi": "cái nhìn châm chọc, cái nhìn đầy ẩn ý",
+      "en": "Mom gave me a pointed look.",
+      "vi": "Mẹ nhìn tôi bằng cái nhìn đầy ẩn ý, châm chọc.",
+      "grammar": {
+       "structure": "a pointed look",
+       "points": [
+        "gave là quá khứ của give",
+        "give + ai + a look"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Như mũi tên chỉ thẳng vào một người."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "sharp",
+      "nuance": "gay gắt",
+      "en": "He got a sharp reply.",
+      "vi": "Anh ấy nhận câu trả lời gay gắt."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Lời nói của ông ấy rất châm chọc.",
+      "hint": "his words, very, quá khứ",
+      "sampleAnswer": "His words were very pointed.",
+      "alsoCorrect": [
+       "His words were quite pointed."
+      ]
+     },
+     {
+      "promptVi": "Họ trao đổi những lời châm chọc.",
+      "hint": "trade, comments, quá khứ",
+      "sampleAnswer": "They traded pointed comments.",
+      "alsoCorrect": [
+       "They exchanged pointed comments."
+      ]
+     },
+     {
+      "promptVi": "Email của sếp khá sắc bén.",
+      "hint": "the boss's email, pretty, quá khứ",
+      "sampleAnswer": "The boss's email was pretty pointed.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "point",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "điểm, mũi nhọn"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2839,
+  "word": "grace",
+  "ipa": "ˈgreɪs",
+  "level": "C1",
+  "topics": [
+   "Ngoại hình",
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “grayss”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự duyên dáng, sự đàng hoàng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Vũ công ba lê đứng một chân, tay cong như cánh thiên nga",
+     "prompt": "A ballerina on one leg, arms curved like swan wings"
+    },
+    "examples": [
+     {
+      "collocation": "with grace",
+      "collocationVi": "một cách duyên dáng, một cách đàng hoàng",
+      "en": "She accepted the loss with grace.",
+      "vi": "Cô ấy chấp nhận thua một cách đàng hoàng.",
+      "grammar": {
+       "structure": "with grace",
+       "points": [
+        "accepted thêm ed",
+        "không có a, the"
+       ]
+      }
+     },
+     {
+      "collocation": "grace of a dancer",
+      "collocationVi": "sự duyên dáng của vũ công",
+      "en": "The cat moves with the grace of a dancer.",
+      "vi": "Con mèo di chuyển với sự duyên dáng của vũ công.",
+      "grammar": {
+       "structure": "the grace of",
+       "points": [
+        "moves thêm s",
+        "the + danh từ + of"
+       ]
+      }
+     },
+     {
+      "collocation": "grace under pressure",
+      "collocationVi": "sự đàng hoàng dưới áp lực, bình tĩnh dưới áp lực",
+      "en": "He showed grace under pressure.",
+      "vi": "Anh ấy thể hiện sự đàng hoàng dưới áp lực.",
+      "grammar": {
+       "structure": "grace under pressure",
+       "points": [
+        "showed thêm ed",
+        "under + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Say grace là đọc lời cầu nguyện trước bữa ăn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "elegance",
+      "nuance": "sự thanh lịch",
+      "en": "I love her elegance.",
+      "vi": "Tôi thích sự thanh lịch của cô ấy."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "clumsiness",
+      "nuance": "sự vụng về",
+      "en": "His clumsiness is funny.",
+      "vi": "Sự vụng về của anh ấy buồn cười."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy đi đứng duyên dáng.",
+      "hint": "walk with, hiện tại đơn",
+      "sampleAnswer": "She walks with grace.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thiên nga có sự duyên dáng tự nhiên.",
+      "hint": "swans, natural, hiện tại đơn",
+      "sampleAnswer": "Swans have natural grace.",
+      "alsoCorrect": [
+       "Swans have a natural grace."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy có sự đàng hoàng để xin lỗi.",
+      "hint": "have the, to apologize, quá khứ",
+      "sampleAnswer": "He had the grace to apologize.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thời gian ân hạn (được trễ thêm mà không bị phạt)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tờ lịch có ngày đến hạn đỏ, mười ô sau tô xanh nhạt",
+     "prompt": "A calendar with a red due date and ten pale green boxes after"
+    },
+    "examples": [
+     {
+      "collocation": "grace period",
+      "collocationVi": "thời gian ân hạn",
+      "en": "There's a ten-day grace period on rent.",
+      "vi": "Tiền thuê nhà có thời gian ân hạn mười ngày.",
+      "grammar": {
+       "structure": "a grace period",
+       "points": [
+        "there's a + danh từ",
+        "ten-day là tính từ ghép"
+       ]
+      }
+     },
+     {
+      "collocation": "days of grace",
+      "collocationVi": "ngày ân hạn",
+      "en": "The bank gives you five days of grace.",
+      "vi": "Ngân hàng cho bạn năm ngày ân hạn.",
+      "grammar": {
+       "structure": "số + days of grace",
+       "points": [
+        "gives thêm s",
+        "days số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "month of grace",
+      "collocationVi": "tháng ân hạn",
+      "en": "We got a month of grace on the loan.",
+      "vi": "Chúng tôi được một tháng ân hạn cho khoản vay.",
+      "grammar": {
+       "structure": "a month of grace",
+       "points": [
+        "got là quá khứ của get",
+        "on + khoản nợ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Hay gặp nhất là grace period: hóa đơn, bảo hiểm, thẻ."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Thời gian ân hạn kết thúc hôm nay.",
+      "hint": "the, period, end today, hiện tại đơn",
+      "sampleAnswer": "The grace period ends today.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thẻ này không có thời gian ân hạn.",
+      "hint": "this card, have no, period, hiện tại đơn",
+      "sampleAnswer": "This card has no grace period.",
+      "alsoCorrect": [
+       "This card doesn't have a grace period."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy trả tiền trong thời gian ân hạn.",
+      "hint": "pay during the, period, quá khứ",
+      "sampleAnswer": "She paid during the grace period.",
+      "alsoCorrect": [
+       "She paid within the grace period."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "graceful",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "duyên dáng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2840,
+  "word": "grasp",
+  "ipa": "ˈgræsp",
+  "level": "C1",
+  "topics": [
+   "Học tập & trường lớp",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “grasp”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "hiểu, nắm được",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mảnh ghép cuối khớp vào hình bộ não, đèn sáng lên",
+     "prompt": "A last jigsaw piece fitting into a brain shape that lights up"
+    },
+    "examples": [
+     {
+      "collocation": "hard to grasp",
+      "collocationVi": "khó hiểu, khó nắm được",
+      "en": "The idea is hard to grasp at first.",
+      "vi": "Ý tưởng này lúc đầu khó nắm được.",
+      "grammar": {
+       "structure": "hard to grasp",
+       "points": [
+        "is + tính từ",
+        "at first là lúc đầu"
+       ]
+      }
+     },
+     {
+      "collocation": "fully grasp",
+      "collocationVi": "hiểu trọn vẹn, nắm được hoàn toàn",
+      "en": "He doesn't fully grasp the problem.",
+      "vi": "Anh ấy chưa hiểu trọn vẹn vấn đề.",
+      "grammar": {
+       "structure": "fully grasp",
+       "points": [
+        "doesn't + V",
+        "fully đứng trước động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "grasp the basics",
+      "collocationVi": "nắm được những điều cơ bản, hiểu căn bản",
+      "en": "The kids quickly grasped the basics.",
+      "vi": "Bọn trẻ nhanh chóng nắm được những điều cơ bản.",
+      "grammar": {
+       "structure": "grasp the basics",
+       "points": [
+        "grasped thêm ed",
+        "quickly đứng trước động từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Nghĩa gốc là nắm chặt bằng tay: grasp the handle."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "comprehend",
+      "nuance": "lĩnh hội",
+      "en": "I can't comprehend it.",
+      "vi": "Tôi không lĩnh hội nổi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi đã nắm được ý chính.",
+      "hint": "the main idea, quá khứ",
+      "sampleAnswer": "I grasped the main idea.",
+      "alsoCorrect": [
+       "I grasped the main point."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy hiểu mọi thứ nhanh chóng.",
+      "hint": "everything quickly, hiện tại đơn",
+      "sampleAnswer": "She grasps everything quickly.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn có nắm được khái niệm này không?",
+      "hint": "do you, this concept",
+      "sampleAnswer": "Do you grasp this concept?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự hiểu biết, nắm vững",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn tay ôm trọn quả địa cầu đầy ký hiệu",
+     "prompt": "A hand cradling a globe covered in symbols"
+    },
+    "examples": [
+     {
+      "collocation": "good grasp of",
+      "collocationVi": "nắm vững, sự hiểu biết tốt về",
+      "en": "She has a good grasp of history.",
+      "vi": "Cô ấy nắm vững lịch sử.",
+      "grammar": {
+       "structure": "a good grasp of + danh từ",
+       "points": [
+        "has đi với số ít",
+        "of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "beyond my grasp",
+      "collocationVi": "vượt quá sự hiểu biết của tôi, ngoài tầm hiểu biết của tôi",
+      "en": "Taxes are beyond my grasp.",
+      "vi": "Thuế má vượt quá sự hiểu biết của tôi.",
+      "grammar": {
+       "structure": "beyond + sở hữu + grasp",
+       "points": [
+        "are vì taxes",
+        "beyond là vượt quá"
+       ]
+      }
+     },
+     {
+      "collocation": "within our grasp",
+      "collocationVi": "trong tầm tay, gần nắm được",
+      "en": "Victory is within our grasp.",
+      "vi": "Chiến thắng nằm trong tầm tay chúng ta.",
+      "grammar": {
+       "structure": "within + sở hữu + grasp",
+       "points": [
+        "is + within",
+        "our + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Lose your grasp on reality là mất nhận thức về thực tại."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "understanding",
+      "nuance": "sự am hiểu",
+      "en": "He has a deep understanding of cars.",
+      "vi": "Anh ấy có sự am hiểu sâu về xe."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Anh ấy nắm tiếng Pháp rất kém.",
+      "hint": "have a poor, of French, hiện tại đơn",
+      "sampleAnswer": "He has a poor grasp of French.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Sự hiểu biết của cô ấy về toán làm tôi kinh ngạc.",
+      "hint": "her, of math, amaze me, hiện tại đơn",
+      "sampleAnswer": "Her grasp of math amazes me.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn cần nắm vững các con số.",
+      "hint": "need a firm, of the numbers, hiện tại đơn",
+      "sampleAnswer": "You need a firm grasp of the numbers.",
+      "alsoCorrect": [
+       "You need a firm grasp on the numbers."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "grasps",
+   "grasped",
+   "grasping"
+  ]
+ }
+]

@@ -107,6 +107,7 @@ SPOKEN = [
     (r"\b([Dd]on't) insult\b", r"\1 insullt"),
     (r"\bSlowly increase\b", "Slowly in crease"),
     (r"\b(Risk|users|Stress) increases\b", r"\1 in creases"),
+    (r"\b[Pp]oet read\b", "poet red"),
     (r"\bgreat content\b", "great kahntent"),
     (r"\bcountry exports\b", "country exporrts"),
     (r"^elaborate$|(?<=nothing )elaborate\b|(?<=wasn't )elaborate\b|(?<=was not )elaborate\b|\belaborate(?= meals)", "elabberit"),

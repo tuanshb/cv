@@ -1,0 +1,1643 @@
+[
+ {
+  "id": 4791,
+  "word": "variable",
+  "ipa": "ˈvɛriːəbəl",
+  "level": "C1",
+  "topics": [
+   "Khoa học & con số",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “VAIR-ee-uh-bul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "biến số, yếu tố thay đổi",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bảng điều khiển có nhiều núm vặn ở các mức khác nhau",
+     "prompt": "A control panel with dials at different levels"
+    },
+    "examples": [
+     {
+      "collocation": "too many variables",
+      "collocationVi": "quá nhiều yếu tố",
+      "en": "There are too many variables to predict the score.",
+      "vi": "Có quá nhiều yếu tố thay đổi nên không đoán được tỷ số.",
+      "grammar": {
+       "structure": "too many variables to + V",
+       "points": [
+        "there are + số nhiều",
+        "too many ... to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "key variable",
+      "collocationVi": "yếu tố chính",
+      "en": "Weather is the key variable.",
+      "vi": "Thời tiết là yếu tố thay đổi chính.",
+      "grammar": {
+       "structure": "the key variable",
+       "points": [
+        "is the + danh từ",
+        "weather không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "change one variable",
+      "collocationVi": "đổi một yếu tố",
+      "en": "Change one variable at a time.",
+      "vi": "Mỗi lần chỉ đổi một yếu tố.",
+      "grammar": {
+       "structure": "change one variable",
+       "points": [
+        "câu mệnh lệnh",
+        "at a time cuối câu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Trong toán và lập trình, variable là biến: the variable x."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "constant",
+      "nuance": "hằng số",
+      "en": "Speed is a constant here.",
+      "vi": "Ở đây tốc độ là hằng số."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Giá cả chỉ là một yếu tố.",
+      "hint": "price, just one, hiện tại",
+      "sampleAnswer": "Price is just one variable.",
+      "alsoCorrect": [
+       "Price is only one variable."
+      ]
+     },
+     {
+      "promptVi": "Họ kiểm soát mọi yếu tố thay đổi.",
+      "hint": "control for every, quá khứ",
+      "sampleAnswer": "They controlled for every variable.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đặt tên rõ ràng cho biến.",
+      "hint": "give the, a clear name",
+      "sampleAnswer": "Give the variable a clear name.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hay thay đổi, không đều",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bầu trời nửa nắng nửa mưa, chong chóng gió quay loạn",
+     "prompt": "A half-sunny, half-rainy sky with a spinning vane"
+    },
+    "examples": [
+     {
+      "collocation": "variable weather",
+      "collocationVi": "thời tiết thất thường",
+      "en": "April brings variable weather.",
+      "vi": "Tháng Tư thời tiết thất thường.",
+      "grammar": {
+       "structure": "variable weather",
+       "points": [
+        "brings thêm s",
+        "weather không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "variable rate",
+      "collocationVi": "lãi suất thả nổi",
+      "en": "Our loan has a variable rate.",
+      "vi": "Khoản vay của chúng tôi có lãi suất thả nổi.",
+      "grammar": {
+       "structure": "a variable rate",
+       "points": [
+        "has vì loan số ít",
+        "a + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "highly variable",
+      "collocationVi": "rất không đều",
+      "en": "The quality is highly variable.",
+      "vi": "Chất lượng rất không đều.",
+      "grammar": {
+       "structure": "highly variable",
+       "points": [
+        "is + trạng từ + tính từ",
+        "the + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Vary là thay đổi, thêm “able” là có thể thay đổi."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "fixed",
+      "nuance": "cố định",
+      "en": "I chose a fixed rate.",
+      "vi": "Tôi chọn lãi suất cố định."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Giờ làm của tôi thay đổi.",
+      "hint": "my hours, hiện tại",
+      "sampleAnswer": "My hours are variable.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Gió nhẹ và hay đổi chiều.",
+      "hint": "the wind, light and, hiện tại",
+      "sampleAnswer": "The wind is light and variable.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Kết quả không đều.",
+      "hint": "results, quá khứ",
+      "sampleAnswer": "The results were variable.",
+      "alsoCorrect": [
+       "Results were variable."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "vary",
+    "partOfSpeech": "động từ",
+    "meaningVi": "thay đổi"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "variables"
+  ]
+ },
+ {
+  "id": 4792,
+  "word": "tease",
+  "ipa": "ˈtiːz",
+  "level": "B2",
+  "topics": [
+   "Gia đình & quan hệ",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Vần với please: “teez”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "trêu, chọc ghẹo",
+    "register": "trung tính",
+    "image": {
+     "alt": "Anh trai giơ cao món đồ chơi, em nhảy lên với",
+     "prompt": "A brother holding a toy high as a sibling jumps"
+    },
+    "examples": [
+     {
+      "collocation": "tease about",
+      "collocationVi": "trêu về",
+      "en": "They tease him about his haircut.",
+      "vi": "Họ trêu anh ấy về kiểu tóc.",
+      "grammar": {
+       "structure": "tease + ai + about",
+       "points": [
+        "tease không s vì they",
+        "about his + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "just teasing",
+      "collocationVi": "đùa thôi",
+      "en": "Relax, I'm just teasing.",
+      "vi": "Bình tĩnh, tôi đùa thôi mà.",
+      "grammar": {
+       "structure": "just teasing",
+       "points": [
+        "I'm + V-ing",
+        "dấu phẩy sau relax"
+       ]
+      }
+     },
+     {
+      "collocation": "get teased",
+      "collocationVi": "bị trêu",
+      "en": "She got teased for her accent.",
+      "vi": "Cô ấy bị trêu vì giọng nói.",
+      "grammar": {
+       "structure": "get teased for",
+       "points": [
+        "got + V3 là bị động",
+        "for her + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Tease thường vui; nếu ác ý và lặp lại thì là bully."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đừng trêu con mèo nữa!",
+      "hint": "stop, the cat",
+      "sampleAnswer": "Stop teasing the cat!",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chú tôi trêu mọi người.",
+      "hint": "my uncle, everyone, hiện tại đơn",
+      "sampleAnswer": "My uncle teases everyone.",
+      "alsoCorrect": [
+       "My uncle teases everybody."
+      ]
+     },
+     {
+      "promptVi": "Bạn đang trêu tôi à?",
+      "hint": "me, hiện tại tiếp diễn",
+      "sampleAnswer": "Are you teasing me?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "gỡ rối, làm rõ",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Ngón tay gỡ từng sợi trong cuộn len rối",
+     "prompt": "Fingers separating strands from a tangled ball of yarn"
+    },
+    "examples": [
+     {
+      "collocation": "tease out",
+      "collocationVi": "gỡ ra, làm rõ",
+      "en": "Researchers are trying to tease out the cause.",
+      "vi": "Các nhà nghiên cứu đang cố làm rõ nguyên nhân.",
+      "grammar": {
+       "structure": "tease out + danh từ",
+       "points": [
+        "try to + V",
+        "the + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "tease apart",
+      "collocationVi": "tách riêng ra",
+      "en": "It's hard to tease apart fact and rumor.",
+      "vi": "Khó mà tách riêng sự thật và tin đồn.",
+      "grammar": {
+       "structure": "tease apart A and B",
+       "points": [
+        "it's + tính từ + to V",
+        "and nối hai danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "tease out a knot",
+      "collocationVi": "gỡ nút rối",
+      "en": "He teased out the knot with a pin.",
+      "vi": "Anh ấy dùng kim gỡ nút rối ra.",
+      "grammar": {
+       "structure": "tease out a knot",
+       "points": [
+        "teased thêm d",
+        "with a + dụng cụ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nghĩa này luôn đi với out hoặc apart."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy khéo léo moi được sự thật.",
+      "hint": "out the truth, quá khứ",
+      "sampleAnswer": "She teased out the truth.",
+      "alsoCorrect": [
+       "She teased the truth out."
+      ]
+     },
+     {
+      "promptVi": "Hãy gỡ những lọn tóc rối bằng tay.",
+      "hint": "out the tangles with your fingers",
+      "sampleAnswer": "Tease out the tangles with your fingers.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng ta có thể tách riêng hai vấn đề đó không?",
+      "hint": "can we, apart the two issues",
+      "sampleAnswer": "Can we tease apart the two issues?",
+      "alsoCorrect": [
+       "Can we tease the two issues apart?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "teases",
+   "teased",
+   "teasing"
+  ]
+ },
+ {
+  "id": 4793,
+  "word": "technological",
+  "ipa": "tɛknəˈlɑːdʒɪkəl",
+  "level": "B2",
+  "topics": [
+   "Công nghệ & internet"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm ba: “tek-nuh-LAH-jih-kul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thuộc về công nghệ",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Dãy điện thoại từ cục gạch tới màn hình mỏng",
+     "prompt": "A row of phones from bulky to thin"
+    },
+    "examples": [
+     {
+      "collocation": "technological advances",
+      "collocationVi": "tiến bộ công nghệ",
+      "en": "Technological advances changed how we shop.",
+      "vi": "Tiến bộ công nghệ đã thay đổi cách ta mua sắm.",
+      "grammar": {
+       "structure": "technological advances",
+       "points": [
+        "changed thêm d",
+        "how + mệnh đề"
+       ]
+      }
+     },
+     {
+      "collocation": "technological change",
+      "collocationVi": "thay đổi công nghệ",
+      "en": "Schools can't ignore technological change.",
+      "vi": "Trường học không thể làm ngơ trước thay đổi công nghệ.",
+      "grammar": {
+       "structure": "technological change",
+       "points": [
+        "can't + V",
+        "change ở đây không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "technological breakthrough",
+      "collocationVi": "đột phá công nghệ",
+      "en": "The battery was a technological breakthrough.",
+      "vi": "Loại pin đó là một đột phá công nghệ.",
+      "grammar": {
+       "structure": "a technological breakthrough",
+       "points": [
+        "was a + danh từ",
+        "the + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Technical là thuộc kỹ thuật, chuyên môn: technical support; technological nói về công nghệ."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chúng ta sống trong thời đại công nghệ.",
+      "hint": "live in a, age, hiện tại đơn",
+      "sampleAnswer": "We live in a technological age.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nhật Bản nổi tiếng về đổi mới công nghệ.",
+      "hint": "Japan, known for, innovation, hiện tại",
+      "sampleAnswer": "Japan is known for technological innovation.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tiến bộ công nghệ diễn ra nhanh.",
+      "hint": "progress, fast, hiện tại",
+      "sampleAnswer": "Technological progress is fast.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "technology",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "công nghệ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 4794,
+  "word": "varied",
+  "ipa": "ˈvɛriːd",
+  "level": "C1",
+  "topics": [
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “VAIR-eed”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "đa dạng, nhiều kiểu khác nhau",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mâm cơm nhiều món đủ màu sắc",
+     "prompt": "A table spread with dishes of many colors"
+    },
+    "examples": [
+     {
+      "collocation": "varied diet",
+      "collocationVi": "chế độ ăn đa dạng",
+      "en": "Kids need a varied diet.",
+      "vi": "Trẻ em cần chế độ ăn đa dạng.",
+      "grammar": {
+       "structure": "a varied diet",
+       "points": [
+        "need không s vì kids",
+        "a + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "varied career",
+      "collocationVi": "sự nghiệp đa dạng",
+      "en": "She has had a long and varied career.",
+      "vi": "Cô ấy có một sự nghiệp dài và đa dạng.",
+      "grammar": {
+       "structure": "a varied career",
+       "points": [
+        "has had là hiện tại hoàn thành",
+        "and nối hai tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "varied interests",
+      "collocationVi": "sở thích đa dạng",
+      "en": "His interests are varied, from chess to surfing.",
+      "vi": "Sở thích của anh ấy đa dạng, từ cờ vua đến lướt sóng.",
+      "grammar": {
+       "structure": "varied interests",
+       "points": [
+        "are vì interests số nhiều",
+        "from A to B"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Various interests là nhiều sở thích; varied interests nhấn vào sự khác nhau giữa chúng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "diverse",
+      "nuance": "đa dạng",
+      "en": "The class is diverse.",
+      "vi": "Lớp học rất đa dạng."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Thực đơn rất đa dạng.",
+      "hint": "the menu, very, hiện tại",
+      "sampleAnswer": "The menu is very varied.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Công việc của tôi đa dạng và thú vị.",
+      "hint": "my work, and interesting, hiện tại",
+      "sampleAnswer": "My work is varied and interesting.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Các câu trả lời rất khác nhau.",
+      "hint": "the answers, very, quá khứ",
+      "sampleAnswer": "The answers were very varied.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "variety",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự đa dạng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 4795,
+  "word": "vegan",
+  "ipa": "ˈvɛgən",
+  "level": "C1",
+  "topics": [
+   "Ăn uống & nấu nướng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “VEE-gun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người ăn thuần chay",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người bưng tô rau đậu đầy màu, từ chối phô mai",
+     "prompt": "A person with a bean and veggie bowl declining cheese"
+    },
+    "examples": [
+     {
+      "collocation": "become a vegan",
+      "collocationVi": "ăn thuần chay",
+      "en": "He became a vegan for his health.",
+      "vi": "Anh ấy chuyển sang ăn thuần chay vì sức khỏe.",
+      "grammar": {
+       "structure": "become a vegan",
+       "points": [
+        "became là quá khứ của become",
+        "for his + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "strict vegan",
+      "collocationVi": "người thuần chay nghiêm ngặt",
+      "en": "A strict vegan won't eat honey.",
+      "vi": "Người thuần chay nghiêm ngặt không ăn mật ong.",
+      "grammar": {
+       "structure": "a strict vegan",
+       "points": [
+        "won't + V",
+        "a + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "vegans avoid",
+      "collocationVi": "người thuần chay tránh",
+      "en": "Vegans avoid milk and eggs.",
+      "vi": "Người thuần chay tránh sữa và trứng.",
+      "grammar": {
+       "structure": "vegans + V",
+       "points": [
+        "avoid không s vì số nhiều",
+        "and nối hai danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Vegetarian không ăn thịt nhưng có thể ăn trứng, sữa; vegan thì không."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Em gái tôi ăn thuần chay.",
+      "hint": "my sister, a, hiện tại",
+      "sampleAnswer": "My sister is a vegan.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nhà hàng này nổi tiếng với người ăn thuần chay.",
+      "hint": "this restaurant, popular with, hiện tại",
+      "sampleAnswer": "This restaurant is popular with vegans.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Có ai ăn thuần chay ở đây không?",
+      "hint": "is anyone here a",
+      "sampleAnswer": "Is anyone here a vegan?",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thuần chay, không có gì từ động vật",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bánh kem có nhãn lá xanh trong tủ kính",
+     "prompt": "A cake with a green leaf label in a glass case"
+    },
+    "examples": [
+     {
+      "collocation": "vegan cheese",
+      "collocationVi": "phô mai thuần chay",
+      "en": "Vegan cheese is made from nuts.",
+      "vi": "Phô mai thuần chay làm từ các loại hạt.",
+      "grammar": {
+       "structure": "vegan + món ăn",
+       "points": [
+        "is + V3 là bị động",
+        "from + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "go vegan",
+      "collocationVi": "chuyển sang ăn thuần chay",
+      "en": "They went vegan in January.",
+      "vi": "Họ chuyển sang ăn thuần chay hồi tháng Giêng.",
+      "grammar": {
+       "structure": "go vegan",
+       "points": [
+        "went là quá khứ của go",
+        "in + tháng"
+       ]
+      }
+     },
+     {
+      "collocation": "vegan option",
+      "collocationVi": "món thuần chay",
+      "en": "Is there a vegan option on the menu?",
+      "vi": "Trong thực đơn có món thuần chay không?",
+      "grammar": {
+       "structure": "a vegan option",
+       "points": [
+        "is there a + danh từ",
+        "on the menu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Dùng cho cả đồ dùng: vegan leather là da không làm từ động vật."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Món súp này có thuần chay không?",
+      "hint": "is this soup",
+      "sampleAnswer": "Is this soup vegan?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi nướng bánh thuần chay cho cô ấy.",
+      "hint": "bake her a, cake, quá khứ",
+      "sampleAnswer": "I baked her a vegan cake.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mọi thứ ở đây đều thuần chay.",
+      "hint": "everything here, hiện tại",
+      "sampleAnswer": "Everything here is vegan.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "vegans"
+  ]
+ },
+ {
+  "id": 4796,
+  "word": "teen",
+  "ipa": "ˈtiːn",
+  "level": "B2",
+  "topics": [
+   "Ngoại hình"
+  ],
+  "pronunciation": {
+   "stressNote": "Vần với seen: “teen”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tuổi teen (13–19)",
+    "register": "thân mật",
+    "image": {
+     "alt": "Nhóm bạn trẻ ngồi bậc thềm trường, ba lô dưới chân",
+     "prompt": "Young friends on school steps with backpacks"
+    },
+    "examples": [
+     {
+      "collocation": "in my teens",
+      "collocationVi": "hồi tuổi teen",
+      "en": "I learned guitar in my teens.",
+      "vi": "Tôi học đàn ghi-ta hồi tuổi teen.",
+      "grammar": {
+       "structure": "in + của ai + teens",
+       "points": [
+        "learned thêm ed",
+        "teens số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "group of teens",
+      "collocationVi": "nhóm thanh thiếu niên",
+      "en": "A group of teens cleaned the beach.",
+      "vi": "Một nhóm thanh thiếu niên dọn sạch bãi biển.",
+      "grammar": {
+       "structure": "a group of teens",
+       "points": [
+        "cleaned thêm ed",
+        "a group of + số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "shy teen",
+      "collocationVi": "thiếu niên nhút nhát",
+      "en": "He was a shy teen.",
+      "vi": "Hồi thiếu niên anh ấy rất nhút nhát.",
+      "grammar": {
+       "structure": "a + tính từ + teen",
+       "points": [
+        "was a + danh từ",
+        "a + tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "In my teens tương tự in my twenties: hồi tôi mười mấy tuổi."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "teenager",
+      "nuance": "thiếu niên",
+      "en": "My teenager sleeps until noon.",
+      "vi": "Đứa con mười mấy tuổi của tôi ngủ đến trưa."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Thanh thiếu niên cần ngủ nhiều hơn.",
+      "hint": "need more sleep, hiện tại đơn",
+      "sampleAnswer": "Teens need more sleep.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hai thiếu niên tìm thấy chiếc ví.",
+      "hint": "two, find the wallet, quá khứ",
+      "sampleAnswer": "Two teens found the wallet.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Con gái cô ấy đang tuổi mười mấy.",
+      "hint": "her daughters, in their, hiện tại",
+      "sampleAnswer": "Her daughters are in their teens.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thuộc tuổi teen",
+    "register": "thân mật",
+    "image": {
+     "alt": "Phòng ngủ dán kín áp phích ban nhạc",
+     "prompt": "A bedroom covered in band posters"
+    },
+    "examples": [
+     {
+      "collocation": "teen movie",
+      "collocationVi": "phim tuổi teen",
+      "en": "It's a classic teen movie.",
+      "vi": "Đó là một phim tuổi teen kinh điển.",
+      "grammar": {
+       "structure": "a teen movie",
+       "points": [
+        "it's là it is",
+        "a + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "teen idol",
+      "collocationVi": "thần tượng tuổi teen",
+      "en": "He was a teen idol in the nineties.",
+      "vi": "Ông ấy là thần tượng tuổi teen hồi thập niên chín mươi.",
+      "grammar": {
+       "structure": "a teen idol",
+       "points": [
+        "was a + danh từ",
+        "in the nineties"
+       ]
+      }
+     },
+     {
+      "collocation": "teen years",
+      "collocationVi": "những năm tuổi teen",
+      "en": "The teen years can be rough.",
+      "vi": "Những năm tuổi teen có thể khó khăn.",
+      "grammar": {
+       "structure": "the teen years",
+       "points": [
+        "can be + tính từ",
+        "years số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Luôn đứng trước danh từ: teen magazine, teen driver."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Người lái xe mười mấy tuổi trả bảo hiểm nhiều hơn.",
+      "hint": "drivers, pay more for insurance, hiện tại đơn",
+      "sampleAnswer": "Teen drivers pay more for insurance.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thư viện có khu dành cho lứa mười mấy tuổi.",
+      "hint": "the library, have a, section, hiện tại đơn",
+      "sampleAnswer": "The library has a teen section.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy viết tiểu thuyết cho lứa mười mấy tuổi.",
+      "hint": "novels, hiện tại đơn",
+      "sampleAnswer": "She writes teen novels.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "teens"
+  ]
+ },
+ {
+  "id": 4797,
+  "word": "temple",
+  "ipa": "ˈtɛmpəl",
+  "level": "B2",
+  "topics": [
+   "Sức khoẻ & cơ thể",
+   "Thành phố & nơi chốn"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “TEM-pul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "đền, chùa",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mái chùa cong giữa làn khói nhang buổi sớm",
+     "prompt": "A curved temple roof amid morning incense smoke"
+    },
+    "examples": [
+     {
+      "collocation": "ancient temple",
+      "collocationVi": "ngôi đền cổ",
+      "en": "We climbed up to an ancient temple.",
+      "vi": "Chúng tôi leo lên một ngôi đền cổ.",
+      "grammar": {
+       "structure": "an ancient temple",
+       "points": [
+        "climbed thêm ed",
+        "an trước nguyên âm"
+       ]
+      }
+     },
+     {
+      "collocation": "Buddhist temple",
+      "collocationVi": "chùa Phật giáo",
+      "en": "There's a Buddhist temple near my office.",
+      "vi": "Có một ngôi chùa gần chỗ tôi làm.",
+      "grammar": {
+       "structure": "a Buddhist temple",
+       "points": [
+        "there's a + số ít",
+        "near my + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "go to temple",
+      "collocationVi": "đi lễ",
+      "en": "They go to temple on Saturdays.",
+      "vi": "Thứ Bảy họ đi lễ.",
+      "grammar": {
+       "structure": "go to temple",
+       "points": [
+        "không có the khi nói đi lễ",
+        "on Saturdays là thói quen"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Người Do Thái ở Mỹ cũng gọi nơi thờ phụng của mình là temple."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Hãy cởi giày trước khi vào chùa.",
+      "hint": "take off your shoes before entering the",
+      "sampleAnswer": "Take off your shoes before entering the temple.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ngôi đền có một nghìn năm tuổi.",
+      "hint": "the, a thousand years old, hiện tại",
+      "sampleAnswer": "The temple is a thousand years old.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bà tôi đi chùa mỗi tuần.",
+      "hint": "my grandmother, visit the, every week, hiện tại đơn",
+      "sampleAnswer": "My grandmother visits the temple every week.",
+      "alsoCorrect": [
+       "My grandma visits the temple every week."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thái dương (hai bên đầu)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người nhắm mắt lấy hai ngón tay day hai bên đầu",
+     "prompt": "A person with eyes closed rubbing the sides of the head"
+    },
+    "examples": [
+     {
+      "collocation": "rub my temples",
+      "collocationVi": "xoa thái dương",
+      "en": "I rubbed my temples to ease the headache.",
+      "vi": "Tôi xoa thái dương cho đỡ nhức đầu.",
+      "grammar": {
+       "structure": "rub + của ai + temples",
+       "points": [
+        "rubbed nhân đôi b",
+        "to + V chỉ mục đích"
+       ]
+      }
+     },
+     {
+      "collocation": "gray at the temples",
+      "collocationVi": "bạc hai bên thái dương",
+      "en": "He's going gray at the temples.",
+      "vi": "Tóc anh ấy đang bạc ở hai bên thái dương.",
+      "grammar": {
+       "structure": "gray at the temples",
+       "points": [
+        "go gray là ngả bạc",
+        "at the + bộ phận"
+       ]
+      }
+     },
+     {
+      "collocation": "hit on the temple",
+      "collocationVi": "trúng thái dương",
+      "en": "The ball hit him on the temple.",
+      "vi": "Quả bóng trúng vào thái dương anh ấy.",
+      "grammar": {
+       "structure": "hit + ai + on the temple",
+       "points": [
+        "hit không đổi ở quá khứ",
+        "on the + bộ phận"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Có hai bên nên thường số nhiều: my temples."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Thái dương tôi giật giật.",
+      "hint": "my, throb, quá khứ tiếp diễn",
+      "sampleAnswer": "My temples were throbbing.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy có một vết sẹo ở thái dương trái.",
+      "hint": "have a scar on her left, hiện tại đơn",
+      "sampleAnswer": "She has a scar on her left temple.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mồ hôi chảy xuống thái dương ông.",
+      "hint": "sweat, run down his, quá khứ",
+      "sampleAnswer": "Sweat ran down his temples.",
+      "alsoCorrect": [
+       "Sweat ran down his temple."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "temples"
+  ]
+ },
+ {
+  "id": 4798,
+  "word": "vein",
+  "ipa": "ˈveɪn",
+  "level": "C1",
+  "topics": [
+   "Sức khoẻ & cơ thể"
+  ],
+  "pronunciation": {
+   "stressNote": "Vần với rain: “vayn”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tĩnh mạch, mạch máu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cánh tay duỗi ra, y tá tìm đường gân xanh",
+     "prompt": "An outstretched arm as a nurse looks for a blue line"
+    },
+    "examples": [
+     {
+      "collocation": "find a vein",
+      "collocationVi": "tìm ven",
+      "en": "The nurse couldn't find a vein.",
+      "vi": "Cô y tá không tìm được ven.",
+      "grammar": {
+       "structure": "find a vein",
+       "points": [
+        "couldn't + V",
+        "a + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "blue veins",
+      "collocationVi": "gân xanh",
+      "en": "You can see the blue veins in her hands.",
+      "vi": "Có thể thấy gân xanh trên tay bà ấy.",
+      "grammar": {
+       "structure": "blue veins",
+       "points": [
+        "can + V",
+        "in her + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "varicose veins",
+      "collocationVi": "giãn tĩnh mạch",
+      "en": "Standing all day can cause varicose veins.",
+      "vi": "Đứng cả ngày có thể gây giãn tĩnh mạch.",
+      "grammar": {
+       "structure": "varicose veins",
+       "points": [
+        "V-ing làm chủ ngữ",
+        "can + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Vein đưa máu về tim; artery đưa máu từ tim đi. Vain (kiêu, vô ích) đọc giống hệt."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tĩnh mạch đưa máu về tim.",
+      "hint": "carry blood to the heart, hiện tại đơn",
+      "sampleAnswer": "Veins carry blood to the heart.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Một đường gân nổi lên trên trán anh ấy.",
+      "hint": "a, stand out on his forehead, quá khứ",
+      "sampleAnswer": "A vein stood out on his forehead.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Lá cây cũng có gân.",
+      "hint": "leaves, have, too, hiện tại đơn",
+      "sampleAnswer": "Leaves have veins, too.",
+      "alsoCorrect": [
+       "Leaves have veins too."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "theo kiểu đó, cùng hướng đó",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Kệ đĩa nhạc cùng một phong cách nằm sát nhau",
+     "prompt": "A shelf of records in one matching style"
+    },
+    "examples": [
+     {
+      "collocation": "in the same vein",
+      "collocationVi": "cùng kiểu đó",
+      "en": "Her next book is in the same vein.",
+      "vi": "Cuốn sách tiếp theo của cô ấy cũng cùng kiểu đó.",
+      "grammar": {
+       "structure": "in the same vein",
+       "points": [
+        "is + cụm giới từ",
+        "next + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "in a similar vein",
+      "collocationVi": "theo hướng tương tự",
+      "en": "He went on in a similar vein for an hour.",
+      "vi": "Ông ấy nói tiếp theo hướng tương tự suốt một tiếng.",
+      "grammar": {
+       "structure": "in a similar vein",
+       "points": [
+        "went on là tiếp tục",
+        "for + khoảng thời gian"
+       ]
+      }
+     },
+     {
+      "collocation": "in a lighter vein",
+      "collocationVi": "nhẹ nhàng hơn",
+      "en": "In a lighter vein, here's a joke.",
+      "vi": "Chuyển sang giọng nhẹ nhàng hơn, có một câu đùa đây.",
+      "grammar": {
+       "structure": "in a lighter vein",
+       "points": [
+        "here's + số ít",
+        "lighter là so sánh hơn"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Gần như luôn có in: in this vein, in the same vein."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bộ phim tiếp tục theo kiểu đó.",
+      "hint": "the film, continue in this, hiện tại đơn",
+      "sampleAnswer": "The film continues in this vein.",
+      "alsoCorrect": [
+       "The film continues in that vein."
+      ]
+     },
+     {
+      "promptVi": "Bài hát thứ hai cũng cùng kiểu.",
+      "hint": "the second song, in the same, hiện tại",
+      "sampleAnswer": "The second song is in the same vein.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy viết theo giọng nghiêm túc hơn.",
+      "hint": "in a more serious, quá khứ",
+      "sampleAnswer": "He wrote in a more serious vein.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "veins"
+  ]
+ },
+ {
+  "id": 4799,
+  "word": "venture",
+  "ipa": "ˈvɛntʃɝ",
+  "level": "C1",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “VEN-chur”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "dự án kinh doanh, liên doanh",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Hai người bắt tay trước cửa tiệm mới treo biển",
+     "prompt": "Two people shaking hands before a new storefront"
+    },
+    "examples": [
+     {
+      "collocation": "business venture",
+      "collocationVi": "dự án kinh doanh",
+      "en": "Her first business venture was a juice bar.",
+      "vi": "Dự án kinh doanh đầu tiên của cô ấy là quầy nước ép.",
+      "grammar": {
+       "structure": "a business venture",
+       "points": [
+        "was a + danh từ",
+        "first + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "joint venture",
+      "collocationVi": "liên doanh",
+      "en": "The two firms formed a joint venture.",
+      "vi": "Hai công ty lập một liên doanh.",
+      "grammar": {
+       "structure": "a joint venture",
+       "points": [
+        "formed thêm ed",
+        "two + số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "risky venture",
+      "collocationVi": "dự án rủi ro",
+      "en": "Opening a restaurant is a risky venture.",
+      "vi": "Mở nhà hàng là một dự án rủi ro.",
+      "grammar": {
+       "structure": "a risky venture",
+       "points": [
+        "V-ing làm chủ ngữ",
+        "is a + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Venture capital là vốn đầu tư mạo hiểm."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Dự án kinh doanh mới của anh ấy đang có lãi.",
+      "hint": "his new, make money, hiện tại tiếp diễn",
+      "sampleAnswer": "His new venture is making money.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Dự án thất bại trong một năm.",
+      "hint": "the, fail within a year, quá khứ",
+      "sampleAnswer": "The venture failed within a year.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ cần tiền cho dự án.",
+      "hint": "need money for the, hiện tại đơn",
+      "sampleAnswer": "They need money for the venture.",
+      "alsoCorrect": [
+       "They need money for their venture."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "dám nói, liều bước vào",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người cầm đèn pin bước vào hang tối",
+     "prompt": "A person with a flashlight stepping into a dark cave"
+    },
+    "examples": [
+     {
+      "collocation": "venture outside",
+      "collocationVi": "đánh bạo ra ngoài",
+      "en": "Nobody ventured outside in the storm.",
+      "vi": "Không ai dám ra ngoài trong cơn bão.",
+      "grammar": {
+       "structure": "venture + nơi",
+       "points": [
+        "ventured thêm d",
+        "in the + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "venture a guess",
+      "collocationVi": "đoán liều",
+      "en": "May I venture a guess?",
+      "vi": "Tôi đoán liều một câu được không?",
+      "grammar": {
+       "structure": "venture a guess",
+       "points": [
+        "may + chủ ngữ + V",
+        "a + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "venture into",
+      "collocationVi": "liều bước vào",
+      "en": "The hikers ventured into the cave.",
+      "vi": "Những người leo núi liều bước vào hang.",
+      "grammar": {
+       "structure": "venture into + danh từ",
+       "points": [
+        "ventured là quá khứ",
+        "into the + nơi"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Thành ngữ: Nothing ventured, nothing gained (không liều thì không được gì)."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Con mèo hiếm khi đi xa nhà.",
+      "hint": "the cat, rarely, far from home, hiện tại đơn",
+      "sampleAnswer": "The cat rarely ventures far from home.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy đang lấn sang mảng thời trang.",
+      "hint": "into fashion, hiện tại tiếp diễn",
+      "sampleAnswer": "She's venturing into fashion.",
+      "alsoCorrect": [
+       "She is venturing into fashion."
+      ]
+     },
+     {
+      "promptVi": "Tôi không dám đưa ra ý kiến.",
+      "hint": "not, an opinion, quá khứ",
+      "sampleAnswer": "I didn't venture an opinion.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "ventures",
+   "ventured",
+   "venturing"
+  ]
+ },
+ {
+  "id": 4800,
+  "word": "tendency",
+  "ipa": "ˈtɛndənsi",
+  "level": "B2",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “TEN-dun-see”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "xu hướng, thói hay",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tháp nghiêng dần về một phía theo từng khung",
+     "prompt": "A tower leaning a little more in each frame"
+    },
+    "examples": [
+     {
+      "collocation": "have a tendency to",
+      "collocationVi": "hay có thói",
+      "en": "I have a tendency to talk too fast.",
+      "vi": "Tôi có thói hay nói quá nhanh.",
+      "grammar": {
+       "structure": "have a tendency to + V",
+       "points": [
+        "to + V nguyên mẫu",
+        "too + trạng từ"
+       ]
+      }
+     },
+     {
+      "collocation": "natural tendency",
+      "collocationVi": "thiên hướng tự nhiên",
+      "en": "Babies have a natural tendency to copy faces.",
+      "vi": "Em bé có thiên hướng tự nhiên bắt chước nét mặt.",
+      "grammar": {
+       "structure": "a natural tendency to + V",
+       "points": [
+        "have không s vì babies",
+        "to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "tendency toward",
+      "collocationVi": "xu hướng nghiêng về",
+      "en": "His family has a tendency toward high blood pressure.",
+      "vi": "Gia đình anh ấy hay bị huyết áp cao.",
+      "grammar": {
+       "structure": "a tendency toward + danh từ",
+       "points": [
+        "has vì family số ít",
+        "toward + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Động từ tend to: I tend to talk too fast, nghĩa như have a tendency to."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Sữa hay trào ra.",
+      "hint": "milk, have a, to boil over, hiện tại đơn",
+      "sampleAnswer": "Milk has a tendency to boil over.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy hay quên tên.",
+      "hint": "have a, forget names, hiện tại đơn",
+      "sampleAnswer": "She has a tendency to forget names.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thói hay lo của bạn không giúp ích gì.",
+      "hint": "your, to worry, help, phủ định, hiện tại đơn",
+      "sampleAnswer": "Your tendency to worry doesn't help.",
+      "alsoCorrect": [
+       "Your tendency to worry isn't helping."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "tend",
+    "partOfSpeech": "động từ",
+    "meaningVi": "có xu hướng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "tendencies"
+  ]
+ }
+]

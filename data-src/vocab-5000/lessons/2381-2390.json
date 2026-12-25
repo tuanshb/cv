@@ -1,0 +1,1509 @@
+[
+ {
+  "id": 2381,
+  "word": "million",
+  "ipa": "ˈmɪljən",
+  "level": "A1",
+  "topics": [
+   "Khoa học & con số"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “MIL-yun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "số từ",
+    "meaningVi": "triệu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chồng tờ tiền cao ngất trên cân, màn hình bảy chữ số",
+     "prompt": "A towering cash stack with a seven-digit display"
+    },
+    "examples": [
+     {
+      "collocation": "two million",
+      "collocationVi": "hai triệu",
+      "en": "Two million people live here.",
+      "vi": "Hai triệu người sống ở đây.",
+      "grammar": {
+       "structure": "số + million",
+       "points": [
+        "million không s sau con số",
+        "live không s"
+       ]
+      }
+     },
+     {
+      "collocation": "millions of",
+      "collocationVi": "hàng triệu",
+      "en": "Millions of birds fly south.",
+      "vi": "Hàng triệu con chim bay về phương nam.",
+      "grammar": {
+       "structure": "millions of + số nhiều",
+       "points": [
+        "có s và of khi không nêu số",
+        "fly không s"
+       ]
+      }
+     },
+     {
+      "collocation": "cost a million",
+      "collocationVi": "giá một triệu, tốn một triệu",
+      "en": "That house costs a million dollars.",
+      "vi": "Căn nhà đó giá một triệu đô.",
+      "grammar": {
+       "structure": "a million + danh từ",
+       "points": [
+        "costs thêm s",
+        "a million không có s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Thanks a million là cảm ơn rất nhiều. One in a million là hiếm có."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ bán được ba triệu cuốn.",
+      "hint": "sell three, copies, quá khứ",
+      "sampleAnswer": "They sold three million copies.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hàng triệu người xem trận đấu.",
+      "hint": "of people, watch the game, số nhiều, quá khứ",
+      "sampleAnswer": "Millions of people watched the game.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy trúng một triệu đô.",
+      "hint": "win a, dollars, quá khứ",
+      "sampleAnswer": "She won a million dollars.",
+      "alsoCorrect": [
+       "She won one million dollars."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "millionaire",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "triệu phú"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "millions"
+  ]
+ },
+ {
+  "id": 2382,
+  "word": "mistake",
+  "ipa": "mɪˈsteɪk",
+  "level": "A1",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “mih-STAYK”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lỗi, sai lầm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cục tẩy cọ trên bài làm có dấu X đỏ",
+     "prompt": "An eraser rubbing a page beside a red X"
+    },
+    "examples": [
+     {
+      "collocation": "make a mistake",
+      "collocationVi": "mắc lỗi, phạm sai lầm",
+      "en": "Don't be afraid to make a mistake.",
+      "vi": "Đừng sợ mắc lỗi.",
+      "grammar": {
+       "structure": "make a mistake",
+       "points": [
+        "dùng make, không dùng do",
+        "afraid to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "by mistake",
+      "collocationVi": "do nhầm, nhầm",
+      "en": "I took your bag by mistake.",
+      "vi": "Tôi lấy nhầm túi của bạn.",
+      "grammar": {
+       "structure": "by mistake",
+       "points": [
+        "took là quá khứ của take",
+        "không có a"
+       ]
+      }
+     },
+     {
+      "collocation": "big mistake",
+      "collocationVi": "sai lầm lớn",
+      "en": "Selling the truck was a big mistake.",
+      "vi": "Bán chiếc xe tải là một sai lầm lớn.",
+      "grammar": {
+       "structure": "a big mistake",
+       "points": [
+        "V-ing làm chủ ngữ",
+        "was + a"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Mistake dùng hằng ngày. Error trang trọng, kỹ thuật hơn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "error",
+      "nuance": "lỗi kỹ thuật",
+      "en": "The screen shows an error.",
+      "vi": "Màn hình hiện một lỗi kỹ thuật."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đó là lỗi của tôi.",
+      "hint": "my, quá khứ",
+      "sampleAnswer": "It was my mistake.",
+      "alsoCorrect": [
+       "That was my mistake."
+      ]
+     },
+     {
+      "promptVi": "Có ba lỗi trong email này.",
+      "hint": "there are three, in this email",
+      "sampleAnswer": "There are three mistakes in this email.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy hiếm khi thừa nhận sai lầm.",
+      "hint": "rarely admit his, số nhiều, hiện tại đơn",
+      "sampleAnswer": "He rarely admits his mistakes.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "mistaken",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nhầm lẫn"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "mistakes"
+  ]
+ },
+ {
+  "id": 2383,
+  "word": "mostly",
+  "ipa": "ˈmoʊstli",
+  "level": "A2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “MOHST-lee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "chủ yếu, phần lớn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bình thủy tinh đầy kẹo đỏ, chỉ vài viên xanh",
+     "prompt": "A jar of red candies with only a few green ones"
+    },
+    "examples": [
+     {
+      "collocation": "mostly because",
+      "collocationVi": "chủ yếu là vì, phần lớn là vì",
+      "en": "I went mostly because of the food.",
+      "vi": "Tôi đi chủ yếu là vì đồ ăn.",
+      "grammar": {
+       "structure": "mostly because of + danh từ",
+       "points": [
+        "went là quá khứ của go",
+        "because of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "mostly empty",
+      "collocationVi": "phần lớn trống, hầu như trống",
+      "en": "The train was mostly empty.",
+      "vi": "Tàu phần lớn trống.",
+      "grammar": {
+       "structure": "mostly + tính từ",
+       "points": [
+        "was + mostly + tính từ",
+        "gần hết, không phải hết"
+       ]
+      }
+     },
+     {
+      "collocation": "mostly at home",
+      "collocationVi": "chủ yếu ở nhà, phần lớn ở nhà",
+      "en": "We eat mostly at home.",
+      "vi": "Chúng tôi ăn chủ yếu ở nhà.",
+      "grammar": {
+       "structure": "V + mostly + nơi",
+       "points": [
+        "eat không s",
+        "at home không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Most là hầu hết, đứng trước danh từ: most people. Mostly là trạng từ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "mainly",
+      "nuance": "đa phần",
+      "en": "The guests were mainly students.",
+      "vi": "Khách đa phần là sinh viên."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Trời chủ yếu nắng hôm nay.",
+      "hint": "it, sunny today, hiện tại",
+      "sampleAnswer": "It's mostly sunny today.",
+      "alsoCorrect": [
+       "It is mostly sunny today."
+      ]
+     },
+     {
+      "promptVi": "Họ chủ yếu bán đồ chơi.",
+      "hint": "sell toys, hiện tại đơn",
+      "sampleAnswer": "They mostly sell toys.",
+      "alsoCorrect": [
+       "They sell mostly toys."
+      ]
+     },
+     {
+      "promptVi": "Lỗi phần lớn là của tôi.",
+      "hint": "the fault, mine, quá khứ",
+      "sampleAnswer": "The fault was mostly mine.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2384,
+  "word": "motorcycle",
+  "ipa": "ˈmoʊtɝsaɪkəl",
+  "level": "A2",
+  "topics": [
+   "Đi lại & du lịch"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “MOH-ter-sy-kul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "xe máy",
+    "register": "trung tính",
+    "image": {
+     "alt": "Xe hai bánh màu đen sáng bóng dựng trước quán ăn xa lộ",
+     "prompt": "A black-and-chrome two-wheeler outside a highway diner"
+    },
+    "examples": [
+     {
+      "collocation": "ride a motorcycle",
+      "collocationVi": "đi xe máy, chạy xe máy",
+      "en": "You need a license to ride a motorcycle.",
+      "vi": "Bạn cần bằng lái để đi xe máy.",
+      "grammar": {
+       "structure": "ride a motorcycle",
+       "points": [
+        "dùng ride, không dùng drive",
+        "to V chỉ mục đích"
+       ]
+      }
+     },
+     {
+      "collocation": "motorcycle helmet",
+      "collocationVi": "mũ bảo hiểm xe máy",
+      "en": "His motorcycle helmet saved him.",
+      "vi": "Mũ bảo hiểm xe máy đã cứu anh ấy.",
+      "grammar": {
+       "structure": "a motorcycle helmet",
+       "points": [
+        "saved thêm d",
+        "his + danh từ ghép"
+       ]
+      }
+     },
+     {
+      "collocation": "back of a motorcycle",
+      "collocationVi": "sau xe máy, yên sau xe máy",
+      "en": "I crossed Vietnam on the back of a motorcycle.",
+      "vi": "Tôi đi xuyên Việt Nam trên yên sau xe máy.",
+      "grammar": {
+       "structure": "on the back of a motorcycle",
+       "points": [
+        "crossed thêm ed",
+        "on the back of"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Ở Mỹ motorcycle thường là xe lớn. Xe tay ga gọi là scooter."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "motorbike",
+      "nuance": "xe gắn máy",
+      "en": "He rents out motorbikes.",
+      "vi": "Anh ấy cho thuê xe gắn máy."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Xe máy của anh ấy rất ồn.",
+      "hint": "his, really loud, hiện tại",
+      "sampleAnswer": "His motorcycle is really loud.",
+      "alsoCorrect": [
+       "His motorcycle is very loud."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy sửa xe máy.",
+      "hint": "fix, số nhiều, hiện tại đơn",
+      "sampleAnswer": "She fixes motorcycles.",
+      "alsoCorrect": [
+       "She repairs motorcycles."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy ngã xe máy.",
+      "hint": "fall off his, quá khứ",
+      "sampleAnswer": "He fell off his motorcycle.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "motorcycles"
+  ]
+ },
+ {
+  "id": 2385,
+  "word": "powder",
+  "ipa": "ˈpaʊdɝ",
+  "level": "B1",
+  "topics": [
+   "Sức khoẻ & cơ thể",
+   "Ăn uống & nấu nướng"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “POW-der”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "bột, phấn (bột mịn)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Muỗng xúc bụi trắng mịn, một ít bay lên",
+     "prompt": "A scoop of fine white dust puffing upward"
+    },
+    "examples": [
+     {
+      "collocation": "baby powder",
+      "collocationVi": "phấn rôm, phấn em bé",
+      "en": "The room smells like baby powder.",
+      "vi": "Căn phòng có mùi như phấn rôm.",
+      "grammar": {
+       "structure": "baby powder",
+       "points": [
+        "smells thêm s",
+        "không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "baking powder",
+      "collocationVi": "bột nở",
+      "en": "Add a teaspoon of baking powder.",
+      "vi": "Cho một thìa cà phê bột nở.",
+      "grammar": {
+       "structure": "baking powder",
+       "points": [
+        "câu mệnh lệnh",
+        "a teaspoon of + không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "ground into powder",
+      "collocationVi": "nghiền thành bột, xay thành bột",
+      "en": "The seeds are ground into powder.",
+      "vi": "Hạt được nghiền thành bột.",
+      "grammar": {
+       "structure": "be ground into powder",
+       "points": [
+        "ground là V3 của grind",
+        "into là thành"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Powder là bột mịn nói chung. Bột mì là flour."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Loại bột này tan trong nước.",
+      "hint": "this, dissolve in water, hiện tại đơn",
+      "sampleAnswer": "This powder dissolves in water.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy thoa phấn lên mặt.",
+      "hint": "put, on her face, quá khứ",
+      "sampleAnswer": "She put powder on her face.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bột giặt ở dưới bồn rửa.",
+      "hint": "the washing, under the sink, hiện tại",
+      "sampleAnswer": "The washing powder is under the sink.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "powdery",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "mịn như bột"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "powders"
+  ]
+ },
+ {
+  "id": 2386,
+  "word": "powerful",
+  "ipa": "ˈpaʊɝfəl",
+  "level": "B1",
+  "topics": [
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “POW-er-ful”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "mạnh, quyền lực",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đầu máy xe lửa khổng lồ kéo đoàn toa dài qua núi",
+     "prompt": "A massive locomotive hauling a long train over a pass"
+    },
+    "examples": [
+     {
+      "collocation": "powerful engine",
+      "collocationVi": "động cơ mạnh",
+      "en": "The boat has a powerful engine.",
+      "vi": "Chiếc thuyền có động cơ mạnh.",
+      "grammar": {
+       "structure": "a powerful + danh từ",
+       "points": [
+        "has đi với số ít",
+        "a + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "powerful people",
+      "collocationVi": "người có quyền lực, những người quyền lực",
+      "en": "She knows some powerful people.",
+      "vi": "Cô ấy quen vài người có quyền lực.",
+      "grammar": {
+       "structure": "powerful people",
+       "points": [
+        "knows thêm s",
+        "some + số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "most powerful",
+      "collocationVi": "mạnh nhất, quyền lực nhất",
+      "en": "It's the most powerful computer we sell.",
+      "vi": "Đó là máy tính mạnh nhất chúng tôi bán.",
+      "grammar": {
+       "structure": "the most powerful + danh từ",
+       "points": [
+        "tính từ dài dùng most",
+        "we sell bổ nghĩa"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Powerful là đầy power, tức là đầy sức mạnh."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "strong",
+      "nuance": "khỏe",
+      "en": "Oxen are strong animals.",
+      "vi": "Bò kéo là loài vật khỏe."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "weak",
+      "nuance": "yếu",
+      "en": "The signal is weak.",
+      "vi": "Tín hiệu yếu."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đó là một trận động đất mạnh.",
+      "hint": "it, a, earthquake, quá khứ",
+      "sampleAnswer": "It was a powerful earthquake.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Gia đình ông ấy rất quyền lực.",
+      "hint": "his family, very, hiện tại",
+      "sampleAnswer": "His family is very powerful.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Loại thuốc này rất mạnh.",
+      "hint": "this drug, really, hiện tại",
+      "sampleAnswer": "This drug is really powerful.",
+      "alsoCorrect": [
+       "This drug is very powerful."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "(bài nói, câu chuyện) lay động",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khán phòng đứng dậy, vài người lau nước mắt",
+     "prompt": "An audience rising, some wiping tears"
+    },
+    "examples": [
+     {
+      "collocation": "powerful speech",
+      "collocationVi": "bài phát biểu lay động, bài nói lay động",
+      "en": "Her powerful speech moved the crowd.",
+      "vi": "Bài phát biểu lay động của cô ấy làm đám đông xúc động.",
+      "grammar": {
+       "structure": "a powerful speech",
+       "points": [
+        "moved thêm d",
+        "move ở đây là làm xúc động"
+       ]
+      }
+     },
+     {
+      "collocation": "powerful story",
+      "collocationVi": "câu chuyện lay động",
+      "en": "The film tells a powerful story.",
+      "vi": "Phim kể một câu chuyện lay động.",
+      "grammar": {
+       "structure": "a powerful story",
+       "points": [
+        "tells thêm s",
+        "a + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "powerful image",
+      "collocationVi": "hình ảnh lay động",
+      "en": "That's a powerful image.",
+      "vi": "Đó là một hình ảnh lay động.",
+      "grammar": {
+       "structure": "a powerful image",
+       "points": [
+        "that's là that is",
+        "khen ảnh, phim, thơ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Dùng khen speech, story, song, performance, image."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "moving",
+      "nuance": "cảm động",
+      "en": "It was a moving letter.",
+      "vi": "Đó là một lá thư cảm động."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cảnh cuối thật lay động.",
+      "hint": "the last scene, quá khứ",
+      "sampleAnswer": "The last scene was powerful.",
+      "alsoCorrect": [
+       "The final scene was powerful."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy viết một bài hát lay động.",
+      "hint": "write a, song, quá khứ",
+      "sampleAnswer": "She wrote a powerful song.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Lời của ông ấy lay động nhưng đơn giản.",
+      "hint": "his words, but simple, quá khứ",
+      "sampleAnswer": "His words were powerful but simple.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "power",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sức mạnh, quyền lực"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2387,
+  "word": "downward",
+  "ipa": "ˈdaʊnwɝd",
+  "level": "B2",
+  "topics": [
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “DOWN-werd”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "đi xuống",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mũi tên đỏ trên biểu đồ dốc xuống góc phải",
+     "prompt": "A red chart arrow sloping to the lower right"
+    },
+    "examples": [
+     {
+      "collocation": "downward trend",
+      "collocationVi": "xu hướng đi xuống, chiều hướng đi xuống",
+      "en": "Sales show a downward trend.",
+      "vi": "Doanh số cho thấy xu hướng đi xuống.",
+      "grammar": {
+       "structure": "a downward trend",
+       "points": [
+        "show không s vì sales số nhiều",
+        "a + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "downward spiral",
+      "collocationVi": "vòng xoáy đi xuống",
+      "en": "His life was in a downward spiral.",
+      "vi": "Cuộc đời anh ấy rơi vào vòng xoáy đi xuống.",
+      "grammar": {
+       "structure": "a downward spiral",
+       "points": [
+        "was in + a",
+        "càng lúc càng tệ"
+       ]
+      }
+     },
+     {
+      "collocation": "downward slope",
+      "collocationVi": "dốc đi xuống, con dốc đi xuống",
+      "en": "The path has a gentle downward slope.",
+      "vi": "Lối đi có một con dốc đi xuống thoai thoải.",
+      "grammar": {
+       "structure": "a downward slope",
+       "points": [
+        "has đi với số ít",
+        "gentle là thoai thoải"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Tính từ downward đứng trước danh từ, không có s."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "upward",
+      "nuance": "đi lên",
+      "en": "We need an upward trend.",
+      "vi": "Chúng ta cần xu hướng đi lên."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Giá đang chịu áp lực đi xuống.",
+      "hint": "prices, under, pressure, hiện tại",
+      "sampleAnswer": "Prices are under downward pressure.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Biểu đồ có đường đi xuống.",
+      "hint": "the chart, a, line, hiện tại đơn",
+      "sampleAnswer": "The chart has a downward line.",
+      "alsoCorrect": [
+       "The graph has a downward line."
+      ]
+     },
+     {
+      "promptVi": "Một chuyển động đi xuống của bàn tay.",
+      "hint": "a, movement of the hand",
+      "sampleAnswer": "A downward movement of the hand.",
+      "alsoCorrect": [
+       "A downward motion of the hand."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "xuống dưới",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người nhìn từ đỉnh thác, nước lao về vực sâu",
+     "prompt": "Someone atop a waterfall watching water plunge into a gorge"
+    },
+    "examples": [
+     {
+      "collocation": "face downward",
+      "collocationVi": "úp mặt xuống dưới, úp xuống dưới",
+      "en": "Place the paper face downward.",
+      "vi": "Đặt tờ giấy úp mặt xuống dưới.",
+      "grammar": {
+       "structure": "V + downward",
+       "points": [
+        "câu mệnh lệnh",
+        "downward đứng sau"
+       ]
+      }
+     },
+     {
+      "collocation": "pointed downward",
+      "collocationVi": "chĩa xuống dưới, chỉ xuống dưới",
+      "en": "The arrow pointed downward.",
+      "vi": "Mũi tên chỉ xuống dưới.",
+      "grammar": {
+       "structure": "point downward",
+       "points": [
+        "pointed thêm ed",
+        "the arrow"
+       ]
+      }
+     },
+     {
+      "collocation": "slopes downward",
+      "collocationVi": "dốc xuống dưới, thoải xuống dưới",
+      "en": "The yard slopes downward to the creek.",
+      "vi": "Khu sân dốc xuống dưới về phía con lạch.",
+      "grammar": {
+       "structure": "slope downward",
+       "points": [
+        "slopes thêm s",
+        "to + nơi"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Trạng từ có thể viết downward hoặc downwards. Mỹ thích downward."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "down",
+      "nuance": "xuống",
+      "en": "She sat down.",
+      "vi": "Cô ấy ngồi xuống."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "upward",
+      "nuance": "lên trên",
+      "en": "Smoke drifts upward.",
+      "vi": "Khói bay lên trên."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Anh ấy nhìn xuống dưới.",
+      "hint": "look, quá khứ",
+      "sampleAnswer": "He looked downward.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Rễ mọc xuống dưới.",
+      "hint": "roots, grow, hiện tại đơn",
+      "sampleAnswer": "Roots grow downward.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Máy bay nghiêng xuống dưới.",
+      "hint": "the plane, tilt, quá khứ",
+      "sampleAnswer": "The plane tilted downward.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2388,
+  "word": "drag",
+  "ipa": "ˈdræg",
+  "level": "B2",
+  "topics": [
+   "Động từ thông dụng",
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “drag”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "kéo lê, lôi đi",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đứa bé lôi cái chăn dài quét trên sàn",
+     "prompt": "A toddler trailing a long blanket across the floor"
+    },
+    "examples": [
+     {
+      "collocation": "drag the chair",
+      "collocationVi": "kéo lê cái ghế, kéo cái ghế",
+      "en": "Don't drag the chair across the floor.",
+      "vi": "Đừng kéo lê cái ghế trên sàn.",
+      "grammar": {
+       "structure": "drag + A + across + B",
+       "points": [
+        "don't + V",
+        "across là ngang qua"
+       ]
+      }
+     },
+     {
+      "collocation": "dragged me to",
+      "collocationVi": "lôi tôi đi, lôi tôi tới",
+      "en": "She dragged me to a yoga class.",
+      "vi": "Cô ấy lôi tôi tới một lớp yoga.",
+      "grammar": {
+       "structure": "drag + người + to + nơi",
+       "points": [
+        "dragged gấp đôi g",
+        "nghĩa vui, đi miễn cưỡng"
+       ]
+      }
+     },
+     {
+      "collocation": "drag and drop",
+      "collocationVi": "kéo và thả, kéo thả",
+      "en": "Drag and drop the file here.",
+      "vi": "Kéo và thả tệp vào đây.",
+      "grammar": {
+       "structure": "drag and drop + danh từ",
+       "points": [
+        "thao tác chuột",
+        "câu mệnh lệnh"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "It's a drag là chán phèo. Drag queen là nam giả nữ biểu diễn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "pull",
+      "nuance": "giật",
+      "en": "Pull the cord.",
+      "vi": "Giật sợi dây."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "push",
+      "nuance": "đẩy",
+      "en": "Push the cart.",
+      "vi": "Đẩy cái xe đẩy."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Con chó lôi chiếc giày ra ngoài.",
+      "hint": "the dog, the shoe outside, quá khứ",
+      "sampleAnswer": "The dog dragged the shoe outside.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ kéo lê chiếc thuyền lên bờ.",
+      "hint": "the boat onto the shore, quá khứ",
+      "sampleAnswer": "They dragged the boat onto the shore.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Áo khoác của bạn đang kéo lê trên đất.",
+      "hint": "your coat, on the ground, hiện tại tiếp diễn",
+      "sampleAnswer": "Your coat is dragging on the ground.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "kéo dài mãi",
+    "register": "trung tính",
+    "image": {
+     "alt": "Học sinh gục cằm nhìn đồng hồ chảy nhão trên tường",
+     "prompt": "A chin-propped student watching a melting wall clock"
+    },
+    "examples": [
+     {
+      "collocation": "dragged on",
+      "collocationVi": "kéo dài mãi, kéo dài lê thê",
+      "en": "The meeting dragged on for hours.",
+      "vi": "Cuộc họp kéo dài lê thê nhiều tiếng.",
+      "grammar": {
+       "structure": "drag on",
+       "points": [
+        "dragged gấp đôi g",
+        "for hours là nhiều tiếng"
+       ]
+      }
+     },
+     {
+      "collocation": "drag your feet",
+      "collocationVi": "lần lữa, dây dưa kéo dài mãi",
+      "en": "Don't drag your feet on this.",
+      "vi": "Đừng lần lữa chuyện này.",
+      "grammar": {
+       "structure": "drag + sở hữu + feet",
+       "points": [
+        "don't + V",
+        "on + việc"
+       ]
+      }
+     },
+     {
+      "collocation": "day dragged",
+      "collocationVi": "ngày kéo dài mãi, ngày dài lê thê",
+      "en": "The day dragged without you.",
+      "vi": "Không có bạn, ngày dài lê thê.",
+      "grammar": {
+       "structure": "thời gian + drag",
+       "points": [
+        "dragged gấp đôi g",
+        "without + người"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Hay đi với on: drag on."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "linger",
+      "nuance": "nán lại",
+      "en": "The pain lingered for weeks.",
+      "vi": "Cơn đau nán lại nhiều tuần."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "fly by",
+      "nuance": "trôi vèo",
+      "en": "The weekend flew by.",
+      "vi": "Cuối tuần trôi vèo."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Mùa đông cứ kéo dài mãi.",
+      "hint": "the winter, on, quá khứ",
+      "sampleAnswer": "The winter dragged on.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Vụ kiện kéo dài hai năm.",
+      "hint": "the lawsuit, on for two years, quá khứ",
+      "sampleAnswer": "The lawsuit dragged on for two years.",
+      "alsoCorrect": [
+       "The case dragged on for two years."
+      ]
+     },
+     {
+      "promptVi": "Đoạn giữa phim hơi lê thê.",
+      "hint": "the middle of the movie, a bit, hiện tại đơn",
+      "sampleAnswer": "The middle of the movie drags a bit.",
+      "alsoCorrect": [
+       "The middle of the movie drags a little."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "drags",
+   "dragged",
+   "dragging"
+  ]
+ },
+ {
+  "id": 2389,
+  "word": "engaging",
+  "ipa": "ɪnˈgeɪdʒɪŋ",
+  "level": "C1",
+  "topics": [
+   "Tính chất & mô tả",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “en-GAY-jing”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thu hút, thú vị",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người kể chuyện tay vung rộng, trẻ ngồi há miệng nghe",
+     "prompt": "A wide-gesturing storyteller before open-mouthed kids"
+    },
+    "examples": [
+     {
+      "collocation": "engaging speaker",
+      "collocationVi": "diễn giả thu hút, người nói chuyện thu hút",
+      "en": "He's an engaging speaker.",
+      "vi": "Ông ấy là một diễn giả thu hút.",
+      "grammar": {
+       "structure": "an engaging + người",
+       "points": [
+        "an trước nguyên âm",
+        "he's là he is"
+       ]
+      }
+     },
+     {
+      "collocation": "engaging story",
+      "collocationVi": "câu chuyện thu hút, câu chuyện thú vị",
+      "en": "The book tells an engaging story.",
+      "vi": "Cuốn sách kể một câu chuyện thu hút.",
+      "grammar": {
+       "structure": "an engaging story",
+       "points": [
+        "tells thêm s",
+        "an + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "more engaging",
+      "collocationVi": "thu hút hơn, thú vị hơn",
+      "en": "Pictures make the lesson more engaging.",
+      "vi": "Hình ảnh làm bài học thú vị hơn.",
+      "grammar": {
+       "structure": "make + danh từ + more engaging",
+       "points": [
+        "make không s",
+        "tính từ dài dùng more"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Engaging là thu hút, engaged là đã đính hôn hoặc đang tập trung."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "captivating",
+      "nuance": "mê hoặc",
+      "en": "Her voice is captivating.",
+      "vi": "Giọng cô ấy mê hoặc."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "dull",
+      "nuance": "tẻ nhạt",
+      "en": "The class was dull.",
+      "vi": "Buổi học thật tẻ nhạt."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Trò chơi rất thú vị với trẻ em.",
+      "hint": "the game, for kids, hiện tại",
+      "sampleAnswer": "The game is engaging for kids.",
+      "alsoCorrect": [
+       "The game is very engaging for kids."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy có nụ cười thu hút.",
+      "hint": "have an, smile, hiện tại đơn",
+      "sampleAnswer": "She has an engaging smile.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Trang web của họ không thu hút.",
+      "hint": "their website, phủ định, hiện tại",
+      "sampleAnswer": "Their website isn't engaging.",
+      "alsoCorrect": [
+       "Their website is not engaging."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "engage",
+    "partOfSpeech": "động từ",
+    "meaningVi": "thu hút"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2390,
+  "word": "enrich",
+  "ipa": "ɛnˈrɪtʃ",
+  "level": "C1",
+  "topics": [
+   "Tính chất & mô tả",
+   "Mua sắm & tiền bạc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “en-RITCH”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm phong phú, làm giàu thêm (về tinh thần, chất lượng)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cây khô xám nở đầy sách, nốt nhạc và bản đồ",
+     "prompt": "A gray tree blooming with books, notes and maps"
+    },
+    "examples": [
+     {
+      "collocation": "enrich your life",
+      "collocationVi": "làm phong phú cuộc sống của bạn, làm phong phú thêm cuộc sống",
+      "en": "Travel can enrich your life.",
+      "vi": "Du lịch có thể làm phong phú thêm cuộc sống của bạn.",
+      "grammar": {
+       "structure": "enrich + sở hữu + life",
+       "points": [
+        "can + V",
+        "your + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "enriched with vitamins",
+      "collocationVi": "được bổ sung vitamin, làm giàu thêm vitamin",
+      "en": "This bread is enriched with vitamins.",
+      "vi": "Bánh mì này được bổ sung vitamin.",
+      "grammar": {
+       "structure": "be enriched with + danh từ",
+       "points": [
+        "is + V3 là bị động",
+        "hay thấy trên bao bì"
+       ]
+      }
+     },
+     {
+      "collocation": "enriches the soil",
+      "collocationVi": "làm đất màu mỡ, làm giàu thêm cho đất",
+      "en": "Compost enriches the soil.",
+      "vi": "Phân ủ làm đất màu mỡ.",
+      "grammar": {
+       "structure": "enrich the soil",
+       "points": [
+        "enriches thêm es",
+        "compost không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "En cộng rich: làm cho giàu, có thể là giàu kiến thức."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "enhance",
+      "nuance": "tăng thêm chất",
+      "en": "Herbs enhance the flavor.",
+      "vi": "Rau thơm tăng thêm chất cho hương vị."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Âm nhạc làm phong phú cuộc sống của chúng ta.",
+      "hint": "music, our lives, hiện tại đơn",
+      "sampleAnswer": "Music enriches our lives.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đọc sách làm giàu vốn từ của bạn.",
+      "hint": "reading, your vocabulary, hiện tại đơn",
+      "sampleAnswer": "Reading enriches your vocabulary.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tình bạn của họ làm phong phú cuộc đời cô ấy.",
+      "hint": "their friendship, her life, quá khứ",
+      "sampleAnswer": "Their friendship enriched her life.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm cho ai đó, tổ chức hoặc vùng đất giàu có hơn (về tiền bạc)",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Ống dẫn dầu chảy ra đồng vàng đổ vào túi vài người",
+     "prompt": "An oil pipe pouring gold coins into a few pockets"
+    },
+    "examples": [
+     {
+      "collocation": "enriched a few",
+      "collocationVi": "làm giàu cho một số ít, chỉ làm giàu cho vài",
+      "en": "The deal enriched a few families.",
+      "vi": "Thỏa thuận chỉ làm giàu cho vài gia đình.",
+      "grammar": {
+       "structure": "enrich + người",
+       "points": [
+        "enriched thêm ed",
+        "a few + số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "enrich themselves",
+      "collocationVi": "làm giàu cho bản thân, tự làm giàu",
+      "en": "They used the charity to enrich themselves.",
+      "vi": "Họ dùng quỹ từ thiện để làm giàu cho bản thân.",
+      "grammar": {
+       "structure": "enrich + themselves",
+       "points": [
+        "to V chỉ mục đích",
+        "ý chê"
+       ]
+      }
+     },
+     {
+      "collocation": "enriched the region",
+      "collocationVi": "làm vùng này giàu có, làm giàu cho cả vùng",
+      "en": "Oil enriched the region.",
+      "vi": "Dầu mỏ làm giàu cho cả vùng.",
+      "grammar": {
+       "structure": "enrich + nơi",
+       "points": [
+        "enriched thêm ed",
+        "oil không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Enrich yourself thường có ý chê: làm giàu nhờ chức quyền."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "impoverish",
+      "nuance": "làm cho nghèo đi",
+      "en": "The war impoverished the country.",
+      "vi": "Chiến tranh làm cho đất nước nghèo đi."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Thương mại làm giàu cho thành phố cảng.",
+      "hint": "trade, the port city, quá khứ",
+      "sampleAnswer": "Trade enriched the port city.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ông ta tự làm giàu khi đang tại chức.",
+      "hint": "himself in office, quá khứ",
+      "sampleAnswer": "He enriched himself in office.",
+      "alsoCorrect": [
+       "He enriched himself while in office."
+      ]
+     },
+     {
+      "promptVi": "Vàng làm giàu cho nhà vua.",
+      "hint": "gold, the king, quá khứ",
+      "sampleAnswer": "Gold enriched the king.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "enrichment",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự làm giàu thêm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "enriches",
+   "enriched",
+   "enriching"
+  ]
+ }
+]

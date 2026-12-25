@@ -179,6 +179,7 @@ SPOKEN = [
     (r"(?i)\b(fresh|local|own) produce\b", r"\1 pro-duce"),
     (r"\bproduce section\b", "pro-duce section"),
     (r"\bread from her\b", "red from her"),
+    (r"\b(I read a profile|actors read the script|She read a passage)\b", lambda m: m.group(1).replace("read", "red")),
     (r"\b(She|He|newscaster) read (?=one\b|the\b)", r"\1 red "),
     (r"\b(never|that I) read it\b", r"\1 red it"),
     (r"\b(banks|park|would|will) close (?=early|at\b|soon)", r"\1 cloze "),

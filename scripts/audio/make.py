@@ -53,7 +53,7 @@ SPOKEN = [
     (r"\bex-husband lives\b", "ex-husband livs"),
     (r"\bTear the paper\b", "Tare the paper"),
     (r"\bUse (?=[a-z])", "Yooze "),
-    (r"\b(Farmers|bulbs|Doctors|They) use\b", r"\1 yooze"),
+    (r"\b(Farmers|bulbs|Doctors|They|[Pp]eople) use\b", r"\1 yooze"),
     (r"\b(She|He|newscaster) read (?=the (letter|headlines))", r"\1 red "),
     (r"\bI read (?=an article|the entire book|a big chunk|standing up)", "I red "),
     (r"\bnever read it\b", "never red it"),

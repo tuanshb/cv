@@ -178,6 +178,7 @@ SPOKEN = [
     (r"\bLive within\b", "Liv within"),
     (r"\bcouple lives next\b", "couple livs next"),
     (r"\bWe read a case\b", "We red a case"),
+    (r"\bI read about it in the newsletter", "I red about it in the newsletter"),
     (r"\bStores use data\b", "Stores yooze data"),
     (r"\bGrandma winds\b", "Grandma wines"),
     (r"\bHe winds the\b", "He wines the"),

@@ -178,6 +178,7 @@ SPOKEN = [
     (r"\bLive within\b", "Liv within"),
     (r"\bcouple lives next\b", "couple livs next"),
     (r"\bWe read a case\b", "We red a case"),
+    (r"\bWhich console\b", "Which cahnsole"),
     (r"\bthousand people live here\b", "thousand people liv here"),
     (r"\bcolony lives under\b", "colony livs under"),
     (r"\bI read comics under\b", "I red comics under"),

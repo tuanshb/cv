@@ -176,6 +176,7 @@ SPOKEN = [
     (r"\b(her|His|Their) aged\b", r"\1 aijid"),
     (r"\b([Tt]he) aged(?=\.| king)", r"\1 aijid"),
     (r"\bLive within\b", "Liv within"),
+    (r"\bhard but lives\b", "hard but livs"),
     (r"\blandlord lives\b", "landlord livs"),
     (r"\bFirst, separate the\b", "First, sepperate the"),
     (r"\bI read six books in total\b", "I red six books in total"),

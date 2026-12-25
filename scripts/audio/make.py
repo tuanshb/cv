@@ -179,6 +179,8 @@ SPOKEN = [
     (r"\bcouple lives next\b", "couple livs next"),
     (r"\bWe read a case\b", "We red a case"),
     (r"\bPros use\b", "Pros yooze"),
+    (r"\bcourt read the\b", "court red the"),
+    (r"\byou use power\b", "you yooze power"),
     (r"\bhard but lives\b", "hard but livs"),
     (r"\blandlord lives\b", "landlord livs"),
     (r"\bFirst, separate the\b", "First, sepperate the"),

@@ -1,0 +1,1515 @@
+[
+ {
+  "id": 3591,
+  "word": "blanket",
+  "ipa": "ˈblæŋkət",
+  "level": "B2",
+  "topics": [
+   "Nhà cửa & sinh hoạt",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “BLANG-kit”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cái chăn",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người cuộn kín trên ghế dài, chỉ ló mặt và cốc ca cao",
+     "prompt": "A bundled figure on a couch, only face and cocoa showing"
+    },
+    "examples": [
+     {
+      "collocation": "warm blanket",
+      "collocationVi": "chăn ấm",
+      "en": "The nurse brought me a warm blanket.",
+      "vi": "Y tá mang cho tôi một cái chăn ấm.",
+      "grammar": {
+       "structure": "a warm blanket",
+       "points": [
+        "brought là quá khứ của bring",
+        "me là tân ngữ"
+       ]
+      }
+     },
+     {
+      "collocation": "under the blankets",
+      "collocationVi": "trong chăn",
+      "en": "The dog sleeps under the blankets.",
+      "vi": "Con chó ngủ trong chăn.",
+      "grammar": {
+       "structure": "under the blankets",
+       "points": [
+        "sleeps thêm s",
+        "blankets số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "beach blanket",
+      "collocationVi": "tấm chăn trải biển",
+      "en": "Spread the beach blanket over here.",
+      "vi": "Trải cái chăn đi biển ra đây.",
+      "grammar": {
+       "structure": "a beach blanket",
+       "points": [
+        "câu mệnh lệnh",
+        "over here là ở đây"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Blanket of snow là lớp tuyết phủ kín như tấm chăn."
+     },
+     {
+      "title": "Cách dùng",
+      "body": "Security blanket là chăn em bé ôm để thấy an tâm."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Con chó đã xé rách tấm chăn.",
+      "hint": "the dog, tear up the, quá khứ",
+      "sampleAnswer": "The dog tore up the blanket.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi cần thêm một cái chăn.",
+      "hint": "need another, hiện tại đơn",
+      "sampleAnswer": "I need another blanket.",
+      "alsoCorrect": [
+       "I need one more blanket."
+      ]
+     },
+     {
+      "promptVi": "Em bé kéo chăn lên mặt.",
+      "hint": "the baby, pull the, over his face, quá khứ",
+      "sampleAnswer": "The baby pulled the blanket over his face.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "từ bao trùm, câu nói chung chung",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chiếc ô khổng lồ che chung nhiều món đồ khác loại",
+     "prompt": "One giant umbrella covering many unlike objects"
+    },
+    "examples": [
+     {
+      "collocation": "blanket term",
+      "collocationVi": "từ bao trùm",
+      "en": "“Flu” is not a blanket term for every cold.",
+      "vi": "“Flu” không phải là từ bao trùm mọi loại cảm.",
+      "grammar": {
+       "structure": "a blanket term for + danh từ",
+       "points": [
+        "is not + danh từ",
+        "for every + số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "blanket statement",
+      "collocationVi": "câu nói chung chung, vơ đũa cả nắm",
+      "en": "Don't make blanket statements about teenagers.",
+      "vi": "Đừng nói chung chung kiểu vơ đũa cả nắm về thanh thiếu niên.",
+      "grammar": {
+       "structure": "a blanket statement",
+       "points": [
+        "don't + V",
+        "statements số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "blanket rule",
+      "collocationVi": "quy định bao trùm mọi trường hợp",
+      "en": "A blanket rule won't work here.",
+      "vi": "Một quy định bao trùm sẽ không có tác dụng ở đây.",
+      "grammar": {
+       "structure": "a blanket rule",
+       "points": [
+        "won't + V",
+        "a + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nghĩa này đứng trước danh từ khác: blanket ban, blanket policy."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đó là một câu nói vơ đũa cả nắm.",
+      "hint": "that's a, statement",
+      "sampleAnswer": "That's a blanket statement.",
+      "alsoCorrect": [
+       "That is a blanket statement."
+      ]
+     },
+     {
+      "promptVi": "Từ này là một từ bao trùm.",
+      "hint": "this word, a, term, hiện tại",
+      "sampleAnswer": "This word is a blanket term.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ ban lệnh cấm bao trùm đối với điện thoại.",
+      "hint": "issue a, ban on phones, quá khứ",
+      "sampleAnswer": "They issued a blanket ban on phones.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "blankets"
+  ]
+ },
+ {
+  "id": 3592,
+  "word": "bombing",
+  "ipa": "ˈbɑːmɪŋ",
+  "level": "B2",
+  "topics": [
+   "Tin tức & truyền thông",
+   "Chiến tranh & quân sự"
+  ],
+  "pronunciation": {
+   "stressNote": "Chữ b thứ hai câm: “BAH-ming”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vụ đánh bom, ném bom",
+    "register": "trung tính",
+    "image": {
+     "alt": "Trang nhất tờ báo cũ có ảnh tòa nhà đổ nát, hoa đặt bên dưới",
+     "prompt": "An old front page of a ruined building, flowers laid below"
+    },
+    "examples": [
+     {
+      "collocation": "Boston Marathon bombing",
+      "collocationVi": "vụ đánh bom Boston Marathon",
+      "en": "The film is about the Boston Marathon bombing.",
+      "vi": "Bộ phim nói về vụ đánh bom Boston Marathon.",
+      "grammar": {
+       "structure": "the + tên + bombing",
+       "points": [
+        "is about + danh từ",
+        "the + tên sự kiện"
+       ]
+      }
+     },
+     {
+      "collocation": "bombing raid",
+      "collocationVi": "trận ném bom",
+      "en": "The church survived the bombing raids.",
+      "vi": "Nhà thờ còn nguyên sau các trận ném bom.",
+      "grammar": {
+       "structure": "a bombing raid",
+       "points": [
+        "survived thêm d",
+        "raids số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "after the bombing",
+      "collocationVi": "sau vụ đánh bom",
+      "en": "Security got tighter after the bombing.",
+      "vi": "An ninh siết chặt hơn sau vụ đánh bom.",
+      "grammar": {
+       "structure": "after the bombing",
+       "points": [
+        "got + so sánh hơn",
+        "the + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Bomb đọc “bahm”, chữ b cuối câm, nên bombing cũng câm."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Vụ đánh bom làm sáu người chết.",
+      "hint": "the, kill six people, quá khứ",
+      "sampleAnswer": "The bombing killed six people.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Không ai nhận trách nhiệm về vụ đánh bom.",
+      "hint": "nobody, claim responsibility for the, quá khứ",
+      "sampleAnswer": "Nobody claimed responsibility for the bombing.",
+      "alsoCorrect": [
+       "No one claimed responsibility for the bombing."
+      ]
+     },
+     {
+      "promptVi": "Bà tôi nhớ những trận ném bom.",
+      "hint": "my grandmother, remember the, số nhiều, hiện tại đơn",
+      "sampleAnswer": "My grandmother remembers the bombings.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "bomb",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "quả bom"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "bombings"
+  ]
+ },
+ {
+  "id": 3593,
+  "word": "liter",
+  "ipa": "ˈliːtɝ",
+  "level": "C1",
+  "topics": [
+   "Khoa học & con số"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “LEE-ter”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "lít",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chai nước ngọt lớn cạnh cốc đong có vạch",
+     "prompt": "A big soda bottle beside a marked measuring jug"
+    },
+    "examples": [
+     {
+      "collocation": "two-liter bottle",
+      "collocationVi": "chai hai lít",
+      "en": "Grab a two-liter bottle of soda.",
+      "vi": "Lấy một chai nước ngọt hai lít nhé.",
+      "grammar": {
+       "structure": "a two-liter bottle",
+       "points": [
+        "câu mệnh lệnh",
+        "two-liter không s vì là tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "liters of water",
+      "collocationVi": "lít nước",
+      "en": "He drinks three liters of water a day.",
+      "vi": "Anh ấy uống ba lít nước mỗi ngày.",
+      "grammar": {
+       "structure": "số + liters of + danh từ",
+       "points": [
+        "drinks thêm s",
+        "a day là mỗi ngày"
+       ]
+      }
+     },
+     {
+      "collocation": "half a liter",
+      "collocationVi": "nửa lít",
+      "en": "Add half a liter of milk.",
+      "vi": "Cho thêm nửa lít sữa.",
+      "grammar": {
+       "structure": "half a liter of + danh từ",
+       "points": [
+        "câu mệnh lệnh",
+        "half + a + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Mỹ viết liter, Anh viết khác. Người Mỹ thường dùng gallon: một gallon khoảng 3.8 lít."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bình này chứa được một lít.",
+      "hint": "this jug, hold one, hiện tại đơn",
+      "sampleAnswer": "This jug holds one liter.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Xe cần bốn lít dầu.",
+      "hint": "the car, four, of oil, hiện tại đơn",
+      "sampleAnswer": "The car needs four liters of oil.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Một lít bằng bao nhiêu cốc?",
+      "hint": "how many cups are in a",
+      "sampleAnswer": "How many cups are in a liter?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "liters"
+  ]
+ },
+ {
+  "id": 3594,
+  "word": "literacy",
+  "ipa": "ˈlɪtɝəsi",
+  "level": "C1",
+  "topics": [
+   "Học tập & trường lớp"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “LIT-er-uh-see”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự biết đọc, biết viết",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người lớn tuổi lần đầu đánh vần, cô giáo chỉ từng chữ",
+     "prompt": "An older adult sounding out words with a tutor pointing"
+    },
+    "examples": [
+     {
+      "collocation": "adult literacy",
+      "collocationVi": "xóa mù chữ người lớn, dạy người lớn biết đọc",
+      "en": "She volunteers with an adult literacy program.",
+      "vi": "Cô ấy làm tình nguyện cho chương trình dạy người lớn biết đọc, biết viết.",
+      "grammar": {
+       "structure": "adult literacy",
+       "points": [
+        "volunteers thêm s",
+        "an + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "literacy rate",
+      "collocationVi": "tỷ lệ biết đọc",
+      "en": "The country has a high literacy rate.",
+      "vi": "Nước đó có tỷ lệ người biết đọc cao.",
+      "grammar": {
+       "structure": "a high literacy rate",
+       "points": [
+        "has là have với ngôi ba",
+        "a + tính từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "basic literacy",
+      "collocationVi": "biết đọc cơ bản",
+      "en": "The job only requires basic literacy.",
+      "vi": "Công việc chỉ cần biết đọc, biết viết cơ bản.",
+      "grammar": {
+       "structure": "basic literacy",
+       "points": [
+        "requires thêm s",
+        "literacy không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Literate là biết chữ, illiterate là mù chữ."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "illiteracy",
+      "nuance": "nạn mù chữ",
+      "en": "Illiteracy is still a problem.",
+      "vi": "Nạn mù chữ vẫn là một vấn đề."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Biết đọc viết mở ra nhiều cánh cửa.",
+      "hint": "open doors, hiện tại đơn",
+      "sampleAnswer": "Literacy opens doors.",
+      "alsoCorrect": [
+       "Literacy opens a lot of doors."
+      ]
+     },
+     {
+      "promptVi": "Thư viện dạy đọc viết.",
+      "hint": "the library, teach, hiện tại đơn",
+      "sampleAnswer": "The library teaches literacy.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tỷ lệ biết đọc viết đang tăng.",
+      "hint": "rates, rise, số nhiều, hiện tại tiếp diễn",
+      "sampleAnswer": "Literacy rates are rising.",
+      "alsoCorrect": [
+       "Literacy rates are going up."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "hiểu biết về một lĩnh vực",
+    "register": "trung tính",
+    "image": {
+     "alt": "Học sinh ngồi học với ví tiền, biểu đồ và khóa bảo mật trên bảng",
+     "prompt": "Students at a board showing a wallet, a chart and a padlock"
+    },
+    "examples": [
+     {
+      "collocation": "financial literacy",
+      "collocationVi": "hiểu biết về tài chính",
+      "en": "Schools should teach financial literacy.",
+      "vi": "Trường học nên dạy hiểu biết về tài chính.",
+      "grammar": {
+       "structure": "financial literacy",
+       "points": [
+        "should + V",
+        "không có the"
+       ]
+      }
+     },
+     {
+      "collocation": "computer literacy",
+      "collocationVi": "hiểu biết về máy tính",
+      "en": "Computer literacy is a must these days.",
+      "vi": "Ngày nay hiểu biết về máy tính là bắt buộc.",
+      "grammar": {
+       "structure": "computer literacy",
+       "points": [
+        "is a must là bắt buộc",
+        "these days"
+       ]
+      }
+     },
+     {
+      "collocation": "media literacy",
+      "collocationVi": "hiểu biết về truyền thông",
+      "en": "Media literacy helps you spot fake news.",
+      "vi": "Hiểu biết về truyền thông giúp bạn nhận ra tin giả.",
+      "grammar": {
+       "structure": "media literacy",
+       "points": [
+        "helps thêm s",
+        "help + ai + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Đặt tên lĩnh vực phía trước: health literacy, digital literacy."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy dạy hiểu biết về sức khỏe.",
+      "hint": "teach health, hiện tại đơn",
+      "sampleAnswer": "She teaches health literacy.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi thiếu hiểu biết về tài chính.",
+      "hint": "lack financial, hiện tại đơn",
+      "sampleAnswer": "I lack financial literacy.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hiểu biết về công nghệ số quan trọng với trẻ em.",
+      "hint": "digital, matter for kids, hiện tại đơn",
+      "sampleAnswer": "Digital literacy matters for kids.",
+      "alsoCorrect": [
+       "Digital literacy is important for kids."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "literate",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "biết chữ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 3595,
+  "word": "sunday",
+  "ipa": "ˈsʌndeɪ",
+  "level": "A1",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “SUN-day”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ngày Chủ nhật",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn ăn sáng muộn có bánh kếp, báo và ánh nắng qua rèm",
+     "prompt": "A late breakfast table with pancakes, a paper and sunlit curtains"
+    },
+    "examples": [
+     {
+      "collocation": "on Sunday",
+      "collocationVi": "vào Chủ nhật",
+      "en": "We're having a barbecue on Sunday.",
+      "vi": "Chủ nhật này chúng tôi làm tiệc nướng.",
+      "grammar": {
+       "structure": "on Sunday",
+       "points": [
+        "we're + V-ing cho kế hoạch",
+        "on + ngày"
+       ]
+      }
+     },
+     {
+      "collocation": "every Sunday",
+      "collocationVi": "mỗi Chủ nhật",
+      "en": "He calls his mom every Sunday.",
+      "vi": "Chủ nhật nào anh ấy cũng gọi cho mẹ.",
+      "grammar": {
+       "structure": "every Sunday",
+       "points": [
+        "calls thêm s",
+        "every không đi với on"
+       ]
+      }
+     },
+     {
+      "collocation": "Sunday morning",
+      "collocationVi": "sáng Chủ nhật",
+      "en": "I love a quiet Sunday morning.",
+      "vi": "Tôi thích một sáng Chủ nhật yên tĩnh.",
+      "grammar": {
+       "structure": "Sunday morning",
+       "points": [
+        "love không s vì I",
+        "a + tính từ + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Luôn viết hoa. Lịch Mỹ bắt đầu tuần bằng Sunday, không phải Monday."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cửa hàng đóng cửa vào Chủ nhật.",
+      "hint": "the store, closed on, số nhiều, hiện tại",
+      "sampleAnswer": "The store is closed on Sundays.",
+      "alsoCorrect": [
+       "The store is closed on Sunday."
+      ]
+     },
+     {
+      "promptVi": "Hôm qua là Chủ nhật.",
+      "hint": "yesterday, quá khứ",
+      "sampleAnswer": "Yesterday was Sunday.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chủ nhật tuần sau bạn có rảnh không?",
+      "hint": "are you free next",
+      "sampleAnswer": "Are you free next Sunday?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "Sundays"
+  ]
+ },
+ {
+  "id": 3596,
+  "word": "sunny",
+  "ipa": "ˈsʌni",
+  "level": "A1",
+  "topics": [
+   "Thiên nhiên & thời tiết"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “SUN-ee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nắng, có nắng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bầu trời xanh không gợn mây trên công viên đầy người",
+     "prompt": "A cloudless blue sky over a crowded park"
+    },
+    "examples": [
+     {
+      "collocation": "sunny day",
+      "collocationVi": "ngày nắng",
+      "en": "It's a perfect sunny day for a picnic.",
+      "vi": "Một ngày nắng đẹp hoàn hảo để đi dã ngoại.",
+      "grammar": {
+       "structure": "a sunny day",
+       "points": [
+        "it's là it is",
+        "for a + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "sunny side",
+      "collocationVi": "phía có nắng",
+      "en": "The house gets cold on the side that isn't sunny.",
+      "vi": "Căn nhà lạnh ở phía không có nắng.",
+      "grammar": {
+       "structure": "sunny + danh từ",
+       "points": [
+        "gets thêm s",
+        "isn't + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "sunny and warm",
+      "collocationVi": "nắng ấm",
+      "en": "Tomorrow will be sunny and warm.",
+      "vi": "Ngày mai trời nắng ấm.",
+      "grammar": {
+       "structure": "sunny and warm",
+       "points": [
+        "will be + tính từ",
+        "and nối hai tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Sunny-side up là trứng ốp la lòng đào, trông như mặt trời."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "rainy",
+      "nuance": "mưa",
+      "en": "It was a rainy weekend.",
+      "vi": "Đó là một cuối tuần mưa."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Trời đang nắng ngoài kia.",
+      "hint": "it's, outside",
+      "sampleAnswer": "It's sunny outside.",
+      "alsoCorrect": [
+       "It is sunny outside."
+      ]
+     },
+     {
+      "promptVi": "Phòng cô ấy nhiều nắng và sáng sủa.",
+      "hint": "her room, and bright, hiện tại",
+      "sampleAnswer": "Her room is sunny and bright.",
+      "alsoCorrect": [
+       "Her room is bright and sunny."
+      ]
+     },
+     {
+      "promptVi": "San Diego gần như lúc nào cũng nắng.",
+      "hint": "almost always, hiện tại",
+      "sampleAnswer": "San Diego is almost always sunny.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "sun",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "mặt trời"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 3597,
+  "word": "thick",
+  "ipa": "ˈθɪk",
+  "level": "A2",
+  "topics": [
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “thik”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "dày, đặc",
+    "register": "trung tính",
+    "image": {
+     "alt": "Lát bánh mì dày cộp cạnh lát mỏng nhìn xuyên được",
+     "prompt": "A chunky bread slice beside a see-through thin one"
+    },
+    "examples": [
+     {
+      "collocation": "thick book",
+      "collocationVi": "cuốn sách dày",
+      "en": "He read a thick book on the flight.",
+      "vi": "Anh ấy đọc một cuốn sách dày trên máy bay.",
+      "grammar": {
+       "structure": "a thick book",
+       "points": [
+        "read viết giữ nguyên ở quá khứ",
+        "on the flight"
+       ]
+      }
+     },
+     {
+      "collocation": "thick fog",
+      "collocationVi": "sương mù dày đặc",
+      "en": "Thick fog closed the bridge.",
+      "vi": "Sương mù dày đặc làm cây cầu phải đóng.",
+      "grammar": {
+       "structure": "thick fog",
+       "points": [
+        "closed thêm d",
+        "fog không có a"
+       ]
+      }
+     },
+     {
+      "collocation": "inches thick",
+      "collocationVi": "dày bao nhiêu inch",
+      "en": "The ice is six inches thick.",
+      "vi": "Lớp băng dày sáu inch.",
+      "grammar": {
+       "structure": "số đo + thick",
+       "points": [
+        "is + số đo + tính từ",
+        "inches số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Through thick and thin là dù sướng hay khổ vẫn bên nhau."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "thin",
+      "nuance": "mỏng",
+      "en": "The walls are thin.",
+      "vi": "Tường mỏng lắm."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Nước sốt đặc quá.",
+      "hint": "the sauce, too, hiện tại",
+      "sampleAnswer": "The sauce is too thick.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy có mái tóc dày.",
+      "hint": "have, hair, hiện tại đơn",
+      "sampleAnswer": "She has thick hair.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cắt bánh mì thành lát dày.",
+      "hint": "cut the bread into, slices",
+      "sampleAnswer": "Cut the bread into thick slices.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "thickness",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "độ dày"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "thicker",
+   "thickest"
+  ]
+ },
+ {
+  "id": 3598,
+  "word": "thief",
+  "ipa": "ˈθiːf",
+  "level": "A2",
+  "topics": [
+   "Luật pháp & tội phạm"
+  ],
+  "pronunciation": {
+   "stressNote": "Vần với beef: “theef”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "kẻ trộm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bóng người đeo mặt nạ trèo qua cửa sổ, tay ôm bao",
+     "prompt": "A masked silhouette climbing out a window with a sack"
+    },
+    "examples": [
+     {
+      "collocation": "car thief",
+      "collocationVi": "kẻ trộm xe",
+      "en": "The car thief left his phone behind.",
+      "vi": "Kẻ trộm xe bỏ quên lại điện thoại.",
+      "grammar": {
+       "structure": "a car thief",
+       "points": [
+        "left là quá khứ của leave",
+        "leave behind là bỏ quên"
+       ]
+      }
+     },
+     {
+      "collocation": "catch a thief",
+      "collocationVi": "bắt kẻ trộm",
+      "en": "Neighbors caught the thief.",
+      "vi": "Hàng xóm đã bắt được kẻ trộm.",
+      "grammar": {
+       "structure": "catch a thief",
+       "points": [
+        "caught là quá khứ của catch",
+        "the + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "thieves broke in",
+      "collocationVi": "bọn trộm đột nhập",
+      "en": "Thieves broke in through the back door.",
+      "vi": "Mấy kẻ trộm đột nhập qua cửa sau.",
+      "grammar": {
+       "structure": "thieves broke in",
+       "points": [
+        "broke là quá khứ của break",
+        "thieves là số nhiều của thief"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Thief lấy lén. Robber cướp bằng đe dọa. Burglar đột nhập vào nhà."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "robber",
+      "nuance": "tên cướp",
+      "en": "The robber wore a mask.",
+      "vi": "Tên cướp đeo mặt nạ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chặn kẻ trộm đó lại!",
+      "hint": "stop that",
+      "sampleAnswer": "Stop that thief!",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Con mèo của tôi là một kẻ trộm.",
+      "hint": "my cat, a, hiện tại",
+      "sampleAnswer": "My cat is a thief.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bọn trộm lấy hết mọi thứ.",
+      "hint": "the, take everything, số nhiều, quá khứ",
+      "sampleAnswer": "The thieves took everything.",
+      "alsoCorrect": [
+       "Thieves took everything."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "theft",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vụ trộm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "thieves"
+  ]
+ },
+ {
+  "id": 3599,
+  "word": "bound",
+  "ipa": "ˈbaʊnd",
+  "level": "B2",
+  "topics": [
+   "Từ khái niệm chung",
+   "Thể thao & sở thích"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, vần với found: “bownd”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "chắc chắn, kiểu gì cũng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Quả cầu tuyết lăn xuống dốc thẳng tới người tuyết",
+     "prompt": "A snowball rolling straight at a snowman"
+    },
+    "examples": [
+     {
+      "collocation": "bound to happen",
+      "collocationVi": "kiểu gì cũng xảy ra",
+      "en": "It was bound to happen.",
+      "vi": "Chuyện đó kiểu gì cũng xảy ra.",
+      "grammar": {
+       "structure": "bound to + V",
+       "points": [
+        "was + tính từ",
+        "to + V nguyên mẫu"
+       ]
+      }
+     },
+     {
+      "collocation": "bound to win",
+      "collocationVi": "chắc chắn thắng",
+      "en": "With her on the team, we're bound to win.",
+      "vi": "Có cô ấy trong đội, chúng ta chắc chắn thắng.",
+      "grammar": {
+       "structure": "bound to + V",
+       "points": [
+        "we're là we are",
+        "with + ai + nơi chốn"
+       ]
+      }
+     },
+     {
+      "collocation": "bound to find out",
+      "collocationVi": "kiểu gì cũng phát hiện",
+      "en": "Dad is bound to find out.",
+      "vi": "Kiểu gì bố cũng phát hiện.",
+      "grammar": {
+       "structure": "bound to + V",
+       "points": [
+        "is + tính từ",
+        "find out là phát hiện"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Bound for là đang trên đường đến: a train bound for Chicago."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "sure",
+      "nuance": "ắt",
+      "en": "He's sure to call.",
+      "vi": "Ắt là anh ấy sẽ gọi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bạn kiểu gì cũng mắc lỗi.",
+      "hint": "make mistakes, hiện tại",
+      "sampleAnswer": "You're bound to make mistakes.",
+      "alsoCorrect": [
+       "You are bound to make mistakes."
+      ]
+     },
+     {
+      "promptVi": "Chắc chắn trời sẽ mưa.",
+      "hint": "it's, rain",
+      "sampleAnswer": "It's bound to rain.",
+      "alsoCorrect": [
+       "It is bound to rain."
+      ]
+     },
+     {
+      "promptVi": "Ai đó kiểu gì cũng nhận ra.",
+      "hint": "someone, notice, hiện tại",
+      "sampleAnswer": "Someone is bound to notice.",
+      "alsoCorrect": [
+       "Somebody is bound to notice."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "bị ràng buộc, buộc phải",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Hai tay bị quấn dải giấy hợp đồng thay cho dây thừng",
+     "prompt": "Two wrists wrapped in contract paper instead of rope"
+    },
+    "examples": [
+     {
+      "collocation": "legally bound",
+      "collocationVi": "bị ràng buộc về pháp lý",
+      "en": "You're legally bound to pay.",
+      "vi": "Về pháp lý bạn buộc phải trả tiền.",
+      "grammar": {
+       "structure": "legally bound to + V",
+       "points": [
+        "you're là you are",
+        "to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "bound by a contract",
+      "collocationVi": "bị hợp đồng ràng buộc",
+      "en": "She's bound by a contract until May.",
+      "vi": "Cô ấy bị ràng buộc bởi hợp đồng đến tháng Năm.",
+      "grammar": {
+       "structure": "bound by + danh từ",
+       "points": [
+        "she's là she is",
+        "by a + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "bound by law",
+      "collocationVi": "bị luật ràng buộc",
+      "en": "Doctors are bound by law to report it.",
+      "vi": "Bác sĩ buộc phải báo cáo việc đó theo luật.",
+      "grammar": {
+       "structure": "bound by law to + V",
+       "points": [
+        "are + tính từ",
+        "to + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Bound là V3 của bind, nghĩa là buộc lại."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "free",
+      "nuance": "thoải mái",
+      "en": "You're free to leave.",
+      "vi": "Bạn cứ thoải mái đi về."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cả hai bên đều bị ràng buộc bởi thỏa thuận.",
+      "hint": "both sides, by the agreement, hiện tại",
+      "sampleAnswer": "Both sides are bound by the agreement.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy thấy bị ràng buộc bởi lời hứa.",
+      "hint": "feel, by his promise, quá khứ",
+      "sampleAnswer": "He felt bound by his promise.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Công ty buộc phải giữ bí mật.",
+      "hint": "the company, to keep it secret, hiện tại",
+      "sampleAnswer": "The company is bound to keep it secret.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ngoài vùng được phép, không được vào",
+    "register": "trung tính",
+    "image": {
+     "alt": "Dây chăng đỏ trước cửa hầm có biển bàn tay chặn",
+     "prompt": "A red rope across a cellar door with a raised-palm sign"
+    },
+    "examples": [
+     {
+      "collocation": "out of bounds",
+      "collocationVi": "ra ngoài vạch, ngoài vùng được phép",
+      "en": "The ball went out of bounds.",
+      "vi": "Bóng đã ra ngoài vạch.",
+      "grammar": {
+       "structure": "out of bounds",
+       "points": [
+        "went là quá khứ của go",
+        "bounds luôn số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "out of bounds to",
+      "collocationVi": "không được vào, cấm đối với",
+      "en": "The kitchen is out of bounds to guests.",
+      "vi": "Khách không được vào bếp.",
+      "grammar": {
+       "structure": "out of bounds to + ai",
+       "points": [
+        "is + cụm giới từ",
+        "to + số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "within bounds",
+      "collocationVi": "trong vùng được phép, đúng mực",
+      "en": "Keep your jokes within bounds.",
+      "vi": "Đùa thì đùa trong mức được phép thôi.",
+      "grammar": {
+       "structure": "within bounds",
+       "points": [
+        "câu mệnh lệnh",
+        "bounds không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nghĩa này gần như luôn ở số nhiều: out of bounds, know no bounds."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cú đánh đó đã ra ngoài vạch.",
+      "hint": "that shot, out of, quá khứ",
+      "sampleAnswer": "That shot was out of bounds.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tầng trên không được vào.",
+      "hint": "the upstairs, out of, hiện tại",
+      "sampleAnswer": "The upstairs is out of bounds.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Câu hỏi đó vượt quá phạm vi cho phép.",
+      "hint": "that question, out of, hiện tại",
+      "sampleAnswer": "That question is out of bounds.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 3600,
+  "word": "brake",
+  "ipa": "ˈbreɪk",
+  "level": "B2",
+  "topics": [
+   "Đi lại & du lịch"
+  ],
+  "pronunciation": {
+   "stressNote": "Đọc như break: “brayk”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cái phanh",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn chân đạp mạnh bàn đạp trong xe, vệt lốp phía sau",
+     "prompt": "A foot stomping a car pedal, skid marks behind"
+    },
+    "examples": [
+     {
+      "collocation": "hit the brakes",
+      "collocationVi": "đạp phanh",
+      "en": "She hit the brakes just in time.",
+      "vi": "Cô ấy đạp phanh vừa kịp lúc.",
+      "grammar": {
+       "structure": "hit the brakes",
+       "points": [
+        "hit giữ nguyên ở quá khứ",
+        "just in time"
+       ]
+      }
+     },
+     {
+      "collocation": "brake pads",
+      "collocationVi": "má phanh",
+      "en": "Your brake pads are worn out.",
+      "vi": "Má phanh xe bạn mòn hết rồi.",
+      "grammar": {
+       "structure": "brake pads",
+       "points": [
+        "are + V3",
+        "pads số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "parking brake",
+      "collocationVi": "phanh tay",
+      "en": "Don't forget the parking brake.",
+      "vi": "Đừng quên kéo phanh tay.",
+      "grammar": {
+       "structure": "the parking brake",
+       "points": [
+        "don't + V",
+        "the + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Brake là phanh, break là làm vỡ. Đọc giống hệt nhau."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Phanh kêu ken két.",
+      "hint": "the, squeal, số nhiều, hiện tại đơn",
+      "sampleAnswer": "The brakes squeal.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Phanh xe đạp của tôi hỏng rồi.",
+      "hint": "my bike's, broken, số nhiều, hiện tại",
+      "sampleAnswer": "My bike's brakes are broken.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Thợ máy đã kiểm tra phanh.",
+      "hint": "the mechanic, check the, số nhiều, quá khứ",
+      "sampleAnswer": "The mechanic checked the brakes.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "phanh, hãm lại",
+    "register": "trung tính",
+    "image": {
+     "alt": "Xe máy chúi về trước, bánh sau nhấc nhẹ, con sóc băng qua",
+     "prompt": "A motorcycle nosediving to a halt for a crossing squirrel"
+    },
+    "examples": [
+     {
+      "collocation": "brake hard",
+      "collocationVi": "phanh gấp",
+      "en": "He braked hard when a deer ran out.",
+      "vi": "Anh ấy phanh gấp khi một con nai chạy ra.",
+      "grammar": {
+       "structure": "brake hard",
+       "points": [
+        "braked thêm d",
+        "ran là quá khứ của run"
+       ]
+      }
+     },
+     {
+      "collocation": "brake for",
+      "collocationVi": "phanh lại vì",
+      "en": "I brake for animals.",
+      "vi": "Tôi luôn phanh lại nhường thú vật.",
+      "grammar": {
+       "structure": "brake for + danh từ",
+       "points": [
+        "brake không s vì I",
+        "animals số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "brake early",
+      "collocationVi": "phanh sớm",
+      "en": "Brake early on wet roads.",
+      "vi": "Đường ướt thì phanh sớm.",
+      "grammar": {
+       "structure": "brake early",
+       "points": [
+        "câu mệnh lệnh",
+        "on + số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Quá khứ là braked, không phải “broke”."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "accelerate",
+      "nuance": "tăng ga",
+      "en": "He accelerated too fast.",
+      "vi": "Anh ấy tăng ga quá nhanh."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Xe buýt phanh đột ngột.",
+      "hint": "the bus, suddenly, quá khứ",
+      "sampleAnswer": "The bus braked suddenly.",
+      "alsoCorrect": [
+       "The bus suddenly braked."
+      ]
+     },
+     {
+      "promptVi": "Đừng phanh khi vào cua.",
+      "hint": "in the curve, phủ định",
+      "sampleAnswer": "Don't brake in the curve.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tại sao bạn phanh lại?",
+      "hint": "why are you, V-ing",
+      "sampleAnswer": "Why are you braking?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "brakes",
+   "braked",
+   "braking"
+  ]
+ }
+]

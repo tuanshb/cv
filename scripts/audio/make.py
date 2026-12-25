@@ -169,6 +169,7 @@ SPOKEN = [
     (r"\bdove into\b", "doave into"),
     (r"\blive up to\b", "liv up to"),
     (r"\bteared up\b", "teered up"),
+    (r"\btearing up(?=[?!])", "teering up"),
     (r"(?i)\btear(s?) up (?=at\b|when|every)", r"teer\1 up "),
     (r"\blives (?=in\b|here\b|upstairs\b|near\b|alone\b|downtown\b|longer\b)", "livs "),
     (r"\b(friends|parents|generations|seniors|freshmen|rather|races) live\b", r"\1 liv"),

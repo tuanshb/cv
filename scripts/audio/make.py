@@ -176,6 +176,7 @@ SPOKEN = [
     (r"(?i)\babuse (?=the |your |my |a |animals|painkillers)", "abuze "),
     (r"^number \+ ", ""),
     (r"\b(strongly|no one) object(s?)\b", r"\1 objekt\2"),
+    (r"\bread from her\b", "red from her"),
     (r"\b(She|He|newscaster) read (?=one\b|the\b)", r"\1 red "),
     (r"\b(never|that I) read it\b", r"\1 red it"),
     (r"\b(banks|park|would|will) close (?=early|at\b|soon)", r"\1 cloze "),

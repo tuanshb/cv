@@ -1,0 +1,1742 @@
+[
+ {
+  "id": 2701,
+  "word": "once",
+  "ipa": "ˈwʌns",
+  "level": "A1",
+  "topics": [
+   "Từ nối & trạng từ",
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “wunss”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một lần",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bảng thành tích có đúng một vạch phấn đếm",
+     "prompt": "A tally board with a single chalk mark"
+    },
+    "examples": [
+     {
+      "collocation": "once a week",
+      "collocationVi": "một tuần một lần, mỗi tuần một lần",
+      "en": "I water the cactus once a week.",
+      "vi": "Tôi tưới cây xương rồng mỗi tuần một lần.",
+      "grammar": {
+       "structure": "once a + ngày, tuần, tháng",
+       "points": [
+        "water không s vì I",
+        "a ở đây là mỗi"
+       ]
+      }
+     },
+     {
+      "collocation": "only once",
+      "collocationVi": "chỉ một lần, đúng một lần",
+      "en": "I've been to New York only once.",
+      "vi": "Tôi mới đến New York đúng một lần.",
+      "grammar": {
+       "structure": "only once",
+       "points": [
+        "I've been to là đã từng đến",
+        "only đứng trước once"
+       ]
+      }
+     },
+     {
+      "collocation": "once or twice",
+      "collocationVi": "một hai lần",
+      "en": "We've met once or twice.",
+      "vi": "Chúng tôi đã gặp nhau một hai lần.",
+      "grammar": {
+       "structure": "once or twice",
+       "points": [
+        "we've + V3",
+        "twice là hai lần"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Once cũng nghĩa là ngày trước: I once lived in Texas."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tôi nhảy dù một lần.",
+      "hint": "go skydiving, quá khứ",
+      "sampleAnswer": "I went skydiving once.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mỗi ngày uống thuốc này một lần.",
+      "hint": "take this, a day",
+      "sampleAnswer": "Take this once a day.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Điện thoại chỉ reo một lần.",
+      "hint": "the phone, ring only, quá khứ",
+      "sampleAnswer": "The phone rang only once.",
+      "alsoCorrect": [
+       "The phone only rang once."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "liên từ",
+    "meaningVi": "một khi, khi",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đèn xanh vừa bật, đoàn xe đồng loạt lăn bánh",
+     "prompt": "A light flipping to green and a line of cars rolling"
+    },
+    "examples": [
+     {
+      "collocation": "once you",
+      "collocationVi": "một khi bạn, khi bạn",
+      "en": "Once you try it, you'll love it.",
+      "vi": "Một khi bạn thử, bạn sẽ mê.",
+      "grammar": {
+       "structure": "once + hiện tại đơn, will + V",
+       "points": [
+        "try chia hiện tại đơn",
+        "you'll là you will"
+       ]
+      }
+     },
+     {
+      "collocation": "once the rain",
+      "collocationVi": "khi mưa, một khi mưa",
+      "en": "We'll leave once the rain stops.",
+      "vi": "Chúng ta sẽ đi khi mưa tạnh.",
+      "grammar": {
+       "structure": "will + V + once + hiện tại đơn",
+       "points": [
+        "stops thêm s",
+        "không nói once it will stop"
+       ]
+      }
+     },
+     {
+      "collocation": "once it's",
+      "collocationVi": "khi nó đã, một khi nó",
+      "en": "Flip the pancake once it's bubbly.",
+      "vi": "Lật bánh khi nó đã sủi bọt.",
+      "grammar": {
+       "structure": "once + câu",
+       "points": [
+        "câu mệnh lệnh",
+        "it's là it is"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Sau once dùng hiện tại, không dùng will."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "as soon as",
+      "nuance": "ngay lúc",
+      "en": "Call me as soon as you land.",
+      "vi": "Gọi tôi ngay lúc bạn hạ cánh."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Một khi bạn bắt đầu, bạn không thể dừng.",
+      "hint": "you start, you can't stop",
+      "sampleAnswer": "Once you start, you can't stop.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi sẽ nhắn cho bạn khi tôi về đến nhà.",
+      "hint": "I'll text you, I get home",
+      "sampleAnswer": "I'll text you once I get home.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Dễ mà, một khi bạn đã biết cách.",
+      "hint": "it's easy, you know how",
+      "sampleAnswer": "It's easy once you know how.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2702,
+  "word": "one",
+  "ipa": "ˈwʌn",
+  "level": "A1",
+  "topics": [
+   "Khoa học & con số"
+  ],
+  "pronunciation": {
+   "stressNote": "Đọc giống won: “wun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "số từ",
+    "meaningVi": "một (số 1)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn tay giơ một ngón trỏ cạnh con số lớn",
+     "prompt": "A raised index finger beside a big numeral"
+    },
+    "examples": [
+     {
+      "collocation": "one ticket",
+      "collocationVi": "một vé",
+      "en": "Just one ticket, please.",
+      "vi": "Cho tôi đúng một vé thôi.",
+      "grammar": {
+       "structure": "one + số ít",
+       "points": [
+        "just là chỉ",
+        "ticket không s"
+       ]
+      }
+     },
+     {
+      "collocation": "one more",
+      "collocationVi": "thêm một, một cái nữa",
+      "en": "Can I have one more slice?",
+      "vi": "Cho tôi thêm một miếng được không?",
+      "grammar": {
+       "structure": "one more + số ít",
+       "points": [
+        "can I + V",
+        "more đứng sau số"
+       ]
+      }
+     },
+     {
+      "collocation": "one hundred",
+      "collocationVi": "một trăm",
+      "en": "The bridge is one hundred years old.",
+      "vi": "Cây cầu này một trăm tuổi.",
+      "grammar": {
+       "structure": "one hundred + số nhiều",
+       "points": [
+        "hundred không s",
+        "years số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "One nhấn mạnh con số, a chỉ là một nói chung."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chúng tôi có một đứa con.",
+      "hint": "have, child, hiện tại đơn",
+      "sampleAnswer": "We have one child.",
+      "alsoCorrect": [
+       "We have one kid."
+      ]
+     },
+     {
+      "promptVi": "Chỉ có một vấn đề.",
+      "hint": "there's only, problem",
+      "sampleAnswer": "There's only one problem.",
+      "alsoCorrect": [
+       "There is only one problem."
+      ]
+     },
+     {
+      "promptVi": "Một cộng hai bằng ba.",
+      "hint": "plus two is",
+      "sampleAnswer": "One plus two is three.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "đại từ",
+    "meaningVi": "cái đó, người đó",
+    "register": "trung tính",
+    "image": {
+     "alt": "Tủ kính bánh ngọt, ngón tay chỉ vào chiếc phủ dâu",
+     "prompt": "A bakery case, a finger pointing at the strawberry-topped cake"
+    },
+    "examples": [
+     {
+      "collocation": "the red one",
+      "collocationVi": "cái màu đỏ",
+      "en": "I like the red one better.",
+      "vi": "Tôi thích cái màu đỏ hơn.",
+      "grammar": {
+       "structure": "the + tính từ + one",
+       "points": [
+        "like không s vì I",
+        "one thay cho danh từ đã nhắc"
+       ]
+      }
+     },
+     {
+      "collocation": "this one",
+      "collocationVi": "cái này",
+      "en": "Is this one yours?",
+      "vi": "Cái này của bạn à?",
+      "grammar": {
+       "structure": "this one",
+       "points": [
+        "is đảo lên đầu",
+        "yours là của bạn"
+       ]
+      }
+     },
+     {
+      "collocation": "the ones",
+      "collocationVi": "những cái, những người",
+      "en": "Those are the ones I ordered.",
+      "vi": "Đó là những cái tôi đã đặt.",
+      "grammar": {
+       "structure": "the ones + câu",
+       "points": [
+        "those are + số nhiều",
+        "ones là số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Tránh lặp danh từ: I need a pen. Do you have one?"
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cái nào của bạn?",
+      "hint": "which, yours, hiện tại",
+      "sampleAnswer": "Which one is yours?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy là người có tóc xoăn.",
+      "hint": "the, with curly hair, hiện tại",
+      "sampleAnswer": "She's the one with curly hair.",
+      "alsoCorrect": [
+       "She is the one with curly hair."
+      ]
+     },
+     {
+      "promptVi": "Mấy cái cũ tốt hơn.",
+      "hint": "the old, số nhiều, better, quá khứ",
+      "sampleAnswer": "The old ones were better.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "ones"
+  ]
+ },
+ {
+  "id": 2703,
+  "word": "polite",
+  "ipa": "pəˈlaɪt",
+  "level": "A2",
+  "topics": [
+   "Cảm xúc & tính cách",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “puh-LYT”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "lịch sự, lễ phép",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cậu bé giữ cửa cho bà cụ xách túi đồ",
+     "prompt": "A boy holding a door for an old woman with groceries"
+    },
+    "examples": [
+     {
+      "collocation": "polite to",
+      "collocationVi": "lịch sự với, lễ phép với",
+      "en": "Be polite to your grandparents.",
+      "vi": "Hãy lễ phép với ông bà.",
+      "grammar": {
+       "structure": "polite to + người",
+       "points": [
+        "be + tính từ là mệnh lệnh",
+        "dùng to"
+       ]
+      }
+     },
+     {
+      "collocation": "polite way",
+      "collocationVi": "cách lịch sự",
+      "en": "Is there a polite way to say no?",
+      "vi": "Có cách lịch sự nào để từ chối không?",
+      "grammar": {
+       "structure": "a polite way to + V",
+       "points": [
+        "is there đảo để hỏi",
+        "way to + V"
+       ]
+      }
+     },
+     {
+      "collocation": "just being polite",
+      "collocationVi": "chỉ lịch sự thôi, chỉ tỏ ra lịch sự",
+      "en": "He didn't like it. He was just being polite.",
+      "vi": "Anh ấy không thích đâu. Anh ấy chỉ lịch sự thôi.",
+      "grammar": {
+       "structure": "be just being polite",
+       "points": [
+        "didn't + V",
+        "was being chỉ thái độ lúc đó"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Please, thank you, excuse me là ba câu polite cơ bản."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "courteous",
+      "nuance": "nhã nhặn",
+      "en": "The staff were courteous.",
+      "vi": "Nhân viên rất nhã nhặn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "rude",
+      "nuance": "thô lỗ",
+      "en": "That was rude.",
+      "vi": "Thế là thô lỗ."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Các con của họ rất lễ phép.",
+      "hint": "their kids, very, hiện tại",
+      "sampleAnswer": "Their kids are very polite.",
+      "alsoCorrect": [
+       "Their kids are so polite."
+      ]
+     },
+     {
+      "promptVi": "Nhìn chằm chằm là không lịch sự.",
+      "hint": "it's not, to stare",
+      "sampleAnswer": "It's not polite to stare.",
+      "alsoCorrect": [
+       "It isn't polite to stare."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy gửi một lời từ chối lịch sự.",
+      "hint": "send a, no, quá khứ",
+      "sampleAnswer": "She sent a polite no.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "politely",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "một cách lịch sự"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2704,
+  "word": "pollution",
+  "ipa": "pəˈluːʃən",
+  "level": "A2",
+  "topics": [
+   "Thiên nhiên & thời tiết"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “puh-LOO-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự ô nhiễm",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ống khói nhà máy, sông đục, người đeo khẩu trang",
+     "prompt": "Smokestacks, a murky river and a masked pedestrian"
+    },
+    "examples": [
+     {
+      "collocation": "air pollution",
+      "collocationVi": "ô nhiễm không khí",
+      "en": "Air pollution is bad in winter.",
+      "vi": "Ô nhiễm không khí nặng vào mùa đông.",
+      "grammar": {
+       "structure": "air pollution",
+       "points": [
+        "is + tính từ",
+        "không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "water pollution",
+      "collocationVi": "ô nhiễm nước, nguồn nước ô nhiễm",
+      "en": "Water pollution killed the fish.",
+      "vi": "Ô nhiễm nước đã giết chết cá.",
+      "grammar": {
+       "structure": "water pollution",
+       "points": [
+        "killed thêm ed",
+        "danh từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "reduce pollution",
+      "collocationVi": "giảm ô nhiễm",
+      "en": "Electric buses reduce pollution.",
+      "vi": "Xe buýt điện giúp giảm ô nhiễm.",
+      "grammar": {
+       "structure": "reduce pollution",
+       "points": [
+        "reduce không s vì buses",
+        "không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Noise pollution là ô nhiễm tiếng ồn, light pollution là ô nhiễm ánh sáng."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Ô nhiễm làm hại phổi của chúng ta.",
+      "hint": "hurt our lungs, hiện tại đơn",
+      "sampleAnswer": "Pollution hurts our lungs.",
+      "alsoCorrect": [
+       "Pollution harms our lungs."
+      ]
+     },
+     {
+      "promptVi": "Dòng sông đầy ô nhiễm.",
+      "hint": "the river, full of, quá khứ",
+      "sampleAnswer": "The river was full of pollution.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ô tô gây ra nhiều ô nhiễm.",
+      "hint": "cars, cause a lot of, hiện tại đơn",
+      "sampleAnswer": "Cars cause a lot of pollution.",
+      "alsoCorrect": [
+       "Cars cause lots of pollution."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "pollute",
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm ô nhiễm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2705,
+  "word": "respect",
+  "ipa": "rɪˈspɛkt",
+  "level": "B1",
+  "topics": [
+   "Cảm xúc & tính cách",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “rih-SPEKT”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tôn trọng, nể",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai võ sĩ cúi chào nhau trước trận",
+     "prompt": "Two fighters bowing to each other before a match"
+    },
+    "examples": [
+     {
+      "collocation": "respect your opinion",
+      "collocationVi": "tôn trọng ý kiến của bạn",
+      "en": "I respect your opinion, but I disagree.",
+      "vi": "Tôi tôn trọng ý kiến của bạn nhưng tôi không đồng ý.",
+      "grammar": {
+       "structure": "respect + danh từ",
+       "points": [
+        "respect không s vì I",
+        "but nối hai ý"
+       ]
+      }
+     },
+     {
+      "collocation": "respect my privacy",
+      "collocationVi": "tôn trọng sự riêng tư của tôi",
+      "en": "You need to respect my privacy.",
+      "vi": "Bạn cần tôn trọng sự riêng tư của tôi.",
+      "grammar": {
+       "structure": "respect + sở hữu + danh từ",
+       "points": [
+        "need to + V",
+        "my + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "respect her for",
+      "collocationVi": "nể cô ấy vì, tôn trọng cô ấy vì",
+      "en": "I respect her for telling the truth.",
+      "vi": "Tôi nể cô ấy vì đã nói thật.",
+      "grammar": {
+       "structure": "respect + người + for + V-ing",
+       "points": [
+        "for + V-ing",
+        "her là tân ngữ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Không cần giới từ: respect him, không nói respect to him."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "admire",
+      "nuance": "ngưỡng mộ",
+      "en": "I admire your honesty.",
+      "vi": "Tôi ngưỡng mộ sự thật thà của bạn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "look down on",
+      "nuance": "coi thường",
+      "en": "They look down on tourists.",
+      "vi": "Họ coi thường khách du lịch."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Các cầu thủ nể huấn luyện viên.",
+      "hint": "the players, their coach, hiện tại đơn",
+      "sampleAnswer": "The players respect their coach.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mọi người đều tôn trọng bà ấy.",
+      "hint": "everyone, quá khứ",
+      "sampleAnswer": "Everyone respected her.",
+      "alsoCorrect": [
+       "Everybody respected her."
+      ]
+     },
+     {
+      "promptVi": "Hãy tôn trọng luật lệ.",
+      "hint": "the rules",
+      "sampleAnswer": "Respect the rules.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự tôn trọng, lòng kính trọng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đặt tay lên ngực trước đài tưởng niệm",
+     "prompt": "A hand over a heart at a memorial"
+    },
+    "examples": [
+     {
+      "collocation": "show some respect",
+      "collocationVi": "tỏ ra tôn trọng một chút, thể hiện sự tôn trọng",
+      "en": "Turn that off and show some respect.",
+      "vi": "Tắt cái đó đi và tỏ ra tôn trọng một chút.",
+      "grammar": {
+       "structure": "show some respect",
+       "points": [
+        "câu mệnh lệnh",
+        "respect không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "respect for",
+      "collocationVi": "sự tôn trọng dành cho, lòng kính trọng với",
+      "en": "I have great respect for nurses.",
+      "vi": "Tôi rất kính trọng các y tá, một lòng kính trọng lớn.",
+      "grammar": {
+       "structure": "respect for + người",
+       "points": [
+        "have không s vì I",
+        "for + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "earn respect",
+      "collocationVi": "giành được sự tôn trọng, được tôn trọng",
+      "en": "You have to earn respect.",
+      "vi": "Bạn phải tự giành được sự tôn trọng.",
+      "grammar": {
+       "structure": "earn respect",
+       "points": [
+        "have to + V",
+        "không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Pay your respects là đến viếng, chia buồn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "esteem",
+      "nuance": "sự quý mến",
+      "en": "They hold him in high esteem.",
+      "vi": "Họ rất quý mến ông ấy."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "contempt",
+      "nuance": "sự khinh thường",
+      "en": "He looked at us with contempt.",
+      "vi": "Hắn nhìn chúng tôi khinh thường."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy đối xử với mọi người bằng sự tôn trọng.",
+      "hint": "treat everyone with, hiện tại đơn",
+      "sampleAnswer": "She treats everyone with respect.",
+      "alsoCorrect": [
+       "She treats everybody with respect."
+      ]
+     },
+     {
+      "promptVi": "Họ mất đi sự tôn trọng dành cho anh ấy.",
+      "hint": "lose, for him, quá khứ",
+      "sampleAnswer": "They lost respect for him.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi chỉ muốn một chút tôn trọng.",
+      "hint": "just want a little, hiện tại đơn",
+      "sampleAnswer": "I just want a little respect.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "về, liên quan đến",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Sơ đồ nhiều nhánh, một nhánh được phóng to dưới kính lúp",
+     "prompt": "A branching chart with one branch under a magnifier"
+    },
+    "examples": [
+     {
+      "collocation": "with respect to",
+      "collocationVi": "về, liên quan đến",
+      "en": "I have a question with respect to the lease.",
+      "vi": "Tôi có câu hỏi liên quan đến hợp đồng thuê.",
+      "grammar": {
+       "structure": "with respect to + danh từ",
+       "points": [
+        "have không s vì I",
+        "hay gặp trong văn viết"
+       ]
+      }
+     },
+     {
+      "collocation": "in that respect",
+      "collocationVi": "về mặt đó",
+      "en": "In that respect, nothing has changed.",
+      "vi": "Về mặt đó, chẳng có gì thay đổi.",
+      "grammar": {
+       "structure": "in that respect",
+       "points": [
+        "has + V3",
+        "that chỉ điều vừa nói"
+       ]
+      }
+     },
+     {
+      "collocation": "in many respects",
+      "collocationVi": "về nhiều mặt",
+      "en": "In many respects, the cities are alike.",
+      "vi": "Về nhiều mặt, các thành phố này giống nhau.",
+      "grammar": {
+       "structure": "in many respects",
+       "points": [
+        "respects số nhiều sau many",
+        "are + alike"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Trang trọng. Nói thường ngày chỉ cần about."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "regarding",
+      "nuance": "về việc",
+      "en": "I'm calling regarding the job.",
+      "vi": "Tôi gọi về việc tuyển người."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Về mặt đó, bạn nói đúng.",
+      "hint": "in that, you're right",
+      "sampleAnswer": "In that respect, you're right.",
+      "alsoCorrect": [
+       "In that respect, you are right."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy khác tôi về nhiều mặt.",
+      "hint": "different from me in many, số nhiều, hiện tại",
+      "sampleAnswer": "He's different from me in many respects.",
+      "alsoCorrect": [
+       "He is different from me in many respects."
+      ]
+     },
+     {
+      "promptVi": "Họ không nói gì về tiền lương.",
+      "hint": "say nothing with, to pay, quá khứ",
+      "sampleAnswer": "They said nothing with respect to pay.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "respectful",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "tỏ ra tôn trọng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "respects",
+   "respected",
+   "respecting"
+  ]
+ },
+ {
+  "id": 2706,
+  "word": "responsibility",
+  "ipa": "riːspɑːnsəˈbɪləti",
+  "level": "B1",
+  "topics": [
+   "Từ khái niệm chung",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm tư: “rih-spahn-suh-BIL-ih-tee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "trách nhiệm, bổn phận",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đội trên vai chồng khối ghi nhà, việc, con cái",
+     "prompt": "Shoulders carrying stacked blocks for house, work and kids"
+    },
+    "examples": [
+     {
+      "collocation": "take responsibility",
+      "collocationVi": "nhận trách nhiệm, chịu trách nhiệm",
+      "en": "Take responsibility for your mistakes.",
+      "vi": "Hãy chịu trách nhiệm về lỗi của bạn.",
+      "grammar": {
+       "structure": "take responsibility for",
+       "points": [
+        "câu mệnh lệnh",
+        "for + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "my responsibility",
+      "collocationVi": "trách nhiệm của tôi, bổn phận của tôi",
+      "en": "The dog is my responsibility.",
+      "vi": "Con chó là trách nhiệm của tôi.",
+      "grammar": {
+       "structure": "be + sở hữu + responsibility",
+       "points": [
+        "is + danh từ",
+        "my + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "new responsibilities",
+      "collocationVi": "trách nhiệm mới, bổn phận mới",
+      "en": "The promotion came with new responsibilities.",
+      "vi": "Việc thăng chức đi kèm trách nhiệm mới.",
+      "grammar": {
+       "structure": "new responsibilities",
+       "points": [
+        "came là quá khứ của come",
+        "bỏ y rồi thêm “ies”"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "It's your responsibility to + V là bạn có trách nhiệm làm gì."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "duty",
+      "nuance": "nghĩa vụ",
+      "en": "Voting is a duty.",
+      "vi": "Bầu cử là một nghĩa vụ."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Nuôi thú cưng là một trách nhiệm lớn.",
+      "hint": "a pet, a big, hiện tại",
+      "sampleAnswer": "A pet is a big responsibility.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy trốn tránh trách nhiệm.",
+      "hint": "avoid, hiện tại đơn",
+      "sampleAnswer": "He avoids responsibility.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy có nhiều trách nhiệm ở nhà.",
+      "hint": "have many, at home, số nhiều, hiện tại đơn",
+      "sampleAnswer": "She has many responsibilities at home.",
+      "alsoCorrect": [
+       "She has a lot of responsibilities at home."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "responsible",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "có trách nhiệm"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "responsibilities"
+  ]
+ },
+ {
+  "id": 2707,
+  "word": "loose",
+  "ipa": "ˈluːs",
+  "level": "B2",
+  "topics": [
+   "Thiên nhiên & thời tiết",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Chữ s đọc như s: “looss”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "lỏng, không chặt; rộng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chiếc quần tuột khỏi eo, ốc vít lòi nửa chừng cạnh bên",
+     "prompt": "Pants slipping off a waist beside a half-out screw"
+    },
+    "examples": [
+     {
+      "collocation": "loose screw",
+      "collocationVi": "ốc lỏng, con ốc lỏng",
+      "en": "The noise is just a loose screw.",
+      "vi": "Tiếng ồn chỉ là do một con ốc lỏng.",
+      "grammar": {
+       "structure": "a loose screw",
+       "points": [
+        "is + a + danh từ",
+        "just là chỉ"
+       ]
+      }
+     },
+     {
+      "collocation": "loose tooth",
+      "collocationVi": "răng lung lay, chiếc răng lỏng",
+      "en": "She has a loose tooth.",
+      "vi": "Con bé có một chiếc răng lung lay, răng lỏng rồi.",
+      "grammar": {
+       "structure": "a loose tooth",
+       "points": [
+        "has đi với số ít",
+        "tooth số ít, teeth số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "loose pants",
+      "collocationVi": "quần rộng",
+      "en": "I wear loose pants on long flights.",
+      "vi": "Tôi mặc quần rộng khi bay đường dài.",
+      "grammar": {
+       "structure": "loose + quần áo",
+       "points": [
+        "wear không s vì I",
+        "pants luôn số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Loose một tiếng s cuối là lỏng. Lose là mất, đọc “looz”."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "baggy",
+      "nuance": "thùng thình",
+      "en": "He wore a baggy sweater.",
+      "vi": "Anh ấy mặc áo len thùng thình."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "tight",
+      "nuance": "chật",
+      "en": "These boots are tight.",
+      "vi": "Đôi bốt này chật."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cái nút áo này bị lỏng.",
+      "hint": "this button, hiện tại",
+      "sampleAnswer": "This button is loose.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi thích áo rộng.",
+      "hint": "like, shirts, hiện tại đơn",
+      "sampleAnswer": "I like loose shirts.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tay nắm cửa bị lỏng.",
+      "hint": "the doorknob, quá khứ",
+      "sampleAnswer": "The doorknob was loose.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "sổng, được thả tự do",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con chó chạy băng công viên, dây dắt kéo lê phía sau",
+     "prompt": "A dog bolting over a park, leash trailing behind"
+    },
+    "examples": [
+     {
+      "collocation": "got loose",
+      "collocationVi": "bị sổng, sổng ra",
+      "en": "The horses got loose last night.",
+      "vi": "Đêm qua mấy con ngựa bị sổng ra.",
+      "grammar": {
+       "structure": "get loose",
+       "points": [
+        "got là quá khứ của get",
+        "get + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "on the loose",
+      "collocationVi": "đang sổng ngoài kia, đang lẩn trốn",
+      "en": "A bear is on the loose in town.",
+      "vi": "Có một con gấu đang sổng ngoài kia trong thị trấn.",
+      "grammar": {
+       "structure": "on the loose",
+       "points": [
+        "is + on",
+        "dùng cho cả thú lẫn tội phạm"
+       ]
+      }
+     },
+     {
+      "collocation": "break loose",
+      "collocationVi": "thoát ra, sổng ra",
+      "en": "The boat broke loose in the storm.",
+      "vi": "Chiếc thuyền sổng ra trong cơn bão.",
+      "grammar": {
+       "structure": "break loose",
+       "points": [
+        "broke là quá khứ của break",
+        "loose là tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Let loose là xõa, vui chơi thoải mái."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "tied up",
+      "nuance": "bị cột lại",
+      "en": "The goat is tied up.",
+      "vi": "Con dê bị cột lại."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Con chó của họ bị sổng.",
+      "hint": "their dog, get, quá khứ",
+      "sampleAnswer": "Their dog got loose.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tên trộm vẫn đang lẩn trốn.",
+      "hint": "the thief, still on the, hiện tại",
+      "sampleAnswer": "The thief is still on the loose.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ai thả mấy con gà ra vậy?",
+      "hint": "who, let the chickens, quá khứ",
+      "sampleAnswer": "Who let the chickens loose?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "loosen",
+    "partOfSpeech": "động từ",
+    "meaningVi": "nới lỏng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "looser",
+   "loosest"
+  ]
+ },
+ {
+  "id": 2708,
+  "word": "lord",
+  "ipa": "ˈlɔrd",
+  "level": "B2",
+  "topics": [
+   "Chính trị & xã hội",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “lord”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "Chúa, Đức Chúa",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nến lung linh trước thánh giá, tay chắp cầu nguyện",
+     "prompt": "Candles before a cross, hands joined in prayer"
+    },
+    "examples": [
+     {
+      "collocation": "pray to the Lord",
+      "collocationVi": "cầu nguyện với Chúa, cầu Chúa",
+      "en": "They pray to the Lord every night.",
+      "vi": "Họ cầu nguyện với Chúa mỗi tối.",
+      "grammar": {
+       "structure": "pray to the Lord",
+       "points": [
+        "pray không s",
+        "Lord viết hoa"
+       ]
+      }
+     },
+     {
+      "collocation": "the Lord's Prayer",
+      "collocationVi": "Kinh Lạy Cha, lời cầu nguyện Chúa dạy",
+      "en": "We said the Lord's Prayer together.",
+      "vi": "Chúng tôi cùng đọc Kinh Lạy Cha.",
+      "grammar": {
+       "structure": "the Lord's Prayer",
+       "points": [
+        "said là quá khứ của say",
+        "Lord's có 's"
+       ]
+      }
+     },
+     {
+      "collocation": "thank the Lord",
+      "collocationVi": "tạ ơn Chúa",
+      "en": "Thank the Lord for this meal.",
+      "vi": "Tạ ơn Chúa vì bữa ăn này.",
+      "grammar": {
+       "structure": "thank the Lord for",
+       "points": [
+        "thank không s",
+        "for + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Landlord là chủ nhà cho thuê, cùng có chữ lord."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "God",
+      "nuance": "Thượng đế",
+      "en": "She believes in God.",
+      "vi": "Bà ấy tin vào Thượng đế."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bà tôi tin vào Chúa.",
+      "hint": "my grandma, trust the, hiện tại đơn",
+      "sampleAnswer": "My grandma trusts the Lord.",
+      "alsoCorrect": [
+       "My grandma trusts in the Lord."
+      ]
+     },
+     {
+      "promptVi": "Họ hát ngợi ca Chúa.",
+      "hint": "sing to the, quá khứ",
+      "sampleAnswer": "They sang to the Lord.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Xin Chúa giúp chúng con.",
+      "hint": "help us",
+      "sampleAnswer": "Lord, help us.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "thán từ",
+    "meaningVi": "tiếng thốt khi sốc, ngạc nhiên",
+    "register": "thân mật",
+    "image": {
+     "alt": "Bà cụ ôm má, mắt tròn trước hóa đơn dài chấm đất",
+     "prompt": "A granny clutching her cheeks at a floor-length receipt"
+    },
+    "examples": [
+     {
+      "collocation": "Good Lord",
+      "collocationVi": "Trời đất ơi, Trời ơi",
+      "en": "Good Lord, look at the time!",
+      "vi": "Trời đất ơi, muộn thế này rồi!",
+      "grammar": {
+       "structure": "Good Lord, + câu",
+       "points": [
+        "câu mệnh lệnh look at",
+        "hay dùng khi giật mình"
+       ]
+      }
+     },
+     {
+      "collocation": "oh Lord",
+      "collocationVi": "ôi trời, trời ơi",
+      "en": "Oh Lord, not again!",
+      "vi": "Ôi trời, lại nữa à!",
+      "grammar": {
+       "structure": "oh Lord",
+       "points": [
+        "not again là câu rút gọn",
+        "Lord viết hoa"
+       ]
+      }
+     },
+     {
+      "collocation": "Lord knows",
+      "collocationVi": "có trời mới biết",
+      "en": "Lord knows where he put it.",
+      "vi": "Có trời mới biết anh ấy để nó ở đâu.",
+      "grammar": {
+       "structure": "Lord knows + câu",
+       "points": [
+        "knows thêm s",
+        "put quá khứ vẫn là put"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Người sùng đạo có thể khó chịu. Oh my gosh an toàn hơn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "goodness",
+      "nuance": "ôi chao",
+      "en": "Goodness, you scared me!",
+      "vi": "Ôi chao, bạn làm tôi hết hồn!"
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Trời ơi, nóng quá!",
+      "hint": "it's hot",
+      "sampleAnswer": "Lord, it's hot!",
+      "alsoCorrect": [
+       "Lord, it is hot!"
+      ]
+     },
+     {
+      "promptVi": "Trời đất, cái gì có mùi vậy?",
+      "hint": "good, what's that smell",
+      "sampleAnswer": "Good Lord, what's that smell?",
+      "alsoCorrect": [
+       "Good Lord, what is that smell?"
+      ]
+     },
+     {
+      "promptVi": "Có trời mới biết, tôi đã cố rồi.",
+      "hint": "knows, I tried",
+      "sampleAnswer": "Lord knows I tried.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2709,
+  "word": "forth",
+  "ipa": "ˈfɔrθ",
+  "level": "C1",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Đọc giống fourth: “forth”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "ra phía trước, tiến ra; hay gặp nhất trong back and forth (qua lại, tới lui)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chiếc xích đu với hai mũi tên cong tới và lui",
+     "prompt": "A swing with two curved arrows, front and rear"
+    },
+    "examples": [
+     {
+      "collocation": "back and forth",
+      "collocationVi": "qua lại, tới lui",
+      "en": "She rocked the baby back and forth.",
+      "vi": "Cô ấy đu đưa em bé tới lui.",
+      "grammar": {
+       "structure": "V + back and forth",
+       "points": [
+        "rocked thêm ed",
+        "back đứng trước"
+       ]
+      }
+     },
+     {
+      "collocation": "and so forth",
+      "collocationVi": "và vân vân, vân vân",
+      "en": "Bring towels, sunscreen, and so forth.",
+      "vi": "Mang khăn tắm, kem chống nắng, vân vân.",
+      "grammar": {
+       "structure": "and so forth",
+       "points": [
+        "câu mệnh lệnh",
+        "giống and so on"
+       ]
+      }
+     },
+     {
+      "collocation": "stepped forth",
+      "collocationVi": "bước ra, tiến ra",
+      "en": "A volunteer stepped forth.",
+      "vi": "Một người tình nguyện bước ra.",
+      "grammar": {
+       "structure": "step forth",
+       "points": [
+        "stepped gấp đôi p",
+        "trang trọng, hay gặp trong truyện"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Forth là tiến ra, fourth là thứ tư. Đọc giống nhau."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ nhắn tin qua lại suốt đêm.",
+      "hint": "text back and, all night, quá khứ",
+      "sampleAnswer": "They texted back and forth all night.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Con hổ đi tới đi lui.",
+      "hint": "the tiger, walk back and, quá khứ",
+      "sampleAnswer": "The tiger walked back and forth.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi lái xe qua lại giữa hai thành phố.",
+      "hint": "drive back and, between two cities, hiện tại đơn",
+      "sampleAnswer": "I drive back and forth between two cities.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2710,
+  "word": "forthcoming",
+  "ipa": "ˈfɔrθˈkʌmɪŋ",
+  "level": "C1",
+  "topics": [
+   "Thời gian & tần suất",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “forth-KUM-ing”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "sắp xảy ra, sắp có",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Tấm áp phích bìa sách mới dán chữ ngày phát hành",
+     "prompt": "A book-cover banner with an upcoming release date"
+    },
+    "examples": [
+     {
+      "collocation": "forthcoming book",
+      "collocationVi": "cuốn sách sắp ra mắt, cuốn sách sắp có",
+      "en": "She read from her forthcoming book.",
+      "vi": "Cô ấy đọc một đoạn trong cuốn sách sắp ra mắt.",
+      "grammar": {
+       "structure": "a forthcoming + danh từ",
+       "points": [
+        "read quá khứ đọc như red",
+        "her + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "forthcoming election",
+      "collocationVi": "cuộc bầu cử sắp tới",
+      "en": "He may run in the forthcoming election.",
+      "vi": "Ông ấy có thể tranh cử trong cuộc bầu cử sắp tới.",
+      "grammar": {
+       "structure": "the forthcoming election",
+       "points": [
+        "may + V",
+        "run in là tranh cử"
+       ]
+      }
+     },
+     {
+      "collocation": "help was forthcoming",
+      "collocationVi": "có sự giúp đỡ, giúp đỡ đã đến",
+      "en": "We asked for money, but no help was forthcoming.",
+      "vi": "Chúng tôi xin tiền nhưng chẳng có sự giúp đỡ nào sắp đến.",
+      "grammar": {
+       "structure": "no + danh từ + be forthcoming",
+       "points": [
+        "asked thêm ed",
+        "no help đi với was"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Nói thường ngày hay dùng upcoming hơn."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "upcoming",
+      "nuance": "sắp diễn ra",
+      "en": "Check the upcoming events.",
+      "vi": "Xem các sự kiện sắp diễn ra."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chi tiết sẽ sớm có.",
+      "hint": "details, hiện tại",
+      "sampleAnswer": "Details are forthcoming.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Album sắp tới của họ có mười bài hát.",
+      "hint": "their, album, have ten songs, hiện tại đơn",
+      "sampleAnswer": "Their forthcoming album has ten songs.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Không có câu trả lời nào sắp đến.",
+      "hint": "no answer, quá khứ",
+      "sampleAnswer": "No answer was forthcoming.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "sẵn sàng chia sẻ thông tin",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Nhân chứng thoải mái kể chuyện, thanh tra ghi lia lịa",
+     "prompt": "A relaxed witness chatting as a detective scribbles"
+    },
+    "examples": [
+     {
+      "collocation": "forthcoming about",
+      "collocationVi": "cởi mở về, sẵn sàng chia sẻ về",
+      "en": "He wasn't very forthcoming about his past.",
+      "vi": "Anh ấy không sẵn sàng chia sẻ về quá khứ lắm.",
+      "grammar": {
+       "structure": "forthcoming about + danh từ",
+       "points": [
+        "wasn't là was not",
+        "about + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "forthcoming with",
+      "collocationVi": "sẵn sàng chia sẻ với, thẳng thắn chia sẻ",
+      "en": "Be forthcoming with your doctor.",
+      "vi": "Hãy sẵn sàng chia sẻ với bác sĩ của bạn.",
+      "grammar": {
+       "structure": "forthcoming with + người",
+       "points": [
+        "be + tính từ là mệnh lệnh",
+        "with + người"
+       ]
+      }
+     },
+     {
+      "collocation": "more forthcoming",
+      "collocationVi": "cởi mở hơn, chia sẻ nhiều hơn",
+      "en": "The witness was more forthcoming this time.",
+      "vi": "Lần này nhân chứng cởi mở hơn.",
+      "grammar": {
+       "structure": "more forthcoming",
+       "points": [
+        "was + tính từ",
+        "more + tính từ dài"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Hay đi với not: not very forthcoming là kín miệng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "open",
+      "nuance": "thẳng thắn",
+      "en": "They were open about the cost.",
+      "vi": "Họ thẳng thắn về chi phí."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "secretive",
+      "nuance": "giấu giếm",
+      "en": "Why is he so secretive?",
+      "vi": "Sao anh ấy giấu giếm thế?"
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy rất cởi mở về sai lầm đó.",
+      "hint": "very, about the mistake, quá khứ",
+      "sampleAnswer": "She was very forthcoming about the mistake.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Công ty không sẵn sàng chia sẻ thông tin.",
+      "hint": "the company, phủ định, quá khứ",
+      "sampleAnswer": "The company wasn't forthcoming.",
+      "alsoCorrect": [
+       "The company was not forthcoming."
+      ]
+     },
+     {
+      "promptVi": "Cảm ơn bạn đã thẳng thắn chia sẻ.",
+      "hint": "thanks for being so",
+      "sampleAnswer": "Thanks for being so forthcoming.",
+      "alsoCorrect": [
+       "Thank you for being so forthcoming."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

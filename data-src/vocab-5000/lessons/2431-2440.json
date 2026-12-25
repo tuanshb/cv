@@ -1,0 +1,1590 @@
+[
+ {
+  "id": 2431,
+  "word": "morning",
+  "ipa": "ˈmɔrnɪŋ",
+  "level": "A1",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “MOR-ning”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "buổi sáng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Nắng xiên qua rèm bếp, bánh mì nướng bật lên",
+     "prompt": "Slanting kitchen sun as toast pops up"
+    },
+    "examples": [
+     {
+      "collocation": "in the morning",
+      "collocationVi": "vào buổi sáng, buổi sáng",
+      "en": "I run in the morning.",
+      "vi": "Tôi chạy bộ vào buổi sáng.",
+      "grammar": {
+       "structure": "in the morning",
+       "points": [
+        "in the, không phải at",
+        "run không s vì I"
+       ]
+      }
+     },
+     {
+      "collocation": "this morning",
+      "collocationVi": "sáng nay, buổi sáng nay",
+      "en": "Did you eat this morning?",
+      "vi": "Sáng nay bạn ăn chưa?",
+      "grammar": {
+       "structure": "this morning",
+       "points": [
+        "did you + V",
+        "không có in"
+       ]
+      }
+     },
+     {
+      "collocation": "morning person",
+      "collocationVi": "người thích dậy sớm, người hợp buổi sáng",
+      "en": "I'm not a morning person.",
+      "vi": "Tôi không phải người thích dậy sớm.",
+      "grammar": {
+       "structure": "a morning person",
+       "points": [
+        "I'm là I am",
+        "ngược với night owl"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "In the morning, nhưng on Monday morning khi có tên ngày."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "evening",
+      "nuance": "buổi tối",
+      "en": "The evening was cool.",
+      "vi": "Buổi tối mát mẻ."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Sáng nay cô ấy mệt.",
+      "hint": "she's tired this",
+      "sampleAnswer": "She's tired this morning.",
+      "alsoCorrect": [
+       "She is tired this morning."
+      ]
+     },
+     {
+      "promptVi": "Buổi sáng ở đây lạnh.",
+      "hint": "số nhiều, cold here, hiện tại",
+      "sampleAnswer": "Mornings are cold here.",
+      "alsoCorrect": [
+       "The mornings are cold here."
+      ]
+     },
+     {
+      "promptVi": "Gọi tôi vào sáng mai.",
+      "hint": "call me tomorrow",
+      "sampleAnswer": "Call me tomorrow morning.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "mornings"
+  ]
+ },
+ {
+  "id": 2432,
+  "word": "most",
+  "ipa": "ˈmoʊst",
+  "level": "A1",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “mohst”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "từ hạn định",
+    "meaningVi": "phần lớn, hầu hết",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bánh pizza tám miếng còn đúng một miếng",
+     "prompt": "An eight-slice pizza with one slice left"
+    },
+    "examples": [
+     {
+      "collocation": "most people",
+      "collocationVi": "hầu hết mọi người, phần lớn mọi người",
+      "en": "Most people use their phones in bed.",
+      "vi": "Hầu hết mọi người dùng điện thoại trên giường.",
+      "grammar": {
+       "structure": "most + số nhiều",
+       "points": [
+        "không có the, of",
+        "use không s"
+       ]
+      }
+     },
+     {
+      "collocation": "most of the",
+      "collocationVi": "phần lớn, hầu hết",
+      "en": "Most of the cake is gone.",
+      "vi": "Phần lớn cái bánh đã hết.",
+      "grammar": {
+       "structure": "most of the + danh từ",
+       "points": [
+        "is vì cake không đếm được",
+        "of phải có the"
+       ]
+      }
+     },
+     {
+      "collocation": "most days",
+      "collocationVi": "hầu hết các ngày",
+      "en": "I bike to work most days.",
+      "vi": "Hầu hết các ngày tôi đạp xe đi làm.",
+      "grammar": {
+       "structure": "most days",
+       "points": [
+        "bike ở đây là động từ",
+        "không cần on"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Nói most people hoặc most of the people, không nói most of people."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "the majority of",
+      "nuance": "đa số",
+      "en": "The majority of voters stayed home.",
+      "vi": "Đa số cử tri ở nhà."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Hầu hết nhà hàng đóng cửa hôm nay.",
+      "hint": "restaurants, closed today, hiện tại",
+      "sampleAnswer": "Most restaurants are closed today.",
+      "alsoCorrect": [
+       "Most of the restaurants are closed today."
+      ]
+     },
+     {
+      "promptVi": "Phần lớn bạn bè tôi đã kết hôn.",
+      "hint": "of my friends, married, hiện tại",
+      "sampleAnswer": "Most of my friends are married.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hầu hết chó thích nước.",
+      "hint": "dogs, like water, hiện tại đơn",
+      "sampleAnswer": "Most dogs like water.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "nhất",
+    "register": "trung tính",
+    "image": {
+     "alt": "Ba cột bục nhận giải, vị trí cao nhất có vương miện",
+     "prompt": "A three-step podium with a crown on the tallest"
+    },
+    "examples": [
+     {
+      "collocation": "most beautiful",
+      "collocationVi": "đẹp nhất",
+      "en": "It's the most beautiful beach in Florida.",
+      "vi": "Đó là bãi biển đẹp nhất Florida.",
+      "grammar": {
+       "structure": "the most + tính từ dài",
+       "points": [
+        "the luôn đi trước most",
+        "in + nơi"
+       ]
+      }
+     },
+     {
+      "collocation": "what I love most",
+      "collocationVi": "điều tôi yêu nhất",
+      "en": "What I love most is the quiet.",
+      "vi": "Điều tôi yêu nhất là sự yên tĩnh.",
+      "grammar": {
+       "structure": "V + most",
+       "points": [
+        "is nối hai vế",
+        "the quiet là sự yên tĩnh"
+       ]
+      }
+     },
+     {
+      "collocation": "most important",
+      "collocationVi": "quan trọng nhất",
+      "en": "Sleep is the most important thing.",
+      "vi": "Giấc ngủ là điều quan trọng nhất.",
+      "grammar": {
+       "structure": "the most important + danh từ",
+       "points": [
+        "tính từ dài dùng most",
+        "thing số ít"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Tính từ ngắn thêm est: tallest. Tính từ dài dùng the most."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "least",
+      "nuance": "ít nhất",
+      "en": "Who talks the least?",
+      "vi": "Ai nói ít nhất?"
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đây là bài khó nhất.",
+      "hint": "this, the, difficult lesson, hiện tại",
+      "sampleAnswer": "This is the most difficult lesson.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi nhớ đồ ăn nhất.",
+      "hint": "miss the food, hiện tại đơn",
+      "sampleAnswer": "I miss the food most.",
+      "alsoCorrect": [
+       "I miss the food the most."
+      ]
+     },
+     {
+      "promptVi": "Ai kiếm được nhiều tiền nhất?",
+      "hint": "who, earn the, hiện tại đơn",
+      "sampleAnswer": "Who earns the most?",
+      "alsoCorrect": [
+       "Who makes the most?"
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "mostly",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "chủ yếu"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2433,
+  "word": "necessary",
+  "ipa": "ˈnɛsəsɛri",
+  "level": "A2",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “NES-uh-ser-ee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "cần thiết, cần",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chìa khóa, điện thoại, ví xếp hàng bên cửa trước khi đi",
+     "prompt": "Keys, phone and wallet lined up by a door"
+    },
+    "examples": [
+     {
+      "collocation": "if necessary",
+      "collocationVi": "nếu cần, nếu cần thiết",
+      "en": "I'll stay late if necessary.",
+      "vi": "Tôi sẽ ở lại muộn nếu cần.",
+      "grammar": {
+       "structure": "if necessary",
+       "points": [
+        "I'll là I will",
+        "rút gọn của if it is"
+       ]
+      }
+     },
+     {
+      "collocation": "it's necessary to",
+      "collocationVi": "cần phải, việc cần thiết là",
+      "en": "It's necessary to book ahead.",
+      "vi": "Cần phải đặt trước.",
+      "grammar": {
+       "structure": "it's necessary to + V",
+       "points": [
+        "it's là it is",
+        "ahead là trước"
+       ]
+      }
+     },
+     {
+      "collocation": "necessary changes",
+      "collocationVi": "những thay đổi cần thiết",
+      "en": "We made the necessary changes.",
+      "vi": "Chúng tôi đã thực hiện những thay đổi cần thiết.",
+      "grammar": {
+       "structure": "necessary + danh từ",
+       "points": [
+        "made là quá khứ của make",
+        "changes số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Một chữ c, hai chữ s trong necessary."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "essential",
+      "nuance": "thiết yếu",
+      "en": "Good shoes are essential.",
+      "vi": "Giày tốt là thứ thiết yếu."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "unnecessary",
+      "nuance": "thừa",
+      "en": "That comment was unnecessary.",
+      "vi": "Lời bình luận đó thật thừa."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Có cần thiết không?",
+      "hint": "is it",
+      "sampleAnswer": "Is it necessary?",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hãy mang theo giấy tờ cần thiết.",
+      "hint": "bring the, papers",
+      "sampleAnswer": "Bring the necessary papers.",
+      "alsoCorrect": [
+       "Bring the necessary documents."
+      ]
+     },
+     {
+      "promptVi": "Bạn không cần phải gọi đâu.",
+      "hint": "it's not, to call",
+      "sampleAnswer": "It's not necessary to call.",
+      "alsoCorrect": [
+       "It isn't necessary to call."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "necessity",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự cần thiết"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2434,
+  "word": "neck",
+  "ipa": "ˈnɛk",
+  "level": "A2",
+  "topics": [
+   "Sức khoẻ & cơ thể"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “nek”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cổ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hươu cao cổ vươn qua ngọn cây, khăn len quấn quanh",
+     "prompt": "A giraffe stretching over treetops, scarf wrapped around"
+    },
+    "examples": [
+     {
+      "collocation": "stiff neck",
+      "collocationVi": "cứng cổ, cổ bị cứng",
+      "en": "I woke up with a stiff neck.",
+      "vi": "Tôi thức dậy với cái cổ bị cứng.",
+      "grammar": {
+       "structure": "a stiff neck",
+       "points": [
+        "woke là quá khứ của wake",
+        "with + tình trạng"
+       ]
+      }
+     },
+     {
+      "collocation": "around her neck",
+      "collocationVi": "quanh cổ, trên cổ cô ấy",
+      "en": "She wore a key around her neck.",
+      "vi": "Cô ấy đeo một chiếc chìa khóa quanh cổ.",
+      "grammar": {
+       "structure": "around + sở hữu + neck",
+       "points": [
+        "wore là quá khứ của wear",
+        "around là quanh"
+       ]
+      }
+     },
+     {
+      "collocation": "neck pain",
+      "collocationVi": "đau cổ, cơn đau cổ",
+      "en": "Bad pillows cause neck pain.",
+      "vi": "Gối dở gây đau cổ.",
+      "grammar": {
+       "structure": "neck pain",
+       "points": [
+        "cause không s vì số nhiều",
+        "không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "A pain in the neck là người hoặc việc phiền phức. Neck and neck là bám sát nhau."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Con thiên nga có cái cổ dài.",
+      "hint": "the swan, a long, hiện tại đơn",
+      "sampleAnswer": "The swan has a long neck.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cổ tôi đau.",
+      "hint": "my, hurt, hiện tại đơn",
+      "sampleAnswer": "My neck hurts.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Anh ấy có hình xăm trên cổ.",
+      "hint": "a tattoo on his, hiện tại đơn",
+      "sampleAnswer": "He has a tattoo on his neck.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "necklace",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "dây chuyền"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "necks"
+  ]
+ },
+ {
+  "id": 2435,
+  "word": "pretend",
+  "ipa": "priːˈtɛnd",
+  "level": "B1",
+  "topics": [
+   "Cảm xúc & tính cách",
+   "Giao tiếp & ý kiến"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “prih-TEND”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "giả vờ, giả bộ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đứa trẻ nhắm mắt nằm giường nhưng một mắt he hé",
+     "prompt": "A child in bed peeking through one eye"
+    },
+    "examples": [
+     {
+      "collocation": "pretend to be",
+      "collocationVi": "giả vờ là, giả bộ",
+      "en": "He pretended to be asleep.",
+      "vi": "Anh ấy giả vờ ngủ.",
+      "grammar": {
+       "structure": "pretend to be + tính từ",
+       "points": [
+        "pretended thêm ed",
+        "to be + trạng thái"
+       ]
+      }
+     },
+     {
+      "collocation": "pretend not to",
+      "collocationVi": "giả vờ không",
+      "en": "She pretended not to see me.",
+      "vi": "Cô ấy giả vờ không thấy tôi.",
+      "grammar": {
+       "structure": "pretend not to + V",
+       "points": [
+        "not đứng trước to",
+        "see nguyên mẫu"
+       ]
+      }
+     },
+     {
+      "collocation": "let's pretend",
+      "collocationVi": "giả vờ, giả bộ như",
+      "en": "Let's pretend it never happened.",
+      "vi": "Hãy giả vờ như chuyện đó chưa từng xảy ra.",
+      "grammar": {
+       "structure": "let's pretend + câu",
+       "points": [
+        "let's + V",
+        "happened thêm ed"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Pretend là giả vờ. Intend là định làm."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "fake",
+      "nuance": "làm bộ",
+      "en": "He faked a cough.",
+      "vi": "Anh ấy làm bộ ho."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đừng giả vờ là bạn không biết.",
+      "hint": "that you don't know, phủ định",
+      "sampleAnswer": "Don't pretend that you don't know.",
+      "alsoCorrect": [
+       "Don't pretend you don't know."
+      ]
+     },
+     {
+      "promptVi": "Bọn trẻ giả làm cướp biển.",
+      "hint": "the kids, to be pirates, quá khứ",
+      "sampleAnswer": "The kids pretended to be pirates.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi mệt mỏi vì phải giả vờ.",
+      "hint": "tired of, hiện tại",
+      "sampleAnswer": "I'm tired of pretending.",
+      "alsoCorrect": [
+       "I am tired of pretending."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "pretense",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự giả vờ"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "pretends",
+   "pretended",
+   "pretending"
+  ]
+ },
+ {
+  "id": 2436,
+  "word": "previous",
+  "ipa": "ˈpriːviːəs",
+  "level": "B1",
+  "topics": [
+   "Thời gian & tần suất"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “PREE-vee-us”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "trước, liền trước",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn tay lật ngược trang sách về trang vừa đọc",
+     "prompt": "A hand flipping a book back one page"
+    },
+    "examples": [
+     {
+      "collocation": "previous owner",
+      "collocationVi": "chủ cũ, người chủ trước",
+      "en": "The previous owner painted it orange.",
+      "vi": "Người chủ trước sơn nó màu cam.",
+      "grammar": {
+       "structure": "the previous owner",
+       "points": [
+        "painted thêm ed",
+        "sơn + vật + màu"
+       ]
+      }
+     },
+     {
+      "collocation": "previous day",
+      "collocationVi": "ngày hôm trước, hôm trước",
+      "en": "They had met the previous day.",
+      "vi": "Họ đã gặp nhau ngày hôm trước.",
+      "grammar": {
+       "structure": "the previous day",
+       "points": [
+        "had + V3 là trước một mốc quá khứ",
+        "the previous + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "previous experience",
+      "collocationVi": "kinh nghiệm trước đó, kinh nghiệm từ trước",
+      "en": "No previous experience is needed.",
+      "vi": "Không cần kinh nghiệm từ trước.",
+      "grammar": {
+       "structure": "previous experience",
+       "points": [
+        "is needed là bị động",
+        "hay gặp ở tin tuyển dụng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Previous luôn đứng trước danh từ. Trạng từ là previously."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "prior",
+      "nuance": "có từ trước",
+      "en": "I have a prior commitment.",
+      "vi": "Tôi có hẹn từ trước."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "next",
+      "nuance": "kế tiếp",
+      "en": "Turn to the next page.",
+      "vi": "Lật sang trang kế tiếp."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bấm vào đây để về trang trước.",
+      "hint": "click here for the, page",
+      "sampleAnswer": "Click here for the previous page.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Sếp trước của tôi rất nghiêm khắc.",
+      "hint": "my, boss, strict, quá khứ",
+      "sampleAnswer": "My previous boss was strict.",
+      "alsoCorrect": [
+       "My previous boss was very strict."
+      ]
+     },
+     {
+      "promptVi": "Mùa đông trước ấm hơn.",
+      "hint": "the, winter, warmer, quá khứ",
+      "sampleAnswer": "The previous winter was warmer.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "previously",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "trước đây"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2437,
+  "word": "examination",
+  "ipa": "ɪgzæməˈneɪʃən",
+  "level": "B2",
+  "topics": [
+   "Sức khoẻ & cơ thể",
+   "Học tập & trường lớp"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm bốn: “ig-zam-uh-NAY-shun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "kỳ thi (trang trọng)",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Dãy bàn đơn cách đều trong hội trường, đồng hồ lớn trên tường",
+     "prompt": "Rows of spaced single desks in a hall under a big clock"
+    },
+    "examples": [
+     {
+      "collocation": "final examination",
+      "collocationVi": "kỳ thi cuối khóa, kỳ thi cuối cùng",
+      "en": "The final examination lasts three hours.",
+      "vi": "Kỳ thi cuối khóa kéo dài ba tiếng.",
+      "grammar": {
+       "structure": "the final examination",
+       "points": [
+        "lasts thêm s",
+        "trang trọng hơn final exam"
+       ]
+      }
+     },
+     {
+      "collocation": "pass the examination",
+      "collocationVi": "đỗ kỳ thi, vượt qua kỳ thi",
+      "en": "You must pass the examination to get a license.",
+      "vi": "Bạn phải đỗ kỳ thi mới được cấp bằng.",
+      "grammar": {
+       "structure": "pass the examination",
+       "points": [
+        "must + V",
+        "to V chỉ mục đích"
+       ]
+      }
+     },
+     {
+      "collocation": "written examination",
+      "collocationVi": "kỳ thi viết",
+      "en": "The written examination comes first.",
+      "vi": "Kỳ thi viết diễn ra trước.",
+      "grammar": {
+       "structure": "the written examination",
+       "points": [
+        "comes thêm s",
+        "written là V3 của write"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Nói hằng ngày gần như luôn rút gọn thành exam."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "test",
+      "nuance": "bài kiểm tra",
+      "en": "The spelling test is today.",
+      "vi": "Hôm nay có bài kiểm tra chính tả."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Kỳ thi bắt đầu lúc chín giờ.",
+      "hint": "the, begin at nine, hiện tại đơn",
+      "sampleAnswer": "The examination begins at nine.",
+      "alsoCorrect": [
+       "The examination starts at nine."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy trượt kỳ thi hành nghề luật.",
+      "hint": "fail the bar, quá khứ",
+      "sampleAnswer": "She failed the bar examination.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Không được dùng điện thoại trong kỳ thi.",
+      "hint": "no phones during the",
+      "sampleAnswer": "No phones during the examination.",
+      "alsoCorrect": [
+       "No phones are allowed during the examination."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự xem xét, khám kỹ",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Bác sĩ soi đèn nhỏ vào mắt bệnh nhân",
+     "prompt": "A doctor shining a small light into a patient's eye"
+    },
+    "examples": [
+     {
+      "collocation": "physical examination",
+      "collocationVi": "khám sức khỏe, khám kỹ cơ thể",
+      "en": "The job requires a physical examination.",
+      "vi": "Công việc này yêu cầu khám sức khỏe.",
+      "grammar": {
+       "structure": "a physical examination",
+       "points": [
+        "requires thêm s",
+        "a + tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "close examination",
+      "collocationVi": "xem xét kỹ, sự xem xét kỹ",
+      "en": "On close examination, the painting is a fake.",
+      "vi": "Xem xét kỹ thì bức tranh là đồ giả.",
+      "grammar": {
+       "structure": "on close examination",
+       "points": [
+        "on + close examination là khi xem kỹ",
+        "close là kỹ"
+       ]
+      }
+     },
+     {
+      "collocation": "under examination",
+      "collocationVi": "đang được xem xét",
+      "en": "The evidence is under examination.",
+      "vi": "Bằng chứng đang được xem xét.",
+      "grammar": {
+       "structure": "under examination",
+       "points": [
+        "is under là đang được",
+        "không có the"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Động từ là examine: The doctor examined my knee."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "inspection",
+      "nuance": "việc kiểm định",
+      "en": "The car passed inspection.",
+      "vi": "Chiếc xe qua được việc kiểm định."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bác sĩ khám kỹ mất mười phút.",
+      "hint": "the doctor's, take ten minutes, quá khứ",
+      "sampleAnswer": "The doctor's examination took ten minutes.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Khám mắt là miễn phí.",
+      "hint": "eye, số nhiều, free, hiện tại",
+      "sampleAnswer": "Eye examinations are free.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Kế hoạch cần được xem xét kỹ.",
+      "hint": "the plan, need careful, hiện tại đơn",
+      "sampleAnswer": "The plan needs careful examination.",
+      "alsoCorrect": [
+       "The plan needs close examination."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "examine",
+    "partOfSpeech": "động từ",
+    "meaningVi": "xem xét, khám"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "examinations"
+  ]
+ },
+ {
+  "id": 2438,
+  "word": "executive",
+  "ipa": "ɪgˈzɛkjətɪv",
+  "level": "B2",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ig-ZEK-yuh-tiv”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người điều hành cấp cao, giám đốc",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người mặc vest trong phòng góc trên tầng cao, thành phố phía dưới",
+     "prompt": "A suited figure in a high corner office above the city"
+    },
+    "examples": [
+     {
+      "collocation": "top executive",
+      "collocationVi": "giám đốc cấp cao, người điều hành cấp cao",
+      "en": "Top executives earn millions.",
+      "vi": "Các giám đốc cấp cao kiếm hàng triệu đô.",
+      "grammar": {
+       "structure": "a top executive",
+       "points": [
+        "earn không s vì số nhiều",
+        "millions là hàng triệu"
+       ]
+      }
+     },
+     {
+      "collocation": "chief executive",
+      "collocationVi": "giám đốc điều hành, tổng giám đốc",
+      "en": "The chief executive resigned on Friday.",
+      "vi": "Giám đốc điều hành từ chức hôm thứ Sáu.",
+      "grammar": {
+       "structure": "the chief executive",
+       "points": [
+        "resigned thêm ed",
+        "CEO là chief executive officer"
+       ]
+      }
+     },
+     {
+      "collocation": "music executive",
+      "collocationVi": "giám đốc hãng nhạc, giám đốc ngành âm nhạc",
+      "en": "A music executive heard her sing.",
+      "vi": "Một giám đốc hãng nhạc nghe cô ấy hát.",
+      "grammar": {
+       "structure": "a + ngành + executive",
+       "points": [
+        "hear + người + V",
+        "heard là quá khứ của hear"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Exec là cách nói tắt trong văn phòng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "manager",
+      "nuance": "quản lý",
+      "en": "Ask the manager.",
+      "vi": "Hỏi quản lý đi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy là giám đốc ở một ngân hàng.",
+      "hint": "an, at a bank, hiện tại",
+      "sampleAnswer": "She's an executive at a bank.",
+      "alsoCorrect": [
+       "She is an executive at a bank."
+      ]
+     },
+     {
+      "promptVi": "Các giám đốc bay hạng nhất.",
+      "hint": "the, fly first class, hiện tại đơn",
+      "sampleAnswer": "The executives fly first class.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Hai giám đốc bị sa thải.",
+      "hint": "two, get fired, quá khứ",
+      "sampleAnswer": "Two executives got fired.",
+      "alsoCorrect": [
+       "Two executives were fired."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thuộc điều hành, cấp cao",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Cây bút vàng ký sắc lệnh trên bàn gỗ lớn có hai lá cờ",
+     "prompt": "A gold pen signing an order on a grand desk with flags"
+    },
+    "examples": [
+     {
+      "collocation": "executive decision",
+      "collocationVi": "quyết định điều hành, quyết định cấp cao",
+      "en": "I made an executive decision and ordered pizza.",
+      "vi": "Tôi đưa ra một quyết định cấp cao là gọi pizza.",
+      "grammar": {
+       "structure": "an executive decision",
+       "points": [
+        "made là quá khứ của make",
+        "hay dùng đùa vui"
+       ]
+      }
+     },
+     {
+      "collocation": "executive order",
+      "collocationVi": "sắc lệnh hành pháp, lệnh điều hành",
+      "en": "The president signed an executive order.",
+      "vi": "Tổng thống ký một sắc lệnh hành pháp.",
+      "grammar": {
+       "structure": "an executive order",
+       "points": [
+        "signed thêm ed",
+        "an trước nguyên âm"
+       ]
+      }
+     },
+     {
+      "collocation": "executive director",
+      "collocationVi": "giám đốc điều hành, tổng giám đốc",
+      "en": "She's the executive director of a museum.",
+      "vi": "Bà ấy là giám đốc điều hành của một viện bảo tàng.",
+      "grammar": {
+       "structure": "the executive director of",
+       "points": [
+        "she's là she is",
+        "of + tổ chức"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "The executive branch là nhánh hành pháp của chính phủ Mỹ."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Ông ấy có quyền điều hành.",
+      "hint": "have, power, hiện tại đơn",
+      "sampleAnswer": "He has executive power.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ban điều hành họp hằng tuần.",
+      "hint": "the, committee, meet weekly, hiện tại đơn",
+      "sampleAnswer": "The executive committee meets weekly.",
+      "alsoCorrect": [
+       "The executive committee meets every week."
+      ]
+     },
+     {
+      "promptVi": "Họ ở một phòng hạng cấp cao.",
+      "hint": "stay in an, suite, quá khứ",
+      "sampleAnswer": "They stayed in an executive suite.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "execute",
+    "partOfSpeech": "động từ",
+    "meaningVi": "thực hiện"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "executives"
+  ]
+ },
+ {
+  "id": 2439,
+  "word": "equation",
+  "ipa": "ɪˈkweɪʒən",
+  "level": "C1",
+  "topics": [
+   "Khoa học & con số"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ih-KWAY-zhun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "phương trình",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bảng phấn kín ký hiệu x, y và dấu bằng",
+     "prompt": "A chalkboard crammed with x, y and equals signs"
+    },
+    "examples": [
+     {
+      "collocation": "solve the equation",
+      "collocationVi": "giải phương trình",
+      "en": "Solve the equation for x.",
+      "vi": "Giải phương trình tìm x.",
+      "grammar": {
+       "structure": "solve the equation for",
+       "points": [
+        "câu mệnh lệnh",
+        "for x là tìm x"
+       ]
+      }
+     },
+     {
+      "collocation": "famous equation",
+      "collocationVi": "phương trình nổi tiếng",
+      "en": "It's Einstein's most famous equation.",
+      "vi": "Đó là phương trình nổi tiếng nhất của Einstein.",
+      "grammar": {
+       "structure": "the most famous equation",
+       "points": [
+        "it's là it is",
+        "Einstein's là của Einstein"
+       ]
+      }
+     },
+     {
+      "collocation": "both sides of the equation",
+      "collocationVi": "hai vế của phương trình",
+      "en": "Add two to both sides of the equation.",
+      "vi": "Cộng hai vào hai vế của phương trình.",
+      "grammar": {
+       "structure": "both sides of the equation",
+       "points": [
+        "add A to B",
+        "both + số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Equation cùng gốc với equal: hai vế bằng nhau."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Phương trình có hai đáp án.",
+      "hint": "the, two answers, hiện tại đơn",
+      "sampleAnswer": "The equation has two answers.",
+      "alsoCorrect": [
+       "The equation has two solutions."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy viết phương trình lên bảng.",
+      "hint": "write the, on the board, quá khứ",
+      "sampleAnswer": "She wrote the equation on the board.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không hiểu phương trình này.",
+      "hint": "understand this, phủ định, hiện tại đơn",
+      "sampleAnswer": "I don't understand this equation.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vế, yếu tố trong bài toán",
+    "register": "trung tính",
+    "image": {
+     "alt": "Các mảnh ghép ghi tiền, thời gian, gia đình ráp vào nhau",
+     "prompt": "Jigsaw pieces of money, time and family locking together"
+    },
+    "examples": [
+     {
+      "collocation": "part of the equation",
+      "collocationVi": "một yếu tố trong bài toán, một vế của bài toán",
+      "en": "Price is only part of the equation.",
+      "vi": "Giá chỉ là một yếu tố trong bài toán.",
+      "grammar": {
+       "structure": "part of the equation",
+       "points": [
+        "is only + danh từ",
+        "nghĩa bóng"
+       ]
+      }
+     },
+     {
+      "collocation": "other side of the equation",
+      "collocationVi": "vế bên kia của bài toán, vế còn lại",
+      "en": "Look at the other side of the equation.",
+      "vi": "Hãy nhìn vào vế bên kia của bài toán.",
+      "grammar": {
+       "structure": "the other side of the equation",
+       "points": [
+        "look at + danh từ",
+        "the other là cái còn lại"
+       ]
+      }
+     },
+     {
+      "collocation": "enter the equation",
+      "collocationVi": "trở thành yếu tố trong bài toán, thành yếu tố phải tính tới",
+      "en": "Then kids entered the equation.",
+      "vi": "Rồi con cái trở thành yếu tố trong bài toán.",
+      "grammar": {
+       "structure": "enter the equation",
+       "points": [
+        "entered thêm ed",
+        "then mở đầu câu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Take money out of the equation là không tính tới chuyện tiền nong."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Tiền không phải yếu tố trong bài toán.",
+      "hint": "money, part of the, phủ định, hiện tại",
+      "sampleAnswer": "Money isn't part of the equation.",
+      "alsoCorrect": [
+       "Money is not part of the equation."
+      ]
+     },
+     {
+      "promptVi": "May mắn cũng là một yếu tố.",
+      "hint": "luck, part of the, too, hiện tại",
+      "sampleAnswer": "Luck is part of the equation too.",
+      "alsoCorrect": [
+       "Luck is part of the equation, too."
+      ]
+     },
+     {
+      "promptVi": "Thời tiết làm thay đổi bài toán.",
+      "hint": "the weather, change the, quá khứ",
+      "sampleAnswer": "The weather changed the equation.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "equations"
+  ]
+ },
+ {
+  "id": 2440,
+  "word": "equity",
+  "ipa": "ˈɛkwəti",
+  "level": "C1",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Chính trị & xã hội"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “EK-wih-tee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "vốn cổ phần",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Ngôi nhà cắt đôi, phần tô màu là phần đã trả xong",
+     "prompt": "A split house, one shaded slice marking the paid share"
+    },
+    "examples": [
+     {
+      "collocation": "home equity",
+      "collocationVi": "vốn chủ sở hữu trong căn nhà, phần vốn trong nhà",
+      "en": "They used their home equity to pay for college.",
+      "vi": "Họ dùng phần vốn trong nhà để trả tiền đại học.",
+      "grammar": {
+       "structure": "home equity",
+       "points": [
+        "used thêm d",
+        "to V chỉ mục đích"
+       ]
+      }
+     },
+     {
+      "collocation": "equity in the company",
+      "collocationVi": "cổ phần trong công ty, vốn cổ phần trong công ty",
+      "en": "She has equity in the company.",
+      "vi": "Cô ấy có cổ phần trong công ty.",
+      "grammar": {
+       "structure": "equity in + công ty",
+       "points": [
+        "has đi với số ít",
+        "không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "private equity",
+      "collocationVi": "vốn cổ phần tư nhân, quỹ đầu tư tư nhân",
+      "en": "He works in private equity.",
+      "vi": "Anh ấy làm trong ngành vốn cổ phần tư nhân.",
+      "grammar": {
+       "structure": "private equity",
+       "points": [
+        "works thêm s",
+        "work in + ngành"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Home equity là giá nhà trừ đi phần còn nợ ngân hàng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "shares",
+      "nuance": "cổ phiếu",
+      "en": "He sold his shares.",
+      "vi": "Anh ấy bán cổ phiếu của mình."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Họ cho tôi cổ phần thay vì tiền mặt.",
+      "hint": "give me, instead of cash, quá khứ",
+      "sampleAnswer": "They gave me equity instead of cash.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi đang tích lũy vốn trong căn nhà.",
+      "hint": "build, in our home, hiện tại tiếp diễn",
+      "sampleAnswer": "We're building equity in our home.",
+      "alsoCorrect": [
+       "We are building equity in our home."
+      ]
+     },
+     {
+      "promptVi": "Nhà đầu tư muốn nhiều cổ phần hơn.",
+      "hint": "the investor, want more, hiện tại đơn",
+      "sampleAnswer": "The investor wants more equity.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự công bằng",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Ba người cao thấp đứng trên thùng khác nhau, cùng nhìn qua rào",
+     "prompt": "Three people of different heights on fitted boxes seeing over a fence"
+    },
+    "examples": [
+     {
+      "collocation": "health equity",
+      "collocationVi": "công bằng về y tế, sự công bằng trong y tế",
+      "en": "The clinic promotes health equity.",
+      "vi": "Phòng khám thúc đẩy sự công bằng trong y tế.",
+      "grammar": {
+       "structure": "health equity",
+       "points": [
+        "promotes thêm s",
+        "không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "equity in education",
+      "collocationVi": "sự công bằng trong giáo dục",
+      "en": "She writes about equity in education.",
+      "vi": "Cô ấy viết về sự công bằng trong giáo dục.",
+      "grammar": {
+       "structure": "equity in + lĩnh vực",
+       "points": [
+        "writes thêm s",
+        "about + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "pay equity",
+      "collocationVi": "sự công bằng về lương, trả lương công bằng",
+      "en": "Nurses are demanding pay equity.",
+      "vi": "Các y tá đang đòi trả lương công bằng.",
+      "grammar": {
+       "structure": "pay equity",
+       "points": [
+        "are + V-ing",
+        "pay ở đây là lương"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Equality là như nhau. Equity là mỗi người được thứ mình cần."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "fairness",
+      "nuance": "tính công tâm",
+      "en": "We expect fairness from judges.",
+      "vi": "Chúng tôi mong đợi tính công tâm ở thẩm phán."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "injustice",
+      "nuance": "nỗi bất công",
+      "en": "The film shows the injustice they faced.",
+      "vi": "Bộ phim cho thấy nỗi bất công họ phải chịu."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Công bằng nghĩa là ai cũng có cơ hội.",
+      "hint": "mean everyone gets a chance, hiện tại đơn",
+      "sampleAnswer": "Equity means everyone gets a chance.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Trường cam kết với sự công bằng.",
+      "hint": "the school, committed to, hiện tại",
+      "sampleAnswer": "The school is committed to equity.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ thảo luận về sự công bằng và nhà ở.",
+      "hint": "discuss, and housing, quá khứ",
+      "sampleAnswer": "They discussed equity and housing.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "equitable",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "công bằng"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "equities"
+  ]
+ }
+]

@@ -2,7 +2,7 @@
 
 Ứng dụng web cá nhân để học tiếng Anh Mỹ, gồm ba phần: 2.106 cụm từ giao tiếp (Everyday American), 4.910 từ vựng (Vocab 5000) và 93 chủ điểm ngữ pháp. Bấm nhãn ở tiêu đề để chuyển phần. Các phần dùng chung cài đặt và key AI, còn tiến độ học tính riêng. Chạy hoàn toàn trên trình duyệt: không đăng nhập, không máy chủ, dữ liệu học lưu trên thiết bị.
 
-Có danh sách và tìm kiếm, bài học, Flashcard, luyện tập và luyện phát âm có AI chấm, thống kê, sao lưu, chế độ tối và học offline. Đã biên soạn 2098 bài học trên 2.106 cụm, 2420 bài trên 4.910 từ và đủ 93 chủ điểm ngữ pháp.
+Có danh sách và tìm kiếm, bài học, Flashcard, luyện tập và luyện phát âm có AI chấm, thống kê, sao lưu, chế độ tối và học offline. Đã biên soạn 2098 bài học trên 2.106 cụm, 2520 bài trên 4.910 từ và đủ 93 chủ điểm ngữ pháp.
 
 ## Chạy trên máy
 

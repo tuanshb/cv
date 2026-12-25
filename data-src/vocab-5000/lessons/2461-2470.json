@@ -1,0 +1,1422 @@
+[
+ {
+  "id": 2461,
+  "word": "move",
+  "ipa": "ˈmuːv",
+  "level": "A1",
+  "topics": [
+   "Nhà cửa & sinh hoạt",
+   "Thành phố & nơi chốn"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “moov”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "di chuyển, dời chỗ",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hai người khiêng ghế sofa từ góc này sang góc kia",
+     "prompt": "Two people shifting a sofa across a room"
+    },
+    "examples": [
+     {
+      "collocation": "don't move",
+      "collocationVi": "đừng di chuyển, đứng yên đừng di chuyển",
+      "en": "Don't move, there's a bee on you.",
+      "vi": "Đừng di chuyển, có con ong trên người bạn.",
+      "grammar": {
+       "structure": "don't move",
+       "points": [
+        "don't + V",
+        "there's + số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "move the car",
+      "collocationVi": "dời xe, di chuyển xe",
+      "en": "Could you move your car?",
+      "vi": "Bạn dời xe giúp được không?",
+      "grammar": {
+       "structure": "move + danh từ",
+       "points": [
+        "could you + V lịch sự",
+        "your + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "move over",
+      "collocationVi": "dịch sang, dời sang một bên",
+      "en": "Move over so I can sit.",
+      "vi": "Dịch sang để tôi ngồi với.",
+      "grammar": {
+       "structure": "move over",
+       "points": [
+        "câu mệnh lệnh",
+        "so + câu chỉ mục đích"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Move on là bước tiếp, bỏ qua chuyện cũ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "shift",
+      "nuance": "nhích",
+      "en": "He shifted in his seat.",
+      "vi": "Anh ấy nhích người trên ghế."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "stay",
+      "nuance": "ở yên",
+      "en": "Stay where you are.",
+      "vi": "Ở yên chỗ bạn đang đứng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đám mây di chuyển chậm.",
+      "hint": "the clouds, slowly, hiện tại tiếp diễn",
+      "sampleAnswer": "The clouds are moving slowly.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chúng tôi dời cái bàn ra ngoài.",
+      "hint": "the table outside, quá khứ",
+      "sampleAnswer": "We moved the table outside.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi không cử động được chân.",
+      "hint": "can't, my legs",
+      "sampleAnswer": "I can't move my legs.",
+      "alsoCorrect": [
+       "I cannot move my legs."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "chuyển nhà",
+    "register": "trung tính",
+    "image": {
+     "alt": "Xe tải mở cửa sau chất đầy thùng giấy và cây cảnh",
+     "prompt": "An open truck stacked with boxes and houseplants"
+    },
+    "examples": [
+     {
+      "collocation": "move to",
+      "collocationVi": "chuyển nhà tới, chuyển tới",
+      "en": "They moved to Oregon in May.",
+      "vi": "Họ chuyển tới Oregon vào tháng Năm.",
+      "grammar": {
+       "structure": "move to + nơi",
+       "points": [
+        "moved thêm d",
+        "in + tháng"
+       ]
+      }
+     },
+     {
+      "collocation": "move in",
+      "collocationVi": "dọn vào, chuyển vào ở",
+      "en": "The new neighbors move in tomorrow.",
+      "vi": "Ngày mai hàng xóm mới dọn vào.",
+      "grammar": {
+       "structure": "move in",
+       "points": [
+        "move không s vì số nhiều",
+        "hiện tại đơn cho lịch đã định"
+       ]
+      }
+     },
+     {
+      "collocation": "move out",
+      "collocationVi": "dọn ra, chuyển ra ở riêng",
+      "en": "He moved out at eighteen.",
+      "vi": "Anh ấy dọn ra ở riêng năm mười tám tuổi.",
+      "grammar": {
+       "structure": "move out",
+       "points": [
+        "moved thêm d",
+        "at + tuổi"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Chuyển nhà chỉ cần nói move, không cần thêm house."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "relocate",
+      "nuance": "dời trụ sở",
+      "en": "The office relocated downtown.",
+      "vi": "Văn phòng dời trụ sở vào trung tâm."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Chúng tôi chuyển nhà tháng sau.",
+      "hint": "next month, hiện tại tiếp diễn",
+      "sampleAnswer": "We're moving next month.",
+      "alsoCorrect": [
+       "We are moving next month."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy đã chuyển nhà năm lần.",
+      "hint": "she has, five times",
+      "sampleAnswer": "She has moved five times.",
+      "alsoCorrect": [
+       "She's moved five times."
+      ]
+     },
+     {
+      "promptVi": "Vì sao bạn chuyển nhà?",
+      "hint": "why did you",
+      "sampleAnswer": "Why did you move?",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "movement",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự di chuyển"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "moves",
+   "moved",
+   "moving"
+  ]
+ },
+ {
+  "id": 2462,
+  "word": "movie",
+  "ipa": "ˈmuːvi",
+  "level": "A1",
+  "topics": [
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “MOO-vee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "phim, phim ảnh",
+    "register": "trung tính",
+    "image": {
+     "alt": "Màn hình lớn sáng trong rạp tối, xô bắp rang ở giữa",
+     "prompt": "A bright big screen in a dark hall, popcorn tub in front"
+    },
+    "examples": [
+     {
+      "collocation": "watch a movie",
+      "collocationVi": "xem phim, xem một bộ phim",
+      "en": "Let's watch a movie on the couch.",
+      "vi": "Hãy xem một bộ phim trên ghế sofa đi.",
+      "grammar": {
+       "structure": "watch a movie",
+       "points": [
+        "let's + V",
+        "on the couch"
+       ]
+      }
+     },
+     {
+      "collocation": "go to the movies",
+      "collocationVi": "đi xem phim, đi xem phim ở rạp",
+      "en": "We go to the movies every Friday.",
+      "vi": "Thứ Sáu nào chúng tôi cũng đi xem phim.",
+      "grammar": {
+       "structure": "go to the movies",
+       "points": [
+        "the movies là rạp phim",
+        "every + số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "scary movie",
+      "collocationVi": "phim kinh dị, phim đáng sợ",
+      "en": "Scary movies keep me awake.",
+      "vi": "Phim kinh dị làm tôi mất ngủ.",
+      "grammar": {
+       "structure": "a scary movie",
+       "points": [
+        "keep + người + tính từ",
+        "movies số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Người Mỹ nói movie, người Anh hay nói film."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "film",
+      "nuance": "điện ảnh",
+      "en": "She studies film.",
+      "vi": "Cô ấy học điện ảnh."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bộ phim dài quá.",
+      "hint": "the, too long, quá khứ",
+      "sampleAnswer": "The movie was too long.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn thích loại phim nào?",
+      "hint": "what kind of, số nhiều, do you like",
+      "sampleAnswer": "What kind of movies do you like?",
+      "alsoCorrect": [
+       "What type of movies do you like?"
+      ]
+     },
+     {
+      "promptVi": "Anh ấy thuộc lời thoại phim đó.",
+      "hint": "know every line of that, hiện tại đơn",
+      "sampleAnswer": "He knows every line of that movie.",
+      "alsoCorrect": [
+       "He knows every line in that movie."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "movies"
+  ]
+ },
+ {
+  "id": 2463,
+  "word": "noisy",
+  "ipa": "ˈnɔɪzi",
+  "level": "A2",
+  "topics": [
+   "Nhà cửa & sinh hoạt",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “NOY-zee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "ồn, ồn ào",
+    "register": "trung tính",
+    "image": {
+     "alt": "Phòng ăn trường học đầy trẻ la hét, khay va nhau",
+     "prompt": "A school cafeteria of shouting kids and clashing trays"
+    },
+    "examples": [
+     {
+      "collocation": "noisy neighbors",
+      "collocationVi": "hàng xóm ồn ào",
+      "en": "Our noisy neighbors finally left.",
+      "vi": "Mấy người hàng xóm ồn ào cuối cùng cũng đi.",
+      "grammar": {
+       "structure": "noisy + danh từ",
+       "points": [
+        "left là quá khứ của leave",
+        "finally trước động từ"
+       ]
+      }
+     },
+     {
+      "collocation": "too noisy",
+      "collocationVi": "quá ồn, ồn quá",
+      "en": "It's too noisy to study here.",
+      "vi": "Ở đây ồn quá không học được.",
+      "grammar": {
+       "structure": "too noisy to + V",
+       "points": [
+        "it's là it is",
+        "too + tính từ + to V"
+       ]
+      }
+     },
+     {
+      "collocation": "noisy fan",
+      "collocationVi": "cái quạt ồn, quạt kêu to",
+      "en": "A noisy fan helps me sleep.",
+      "vi": "Một cái quạt ồn giúp tôi ngủ.",
+      "grammar": {
+       "structure": "a noisy fan",
+       "points": [
+        "helps thêm s",
+        "help + người + V"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Loud là to về âm lượng. Noisy là nhiều tiếng gây khó chịu."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "quiet",
+      "nuance": "yên ắng",
+      "en": "The library is quiet today.",
+      "vi": "Hôm nay thư viện yên ắng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Quán bar ồn quá.",
+      "hint": "the bar, so, hiện tại",
+      "sampleAnswer": "The bar is so noisy.",
+      "alsoCorrect": [
+       "The bar is too noisy."
+      ]
+     },
+     {
+      "promptVi": "Lũ chim ồn vào lúc bình minh.",
+      "hint": "the birds, at dawn, hiện tại",
+      "sampleAnswer": "The birds are noisy at dawn.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đây là phòng ồn nhất.",
+      "hint": "this, the, room, so sánh nhất, hiện tại",
+      "sampleAnswer": "This is the noisiest room.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "noise",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tiếng ồn"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "noisier",
+   "noisiest"
+  ]
+ },
+ {
+  "id": 2464,
+  "word": "none",
+  "ipa": "ˈnʌn",
+  "level": "A2",
+  "topics": [
+   "Từ nối & trạng từ"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết, đọc y như nun: “nun”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "đại từ",
+    "meaningVi": "không ai, không cái nào",
+    "register": "trung tính",
+    "image": {
+     "alt": "Hộp bánh rỗng chỉ còn vụn",
+     "prompt": "An empty donut box with only crumbs"
+    },
+    "examples": [
+     {
+      "collocation": "none of us",
+      "collocationVi": "không ai trong chúng tôi, chẳng ai trong chúng tôi",
+      "en": "None of us knew the answer.",
+      "vi": "Không ai trong chúng tôi biết câu trả lời.",
+      "grammar": {
+       "structure": "none of + us, them, the",
+       "points": [
+        "knew là quá khứ của know",
+        "từ ba người trở lên"
+       ]
+      }
+     },
+     {
+      "collocation": "none of the",
+      "collocationVi": "không cái nào trong, chẳng cái nào",
+      "en": "None of the lights work.",
+      "vi": "Chẳng cái đèn nào sáng.",
+      "grammar": {
+       "structure": "none of the + số nhiều",
+       "points": [
+        "work không s",
+        "none đã phủ định, không thêm not"
+       ]
+      }
+     },
+     {
+      "collocation": "none left",
+      "collocationVi": "không còn cái nào, chẳng còn cái nào",
+      "en": "I wanted a cookie but there were none left.",
+      "vi": "Tôi muốn ăn bánh quy nhưng chẳng còn cái nào.",
+      "grammar": {
+       "structure": "none left",
+       "points": [
+        "there were + none",
+        "left là còn lại"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "None of your business là không phải chuyện của bạn."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "all",
+      "nuance": "tất cả",
+      "en": "All of them passed.",
+      "vi": "Tất cả họ đều đỗ."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Không ai trong bọn họ gọi lại.",
+      "hint": "of them, call back, quá khứ",
+      "sampleAnswer": "None of them called back.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Không có cái nào là thật.",
+      "hint": "of it, real, quá khứ",
+      "sampleAnswer": "None of it was real.",
+      "alsoCorrect": [
+       "None of it is real."
+      ]
+     },
+     {
+      "promptVi": "Không chiếc áo nào vừa.",
+      "hint": "of the shirts, fit, hiện tại đơn",
+      "sampleAnswer": "None of the shirts fit.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2465,
+  "word": "princess",
+  "ipa": "ˈprɪnsɛs",
+  "level": "B1",
+  "topics": [
+   "Chính trị & xã hội",
+   "Gia đình & quan hệ"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “PRIN-sess”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "con gái của vua hoặc nữ hoàng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cô bé tóc dài đội vương miện tựa cửa sổ tháp cao",
+     "prompt": "A long-haired girl with a tiara at a tower window"
+    },
+    "examples": [
+     {
+      "collocation": "Princess Diana",
+      "collocationVi": "công nương Diana",
+      "en": "My mom loved Princess Diana.",
+      "vi": "Mẹ tôi rất mến công nương Diana.",
+      "grammar": {
+       "structure": "Princess + tên",
+       "points": [
+        "loved thêm d",
+        "viết hoa khi đi với tên"
+       ]
+      }
+     },
+     {
+      "collocation": "dressed as a princess",
+      "collocationVi": "mặc đồ công chúa, hóa trang thành công chúa",
+      "en": "She dressed as a princess for Halloween.",
+      "vi": "Cô bé hóa trang thành công chúa dịp Halloween.",
+      "grammar": {
+       "structure": "dress as a + danh từ",
+       "points": [
+        "dressed thêm ed",
+        "for + dịp lễ"
+       ]
+      }
+     },
+     {
+      "collocation": "princess dress",
+      "collocationVi": "váy công chúa, đầm công chúa",
+      "en": "She sleeps in her princess dress.",
+      "vi": "Cô bé mặc váy công chúa đi ngủ.",
+      "grammar": {
+       "structure": "a princess dress",
+       "points": [
+        "sleeps thêm s",
+        "in + quần áo là mặc"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Gọi người lớn là a princess có thể là chê: hay đòi hỏi, được chiều quá."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "prince",
+      "nuance": "hoàng tử",
+      "en": "The prince kept his word.",
+      "vi": "Hoàng tử đã giữ lời."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Công chúa cứu con rồng.",
+      "hint": "the, save the dragon, quá khứ",
+      "sampleAnswer": "The princess saved the dragon.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nữ hoàng có hai công chúa.",
+      "hint": "the queen's two daughters, số nhiều, hiện tại",
+      "sampleAnswer": "The queen's two daughters are princesses.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy trở thành công chúa.",
+      "hint": "become a, quá khứ",
+      "sampleAnswer": "She became a princess.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "princesses"
+  ]
+ },
+ {
+  "id": 2466,
+  "word": "principal",
+  "ipa": "ˈprɪnsəpəl",
+  "level": "B1",
+  "topics": [
+   "Từ khái niệm chung",
+   "Học tập & trường lớp"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “PRIN-suh-pul”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "hiệu trưởng trường học",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đứng cổng trường buổi sáng đập tay chào học sinh",
+     "prompt": "An adult at a school gate high-fiving students"
+    },
+    "examples": [
+     {
+      "collocation": "principal's office",
+      "collocationVi": "phòng hiệu trưởng, văn phòng hiệu trưởng",
+      "en": "He got sent to the principal's office.",
+      "vi": "Cậu ấy bị gọi lên phòng hiệu trưởng.",
+      "grammar": {
+       "structure": "the principal's office",
+       "points": [
+        "got sent là bị động",
+        "'s là sở hữu"
+       ]
+      }
+     },
+     {
+      "collocation": "school principal",
+      "collocationVi": "hiệu trưởng trường",
+      "en": "The school principal greets every bus.",
+      "vi": "Hiệu trưởng trường chào từng chiếc xe buýt.",
+      "grammar": {
+       "structure": "the school principal",
+       "points": [
+        "greets thêm s",
+        "every + số ít"
+       ]
+      }
+     },
+     {
+      "collocation": "assistant principal",
+      "collocationVi": "phó hiệu trưởng",
+      "en": "The assistant principal called my parents.",
+      "vi": "Phó hiệu trưởng gọi cho bố mẹ tôi.",
+      "grammar": {
+       "structure": "the assistant principal",
+       "points": [
+        "called thêm ed",
+        "my + danh từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Principal là hiệu trưởng, principle là nguyên tắc. Đọc giống nhau."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Hiệu trưởng hủy buổi khiêu vũ.",
+      "hint": "the, cancel the dance, quá khứ",
+      "sampleAnswer": "The principal canceled the dance.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy là hiệu trưởng trẻ nhất bang.",
+      "hint": "the youngest, in the state, hiện tại",
+      "sampleAnswer": "She's the youngest principal in the state.",
+      "alsoCorrect": [
+       "She is the youngest principal in the state."
+      ]
+     },
+     {
+      "promptVi": "Chúng tôi gặp hiệu trưởng mới.",
+      "hint": "meet the new, quá khứ",
+      "sampleAnswer": "We met the new principal.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "chính, quan trọng nhất",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Diễn viên đứng giữa vùng đèn, nhóm phụ mờ phía sau",
+     "prompt": "A dancer in the spotlight, others dim behind"
+    },
+    "examples": [
+     {
+      "collocation": "principal cause",
+      "collocationVi": "nguyên nhân chính",
+      "en": "Speed was the principal cause of the crash.",
+      "vi": "Tốc độ là nguyên nhân chính của vụ tai nạn.",
+      "grammar": {
+       "structure": "the principal cause of",
+       "points": [
+        "was nối hai vế",
+        "of + sự việc"
+       ]
+      }
+     },
+     {
+      "collocation": "principal dancer",
+      "collocationVi": "vũ công chính",
+      "en": "She's the principal dancer in the ballet.",
+      "vi": "Cô ấy là vũ công chính của vở ba lê.",
+      "grammar": {
+       "structure": "the principal dancer",
+       "points": [
+        "she's là she is",
+        "in + vở diễn"
+       ]
+      }
+     },
+     {
+      "collocation": "principal export",
+      "collocationVi": "mặt hàng xuất khẩu chính",
+      "en": "Coffee is their principal export.",
+      "vi": "Cà phê là mặt hàng xuất khẩu chính của họ.",
+      "grammar": {
+       "structure": "sở hữu + principal export",
+       "points": [
+        "is + danh từ",
+        "their + tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Trang trọng hơn main, chief."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "chief",
+      "nuance": "hàng đầu",
+      "en": "Rust is the chief problem.",
+      "vi": "Rỉ sét là vấn đề hàng đầu."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "minor",
+      "nuance": "nhỏ nhặt",
+      "en": "We made minor changes.",
+      "vi": "Chúng tôi có vài thay đổi nhỏ nhặt."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Mục đích chính của chuyến đi là nghỉ ngơi.",
+      "hint": "the, purpose of the trip, to rest, quá khứ",
+      "sampleAnswer": "The principal purpose of the trip was to rest.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ông ấy là nhà đầu tư chính.",
+      "hint": "the, investor, hiện tại",
+      "sampleAnswer": "He's the principal investor.",
+      "alsoCorrect": [
+       "He is the principal investor."
+      ]
+     },
+     {
+      "promptVi": "Đây là thành phố chính của vùng.",
+      "hint": "this, the region's, city, hiện tại",
+      "sampleAnswer": "This is the region's principal city.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "principals"
+  ]
+ },
+ {
+  "id": 2467,
+  "word": "facility",
+  "ipa": "fəˈsɪlɪti",
+  "level": "B2",
+  "topics": [
+   "Sức khoẻ & cơ thể",
+   "Thành phố & nơi chốn"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “fuh-SIL-ih-tee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cơ sở, khu chức năng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Khu nhà lớn có bãi xe, sân tập và biển chỉ dẫn từng khu",
+     "prompt": "A campus with lots, courts and wayfinding signs"
+    },
+    "examples": [
+     {
+      "collocation": "sports facility",
+      "collocationVi": "cơ sở thể thao, khu thể thao",
+      "en": "The college built a new sports facility.",
+      "vi": "Trường đại học xây một khu thể thao mới.",
+      "grammar": {
+       "structure": "a sports facility",
+       "points": [
+        "built là quá khứ của build",
+        "a new + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "medical facility",
+      "collocationVi": "cơ sở y tế",
+      "en": "He was taken to a medical facility.",
+      "vi": "Anh ấy được đưa tới một cơ sở y tế.",
+      "grammar": {
+       "structure": "a medical facility",
+       "points": [
+        "was taken là bị động",
+        "take A to B"
+       ]
+      }
+     },
+     {
+      "collocation": "storage facility",
+      "collocationVi": "khu kho chứa đồ, cơ sở lưu kho",
+      "en": "Our furniture is in a storage facility.",
+      "vi": "Đồ đạc của chúng tôi ở trong một khu kho chứa đồ.",
+      "grammar": {
+       "structure": "a storage facility",
+       "points": [
+        "is vì furniture không đếm được",
+        "in + nơi"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Facilities số nhiều còn là tiện nghi, và là cách nói lịch sự của nhà vệ sinh."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "center",
+      "nuance": "trung tâm",
+      "en": "The center offers free classes.",
+      "vi": "Trung tâm có lớp học miễn phí."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cơ sở này được bảo vệ kỹ.",
+      "hint": "the, well guarded, hiện tại",
+      "sampleAnswer": "The facility is well guarded.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ sản xuất pin ở cơ sở này.",
+      "hint": "make batteries at this, hiện tại đơn",
+      "sampleAnswer": "They make batteries at this facility.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bà ấy sống ở một cơ sở dưỡng lão.",
+      "hint": "live in a nursing, hiện tại đơn",
+      "sampleAnswer": "She lives in a nursing facility.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "facilities"
+  ]
+ },
+ {
+  "id": 2468,
+  "word": "faith",
+  "ipa": "ˈfeɪθ",
+  "level": "B2",
+  "topics": [
+   "Chính trị & xã hội",
+   "Cảm xúc & tính cách"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “fayth”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "niềm tin, sự tin tưởng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người nhắm mắt ngả lưng ra sau vào vòng tay bạn bè",
+     "prompt": "Someone falling back, eyes shut, into friends' arms"
+    },
+    "examples": [
+     {
+      "collocation": "have faith in",
+      "collocationVi": "có niềm tin vào, tin tưởng vào",
+      "en": "We have faith in our doctor.",
+      "vi": "Chúng tôi có niềm tin vào bác sĩ của mình.",
+      "grammar": {
+       "structure": "have faith in + người",
+       "points": [
+        "have không s vì we",
+        "faith không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "lose faith in",
+      "collocationVi": "mất niềm tin vào",
+      "en": "Fans lost faith in the coach.",
+      "vi": "Người hâm mộ mất niềm tin vào huấn luyện viên.",
+      "grammar": {
+       "structure": "lose faith in",
+       "points": [
+        "lost là quá khứ của lose",
+        "in + đối tượng"
+       ]
+      }
+     },
+     {
+      "collocation": "leap of faith",
+      "collocationVi": "bước liều đầy tin tưởng, hành động liều dựa vào niềm tin",
+      "en": "Quitting was a leap of faith.",
+      "vi": "Nghỉ việc là một bước liều đầy tin tưởng.",
+      "grammar": {
+       "structure": "a leap of faith",
+       "points": [
+        "V-ing làm chủ ngữ",
+        "was + a"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "In good faith là với ý ngay lành, thành thật."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "trust",
+      "nuance": "lòng tin cậy",
+      "en": "He broke my trust.",
+      "vi": "Anh ấy phá vỡ lòng tin cậy của tôi."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "doubt",
+      "nuance": "sự hoài nghi",
+      "en": "I had my doubts.",
+      "vi": "Tôi có sự hoài nghi của mình."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Hãy có chút niềm tin đi.",
+      "hint": "a little",
+      "sampleAnswer": "Have a little faith.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy đặt niềm tin vào khoa học.",
+      "hint": "put her, in science, hiện tại đơn",
+      "sampleAnswer": "She puts her faith in science.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chuyện đó khôi phục niềm tin của tôi vào con người.",
+      "hint": "that, restore my, in people, quá khứ",
+      "sampleAnswer": "That restored my faith in people.",
+      "alsoCorrect": [
+       "It restored my faith in people."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "đức tin, tôn giáo",
+    "register": "trung tính",
+    "image": {
+     "alt": "Mái vòm, tháp chuông và mái chùa cạnh nhau lúc hoàng hôn",
+     "prompt": "A dome, steeple and temple roof side by side at dusk"
+    },
+    "examples": [
+     {
+      "collocation": "religious faith",
+      "collocationVi": "đức tin, đức tin tôn giáo",
+      "en": "Her religious faith keeps her going.",
+      "vi": "Đức tin tôn giáo giúp cô ấy tiếp tục sống.",
+      "grammar": {
+       "structure": "religious faith",
+       "points": [
+        "keeps thêm s",
+        "keep + người + going"
+       ]
+      }
+     },
+     {
+      "collocation": "people of all faiths",
+      "collocationVi": "người thuộc mọi tôn giáo",
+      "en": "People of all faiths are welcome.",
+      "vi": "Người thuộc mọi tôn giáo đều được chào đón.",
+      "grammar": {
+       "structure": "people of all faiths",
+       "points": [
+        "are vì people số nhiều",
+        "faiths số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "practice their faith",
+      "collocationVi": "thực hành đức tin, theo đạo",
+      "en": "They practice their faith quietly.",
+      "vi": "Họ thực hành đức tin một cách lặng lẽ.",
+      "grammar": {
+       "structure": "practice + sở hữu + faith",
+       "points": [
+        "practice không s",
+        "quietly là trạng từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Interfaith là liên tôn: an interfaith wedding."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "religion",
+      "nuance": "đạo",
+      "en": "What religion are they?",
+      "vi": "Họ theo đạo gì?"
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Đức tin của ông ấy rất mạnh.",
+      "hint": "his, very strong, hiện tại",
+      "sampleAnswer": "His faith is very strong.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy lớn lên trong đức tin Công giáo.",
+      "hint": "grow up in the Catholic, quá khứ",
+      "sampleAnswer": "She grew up in the Catholic faith.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đức tin giúp họ qua thời khó khăn.",
+      "hint": "help them through hard times, quá khứ",
+      "sampleAnswer": "Faith helped them through hard times.",
+      "alsoCorrect": [
+       "Their faith helped them through hard times."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "faithful",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "trung thành"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "faiths"
+  ]
+ },
+ {
+  "id": 2469,
+  "word": "evacuate",
+  "ipa": "ɪˈvækjəeɪt",
+  "level": "C1",
+  "topics": [
+   "Chiến tranh & quân sự",
+   "Đi lại & du lịch"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ih-VAK-yoo-ayt”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "sơ tán, di tản",
+    "register": "trung tính",
+    "image": {
+     "alt": "Đoàn xe chật đường rời bờ biển, bão đen phía sau",
+     "prompt": "A jam of cars leaving the coast, black storm behind"
+    },
+    "examples": [
+     {
+      "collocation": "evacuate the building",
+      "collocationVi": "sơ tán khỏi tòa nhà, rời tòa nhà để sơ tán",
+      "en": "Please evacuate the building now.",
+      "vi": "Xin hãy sơ tán khỏi tòa nhà ngay.",
+      "grammar": {
+       "structure": "evacuate + nơi",
+       "points": [
+        "please + V",
+        "không cần from"
+       ]
+      }
+     },
+     {
+      "collocation": "evacuated from",
+      "collocationVi": "được sơ tán khỏi, phải di tản khỏi",
+      "en": "Families were evacuated from the valley.",
+      "vi": "Các gia đình được sơ tán khỏi thung lũng.",
+      "grammar": {
+       "structure": "be evacuated from + nơi",
+       "points": [
+        "were + V3 là bị động",
+        "from là khỏi"
+       ]
+      }
+     },
+     {
+      "collocation": "ordered to evacuate",
+      "collocationVi": "bị lệnh sơ tán, được lệnh di tản",
+      "en": "Residents were ordered to evacuate.",
+      "vi": "Cư dân được lệnh di tản.",
+      "grammar": {
+       "structure": "be ordered to + V",
+       "points": [
+        "were + V3",
+        "to + nguyên mẫu"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Người đi sơ tán gọi là evacuee."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "return",
+      "nuance": "trở về",
+      "en": "Residents returned on Tuesday.",
+      "vi": "Cư dân trở về hôm thứ Ba."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Chúng tôi sơ tán trước cơn bão.",
+      "hint": "before the storm, quá khứ",
+      "sampleAnswer": "We evacuated before the storm.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ đang sơ tán bệnh viện.",
+      "hint": "the hospital, hiện tại tiếp diễn",
+      "sampleAnswer": "They're evacuating the hospital.",
+      "alsoCorrect": [
+       "They are evacuating the hospital."
+      ]
+     },
+     {
+      "promptVi": "Bạn có mười phút để sơ tán.",
+      "hint": "have ten minutes to, hiện tại đơn",
+      "sampleAnswer": "You have ten minutes to evacuate.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "evacuation",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "sự sơ tán"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "evacuates",
+   "evacuated",
+   "evacuating"
+  ]
+ },
+ {
+  "id": 2470,
+  "word": "evoke",
+  "ipa": "ɪˈvoʊk",
+  "level": "C1",
+  "topics": [
+   "Cảm xúc & tính cách",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ih-VOHK”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "gợi lên, khơi gợi",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Người ngửi bánh táo nóng, trên đầu hiện căn bếp thời thơ ấu",
+     "prompt": "Someone smelling pie, a childhood kitchen forming above"
+    },
+    "examples": [
+     {
+      "collocation": "evoke memories",
+      "collocationVi": "gợi lên kỷ niệm, khơi gợi ký ức",
+      "en": "The smell evokes memories of summer camp.",
+      "vi": "Mùi hương gợi lên kỷ niệm về trại hè.",
+      "grammar": {
+       "structure": "evoke memories of",
+       "points": [
+        "evokes thêm s",
+        "of + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "evoke emotion",
+      "collocationVi": "khơi gợi cảm xúc, gợi lên cảm xúc",
+      "en": "Great art evokes strong emotion.",
+      "vi": "Nghệ thuật lớn khơi gợi cảm xúc mạnh.",
+      "grammar": {
+       "structure": "evoke + cảm xúc",
+       "points": [
+        "evokes thêm s",
+        "art không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "evoke a sense of",
+      "collocationVi": "gợi lên cảm giác",
+      "en": "The music evokes a sense of danger.",
+      "vi": "Âm nhạc gợi lên cảm giác nguy hiểm.",
+      "grammar": {
+       "structure": "evoke a sense of + danh từ",
+       "points": [
+        "a sense of là cảm giác về",
+        "evokes thêm s"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Provoke là khiêu khích, evoke là gợi nhẹ nhàng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "bring back",
+      "nuance": "làm nhớ lại",
+      "en": "This song brings back the nineties.",
+      "vi": "Bài hát này làm nhớ lại thập niên chín mươi."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bức ảnh gợi lên nỗi buồn.",
+      "hint": "the photo, sadness, hiện tại đơn",
+      "sampleAnswer": "The photo evokes sadness.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tên của cô ấy gợi lên sự kính trọng.",
+      "hint": "her name, respect, hiện tại đơn",
+      "sampleAnswer": "Her name evokes respect.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bài thơ gợi lên mùa thu.",
+      "hint": "the poem, autumn, hiện tại đơn",
+      "sampleAnswer": "The poem evokes autumn.",
+      "alsoCorrect": [
+       "The poem evokes fall."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "evocative",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "giàu sức gợi"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "evokes",
+   "evoked",
+   "evoking"
+  ]
+ }
+]

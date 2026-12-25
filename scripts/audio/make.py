@@ -107,6 +107,8 @@ SPOKEN = [
     (r"\b([Dd]on't) insult\b", r"\1 insullt"),
     (r"\bSlowly increase\b", "Slowly in crease"),
     (r"\b(Risk|users|Stress) increases\b", r"\1 in creases"),
+    (r"^elaborate$|(?<=nothing )elaborate\b|(?<=wasn't )elaborate\b|(?<=was not )elaborate\b|\belaborate(?= meals)", "elabberit"),
+    (r"\blevels of lead\b", "levels of Led"),
     (r"^(She|He) read\b", r"\1 red"),
     (r"\bI read that in\b", "I red that in"),
     (r"\bYou read it in a day\b", "You red it in a day"),

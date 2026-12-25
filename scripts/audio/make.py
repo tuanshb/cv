@@ -107,6 +107,8 @@ SPOKEN = [
     (r"\b([Dd]on't) insult\b", r"\1 insullt"),
     (r"\bSlowly increase\b", "Slowly in crease"),
     (r"\b(Risk|users|Stress) increases\b", r"\1 in creases"),
+    (r"^(She|He) read\b", r"\1 red"),
+    (r"\bI read that in\b", "I red that in"),
     (r"\bYou read it in a day\b", "You red it in a day"),
     (r"\bShe read the whole\b", "She red the whole"),
     (r"\b(island|island mainly|lady) lives\b", r"\1 livs"),

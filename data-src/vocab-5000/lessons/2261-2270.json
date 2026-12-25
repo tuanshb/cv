@@ -1,0 +1,1705 @@
+[
+ {
+  "id": 2261,
+  "word": "main",
+  "ipa": "ˈmeɪn",
+  "level": "A1",
+  "topics": [
+   "Từ khái niệm chung"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “mayn”, giống main street."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "chính, chủ yếu",
+    "register": "trung tính",
+    "image": {
+     "alt": "Cây lớn với một thân to và nhiều nhánh nhỏ",
+     "prompt": "A tree with one thick trunk and many thin branches"
+    },
+    "examples": [
+     {
+      "collocation": "main reason",
+      "collocationVi": "lý do chính, nguyên nhân chính",
+      "en": "The main reason is the cost.",
+      "vi": "Lý do chính là chi phí.",
+      "grammar": {
+       "structure": "the main + danh từ",
+       "points": [
+        "is + the",
+        "chỉ đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "main course",
+      "collocationVi": "món chính",
+      "en": "We had fish for the main course.",
+      "vi": "Chúng tôi ăn cá ở món chính.",
+      "grammar": {
+       "structure": "the main course",
+       "points": [
+        "had là quá khứ của have",
+        "for + món"
+       ]
+      }
+     },
+     {
+      "collocation": "main entrance",
+      "collocationVi": "cổng chính, lối vào chính",
+      "en": "The main entrance faces the river.",
+      "vi": "Cổng chính nhìn ra sông.",
+      "grammar": {
+       "structure": "the main + danh từ",
+       "points": [
+        "faces thêm s",
+        "face là nhìn ra"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "In the main là nhìn chung. Main Street là phố chính ở thị trấn Mỹ."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "primary",
+      "nuance": "trọng yếu",
+      "en": "Our primary goal is safety.",
+      "vi": "Mục tiêu trọng yếu của chúng tôi là an toàn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "secondary",
+      "nuance": "phụ",
+      "en": "Price is a secondary issue.",
+      "vi": "Giá cả là vấn đề phụ."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đâu là ý chính?",
+      "hint": "what's the, idea",
+      "sampleAnswer": "What's the main idea?",
+      "alsoCorrect": [
+       "What is the main idea?"
+      ]
+     },
+     {
+      "promptVi": "Lúa mì là cây trồng chính của họ.",
+      "hint": "wheat, their, crop, hiện tại",
+      "sampleAnswer": "Wheat is their main crop.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Con đường chính bị đóng.",
+      "hint": "the, road, closed, hiện tại",
+      "sampleAnswer": "The main road is closed.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "mainly",
+    "partOfSpeech": "trạng từ",
+    "meaningVi": "chủ yếu"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2262,
+  "word": "make",
+  "ipa": "ˈmeɪk",
+  "level": "A1",
+  "topics": [
+   "Động từ thông dụng"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “mayk”. Quá khứ made đọc như maid."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "động từ",
+    "meaningVi": "bảo đảm, chắc chắn rằng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người kéo thử tay nắm cửa hai lần trước khi đi",
+     "prompt": "Someone tugging a door handle twice before leaving"
+    },
+    "examples": [
+     {
+      "collocation": "make sure",
+      "collocationVi": "bảo đảm, nhớ chắc",
+      "en": "Make sure the stove is off.",
+      "vi": "Nhớ chắc là bếp đã tắt.",
+      "grammar": {
+       "structure": "make sure + câu",
+       "points": [
+        "câu mệnh lệnh",
+        "có thể bỏ that"
+       ]
+      }
+     },
+     {
+      "collocation": "make sure to",
+      "collocationVi": "nhớ, bảo đảm",
+      "en": "Make sure to drink enough water.",
+      "vi": "Nhớ uống đủ nước nhé.",
+      "grammar": {
+       "structure": "make sure to + V",
+       "points": [
+        "to + nguyên mẫu",
+        "enough đứng trước danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "just making sure",
+      "collocationVi": "chỉ muốn chắc chắn thôi, hỏi cho chắc thôi",
+      "en": "I'm just making sure you're okay.",
+      "vi": "Tôi chỉ muốn chắc chắn là bạn ổn.",
+      "grammar": {
+       "structure": "be making sure + câu",
+       "points": [
+        "I'm là I am",
+        "just là chỉ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nghĩa này nằm trong cụm make sure."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "ensure",
+      "nuance": "đảm bảo",
+      "en": "Seat belts ensure safety.",
+      "vi": "Dây an toàn đảm bảo sự an toàn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Hãy chắc chắn là cửa sổ đã đóng.",
+      "hint": "sure the window is closed",
+      "sampleAnswer": "Make sure the window is closed.",
+      "alsoCorrect": [
+       "Make sure the window is shut."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy bảo đảm mọi người đã ăn.",
+      "hint": "sure everyone ate, quá khứ",
+      "sampleAnswer": "She made sure everyone ate.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi gọi để chắc chắn là bạn sẽ tới.",
+      "hint": "call to, sure you're coming, quá khứ",
+      "sampleAnswer": "I called to make sure you're coming.",
+      "alsoCorrect": [
+       "I called to make sure you were coming."
+      ]
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "hợp lý, có lý",
+    "register": "trung tính",
+    "image": {
+     "alt": "Các mũi tên rối dần thẳng hàng thành dấu tích",
+     "prompt": "Tangled arrows straightening into a check mark"
+    },
+    "examples": [
+     {
+      "collocation": "makes sense",
+      "collocationVi": "hợp lý, có lý",
+      "en": "Your plan makes sense.",
+      "vi": "Kế hoạch của bạn hợp lý.",
+      "grammar": {
+       "structure": "make sense",
+       "points": [
+        "makes thêm s",
+        "sense không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "doesn't make sense",
+      "collocationVi": "không hợp lý, vô lý",
+      "en": "This bill doesn't make sense.",
+      "vi": "Hóa đơn này không hợp lý.",
+      "grammar": {
+       "structure": "doesn't make sense",
+       "points": [
+        "make nguyên mẫu sau doesn't",
+        "không có a"
+       ]
+      }
+     },
+     {
+      "collocation": "make any sense",
+      "collocationVi": "hợp lý chút nào, có lý chút nào",
+      "en": "Does that make any sense to you?",
+      "vi": "Bạn thấy điều đó có hợp lý chút nào không?",
+      "grammar": {
+       "structure": "make any sense",
+       "points": [
+        "does + S + V",
+        "any trong câu hỏi"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Nghĩa này nằm trong cụm make sense."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "add up",
+      "nuance": "khớp",
+      "en": "The dates don't add up.",
+      "vi": "Ngày tháng không khớp."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Điều đó hoàn toàn hợp lý.",
+      "hint": "that, perfect sense, hiện tại đơn",
+      "sampleAnswer": "That makes perfect sense.",
+      "alsoCorrect": [
+       "That makes total sense."
+      ]
+     },
+     {
+      "promptVi": "Câu trả lời của anh ấy không hợp lý.",
+      "hint": "his answer, phủ định, quá khứ",
+      "sampleAnswer": "His answer didn't make sense.",
+      "alsoCorrect": [
+       "His answer didn't make any sense."
+      ]
+     },
+     {
+      "promptVi": "Mua hai cái thì hợp lý.",
+      "hint": "it, to buy two, hiện tại đơn",
+      "sampleAnswer": "It makes sense to buy two.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 3,
+    "partOfSpeech": "động từ",
+    "meaningVi": "khiến cho, làm cho (ai thấy thế nào / bắt ai làm gì)",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chú hề giả vờ trượt chân, đứa trẻ cười ngặt nghẽo",
+     "prompt": "A clown faking a slip as a child laughs hard"
+    },
+    "examples": [
+     {
+      "collocation": "make me laugh",
+      "collocationVi": "làm tôi cười, khiến tôi cười",
+      "en": "His silly hats make me laugh.",
+      "vi": "Mấy cái mũ ngớ ngẩn của anh ấy làm tôi cười.",
+      "grammar": {
+       "structure": "make + người + V",
+       "points": [
+        "laugh nguyên mẫu không to",
+        "make không s vì hats số nhiều"
+       ]
+      }
+     },
+     {
+      "collocation": "makes me happy",
+      "collocationVi": "làm tôi vui, khiến tôi vui",
+      "en": "This song makes me happy.",
+      "vi": "Bài hát này làm tôi vui.",
+      "grammar": {
+       "structure": "make + người + tính từ",
+       "points": [
+        "makes thêm s",
+        "happy là tính từ"
+       ]
+      }
+     },
+     {
+      "collocation": "made us wait",
+      "collocationVi": "bắt chúng tôi chờ",
+      "en": "The clinic made us wait two hours.",
+      "vi": "Phòng khám bắt chúng tôi chờ hai tiếng.",
+      "grammar": {
+       "structure": "make + người + V",
+       "points": [
+        "made là quá khứ của make",
+        "wait không có to"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Make someone do không có to. Get someone to do thì có to."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "force",
+      "nuance": "ép buộc",
+      "en": "Don't force him to eat.",
+      "vi": "Đừng ép buộc nó ăn."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Bộ phim làm cô ấy khóc.",
+      "hint": "the movie, her cry, quá khứ",
+      "sampleAnswer": "The movie made her cry.",
+      "alsoCorrect": [
+       "The film made her cry."
+      ]
+     },
+     {
+      "promptVi": "Cà phê làm tôi bồn chồn.",
+      "hint": "coffee, me jumpy, hiện tại đơn",
+      "sampleAnswer": "Coffee makes me jumpy.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Mẹ bắt tôi dọn phòng.",
+      "hint": "Mom, me clean my room, quá khứ",
+      "sampleAnswer": "Mom made me clean my room.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 4,
+    "partOfSpeech": "động từ",
+    "meaningVi": "làm ra, tạo ra",
+    "register": "trung tính",
+    "image": {
+     "alt": "Bàn tay nặn chiếc xe đồ chơi bằng gỗ, dăm bào vương vãi",
+     "prompt": "Hands carving a wooden toy car amid shavings"
+    },
+    "examples": [
+     {
+      "collocation": "make breakfast",
+      "collocationVi": "làm bữa sáng, nấu bữa sáng",
+      "en": "Dad makes breakfast on Sundays.",
+      "vi": "Bố làm bữa sáng vào Chủ nhật.",
+      "grammar": {
+       "structure": "make + bữa ăn",
+       "points": [
+        "makes thêm s",
+        "không có a trước breakfast"
+       ]
+      }
+     },
+     {
+      "collocation": "made of",
+      "collocationVi": "làm bằng, làm từ",
+      "en": "The bridge is made of stone.",
+      "vi": "Cây cầu làm bằng đá.",
+      "grammar": {
+       "structure": "be made of + chất liệu",
+       "points": [
+        "is + V3",
+        "vẫn thấy được chất liệu gốc"
+       ]
+      }
+     },
+     {
+      "collocation": "make a mess",
+      "collocationVi": "bày bừa, làm bừa bộn",
+      "en": "The puppies made a mess in the kitchen.",
+      "vi": "Mấy chú cún bày bừa trong bếp.",
+      "grammar": {
+       "structure": "make a mess",
+       "points": [
+        "made là quá khứ của make",
+        "a mess"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Make là tạo ra cái gì đó. Do là làm việc: do the dishes, do homework."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "create",
+      "nuance": "sáng tạo ra",
+      "en": "She creates video games.",
+      "vi": "Cô ấy sáng tạo ra trò chơi điện tử."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "destroy",
+      "nuance": "phá hủy",
+      "en": "Fire destroyed the barn.",
+      "vi": "Lửa phá hủy nhà kho."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bà tôi tự làm phô mai.",
+      "hint": "my grandmother, her own cheese, hiện tại đơn",
+      "sampleAnswer": "My grandmother makes her own cheese.",
+      "alsoCorrect": [
+       "My grandma makes her own cheese."
+      ]
+     },
+     {
+      "promptVi": "Họ sản xuất ô tô ở Ohio.",
+      "hint": "cars in Ohio, hiện tại đơn",
+      "sampleAnswer": "They make cars in Ohio.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Tôi làm một cái bánh cho bạn.",
+      "hint": "you a cake, quá khứ",
+      "sampleAnswer": "I made you a cake.",
+      "alsoCorrect": [
+       "I made a cake for you."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "maker",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "người làm ra, hãng sản xuất"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "makes",
+   "made",
+   "making"
+  ]
+ },
+ {
+  "id": 2263,
+  "word": "major",
+  "ipa": "ˈmeɪdʒɝ",
+  "level": "A2",
+  "topics": [
+   "Học tập & trường lớp",
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm đầu: “MAY-jer”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "lớn, quan trọng, nghiêm trọng",
+    "register": "trung tính",
+    "image": {
+     "alt": "Vết nứt to chạy dọc bức tường cạnh những vết xước nhỏ",
+     "prompt": "A huge crack down a wall beside tiny scratches"
+    },
+    "examples": [
+     {
+      "collocation": "major problem",
+      "collocationVi": "vấn đề lớn, vấn đề nghiêm trọng",
+      "en": "Traffic is a major problem here.",
+      "vi": "Kẹt xe là một vấn đề lớn ở đây.",
+      "grammar": {
+       "structure": "a major + danh từ",
+       "points": [
+        "is + a",
+        "traffic không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "major city",
+      "collocationVi": "thành phố lớn",
+      "en": "They play in every major city.",
+      "vi": "Họ biểu diễn ở mọi thành phố lớn.",
+      "grammar": {
+       "structure": "major + danh từ",
+       "points": [
+        "every + số ít",
+        "play là biểu diễn"
+       ]
+      }
+     },
+     {
+      "collocation": "major surgery",
+      "collocationVi": "ca đại phẫu, ca mổ lớn",
+      "en": "She's recovering from major surgery.",
+      "vi": "Cô ấy đang hồi phục sau ca mổ lớn.",
+      "grammar": {
+       "structure": "major surgery",
+       "points": [
+        "she's + V-ing",
+        "surgery không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Major không dùng với than: không nói more major."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "significant",
+      "nuance": "đáng kể",
+      "en": "There was a significant delay.",
+      "vi": "Đã có sự chậm trễ đáng kể."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "minor",
+      "nuance": "nhẹ",
+      "en": "He has a minor injury.",
+      "vi": "Anh ấy bị thương nhẹ."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đó là một sai lầm lớn.",
+      "hint": "it, a, mistake, quá khứ",
+      "sampleAnswer": "It was a major mistake.",
+      "alsoCorrect": [
+       "That was a major mistake."
+      ]
+     },
+     {
+      "promptVi": "Chúng ta cần những thay đổi lớn.",
+      "hint": "need, changes, hiện tại đơn",
+      "sampleAnswer": "We need major changes.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cơn bão gây thiệt hại nghiêm trọng.",
+      "hint": "the storm, cause, damage, quá khứ",
+      "sampleAnswer": "The storm caused major damage.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "ngành chính ở đại học",
+    "register": "trung tính",
+    "image": {
+     "alt": "Sinh viên đứng trước các cửa ghi Hóa, Luật, Nhạc",
+     "prompt": "A student facing doors labeled Chemistry, Law, Music"
+    },
+    "examples": [
+     {
+      "collocation": "what's your major",
+      "collocationVi": "bạn học ngành gì, ngành chính của bạn là gì",
+      "en": "What's your major?",
+      "vi": "Ngành chính của bạn là gì?",
+      "grammar": {
+       "structure": "what's + sở hữu + major",
+       "points": [
+        "what's là what is",
+        "câu làm quen ở đại học"
+       ]
+      }
+     },
+     {
+      "collocation": "change my major",
+      "collocationVi": "đổi ngành, đổi ngành học",
+      "en": "I want to change my major.",
+      "vi": "Tôi muốn đổi ngành.",
+      "grammar": {
+       "structure": "change + sở hữu + major",
+       "points": [
+        "want to + V",
+        "my + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "biology major",
+      "collocationVi": "sinh viên ngành sinh học",
+      "en": "My roommate is a biology major.",
+      "vi": "Bạn cùng phòng của tôi là sinh viên ngành sinh học.",
+      "grammar": {
+       "structure": "a + ngành + major",
+       "points": [
+        "is + a",
+        "major chỉ cả người học ngành đó"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Động từ: major in economics là học chuyên ngành kinh tế."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cô ấy chọn ngành lịch sử.",
+      "hint": "choose history as her, quá khứ",
+      "sampleAnswer": "She chose history as her major.",
+      "alsoCorrect": [
+       "She picked history as her major."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy là sinh viên ngành nhạc.",
+      "hint": "a music, hiện tại",
+      "sampleAnswer": "He's a music major.",
+      "alsoCorrect": [
+       "He is a music major."
+      ]
+     },
+     {
+      "promptVi": "Bạn phải chọn ngành trước mùa xuân.",
+      "hint": "have to pick a, by spring, hiện tại",
+      "sampleAnswer": "You have to pick a major by spring.",
+      "alsoCorrect": [
+       "You have to choose a major by spring."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "majority",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "đa số"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "majors"
+  ]
+ },
+ {
+  "id": 2264,
+  "word": "male",
+  "ipa": "ˈmeɪl",
+  "level": "A2",
+  "topics": [
+   "Ngoại hình"
+  ],
+  "pronunciation": {
+   "stressNote": "Một âm tiết: “mayl”, đọc y như mail."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "nam, đực",
+    "register": "trung tính",
+    "image": {
+     "alt": "Con công xòe đuôi rực rỡ bên con công mái màu nâu",
+     "prompt": "A peacock fanning bright feathers beside a brown peahen"
+    },
+    "examples": [
+     {
+      "collocation": "male nurse",
+      "collocationVi": "y tá nam, nam y tá",
+      "en": "A male nurse checked my blood pressure.",
+      "vi": "Một y tá nam đo huyết áp cho tôi.",
+      "grammar": {
+       "structure": "a male + danh từ",
+       "points": [
+        "checked thêm ed",
+        "my + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "male voice",
+      "collocationVi": "giọng nam",
+      "en": "I heard a male voice in the hall.",
+      "vi": "Tôi nghe một giọng nam ngoài hành lang.",
+      "grammar": {
+       "structure": "a male voice",
+       "points": [
+        "heard là quá khứ của hear",
+        "in the hall"
+       ]
+      }
+     },
+     {
+      "collocation": "male bird",
+      "collocationVi": "chim trống, con chim trống",
+      "en": "The male bird has a red chest.",
+      "vi": "Con chim trống có ngực đỏ.",
+      "grammar": {
+       "structure": "the male + con vật",
+       "points": [
+        "has đi với số ít",
+        "a red chest"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Male chỉ giới tính sinh học. Masculine là có vẻ nam tính."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "female",
+      "nuance": "cái",
+      "en": "The female spider is bigger.",
+      "vi": "Con nhện cái to hơn."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Bệnh nhân là nam.",
+      "hint": "the patient, hiện tại",
+      "sampleAnswer": "The patient is male.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Chỉ sư tử đực có bờm.",
+      "hint": "only, lions have manes, hiện tại đơn",
+      "sampleAnswer": "Only male lions have manes.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Ban nhạc có một ca sĩ nam.",
+      "hint": "the band, a, singer, hiện tại đơn",
+      "sampleAnswer": "The band has a male singer.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nam giới, con đực",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Hai con hươu sừng to húc nhau trên đồi",
+     "prompt": "Two big-antlered deer clashing on a hill"
+    },
+    "examples": [
+     {
+      "collocation": "young males",
+      "collocationVi": "con đực non, nam giới trẻ",
+      "en": "Young males leave the group early.",
+      "vi": "Con đực non rời bầy sớm.",
+      "grammar": {
+       "structure": "tính từ + males",
+       "points": [
+        "leave không s vì số nhiều",
+        "hay dùng trong khoa học"
+       ]
+      }
+     },
+     {
+      "collocation": "adult male",
+      "collocationVi": "người nam trưởng thành, con đực trưởng thành",
+      "en": "An adult male eats twice as much.",
+      "vi": "Một con đực trưởng thành ăn gấp đôi.",
+      "grammar": {
+       "structure": "an adult male",
+       "points": [
+        "eats thêm s",
+        "twice as much là gấp đôi"
+       ]
+      }
+     },
+     {
+      "collocation": "males between",
+      "collocationVi": "nam giới từ, nam giới trong độ tuổi từ",
+      "en": "The survey covers males between twenty and thirty.",
+      "vi": "Khảo sát gồm nam giới từ hai mươi tới ba mươi tuổi.",
+      "grammar": {
+       "structure": "males between A and B",
+       "points": [
+        "covers thêm s",
+        "between đi với and"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Sắc thái",
+      "body": "Gọi người thường dùng man, boy. A male nghe như báo cáo cảnh sát, y tế."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [
+     {
+      "phrase": "female",
+      "nuance": "giống cái",
+      "en": "The female lays two eggs.",
+      "vi": "Giống cái đẻ hai trứng."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Con đực hát để thu hút bạn tình.",
+      "hint": "the, sing to attract a mate, hiện tại đơn",
+      "sampleAnswer": "The male sings to attract a mate.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nghi phạm là một nam giới cao lớn.",
+      "hint": "the suspect, a tall, hiện tại",
+      "sampleAnswer": "The suspect is a tall male.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Nam giới dễ mắc bệnh này hơn.",
+      "hint": "số nhiều, get this disease more often, hiện tại đơn",
+      "sampleAnswer": "Males get this disease more often.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "males"
+  ]
+ },
+ {
+  "id": 2265,
+  "word": "photographer",
+  "ipa": "fəˈtɑːgrəfɝ",
+  "level": "B1",
+  "topics": [
+   "Giải trí & nghệ thuật",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “fuh-TAH-gruh-fer”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thợ chụp ảnh, nhiếp ảnh gia",
+    "register": "trung tính",
+    "image": {
+     "alt": "Người đeo hai máy ảnh quỳ xuống canh góc cô dâu",
+     "prompt": "A kneeling figure with two cameras framing a bride"
+    },
+    "examples": [
+     {
+      "collocation": "wedding photographer",
+      "collocationVi": "thợ chụp ảnh cưới",
+      "en": "The wedding photographer was late.",
+      "vi": "Thợ chụp ảnh cưới tới trễ.",
+      "grammar": {
+       "structure": "a wedding photographer",
+       "points": [
+        "was + late",
+        "danh từ + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "hire a photographer",
+      "collocationVi": "thuê thợ chụp ảnh",
+      "en": "We can't afford to hire a photographer.",
+      "vi": "Chúng tôi không đủ tiền thuê thợ chụp ảnh.",
+      "grammar": {
+       "structure": "hire a photographer",
+       "points": [
+        "afford to + V",
+        "a + danh từ"
+       ]
+      }
+     },
+     {
+      "collocation": "wildlife photographer",
+      "collocationVi": "nhiếp ảnh gia động vật hoang dã",
+      "en": "A wildlife photographer needs patience.",
+      "vi": "Nhiếp ảnh gia động vật hoang dã cần sự kiên nhẫn.",
+      "grammar": {
+       "structure": "a + mảng + photographer",
+       "points": [
+        "needs thêm s",
+        "patience không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Photographer là người chụp, photograph là tấm ảnh. Trọng âm khác nhau."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Anh ấy là một nhiếp ảnh gia nổi tiếng.",
+      "hint": "a famous, hiện tại",
+      "sampleAnswer": "He's a famous photographer.",
+      "alsoCorrect": [
+       "He is a famous photographer."
+      ]
+     },
+     {
+      "promptVi": "Thợ chụp ảnh bảo chúng tôi cười lên.",
+      "hint": "the, tell us to smile, quá khứ",
+      "sampleAnswer": "The photographer told us to smile.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Cô ấy làm thợ chụp ảnh cuối tuần.",
+      "hint": "work as a, on weekends, hiện tại đơn",
+      "sampleAnswer": "She works as a photographer on weekends.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "photograph",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "tấm ảnh"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "photographers"
+  ]
+ },
+ {
+  "id": 2266,
+  "word": "photography",
+  "ipa": "fəˈtɑːgrəfi",
+  "level": "B1",
+  "topics": [
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “fuh-TAH-gruh-fee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "nhiếp ảnh, việc chụp ảnh",
+    "register": "trung tính",
+    "image": {
+     "alt": "Phòng tối ánh đèn đỏ, những tấm ảnh kẹp trên dây",
+     "prompt": "A red-lit darkroom with prints clipped on a line"
+    },
+    "examples": [
+     {
+      "collocation": "photography class",
+      "collocationVi": "lớp nhiếp ảnh, lớp học chụp ảnh",
+      "en": "I signed up for a photography class.",
+      "vi": "Tôi đăng ký một lớp nhiếp ảnh.",
+      "grammar": {
+       "structure": "a photography class",
+       "points": [
+        "sign up for là đăng ký",
+        "signed thêm ed"
+       ]
+      }
+     },
+     {
+      "collocation": "interested in photography",
+      "collocationVi": "quan tâm tới nhiếp ảnh, thích chụp ảnh",
+      "en": "He got interested in photography at twelve.",
+      "vi": "Anh ấy bắt đầu thích chụp ảnh lúc mười hai tuổi.",
+      "grammar": {
+       "structure": "interested in + danh từ",
+       "points": [
+        "got là trở nên",
+        "at + tuổi"
+       ]
+      }
+     },
+     {
+      "collocation": "street photography",
+      "collocationVi": "nhiếp ảnh đường phố, chụp ảnh đường phố",
+      "en": "The museum shows street photography.",
+      "vi": "Bảo tàng trưng bày nhiếp ảnh đường phố.",
+      "grammar": {
+       "structure": "street photography",
+       "points": [
+        "shows thêm s",
+        "không đếm được"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Photography là môn, việc chụp, không đếm được. Tấm ảnh là photo."
+     }
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Nhiếp ảnh là sở thích của tôi.",
+      "hint": "my hobby, hiện tại",
+      "sampleAnswer": "Photography is my hobby.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Không được chụp ảnh trong bảo tàng.",
+      "hint": "no, in the museum",
+      "sampleAnswer": "No photography in the museum.",
+      "alsoCorrect": [
+       "No photography is allowed in the museum."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy dạy nhiếp ảnh.",
+      "hint": "teach, hiện tại đơn",
+      "sampleAnswer": "She teaches photography.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "photographic",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "thuộc nhiếp ảnh"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2267,
+  "word": "contemporary",
+  "ipa": "kənˈtɛmpɝɛri",
+  "level": "B2",
+  "topics": [
+   "Thời gian & tần suất",
+   "Giải trí & nghệ thuật"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “kun-TEM-puh-rair-ee”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "đương đại, hiện đại",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Phòng trưng bày tường trắng với tác phẩm hình khối lạ",
+     "prompt": "A white-walled gallery with an odd geometric sculpture"
+    },
+    "examples": [
+     {
+      "collocation": "contemporary art",
+      "collocationVi": "nghệ thuật đương đại",
+      "en": "I don't get contemporary art.",
+      "vi": "Tôi không hiểu nghệ thuật đương đại.",
+      "grammar": {
+       "structure": "contemporary + danh từ",
+       "points": [
+        "get ở đây là hiểu",
+        "art không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "contemporary music",
+      "collocationVi": "âm nhạc đương đại, nhạc đương đại",
+      "en": "The festival features contemporary music.",
+      "vi": "Lễ hội có âm nhạc đương đại.",
+      "grammar": {
+       "structure": "contemporary + danh từ",
+       "points": [
+        "features thêm s",
+        "music không đếm được"
+       ]
+      }
+     },
+     {
+      "collocation": "contemporary style",
+      "collocationVi": "phong cách hiện đại, phong cách đương đại",
+      "en": "The house has a contemporary style.",
+      "vi": "Ngôi nhà có phong cách hiện đại.",
+      "grammar": {
+       "structure": "a contemporary style",
+       "points": [
+        "has đi với số ít",
+        "a + tính từ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "Temp gợi temporary, thời gian. Con gồm nghĩa cùng: cùng thời với mình."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "modern",
+      "nuance": "tối tân",
+      "en": "The hospital is very modern.",
+      "vi": "Bệnh viện rất tối tân."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "ancient",
+      "nuance": "cổ xưa",
+      "en": "They found an ancient coin.",
+      "vi": "Họ tìm thấy một đồng xu cổ xưa."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Cô ấy viết tiểu thuyết đương đại.",
+      "hint": "write, novels, hiện tại đơn",
+      "sampleAnswer": "She writes contemporary novels.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Đồ nội thất trông hiện đại.",
+      "hint": "the furniture, look, hiện tại đơn",
+      "sampleAnswer": "The furniture looks contemporary.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bảo tàng nghệ thuật đương đại đóng cửa thứ Hai.",
+      "hint": "the museum of, art, closed on Mondays, hiện tại",
+      "sampleAnswer": "The museum of contemporary art is closed on Mondays.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2268,
+  "word": "contest",
+  "ipa": "ˈkɑːntɛst",
+  "level": "B2",
+  "topics": [
+   "Chính trị & xã hội",
+   "Luật pháp & tội phạm",
+   "Thể thao & sở thích"
+  ],
+  "pronunciation": {
+   "stressNote": "Danh từ nhấn âm đầu: “KAHN-test”. Động từ nhấn âm hai: “kun-TEST”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "cuộc thi",
+    "register": "trung tính",
+    "image": {
+     "alt": "Dãy đĩa bánh nướng, giám khảo cầm nơ xanh",
+     "prompt": "A row of pies with a judge holding a blue rosette"
+    },
+    "examples": [
+     {
+      "collocation": "win a contest",
+      "collocationVi": "thắng một cuộc thi, thắng cuộc thi",
+      "en": "She won a contest for best pie.",
+      "vi": "Cô ấy thắng một cuộc thi làm bánh nướng ngon nhất.",
+      "grammar": {
+       "structure": "win a contest",
+       "points": [
+        "won là quá khứ của win",
+        "for + hạng mục"
+       ]
+      }
+     },
+     {
+      "collocation": "enter a contest",
+      "collocationVi": "dự thi, tham gia một cuộc thi",
+      "en": "You should enter a contest with that photo.",
+      "vi": "Bạn nên dự thi với tấm ảnh đó.",
+      "grammar": {
+       "structure": "enter a contest",
+       "points": [
+        "should + V",
+        "enter không cần in"
+       ]
+      }
+     },
+     {
+      "collocation": "singing contest",
+      "collocationVi": "cuộc thi hát",
+      "en": "The town holds a singing contest in July.",
+      "vi": "Thị trấn tổ chức cuộc thi hát vào tháng Bảy.",
+      "grammar": {
+       "structure": "a + V-ing + contest",
+       "points": [
+        "holds thêm s",
+        "in + tháng"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Mẹo nhớ",
+      "body": "No contest là khỏi phải so, một bên thắng rõ ràng."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "competition",
+      "nuance": "cuộc tranh tài",
+      "en": "The competition is fierce.",
+      "vi": "Cuộc tranh tài rất khốc liệt."
+     }
+    ],
+    "antonyms": [],
+    "practice": [
+     {
+      "promptVi": "Cuộc thi kết thúc vào thứ Sáu.",
+      "hint": "the, end on Friday, hiện tại đơn",
+      "sampleAnswer": "The contest ends on Friday.",
+      "alsoCorrect": [
+       "The contest ends Friday."
+      ]
+     },
+     {
+      "promptVi": "Anh ấy là giám khảo một cuộc thi sắc đẹp.",
+      "hint": "judge a beauty, quá khứ",
+      "sampleAnswer": "He judged a beauty contest.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Trường tổ chức một cuộc thi viết.",
+      "hint": "the school, have a writing, hiện tại đơn",
+      "sampleAnswer": "The school has a writing contest.",
+      "alsoCorrect": []
+     }
+    ]
+   },
+   {
+    "senseNo": 2,
+    "partOfSpeech": "động từ",
+    "meaningVi": "tranh cãi, phản đối",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Tay đập tờ vé phạt xuống bàn thẩm phán",
+     "prompt": "A hand slapping a parking ticket on a judge's desk"
+    },
+    "examples": [
+     {
+      "collocation": "contest the ticket",
+      "collocationVi": "phản đối vé phạt, khiếu nại vé phạt",
+      "en": "I'm going to contest the ticket.",
+      "vi": "Tôi sẽ khiếu nại vé phạt.",
+      "grammar": {
+       "structure": "contest + the + danh từ",
+       "points": [
+        "be going to + V",
+        "the ticket là vé phạt"
+       ]
+      }
+     },
+     {
+      "collocation": "contest the will",
+      "collocationVi": "tranh chấp di chúc, phản đối di chúc",
+      "en": "Two sons plan to contest the will.",
+      "vi": "Hai người con trai định tranh chấp di chúc.",
+      "grammar": {
+       "structure": "contest the will",
+       "points": [
+        "plan to + V",
+        "the will là di chúc"
+       ]
+      }
+     },
+     {
+      "collocation": "contested the results",
+      "collocationVi": "phản đối kết quả",
+      "en": "The losing side contested the results.",
+      "vi": "Bên thua phản đối kết quả.",
+      "grammar": {
+       "structure": "contest + the results",
+       "points": [
+        "contested thêm ed",
+        "results số nhiều"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Cách dùng",
+      "body": "Hay gặp trong luật và bầu cử. Nói thường dùng fight hoặc argue with."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "dispute",
+      "nuance": "tranh chấp",
+      "en": "They dispute the bill.",
+      "vi": "Họ tranh chấp hóa đơn."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "accept",
+      "nuance": "chấp nhận",
+      "en": "He accepted the loss.",
+      "vi": "Anh ấy chấp nhận thất bại."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Anh ấy phản đối quyết định đó.",
+      "hint": "the decision, quá khứ",
+      "sampleAnswer": "He contested the decision.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Bạn có thể phản đối khoản phí.",
+      "hint": "can, the charge",
+      "sampleAnswer": "You can contest the charge.",
+      "alsoCorrect": [
+       "You can contest the fee."
+      ]
+     },
+     {
+      "promptVi": "Không ai phản đối điều đó.",
+      "hint": "nobody, that, quá khứ",
+      "sampleAnswer": "Nobody contested that.",
+      "alsoCorrect": [
+       "No one contested that."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "contestant",
+    "partOfSpeech": "danh từ",
+    "meaningVi": "thí sinh"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  },
+  "forms": [
+   "contests",
+   "contested",
+   "contesting"
+  ]
+ },
+ {
+  "id": 2269,
+  "word": "efficiency",
+  "ipa": "ɪˈfɪʃənsi",
+  "level": "C1",
+  "topics": [
+   "Kinh doanh & kinh tế",
+   "Công việc"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ih-FISH-un-see”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "danh từ",
+    "meaningVi": "hiệu suất, sự ít hao công sức",
+    "register": "trang trọng",
+    "image": {
+     "alt": "Hai người chở cùng số thùng, một người dùng xe đẩy",
+     "prompt": "Two movers with equal boxes, one using a cart"
+    },
+    "examples": [
+     {
+      "collocation": "fuel efficiency",
+      "collocationVi": "hiệu suất nhiên liệu, mức tiết kiệm xăng",
+      "en": "The new model has better fuel efficiency.",
+      "vi": "Mẫu mới có mức tiết kiệm xăng tốt hơn.",
+      "grammar": {
+       "structure": "fuel efficiency",
+       "points": [
+        "has đi với số ít",
+        "better là so sánh hơn"
+       ]
+      }
+     },
+     {
+      "collocation": "improve efficiency",
+      "collocationVi": "tăng hiệu suất, cải thiện hiệu suất",
+      "en": "Short meetings improve efficiency.",
+      "vi": "Họp ngắn giúp tăng hiệu suất.",
+      "grammar": {
+       "structure": "improve efficiency",
+       "points": [
+        "improve không s",
+        "không có the khi nói chung"
+       ]
+      }
+     },
+     {
+      "collocation": "with great efficiency",
+      "collocationVi": "với hiệu suất cao, rất hiệu quả",
+      "en": "She runs the office with great efficiency.",
+      "vi": "Cô ấy điều hành văn phòng với hiệu suất cao.",
+      "grammar": {
+       "structure": "with + tính từ + efficiency",
+       "points": [
+        "runs thêm s",
+        "không có a"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Efficiency là ít tốn thời gian, tiền. Effectiveness là có đạt kết quả."
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "productivity",
+      "nuance": "năng suất",
+      "en": "Music boosts my productivity.",
+      "vi": "Âm nhạc tăng năng suất của tôi."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "waste",
+      "nuance": "sự lãng phí",
+      "en": "Cut down on waste.",
+      "vi": "Hãy giảm bớt sự lãng phí."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Máy này nổi tiếng về hiệu suất.",
+      "hint": "this machine, known for its, hiện tại",
+      "sampleAnswer": "This machine is known for its efficiency.",
+      "alsoCorrect": []
+     },
+     {
+      "promptVi": "Họ muốn hiệu suất cao hơn.",
+      "hint": "want greater, hiện tại đơn",
+      "sampleAnswer": "They want greater efficiency.",
+      "alsoCorrect": [
+       "They want higher efficiency."
+      ]
+     },
+     {
+      "promptVi": "Hiệu suất năng lượng tiết kiệm tiền.",
+      "hint": "energy, save money, hiện tại đơn",
+      "sampleAnswer": "Energy efficiency saves money.",
+      "alsoCorrect": []
+     }
+    ]
+   }
+  ],
+  "wordFamily": [
+   {
+    "word": "efficient",
+    "partOfSpeech": "tính từ",
+    "meaningVi": "hiệu quả, ít hao phí"
+   }
+  ],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ },
+ {
+  "id": 2270,
+  "word": "elaborate",
+  "ipa": "ɪˈlæbrət",
+  "level": "C1",
+  "topics": [
+   "Tính chất & mô tả"
+  ],
+  "pronunciation": {
+   "stressNote": "Nhấn âm hai: “ih-LAB-er-it”."
+  },
+  "senses": [
+   {
+    "senseNo": 1,
+    "partOfSpeech": "tính từ",
+    "meaningVi": "cầu kỳ, nhiều chi tiết",
+    "register": "trung tính",
+    "image": {
+     "alt": "Chiếc bánh cưới bảy tầng phủ hoa đường",
+     "prompt": "A seven-tier wedding cake covered in sugar flowers"
+    },
+    "examples": [
+     {
+      "collocation": "elaborate plan",
+      "collocationVi": "kế hoạch cầu kỳ, kế hoạch nhiều chi tiết",
+      "en": "They made an elaborate plan to surprise her.",
+      "vi": "Họ lập một kế hoạch cầu kỳ để làm cô ấy bất ngờ.",
+      "grammar": {
+       "structure": "an elaborate + danh từ",
+       "points": [
+        "an trước nguyên âm",
+        "to V chỉ mục đích"
+       ]
+      }
+     },
+     {
+      "collocation": "elaborate costume",
+      "collocationVi": "trang phục cầu kỳ, bộ đồ hóa trang cầu kỳ",
+      "en": "Her elaborate costume took a month.",
+      "vi": "Bộ đồ hóa trang cầu kỳ của cô ấy mất cả tháng.",
+      "grammar": {
+       "structure": "elaborate + danh từ",
+       "points": [
+        "took là quá khứ của take",
+        "a month là một tháng"
+       ]
+      }
+     },
+     {
+      "collocation": "nothing elaborate",
+      "collocationVi": "không có gì cầu kỳ, chẳng có gì cầu kỳ",
+      "en": "Just pasta, nothing elaborate.",
+      "vi": "Chỉ mì ống thôi, không có gì cầu kỳ.",
+      "grammar": {
+       "structure": "nothing + tính từ",
+       "points": [
+        "tính từ đứng sau nothing",
+        "just là chỉ"
+       ]
+      }
+     }
+    ],
+    "extraExplanation": [
+     {
+      "title": "Dễ nhầm với",
+      "body": "Động từ elaborate, đọc đuôi “ayt”, là nói rõ thêm: Can you elaborate?"
+     }
+    ],
+    "synonyms": [
+     {
+      "phrase": "intricate",
+      "nuance": "tinh xảo",
+      "en": "The lace has an intricate pattern.",
+      "vi": "Tấm ren có hoa văn tinh xảo."
+     }
+    ],
+    "antonyms": [
+     {
+      "phrase": "simple",
+      "nuance": "giản dị",
+      "en": "They had a simple meal.",
+      "vi": "Họ ăn một bữa giản dị."
+     }
+    ],
+    "practice": [
+     {
+      "promptVi": "Đó là một trò đùa cầu kỳ.",
+      "hint": "it, an, prank, quá khứ",
+      "sampleAnswer": "It was an elaborate prank.",
+      "alsoCorrect": [
+       "It was an elaborate joke."
+      ]
+     },
+     {
+      "promptVi": "Đám cưới không cầu kỳ.",
+      "hint": "the wedding, phủ định, quá khứ",
+      "sampleAnswer": "The wedding wasn't elaborate.",
+      "alsoCorrect": [
+       "The wedding was not elaborate."
+      ]
+     },
+     {
+      "promptVi": "Cô ấy nấu những bữa ăn cầu kỳ.",
+      "hint": "cook, meals, hiện tại đơn",
+      "sampleAnswer": "She cooks elaborate meals.",
+      "alsoCorrect": [
+       "She makes elaborate meals."
+      ]
+     }
+    ]
+   }
+  ],
+  "wordFamily": [],
+  "quality": {
+   "confidence": "high",
+   "flags": []
+  }
+ }
+]

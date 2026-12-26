@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto'
 import type { CollectionMeta, Lesson, PhraseEntry } from '../../src/lib/types'
 import { buildFormTable, computeLinks, type ForeignForms } from './links'
 import { SHARD_SIZE, shardName, type CollectionSource } from './source'
+import { tagPhraseLesson } from './topics'
 
 /** Mỗi mục một dòng: file vẫn gọn mà diff trong git đọc được. */
 const rows = (items: unknown[]) => `[\n${items.map((i) => JSON.stringify(i)).join(',\n')}\n]\n`
@@ -10,6 +11,7 @@ const rows = (items: unknown[]) => `[\n${items.map((i) => JSON.stringify(i)).joi
 export function buildCollection(src: CollectionSource, foreign: ForeignForms[] = []): Record<string, string> {
   const files: Record<string, string> = {}
   const lessonById = new Map(src.lessons.map((l) => [l.id, l]))
+  const tags = new Map(src.lessons.map((l) => [l.id, tagPhraseLesson(l)]))
 
   const entries: PhraseEntry[] = src.phrases.map((p) => {
     const tokens = lessonById.get(p.id)?.pronunciation.ipaTokens
@@ -22,6 +24,7 @@ export function buildCollection(src: CollectionSource, foreign: ForeignForms[] =
       meanings: p.meanings_seed,
       alias_ids: p.alias_ids,
       ...(tokens && { ipaTokens: tokens }),
+      ...(tags.has(p.id) && { grammarTopics: tags.get(p.id)?.topics }),
     }
   })
   files['index.json'] = rows(entries)
@@ -30,7 +33,7 @@ export function buildCollection(src: CollectionSource, foreign: ForeignForms[] =
   const shards = new Map<string, Lesson[]>()
   for (const l of src.lessons.toSorted((a, b) => a.id - b.id)) {
     const name = shardName(l.id)
-    shards.set(name, [...(shards.get(name) ?? []), { ...l, links: computeLinks(l, table, foreign) }])
+    shards.set(name, [...(shards.get(name) ?? []), { ...tags.get(l.id)?.lesson, ...{ links: computeLinks(l, table, foreign) } } as Lesson])
   }
   for (const [name, lessons] of shards) files[`lessons/${name}`] = rows(lessons)
 

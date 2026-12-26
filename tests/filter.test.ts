@@ -83,3 +83,12 @@ it('chữ đọc thành tiếng bỏ ký hiệu chỗ trống', () => {
   expect(speakable('~ is not all that ~')).toBe('is not all that')
   expect(speakable('24/7')).toBe('24/7')
 })
+
+it('lọc theo chủ điểm ngữ pháp và đếm số bài của từng chủ điểm', () => {
+  const entry = (id: number, grammarTopics?: number[]) => ({
+    id, phrase: `p${id}`, level: 'A', type: 't', situations: [], meanings: [], alias_ids: [], grammarTopics,
+  })
+  const list = [entry(1, [9, 66]), entry(2, [9]), entry(3)]
+  expect(applyFilters(list, { ...NO_FILTERS, topic: 66 }, new Set()).map((e) => e.id)).toEqual([1])
+  expect(facetCounts(list, NO_FILTERS, new Set()).topic.by).toEqual({ '9': 2, '66': 1 })
+})

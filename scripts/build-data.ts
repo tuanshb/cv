@@ -4,7 +4,7 @@ import type { CollectionInfo } from '../src/lib/types'
 import { buildCollection } from './lib/build'
 import { checkSource } from './lib/checks'
 import { foreignFor } from './lib/foreign'
-import { buildGrammar, checkGrammar, readGrammar } from './lib/grammar'
+import { buildGrammar, checkGrammar, packFigure, readGrammar } from './lib/grammar'
 import { OUT_DIR, readCollection, readCollections } from './lib/source'
 import { buildWords, checkWords, IMAGE_DIR, packImages, readWords } from './lib/words'
 
@@ -21,7 +21,13 @@ function build(info: CollectionInfo) {
   }
   if (info.kind === 'grammar') {
     const src = readGrammar(info.id)
-    return { errors: checkGrammar(src), total: src.topics.length, lessons: src.lessons.length, files: () => buildGrammar(src, foreignFor(info.id)) }
+    return {
+      errors: checkGrammar(src),
+      total: src.topics.length,
+      lessons: src.lessons.length,
+      files: () => buildGrammar(src, foreignFor(info.id)),
+      images: () => src.lessons.flatMap((l) => packFigure(l.id, src.images) ?? []),
+    }
   }
   const src = readCollection(info.id)
   return {

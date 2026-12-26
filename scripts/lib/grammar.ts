@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto'
-import { existsSync, readdirSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fullAnswer, plain, TASK_COUNTS, taskTypeAt, TASKS } from '../../src/lib/grammar'
 import type {
@@ -30,6 +30,9 @@ export interface GrammarSource {
   audio: Record<string, string>
   /** Từ của Vocab 5000 và cấp của từ. */
   vocab: ReadonlyMap<string, string>
+  vocabIds: ReadonlyMap<string, number>
+  /** Id chủ điểm -> hình webp. */
+  images: ReadonlyMap<number, Uint8Array>
   /** Cách gọi tên từng chủ điểm trong câu văn, theo id. */
   terms: Record<string, string[]>
 }
@@ -41,6 +44,19 @@ const VOCAB_LEVELS: Record<string, string[]> = {
   A: ['A1', 'A2'],
   B: ['A1', 'A2', 'B1', 'B2'],
   C: ['A1', 'A2', 'B1', 'B2', 'C1'],
+}
+
+function readImages(dir: string): Map<number, Uint8Array> {
+  const names = existsSync(dir) ? readdirSync(dir).filter((f) => /^\d{4}\.webp$/.test(f)) : []
+  return new Map(names.sort().map((f) => [Number(f.slice(0, 4)), readFileSync(join(dir, f))]))
+}
+
+/** Gói hình của một chủ điểm, cùng dạng với gói hình của Vocab 5000 để dùng chung cách tải và lưu. */
+export function packFigure(id: number, images: GrammarSource['images']) {
+  const content = images.get(id)
+  if (!content) return null
+  const version = createHash('sha256').update(content).digest('hex').slice(0, 8)
+  return { name: `${String(id).padStart(4, '0')}.bin`, version, content }
 }
 
 export function readGrammar(id: string): GrammarSource {
@@ -55,6 +71,8 @@ export function readGrammar(id: string): GrammarSource {
     audio: readAudio(id),
     vocab: new Map(words.map((w) => [w.word.toLowerCase(), w.level])),
     terms: readJson(join(dir, 'terms.json')),
+    vocabIds: new Map(words.map((w) => [w.word.toLowerCase(), w.id])),
+    images: readImages(join(dir, 'images')),
   }
 }
 
@@ -152,6 +170,8 @@ export function checkGrammar(src: GrammarSource): string[] {
     seen.add(l.id)
     errors.push(...checkGrammarLesson(l, src))
   }
+  for (const id of src.images.keys())
+    if (!src.lessons.some((l) => l.id === id && l.figure)) errors.push(`Hình của chủ điểm #${id} chưa có phần figure trong bài`)
   return errors
 }
 
@@ -203,7 +223,20 @@ export function buildGrammar(src: GrammarSource, foreign: ForeignForms[] = []): 
   for (const l of src.lessons.toSorted((a, b) => a.id - b.id)) {
     const links = findLinks(foreignFields(l), { foreign, own: new Set(src.terms[l.id]), ownId: l.id })
     const name = shardName(l.id)
-    shards.set(name, [...(shards.get(name) ?? []), { ...l, links }])
+    const examples = l.examples.map((x) => ({
+      ...x,
+      vocab: x.words.flatMap((word) => {
+        const id = src.vocabIds.get(word.toLowerCase())
+        const level = src.vocab.get(word.toLowerCase())
+        return id === undefined || level === undefined ? [] : [{ word, id, level }]
+      }),
+    }))
+    const pack = packFigure(l.id, src.images)
+    const figure = l.figure && {
+      ...l.figure,
+      ...(pack && { src: `${pack.name}?v=${pack.version}`, range: [0, pack.content.length] as [number, number] }),
+    }
+    shards.set(name, [...(shards.get(name) ?? []), { ...l, examples, ...(figure && { figure }), links }])
   }
   for (const [name, lessons] of shards) files[`lessons/${name}`] = rows(lessons)
 

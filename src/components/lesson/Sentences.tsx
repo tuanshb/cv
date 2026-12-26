@@ -1,6 +1,7 @@
 import { Lightbulb } from 'lucide-react'
 import { useId, useState, type ReactNode } from 'react'
 import type { Example, Grammar, Lesson } from '../../lib/types'
+import { TopicLinks } from '../grammar/TopicLinks'
 import { SpeakButton } from '../IconButtons'
 import { LinkedText } from './LinkedText'
 
@@ -20,6 +21,7 @@ function GrammarPanel({ id, grammar, where }: { id: string; grammar: Grammar; wh
           </li>
         ))}
       </ul>
+      <TopicLinks ids={grammar.topics} />
     </div>
   )
 }

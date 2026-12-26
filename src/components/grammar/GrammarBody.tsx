@@ -1,4 +1,4 @@
-import { Check, X } from 'lucide-react'
+import { ArrowUpRight, Check, X } from 'lucide-react'
 import { useState } from 'react'
 import { plain } from '../../lib/grammar'
 import type { GrammarLesson, TheoryBlock } from '../../lib/types'
@@ -7,7 +7,9 @@ import { useLessonContext } from '../lesson/context'
 import { LinkedText } from '../lesson/LinkedText'
 import { GrammarNote } from '../lesson/Sentences'
 import { Tabs, type Tab } from '../lesson/Tabs'
+import { Figure } from './Figure'
 import { GrammarPractice } from './GrammarPractice'
+import { TopicProgress } from './TopicProgress'
 import { Rich } from './Rich'
 
 function Block({ block, where }: { block: TheoryBlock; where: string }) {
@@ -71,6 +73,28 @@ function Block({ block, where }: { block: TheoryBlock; where: string }) {
         </div>
       )
   }
+}
+
+/** Từ trong câu ví dụ kèm cấp, bấm là mở bài ở Vocab 5000. */
+function VocabChips({ words }: { words: GrammarLesson['examples'][number]['vocab'] }) {
+  const { onFollow, titleOf } = useLessonContext()
+  if (!words?.length || !titleOf) return null
+  return (
+    <p className="mt-1.5 flex flex-wrap gap-1.5">
+      {words.map((w) => (
+        <button
+          key={w.id}
+          type="button"
+          onClick={() => onFollow(w.id, 'vocab-5000')}
+          className="inline-flex min-h-8 items-center gap-1 rounded-full border border-line px-2.5 text-[13px] font-semibold"
+        >
+          <span lang="en">{w.word}</span>
+          <span className="text-green-deep">{w.level}</span>
+          <ArrowUpRight className="size-3.5 text-muted" aria-hidden="true" />
+        </button>
+      ))}
+    </p>
+  )
 }
 
 /** Chủ điểm liên quan, theo tên trong danh mục. */
@@ -141,7 +165,13 @@ export function GrammarBody({ collectionId, topic, lesson, practice }: Props) {
                   <LinkedText text={x.en} where={`examples[${i}].en`} />
                 </p>
                 <p className="mt-0.5 text-[15px] text-muted">{x.vi}</p>
+                <p className="mt-1.5">
+                  <span className="rounded-full bg-tint px-2 py-0.5 text-xs font-bold text-heading">#{lesson.id}</span>
+                </p>
               </GrammarNote>
+              <div className="pl-3.5">
+                <VocabChips words={x.vocab} />
+              </div>
             </li>
           ))}
         </ul>
@@ -221,7 +251,9 @@ export function GrammarBody({ collectionId, topic, lesson, practice }: Props) {
           </button>
         ))}
       </div>
+      {lesson.figure && <Figure collectionId={collectionId} figure={lesson.figure} />}
       <Tabs label="Các phần của chủ điểm" tabs={tabs} current={tab} onSelect={setTab} />
+      {practice && <TopicProgress collectionId={collectionId} id={lesson.id} />}
     </div>
   )
 }

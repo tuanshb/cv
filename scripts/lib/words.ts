@@ -12,6 +12,7 @@ import type {
 import { PARTS_OF_SPEECH, wordForms } from '../../src/lib/words'
 import { findLinks, grammarFields, type Field, type ForeignForms } from './links'
 import { readAudio, readJson, ROOT, SHARD_SIZE, shardName, SRC_DIR } from './source'
+import { tagWordLesson } from './topics'
 
 /** Gói hình sinh ra từ data-src/<bộ>/images, không đưa vào git. */
 export const IMAGE_DIR = join(ROOT, 'public/images')
@@ -241,7 +242,7 @@ const rows = (items: unknown[]) => `[\n${items.map((i) => JSON.stringify(i)).joi
 
 export function buildWords(src: WordSource, foreign: ForeignForms[] = []): Record<string, string> {
   const files: Record<string, string> = {}
-  const written = new Set(src.lessons.map((l) => l.id))
+  const tags = new Map(src.lessons.map((l) => [l.id, tagWordLesson(l)]))
   files['index.json'] = rows(
     src.words.map(
       (w): PhraseEntry => ({
@@ -253,7 +254,7 @@ export function buildWords(src: WordSource, foreign: ForeignForms[] = []): Recor
         meanings: w.meanings_seed,
         alias_ids: [],
         ipa: w.ipa,
-        ...(written.has(w.id) && { hasLesson: true }),
+        ...(tags.has(w.id) && { hasLesson: true, grammarTopics: tags.get(w.id)?.topics }),
       }),
     ),
   )
@@ -261,7 +262,7 @@ export function buildWords(src: WordSource, foreign: ForeignForms[] = []): Recor
   const shards = new Map<string, WordLesson[]>()
   for (const l of src.lessons.toSorted((a, b) => a.id - b.id)) {
     const pack = packImages(l, src.images)
-    const senses = l.senses.map((s) => {
+    const senses = (tags.get(l.id)?.lesson.senses ?? l.senses).map((s) => {
       const range = pack?.ranges.get(s.senseNo)
       return { ...s, image: { ...(pack && range && { src: `${pack.name}?v=${pack.version}`, range }), ...s.image } }
     })

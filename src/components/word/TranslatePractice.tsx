@@ -12,8 +12,9 @@ import { SpeakButton } from '../IconButtons'
 import { LinkedText } from '../lesson/LinkedText'
 import { Toggle } from '../lesson/Practice'
 import { Marked } from './Marked'
+import { TopicLinks } from '../grammar/TopicLinks'
 
-function Answer({ sample, also, where }: { sample: string; also: string[]; where: string }) {
+function Answer({ sample, also, topics, where }: { sample: string; also: string[]; topics?: number[]; where: string }) {
   return (
     <div className="mt-2 rounded-lg bg-answer py-1 pr-1 pl-3">
       <div className="flex items-start">
@@ -31,6 +32,9 @@ function Answer({ sample, also, where }: { sample: string; also: string[]; where
           <span lang="en">{also.join(' · ')}</span>
         </p>
       )}
+      <div className="pr-2 pb-2 empty:hidden">
+        <TopicLinks ids={topics} />
+      </div>
     </div>
   )
 }
@@ -171,7 +175,7 @@ function Item({ item, where, index, word, exercise, onGrade }: ItemProps) {
       {error !== null && <AiMessage error={error} />}
       {grade && <Result grade={grade} word={word} />}
       {hint && <p className="mt-2 rounded-lg bg-hint px-3 py-2 text-[15px]">{item.hint}</p>}
-      {(answer || grade) && <Answer sample={item.sampleAnswer} also={item.alsoCorrect} where={`${where}.sampleAnswer`} />}
+      {(answer || grade) && <Answer sample={item.sampleAnswer} also={item.alsoCorrect} topics={item.grammarTopics} where={`${where}.sampleAnswer`} />}
       {history.length > 0 && (
         <p className="mt-2 text-sm text-muted tabular-nums">
           Đã chấm {history.length} lần, đúng {history.filter((e) => e.ok).length} lần

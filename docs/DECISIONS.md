@@ -107,3 +107,6 @@
 - **Flashcard ngữ pháp** có tên chủ điểm ở mặt trước, lý thuyết, ví dụ và lỗi thường gặp ở mặt sau. Chỉ gồm chủ điểm đã có bài.
 - **Từ vựng trong câu ví dụ không được khó hơn cấp của chủ điểm**, kiểm tra theo danh sách `words` của từng câu.
 - **Chủ điểm gắn nhãn A1 đến C1 như Vocab 5000**, theo yêu cầu của Hien, thay cho A, B, C trong đặc tả. Mức A tách thành A1 và A2, mức B thành B1 và B2, mức C thành C1; số thứ tự học giữ nguyên. Đặc tả không ghi mức chi tiết nên ranh giới do Claude xếp theo độ khó thường gặp trong khung CEFR.
+- **Gắn thẻ chủ điểm bằng quy tắc mẫu câu** (`scripts/lib/tagger.ts`), không dùng AI, chạy khi `npm run data`. Thử trên 1.488 câu của chính các bài ngữ pháp: chủ điểm của bài nằm trong ba thẻ ở khoảng hai phần ba số câu. Các chủ điểm quá chung (mạo từ, đại từ, sở hữu, danh từ số nhiều...) không tự gắn. Chỗ gắn sai thì ghi `grammar.topics` (câu ví dụ) hoặc `grammarTopics` (câu luyện) ngay trong bài nguồn.
+- **Lọc theo chủ điểm** ở hai bộ từ vựng chỉ tính chủ điểm chính của từng câu ví dụ.
+- **Hình chủ điểm** để ở `data-src/grammar/images/<id 4 số>.webp` (720×540), kèm phần `figure` trong bài. Hiện mới có hình của #66.

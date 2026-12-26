@@ -16,8 +16,8 @@ function loadPack(url: string): Promise<Blob> {
   return pack
 }
 
-/** Hình của một nghĩa, cắt từ gói hình của bài; null khi nghĩa chưa có hình. */
-export async function loadPicture(collection: string, { src, range }: SenseImage): Promise<Blob | null> {
+/** Một hình, cắt từ gói hình của bài; null khi chưa có hình. */
+export async function loadPicture(collection: string, { src, range }: Pick<SenseImage, 'src' | 'range'>): Promise<Blob | null> {
   if (!src || !range) return null
   const pack = await loadPack(`${import.meta.env.BASE_URL}images/${collection}/${src}`)
   return pack.slice(...range, 'image/webp')

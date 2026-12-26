@@ -1,6 +1,7 @@
 import { Settings, X } from 'lucide-react'
 import { useCallback, useRef, useState, type ReactNode } from 'react'
 import { useCollectionKind } from '../../hooks/useCollectionKind'
+import { useGrammarTopics } from '../../hooks/useGrammarTopics'
 import { useLiveQuery } from '../../hooks/useLiveQuery'
 import { TASK_LABELS, TASKS, TASKS_TO_LEARN } from '../../lib/grammar'
 import { openPanel } from '../../lib/panels'
@@ -50,6 +51,36 @@ function Bar({ part, total }: { part: number; total: number }) {
 
 function Heading({ children }: { children: ReactNode }) {
   return <h3 className="mt-7 font-bold text-heading">{children}</h3>
+}
+
+/** Số chủ điểm ngữ pháp đã học ở từng cấp, hiện cả khi đang xem hai bộ từ vựng. */
+function GrammarProgress({ now }: { now: number }) {
+  const library = useGrammarTopics()
+  const query = useCallback(() => readProgress('grammar'), [])
+  const { data } = useLiveQuery(query)
+  if (!library || !data) return null
+  const { levels, learned, total } = computeStats(library.entries, data, now)
+  return (
+    <>
+      <Heading>Tiến độ ngữ pháp</Heading>
+      <p className="mt-1 text-sm text-muted tabular-nums">
+        Đã học {learned} / {total} chủ điểm
+      </p>
+      <ul className="mt-2 space-y-3">
+        {levels.map((l) => (
+          <li key={l.id}>
+            <div className="flex items-center justify-between text-sm">
+              <LevelBadge level={l.id} label={library.meta.levels.find((x) => x.id === l.id)?.label ?? l.id} full />
+              <span className="text-muted tabular-nums">
+                {l.learned} / {l.total}
+              </span>
+            </div>
+            <Bar part={l.learned} total={l.total} />
+          </li>
+        ))}
+      </ul>
+    </>
+  )
 }
 
 function minutes(seconds: number): string {
@@ -219,6 +250,8 @@ export function ProfilePanel({ collection, meta, entries, onReviewStarred, onRep
                   </li>
                 ))}
               </ul>
+
+              {!grammar && <GrammarProgress now={now} />}
 
               <Heading>Kết quả luyện tập</Heading>
               <ul className="mt-1 divide-y divide-line">

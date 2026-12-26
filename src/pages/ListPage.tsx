@@ -51,7 +51,8 @@ function filterGuard(meta: CollectionMeta) {
       oneOf(f.level, meta.levels.map((l) => l.id)) &&
       oneOf(f.type, meta.types.map((t) => t.id)) &&
       oneOf(f.situation, meta.situations) &&
-      typeof f.starred === 'boolean'
+      typeof f.starred === 'boolean' &&
+      (f.topic === undefined || f.topic === null || Number.isInteger(f.topic))
     )
   }
 }

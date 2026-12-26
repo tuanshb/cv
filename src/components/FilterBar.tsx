@@ -4,6 +4,7 @@ import { useCollectionKind } from '../hooks/useCollectionKind'
 import { NO_FILTERS, type FacetCounts, type Filters } from '../lib/filter'
 import { formatNumber } from '../lib/text'
 import type { CollectionMeta } from '../lib/types'
+import { TopicFilter } from './TopicFilter'
 
 interface PillProps {
   active: boolean
@@ -66,7 +67,7 @@ export function FilterBar({ meta, filters, counts, onChange }: Props) {
   const situations = meta.situations.filter(
     (s, i) => expanded || i < COLLAPSED_SITUATIONS || s === filters.situation,
   )
-  const filtering = filters.level || filters.type || filters.situation || filters.starred
+  const filtering = filters.level || filters.type || filters.situation || filters.starred || filters.topic
 
   return (
     <div className="mt-3 space-y-2">
@@ -129,6 +130,7 @@ export function FilterBar({ meta, filters, counts, onChange }: Props) {
           </Pill>
         ))}
       </PillRow>
+      {!grammar && <TopicFilter value={filters.topic ?? null} counts={counts.topic} onChange={(topic) => set({ topic })} />}
       <div className="flex flex-wrap gap-x-5">
         <button
           type="button"

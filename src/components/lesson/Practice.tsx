@@ -7,6 +7,7 @@ import type { Lesson } from '../../lib/types'
 import { AiMessage } from '../ai/AiMessage'
 import { SpeakButton } from '../IconButtons'
 import { GradeButton, GradeResult } from './Grading'
+import { TopicLinks } from '../grammar/TopicLinks'
 import { LinkedText } from './LinkedText'
 import { Section } from './Section'
 
@@ -25,12 +26,15 @@ export function Toggle({ open, onClick, label }: { open: boolean; onClick: () =>
   )
 }
 
-function Answer({ text, where }: { text: string; where: string }) {
+function Answer({ text, topics, where }: { text: string; topics?: number[]; where: string }) {
   return (
     <div className="mt-2 flex items-start rounded-lg bg-answer py-1 pr-1 pl-3">
-      <p lang="en" className="min-w-0 flex-1 py-2">
-        <LinkedText text={text} where={where} highlight />
-      </p>
+      <div className="min-w-0 flex-1 py-2">
+        <p lang="en">
+          <LinkedText text={text} where={where} highlight />
+        </p>
+        <TopicLinks ids={topics} />
+      </div>
       <SpeakButton text={text} />
     </div>
   )
@@ -79,7 +83,7 @@ function Rewrite({ item, index, exercise, onGrade }: RewriteProps) {
       </div>
       <GradeResult exercise={exercise} />
       {hint && <p className="mt-2 rounded-lg bg-hint px-3 py-2 text-[15px]">{item.hint}</p>}
-      {answer && <Answer text={item.sampleAnswer} where={`${where}.sampleAnswer`} />}
+      {answer && <Answer text={item.sampleAnswer} topics={item.grammarTopics} where={`${where}.sampleAnswer`} />}
     </li>
   )
 }

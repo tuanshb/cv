@@ -29,6 +29,8 @@ export interface PhraseEntry {
   hasLesson?: true
   /** Tên tiếng Anh, khi `phrase` là tên tiếng Việt của một chủ điểm ngữ pháp. */
   en?: string
+  /** Chủ điểm ngữ pháp chính của các câu ví dụ trong bài, để lọc. */
+  grammarTopics?: number[]
 }
 
 export interface LabeledId {
@@ -52,6 +54,8 @@ export interface CollectionMeta {
 export interface Grammar {
   structure: string
   points: string[]
+  /** Chủ điểm ngữ pháp của câu, chính đứng đầu. Tự gắn khi sinh dữ liệu; ghi trong bài nguồn để thay. */
+  topics?: number[]
 }
 
 export interface Example {
@@ -103,7 +107,7 @@ export interface LessonSource {
     grammar: Grammar
   }[]
   practice: {
-    rewrite: { prompt: string; hint: string; sampleAnswer: string }[]
+    rewrite: { prompt: string; hint: string; sampleAnswer: string; grammarTopics?: number[] }[]
     sampleSentences: string[]
   }
   quality: { confidence: 'high' | 'medium' | 'low'; flags: string[] }
@@ -128,6 +132,7 @@ export interface TranslateItem {
   hint: string
   sampleAnswer: string
   alsoCorrect: string[]
+  grammarTopics?: number[]
 }
 
 export interface SenseImage {
@@ -199,7 +204,13 @@ export interface GrammarLessonSource {
   next: number[]
   sections: { title: string; blocks: TheoryBlock[] }[]
   /** `words` là từ có trong Vocab 5000, để kiểm tra câu không khó hơn cấp của chủ điểm. */
-  examples: (Example & { words: string[] })[]
+  examples: (Example & {
+    words: string[]
+    /** Bài Vocab 5000 của từng từ trong `words`; chỉ có trong dữ liệu sinh ra. */
+    vocab?: { word: string; id: number; level: string }[]
+  })[]
+  /** Hình của chủ điểm quan trọng; `src` và `range` chỉ có trong dữ liệu sinh ra. */
+  figure?: { alt: string; lines: string[]; note: string; src?: string; range?: [number, number] }
   mistakes: { wrong: string; right: string; why: string }[]
   tip: string
   practice: GrammarTask[]

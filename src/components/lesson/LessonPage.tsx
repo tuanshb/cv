@@ -95,6 +95,7 @@ export function LessonPage(props: LessonPageProps) {
               {entry.id}
             </span>
             <LevelBadge level={entry.level} label={levelLabel} full />
+            {grammar && <span className="text-sm text-muted">Nhóm: {entry.situations.join(', ')}</span>}
           </div>
           <div className="mt-1.5 flex items-start justify-between gap-2">
             <h2

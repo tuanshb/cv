@@ -6,9 +6,11 @@ export interface Filters {
   type: string | null
   situation: string | null
   starred: boolean
+  /** Id chủ điểm ngữ pháp; bộ lọc lưu từ bản cũ không có trường này. */
+  topic?: number | null
 }
 
-export const NO_FILTERS: Filters = { level: null, type: null, situation: null, starred: false }
+export const NO_FILTERS: Filters = { level: null, type: null, situation: null, starred: false, topic: null }
 
 export const hasLesson = (e: PhraseEntry): boolean => e.hasLesson ?? e.ipaTokens !== undefined
 
@@ -45,7 +47,8 @@ function matches(e: PhraseEntry, f: Filters, stars: ReadonlySet<number>, skip?: 
     (skip === 'level' || f.level === null || e.level === f.level) &&
     (skip === 'type' || f.type === null || e.type === f.type) &&
     (skip === 'situation' || f.situation === null || e.situations.includes(f.situation)) &&
-    (skip === 'starred' || !f.starred || stars.has(e.id))
+    (skip === 'starred' || !f.starred || stars.has(e.id)) &&
+    (skip === 'topic' || !f.topic || (e.grammarTopics?.includes(f.topic) ?? false))
   )
 }
 
@@ -63,6 +66,7 @@ export interface FacetCounts {
   type: Facet
   situation: Facet
   starred: number
+  topic: Facet
 }
 
 /** Số đếm mỗi chiều tính theo mọi chiều lọc còn lại, bỏ qua chính chiều đó. */
@@ -85,5 +89,6 @@ export function facetCounts(
     type: facet('type', (e) => [e.type]),
     situation: facet('situation', (e) => e.situations),
     starred: entries.filter((e) => stars.has(e.id) && matches(e, f, stars, 'starred')).length,
+    topic: facet('topic', (e) => (e.grammarTopics ?? []).map(String)),
   }
 }

@@ -78,7 +78,7 @@ function validateWords(id: string): void {
     src.lessons.map((l) => ({ id: l.id, texts: wordTexts(l) })),
   )
   const written = src.lessons.reduce((n, l) => n + l.senses.length, 0)
-  console.log(`  ${src.lessons.length} bài học, ${Object.keys(src.images).length} / ${written} nghĩa đã có hình, ${validateLinks(id, files)}`)
+  console.log(`  ${src.lessons.length} bài học, ${src.images.size} / ${written} nghĩa đã có hình, ${validateLinks(id, files)}`)
 }
 
 function validateGrammar(id: string): void {

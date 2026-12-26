@@ -24,7 +24,7 @@ npm test
 - `data-src/everyday-american/link-overrides.json`: chặn hoặc thêm dạng chữ khi liên kết chéo bắt nhầm hoặc bỏ sót.
 - `data-src/vocab-5000/`: danh mục `words.json` và các bài học từ vựng.
 - `data-src/grammar/`: danh mục `topics.json` và các bài học ngữ pháp.
-- Hình minh hoạ tạm thời chưa dùng ở phần nào. Ba hình mẫu nằm ở `data-src/vocab-5000/images/`; muốn hiện hình thì đặt file `<số thứ tự 4 chữ số>-<số nghĩa>.webp` vào `public/images/vocab-5000/` rồi chạy `npm run data`.
+- Hình minh hoạ của Vocab 5000 nằm ở `data-src/vocab-5000/images/<số thứ tự 4 chữ số>-<số nghĩa>.webp` (720×540). Thêm hoặc thay hình xong thì chạy `npm run data` để gói lại vào `public/images/`; thư mục đó không đưa vào git.
 
 Thêm một bộ từ vựng: tạo thư mục mới trong `data-src/` với `phrases.json` và `taxonomy.json`, thêm một dòng vào `data-src/collections.json`, rồi chạy `npm run data`.
 

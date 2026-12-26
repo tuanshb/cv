@@ -93,11 +93,11 @@
 - **Bộ có `"kind": "words"` trong `collections.json`** thì dùng bài học và thẻ ghi nhớ kiểu từ vựng. Mục giữ chỗ "Other" đã bỏ.
 - **Thẻ ghi nhớ từ vựng ôn theo lịch giãn cách** (3, 7, 15, 33 ngày, tối đa 180). Everyday American vẫn ôn theo nhớ và chưa nhớ.
 - **Luyện dịch chấm Đúng, Gần đúng hoặc Sai kèm câu sửa**, không cho điểm số.
-- **Giai đoạn 1 không đưa hình vào phần nào**, theo quyết định của Hien; cách làm hình sẽ bàn ở giai đoạn sau. Phần hiện hình và lưu hình trên máy vẫn còn trong mã nguồn, và mỗi nghĩa đã có sẵn lời mô tả để tạo hình.
+- **Mỗi nghĩa một hình**, từ bộ 7.311 hình Hien gửi ngày 2026-12-26, để ở `data-src/vocab-5000/images/<id 4 số>-<số nghĩa>.webp`. Từ flat (#1613) chỉ dùng 4 trong 5 hình vì hai nghĩa cuối đã gộp. Chữ thay thế của hình lấy theo nghĩa, vì `image.alt` trong bài là ý tưởng lúc soạn chứ không tả đúng hình thật.
 - **Nhãn từ loại viết tắt** (n), (v), (adj) đứng sau từ ở trang bài học, theo yêu cầu của Hien. Từ có nhiều nghĩa thì ghi đủ các loại, ví dụ (n, v). Danh mục gốc không có từ loại, nên từ chưa có bài thì chưa có nhãn.
 - **Từ flat (#1613) có 4 nghĩa thay vì 5.** Danh mục gốc cắt nhầm ở dấu phẩy thành hai nghĩa “căn hộ (kiểu Anh” và “người Mỹ nói apartment)”, nay gộp lại một. Tổng số nghĩa còn 7.310. Muốn trở về như cũ thì sửa `words.json`, số đếm `EXPECTED` trong `scripts/lib/words.ts` và bài #1613. Đã dò cả danh mục, chỉ có từ này bị vậy.
 - **Nút Che nghĩa và chọn 1, 2, 3 cột** nằm ở danh sách của Everyday American và Vocab 5000.
-- **Chỗ lưu trữ:** đủ bài cho cả hai bộ sẽ có khoảng 21.000 file âm thanh và hình, vượt giới hạn 20.000 file mỗi phiên bản của Cloudflare Workers gói miễn phí. Cần chuyển âm thanh và hình sang nơi khác, ví dụ Cloudflare R2, trước khi soạn nhiều.
+- **Chỗ lưu trữ:** Cloudflare Workers gói miễn phí cho tối đa 20.000 file mỗi phiên bản. Để riêng từng hình thì có hơn 21.600 file, nên `npm run data` nối các hình của một bài thành một gói `public/images/vocab-5000/<id>.bin`, còn khoảng 19.200 file. Gói này không đưa vào git. Nếu sau này thêm trên 700 file nữa thì cần gộp tiếp hoặc chuyển sang nơi khác, ví dụ Cloudflare R2.
 
 ## Ngữ pháp
 

@@ -13,6 +13,7 @@ import { PARTS_OF_SPEECH, wordForms } from '../../src/lib/words'
 import { findLinks, grammarFields, type Field, type ForeignForms } from './links'
 import { readAudio, readJson, ROOT, SHARD_SIZE, shardName, SRC_DIR } from './source'
 
+/** Gói hình sinh ra từ data-src/<bộ>/images, không đưa vào git. */
 export const IMAGE_DIR = join(ROOT, 'public/images')
 export const PRACTICE_PER_SENSE = 3
 
@@ -30,8 +31,8 @@ export interface WordSource {
   taxonomy: { levels: LabeledId[]; topics: string[] }
   lessons: WordLessonSource[]
   audio: Record<string, string>
-  /** Tên file hình -> mã nội dung. */
-  images: Record<string, string>
+  /** Tên file hình -> nội dung. */
+  images: ReadonlyMap<string, Uint8Array>
 }
 
 /** Số liệu danh mục chủ dự án đã chốt; lệch là dữ liệu bị sửa nhầm. */
@@ -44,15 +45,30 @@ const EXPECTED = {
 
 export const imageName = (id: number, senseNo: number) => `${String(id).padStart(4, '0')}-${senseNo}.webp`
 
-function readImages(id: string): Record<string, string> {
-  const dir = join(IMAGE_DIR, id)
-  if (!existsSync(dir)) return {}
-  return Object.fromEntries(
-    readdirSync(dir)
-      .filter((f) => f.endsWith('.webp'))
-      .sort()
-      .map((f) => [f, createHash('sha256').update(readFileSync(join(dir, f))).digest('hex').slice(0, 8)]),
-  )
+function readImages(dir: string): Map<string, Uint8Array> {
+  const names = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.webp')) : []
+  return new Map(names.sort().map((f) => [f, readFileSync(join(dir, f))]))
+}
+
+/**
+ * Hình của một bài nối liền nhau thành một gói, vị trí từng hình ghi ở `range` của nghĩa.
+ * Để riêng từng hình thì cả ứng dụng vượt giới hạn 20.000 file của Cloudflare.
+ */
+export function packImages({ id, senses }: WordLessonSource, images: WordSource['images']) {
+  const parts: Uint8Array[] = []
+  const ranges = new Map<number, [number, number]>()
+  let at = 0
+  for (const { senseNo } of senses) {
+    const image = images.get(imageName(id, senseNo))
+    if (!image) continue
+    parts.push(image)
+    ranges.set(senseNo, [at, at + image.length])
+    at += image.length
+  }
+  if (parts.length === 0) return null
+  const content = Buffer.concat(parts)
+  const version = createHash('sha256').update(content).digest('hex').slice(0, 8)
+  return { name: `${String(id).padStart(4, '0')}.bin`, version, content, ranges }
 }
 
 export function readWords(id: string): WordSource {
@@ -64,7 +80,7 @@ export function readWords(id: string): WordSource {
     taxonomy: readJson(join(dir, 'taxonomy.json')),
     lessons: files.flatMap((f) => readJson<WordLessonSource[]>(join(lessonDir, f))),
     audio: readAudio(id),
-    images: readImages(id),
+    images: readImages(join(dir, 'images')),
   }
 }
 
@@ -168,7 +184,7 @@ export function checkWords(src: WordSource): string[] {
     errors.push(...checkWordLesson(l, seeds.get(l.id)))
     for (const s of l.senses) wanted.add(imageName(l.id, s.senseNo))
   }
-  for (const name of Object.keys(src.images)) if (!wanted.has(name)) errors.push(`Hình ${name} không thuộc bài nào`)
+  for (const name of src.images.keys()) if (!wanted.has(name)) errors.push(`Hình ${name} không thuộc bài nào`)
   return errors
 }
 
@@ -244,10 +260,10 @@ export function buildWords(src: WordSource, foreign: ForeignForms[] = []): Recor
   const byName = new Map(src.words.map((w) => [wordKey(w.word), w.id]))
   const shards = new Map<string, WordLesson[]>()
   for (const l of src.lessons.toSorted((a, b) => a.id - b.id)) {
+    const pack = packImages(l, src.images)
     const senses = l.senses.map((s) => {
-      const name = imageName(l.id, s.senseNo)
-      const version = src.images[name]
-      return { ...s, image: { ...(version && { src: `${name}?v=${version}` }), ...s.image } }
+      const range = pack?.ranges.get(s.senseNo)
+      return { ...s, image: { ...(pack && range && { src: `${pack.name}?v=${pack.version}`, range }), ...s.image } }
     })
     const name = shardName(l.id)
     shards.set(name, [...(shards.get(name) ?? []), { ...l, senses, links: allLinks(l, byName, foreign) }])

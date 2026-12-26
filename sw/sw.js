@@ -68,7 +68,7 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(versioned(AUDIO, request))
     return
   }
-  if (/\/images\/[^/]+\/[^/]+\.webp$/.test(url.pathname)) {
+  if (/\/images\/[^/]+\/[^/]+\.bin$/.test(url.pathname)) {
     event.respondWith(versioned(IMAGES, request))
     return
   }

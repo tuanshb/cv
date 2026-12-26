@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildWords, checkCatalog, checkWordLesson, checkWords, readWords, wordLinks } from '../scripts/lib/words'
+import { buildWords, checkCatalog, checkWordLesson, checkWords, imageName, packImages, readWords, wordLinks } from '../scripts/lib/words'
 import { wordTexts } from '../src/lib/audio-pack'
 import type { PhraseEntry, WordLesson } from '../src/lib/types'
 import { meaningPattern, phrasePattern, posLabel, split, targetPattern } from '../src/lib/words'
@@ -27,15 +27,28 @@ describe('danh mục Vocab 5000', () => {
 })
 
 describe('bài học theo nghĩa', () => {
-  it('bài mẫu mess đủ 3 nghĩa, tạm thời không kèm hình', () => {
+  it('bài mẫu mess đủ 3 nghĩa, hình nào vào đúng nghĩa đó', () => {
     expect(checkWordLesson(mess, seed)).toEqual([])
     expect(posLabel(mess.senses)).toBe('(n, v)')
-    const shardOf = (images: Record<string, string>) => {
+    const shardOf = (images: typeof src.images) => {
       const shard = JSON.parse(buildWords({ ...src, images })['lessons/0001-0100.json'] ?? '[]') as WordLesson[]
-      return shard.find((l) => l.id === 5)?.senses.map((s) => s.image.src)
+      return shard.find((l) => l.id === 5)?.senses.map((s) => s.image.range)
     }
-    expect(shardOf({})).toEqual([undefined, undefined, undefined])
-    expect(shardOf({ '0005-2.webp': 'abcd1234' })).toEqual([undefined, '0005-2.webp?v=abcd1234', undefined])
+    expect(shardOf(new Map())).toEqual([undefined, undefined, undefined])
+    const some = new Map([['0005-1.webp', new Uint8Array(3)], ['0005-3.webp', new Uint8Array(4)]])
+    expect(shardOf(some)).toEqual([[0, 3], undefined, [3, 7]])
+  })
+  it('mọi nghĩa đều có hình và cắt gói ra lại đúng file hình', () => {
+    for (const l of src.lessons) {
+      const pack = packImages(l, src.images)
+      for (const { senseNo } of l.senses) {
+        const range = pack?.ranges.get(senseNo)
+        const image = src.images.get(imageName(l.id, senseNo))
+        if (!pack || !range || !image) throw new Error(`#${l.id} nghĩa ${senseNo} thiếu hình`)
+        expect(Buffer.compare(pack.content.subarray(...range), image)).toBe(0)
+        expect(String.fromCharCode(...image.subarray(8, 12))).toBe('WEBP')
+      }
+    }
   })
   it('phải giữ đúng số nghĩa của danh mục và 3 câu luyện', () => {
     const copy = structuredClone(mess)

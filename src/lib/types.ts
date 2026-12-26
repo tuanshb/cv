@@ -131,8 +131,11 @@ export interface TranslateItem {
 }
 
 export interface SenseImage {
-  /** Chỉ có trong dữ liệu sinh ra, khi file hình của nghĩa đã tồn tại. */
+  /** Gói hình của bài; `src` và `range` chỉ có trong dữ liệu sinh ra, khi nghĩa đã có hình. */
   src?: string
+  /** Vị trí đầu và cuối của hình trong gói. */
+  range?: [number, number]
+  /** Ý tưởng hình lúc soạn bài; hình thật có thể vẽ cảnh khác. */
   alt: string
   prompt: string
 }
